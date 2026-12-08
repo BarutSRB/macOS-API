@@ -1,0 +1,70 @@
+
+/Users/barut/macOS-API-Research/snapshots/27.2-26B123-arm64e/Binaries/AppKit:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+000000018b03133c <-[NSWindow(NSWindowResizing) _endResizeForDirectTouch:]>:
+18b03133c: d503237f    	pacibsp
+18b031340: a9bc5ff8    	stp	x24, x23, [sp, #-0x40]!
+18b031344: a90157f6    	stp	x22, x21, [sp, #0x10]
+18b031348: a9024ff4    	stp	x20, x19, [sp, #0x20]
+18b03134c: a9037bfd    	stp	x29, x30, [sp, #0x30]
+18b031350: 9100c3fd    	add	x29, sp, #0x30
+18b031354: aa0203f6    	mov	x22, x2
+18b031358: aa0003f3    	mov	x19, x0
+18b03135c: 903542e8    	adrp	x8, 0x1f588d000 <__NSHitTestResultReportingScope+0x6d21268>
+18b031360: 913e1114    	add	x20, x8, #0xf84
+18b031364: aa1403e1    	mov	x1, x20
+18b031368: 95436e92    	bl	0x19010cdb0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569ab0>
+18b03136c: b40005e0    	cbz	x0, 0x18b031428 <-[NSWindow(NSWindowResizing) _endResizeForDirectTouch:]+0xec>
+18b031370: 9540e00c    	bl	0x1900693a0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c60a0>
+18b031374: b40005a0    	cbz	x0, 0x18b031428 <-[NSWindow(NSWindowResizing) _endResizeForDirectTouch:]+0xec>
+18b031378: aa0003f5    	mov	x21, x0
+18b03137c: aa1303e0    	mov	x0, x19
+18b031380: 953f9d54    	bl	0x1900188d0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44755d0>
+18b031384: b0301f48    	adrp	x8, 0x1eb41a000 <_OBJC_IVAR_$_NSTableOverlappingColumnClipHelper._isClipping>
+18b031388: 91353108    	add	x8, x8, #0xd4c
+18b03138c: b9800117    	ldrsw	x23, [x8]
+18b031390: 340000e0    	cbz	w0, 0x18b0313ac <-[NSWindow(NSWindowResizing) _endResizeForDirectTouch:]+0x70>
+18b031394: f8776a68    	ldr	x8, [x19, x23]
+18b031398: f9407909    	ldr	x9, [x8, #0xf0]
+18b03139c: 924cf929    	and	x9, x9, #0xfff7ffffffffffff
+18b0313a0: f9007909    	str	x9, [x8, #0xf0]
+18b0313a4: aa1303e0    	mov	x0, x19
+18b0313a8: 953f855a    	bl	0x190012910 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x446f610>
+18b0313ac: f8776a68    	ldr	x8, [x19, x23]
+18b0313b0: f9407909    	ldr	x9, [x8, #0xf0]
+18b0313b4: 924ded29    	and	x9, x9, #0xfff87fffffffffff
+18b0313b8: f9007909    	str	x9, [x8, #0xf0]
+18b0313bc: 370000d6    	tbnz	w22, #0x0, 0x18b0313d4 <-[NSWindow(NSWindowResizing) _endResizeForDirectTouch:]+0x98>
+18b0313c0: aa1303e0    	mov	x0, x19
+18b0313c4: 9540cda7    	bl	0x190064a60 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c1760>
+18b0313c8: aa1303e0    	mov	x0, x19
+18b0313cc: d2800002    	mov	x2, #0x0                ; =0
+18b0313d0: 953f81bc    	bl	0x190011ac0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x446e7c0>
+18b0313d4: aa1303e0    	mov	x0, x19
+18b0313d8: 95407f7e    	bl	0x1900511d0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44aded0>
+18b0313dc: aa1303e0    	mov	x0, x19
+18b0313e0: 953fe200    	bl	0x190029be0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44868e0>
+18b0313e4: aa1303e0    	mov	x0, x19
+18b0313e8: 953fe206    	bl	0x190029c00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4486900>
+18b0313ec: aa1503e0    	mov	x0, x21
+18b0313f0: 94000013    	bl	0x18b03143c <__NSWindowResizeStateFree>
+18b0313f4: aa1303e0    	mov	x0, x19
+18b0313f8: aa1403e1    	mov	x1, x20
+18b0313fc: d2800002    	mov	x2, #0x0                ; =0
+18b031400: 52800023    	mov	w3, #0x1                ; =1
+18b031404: a9437bfd    	ldp	x29, x30, [sp, #0x30]
+18b031408: a9424ff4    	ldp	x20, x19, [sp, #0x20]
+18b03140c: a94157f6    	ldp	x22, x21, [sp, #0x10]
+18b031410: a8c45ff8    	ldp	x24, x23, [sp], #0x40
+18b031414: d50323ff    	autibsp
+18b031418: ca1e07d0    	eor	x16, x30, x30, lsl #1
+18b03141c: b6f00050    	tbz	x16, #0x3e, 0x18b031424 <-[NSWindow(NSWindowResizing) _endResizeForDirectTouch:]+0xe8>
+18b031420: d4388e20    	brk	#0xc471
+18b031424: 15436ec3    	b	0x19010cf30 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569c30>
+18b031428: a9437bfd    	ldp	x29, x30, [sp, #0x30]
+18b03142c: a9424ff4    	ldp	x20, x19, [sp, #0x20]
+18b031430: a94157f6    	ldp	x22, x21, [sp, #0x10]
+18b031434: a8c45ff8    	ldp	x24, x23, [sp], #0x40
+18b031438: d65f0fff    	retab

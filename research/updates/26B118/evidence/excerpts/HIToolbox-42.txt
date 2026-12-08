@@ -1,0 +1,381 @@
+image: HIToolbox
+old: __CheckForMenuCancelEvent2 @ 0x18f0a7db0 size 636
+new: __CheckForMenuCancelEvent2 @ 0x18f0adbdc size 636
+kind: data-layout token_delta: 7
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -61,5 +61,5 @@
+ ["BL", ["FN", "_CheckEventQueueForUserCancel", 0]]
+ 35000920
+-f9417f08
++f9428708
+ b4fffb48
+ b9416109
+@@ -96,5 +96,5 @@
+ f90007e9
+ 79c003ea
+-f9417f08
++f9428708
+ 9360bd2b
+ 6b29a15f
+@@ -111,5 +111,5 @@
+ 3908f500
+ ["B", ["SELF", 196]]
+-f9417f08
++f9428708
+ 39471509
+ 35000329
+@@ -128,5 +128,5 @@
+ 79c013ea
+ 79c01beb
+-f9417f08
++f9428708
+ 6b0a013f
+ 7a4ba120
+@@ -137,5 +137,5 @@
+ ["BL", ["FN", "__CancelMenuTracking2", 0]]
+ ["B", ["SELF", 104]]
+-f9417f08
++f9428708
+ fd411900
+ 1e602100
+@@ -146,5 +146,5 @@
+ 528000e0
+ ["BL", ["FN", "_SetAnimatedThemeCursor", 0]]
+-f9417f08
++f9428708
+ 52800029
+ 3908f109
+@@ -153,5 +153,5 @@
+ ["LOAD", 4248829953, ["CONST", "__const", "9a9999999999b93f"]]
+ 1e612800
+-f9417f08
++f9428708
+ fd011500
+ ["B", ["SELF", 196]]
+
+== 26B5112a disassembly (extracted Binaries/HIToolbox) ==
+000000018f0a7db0 <__CheckForMenuCancelEvent2>:
+18f0a7db0:     	pacibsp
+18f0a7db4:     	sub	sp, sp, #0x60
+18f0a7db8:     	stp	d9, d8, [sp, #0x10]
+18f0a7dbc:     	stp	x24, x23, [sp, #0x20]
+18f0a7dc0:     	stp	x22, x21, [sp, #0x30]
+18f0a7dc4:     	stp	x20, x19, [sp, #0x40]
+18f0a7dc8:     	stp	x29, x30, [sp, #0x50]
+18f0a7dcc:     	add	x29, sp, #0x50
+18f0a7dd0:     	mov	x21, x1
+18f0a7dd4:     	mov	x20, x0
+18f0a7dd8:     	bl	0x18ef01f18 <_GetCurrentEventTime>
+18f0a7ddc:     	mov.16b	v8, v0
+18f0a7de0:     	str	xzr, [sp, #0x8]
+18f0a7de4:     	mov	x0, x20
+18f0a7de8:     	bl	0x18ef4b4ec <__Z11GetMenuDataP13OpaqueMenuRef>
+18f0a7dec:     	cbz	x0, 0x18f0a7e74 <__CheckForMenuCancelEvent2+0xc4>
+18f0a7df0:     	adrp	x8, 0x1ed945000 <__MergedGlobals+0xb8>
+18f0a7df4:     	ldrb	w8, [x8, #0xb81]
+18f0a7df8:     	cmp	w8, #0x1
+18f0a7dfc:     	b.ne	0x18f0a7e70 <__CheckForMenuCancelEvent2+0xc0>
+18f0a7e00:     	bl	0x18ef49228 <_OUTLINED_FUNCTION_19>
+18f0a7e04:     	cbz	x8, 0x18f0a7e70 <__CheckForMenuCancelEvent2+0xc0>
+18f0a7e08:     	ldrb	w9, [x8]
+18f0a7e0c:     	cbz	w9, 0x18f0a7e70 <__CheckForMenuCancelEvent2+0xc0>
+18f0a7e10:     	ldrb	w9, [x8, #0x1ca]
+18f0a7e14:     	cbz	w9, 0x18f0a7e20 <__CheckForMenuCancelEvent2+0x70>
+18f0a7e18:     	mov	w0, #0x1                ; =1
+18f0a7e1c:     	b	0x18f0a7e74 <__CheckForMenuCancelEvent2+0xc4>
+18f0a7e20:     	ldr	d0, [x8, #0x228]
+18f0a7e24:     	fcmp	d8, d0
+18f0a7e28:     	b.mi	0x18f0a7e70 <__CheckForMenuCancelEvent2+0xc0>
+18f0a7e2c:     	mov	x19, x0
+18f0a7e30:     	cbz	x21, 0x18f0a7e48 <__CheckForMenuCancelEvent2+0x98>
+18f0a7e34:     	mov	x0, x21
+18f0a7e38:     	bl	0x18f05ca48 <_GetControlOwner>
+18f0a7e3c:     	mov	x21, x0
+18f0a7e40:     	cbnz	x0, 0x18f0a7e64 <__CheckForMenuCancelEvent2+0xb4>
+18f0a7e44:     	b	0x18f0a7ea4 <__CheckForMenuCancelEvent2+0xf4>
+18f0a7e48:     	ldrh	w8, [x19, #0xdc]
+18f0a7e4c:     	tst	w8, #0x200
+18f0a7e50:     	mov	w8, #0xe8               ; =232
+18f0a7e54:     	mov	w9, #0xf0               ; =240
+18f0a7e58:     	csel	x8, x9, x8, eq
+18f0a7e5c:     	ldr	x21, [x19, x8]
+18f0a7e60:     	cbz	x21, 0x18f0a7ea4 <__CheckForMenuCancelEvent2+0xf4>
+18f0a7e64:     	mov	x0, x21
+18f0a7e68:     	bl	0x18f0c6ca0 <_IsWindowVisible>
+18f0a7e6c:     	cbz	w0, 0x18f0a7e90 <__CheckForMenuCancelEvent2+0xe0>
+18f0a7e70:     	mov	w0, #0x0                ; =0
+18f0a7e74:     	ldp	x29, x30, [sp, #0x50]
+18f0a7e78:     	ldp	x20, x19, [sp, #0x40]
+18f0a7e7c:     	ldp	x22, x21, [sp, #0x30]
+18f0a7e80:     	ldp	x24, x23, [sp, #0x20]
+18f0a7e84:     	ldp	d9, d8, [sp, #0x10]
+18f0a7e88:     	add	sp, sp, #0x60
+18f0a7e8c:     	retab
+18f0a7e90:     	str	xzr, [sp]
+18f0a7e94:     	mov	x1, sp
+18f0a7e98:     	mov	x0, x21
+18f0a7e9c:     	bl	0x18ef58bcc <__Z24GetTearOffMenuFromWindowP15OpaqueWindowPtrPP13OpaqueMenuRef>
+18f0a7ea0:     	cbz	w0, 0x18f0a7e74 <__CheckForMenuCancelEvent2+0xc4>
+18f0a7ea4:     	bl	0x18eef7f5c <_CheckEventQueueForUserCancel>
+18f0a7ea8:     	cbnz	w0, 0x18f0a7fcc <__CheckForMenuCancelEvent2+0x21c>
+18f0a7eac:     	ldr	x8, [x24, #0x2f8]
+18f0a7eb0:     	cbz	x8, 0x18f0a7e18 <__CheckForMenuCancelEvent2+0x68>
+18f0a7eb4:     	ldr	w9, [x8, #0x160]
+18f0a7eb8:     	sub	w9, w9, #0x1
+18f0a7ebc:     	cmp	w9, #0x1
+18f0a7ec0:     	b.hi	0x18f0a7fe0 <__CheckForMenuCancelEvent2+0x230>
+18f0a7ec4:     	bl	0x18ef41f50 <__CountOpenMenus>
+18f0a7ec8:     	mov	x21, x0
+18f0a7ecc:     	bl	0x18ef41f50 <__CountOpenMenus>
+18f0a7ed0:     	cmp	x0, #0x1
+18f0a7ed4:     	b.lt	0x18f0a7f14 <__CheckForMenuCancelEvent2+0x164>
+18f0a7ed8:     	mov	x22, x0
+18f0a7edc:     	mov	x23, #0x0               ; =0
+18f0a7ee0:     	mov	x0, x23
+18f0a7ee4:     	bl	0x18ef41ee4 <__Z11FindMBEntrym>
+18f0a7ee8:     	cbz	x0, 0x18f0a7ef4 <__CheckForMenuCancelEvent2+0x144>
+18f0a7eec:     	ldr	x8, [x0, #0x10]
+18f0a7ef0:     	b	0x18f0a7ef8 <__CheckForMenuCancelEvent2+0x148>
+18f0a7ef4:     	mov	x8, #0x0                ; =0
+18f0a7ef8:     	cmp	x8, x20
+18f0a7efc:     	b.eq	0x18f0a7f10 <__CheckForMenuCancelEvent2+0x160>
+18f0a7f00:     	add	x23, x23, #0x1
+18f0a7f04:     	cmp	x22, x23
+18f0a7f08:     	b.ne	0x18f0a7ee0 <__CheckForMenuCancelEvent2+0x130>
+18f0a7f0c:     	b	0x18f0a7f14 <__CheckForMenuCancelEvent2+0x164>
+18f0a7f10:     	mov	x21, x23
+18f0a7f14:     	sub	w20, w21, #0x1
+18f0a7f18:     	mov	x0, sp
+18f0a7f1c:     	bl	0x18ef022c8 <_GetGlobalMouse>
+18f0a7f20:     	tbnz	w20, #0x1f, 0x18f0a7f74 <__CheckForMenuCancelEvent2+0x1c4>
+18f0a7f24:     	mov	x0, x20
+18f0a7f28:     	bl	0x18ef41ee4 <__Z11FindMBEntrym>
+18f0a7f2c:     	ldr	x9, [x0, #0x30]
+18f0a7f30:     	str	x9, [sp, #0x8]
+18f0a7f34:     	ldrsh	w10, [sp]
+18f0a7f38:     	ldr	x8, [x24, #0x2f8]
+18f0a7f3c:     	sbfx	x11, x9, #32, #16
+18f0a7f40:     	cmp	w10, w9, sxth
+18f0a7f44:     	ccmp	w10, w11, #0x0, ge
+18f0a7f48:     	b.le	0x18f0a7fe0 <__CheckForMenuCancelEvent2+0x230>
+18f0a7f4c:     	ldrsh	w9, [sp, #0x2]
+18f0a7f50:     	ldrsh	w10, [x8, #0x2a]
+18f0a7f54:     	sub	w11, w10, #0x5
+18f0a7f58:     	add	w10, w10, #0x5
+18f0a7f5c:     	cmp	w11, w9
+18f0a7f60:     	ccmp	w10, w9, #0x8, le
+18f0a7f64:     	b.lt	0x18f0a7fe0 <__CheckForMenuCancelEvent2+0x230>
+18f0a7f68:     	mov	w0, #0x1                ; =1
+18f0a7f6c:     	strb	w0, [x8, #0x23d]
+18f0a7f70:     	b	0x18f0a7e74 <__CheckForMenuCancelEvent2+0xc4>
+18f0a7f74:     	ldr	x8, [x24, #0x2f8]
+18f0a7f78:     	ldrb	w9, [x8, #0x1c5]
+18f0a7f7c:     	cbnz	w9, 0x18f0a7fe0 <__CheckForMenuCancelEvent2+0x230>
+18f0a7f80:     	ldr	x0, [x8, #0x1e8]
+18f0a7f84:     	ldr	w2, [x8, #0x54]
+18f0a7f88:     	add	x3, sp, #0x8
+18f0a7f8c:     	mov	x1, x19
+18f0a7f90:     	bl	0x18ef387fc <__GetMenuTitleBoundsOnDisplay>
+18f0a7f94:     	ldrsh	w8, [sp, #0x2]
+18f0a7f98:     	ldrsh	w9, [sp, #0xa]
+18f0a7f9c:     	ldrsh	w10, [sp, #0xe]
+18f0a7fa0:     	cmp	w8, w9
+18f0a7fa4:     	ccmp	w8, w10, #0x0, ge
+18f0a7fa8:     	b.le	0x18f0a7fdc <__CheckForMenuCancelEvent2+0x22c>
+18f0a7fac:     	ldrsh	w9, [sp]
+18f0a7fb0:     	ldrsh	w10, [sp, #0x8]
+18f0a7fb4:     	ldrsh	w11, [sp, #0xc]
+18f0a7fb8:     	ldr	x8, [x24, #0x2f8]
+18f0a7fbc:     	cmp	w9, w10
+18f0a7fc0:     	ccmp	w9, w11, #0x0, ge
+18f0a7fc4:     	b.lt	0x18f0a7f68 <__CheckForMenuCancelEvent2+0x1b8>
+18f0a7fc8:     	b	0x18f0a7fe0 <__CheckForMenuCancelEvent2+0x230>
+18f0a7fcc:     	mov	w0, #0x0                ; =0
+18f0a7fd0:     	mov	w1, #0x2                ; =2
+18f0a7fd4:     	bl	0x18f0a5a80 <__CancelMenuTracking2>
+18f0a7fd8:     	b	0x18f0a7e18 <__CheckForMenuCancelEvent2+0x68>
+18f0a7fdc:     	ldr	x8, [x24, #0x2f8]
+18f0a7fe0:     	ldr	d0, [x8, #0x230]
+18f0a7fe4:     	fcmp	d8, d0
+18f0a7fe8:     	b.lt	0x18f0a800c <__CheckForMenuCancelEvent2+0x25c>
+18f0a7fec:     	ldr	w1, [x8, #0x238]
+18f0a7ff0:     	add	w9, w1, #0x1
+18f0a7ff4:     	str	w9, [x8, #0x238]
+18f0a7ff8:     	mov	w0, #0x7                ; =7
+18f0a7ffc:     	bl	0x18ee54bf4 <_SetAnimatedThemeCursor>
+18f0a8000:     	ldr	x8, [x24, #0x2f8]
+18f0a8004:     	mov	w9, #0x1                ; =1
+18f0a8008:     	strb	w9, [x8, #0x23c]
+18f0a800c:     	bl	0x18ef01f18 <_GetCurrentEventTime>
+18f0a8010:     	mov	w0, #0x0                ; =0
+18f0a8014:     	adrp	x8, 0x18f0f4000 <_InitializeGestureEvents.sGestureEvents+0xc8>
+18f0a8018:     	ldr	d1, [x8, #0xc70]
+18f0a801c:     	fadd	d0, d0, d1
+18f0a8020:     	ldr	x8, [x24, #0x2f8]
+18f0a8024:     	str	d0, [x8, #0x228]
+18f0a8028:     	b	0x18f0a7e74 <__CheckForMenuCancelEvent2+0xc4>
+
+== 26B118 disassembly (extracted Binaries/HIToolbox) ==
+000000018f0adbdc <__CheckForMenuCancelEvent2>:
+18f0adbdc:     	pacibsp
+18f0adbe0:     	sub	sp, sp, #0x60
+18f0adbe4:     	stp	d9, d8, [sp, #0x10]
+18f0adbe8:     	stp	x24, x23, [sp, #0x20]
+18f0adbec:     	stp	x22, x21, [sp, #0x30]
+18f0adbf0:     	stp	x20, x19, [sp, #0x40]
+18f0adbf4:     	stp	x29, x30, [sp, #0x50]
+18f0adbf8:     	add	x29, sp, #0x50
+18f0adbfc:     	mov	x21, x1
+18f0adc00:     	mov	x20, x0
+18f0adc04:     	bl	0x18ef06f18 <_GetCurrentEventTime>
+18f0adc08:     	mov.16b	v8, v0
+18f0adc0c:     	str	xzr, [sp, #0x8]
+18f0adc10:     	mov	x0, x20
+18f0adc14:     	bl	0x18ef504ec <__Z11GetMenuDataP13OpaqueMenuRef>
+18f0adc18:     	cbz	x0, 0x18f0adca0 <__CheckForMenuCancelEvent2+0xc4>
+18f0adc1c:     	adrp	x8, 0x1ed94d000 <__MergedGlobals+0xb8>
+18f0adc20:     	ldrb	w8, [x8, #0xb81]
+18f0adc24:     	cmp	w8, #0x1
+18f0adc28:     	b.ne	0x18f0adc9c <__CheckForMenuCancelEvent2+0xc0>
+18f0adc2c:     	bl	0x18ef4e228 <_OUTLINED_FUNCTION_19>
+18f0adc30:     	cbz	x8, 0x18f0adc9c <__CheckForMenuCancelEvent2+0xc0>
+18f0adc34:     	ldrb	w9, [x8]
+18f0adc38:     	cbz	w9, 0x18f0adc9c <__CheckForMenuCancelEvent2+0xc0>
+18f0adc3c:     	ldrb	w9, [x8, #0x1ca]
+18f0adc40:     	cbz	w9, 0x18f0adc4c <__CheckForMenuCancelEvent2+0x70>
+18f0adc44:     	mov	w0, #0x1                ; =1
+18f0adc48:     	b	0x18f0adca0 <__CheckForMenuCancelEvent2+0xc4>
+18f0adc4c:     	ldr	d0, [x8, #0x228]
+18f0adc50:     	fcmp	d8, d0
+18f0adc54:     	b.mi	0x18f0adc9c <__CheckForMenuCancelEvent2+0xc0>
+18f0adc58:     	mov	x19, x0
+18f0adc5c:     	cbz	x21, 0x18f0adc74 <__CheckForMenuCancelEvent2+0x98>
+18f0adc60:     	mov	x0, x21
+18f0adc64:     	bl	0x18f062874 <_GetControlOwner>
+18f0adc68:     	mov	x21, x0
+18f0adc6c:     	cbnz	x0, 0x18f0adc90 <__CheckForMenuCancelEvent2+0xb4>
+18f0adc70:     	b	0x18f0adcd0 <__CheckForMenuCancelEvent2+0xf4>
+18f0adc74:     	ldrh	w8, [x19, #0xdc]
+18f0adc78:     	tst	w8, #0x200
+18f0adc7c:     	mov	w8, #0xe8               ; =232
+18f0adc80:     	mov	w9, #0xf0               ; =240
+18f0adc84:     	csel	x8, x9, x8, eq
+18f0adc88:     	ldr	x21, [x19, x8]
+18f0adc8c:     	cbz	x21, 0x18f0adcd0 <__CheckForMenuCancelEvent2+0xf4>
+18f0adc90:     	mov	x0, x21
+18f0adc94:     	bl	0x18f0ccacc <_IsWindowVisible>
+18f0adc98:     	cbz	w0, 0x18f0adcbc <__CheckForMenuCancelEvent2+0xe0>
+18f0adc9c:     	mov	w0, #0x0                ; =0
+18f0adca0:     	ldp	x29, x30, [sp, #0x50]
+18f0adca4:     	ldp	x20, x19, [sp, #0x40]
+18f0adca8:     	ldp	x22, x21, [sp, #0x30]
+18f0adcac:     	ldp	x24, x23, [sp, #0x20]
+18f0adcb0:     	ldp	d9, d8, [sp, #0x10]
+18f0adcb4:     	add	sp, sp, #0x60
+18f0adcb8:     	retab
+18f0adcbc:     	str	xzr, [sp]
+18f0adcc0:     	mov	x1, sp
+18f0adcc4:     	mov	x0, x21
+18f0adcc8:     	bl	0x18ef5dbcc <__Z24GetTearOffMenuFromWindowP15OpaqueWindowPtrPP13OpaqueMenuRef>
+18f0adccc:     	cbz	w0, 0x18f0adca0 <__CheckForMenuCancelEvent2+0xc4>
+18f0adcd0:     	bl	0x18eefcf5c <_CheckEventQueueForUserCancel>
+18f0adcd4:     	cbnz	w0, 0x18f0addf8 <__CheckForMenuCancelEvent2+0x21c>
+18f0adcd8:     	ldr	x8, [x24, #0x508]
+18f0adcdc:     	cbz	x8, 0x18f0adc44 <__CheckForMenuCancelEvent2+0x68>
+18f0adce0:     	ldr	w9, [x8, #0x160]
+18f0adce4:     	sub	w9, w9, #0x1
+18f0adce8:     	cmp	w9, #0x1
+18f0adcec:     	b.hi	0x18f0ade0c <__CheckForMenuCancelEvent2+0x230>
+18f0adcf0:     	bl	0x18ef46f50 <__CountOpenMenus>
+18f0adcf4:     	mov	x21, x0
+18f0adcf8:     	bl	0x18ef46f50 <__CountOpenMenus>
+18f0adcfc:     	cmp	x0, #0x1
+18f0add00:     	b.lt	0x18f0add40 <__CheckForMenuCancelEvent2+0x164>
+18f0add04:     	mov	x22, x0
+18f0add08:     	mov	x23, #0x0               ; =0
+18f0add0c:     	mov	x0, x23
+18f0add10:     	bl	0x18ef46ee4 <__Z11FindMBEntrym>
+18f0add14:     	cbz	x0, 0x18f0add20 <__CheckForMenuCancelEvent2+0x144>
+18f0add18:     	ldr	x8, [x0, #0x10]
+18f0add1c:     	b	0x18f0add24 <__CheckForMenuCancelEvent2+0x148>
+18f0add20:     	mov	x8, #0x0                ; =0
+18f0add24:     	cmp	x8, x20
+18f0add28:     	b.eq	0x18f0add3c <__CheckForMenuCancelEvent2+0x160>
+18f0add2c:     	add	x23, x23, #0x1
+18f0add30:     	cmp	x22, x23
+18f0add34:     	b.ne	0x18f0add0c <__CheckForMenuCancelEvent2+0x130>
+18f0add38:     	b	0x18f0add40 <__CheckForMenuCancelEvent2+0x164>
+18f0add3c:     	mov	x21, x23
+18f0add40:     	sub	w20, w21, #0x1
+18f0add44:     	mov	x0, sp
+18f0add48:     	bl	0x18ef072c8 <_GetGlobalMouse>
+18f0add4c:     	tbnz	w20, #0x1f, 0x18f0adda0 <__CheckForMenuCancelEvent2+0x1c4>
+18f0add50:     	mov	x0, x20
+18f0add54:     	bl	0x18ef46ee4 <__Z11FindMBEntrym>
+18f0add58:     	ldr	x9, [x0, #0x30]
+18f0add5c:     	str	x9, [sp, #0x8]
+18f0add60:     	ldrsh	w10, [sp]
+18f0add64:     	ldr	x8, [x24, #0x508]
+18f0add68:     	sbfx	x11, x9, #32, #16
+18f0add6c:     	cmp	w10, w9, sxth
+18f0add70:     	ccmp	w10, w11, #0x0, ge
+18f0add74:     	b.le	0x18f0ade0c <__CheckForMenuCancelEvent2+0x230>
+18f0add78:     	ldrsh	w9, [sp, #0x2]
+18f0add7c:     	ldrsh	w10, [x8, #0x2a]
+18f0add80:     	sub	w11, w10, #0x5
+18f0add84:     	add	w10, w10, #0x5
+18f0add88:     	cmp	w11, w9
+18f0add8c:     	ccmp	w10, w9, #0x8, le
+18f0add90:     	b.lt	0x18f0ade0c <__CheckForMenuCancelEvent2+0x230>
+18f0add94:     	mov	w0, #0x1                ; =1
+18f0add98:     	strb	w0, [x8, #0x23d]
+18f0add9c:     	b	0x18f0adca0 <__CheckForMenuCancelEvent2+0xc4>
+18f0adda0:     	ldr	x8, [x24, #0x508]
+18f0adda4:     	ldrb	w9, [x8, #0x1c5]
+18f0adda8:     	cbnz	w9, 0x18f0ade0c <__CheckForMenuCancelEvent2+0x230>
+18f0addac:     	ldr	x0, [x8, #0x1e8]
+18f0addb0:     	ldr	w2, [x8, #0x54]
+18f0addb4:     	add	x3, sp, #0x8
+18f0addb8:     	mov	x1, x19
+18f0addbc:     	bl	0x18ef3d7fc <__GetMenuTitleBoundsOnDisplay>
+18f0addc0:     	ldrsh	w8, [sp, #0x2]
+18f0addc4:     	ldrsh	w9, [sp, #0xa]
+18f0addc8:     	ldrsh	w10, [sp, #0xe]
+18f0addcc:     	cmp	w8, w9
+18f0addd0:     	ccmp	w8, w10, #0x0, ge
+18f0addd4:     	b.le	0x18f0ade08 <__CheckForMenuCancelEvent2+0x22c>
+18f0addd8:     	ldrsh	w9, [sp]
+18f0adddc:     	ldrsh	w10, [sp, #0x8]
+18f0adde0:     	ldrsh	w11, [sp, #0xc]
+18f0adde4:     	ldr	x8, [x24, #0x508]
+18f0adde8:     	cmp	w9, w10
+18f0addec:     	ccmp	w9, w11, #0x0, ge
+18f0addf0:     	b.lt	0x18f0add94 <__CheckForMenuCancelEvent2+0x1b8>
+18f0addf4:     	b	0x18f0ade0c <__CheckForMenuCancelEvent2+0x230>
+18f0addf8:     	mov	w0, #0x0                ; =0
+18f0addfc:     	mov	w1, #0x2                ; =2
+18f0ade00:     	bl	0x18f0ab8ac <__CancelMenuTracking2>
+18f0ade04:     	b	0x18f0adc44 <__CheckForMenuCancelEvent2+0x68>
+18f0ade08:     	ldr	x8, [x24, #0x508]
+18f0ade0c:     	ldr	d0, [x8, #0x230]
+18f0ade10:     	fcmp	d8, d0
+18f0ade14:     	b.lt	0x18f0ade38 <__CheckForMenuCancelEvent2+0x25c>
+18f0ade18:     	ldr	w1, [x8, #0x238]
+18f0ade1c:     	add	w9, w1, #0x1
+18f0ade20:     	str	w9, [x8, #0x238]
+18f0ade24:     	mov	w0, #0x7                ; =7
+18f0ade28:     	bl	0x18ee59bf4 <_SetAnimatedThemeCursor>
+18f0ade2c:     	ldr	x8, [x24, #0x508]
+18f0ade30:     	mov	w9, #0x1                ; =1
+18f0ade34:     	strb	w9, [x8, #0x23c]
+18f0ade38:     	bl	0x18ef06f18 <_GetCurrentEventTime>
+18f0ade3c:     	mov	w0, #0x0                ; =0
+18f0ade40:     	adrp	x8, 0x18f0fa000 <__ZL18kStandardEventList+0x8>
+18f0ade44:     	ldr	d1, [x8, #0xb30]
+18f0ade48:     	fadd	d0, d0, d1
+18f0ade4c:     	ldr	x8, [x24, #0x508]
+18f0ade50:     	str	d0, [x8, #0x228]
+18f0ade54:     	b	0x18f0adca0 <__CheckForMenuCancelEvent2+0xc4>

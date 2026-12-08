@@ -1,0 +1,413 @@
+image: HIToolbox
+old: _TISUpdaterMigrateKotoeriToJapaneseIM @ 0x18f090b0c size 784
+new: _TISUpdaterMigrateKotoeriToJapaneseIM @ 0x18f096938 size 784
+kind: data-layout token_delta: 1
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -15,5 +15,5 @@
+ ["BL", ["UNRESOLVED"]]
+ ["BL", ["FN", "_OUTLINED_FUNCTION_38#dup3", 0]]
+-f9426108
++f9426908
+ ["LOAD", 4181721097, ["UNRESOLVED"]]
+ 9a88013a
+
+== 26B5112a disassembly (extracted Binaries/HIToolbox) ==
+000000018f090b0c <_TISUpdaterMigrateKotoeriToJapaneseIM>:
+18f090b0c:     	pacibsp
+18f090b10:     	stp	x28, x27, [sp, #-0x60]!
+18f090b14:     	stp	x26, x25, [sp, #0x10]
+18f090b18:     	stp	x24, x23, [sp, #0x20]
+18f090b1c:     	stp	x22, x21, [sp, #0x30]
+18f090b20:     	stp	x20, x19, [sp, #0x40]
+18f090b24:     	stp	x29, x30, [sp, #0x50]
+18f090b28:     	add	x29, sp, #0x50
+18f090b2c:     	bl	0x18ef168c8 <_OUTLINED_FUNCTION_11>
+18f090b30:     	cmp	x0, #0x0
+18f090b34:     	csel	x0, x19, x0, eq
+18f090b38:     	bl	0x18ef168a0 <_OUTLINED_FUNCTION_8>
+18f090b3c:     	ldr	x21, [x8]
+18f090b40:     	mov	x1, x21
+18f090b44:     	bl	0x190103110 <_objc_msgSend$zone+0xfcc950>
+18f090b48:     	bl	0x18ef16a9c <_OUTLINED_FUNCTION_38>
+18f090b4c:     	ldr	x8, [x8, #0x4c0]
+18f090b50:     	adrp	x9, 0x1e0160000 <_objc_msgSend$zone+0x51029840>
+18f090b54:     	ldr	x9, [x9, #0x498]
+18f090b58:     	csel	x26, x9, x8, eq
+18f090b5c:     	bl	0x18ef96594 <_HLTBGetBundleIDName>
+18f090b60:     	cbz	x0, 0x18f090d24 <_TISUpdaterMigrateKotoeriToJapaneseIM+0x218>
+18f090b64:     	mov	x20, x0
+18f090b68:     	bl	0x18ef16894 <_OUTLINED_FUNCTION_7>
+18f090b6c:     	csel	x0, x19, x8, eq
+18f090b70:     	mov	x1, x21
+18f090b74:     	bl	0x190103110 <_objc_msgSend$zone+0xfcc950>
+18f090b78:     	cbnz	w0, 0x18f090b84 <_TISUpdaterMigrateKotoeriToJapaneseIM+0x78>
+18f090b7c:     	mov	w21, #0x0               ; =0
+18f090b80:     	b	0x18f090b90 <_TISUpdaterMigrateKotoeriToJapaneseIM+0x84>
+18f090b84:     	bl	0x18ef16aec <_OUTLINED_FUNCTION_44>
+18f090b88:     	bl	0x18f090e1c <_UpdateInputSourceDescriptorBundleIDSyrah>
+18f090b8c:     	mov	x21, x0
+18f090b90:     	bl	0x18ef16948 <_OUTLINED_FUNCTION_19>
+18f090b94:     	mov	w1, #0x1                ; =1
+18f090b98:     	bl	0x18f090fb0 <_UpdateInputSourceArrayBundleIDsSyrah>
+18f090b9c:     	mov	x22, x0
+18f090ba0:     	bl	0x18ef169d4 <_OUTLINED_FUNCTION_26>
+18f090ba4:     	mov	w1, #0x0                ; =0
+18f090ba8:     	bl	0x18f090fb0 <_UpdateInputSourceArrayBundleIDsSyrah>
+18f090bac:     	mov	x23, x0
+18f090bb0:     	bl	0x18ef169e0 <_OUTLINED_FUNCTION_27>
+18f090bb4:     	mov	w1, #0x0                ; =0
+18f090bb8:     	bl	0x18f090fb0 <_UpdateInputSourceArrayBundleIDsSyrah>
+18f090bbc:     	mov	x24, x0
+18f090bc0:     	adrp	x0, 0x1e2e8e000 <_ShowHideProcess+0x1ae03cf16>
+18f090bc4:     	add	x0, x0, #0xf00
+18f090bc8:     	bl	0x18f090e1c <_UpdateInputSourceDescriptorBundleIDSyrah>
+18f090bcc:     	orr	w8, w0, w24
+18f090bd0:     	orr	w9, w23, w22
+18f090bd4:     	orr	w8, w8, w9
+18f090bd8:     	tst	w8, #0xff
+18f090bdc:     	csinc	w27, w21, wzr, eq
+18f090be0:     	bl	0x18ef16894 <_OUTLINED_FUNCTION_7>
+18f090be4:     	csel	x0, x19, x8, eq
+18f090be8:     	mov	x1, x19
+18f090bec:     	bl	0x190103110 <_objc_msgSend$zone+0xfcc950>
+18f090bf0:     	cbz	w0, 0x18f090c94 <_TISUpdaterMigrateKotoeriToJapaneseIM+0x188>
+18f090bf4:     	adrp	x1, 0x1e2e8f000 <_ShowHideProcess+0x1ae03df16>
+18f090bf8:     	add	x1, x1, #0xa0
+18f090bfc:     	mov	w28, #0x1               ; =1
+18f090c00:     	mov	x0, #0x0                ; =0
+18f090c04:     	mov	x2, #0x0                ; =0
+18f090c08:     	mov	w3, #0x1                ; =1
+18f090c0c:     	bl	0x1900f8480 <_objc_msgSend$zone+0xfc1cc0>
+18f090c10:     	mov	x21, x0
+18f090c14:     	cbz	x0, 0x18f090d3c <_TISUpdaterMigrateKotoeriToJapaneseIM+0x230>
+18f090c18:     	mov	x0, x21
+18f090c1c:     	mov	x1, #0x0                ; =0
+18f090c20:     	bl	0x19011e3f0 <_objc_msgSend$zone+0xfe7c30>
+18f090c24:     	cbz	w0, 0x18f090d3c <_TISUpdaterMigrateKotoeriToJapaneseIM+0x230>
+18f090c28:     	bl	0x18ef168ec <_OUTLINED_FUNCTION_13>
+18f090c2c:     	mov	x1, x21
+18f090c30:     	bl	0x190102f80 <_objc_msgSend$zone+0xfcc7c0>
+18f090c34:     	mov	x22, x0
+18f090c38:     	cbz	x0, 0x18f090da0 <_TISUpdaterMigrateKotoeriToJapaneseIM+0x294>
+18f090c3c:     	adrp	x8, 0x1e015f000 <_objc_msgSend$zone+0x51028840>
+18f090c40:     	ldr	x8, [x8, #0xc20]
+18f090c44:     	ldr	x1, [x8]
+18f090c48:     	mov	x0, x22
+18f090c4c:     	bl	0x190102fd0 <_objc_msgSend$zone+0xfcc810>
+18f090c50:     	cbz	x0, 0x18f090d9c <_TISUpdaterMigrateKotoeriToJapaneseIM+0x290>
+18f090c54:     	mov	x23, x0
+18f090c58:     	bl	0x1900f8440 <_objc_msgSend$zone+0xfc1c80>
+18f090c5c:     	mov	x3, x0
+18f090c60:     	adrp	x1, 0x1e2e8f000 <_ShowHideProcess+0x1ae03df16>
+18f090c64:     	add	x1, x1, #0xc0
+18f090c68:     	mov	x0, x23
+18f090c6c:     	mov	x2, #0x0                ; =0
+18f090c70:     	mov	w4, #0x40               ; =64
+18f090c74:     	bl	0x1900f83d0 <_objc_msgSend$zone+0xfc1c10>
+18f090c78:     	cmn	x0, #0x1
+18f090c7c:     	b.eq	0x18f090d9c <_TISUpdaterMigrateKotoeriToJapaneseIM+0x290>
+18f090c80:     	mov	x0, x22
+18f090c84:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfc1bb0>
+18f090c88:     	cbz	x21, 0x18f090c94 <_TISUpdaterMigrateKotoeriToJapaneseIM+0x188>
+18f090c8c:     	mov	x0, x21
+18f090c90:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfc1bb0>
+18f090c94:     	bl	0x18ef16894 <_OUTLINED_FUNCTION_7>
+18f090c98:     	csel	x0, x19, x8, eq
+18f090c9c:     	mov	x1, x19
+18f090ca0:     	bl	0x190103110 <_objc_msgSend$zone+0xfcc950>
+18f090ca4:     	cbz	w0, 0x18f090ce0 <_TISUpdaterMigrateKotoeriToJapaneseIM+0x1d4>
+18f090ca8:     	adrp	x1, 0x1e2e8f000 <_ShowHideProcess+0x1ae03df16>
+18f090cac:     	add	x1, x1, #0xe0
+18f090cb0:     	mov	x0, #0x0                ; =0
+18f090cb4:     	mov	x2, #0x0                ; =0
+18f090cb8:     	mov	w3, #0x1                ; =1
+18f090cbc:     	bl	0x1900f8480 <_objc_msgSend$zone+0xfc1cc0>
+18f090cc0:     	mov	x21, x0
+18f090cc4:     	cbz	x0, 0x18f090d44 <_TISUpdaterMigrateKotoeriToJapaneseIM+0x238>
+18f090cc8:     	mov	x0, x21
+18f090ccc:     	mov	x1, #0x0                ; =0
+18f090cd0:     	bl	0x19011e3f0 <_objc_msgSend$zone+0xfe7c30>
+18f090cd4:     	cbz	w0, 0x18f090d44 <_TISUpdaterMigrateKotoeriToJapaneseIM+0x238>
+18f090cd8:     	mov	x0, x21
+18f090cdc:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfc1bb0>
+18f090ce0:     	cbz	w27, 0x18f090d24 <_TISUpdaterMigrateKotoeriToJapaneseIM+0x218>
+18f090ce4:     	ldr	x2, [x26]
+18f090ce8:     	bl	0x18ef16894 <_OUTLINED_FUNCTION_7>
+18f090cec:     	csel	x1, x19, x8, eq
+18f090cf0:     	mov	x0, x20
+18f090cf4:     	bl	0x190103580 <_objc_msgSend$zone+0xfccdc0>
+18f090cf8:     	bl	0x18f092148 <_DestroyAllEnabledInputSourcePasteboards>
+18f090cfc:     	ldp	x29, x30, [sp, #0x50]
+18f090d00:     	mov	x0, x30
+18f090d04:     	bl	0x18ef16c88 <_OUTLINED_FUNCTION_60>
+18f090d08:     	mov	x30, x0
+18f090d0c:     	ldp	x28, x27, [sp], #0x60
+18f090d10:     	autibsp
+18f090d14:     	eor	x16, x30, x30, lsl #1
+18f090d18:     	tbz	x16, #0x3e, 0x18f090d20 <_TISUpdaterMigrateKotoeriToJapaneseIM+0x214>
+18f090d1c:     	brk	#0xc471
+18f090d20:     	b	0x18ef17288 <_DestroyAllSelectedInputSourcePasteboards>
+18f090d24:     	ldp	x29, x30, [sp, #0x50]
+18f090d28:     	mov	x0, x30
+18f090d2c:     	bl	0x18ef16c88 <_OUTLINED_FUNCTION_60>
+18f090d30:     	mov	x30, x0
+18f090d34:     	ldp	x28, x27, [sp], #0x60
+18f090d38:     	retab
+18f090d3c:     	mov	x22, #0x0               ; =0
+18f090d40:     	b	0x18f090da0 <_TISUpdaterMigrateKotoeriToJapaneseIM+0x294>
+18f090d44:     	bl	0x1901031c0 <_objc_msgSend$zone+0xfcca00>
+18f090d48:     	cbz	x0, 0x18f090de0 <_TISUpdaterMigrateKotoeriToJapaneseIM+0x2d4>
+18f090d4c:     	mov	x22, x0
+18f090d50:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfc1940>
+18f090d54:     	cmp	x0, #0x0
+18f090d58:     	b.le	0x18f090dd8 <_TISUpdaterMigrateKotoeriToJapaneseIM+0x2cc>
+18f090d5c:     	mov	x0, x22
+18f090d60:     	mov	x1, #0x0                ; =0
+18f090d64:     	bl	0x1900f8120 <_objc_msgSend$zone+0xfc1960>
+18f090d68:     	bl	0x1900f8380 <_objc_msgSend$zone+0xfc1bc0>
+18f090d6c:     	mov	x23, x0
+18f090d70:     	mov	x0, x22
+18f090d74:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfc1bb0>
+18f090d78:     	mov	w22, #0x2               ; =2
+18f090d7c:     	cbz	x23, 0x18f090de4 <_TISUpdaterMigrateKotoeriToJapaneseIM+0x2d8>
+18f090d80:     	adrp	x1, 0x1e2e8f000 <_ShowHideProcess+0x1ae03df16>
+18f090d84:     	add	x1, x1, #0x100
+18f090d88:     	mov	x0, x23
+18f090d8c:     	bl	0x190103110 <_objc_msgSend$zone+0xfcc950>
+18f090d90:     	cmp	w0, #0x0
+18f090d94:     	cinc	w22, w22, ne
+18f090d98:     	b	0x18f090de4 <_TISUpdaterMigrateKotoeriToJapaneseIM+0x2d8>
+18f090d9c:     	mov	w28, #0x0               ; =0
+18f090da0:     	bl	0x18ef16948 <_OUTLINED_FUNCTION_19>
+18f090da4:     	mov	w1, #0x1                ; =1
+18f090da8:     	bl	0x18f0912d0 <_Replace3rdPartyIMWithSyrahIM>
+18f090dac:     	mov	x23, x0
+18f090db0:     	bl	0x18ef169d4 <_OUTLINED_FUNCTION_26>
+18f090db4:     	mov	w1, #0x1                ; =1
+18f090db8:     	bl	0x18f0912d0 <_Replace3rdPartyIMWithSyrahIM>
+18f090dbc:     	mov	x24, x0
+18f090dc0:     	bl	0x18ef169e0 <_OUTLINED_FUNCTION_27>
+18f090dc4:     	mov	w1, #0x1                ; =1
+18f090dc8:     	bl	0x18f0912d0 <_Replace3rdPartyIMWithSyrahIM>
+18f090dcc:     	bl	0x18ef16aa8 <_OUTLINED_FUNCTION_39>
+18f090dd0:     	tbz	w28, #0x0, 0x18f090c80 <_TISUpdaterMigrateKotoeriToJapaneseIM+0x174>
+18f090dd4:     	b	0x18f090c88 <_TISUpdaterMigrateKotoeriToJapaneseIM+0x17c>
+18f090dd8:     	mov	x0, x22
+18f090ddc:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfc1bb0>
+18f090de0:     	mov	w22, #0x2               ; =2
+18f090de4:     	bl	0x18ef16948 <_OUTLINED_FUNCTION_19>
+18f090de8:     	mov	x1, x22
+18f090dec:     	bl	0x18f0912d0 <_Replace3rdPartyIMWithSyrahIM>
+18f090df0:     	mov	x23, x0
+18f090df4:     	bl	0x18ef169d4 <_OUTLINED_FUNCTION_26>
+18f090df8:     	mov	x1, x22
+18f090dfc:     	bl	0x18f0912d0 <_Replace3rdPartyIMWithSyrahIM>
+18f090e00:     	mov	x24, x0
+18f090e04:     	bl	0x18ef169e0 <_OUTLINED_FUNCTION_27>
+18f090e08:     	mov	x1, x22
+18f090e0c:     	bl	0x18f0912d0 <_Replace3rdPartyIMWithSyrahIM>
+18f090e10:     	bl	0x18ef16aa8 <_OUTLINED_FUNCTION_39>
+18f090e14:     	cbnz	x21, 0x18f090cd8 <_TISUpdaterMigrateKotoeriToJapaneseIM+0x1cc>
+18f090e18:     	b	0x18f090ce0 <_TISUpdaterMigrateKotoeriToJapaneseIM+0x1d4>
+
+== 26B118 disassembly (extracted Binaries/HIToolbox) ==
+000000018f096938 <_TISUpdaterMigrateKotoeriToJapaneseIM>:
+18f096938:     	pacibsp
+18f09693c:     	stp	x28, x27, [sp, #-0x60]!
+18f096940:     	stp	x26, x25, [sp, #0x10]
+18f096944:     	stp	x24, x23, [sp, #0x20]
+18f096948:     	stp	x22, x21, [sp, #0x30]
+18f09694c:     	stp	x20, x19, [sp, #0x40]
+18f096950:     	stp	x29, x30, [sp, #0x50]
+18f096954:     	add	x29, sp, #0x50
+18f096958:     	bl	0x18ef1b8c8 <_OUTLINED_FUNCTION_11>
+18f09695c:     	cmp	x0, #0x0
+18f096960:     	csel	x0, x19, x0, eq
+18f096964:     	bl	0x18ef1b8a0 <_OUTLINED_FUNCTION_8>
+18f096968:     	ldr	x21, [x8]
+18f09696c:     	mov	x1, x21
+18f096970:     	bl	0x190103120 <_objc_msgSend$zone+0xfc6500>
+18f096974:     	bl	0x18ef1ba9c <_OUTLINED_FUNCTION_38>
+18f096978:     	ldr	x8, [x8, #0x4d0]
+18f09697c:     	adrp	x9, 0x1e015c000 <_objc_msgSend$zone+0x5101f3e0>
+18f096980:     	ldr	x9, [x9, #0x4b0]
+18f096984:     	csel	x26, x9, x8, eq
+18f096988:     	bl	0x18ef9b594 <_HLTBGetBundleIDName>
+18f09698c:     	cbz	x0, 0x18f096b50 <_TISUpdaterMigrateKotoeriToJapaneseIM+0x218>
+18f096990:     	mov	x20, x0
+18f096994:     	bl	0x18ef1b894 <_OUTLINED_FUNCTION_7>
+18f096998:     	csel	x0, x19, x8, eq
+18f09699c:     	mov	x1, x21
+18f0969a0:     	bl	0x190103120 <_objc_msgSend$zone+0xfc6500>
+18f0969a4:     	cbnz	w0, 0x18f0969b0 <_TISUpdaterMigrateKotoeriToJapaneseIM+0x78>
+18f0969a8:     	mov	w21, #0x0               ; =0
+18f0969ac:     	b	0x18f0969bc <_TISUpdaterMigrateKotoeriToJapaneseIM+0x84>
+18f0969b0:     	bl	0x18ef1baec <_OUTLINED_FUNCTION_44>
+18f0969b4:     	bl	0x18f096c48 <_UpdateInputSourceDescriptorBundleIDSyrah>
+18f0969b8:     	mov	x21, x0
+18f0969bc:     	bl	0x18ef1b948 <_OUTLINED_FUNCTION_19>
+18f0969c0:     	mov	w1, #0x1                ; =1
+18f0969c4:     	bl	0x18f096ddc <_UpdateInputSourceArrayBundleIDsSyrah>
+18f0969c8:     	mov	x22, x0
+18f0969cc:     	bl	0x18ef1b9d4 <_OUTLINED_FUNCTION_26>
+18f0969d0:     	mov	w1, #0x0                ; =0
+18f0969d4:     	bl	0x18f096ddc <_UpdateInputSourceArrayBundleIDsSyrah>
+18f0969d8:     	mov	x23, x0
+18f0969dc:     	bl	0x18ef1b9e0 <_OUTLINED_FUNCTION_27>
+18f0969e0:     	mov	w1, #0x0                ; =0
+18f0969e4:     	bl	0x18f096ddc <_UpdateInputSourceArrayBundleIDsSyrah>
+18f0969e8:     	mov	x24, x0
+18f0969ec:     	adrp	x0, 0x1e2e86000 <_ShowHideProcess+0x1adedfe65>
+18f0969f0:     	add	x0, x0, #0xbd0
+18f0969f4:     	bl	0x18f096c48 <_UpdateInputSourceDescriptorBundleIDSyrah>
+18f0969f8:     	orr	w8, w0, w24
+18f0969fc:     	orr	w9, w23, w22
+18f096a00:     	orr	w8, w8, w9
+18f096a04:     	tst	w8, #0xff
+18f096a08:     	csinc	w27, w21, wzr, eq
+18f096a0c:     	bl	0x18ef1b894 <_OUTLINED_FUNCTION_7>
+18f096a10:     	csel	x0, x19, x8, eq
+18f096a14:     	mov	x1, x19
+18f096a18:     	bl	0x190103120 <_objc_msgSend$zone+0xfc6500>
+18f096a1c:     	cbz	w0, 0x18f096ac0 <_TISUpdaterMigrateKotoeriToJapaneseIM+0x188>
+18f096a20:     	adrp	x1, 0x1e2e86000 <_ShowHideProcess+0x1adedfe65>
+18f096a24:     	add	x1, x1, #0xd70
+18f096a28:     	mov	w28, #0x1               ; =1
+18f096a2c:     	mov	x0, #0x0                ; =0
+18f096a30:     	mov	x2, #0x0                ; =0
+18f096a34:     	mov	w3, #0x1                ; =1
+18f096a38:     	bl	0x1900f8480 <_objc_msgSend$zone+0xfbb860>
+18f096a3c:     	mov	x21, x0
+18f096a40:     	cbz	x0, 0x18f096b68 <_TISUpdaterMigrateKotoeriToJapaneseIM+0x230>
+18f096a44:     	mov	x0, x21
+18f096a48:     	mov	x1, #0x0                ; =0
+18f096a4c:     	bl	0x19011e400 <_objc_msgSend$zone+0xfe17e0>
+18f096a50:     	cbz	w0, 0x18f096b68 <_TISUpdaterMigrateKotoeriToJapaneseIM+0x230>
+18f096a54:     	bl	0x18ef1b8ec <_OUTLINED_FUNCTION_13>
+18f096a58:     	mov	x1, x21
+18f096a5c:     	bl	0x190102f90 <_objc_msgSend$zone+0xfc6370>
+18f096a60:     	mov	x22, x0
+18f096a64:     	cbz	x0, 0x18f096bcc <_TISUpdaterMigrateKotoeriToJapaneseIM+0x294>
+18f096a68:     	adrp	x8, 0x1e015b000 <_objc_msgSend$zone+0x5101e3e0>
+18f096a6c:     	ldr	x8, [x8, #0xc38]
+18f096a70:     	ldr	x1, [x8]
+18f096a74:     	mov	x0, x22
+18f096a78:     	bl	0x190102fe0 <_objc_msgSend$zone+0xfc63c0>
+18f096a7c:     	cbz	x0, 0x18f096bc8 <_TISUpdaterMigrateKotoeriToJapaneseIM+0x290>
+18f096a80:     	mov	x23, x0
+18f096a84:     	bl	0x1900f8440 <_objc_msgSend$zone+0xfbb820>
+18f096a88:     	mov	x3, x0
+18f096a8c:     	adrp	x1, 0x1e2e86000 <_ShowHideProcess+0x1adedfe65>
+18f096a90:     	add	x1, x1, #0xd90
+18f096a94:     	mov	x0, x23
+18f096a98:     	mov	x2, #0x0                ; =0
+18f096a9c:     	mov	w4, #0x40               ; =64
+18f096aa0:     	bl	0x1900f83d0 <_objc_msgSend$zone+0xfbb7b0>
+18f096aa4:     	cmn	x0, #0x1
+18f096aa8:     	b.eq	0x18f096bc8 <_TISUpdaterMigrateKotoeriToJapaneseIM+0x290>
+18f096aac:     	mov	x0, x22
+18f096ab0:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfbb750>
+18f096ab4:     	cbz	x21, 0x18f096ac0 <_TISUpdaterMigrateKotoeriToJapaneseIM+0x188>
+18f096ab8:     	mov	x0, x21
+18f096abc:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfbb750>
+18f096ac0:     	bl	0x18ef1b894 <_OUTLINED_FUNCTION_7>
+18f096ac4:     	csel	x0, x19, x8, eq
+18f096ac8:     	mov	x1, x19
+18f096acc:     	bl	0x190103120 <_objc_msgSend$zone+0xfc6500>
+18f096ad0:     	cbz	w0, 0x18f096b0c <_TISUpdaterMigrateKotoeriToJapaneseIM+0x1d4>
+18f096ad4:     	adrp	x1, 0x1e2e86000 <_ShowHideProcess+0x1adedfe65>
+18f096ad8:     	add	x1, x1, #0xdb0
+18f096adc:     	mov	x0, #0x0                ; =0
+18f096ae0:     	mov	x2, #0x0                ; =0
+18f096ae4:     	mov	w3, #0x1                ; =1
+18f096ae8:     	bl	0x1900f8480 <_objc_msgSend$zone+0xfbb860>
+18f096aec:     	mov	x21, x0
+18f096af0:     	cbz	x0, 0x18f096b70 <_TISUpdaterMigrateKotoeriToJapaneseIM+0x238>
+18f096af4:     	mov	x0, x21
+18f096af8:     	mov	x1, #0x0                ; =0
+18f096afc:     	bl	0x19011e400 <_objc_msgSend$zone+0xfe17e0>
+18f096b00:     	cbz	w0, 0x18f096b70 <_TISUpdaterMigrateKotoeriToJapaneseIM+0x238>
+18f096b04:     	mov	x0, x21
+18f096b08:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfbb750>
+18f096b0c:     	cbz	w27, 0x18f096b50 <_TISUpdaterMigrateKotoeriToJapaneseIM+0x218>
+18f096b10:     	ldr	x2, [x26]
+18f096b14:     	bl	0x18ef1b894 <_OUTLINED_FUNCTION_7>
+18f096b18:     	csel	x1, x19, x8, eq
+18f096b1c:     	mov	x0, x20
+18f096b20:     	bl	0x190103590 <_objc_msgSend$zone+0xfc6970>
+18f096b24:     	bl	0x18f097f74 <_DestroyAllEnabledInputSourcePasteboards>
+18f096b28:     	ldp	x29, x30, [sp, #0x50]
+18f096b2c:     	mov	x0, x30
+18f096b30:     	bl	0x18ef1bc88 <_OUTLINED_FUNCTION_60>
+18f096b34:     	mov	x30, x0
+18f096b38:     	ldp	x28, x27, [sp], #0x60
+18f096b3c:     	autibsp
+18f096b40:     	eor	x16, x30, x30, lsl #1
+18f096b44:     	tbz	x16, #0x3e, 0x18f096b4c <_TISUpdaterMigrateKotoeriToJapaneseIM+0x214>
+18f096b48:     	brk	#0xc471
+18f096b4c:     	b	0x18ef1c288 <_DestroyAllSelectedInputSourcePasteboards>
+18f096b50:     	ldp	x29, x30, [sp, #0x50]
+18f096b54:     	mov	x0, x30
+18f096b58:     	bl	0x18ef1bc88 <_OUTLINED_FUNCTION_60>
+18f096b5c:     	mov	x30, x0
+18f096b60:     	ldp	x28, x27, [sp], #0x60
+18f096b64:     	retab
+18f096b68:     	mov	x22, #0x0               ; =0
+18f096b6c:     	b	0x18f096bcc <_TISUpdaterMigrateKotoeriToJapaneseIM+0x294>
+18f096b70:     	bl	0x1901031d0 <_objc_msgSend$zone+0xfc65b0>
+18f096b74:     	cbz	x0, 0x18f096c0c <_TISUpdaterMigrateKotoeriToJapaneseIM+0x2d4>
+18f096b78:     	mov	x22, x0
+18f096b7c:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfbb4e0>
+18f096b80:     	cmp	x0, #0x0
+18f096b84:     	b.le	0x18f096c04 <_TISUpdaterMigrateKotoeriToJapaneseIM+0x2cc>
+18f096b88:     	mov	x0, x22
+18f096b8c:     	mov	x1, #0x0                ; =0
+18f096b90:     	bl	0x1900f8120 <_objc_msgSend$zone+0xfbb500>
+18f096b94:     	bl	0x1900f8380 <_objc_msgSend$zone+0xfbb760>
+18f096b98:     	mov	x23, x0
+18f096b9c:     	mov	x0, x22
+18f096ba0:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfbb750>
+18f096ba4:     	mov	w22, #0x2               ; =2
+18f096ba8:     	cbz	x23, 0x18f096c10 <_TISUpdaterMigrateKotoeriToJapaneseIM+0x2d8>
+18f096bac:     	adrp	x1, 0x1e2e86000 <_ShowHideProcess+0x1adedfe65>
+18f096bb0:     	add	x1, x1, #0xdd0
+18f096bb4:     	mov	x0, x23
+18f096bb8:     	bl	0x190103120 <_objc_msgSend$zone+0xfc6500>
+18f096bbc:     	cmp	w0, #0x0
+18f096bc0:     	cinc	w22, w22, ne
+18f096bc4:     	b	0x18f096c10 <_TISUpdaterMigrateKotoeriToJapaneseIM+0x2d8>
+18f096bc8:     	mov	w28, #0x0               ; =0
+18f096bcc:     	bl	0x18ef1b948 <_OUTLINED_FUNCTION_19>
+18f096bd0:     	mov	w1, #0x1                ; =1
+18f096bd4:     	bl	0x18f0970fc <_Replace3rdPartyIMWithSyrahIM>
+18f096bd8:     	mov	x23, x0
+18f096bdc:     	bl	0x18ef1b9d4 <_OUTLINED_FUNCTION_26>
+18f096be0:     	mov	w1, #0x1                ; =1
+18f096be4:     	bl	0x18f0970fc <_Replace3rdPartyIMWithSyrahIM>
+18f096be8:     	mov	x24, x0
+18f096bec:     	bl	0x18ef1b9e0 <_OUTLINED_FUNCTION_27>
+18f096bf0:     	mov	w1, #0x1                ; =1
+18f096bf4:     	bl	0x18f0970fc <_Replace3rdPartyIMWithSyrahIM>
+18f096bf8:     	bl	0x18ef1baa8 <_OUTLINED_FUNCTION_39>
+18f096bfc:     	tbz	w28, #0x0, 0x18f096aac <_TISUpdaterMigrateKotoeriToJapaneseIM+0x174>
+18f096c00:     	b	0x18f096ab4 <_TISUpdaterMigrateKotoeriToJapaneseIM+0x17c>
+18f096c04:     	mov	x0, x22
+18f096c08:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfbb750>
+18f096c0c:     	mov	w22, #0x2               ; =2
+18f096c10:     	bl	0x18ef1b948 <_OUTLINED_FUNCTION_19>
+18f096c14:     	mov	x1, x22
+18f096c18:     	bl	0x18f0970fc <_Replace3rdPartyIMWithSyrahIM>
+18f096c1c:     	mov	x23, x0
+18f096c20:     	bl	0x18ef1b9d4 <_OUTLINED_FUNCTION_26>
+18f096c24:     	mov	x1, x22
+18f096c28:     	bl	0x18f0970fc <_Replace3rdPartyIMWithSyrahIM>
+18f096c2c:     	mov	x24, x0
+18f096c30:     	bl	0x18ef1b9e0 <_OUTLINED_FUNCTION_27>
+18f096c34:     	mov	x1, x22
+18f096c38:     	bl	0x18f0970fc <_Replace3rdPartyIMWithSyrahIM>
+18f096c3c:     	bl	0x18ef1baa8 <_OUTLINED_FUNCTION_39>
+18f096c40:     	cbnz	x21, 0x18f096b04 <_TISUpdaterMigrateKotoeriToJapaneseIM+0x1cc>
+18f096c44:     	b	0x18f096b0c <_TISUpdaterMigrateKotoeriToJapaneseIM+0x1d4>

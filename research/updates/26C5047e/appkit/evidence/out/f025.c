@@ -1,0 +1,16 @@
+
+void f025(long param_1)
+
+{
+  long lVar1;
+  undefined1 auStack_38 [24];
+  
+  func_0x000190109680(param_1 + 0x10,auStack_38,0,0);
+  lVar1 = func_0x000190109d90(param_1 + 0x10);
+  if (lVar1 != 0) {
+    f017();
+    func_0x000190108fb0(lVar1);
+  }
+  return;
+}
+

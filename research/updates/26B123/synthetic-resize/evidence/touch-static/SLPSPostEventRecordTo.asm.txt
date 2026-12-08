@@ -1,0 +1,53 @@
+
+/Users/barut/macOS-API-Research/snapshots/27.2-26B123-arm64e/Binaries/SkyLight:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+000000018289b55c <_SLPSPostEventRecordTo>:
+18289b55c: d503237f    	pacibsp
+18289b560: d10143ff    	sub	sp, sp, #0x50
+18289b564: a90257f6    	stp	x22, x21, [sp, #0x20]
+18289b568: a9034ff4    	stp	x20, x19, [sp, #0x30]
+18289b56c: a9047bfd    	stp	x29, x30, [sp, #0x40]
+18289b570: 910103fd    	add	x29, sp, #0x40
+18289b574: aa0103f4    	mov	x20, x1
+18289b578: aa0003f5    	mov	x21, x0
+18289b57c: b02ec988    	adrp	x8, 0x1e01cc000 <_objc_msgSend$zeroingContainer+0x5d4cd760>
+18289b580: f943f908    	ldr	x8, [x8, #0x7f0]
+18289b584: f9400108    	ldr	x8, [x8]
+18289b588: f9000fe8    	str	x8, [sp, #0x18]
+18289b58c: b201f3e8    	mov	x8, #-0x5555555555555556 ; =-6148914691236517206
+18289b590: a900a3e8    	stp	x8, x8, [sp, #0x8]
+18289b594: 97fff63b    	bl	0x182898e80 <_copy_primary_conn_send_port>
+18289b598: aa0003f3    	mov	x19, x0
+18289b59c: 34000380    	cbz	w0, 0x18289b60c <_SLPSPostEventRecordTo+0xb0>
+18289b5a0: b9000bf3    	str	w19, [sp, #0x8]
+18289b5a4: f9000bf5    	str	x21, [sp, #0x10]
+18289b5a8: 90000010    	adrp	x16, 0x18289b000 <_ExtractCFStringToMemory+0x44>
+18289b5ac: 911a6210    	add	x16, x16, #0x698
+18289b5b0: dac123f0    	paciza	x16
+18289b5b4: aa1003e1    	mov	x1, x16
+18289b5b8: 910023e2    	add	x2, sp, #0x8
+18289b5bc: aa1403e0    	mov	x0, x20
+18289b5c0: 97fb1fca    	bl	0x1827634e8 <_CGSEncodeEventRecord>
+18289b5c4: aa0003f4    	mov	x20, x0
+18289b5c8: b02ec988    	adrp	x8, 0x1e01cc000 <_objc_msgSend$zeroingContainer+0x5d4cd760>
+18289b5cc: f9453d08    	ldr	x8, [x8, #0xa78]
+18289b5d0: b9400100    	ldr	w0, [x8]
+18289b5d4: aa1303e1    	mov	x1, x19
+18289b5d8: 955f43aa    	bl	0x18806c480 <_objc_msgSend$zeroingContainer+0x536dbe0>
+18289b5dc: f9400fe8    	ldr	x8, [sp, #0x18]
+18289b5e0: b02ec989    	adrp	x9, 0x1e01cc000 <_objc_msgSend$zeroingContainer+0x5d4cd760>
+18289b5e4: f943f929    	ldr	x9, [x9, #0x7f0]
+18289b5e8: f9400129    	ldr	x9, [x9]
+18289b5ec: eb08013f    	cmp	x9, x8
+18289b5f0: 54000121    	b.ne	0x18289b614 <_SLPSPostEventRecordTo+0xb8>
+18289b5f4: aa1403e0    	mov	x0, x20
+18289b5f8: a9447bfd    	ldp	x29, x30, [sp, #0x40]
+18289b5fc: a9434ff4    	ldp	x20, x19, [sp, #0x30]
+18289b600: a94257f6    	ldp	x22, x21, [sp, #0x20]
+18289b604: 910143ff    	add	sp, sp, #0x50
+18289b608: d65f0fff    	retab
+18289b60c: 52807d74    	mov	w20, #0x3eb             ; =1003
+18289b610: 17ffffee    	b	0x18289b5c8 <_SLPSPostEventRecordTo+0x6c>
+18289b614: 955f42cb    	bl	0x18806c140 <_objc_msgSend$zeroingContainer+0x536d8a0>

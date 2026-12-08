@@ -1,0 +1,124 @@
+Frozen fndiff.py SHA256 6c8094c3d0e8f478210063ddee8952f0839fb99e7fff1584e823ed065bd85539
+
+82: 
+83: 
+84: def writes_low_reg(w):
+85:     if (w & 0x0E000000) == 0x0E000000:
+86:         return (w & 0x5F20FC00) == 0x1E200000
+87:     if is_branch_imm(w) or (w & 0x7E000000) == 0x34000000 or (w & 0x7E000000) == 0x36000000:
+88:         return False
+89:     if (w & 0xFE000000) in (0x54000000, 0xD6000000) or (w & 0xFFC00000) == 0xD5000000:
+90:         return False
+91:     if (w & 0x0A000000) == 0x08000000:
+92:         if (w & 0x3A000000) in (0x28000000, 0x38000000, 0x18000000, 0x08000000):
+93:             load = (w >> 22) & 1 if (w & 0x3A000000) in (0x28000000, 0x08000000) else ((w >> 22) & 3) != 0
+94:             return bool(load)
+95:     return True
+
+144: def transfer(vals, w):
+145:     if is_adrp(w):
+146:         return
+147:     info = branch_info(w, 0, 0, 0)
+148:     if info and info[0] == "call":
+149:         for r in CALLER_SAVED:
+150:             vals[r] = None
+151:         return
+152:     rd, rn = w & 0x1F, (w >> 5) & 0x1F
+153:     if (w & 0xFF800000) == 0x91000000 and vals.get(rn) is not None and rd != 31:
+154:         vals[rd] = imm12_value(w, vals[rn])
+155:         return
+156:     if (w & 0xFFE0FFE0) == 0xAA0003E0:
+157:         vals[rd] = vals.get((w >> 16) & 0x1F)
+158:         return
+159:     if writes_low_reg(w):
+160:         vals[rd] = None
+161:     if (w & 0x3A000000) == 0x28000000 and (w >> 22) & 1:
+162:         vals[(w >> 10) & 0x1F] = None
+163:     if (w & 0x3B200400) == 0x38000400 or (w & 0x3A800000) == 0x28800000:
+164:         vals[rn] = None
+
+214:         b = work.pop(0)
+215:         queued.discard(b)
+216:         if b != 0:
+217:             ps = [outs[p] for p in preds[b] if outs[p] is not None]
+218:             if not ps:
+219:                 if preds[b]:
+220:                     continue
+221:                 state = {}
+222:             else:
+223:                 state = {}
+224:                 for o in ps:
+225:                     for r, v in o.items():
+226:                         if r in state and state[r] != v:
+227:                             state[r] = None
+228:                         elif r not in state:
+229:                             state[r] = v
+230:             ins[b] = state
+231:         cur = dict(ins[b])
+232:         for i in range(b, block_end[b]):
+233:             w = words[i]
+234:             if is_adrp(w):
+235:                 cur[w & 0x1F] = adr_value(w, fa + 4 * i, True)
+236:             else:
+237:                 transfer(cur, w)
+238:         if outs[b] != cur:
+239:             outs[b] = cur
+240:             nxt = list(succ.get(b, []))
+
+549:             if w == NOP:
+550:                 continue
+551:             if is_adrp(w):
+552:                 vals[w & 0x1F] = adr_value(w, pc, True)
+553:                 continue
+554:             tok = None
+555:             ref = mem_ref(w, vals)
+556:             if is_adr(w):
+557:                 tok = ("ADDR", w & 0x1F, self.data_or_code(adr_value(w, pc, False), fa, fe))
+558:             elif is_branch_imm(w):
+559:                 t = pc + sx(w & 0x3FFFFFF, 26) * 4
+560:                 tok = ("BL" if w >> 31 else "B", self.code_identity(t, fa, fe))
+561:             elif is_ldr_lit(w):
+562:                 tok = ("LOAD", w & 0xFF00001F, self.data_identity(pc + sx((w >> 5) & 0x7FFFF, 19) * 4))
+563:             elif ref is not None:
+564:                 kind, mask, addr = ref
+565:                 ident = self.const_load(w, kind, addr) if kind in ("LOAD", "LOADP") else None
+566:                 tok = (kind, w & mask, ident or self.data_or_code(addr, fa, fe))
+567:             transfer(vals, w)
+568:             if tok is None:
+569:                 out.append(w)
+570:                 continue
+571:             ident = tok[-1]
+572:             if ident[0] in WEAK or (ident[0] == "IMPORT" and ident[1] is None):
+573:                 unresolved += 1
+574:             out.append(tok)
+575:         return out, unresolved
+576: 
+577:     def const_load(self, w, kind, addr):
+578:         s = self.img.section_for(addr)
+579:         if not s or s[0] != "__TEXT" or s[1] in STRING_SECTIONS or s[1] == "__text" or not s[4]:
+580:             return None
+581:         size = 1 << ((w >> 30) & 3)
+582:         if (w >> 26) & 1:
+583:             size = 16 if ((w >> 23) & 1 and kind == "LOAD") else size
+584:         if kind == "LOADP":
+585:             size *= 2
+586:         o = s[4] + addr - s[2]
+587:         return ("CONST", s[1], self.img.data[o:o + size].hex())
+588: 
+589:     def data_or_code(self, a, fa, fe):
+590:         img = self.img
+591:         if img.text[2] <= a < img.text[2] + img.text[3]:
+592:             return self.code_identity(a, fa, fe)
+593:         return self.data_identity(a)
+
+607: def layout_pair(x, y):
+608:     if isinstance(x, int) and isinstance(y, int):
+609:         return (is_ldst_uimm(x) and is_ldst_uimm(y) and (x & 0xFFC003FF) == (y & 0xFFC003FF)) or (is_add_imm(x) and is_add_imm(y) and (x & 0xFF8003FF) == (y & 0xFF8003FF))
+610:     if isinstance(x, list) or isinstance(x, tuple):
+611:         if isinstance(y, (list, tuple)) and x[:-1] == y[:-1]:
+612:             a, b = x[-1], y[-1]
+613:             return a[0] in ("DATA", "CONST", "DATA?") and b[0] in ("DATA", "CONST", "DATA?") and a[1:3] == b[1:3]
+614:     return False
+615: 
+616: 
+617: def signature(tokens):

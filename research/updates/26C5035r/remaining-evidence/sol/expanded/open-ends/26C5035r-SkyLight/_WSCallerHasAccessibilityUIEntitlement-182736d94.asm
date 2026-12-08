@@ -1,0 +1,37 @@
+182736d94	pacibsp
+182736d98	sub sp,sp,#0x40
+182736d9c	stp x29,x30,[sp, #0x30]
+182736da0	add x29,sp,#0x30
+182736da4	adrp x8,0x1e01cb000
+182736da8	ldr x8,[x8, #0xd68]
+182736dac	ldr x8,[x8]
+182736db0	stur x8,[x29, #-0x8]
+182736db4	adrp x8,0x1eb1b6000
+182736db8	ldr x8,[x8, #0x450]
+182736dbc	cbz x8,0x182736dcc
+182736dc0	ldr w9,[x8, #0x4]
+182736dc4	cmp w9,#0x34
+182736dc8	b.cs 0x182736dd4
+182736dcc	mov w0,#0x0
+182736dd0	b 0x182736e00
+182736dd4	ldur q0,[x8, #0x14]
+182736dd8	ldur q1,[x8, #0x24]
+182736ddc	stp q0,q1,[sp]
+182736de0	adrp x1,0x1e0239000
+182736de4	add x1,x1,#0xf78
+182736de8	adrp x16,0x182736000
+182736dec	add x16,x16,#0xe28
+182736df0	paciza x16
+182736df4	mov x2,x16
+182736df8	mov x0,sp
+182736dfc	bl 0x1827373f8
+182736e00	ldur x8,[x29, #-0x8]
+182736e04	adrp x9,0x1e01cb000
+182736e08	ldr x9,[x9, #0xd68]
+182736e0c	ldr x9,[x9]
+182736e10	cmp x9,x8
+182736e14	b.ne 0x182736e24
+182736e18	ldp x29,x30,[sp, #0x30]
+182736e1c	add sp,sp,#0x40
+182736e20	retab
+182736e24	bl 0x18806c140

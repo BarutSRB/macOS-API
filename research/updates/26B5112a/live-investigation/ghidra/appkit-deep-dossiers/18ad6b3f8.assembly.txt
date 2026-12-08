@@ -1,0 +1,42 @@
+18ad6b3f8: cbz x0,0x18ad6b49c
+18ad6b3fc: pacibsp
+18ad6b400: stp x22,x21,[sp, #-0x30]!
+18ad6b404: stp x20,x19,[sp, #0x10]
+18ad6b408: stp x29,x30,[sp, #0x20]
+18ad6b40c: add x29,sp,#0x20
+18ad6b410: mov x20,x1
+18ad6b414: mov x19,x0
+18ad6b418: adrp x22,0x1eb422000
+18ad6b41c: ldrsw x8,[x22, #0xe08]
+18ad6b420: add x8,x0,x8
+18ad6b424: ldr x8,[x8]
+18ad6b428: ldr x0,[x8, #0x2d8]
+18ad6b42c: bl 0x19010cec0
+18ad6b430: mov x0,x20
+18ad6b434: bl 0x19010ced0
+18ad6b438: adrp x21,0x1eb426000
+18ad6b43c: ldrsw x8,[x21, #0x8d8]
+18ad6b440: add x8,x19,x8
+18ad6b444: ldrsw x9,[x22, #0xe08]
+18ad6b448: add x9,x19,x9
+18ad6b44c: ldr x9,[x9]
+18ad6b450: str x0,[x9, #0x2d8]
+18ad6b454: ldr x0,[x8]
+18ad6b458: bl 0x19010cec0
+18ad6b45c: cbz x20,0x18ad6b47c
+18ad6b460: adrp x8,0x1ed8d2000
+18ad6b464: add x0,x8,#0x200
+18ad6b468: bl 0x19010cc70
+18ad6b46c: mov x2,x19
+18ad6b470: mov x3,x20
+18ad6b474: bl 0x19005c4f0
+18ad6b478: b 0x18ad6b480
+18ad6b47c: mov x0,#0x0
+18ad6b480: ldrsw x8,[x21, #0x8d8]
+18ad6b484: add x8,x19,x8
+18ad6b488: str x0,[x8]
+18ad6b48c: ldp x29,x30,[sp, #0x20]
+18ad6b490: ldp x20,x19,[sp, #0x10]
+18ad6b494: ldp x22,x21,[sp], #0x30
+18ad6b498: autibsp
+18ad6b49c: ret

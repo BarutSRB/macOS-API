@@ -1,0 +1,31 @@
+
+/Users/barut/macOS-API-Research/snapshots/27.2-26B123-arm64e/Binaries/SkyLight:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+0000000182763284 <_SLEventCreateFromData>:
+182763284: d503237f    	pacibsp
+182763288: a9be4ff4    	stp	x20, x19, [sp, #-0x20]!
+18276328c: a9017bfd    	stp	x29, x30, [sp, #0x10]
+182763290: 910043fd    	add	x29, sp, #0x10
+182763294: aa0103f3    	mov	x19, x1
+182763298: b03588c8    	adrp	x8, 0x1ed87c000 <_gDisplayLock+0x38>
+18276329c: f9414d08    	ldr	x8, [x8, #0x298]
+1827632a0: b100051f    	cmn	x8, #0x1
+1827632a4: 54000161    	b.ne	0x1827632d0 <_SLEventCreateFromData+0x4c>
+1827632a8: b03588c8    	adrp	x8, 0x1ed87c000 <_gDisplayLock+0x38>
+1827632ac: f9415101    	ldr	x1, [x8, #0x2a0]
+1827632b0: aa1303e0    	mov	x0, x19
+1827632b4: a9417bfd    	ldp	x29, x30, [sp, #0x10]
+1827632b8: a8c24ff4    	ldp	x20, x19, [sp], #0x20
+1827632bc: d50323ff    	autibsp
+1827632c0: ca1e07d0    	eor	x16, x30, x30, lsl #1
+1827632c4: b6f00050    	tbz	x16, #0x3e, 0x1827632cc <_SLEventCreateFromData+0x48>
+1827632c8: d4388e20    	brk	#0xc471
+1827632cc: 14000007    	b	0x1827632e8 <_SLEventCreateFromDataAndSource>
+1827632d0: b03588c0    	adrp	x0, 0x1ed87c000 <_gDisplayLock+0x38>
+1827632d4: 910a6000    	add	x0, x0, #0x298
+1827632d8: 902fd7c1    	adrp	x1, 0x1e225b000 <___block_literal_global.13.2128+0x10>
+1827632dc: 91218021    	add	x1, x1, #0x860
+1827632e0: 95644c9c    	bl	0x188076550 <_objc_msgSend$zeroingContainer+0x5377cb0>
+1827632e4: 17fffff1    	b	0x1827632a8 <_SLEventCreateFromData+0x24>

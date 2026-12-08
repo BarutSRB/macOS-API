@@ -1,0 +1,112 @@
+image: AppKit
+old: -[NSClipView _regionForOpaqueDescendants:forMove:forUnderTitlebar:] @ 0x18a839870 size 124
+new: -[NSClipView _regionForOpaqueDescendants:forMove:forUnderTitlebar:] @ 0x18a829808 size 136
+kind: code token_delta: 14
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -6,5 +6,5 @@
+ 9100c3fd
+ aa0203f5
+-aa0003f3
++aa0003f4
+ ["LOAD", 4181721096, ["DATA?", "__DATA_CONST", "__objc_superrefs"]]
+ a90023e0
+@@ -12,15 +12,18 @@
+ 910003e0
+ ["BL", ["UNRESOLVED"]]
+-aa0003f4
+-34000135
++aa0003f3
++34000195
++aa1403e0
++["BL", ["UNRESOLVED"]]
++aa1403e0
++d2800002
++["BL", ["UNRESOLVED"]]
+ aa1303e0
+ ["BL", ["UNRESOLVED"]]
++aa0003f4
+ aa1303e0
+-d2800002
+ ["BL", ["UNRESOLVED"]]
+-aa1403e0
+-["BL", ["UNRESOLVED"]]
+-aa0003f4
+-aa1403e0
++aa1403f3
++aa1303e0
+ a9437bfd
+ a9424ff4
+
+== 26B5112a disassembly (extracted Binaries/AppKit) ==
+000000018a839870 <-[NSClipView _regionForOpaqueDescendants:forMove:forUnderTitlebar:]>:
+18a839870:     	pacibsp
+18a839874:     	sub	sp, sp, #0x40
+18a839878:     	stp	x22, x21, [sp, #0x10]
+18a83987c:     	stp	x20, x19, [sp, #0x20]
+18a839880:     	stp	x29, x30, [sp, #0x30]
+18a839884:     	add	x29, sp, #0x30
+18a839888:     	mov	x21, x2
+18a83988c:     	mov	x19, x0
+18a839890:     	adrp	x8, 0x1e0765000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1aba6ca39>
+18a839894:     	ldr	x8, [x8, #0x4c0]
+18a839898:     	stp	x0, x8, [sp]
+18a83989c:     	adrp	x8, 0x1f57f8000 <__NSHitTestResultReportingScope+0x6c842a8>
+18a8398a0:     	add	x1, x8, #0x3c2
+18a8398a4:     	mov	x0, sp
+18a8398a8:     	bl	0x19010ce50 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f050>
+18a8398ac:     	mov	x20, x0
+18a8398b0:     	cbz	w21, 0x18a8398d4 <-[NSClipView _regionForOpaqueDescendants:forMove:forUnderTitlebar:]+0x64>
+18a8398b4:     	mov	x0, x19
+18a8398b8:     	bl	0x190019ac0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x447bcc0>
+18a8398bc:     	mov	x0, x19
+18a8398c0:     	mov	x2, #0x0                ; =0
+18a8398c4:     	bl	0x19004ad30 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44acf30>
+18a8398c8:     	mov	x0, x20
+18a8398cc:     	bl	0x190105d00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4567f00>
+18a8398d0:     	mov	x20, x0
+18a8398d4:     	mov	x0, x20
+18a8398d8:     	ldp	x29, x30, [sp, #0x30]
+18a8398dc:     	ldp	x20, x19, [sp, #0x20]
+18a8398e0:     	ldp	x22, x21, [sp, #0x10]
+18a8398e4:     	add	sp, sp, #0x40
+18a8398e8:     	retab
+
+== 26B118 disassembly (extracted Binaries/AppKit) ==
+000000018a829808 <-[NSClipView _regionForOpaqueDescendants:forMove:forUnderTitlebar:]>:
+18a829808:     	pacibsp
+18a82980c:     	sub	sp, sp, #0x40
+18a829810:     	stp	x22, x21, [sp, #0x10]
+18a829814:     	stp	x20, x19, [sp, #0x20]
+18a829818:     	stp	x29, x30, [sp, #0x30]
+18a82981c:     	add	x29, sp, #0x30
+18a829820:     	mov	x21, x2
+18a829824:     	mov	x20, x0
+18a829828:     	adrp	x8, 0x1e0761000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ab9139d4>
+18a82982c:     	ldr	x8, [x8, #0x568]
+18a829830:     	stp	x0, x8, [sp]
+18a829834:     	adrp	x8, 0x1f5811000 <__NSHitTestResultReportingScope+0x6c8d268>
+18a829838:     	add	x1, x8, #0xea4
+18a82983c:     	mov	x0, sp
+18a829840:     	bl	0x19010ce60 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569b60>
+18a829844:     	mov	x19, x0
+18a829848:     	cbz	w21, 0x18a829878 <-[NSClipView _regionForOpaqueDescendants:forMove:forUnderTitlebar:]+0x70>
+18a82984c:     	mov	x0, x20
+18a829850:     	bl	0x190019ad0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44767d0>
+18a829854:     	mov	x0, x20
+18a829858:     	mov	x2, #0x0                ; =0
+18a82985c:     	bl	0x19004ad40 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a7a40>
+18a829860:     	mov	x0, x19
+18a829864:     	bl	0x190105d10 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4562a10>
+18a829868:     	mov	x20, x0
+18a82986c:     	mov	x0, x19
+18a829870:     	bl	0x190106730 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4563430>
+18a829874:     	mov	x19, x20
+18a829878:     	mov	x0, x19
+18a82987c:     	ldp	x29, x30, [sp, #0x30]
+18a829880:     	ldp	x20, x19, [sp, #0x20]
+18a829884:     	ldp	x22, x21, [sp, #0x10]
+18a829888:     	add	sp, sp, #0x40
+18a82988c:     	retab

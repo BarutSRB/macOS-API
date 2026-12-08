@@ -1,0 +1,49 @@
+
+/Users/barut/macOS-API-Research/snapshots/27.2-26B123-arm64e/Binaries/SkyLight:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+0000000182762de4 <_SLEventSetIOHIDEvent>:
+182762de4: d503237f    	pacibsp
+182762de8: a9be4ff4    	stp	x20, x19, [sp, #-0x20]!
+182762dec: a9017bfd    	stp	x29, x30, [sp, #0x10]
+182762df0: 910043fd    	add	x29, sp, #0x10
+182762df4: aa0003f4    	mov	x20, x0
+182762df8: b40003c0    	cbz	x0, 0x182762e70 <_SLEventSetIOHIDEvent+0x8c>
+182762dfc: f9400e88    	ldr	x8, [x20, #0x18]
+182762e00: b4000388    	cbz	x8, 0x182762e70 <_SLEventSetIOHIDEvent+0x8c>
+182762e04: b9401289    	ldr	w9, [x20, #0x10]
+182762e08: 52928a6a    	mov	w10, #0x9453            ; =37971
+182762e0c: 72b5bc8a    	movk	w10, #0xade4, lsl #16
+182762e10: 6b0a013f    	cmp	w9, w10
+182762e14: 540002e1    	b.ne	0x182762e70 <_SLEventSetIOHIDEvent+0x8c>
+182762e18: f9406913    	ldr	x19, [x8, #0xd0]
+182762e1c: b40000e1    	cbz	x1, 0x182762e38 <_SLEventSetIOHIDEvent+0x54>
+182762e20: d02ed008    	adrp	x8, 0x1e0164000 <_objc_msgSend$zeroingContainer+0x5d465760>
+182762e24: f9403908    	ldr	x8, [x8, #0x70]
+182762e28: f9400100    	ldr	x0, [x8]
+182762e2c: 956472c5    	bl	0x18807f940 <_objc_msgSend$zeroingContainer+0x53810a0>
+182762e30: f9400e88    	ldr	x8, [x20, #0x18]
+182762e34: 14000002    	b	0x182762e3c <_SLEventSetIOHIDEvent+0x58>
+182762e38: d2800000    	mov	x0, #0x0                ; =0
+182762e3c: f9006900    	str	x0, [x8, #0xd0]
+182762e40: b4000133    	cbz	x19, 0x182762e64 <_SLEventSetIOHIDEvent+0x80>
+182762e44: aa1303e0    	mov	x0, x19
+182762e48: a9417bfd    	ldp	x29, x30, [sp, #0x10]
+182762e4c: a8c24ff4    	ldp	x20, x19, [sp], #0x20
+182762e50: d50323ff    	autibsp
+182762e54: ca1e07d0    	eor	x16, x30, x30, lsl #1
+182762e58: b6f00050    	tbz	x16, #0x3e, 0x182762e60 <_SLEventSetIOHIDEvent+0x7c>
+182762e5c: d4388e20    	brk	#0xc471
+182762e60: 15644248    	b	0x188073780 <_objc_msgSend$zeroingContainer+0x5374ee0>
+182762e64: a9417bfd    	ldp	x29, x30, [sp, #0x10]
+182762e68: a8c24ff4    	ldp	x20, x19, [sp], #0x20
+182762e6c: d65f0fff    	retab
+182762e70: aa1403e0    	mov	x0, x20
+182762e74: a9417bfd    	ldp	x29, x30, [sp, #0x10]
+182762e78: a8c24ff4    	ldp	x20, x19, [sp], #0x20
+182762e7c: d50323ff    	autibsp
+182762e80: ca1e07d0    	eor	x16, x30, x30, lsl #1
+182762e84: b6f00050    	tbz	x16, #0x3e, 0x182762e8c <_SLEventSetIOHIDEvent+0xa8>
+182762e88: d4388e20    	brk	#0xc471
+182762e8c: 17fff60c    	b	0x1827606bc <___SLSLogInvalidEvent>

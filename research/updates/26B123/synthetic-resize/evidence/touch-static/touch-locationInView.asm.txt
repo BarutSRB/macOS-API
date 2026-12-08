@@ -1,0 +1,52 @@
+
+/Users/barut/macOS-API-Research/snapshots/27.2-26B123-arm64e/Binaries/AppKit:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+000000018af2018c <-[NSTouch locationInView:]>:
+18af2018c: d503237f    	pacibsp
+18af20190: d10103ff    	sub	sp, sp, #0x40
+18af20194: a90157f6    	stp	x22, x21, [sp, #0x10]
+18af20198: a9024ff4    	stp	x20, x19, [sp, #0x20]
+18af2019c: a9037bfd    	stp	x29, x30, [sp, #0x30]
+18af201a0: 9100c3fd    	add	x29, sp, #0x30
+18af201a4: aa0203f3    	mov	x19, x2
+18af201a8: aa0003f4    	mov	x20, x0
+18af201ac: 3940e008    	ldrb	w8, [x0, #0x38]
+18af201b0: 36080268    	tbz	w8, #0x1, 0x18af201fc <-[NSTouch locationInView:]+0x70>
+18af201b4: 6d428680    	ldp	d0, d1, [x20, #0x28]
+18af201b8: b4000193    	cbz	x19, 0x18af201e8 <-[NSTouch locationInView:]+0x5c>
+18af201bc: aa1303e0    	mov	x0, x19
+18af201c0: d2800002    	mov	x2, #0x0                ; =0
+18af201c4: a9437bfd    	ldp	x29, x30, [sp, #0x30]
+18af201c8: a9424ff4    	ldp	x20, x19, [sp, #0x20]
+18af201cc: a94157f6    	ldp	x22, x21, [sp, #0x10]
+18af201d0: 910103ff    	add	sp, sp, #0x40
+18af201d4: d50323ff    	autibsp
+18af201d8: ca1e07d0    	eor	x16, x30, x30, lsl #1
+18af201dc: b6f00050    	tbz	x16, #0x3e, 0x18af201e4 <-[NSTouch locationInView:]+0x58>
+18af201e0: d4388e20    	brk	#0xc471
+18af201e4: 1544aa53    	b	0x19004ab30 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a7830>
+18af201e8: a9437bfd    	ldp	x29, x30, [sp, #0x30]
+18af201ec: a9424ff4    	ldp	x20, x19, [sp, #0x20]
+18af201f0: a94157f6    	ldp	x22, x21, [sp, #0x10]
+18af201f4: 910103ff    	add	sp, sp, #0x40
+18af201f8: d65f0fff    	retab
+18af201fc: aa0103f5    	mov	x21, x1
+18af20200: b02a9288    	adrp	x8, 0x1e0171000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545cdd00>
+18af20204: f944dd00    	ldr	x0, [x8, #0x9b8]
+18af20208: 9544ae46    	bl	0x19004bb20 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a8820>
+18af2020c: aa0003f6    	mov	x22, x0
+18af20210: aa1503e0    	mov	x0, x21
+18af20214: 9547a3ff    	bl	0x190109210 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4565f10>
+18af20218: f90003e0    	str	x0, [sp]
+18af2021c: b02bce44    	adrp	x4, 0x1e28e9000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1adad8251>
+18af20220: 913d0084    	add	x4, x4, #0xf40
+18af20224: b02bce46    	adrp	x6, 0x1e28e9000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1adad8251>
+18af20228: 913d80c6    	add	x6, x6, #0xf60
+18af2022c: aa1603e0    	mov	x0, x22
+18af20230: aa1503e2    	mov	x2, x21
+18af20234: aa1403e3    	mov	x3, x20
+18af20238: 52800b85    	mov	w5, #0x5c               ; =92
+18af2023c: 9544d655    	bl	0x190055b90 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44b2890>
+18af20240: 17ffffdd    	b	0x18af201b4 <-[NSTouch locationInView:]+0x28>

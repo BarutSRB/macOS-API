@@ -1,0 +1,311 @@
+image: AppKit
+old: -[NSCursor dealloc] @ 0x18a5d0f4c size 580
+new: -[NSCursor dealloc] @ 0x18a5d0f7c size 580
+kind: code token_delta: 1
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -74,5 +74,5 @@
+ fd0023e1
+ 91004108
+-["ADDR", 2432696336, ["FN", "____NSMainRunLoopPerformBlockInModesAfterDelay_block_invoke#dup21", 0]]
++["ADDR", 2432696336, ["FN", "____NSMainRunLoopPerformBlockInModesAfterDelay_block_invoke#dup16", 0]]
+ dac10110
+ ["ADDR", 2432696328, ["DATA", "__AUTH_CONST", "__const", "___block_descriptor_40_e8_32b_e27_v16\u0001?0^{__CFRunLoopTimer=}8l", 0]]
+
+== 26B5112a disassembly (extracted Binaries/AppKit) ==
+000000018a5d0f4c <-[NSCursor dealloc]>:
+18a5d0f4c:     	pacibsp
+18a5d0f50:     	sub	sp, sp, #0x90
+18a5d0f54:     	stp	x22, x21, [sp, #0x60]
+18a5d0f58:     	stp	x20, x19, [sp, #0x70]
+18a5d0f5c:     	stp	x29, x30, [sp, #0x80]
+18a5d0f60:     	add	x29, sp, #0x80
+18a5d0f64:     	mov	x19, x0
+18a5d0f68:     	adrp	x20, 0x1ed8df000 <__MergedGlobals+0x8>
+18a5d0f6c:     	ldr	x0, [x20, #0xf58]
+18a5d0f70:     	cbnz	x0, 0x18a5d0fc0 <-[NSCursor dealloc]+0x74>
+18a5d0f74:     	adrp	x1, 0x18b84f000 <_.str+0x14360>
+18a5d0f78:     	add	x1, x1, #0xd59
+18a5d0f7c:     	mov	w0, #0xa4               ; =164
+18a5d0f80:     	bl	0x18a3c8318 <__NSAppKitLock>
+18a5d0f84:     	ldr	x8, [x20, #0xf58]
+18a5d0f88:     	cbz	x8, 0x18a5d0f94 <-[NSCursor dealloc]+0x48>
+18a5d0f8c:     	mov	w21, #0x0               ; =0
+18a5d0f90:     	b	0x18a5d0fa8 <-[NSCursor dealloc]+0x5c>
+18a5d0f94:     	adrp	x8, 0x1e016d000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545cf200>
+18a5d0f98:     	ldr	x0, [x8, #0xea0]
+18a5d0f9c:     	bl	0x19010cc90 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456ee90>
+18a5d0fa0:     	mov	w21, #0x0               ; =0
+18a5d0fa4:     	str	x0, [x20, #0xf58]
+18a5d0fa8:     	adrp	x1, 0x18b84f000 <_.str+0x14360>
+18a5d0fac:     	add	x1, x1, #0xd59
+18a5d0fb0:     	mov	w0, #0xa9               ; =169
+18a5d0fb4:     	bl	0x18a3ca9d0 <__NSAppKitUnlock>
+18a5d0fb8:     	tbnz	w21, #0x0, 0x18a5d115c <-[NSCursor dealloc]+0x210>
+18a5d0fbc:     	ldr	x0, [x20, #0xf58]
+18a5d0fc0:     	bl	0x1900627d0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c49d0>
+18a5d0fc4:     	adrp	x20, 0x1ed8df000 <__MergedGlobals+0x8>
+18a5d0fc8:     	add	x20, x20, #0xf34
+18a5d0fcc:     	ldur	x0, [x20, #0x24]
+18a5d0fd0:     	bl	0x19008ad80 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44ecf80>
+18a5d0fd4:     	ldr	x0, [x19, #0x20]
+18a5d0fd8:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18a5d0fdc:     	ldr	x0, [x19, #0x28]
+18a5d0fe0:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18a5d0fe4:     	mov	x0, x20
+18a5d0fe8:     	bl	0x19010d0a0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f2a0>
+18a5d0fec:     	ldur	x0, [x20, #0x9c]
+18a5d0ff0:     	cbz	x0, 0x18a5d0ffc <-[NSCursor dealloc]+0xb0>
+18a5d0ff4:     	mov	x2, x19
+18a5d0ff8:     	bl	0x19006d820 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44cfa20>
+18a5d0ffc:     	adrp	x20, 0x1ed8df000 <__MergedGlobals+0x8>
+18a5d1000:     	add	x20, x20, #0xf32
+18a5d1004:     	add	x0, x20, #0x2
+18a5d1008:     	bl	0x19010d0c0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f2c0>
+18a5d100c:     	ldarb	w8, [x20]
+18a5d1010:     	cmp	w8, #0x2
+18a5d1014:     	b.eq	0x18a5d112c <-[NSCursor dealloc]+0x1e0>
+18a5d1018:     	cbz	w8, 0x18a5d1100 <-[NSCursor dealloc]+0x1b4>
+18a5d101c:     	add	x20, sp, #0x10
+18a5d1020:     	adrp	x16, 0x1e01c8000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x5462a200>
+18a5d1024:     	ldr	x16, [x16, #0x888]
+18a5d1028:     	mov	x17, x20
+18a5d102c:     	movk	x17, #0x6ae1, lsl #48
+18a5d1030:     	pacda	x16, x17
+18a5d1034:     	str	x16, [sp, #0x10]
+18a5d1038:     	adrp	x8, 0x18b7e8000 <_type_layout_string 6AppKit28BackgroundExtensionContainer33_008DE14D05E260E002512BEAF831C828LLV+0x130>
+18a5d103c:     	ldr	d0, [x8, #0x6e0]
+18a5d1040:     	str	d0, [sp, #0x18]
+18a5d1044:     	add	x8, x20, #0x10
+18a5d1048:     	adrp	x16, 0x18aae2000 <+[NSCursor contextualMenuCursor]+0xb4>
+18a5d104c:     	add	x16, x16, #0x308
+18a5d1050:     	pacia	x16, x8
+18a5d1054:     	adrp	x8, 0x1e0704000 <__swift_FORCE_LOAD_$_swiftCompression_$_AppKit+0x7b8>
+18a5d1058:     	add	x8, x8, #0xf00
+18a5d105c:     	stp	x16, x8, [sp, #0x20]
+18a5d1060:     	str	x19, [sp, #0x30]
+18a5d1064:     	adrp	x8, 0x1e0160000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545c2200>
+18a5d1068:     	ldr	x8, [x8, #0x508]
+18a5d106c:     	ldr	x19, [x8]
+18a5d1070:     	bl	0x190102dd0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4564fd0>
+18a5d1074:     	mov	x8, #0x404e000000000000 ; =4633641066610819072
+18a5d1078:     	fmov	d1, x8
+18a5d107c:     	fadd	d0, d0, d1
+18a5d1080:     	add	x8, sp, #0x38
+18a5d1084:     	adrp	x16, 0x1e01c8000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x5462a200>
+18a5d1088:     	ldr	x16, [x16, #0x888]
+18a5d108c:     	mov	x17, x8
+18a5d1090:     	movk	x17, #0x6ae1, lsl #48
+18a5d1094:     	pacda	x16, x17
+18a5d1098:     	str	x16, [sp, #0x38]
+18a5d109c:     	adrp	x9, 0x18b7e8000 <_type_layout_string 6AppKit28BackgroundExtensionContainer33_008DE14D05E260E002512BEAF831C828LLV+0x130>
+18a5d10a0:     	ldr	d1, [x9, #0x6d8]
+18a5d10a4:     	str	d1, [sp, #0x40]
+18a5d10a8:     	add	x8, x8, #0x10
+18a5d10ac:     	adrp	x16, 0x18b6bf000 <___getTUIGlowEffectClass_block_invoke+0xc0>
+18a5d10b0:     	add	x16, x16, #0xc8
+18a5d10b4:     	pacia	x16, x8
+18a5d10b8:     	adrp	x8, 0x1e2813000 <___block_descriptor_60_e8_32o40o48o_e5_v8?0l+0x18>
+18a5d10bc:     	add	x8, x8, #0xf88
+18a5d10c0:     	stp	x16, x8, [sp, #0x48]
+18a5d10c4:     	str	x20, [sp, #0x58]
+18a5d10c8:     	movi.2d	v1, #0000000000000000
+18a5d10cc:     	add	x3, sp, #0x38
+18a5d10d0:     	mov	x0, #0x0                ; =0
+18a5d10d4:     	mov	x1, #0x0                ; =0
+18a5d10d8:     	mov	x2, #0x0                ; =0
+18a5d10dc:     	bl	0x190103730 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4565930>
+18a5d10e0:     	mov	x20, x0
+18a5d10e4:     	bl	0x190103640 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4565840>
+18a5d10e8:     	mov	x1, x20
+18a5d10ec:     	mov	x2, x19
+18a5d10f0:     	bl	0x190103600 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4565800>
+18a5d10f4:     	mov	x0, x20
+18a5d10f8:     	bl	0x1900f8370 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x455a570>
+18a5d10fc:     	b	0x18a5d1148 <-[NSCursor dealloc]+0x1fc>
+18a5d1100:     	adrp	x0, 0x1e28ae000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1adbb5a39>
+18a5d1104:     	add	x0, x0, #0x270
+18a5d1108:     	adrp	x2, 0x1ed8df000 <__MergedGlobals+0x8>
+18a5d110c:     	add	x2, x2, #0xf32
+18a5d1110:     	adrp	x16, 0x18a5d1000 <-[NSCursor dealloc]+0xb4>
+18a5d1114:     	add	x16, x16, #0x190
+18a5d1118:     	paciza	x16
+18a5d111c:     	mov	x3, x16
+18a5d1120:     	mov	w1, #0x0                ; =0
+18a5d1124:     	bl	0x18a3c7bd8 <__NSGetBoolAppConfig>
+18a5d1128:     	cbnz	w0, 0x18a5d101c <-[NSCursor dealloc]+0xd0>
+18a5d112c:     	adrp	x8, 0x1e0766000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1aba6da39>
+18a5d1130:     	ldr	x8, [x8, #0x460]
+18a5d1134:     	stp	x19, x8, [sp]
+18a5d1138:     	adrp	x8, 0x1f4b86000 <__NSHitTestResultReportingScope+0x60122a8>
+18a5d113c:     	add	x1, x8, #0x30
+18a5d1140:     	mov	x0, sp
+18a5d1144:     	bl	0x19010ce50 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f050>
+18a5d1148:     	ldp	x29, x30, [sp, #0x80]
+18a5d114c:     	ldp	x20, x19, [sp, #0x70]
+18a5d1150:     	ldp	x22, x21, [sp, #0x60]
+18a5d1154:     	add	sp, sp, #0x90
+18a5d1158:     	retab
+18a5d115c:     	bl	0x19010cd80 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456ef80>
+18a5d1160:     	brk	#0x1
+18a5d1164:     	bl	0x19010ccf0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456eef0>
+18a5d1168:     	mov	w21, #0x1               ; =1
+18a5d116c:     	b	0x18a5d0fa8 <-[NSCursor dealloc]+0x5c>
+18a5d1170:     	mov	x19, x0
+18a5d1174:     	b	0x18a5d1180 <-[NSCursor dealloc]+0x234>
+18a5d1178:     	mov	x19, x0
+18a5d117c:     	cbz	w21, 0x18a5d1184 <-[NSCursor dealloc]+0x238>
+18a5d1180:     	bl	0x19010cd60 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456ef60>
+18a5d1184:     	mov	x0, x19
+18a5d1188:     	bl	0x1900f84e0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x455a6e0>
+18a5d118c:     	bl	0x19010cfc0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f1c0>
+
+== 26B118 disassembly (extracted Binaries/AppKit) ==
+000000018a5d0f7c <-[NSCursor dealloc]>:
+18a5d0f7c:     	pacibsp
+18a5d0f80:     	sub	sp, sp, #0x90
+18a5d0f84:     	stp	x22, x21, [sp, #0x60]
+18a5d0f88:     	stp	x20, x19, [sp, #0x70]
+18a5d0f8c:     	stp	x29, x30, [sp, #0x80]
+18a5d0f90:     	add	x29, sp, #0x80
+18a5d0f94:     	mov	x19, x0
+18a5d0f98:     	adrp	x20, 0x1ed8e7000 <__MergedGlobals+0x18>
+18a5d0f9c:     	ldr	x0, [x20, #0xee8]
+18a5d0fa0:     	cbnz	x0, 0x18a5d0ff0 <-[NSCursor dealloc]+0x74>
+18a5d0fa4:     	adrp	x1, 0x18b84b000 <_.str+0xb077>
+18a5d0fa8:     	add	x1, x1, #0xf9e
+18a5d0fac:     	mov	w0, #0xa4               ; =164
+18a5d0fb0:     	bl	0x18a3c8318 <__NSAppKitLock>
+18a5d0fb4:     	ldr	x8, [x20, #0xee8]
+18a5d0fb8:     	cbz	x8, 0x18a5d0fc4 <-[NSCursor dealloc]+0x48>
+18a5d0fbc:     	mov	w21, #0x0               ; =0
+18a5d0fc0:     	b	0x18a5d0fd8 <-[NSCursor dealloc]+0x5c>
+18a5d0fc4:     	adrp	x8, 0x1e0169000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545c5d00>
+18a5d0fc8:     	ldr	x0, [x8, #0xe40]
+18a5d0fcc:     	bl	0x19010cca0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x45699a0>
+18a5d0fd0:     	mov	w21, #0x0               ; =0
+18a5d0fd4:     	str	x0, [x20, #0xee8]
+18a5d0fd8:     	adrp	x1, 0x18b84b000 <_.str+0xb077>
+18a5d0fdc:     	add	x1, x1, #0xf9e
+18a5d0fe0:     	mov	w0, #0xa9               ; =169
+18a5d0fe4:     	bl	0x18a3ca9d0 <__NSAppKitUnlock>
+18a5d0fe8:     	tbnz	w21, #0x0, 0x18a5d118c <-[NSCursor dealloc]+0x210>
+18a5d0fec:     	ldr	x0, [x20, #0xee8]
+18a5d0ff0:     	bl	0x190062800 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44bf500>
+18a5d0ff4:     	adrp	x20, 0x1ed8e7000 <__MergedGlobals+0x18>
+18a5d0ff8:     	add	x20, x20, #0xec4
+18a5d0ffc:     	ldur	x0, [x20, #0x24]
+18a5d1000:     	bl	0x19008ae00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44e7b00>
+18a5d1004:     	ldr	x0, [x19, #0x20]
+18a5d1008:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18a5d100c:     	ldr	x0, [x19, #0x28]
+18a5d1010:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18a5d1014:     	mov	x0, x20
+18a5d1018:     	bl	0x19010d0b0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569db0>
+18a5d101c:     	ldur	x0, [x20, #0x9c]
+18a5d1020:     	cbz	x0, 0x18a5d102c <-[NSCursor dealloc]+0xb0>
+18a5d1024:     	mov	x2, x19
+18a5d1028:     	bl	0x19006d850 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44ca550>
+18a5d102c:     	adrp	x20, 0x1ed8e7000 <__MergedGlobals+0x18>
+18a5d1030:     	add	x20, x20, #0xec2
+18a5d1034:     	add	x0, x20, #0x2
+18a5d1038:     	bl	0x19010d0d0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569dd0>
+18a5d103c:     	ldarb	w8, [x20]
+18a5d1040:     	cmp	w8, #0x2
+18a5d1044:     	b.eq	0x18a5d115c <-[NSCursor dealloc]+0x1e0>
+18a5d1048:     	cbz	w8, 0x18a5d1130 <-[NSCursor dealloc]+0x1b4>
+18a5d104c:     	add	x20, sp, #0x10
+18a5d1050:     	adrp	x16, 0x1e01c4000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x54620d00>
+18a5d1054:     	ldr	x16, [x16, #0x900]
+18a5d1058:     	mov	x17, x20
+18a5d105c:     	movk	x17, #0x6ae1, lsl #48
+18a5d1060:     	pacda	x16, x17
+18a5d1064:     	str	x16, [sp, #0x10]
+18a5d1068:     	adrp	x8, 0x18b7ed000 <_type_layout_string So12NSPasteboardC6AppKitE14DetectedValuesV+0x20>
+18a5d106c:     	ldr	d0, [x8, #0x580]
+18a5d1070:     	str	d0, [sp, #0x18]
+18a5d1074:     	add	x8, x20, #0x10
+18a5d1078:     	adrp	x16, 0x18aa4f000 <+[NSCursor _resizeUpCursor]+0xa0>
+18a5d107c:     	add	x16, x16, #0x8c8
+18a5d1080:     	pacia	x16, x8
+18a5d1084:     	adrp	x8, 0x1e0700000 <__swift_FORCE_LOAD_$_swiftCompression_$_AppKit+0x740>
+18a5d1088:     	add	x8, x8, #0xcd8
+18a5d108c:     	stp	x16, x8, [sp, #0x20]
+18a5d1090:     	str	x19, [sp, #0x30]
+18a5d1094:     	adrp	x8, 0x1e015c000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545b8d00>
+18a5d1098:     	ldr	x8, [x8, #0x520]
+18a5d109c:     	ldr	x19, [x8]
+18a5d10a0:     	bl	0x190102de0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x455fae0>
+18a5d10a4:     	mov	x8, #0x404e000000000000 ; =4633641066610819072
+18a5d10a8:     	fmov	d1, x8
+18a5d10ac:     	fadd	d0, d0, d1
+18a5d10b0:     	add	x8, sp, #0x38
+18a5d10b4:     	adrp	x16, 0x1e01c4000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x54620d00>
+18a5d10b8:     	ldr	x16, [x16, #0x900]
+18a5d10bc:     	mov	x17, x8
+18a5d10c0:     	movk	x17, #0x6ae1, lsl #48
+18a5d10c4:     	pacda	x16, x17
+18a5d10c8:     	str	x16, [sp, #0x38]
+18a5d10cc:     	adrp	x9, 0x18b7ed000 <_type_layout_string So12NSPasteboardC6AppKitE14DetectedValuesV+0x20>
+18a5d10d0:     	ldr	d1, [x9, #0x570]
+18a5d10d4:     	str	d1, [sp, #0x40]
+18a5d10d8:     	add	x8, x8, #0x10
+18a5d10dc:     	adrp	x16, 0x18b6c1000 <____NSAccessibilityEntryPointPerformAction_block_invoke.807+0x198>
+18a5d10e0:     	add	x16, x16, #0xc50
+18a5d10e4:     	pacia	x16, x8
+18a5d10e8:     	adrp	x8, 0x1e280b000 <___block_descriptor_56_ea8_32s40r48r_e14_"NSArray"8?0l+0x28>
+18a5d10ec:     	add	x8, x8, #0x988
+18a5d10f0:     	stp	x16, x8, [sp, #0x48]
+18a5d10f4:     	str	x20, [sp, #0x58]
+18a5d10f8:     	movi.2d	v1, #0000000000000000
+18a5d10fc:     	add	x3, sp, #0x38
+18a5d1100:     	mov	x0, #0x0                ; =0
+18a5d1104:     	mov	x1, #0x0                ; =0
+18a5d1108:     	mov	x2, #0x0                ; =0
+18a5d110c:     	bl	0x190103740 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4560440>
+18a5d1110:     	mov	x20, x0
+18a5d1114:     	bl	0x190103650 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4560350>
+18a5d1118:     	mov	x1, x20
+18a5d111c:     	mov	x2, x19
+18a5d1120:     	bl	0x190103610 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4560310>
+18a5d1124:     	mov	x0, x20
+18a5d1128:     	bl	0x1900f8370 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4555070>
+18a5d112c:     	b	0x18a5d1178 <-[NSCursor dealloc]+0x1fc>
+18a5d1130:     	adrp	x0, 0x1e28a0000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ada529d4>
+18a5d1134:     	add	x0, x0, #0x180
+18a5d1138:     	adrp	x2, 0x1ed8e7000 <__MergedGlobals+0x18>
+18a5d113c:     	add	x2, x2, #0xec2
+18a5d1140:     	adrp	x16, 0x18a5d1000 <-[NSCursor dealloc]+0x84>
+18a5d1144:     	add	x16, x16, #0x1c0
+18a5d1148:     	paciza	x16
+18a5d114c:     	mov	x3, x16
+18a5d1150:     	mov	w1, #0x0                ; =0
+18a5d1154:     	bl	0x18a3c7bd8 <__NSGetBoolAppConfig>
+18a5d1158:     	cbnz	w0, 0x18a5d104c <-[NSCursor dealloc]+0xd0>
+18a5d115c:     	adrp	x8, 0x1e0762000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ab9149d4>
+18a5d1160:     	ldr	x8, [x8, #0x1e8]
+18a5d1164:     	stp	x19, x8, [sp]
+18a5d1168:     	adrp	x8, 0x1f4b9f000 <__NSHitTestResultReportingScope+0x601b268>
+18a5d116c:     	add	x1, x8, #0xb20
+18a5d1170:     	mov	x0, sp
+18a5d1174:     	bl	0x19010ce60 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569b60>
+18a5d1178:     	ldp	x29, x30, [sp, #0x80]
+18a5d117c:     	ldp	x20, x19, [sp, #0x70]
+18a5d1180:     	ldp	x22, x21, [sp, #0x60]
+18a5d1184:     	add	sp, sp, #0x90
+18a5d1188:     	retab
+18a5d118c:     	bl	0x19010cd90 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569a90>
+18a5d1190:     	brk	#0x1
+18a5d1194:     	bl	0x19010cd00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569a00>
+18a5d1198:     	mov	w21, #0x1               ; =1
+18a5d119c:     	b	0x18a5d0fd8 <-[NSCursor dealloc]+0x5c>
+18a5d11a0:     	mov	x19, x0
+18a5d11a4:     	b	0x18a5d11b0 <-[NSCursor dealloc]+0x234>
+18a5d11a8:     	mov	x19, x0
+18a5d11ac:     	cbz	w21, 0x18a5d11b4 <-[NSCursor dealloc]+0x238>
+18a5d11b0:     	bl	0x19010cd70 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569a70>
+18a5d11b4:     	mov	x0, x19
+18a5d11b8:     	bl	0x1900f84e0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x45551e0>
+18a5d11bc:     	bl	0x19010cfd0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569cd0>

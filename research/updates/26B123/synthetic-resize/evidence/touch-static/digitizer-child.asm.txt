@@ -1,0 +1,746 @@
+
+/Users/barut/macOS-API-Research/snapshots/27.2-26B123-arm64e/Binaries/AppKit:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+000000018a92b488 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke>:
+18a92b488: d503237f    	pacibsp
+18a92b48c: 6db63bef    	stp	d15, d14, [sp, #-0xa0]!
+18a92b490: 6d0133ed    	stp	d13, d12, [sp, #0x10]
+18a92b494: 6d022beb    	stp	d11, d10, [sp, #0x20]
+18a92b498: 6d0323e9    	stp	d9, d8, [sp, #0x30]
+18a92b49c: a9046ffc    	stp	x28, x27, [sp, #0x40]
+18a92b4a0: a90567fa    	stp	x26, x25, [sp, #0x50]
+18a92b4a4: a9065ff8    	stp	x24, x23, [sp, #0x60]
+18a92b4a8: a90757f6    	stp	x22, x21, [sp, #0x70]
+18a92b4ac: a9084ff4    	stp	x20, x19, [sp, #0x80]
+18a92b4b0: a9097bfd    	stp	x29, x30, [sp, #0x90]
+18a92b4b4: 910243fd    	add	x29, sp, #0x90
+18a92b4b8: d10b83ff    	sub	sp, sp, #0x2e0
+18a92b4bc: aa0103f6    	mov	x22, x1
+18a92b4c0: aa0003f3    	mov	x19, x0
+18a92b4c4: b02ac508    	adrp	x8, 0x1e01cc000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x54628d00>
+18a92b4c8: f943f908    	ldr	x8, [x8, #0x7f0]
+18a92b4cc: f9400108    	ldr	x8, [x8]
+18a92b4d0: f81583a8    	stur	x8, [x29, #-0xa8]
+18a92b4d4: 52800039    	mov	w25, #0x1               ; =1
+18a92b4d8: 72a00179    	movk	w25, #0xb, lsl #16
+18a92b4dc: 321e0321    	orr	w1, w25, #0x4
+18a92b4e0: aa1603e0    	mov	x0, x22
+18a92b4e4: 955f747f    	bl	0x1901086e0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x45653e0>
+18a92b4e8: aa0003f4    	mov	x20, x0
+18a92b4ec: d02ac228    	adrp	x8, 0x1e0171000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545cdd00>
+18a92b4f0: f9468500    	ldr	x0, [x8, #0xd08]
+18a92b4f4: f9401275    	ldr	x21, [x19, #0x20]
+18a92b4f8: aa1403e2    	mov	x2, x20
+18a92b4fc: 955cebdd    	bl	0x190066470 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c3170>
+18a92b500: aa0003e2    	mov	x2, x0
+18a92b504: aa1503e0    	mov	x0, x21
+18a92b508: 955cec52    	bl	0x190066650 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c3350>
+18a92b50c: aa0003f5    	mov	x21, x0
+18a92b510: aa1603e0    	mov	x0, x22
+18a92b514: 955f746f    	bl	0x1901086d0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x45653d0>
+18a92b518: 37100220    	tbnz	w0, #0x2, 0x18a92b55c <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0xd4>
+18a92b51c: aa1603e0    	mov	x0, x22
+18a92b520: 52a00161    	mov	w1, #0xb0000            ; =720896
+18a92b524: 955f7467    	bl	0x1901086c0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x45653c0>
+18a92b528: 4ea01c08    	mov.16b	v8, v0
+18a92b52c: aa1603e0    	mov	x0, x22
+18a92b530: 52800021    	mov	w1, #0x1                ; =1
+18a92b534: 72a00161    	movk	w1, #0xb, lsl #16
+18a92b538: 955f7462    	bl	0x1901086c0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x45653c0>
+18a92b53c: 4ea01c09    	mov.16b	v9, v0
+18a92b540: f9401660    	ldr	x0, [x19, #0x28]
+18a92b544: 955d6d07    	bl	0x190086960 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44e3660>
+18a92b548: 1e600908    	fmul	d8, d8, d0
+18a92b54c: 1e6e1000    	fmov	d0, #1.00000000
+18a92b550: 1e693800    	fsub	d0, d0, d9
+18a92b554: 1e610809    	fmul	d9, d0, d1
+18a92b558: 140000d1    	b	0x18a92b89c <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x414>
+18a92b55c: b40000f5    	cbz	x21, 0x18a92b578 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0xf0>
+18a92b560: aa1503e0    	mov	x0, x21
+18a92b564: 955cf913    	bl	0x1900699b0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c66b0>
+18a92b568: 4ea01c08    	mov.16b	v8, v0
+18a92b56c: aa1503e0    	mov	x0, x21
+18a92b570: 955cf914    	bl	0x1900699c0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c66c0>
+18a92b574: 14000009    	b	0x18a92b598 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x110>
+18a92b578: aa1603e0    	mov	x0, x22
+18a92b57c: 52a00161    	mov	w1, #0xb0000            ; =720896
+18a92b580: 955f7450    	bl	0x1901086c0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x45653c0>
+18a92b584: 4ea01c08    	mov.16b	v8, v0
+18a92b588: aa1603e0    	mov	x0, x22
+18a92b58c: 52800021    	mov	w1, #0x1                ; =1
+18a92b590: 72a00161    	movk	w1, #0xb, lsl #16
+18a92b594: 955f744b    	bl	0x1901086c0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x45653c0>
+18a92b598: 4ea01c09    	mov.16b	v9, v0
+18a92b59c: f9401660    	ldr	x0, [x19, #0x28]
+18a92b5a0: 955c8a08    	bl	0x19004ddc0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44aaac0>
+18a92b5a4: f100101f    	cmp	x0, #0x4
+18a92b5a8: 54000821    	b.ne	0x18a92b6ac <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x224>
+18a92b5ac: d0317d48    	adrp	x8, 0x1ed8d5000 <__MergedGlobals.5+0x18>
+18a92b5b0: 911de908    	add	x8, x8, #0x77a
+18a92b5b4: 08dffd08    	ldarb	w8, [x8]
+18a92b5b8: 7100091f    	cmp	w8, #0x2
+18a92b5bc: 54000e20    	b.eq	0x18a92b780 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x2f8>
+18a92b5c0: 34000d08    	cbz	w8, 0x18a92b760 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x2d8>
+18a92b5c4: 39444268    	ldrb	w8, [x19, #0x110]
+18a92b5c8: 7100051f    	cmp	w8, #0x1
+18a92b5cc: 54000681    	b.ne	0x18a92b69c <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x214>
+18a92b5d0: d0317d28    	adrp	x8, 0x1ed8d1000 <__updateCanQuitQuietlyAndSafely.sLastStashedValue+0x528>
+18a92b5d4: 912ee108    	add	x8, x8, #0xbb8
+18a92b5d8: f9400100    	ldr	x0, [x8]
+18a92b5dc: 955c7b79    	bl	0x19004a3c0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a70c0>
+18a92b5e0: aa0003f7    	mov	x23, x0
+18a92b5e4: 6f00e400    	movi.2d	v0, #0000000000000000
+18a92b5e8: ad0903e0    	stp	q0, q0, [sp, #0x120]
+18a92b5ec: 3d8047e0    	str	q0, [sp, #0x110]
+18a92b5f0: f9401e68    	ldr	x8, [x19, #0x38]
+18a92b5f4: f9404900    	ldr	x0, [x8, #0x90]
+18a92b5f8: 52800661    	mov	w1, #0x33               ; =51
+18a92b5fc: 955f6615    	bl	0x190104e50 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4561b50>
+18a92b600: aa0003e1    	mov	x1, x0
+18a92b604: 910443e2    	add	x2, sp, #0x110
+18a92b608: aa1703e0    	mov	x0, x23
+18a92b60c: 955f6aed    	bl	0x1901061c0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4562ec0>
+18a92b610: 6f00e400    	movi.2d	v0, #0000000000000000
+18a92b614: ad0683e0    	stp	q0, q0, [sp, #0xd0]
+18a92b618: 3d8033e0    	str	q0, [sp, #0xc0]
+18a92b61c: ad4887e0    	ldp	q0, q1, [sp, #0x110]
+18a92b620: ad1087e0    	stp	q0, q1, [sp, #0x210]
+18a92b624: 3dc04fe0    	ldr	q0, [sp, #0x130]
+18a92b628: 3d808fe0    	str	q0, [sp, #0x230]
+18a92b62c: 910303e8    	add	x8, sp, #0xc0
+18a92b630: 910843e0    	add	x0, sp, #0x210
+18a92b634: 955f6183    	bl	0x190103c40 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4560940>
+18a92b638: 6d4c2beb    	ldp	d11, d10, [sp, #0xc0]
+18a92b63c: 6d4d33ee    	ldp	d14, d12, [sp, #0xd0]
+18a92b640: 6d4e37ef    	ldp	d15, d13, [sp, #0xe0]
+18a92b644: f9402260    	ldr	x0, [x19, #0x40]
+18a92b648: 955d8c2e    	bl	0x19008e700 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44eb400>
+18a92b64c: 955d8d41    	bl	0x19008eb50 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44eb850>
+18a92b650: aa0003e1    	mov	x1, x0
+18a92b654: 910443e2    	add	x2, sp, #0x110
+18a92b658: aa1703e0    	mov	x0, x23
+18a92b65c: 955f6ad9    	bl	0x1901061c0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4562ec0>
+18a92b660: 1e6e0920    	fmul	d0, d9, d14
+18a92b664: 1f480160    	fmadd	d0, d11, d8, d0
+18a92b668: 1e6029e0    	fadd	d0, d15, d0
+18a92b66c: 1e6c0921    	fmul	d1, d9, d12
+18a92b670: 1f480541    	fmadd	d1, d10, d8, d1
+18a92b674: 1e6129a1    	fadd	d1, d13, d1
+18a92b678: 6d510fe2    	ldp	d2, d3, [sp, #0x110]
+18a92b67c: 6d5217e4    	ldp	d4, d5, [sp, #0x120]
+18a92b680: 6d531fe6    	ldp	d6, d7, [sp, #0x130]
+18a92b684: 1e640824    	fmul	d4, d1, d4
+18a92b688: 1f401042    	fmadd	d2, d2, d0, d4
+18a92b68c: 1e6228c8    	fadd	d8, d6, d2
+18a92b690: 1e650821    	fmul	d1, d1, d5
+18a92b694: 1f400460    	fmadd	d0, d3, d0, d1
+18a92b698: 1e6028e9    	fadd	d9, d7, d0
+18a92b69c: f9402260    	ldr	x0, [x19, #0x40]
+18a92b6a0: b4000180    	cbz	x0, 0x18a92b6d0 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x248>
+18a92b6a4: 955c67c3    	bl	0x1900455b0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a22b0>
+18a92b6a8: 14000004    	b	0x18a92b6b8 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x230>
+18a92b6ac: f9402260    	ldr	x0, [x19, #0x40]
+18a92b6b0: b4000080    	cbz	x0, 0x18a92b6c0 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x238>
+18a92b6b4: 955c67bf    	bl	0x1900455b0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a22b0>
+18a92b6b8: 1e693869    	fsub	d9, d3, d9
+18a92b6bc: 14000078    	b	0x18a92b89c <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x414>
+18a92b6c0: f9401660    	ldr	x0, [x19, #0x28]
+18a92b6c4: 955d6ca7    	bl	0x190086960 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44e3660>
+18a92b6c8: 1e693829    	fsub	d9, d1, d9
+18a92b6cc: 14000074    	b	0x18a92b89c <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x414>
+18a92b6d0: d0317d28    	adrp	x8, 0x1ed8d1000 <__updateCanQuitQuietlyAndSafely.sLastStashedValue+0x528>
+18a92b6d4: 912ee108    	add	x8, x8, #0xbb8
+18a92b6d8: f9400100    	ldr	x0, [x8]
+18a92b6dc: 955c7b39    	bl	0x19004a3c0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a70c0>
+18a92b6e0: f9401e68    	ldr	x8, [x19, #0x38]
+18a92b6e4: b9402901    	ldr	w1, [x8, #0x28]
+18a92b6e8: 34000321    	cbz	w1, 0x18a92b74c <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x2c4>
+18a92b6ec: 6f00e400    	movi.2d	v0, #0000000000000000
+18a92b6f0: ad0903e0    	stp	q0, q0, [sp, #0x120]
+18a92b6f4: 3d8047e0    	str	q0, [sp, #0x110]
+18a92b6f8: 910443e2    	add	x2, sp, #0x110
+18a92b6fc: 955f6ab1    	bl	0x1901061c0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4562ec0>
+18a92b700: 6f00e400    	movi.2d	v0, #0000000000000000
+18a92b704: ad0683e0    	stp	q0, q0, [sp, #0xd0]
+18a92b708: 3d8033e0    	str	q0, [sp, #0xc0]
+18a92b70c: ad4887e0    	ldp	q0, q1, [sp, #0x110]
+18a92b710: ad1087e0    	stp	q0, q1, [sp, #0x210]
+18a92b714: 3dc04fe0    	ldr	q0, [sp, #0x130]
+18a92b718: 3d808fe0    	str	q0, [sp, #0x230]
+18a92b71c: 910303e8    	add	x8, sp, #0xc0
+18a92b720: 910843e0    	add	x0, sp, #0x210
+18a92b724: 955f6147    	bl	0x190103c40 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4560940>
+18a92b728: 6d4c07e0    	ldp	d0, d1, [sp, #0xc0]
+18a92b72c: 6d4d0fe2    	ldp	d2, d3, [sp, #0xd0]
+18a92b730: 6d4e17e4    	ldp	d4, d5, [sp, #0xe0]
+18a92b734: 1e620922    	fmul	d2, d9, d2
+18a92b738: 1f480800    	fmadd	d0, d0, d8, d2
+18a92b73c: 1e630922    	fmul	d2, d9, d3
+18a92b740: 1f480821    	fmadd	d1, d1, d8, d2
+18a92b744: 1e602888    	fadd	d8, d4, d0
+18a92b748: 1e6128a9    	fadd	d9, d5, d1
+18a92b74c: 902af248    	adrp	x8, 0x1e0773000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ab962251>
+18a92b750: f940f100    	ldr	x0, [x8, #0x1e0]
+18a92b754: 955c4b77    	bl	0x19003e530 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x449b230>
+18a92b758: 1e693809    	fsub	d9, d0, d9
+18a92b75c: 14000050    	b	0x18a92b89c <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x414>
+18a92b760: b02bfb20    	adrp	x0, 0x1e2890000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ada7f251>
+18a92b764: 91028000    	add	x0, x0, #0xa0
+18a92b768: d0317d42    	adrp	x2, 0x1ed8d5000 <__MergedGlobals.5+0x18>
+18a92b76c: 911de842    	add	x2, x2, #0x77a
+18a92b770: 52800001    	mov	w1, #0x0                ; =0
+18a92b774: d2800003    	mov	x3, #0x0                ; =0
+18a92b778: 97ea7118    	bl	0x18a3c7bd8 <__NSGetBoolAppConfig>
+18a92b77c: 3707f240    	tbnz	w0, #0x0, 0x18a92b5c4 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x13c>
+18a92b780: f9401a68    	ldr	x8, [x19, #0x30]
+18a92b784: b40004e8    	cbz	x8, 0x18a92b820 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x398>
+18a92b788: f9403e78    	ldr	x24, [x19, #0x78]
+18a92b78c: f0305769    	adrp	x9, 0x1eb41a000 <_OBJC_IVAR_$_NSTableOverlappingColumnClipHelper._isClipping>
+18a92b790: 91353129    	add	x9, x9, #0xd4c
+18a92b794: b9800129    	ldrsw	x9, [x9]
+18a92b798: 8b090108    	add	x8, x8, x9
+18a92b79c: f9400108    	ldr	x8, [x8]
+18a92b7a0: f9416900    	ldr	x0, [x8, #0x2d0]
+18a92b7a4: 955cd6a3    	bl	0x190061230 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44bdf30>
+18a92b7a8: aa0003f7    	mov	x23, x0
+18a92b7ac: aa1803e0    	mov	x0, x24
+18a92b7b0: 955f65b0    	bl	0x190104e70 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4561b70>
+18a92b7b4: b4000060    	cbz	x0, 0x18a92b7c0 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x338>
+18a92b7b8: eb17001f    	cmp	x0, x23
+18a92b7bc: 54000323    	b.lo	0x18a92b820 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x398>
+18a92b7c0: f9401a60    	ldr	x0, [x19, #0x30]
+18a92b7c4: b40002e0    	cbz	x0, 0x18a92b820 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x398>
+18a92b7c8: f9408268    	ldr	x8, [x19, #0x100]
+18a92b7cc: b40001e8    	cbz	x8, 0x18a92b808 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x380>
+18a92b7d0: 910303e8    	add	x8, sp, #0xc0
+18a92b7d4: 955bc71b    	bl	0x19001d440 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x447a140>
+18a92b7d8: 910443e8    	add	x8, sp, #0x110
+18a92b7dc: 910303e0    	add	x0, sp, #0xc0
+18a92b7e0: 955f6118    	bl	0x190103c40 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4560940>
+18a92b7e4: 6d5207e0    	ldp	d0, d1, [sp, #0x120]
+18a92b7e8: 1e600920    	fmul	d0, d9, d0
+18a92b7ec: 6d510fe2    	ldp	d2, d3, [sp, #0x110]
+18a92b7f0: 1f480040    	fmadd	d0, d2, d8, d0
+18a92b7f4: 1e610921    	fmul	d1, d9, d1
+18a92b7f8: 1f480461    	fmadd	d1, d3, d8, d1
+18a92b7fc: 6d530fe2    	ldp	d2, d3, [sp, #0x130]
+18a92b800: 1e602848    	fadd	d8, d2, d0
+18a92b804: 1e612869    	fadd	d9, d3, d1
+18a92b808: fd405660    	ldr	d0, [x19, #0xa8]
+18a92b80c: 1e602008    	fcmp	d0, #0.0
+18a92b810: 5400046b    	b.lt	0x18a92b89c <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x414>
+18a92b814: f9401a60    	ldr	x0, [x19, #0x30]
+18a92b818: 955ca30e    	bl	0x190054450 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44b1150>
+18a92b81c: 17ffffa7    	b	0x18a92b6b8 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x230>
+18a92b820: ad460660    	ldp	q0, q1, [x19, #0xc0]
+18a92b824: ad0a87e0    	stp	q0, q1, [sp, #0x150]
+18a92b828: ad470660    	ldp	q0, q1, [x19, #0xe0]
+18a92b82c: ad0b87e0    	stp	q0, q1, [sp, #0x170]
+18a92b830: ad440660    	ldp	q0, q1, [x19, #0x80]
+18a92b834: ad0887e0    	stp	q0, q1, [sp, #0x110]
+18a92b838: ad450660    	ldp	q0, q1, [x19, #0xa0]
+18a92b83c: ad0987e0    	stp	q0, q1, [sp, #0x130]
+18a92b840: 910443e0    	add	x0, sp, #0x110
+18a92b844: 4ea81d00    	mov.16b	v0, v8
+18a92b848: 4ea91d21    	mov.16b	v1, v9
+18a92b84c: 955f5d35    	bl	0x190102d20 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x455fa20>
+18a92b850: 4ea01c08    	mov.16b	v8, v0
+18a92b854: 4ea11c29    	mov.16b	v9, v1
+18a92b858: f9403e60    	ldr	x0, [x19, #0x78]
+18a92b85c: 52800d61    	mov	w1, #0x6b               ; =107
+18a92b860: 955f657c    	bl	0x190104e50 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4561b50>
+18a92b864: b50000a0    	cbnz	x0, 0x18a92b878 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x3f0>
+18a92b868: 902af248    	adrp	x8, 0x1e0773000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ab962251>
+18a92b86c: f940f100    	ldr	x0, [x8, #0x1e0]
+18a92b870: 955c4b30    	bl	0x19003e530 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x449b230>
+18a92b874: 9e780000    	fcvtzs	x0, d0
+18a92b878: 9e620000    	scvtf	d0, x0
+18a92b87c: 1e693809    	fsub	d9, d0, d9
+18a92b880: f9401a60    	ldr	x0, [x19, #0x30]
+18a92b884: b40000c0    	cbz	x0, 0x18a92b89c <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x414>
+18a92b888: 4ea81d00    	mov.16b	v0, v8
+18a92b88c: 4ea91d21    	mov.16b	v1, v9
+18a92b890: 955c7ce0    	bl	0x19004ac10 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a7910>
+18a92b894: 4ea01c08    	mov.16b	v8, v0
+18a92b898: 4ea11c29    	mov.16b	v9, v1
+18a92b89c: 11001b21    	add	w1, w25, #0x6
+18a92b8a0: aa1603e0    	mov	x0, x22
+18a92b8a4: 955f738f    	bl	0x1901086e0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x45653e0>
+18a92b8a8: aa0003f7    	mov	x23, x0
+18a92b8ac: 6f00e400    	movi.2d	v0, #0000000000000000
+18a92b8b0: ad0783e0    	stp	q0, q0, [sp, #0xf0]
+18a92b8b4: ad0683e0    	stp	q0, q0, [sp, #0xd0]
+18a92b8b8: 3d8033e0    	str	q0, [sp, #0xc0]
+18a92b8bc: f10002bf    	cmp	x21, #0x0
+18a92b8c0: 1a9f07f8    	cset	w24, ne
+18a92b8c4: 121f02e8    	and	w8, w23, #0x2
+18a92b8c8: 1a880508    	cinc	w8, w8, ne
+18a92b8cc: 790183e8    	strh	w8, [sp, #0xc0]
+18a92b8d0: 11002321    	add	w1, w25, #0x8
+18a92b8d4: aa1603e0    	mov	x0, x22
+18a92b8d8: 955f7382    	bl	0x1901086e0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x45653e0>
+18a92b8dc: 794183e8    	ldrh	w8, [sp, #0xc0]
+18a92b8e0: f100001f    	cmp	x0, #0x0
+18a92b8e4: 52800089    	mov	w9, #0x4                ; =4
+18a92b8e8: 1a8903e9    	csel	w9, wzr, w9, eq
+18a92b8ec: 12196908    	and	w8, w8, #0xffffff83
+18a92b8f0: 53047eea    	lsr	w10, w23, #4
+18a92b8f4: 121d014a    	and	w10, w10, #0x8
+18a92b8f8: 2a0a0129    	orr	w9, w9, w10
+18a92b8fc: 2a080128    	orr	w8, w9, w8
+18a92b900: 790183e8    	strh	w8, [sp, #0xc0]
+18a92b904: 34000118    	cbz	w24, 0x18a92b924 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x49c>
+18a92b908: aa1503e0    	mov	x0, x21
+18a92b90c: 955cdc1d    	bl	0x190062980 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44bf680>
+18a92b910: 52801008    	mov	w8, #0x80               ; =128
+18a92b914: 7100001f    	cmp	w0, #0x0
+18a92b918: 1a8803e9    	csel	w9, wzr, w8, eq
+18a92b91c: 794183e8    	ldrh	w8, [sp, #0xc0]
+18a92b920: 14000002    	b	0x18a92b928 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x4a0>
+18a92b924: 52800009    	mov	w9, #0x0                ; =0
+18a92b928: 910303f8    	add	x24, sp, #0xc0
+18a92b92c: f10002bf    	cmp	x21, #0x0
+18a92b930: 1a9f07f7    	cset	w23, ne
+18a92b934: 12177508    	and	w8, w8, #0xfffffe7f
+18a92b938: 2a090108    	orr	w8, w8, w9
+18a92b93c: 790183e8    	strh	w8, [sp, #0xc0]
+18a92b940: b800231f    	stur	wzr, [x24, #0x2]
+18a92b944: 79018fff    	strh	wzr, [sp, #0xc6]
+18a92b948: f9408668    	ldr	x8, [x19, #0x108]
+18a92b94c: a90ca3f4    	stp	x20, x8, [sp, #0xc8]
+18a92b950: 6d0da7e8    	stp	d8, d9, [sp, #0xd8]
+18a92b954: f90077ff    	str	xzr, [sp, #0xe8]
+18a92b958: f9401e68    	ldr	x8, [x19, #0x38]
+18a92b95c: fd403d00    	ldr	d0, [x8, #0x78]
+18a92b960: fd007be0    	str	d0, [sp, #0xf0]
+18a92b964: 11001721    	add	w1, w25, #0x5
+18a92b968: aa1603e0    	mov	x0, x22
+18a92b96c: 955f735d    	bl	0x1901086e0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x45653e0>
+18a92b970: 910303f9    	add	x25, sp, #0xc0
+18a92b974: 38038320    	sturb	w0, [x25, #0x38]
+18a92b978: 36000157    	tbz	w23, #0x0, 0x18a92b9a0 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x518>
+18a92b97c: aa1503e0    	mov	x0, x21
+18a92b980: 955cdc00    	bl	0x190062980 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44bf680>
+18a92b984: 3903e7e0    	strb	w0, [sp, #0xf9]
+18a92b988: b803a31f    	stur	wzr, [x24, #0x3a]
+18a92b98c: 7901ffff    	strh	wzr, [sp, #0xfe]
+18a92b990: aa1503e0    	mov	x0, x21
+18a92b994: 955d78b3    	bl	0x190089c60 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44e6960>
+18a92b998: 2a0003e8    	mov	w8, w0
+18a92b99c: 14000004    	b	0x18a92b9ac <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x524>
+18a92b9a0: d2800008    	mov	x8, #0x0                ; =0
+18a92b9a4: b803c33f    	stur	wzr, [x25, #0x3c]
+18a92b9a8: b803933f    	stur	wzr, [x25, #0x39]
+18a92b9ac: a9107fe8    	stp	x8, xzr, [sp, #0x100]
+18a92b9b0: 394303e8    	ldrb	w8, [sp, #0xc0]
+18a92b9b4: f9403a69    	ldr	x9, [x19, #0x70]
+18a92b9b8: f9400529    	ldr	x9, [x9, #0x8]
+18a92b9bc: 3940612a    	ldrb	w10, [x9, #0x18]
+18a92b9c0: 53030d08    	ubfx	w8, w8, #3, #1
+18a92b9c4: 2a0a0108    	orr	w8, w8, w10
+18a92b9c8: 39006128    	strb	w8, [x9, #0x18]
+18a92b9cc: 94099332    	bl	0x18ab90694 <_NSEventDebugDigitizerTouches>
+18a92b9d0: 340004c0    	cbz	w0, 0x18a92ba68 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x5e0>
+18a92b9d4: 94099330    	bl	0x18ab90694 <_NSEventDebugDigitizerTouches>
+18a92b9d8: 34000480    	cbz	w0, 0x18a92ba68 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x5e0>
+18a92b9dc: f02bfb08    	adrp	x8, 0x1e288e000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ada7d251>
+18a92b9e0: 912c0108    	add	x8, x8, #0xb00
+18a92b9e4: f02bfb09    	adrp	x9, 0x1e288e000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ada7d251>
+18a92b9e8: 912c8129    	add	x9, x9, #0xb20
+18a92b9ec: 794183ea    	ldrh	w10, [sp, #0xc0]
+18a92b9f0: 721e015f    	tst	w10, #0x4
+18a92b9f4: 9a880128    	csel	x8, x9, x8, eq
+18a92b9f8: f02bfb09    	adrp	x9, 0x1e288e000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ada7d251>
+18a92b9fc: 912d0129    	add	x9, x9, #0xb40
+18a92ba00: f02bfb0b    	adrp	x11, 0x1e288e000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ada7d251>
+18a92ba04: 912d816b    	add	x11, x11, #0xb60
+18a92ba08: 9a890169    	csel	x9, x11, x9, eq
+18a92ba0c: 721d015f    	tst	w10, #0x8
+18a92ba10: 9a880136    	csel	x22, x9, x8, eq
+18a92ba14: aa1503e0    	mov	x0, x21
+18a92ba18: 955cdbda    	bl	0x190062980 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44bf680>
+18a92ba1c: aa1503e0    	mov	x0, x21
+18a92ba20: 955cdbd8    	bl	0x190062980 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44bf680>
+18a92ba24: 7100101f    	cmp	w0, #0x4
+18a92ba28: 540000e8    	b.hi	0x18a92ba44 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x5bc>
+18a92ba2c: aa1503e0    	mov	x0, x21
+18a92ba30: 955cdbd4    	bl	0x190062980 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44bf680>
+18a92ba34: d02aeea8    	adrp	x8, 0x1e0701000 <___block_descriptor_32_e38_B32?0"_NSRecentDocumentInfo"8Q16^B24l+0x18>
+18a92ba38: 91286108    	add	x8, x8, #0xa18
+18a92ba3c: f8605908    	ldr	x8, [x8, w0, uxtw #3]
+18a92ba40: 14000003    	b	0x18a92ba4c <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x5c4>
+18a92ba44: d02bfa68    	adrp	x8, 0x1e2879000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ada68251>
+18a92ba48: 91150108    	add	x8, x8, #0x540
+18a92ba4c: f9402660    	ldr	x0, [x19, #0x48]
+18a92ba50: f90013f6    	str	x22, [sp, #0x20]
+18a92ba54: 6d0127e8    	stp	d8, d9, [sp, #0x10]
+18a92ba58: a90023f4    	stp	x20, x8, [sp]
+18a92ba5c: f02bfb02    	adrp	x2, 0x1e288e000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ada7d251>
+18a92ba60: 91308042    	add	x2, x2, #0xc20
+18a92ba64: 955c5c4b    	bl	0x190042b90 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x449f890>
+18a92ba68: a9455276    	ldp	x22, x20, [x19, #0x50]
+18a92ba6c: 910203e8    	add	x8, sp, #0x80
+18a92ba70: b02ac510    	adrp	x16, 0x1e01cc000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x54628d00>
+18a92ba74: f943ea10    	ldr	x16, [x16, #0x7d0]
+18a92ba78: aa0803f1    	mov	x17, x8
+18a92ba7c: f2ed5c31    	movk	x17, #0x6ae1, lsl #48
+18a92ba80: dac10a30    	pacda	x16, x17
+18a92ba84: f90043f0    	str	x16, [sp, #0x80]
+18a92ba88: d0007609    	adrp	x9, 0x18b7ed000 <_type_layout_string So12NSPasteboardC6AppKitE14DetectedValuesV+0x20>
+18a92ba8c: fd42b92a    	ldr	d10, [x9, #0x570]
+18a92ba90: fd0047ea    	str	d10, [sp, #0x88]
+18a92ba94: 9100411a    	add	x26, x8, #0x10
+18a92ba98: b0000010    	adrp	x16, 0x18a92c000 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0xb78>
+18a92ba9c: 91006210    	add	x16, x16, #0x18
+18a92baa0: dac10350    	pacia	x16, x26
+18a92baa4: f02bf788    	adrp	x8, 0x1e281e000 <___block_descriptor_56_ea8_32s40s48bs_e35_v28?0"NSDocument"8B16"NSError"20l+0x8>
+18a92baa8: 912e2108    	add	x8, x8, #0xb88
+18a92baac: a90923f0    	stp	x16, x8, [sp, #0x90]
+18a92bab0: a942a275    	ldp	x21, x8, [x19, #0x28]
+18a92bab4: f9402269    	ldr	x9, [x19, #0x40]
+18a92bab8: a90a27e8    	stp	x8, x9, [sp, #0xa0]
+18a92babc: 6d0b27e8    	stp	d8, d9, [sp, #0xb0]
+18a92bac0: 794183fb    	ldrh	w27, [sp, #0xc0]
+18a92bac4: 910843f7    	add	x23, sp, #0x210
+18a92bac8: f9010bff    	str	xzr, [sp, #0x210]
+18a92bacc: f9010ff7    	str	x23, [sp, #0x218]
+18a92bad0: d0007608    	adrp	x8, 0x18b7ed000 <_type_layout_string So12NSPasteboardC6AppKitE14DetectedValuesV+0x20>
+18a92bad4: fd431900    	ldr	d0, [x8, #0x630]
+18a92bad8: fd0113e0    	str	d0, [sp, #0x220]
+18a92badc: 910062e8    	add	x8, x23, #0x18
+18a92bae0: b0ffe930    	adrp	x16, 0x18a650000 <-[NSView _updateOpenGLViewport]+0xa8>
+18a92bae4: 91336210    	add	x16, x16, #0xcd8
+18a92bae8: dac10110    	pacia	x16, x8
+18a92baec: f90117f0    	str	x16, [sp, #0x228]
+18a92baf0: 910082e8    	add	x8, x23, #0x20
+18a92baf4: b0ffecb0    	adrp	x16, 0x18a6c0000 <-[NSPopUpButtonCell _handleWillPopUpNotification]+0x4c>
+18a92baf8: 911ed210    	add	x16, x16, #0x7b4
+18a92bafc: dac10110    	pacia	x16, x8
+18a92bb00: f9011bf0    	str	x16, [sp, #0x230]
+18a92bb04: f9011fff    	str	xzr, [sp, #0x238]
+18a92bb08: f02bf79c    	adrp	x28, 0x1e281e000 <___block_descriptor_56_ea8_32s40s48bs_e35_v28?0"NSDocument"8B16"NSError"20l+0x8>
+18a92bb0c: 9137a39c    	add	x28, x28, #0xde8
+18a92bb10: b40003b4    	cbz	x20, 0x18a92bb84 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x6fc>
+18a92bb14: 910783e8    	add	x8, sp, #0x1e0
+18a92bb18: b02ac510    	adrp	x16, 0x1e01cc000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x54628d00>
+18a92bb1c: f943ea10    	ldr	x16, [x16, #0x7d0]
+18a92bb20: aa0803f1    	mov	x17, x8
+18a92bb24: f2ed5c31    	movk	x17, #0x6ae1, lsl #48
+18a92bb28: dac10a30    	pacda	x16, x17
+18a92bb2c: f900f3f0    	str	x16, [sp, #0x1e0]
+18a92bb30: fd00f7ea    	str	d10, [sp, #0x1e8]
+18a92bb34: 91004108    	add	x8, x8, #0x10
+18a92bb38: 90000050    	adrp	x16, 0x18a933000 <__dispatchConcurrentEventMonitorQueueDrain+0x60>
+18a92bb3c: 91271210    	add	x16, x16, #0x9c4
+18a92bb40: dac10110    	pacia	x16, x8
+18a92bb44: a91f73f0    	stp	x16, x28, [sp, #0x1f0]
+18a92bb48: 910303e8    	add	x8, sp, #0xc0
+18a92bb4c: f90107e8    	str	x8, [sp, #0x208]
+18a92bb50: f90103f7    	str	x23, [sp, #0x200]
+18a92bb54: 910783e2    	add	x2, sp, #0x1e0
+18a92bb58: aa1403e0    	mov	x0, x20
+18a92bb5c: 955c9905    	bl	0x190051f70 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44aec70>
+18a92bb60: f9410fe8    	ldr	x8, [sp, #0x218]
+18a92bb64: f9401502    	ldr	x2, [x8, #0x28]
+18a92bb68: b40000e2    	cbz	x2, 0x18a92bb84 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x6fc>
+18a92bb6c: 37100b3b    	tbnz	w27, #0x2, 0x18a92bcd0 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x848>
+18a92bb70: aa1403e0    	mov	x0, x20
+18a92bb74: 955d072b    	bl	0x19006d820 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44ca520>
+18a92bb78: aa1403e0    	mov	x0, x20
+18a92bb7c: 955c7e3d    	bl	0x19004b470 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a8170>
+18a92bb80: 14000054    	b	0x18a92bcd0 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x848>
+18a92bb84: 9106c3e8    	add	x8, sp, #0x1b0
+18a92bb88: b02ac510    	adrp	x16, 0x1e01cc000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x54628d00>
+18a92bb8c: f943ea10    	ldr	x16, [x16, #0x7d0]
+18a92bb90: aa0803f1    	mov	x17, x8
+18a92bb94: f2ed5c31    	movk	x17, #0x6ae1, lsl #48
+18a92bb98: dac10a30    	pacda	x16, x17
+18a92bb9c: f900dbf0    	str	x16, [sp, #0x1b0]
+18a92bba0: fd00dfea    	str	d10, [sp, #0x1b8]
+18a92bba4: 91004108    	add	x8, x8, #0x10
+18a92bba8: 90000050    	adrp	x16, 0x18a933000 <__dispatchConcurrentEventMonitorQueueDrain+0x60>
+18a92bbac: 91288210    	add	x16, x16, #0xa20
+18a92bbb0: dac10110    	pacia	x16, x8
+18a92bbb4: a91c73f0    	stp	x16, x28, [sp, #0x1c0]
+18a92bbb8: 910303e8    	add	x8, sp, #0xc0
+18a92bbbc: a91d23f7    	stp	x23, x8, [sp, #0x1d0]
+18a92bbc0: 9106c3e2    	add	x2, sp, #0x1b0
+18a92bbc4: aa1603e0    	mov	x0, x22
+18a92bbc8: 955c98ea    	bl	0x190051f70 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44aec70>
+18a92bbcc: f9410fe8    	ldr	x8, [sp, #0x218]
+18a92bbd0: f9401500    	ldr	x0, [x8, #0x28]
+18a92bbd4: 794183e8    	ldrh	w8, [sp, #0xc0]
+18a92bbd8: b50000a0    	cbnz	x0, 0x18a92bbec <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x764>
+18a92bbdc: 528010c9    	mov	w9, #0x86               ; =134
+18a92bbe0: 0a090109    	and	w9, w8, w9
+18a92bbe4: 7100113f    	cmp	w9, #0x4
+18a92bbe8: 54000740    	b.eq	0x18a92bcd0 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x848>
+18a92bbec: 121b0376    	and	w22, w27, #0x20
+18a92bbf0: 371800a8    	tbnz	w8, #0x3, 0x18a92bc04 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x77c>
+18a92bbf4: 3943e7e9    	ldrb	w9, [sp, #0xf9]
+18a92bbf8: 12001d2a    	and	w10, w9, #0xff
+18a92bbfc: 71000d5f    	cmp	w10, #0x3
+18a92bc00: 540000a1    	b.ne	0x18a92bc14 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x78c>
+18a92bc04: b4000660    	cbz	x0, 0x18a92bcd0 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x848>
+18a92bc08: 5280001c    	mov	w28, #0x0               ; =0
+18a92bc0c: 52800217    	mov	w23, #0x10              ; =16
+18a92bc10: 14000004    	b	0x18a92bc20 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x798>
+18a92bc14: b40004a0    	cbz	x0, 0x18a92bca8 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x820>
+18a92bc18: 53020b7c    	ubfx	w28, w27, #2, #1
+18a92bc1c: 52800117    	mov	w23, #0x8               ; =8
+18a92bc20: 5305177b    	ubfx	w27, w27, #5, #1
+18a92bc24: 37300088    	tbnz	w8, #0x6, 0x18a92bc34 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x7ac>
+18a92bc28: 955ccf4a    	bl	0x19005f950 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44bc650>
+18a92bc2c: 6b00037f    	cmp	w27, w0
+18a92bc30: 54000141    	b.ne	0x18a92bc58 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x7d0>
+18a92bc34: 53057ed6    	lsr	w22, w22, #5
+18a92bc38: 3400083c    	cbz	w28, 0x18a92bd3c <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x8b4>
+18a92bc3c: f9410fe8    	ldr	x8, [sp, #0x218]
+18a92bc40: f9401500    	ldr	x0, [x8, #0x28]
+18a92bc44: 955cf4bf    	bl	0x190068f40 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c5c40>
+18a92bc48: f100201f    	cmp	x0, #0x8
+18a92bc4c: 540001a1    	b.ne	0x18a92bc80 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x7f8>
+18a92bc50: 52800037    	mov	w23, #0x1               ; =1
+18a92bc54: 14000060    	b	0x18a92bdd4 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x94c>
+18a92bc58: 340000d6    	cbz	w22, 0x18a92bc70 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x7e8>
+18a92bc5c: f9410fe8    	ldr	x8, [sp, #0x218]
+18a92bc60: f9401500    	ldr	x0, [x8, #0x28]
+18a92bc64: 955cf4b7    	bl	0x190068f40 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c5c40>
+18a92bc68: f100201f    	cmp	x0, #0x8
+18a92bc6c: 540005c1    	b.ne	0x18a92bd24 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x89c>
+18a92bc70: 360014bc    	tbz	w28, #0x0, 0x18a92bf04 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0xa7c>
+18a92bc74: 52800037    	mov	w23, #0x1               ; =1
+18a92bc78: aa1b03f6    	mov	x22, x27
+18a92bc7c: 14000056    	b	0x18a92bdd4 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x94c>
+18a92bc80: 794183e8    	ldrh	w8, [sp, #0xc0]
+18a92bc84: 36200588    	tbz	w8, #0x4, 0x18a92bd34 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x8ac>
+18a92bc88: f9410fe8    	ldr	x8, [sp, #0x218]
+18a92bc8c: f9401500    	ldr	x0, [x8, #0x28]
+18a92bc90: 955ccf30    	bl	0x19005f950 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44bc650>
+18a92bc94: 6b00037f    	cmp	w27, w0
+18a92bc98: 540004e1    	b.ne	0x18a92bd34 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x8ac>
+18a92bc9c: 5280003c    	mov	w28, #0x1               ; =1
+18a92bca0: 52800097    	mov	w23, #0x4               ; =4
+18a92bca4: 14000026    	b	0x18a92bd3c <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x8b4>
+18a92bca8: 3610015b    	tbz	w27, #0x2, 0x18a92bcd0 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x848>
+18a92bcac: 12001d28    	and	w8, w9, #0xff
+18a92bcb0: 51000509    	sub	w9, w8, #0x1
+18a92bcb4: 7100093f    	cmp	w9, #0x2
+18a92bcb8: 54000083    	b.lo	0x18a92bcc8 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x840>
+18a92bcbc: 7100111f    	cmp	w8, #0x4
+18a92bcc0: 54000380    	b.eq	0x18a92bd30 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x8a8>
+18a92bcc4: 35000068    	cbnz	w8, 0x18a92bcd0 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x848>
+18a92bcc8: 53057ed6    	lsr	w22, w22, #5
+18a92bccc: 17ffffe1    	b	0x18a92bc50 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x7c8>
+18a92bcd0: 910843e0    	add	x0, sp, #0x210
+18a92bcd4: 52800101    	mov	w1, #0x8                ; =8
+18a92bcd8: 955f7cce    	bl	0x19010b010 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4567d10>
+18a92bcdc: f85583a8    	ldur	x8, [x29, #-0xa8]
+18a92bce0: b02ac509    	adrp	x9, 0x1e01cc000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x54628d00>
+18a92bce4: f943f929    	ldr	x9, [x9, #0x7f0]
+18a92bce8: f9400129    	ldr	x9, [x9]
+18a92bcec: eb08013f    	cmp	x9, x8
+18a92bcf0: 540017e1    	b.ne	0x18a92bfec <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0xb64>
+18a92bcf4: 910b83ff    	add	sp, sp, #0x2e0
+18a92bcf8: a9497bfd    	ldp	x29, x30, [sp, #0x90]
+18a92bcfc: a9484ff4    	ldp	x20, x19, [sp, #0x80]
+18a92bd00: a94757f6    	ldp	x22, x21, [sp, #0x70]
+18a92bd04: a9465ff8    	ldp	x24, x23, [sp, #0x60]
+18a92bd08: a94567fa    	ldp	x26, x25, [sp, #0x50]
+18a92bd0c: a9446ffc    	ldp	x28, x27, [sp, #0x40]
+18a92bd10: 6d4323e9    	ldp	d9, d8, [sp, #0x30]
+18a92bd14: 6d422beb    	ldp	d11, d10, [sp, #0x20]
+18a92bd18: 6d4133ed    	ldp	d13, d12, [sp, #0x10]
+18a92bd1c: 6cca3bef    	ldp	d15, d14, [sp], #0xa0
+18a92bd20: d65f0fff    	retab
+18a92bd24: 52800016    	mov	w22, #0x0               ; =0
+18a92bd28: 52800117    	mov	w23, #0x8               ; =8
+18a92bd2c: 14000004    	b	0x18a92bd3c <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x8b4>
+18a92bd30: 53057ed6    	lsr	w22, w22, #5
+18a92bd34: 5280003c    	mov	w28, #0x1               ; =1
+18a92bd38: 52800057    	mov	w23, #0x2               ; =2
+18a92bd3c: 794183e9    	ldrh	w9, [sp, #0xc0]
+18a92bd40: f9410fe8    	ldr	x8, [sp, #0x218]
+18a92bd44: f9401508    	ldr	x8, [x8, #0x28]
+18a92bd48: 37380289    	tbnz	w9, #0x7, 0x18a92bd98 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x910>
+18a92bd4c: b5000288    	cbnz	x8, 0x18a92bd9c <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x914>
+18a92bd50: d02ac228    	adrp	x8, 0x1e0171000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545cdd00>
+18a92bd54: f944dd00    	ldr	x0, [x8, #0x9b8]
+18a92bd58: 955c7f72    	bl	0x19004bb20 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a8820>
+18a92bd5c: aa0003f4    	mov	x20, x0
+18a92bd60: d02ac228    	adrp	x8, 0x1e0171000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545cdd00>
+18a92bd64: f9474500    	ldr	x0, [x8, #0xe88]
+18a92bd68: b0007822    	adrp	x2, 0x18b830000 <___func__.PerfRegulatorUpdate+0x3ad7>
+18a92bd6c: 911e9042    	add	x2, x2, #0x7a4
+18a92bd70: 955d6870    	bl	0x190085f30 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44e2c30>
+18a92bd74: aa0003e2    	mov	x2, x0
+18a92bd78: f02bfb03    	adrp	x3, 0x1e288e000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ada7d251>
+18a92bd7c: 91268063    	add	x3, x3, #0x9a0
+18a92bd80: b02bfb25    	adrp	x5, 0x1e2890000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ada7f251>
+18a92bd84: 910200a5    	add	x5, x5, #0x80
+18a92bd88: aa1403e0    	mov	x0, x20
+18a92bd8c: 5280c6c4    	mov	w4, #0x636              ; =1590
+18a92bd90: 955ca77c    	bl	0x190055b80 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44b2880>
+18a92bd94: 14000002    	b	0x18a92bd9c <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x914>
+18a92bd98: b40001c8    	cbz	x8, 0x18a92bdd0 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x948>
+18a92bd9c: 902af248    	adrp	x8, 0x1e0773000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ab962251>
+18a92bda0: f9441d00    	ldr	x0, [x8, #0x838]
+18a92bda4: 955f83b7    	bl	0x19010cc80 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569980>
+18a92bda8: f9410fe8    	ldr	x8, [sp, #0x218]
+18a92bdac: f9401502    	ldr	x2, [x8, #0x28]
+18a92bdb0: fd407be2    	ldr	d2, [sp, #0xf0]
+18a92bdb4: fd4087e3    	ldr	d3, [sp, #0x108]
+18a92bdb8: 6d4d87e0    	ldp	d0, d1, [sp, #0xd8]
+18a92bdbc: aa1703e3    	mov	x3, x23
+18a92bdc0: aa1603e4    	mov	x4, x22
+18a92bdc4: 955bb57b    	bl	0x1900193b0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44760b0>
+18a92bdc8: aa0003f5    	mov	x21, x0
+18a92bdcc: 1400004f    	b	0x18a92bf08 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0xa80>
+18a92bdd0: 340009bc    	cbz	w28, 0x18a92bf04 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0xa7c>
+18a92bdd4: b9003ff6    	str	w22, [sp, #0x3c]
+18a92bdd8: f94077fc    	ldr	x28, [sp, #0xe8]
+18a92bddc: f94067f6    	ldr	x22, [sp, #0xc8]
+18a92bde0: 3943e3e8    	ldrb	w8, [sp, #0xf8]
+18a92bde4: f9001be8    	str	x8, [sp, #0x30]
+18a92bde8: aa1503e0    	mov	x0, x21
+18a92bdec: 955c87f5    	bl	0x19004ddc0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44aaac0>
+18a92bdf0: f1000c1f    	cmp	x0, #0x3
+18a92bdf4: 1a9f17e8    	cset	w8, eq
+18a92bdf8: d0317d49    	adrp	x9, 0x1ed8d5000 <__MergedGlobals.5+0x18>
+18a92bdfc: 395dc529    	ldrb	w9, [x9, #0x771]
+18a92be00: 6a09011f    	tst	w8, w9
+18a92be04: 52800208    	mov	w8, #0x10               ; =16
+18a92be08: 9a97111b    	csel	x27, x8, x23, ne
+18a92be0c: f9406bf7    	ldr	x23, [sp, #0xd0]
+18a92be10: 3cc18320    	ldur	q0, [x25, #0x18]
+18a92be14: ad0c83e0    	stp	q0, q0, [sp, #0x190]
+18a92be18: fd407be9    	ldr	d9, [sp, #0xf0]
+18a92be1c: fd4087e8    	ldr	d8, [sp, #0x108]
+18a92be20: 902af248    	adrp	x8, 0x1e0773000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ab962251>
+18a92be24: f9441d00    	ldr	x0, [x8, #0x838]
+18a92be28: 394303e8    	ldrb	w8, [sp, #0xc0]
+18a92be2c: 37000308    	tbnz	w8, #0x0, 0x18a92be8c <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0xa04>
+18a92be30: 955f8394    	bl	0x19010cc80 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569980>
+18a92be34: aa0003f9    	mov	x25, x0
+18a92be38: f9404be8    	ldr	x8, [sp, #0x90]
+18a92be3c: 910203e0    	add	x0, sp, #0x80
+18a92be40: d73f091a    	blraa	x8, x26
+18a92be44: aa0003e3    	mov	x3, x0
+18a92be48: a9115bfc    	stp	x28, x22, [sp, #0x110]
+18a92be4c: f9401be8    	ldr	x8, [sp, #0x30]
+18a92be50: a9126fe8    	stp	x8, x27, [sp, #0x120]
+18a92be54: f9009bf7    	str	x23, [sp, #0x130]
+18a92be58: ad4c87e0    	ldp	q0, q1, [sp, #0x190]
+18a92be5c: 3c878301    	stur	q1, [x24, #0x78]
+18a92be60: 3c888300    	stur	q0, [x24, #0x88]
+18a92be64: 6d15a3e9    	stp	d9, d8, [sp, #0x158]
+18a92be68: b9403fe8    	ldr	w8, [sp, #0x3c]
+18a92be6c: 3905a3e8    	strb	w8, [sp, #0x168]
+18a92be70: b80a931f    	stur	wzr, [x24, #0xa9]
+18a92be74: b9016fff    	str	wzr, [sp, #0x16c]
+18a92be78: 910443e4    	add	x4, sp, #0x110
+18a92be7c: aa1903e0    	mov	x0, x25
+18a92be80: aa1503e2    	mov	x2, x21
+18a92be84: 955bb49b    	bl	0x1900190f0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4475df0>
+18a92be88: 14000018    	b	0x18a92bee8 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0xa60>
+18a92be8c: 955f837d    	bl	0x19010cc80 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569980>
+18a92be90: aa0003f9    	mov	x25, x0
+18a92be94: f9404be8    	ldr	x8, [sp, #0x90]
+18a92be98: 910203e0    	add	x0, sp, #0x80
+18a92be9c: d73f091a    	blraa	x8, x26
+18a92bea0: aa0003e3    	mov	x3, x0
+18a92bea4: f94083e4    	ldr	x4, [sp, #0x100]
+18a92bea8: a9115bfc    	stp	x28, x22, [sp, #0x110]
+18a92beac: f9401be8    	ldr	x8, [sp, #0x30]
+18a92beb0: a9126fe8    	stp	x8, x27, [sp, #0x120]
+18a92beb4: f9009bf7    	str	x23, [sp, #0x130]
+18a92beb8: ad4c87e0    	ldp	q0, q1, [sp, #0x190]
+18a92bebc: 3c878301    	stur	q1, [x24, #0x78]
+18a92bec0: 3c888300    	stur	q0, [x24, #0x88]
+18a92bec4: 6d15a3e9    	stp	d9, d8, [sp, #0x158]
+18a92bec8: b9403fe8    	ldr	w8, [sp, #0x3c]
+18a92becc: 3905a3e8    	strb	w8, [sp, #0x168]
+18a92bed0: b80a931f    	stur	wzr, [x24, #0xa9]
+18a92bed4: b9016fff    	str	wzr, [sp, #0x16c]
+18a92bed8: 910443e5    	add	x5, sp, #0x110
+18a92bedc: aa1903e0    	mov	x0, x25
+18a92bee0: aa1503e2    	mov	x2, x21
+18a92bee4: 955bb487    	bl	0x190019100 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4475e00>
+18a92bee8: aa0003f5    	mov	x21, x0
+18a92beec: f100437f    	cmp	x27, #0x10
+18a92bef0: 540000c1    	b.ne	0x18a92bf08 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0xa80>
+18a92bef4: aa1403e0    	mov	x0, x20
+18a92bef8: aa1503e2    	mov	x2, x21
+18a92befc: 955c527d    	bl	0x1900408f0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x449d5f0>
+18a92bf00: 14000002    	b	0x18a92bf08 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0xa80>
+18a92bf04: d2800015    	mov	x21, #0x0               ; =0
+18a92bf08: aa1503e0    	mov	x0, x21
+18a92bf0c: 955f836d    	bl	0x19010ccc0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x45699c0>
+18a92bf10: aa0003f4    	mov	x20, x0
+18a92bf14: 910843e0    	add	x0, sp, #0x210
+18a92bf18: 52800101    	mov	w1, #0x8                ; =8
+18a92bf1c: 955f7c3d    	bl	0x19010b010 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4567d10>
+18a92bf20: b4ffedf4    	cbz	x20, 0x18a92bcdc <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x854>
+18a92bf24: f9403260    	ldr	x0, [x19, #0x60]
+18a92bf28: aa1403e2    	mov	x2, x20
+18a92bf2c: 955c5271    	bl	0x1900408f0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x449d5f0>
+18a92bf30: 6f00e400    	movi.2d	v0, #0000000000000000
+18a92bf34: ad0303e0    	stp	q0, q0, [sp, #0x60]
+18a92bf38: ad0203e0    	stp	q0, q0, [sp, #0x40]
+18a92bf3c: f9403675    	ldr	x21, [x19, #0x68]
+18a92bf40: 910103e2    	add	x2, sp, #0x40
+18a92bf44: 910923e3    	add	x3, sp, #0x248
+18a92bf48: aa1503e0    	mov	x0, x21
+18a92bf4c: 52800204    	mov	w4, #0x10               ; =16
+18a92bf50: 955c7d4c    	bl	0x19004b480 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a8180>
+18a92bf54: aa0003f6    	mov	x22, x0
+18a92bf58: b4ffec20    	cbz	x0, 0x18a92bcdc <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x854>
+18a92bf5c: f9402be8    	ldr	x8, [sp, #0x50]
+18a92bf60: f9400119    	ldr	x25, [x8]
+18a92bf64: d280001a    	mov	x26, #0x0               ; =0
+18a92bf68: f9402be8    	ldr	x8, [sp, #0x50]
+18a92bf6c: f9400108    	ldr	x8, [x8]
+18a92bf70: eb19011f    	cmp	x8, x25
+18a92bf74: 54000060    	b.eq	0x18a92bf80 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0xaf8>
+18a92bf78: aa1503e0    	mov	x0, x21
+18a92bf7c: 955f8381    	bl	0x19010cd80 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569a80>
+18a92bf80: f94027e8    	ldr	x8, [sp, #0x48]
+18a92bf84: f87a7917    	ldr	x23, [x8, x26, lsl #3]
+18a92bf88: aa1703e0    	mov	x0, x23
+18a92bf8c: 955cadb5    	bl	0x190057660 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44b4360>
+18a92bf90: aa0003f8    	mov	x24, x0
+18a92bf94: aa1403e0    	mov	x0, x20
+18a92bf98: 955cadb2    	bl	0x190057660 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44b4360>
+18a92bf9c: aa0003e2    	mov	x2, x0
+18a92bfa0: aa1803e0    	mov	x0, x24
+18a92bfa4: 955cca57    	bl	0x19005e900 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44bb600>
+18a92bfa8: 37000180    	tbnz	w0, #0x0, 0x18a92bfd8 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0xb50>
+18a92bfac: 9100075a    	add	x26, x26, #0x1
+18a92bfb0: f10006d6    	subs	x22, x22, #0x1
+18a92bfb4: 54fffda1    	b.ne	0x18a92bf68 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0xae0>
+18a92bfb8: 910103e2    	add	x2, sp, #0x40
+18a92bfbc: 910923e3    	add	x3, sp, #0x248
+18a92bfc0: aa1503e0    	mov	x0, x21
+18a92bfc4: 52800204    	mov	w4, #0x10               ; =16
+18a92bfc8: 955c7d2e    	bl	0x19004b480 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a8180>
+18a92bfcc: aa0003f6    	mov	x22, x0
+18a92bfd0: b5fffca0    	cbnz	x0, 0x18a92bf64 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0xadc>
+18a92bfd4: 17ffff42    	b	0x18a92bcdc <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x854>
+18a92bfd8: b4ffe837    	cbz	x23, 0x18a92bcdc <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x854>
+18a92bfdc: f9403660    	ldr	x0, [x19, #0x68]
+18a92bfe0: aa1703e2    	mov	x2, x23
+18a92bfe4: 955d060f    	bl	0x19006d820 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44ca520>
+18a92bfe8: 17ffff3d    	b	0x18a92bcdc <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0x854>
+18a92bfec: 955f36b5    	bl	0x1900f9ac0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x45567c0>
+18a92bff0: 14000002    	b	0x18a92bff8 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0xb70>
+18a92bff4: 14000001    	b	0x18a92bff8 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0xb70>
+18a92bff8: aa0003f3    	mov	x19, x0
+18a92bffc: 910843e0    	add	x0, sp, #0x210
+18a92c000: 52800101    	mov	w1, #0x8                ; =8
+18a92c004: 955f7c03    	bl	0x19010b010 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4567d10>
+18a92c008: 14000002    	b	0x18a92c010 <___84-[NSEvent _initDigitizerTouchesFromIOHidEvent:window:windowIsViewBridged:contextID:]_block_invoke+0xb88>
+18a92c00c: aa0003f3    	mov	x19, x0
+18a92c010: aa1303e0    	mov	x0, x19
+18a92c014: 955f3133    	bl	0x1900f84e0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x45551e0>

@@ -1,0 +1,38 @@
+83a84,95
+> def access_width(w, kind):
+>     vector = (w >> 26) & 1
+>     if kind in ("LOADP", "STOREP"):
+>         opc = (w >> 30) & 3
+>         each = (4 << opc) if vector else (8 if opc == 2 else 4)
+>         return 2 * each
+>     size = (w >> 30) & 3
+>     if vector and size == 0 and (w >> 23) & 1:
+>         return 16
+>     return 1 << size
+> 
+> 
+84a97,98
+>     if (w & 0x0A000000) == 0x08000000 and (w >> 26) & 1:
+>         return False
+161c175
+<     if (w & 0x3A000000) == 0x28000000 and (w >> 22) & 1:
+---
+>     if (w & 0x3A000000) == 0x28000000 and (w >> 22) & 1 and not (w >> 26) & 1:
+235a250,251
+>             elif is_adr(w):
+>                 cur[w & 0x1F] = adr_value(w, fa + 4 * i, False)
+567c583,586
+<             transfer(vals, w)
+---
+>             if is_adr(w):
+>                 vals[w & 0x1F] = adr_value(w, pc, False)
+>             else:
+>                 transfer(vals, w)
+581,585c600
+<         size = 1 << ((w >> 30) & 3)
+<         if (w >> 26) & 1:
+<             size = 16 if ((w >> 23) & 1 and kind == "LOAD") else size
+<         if kind == "LOADP":
+<             size *= 2
+---
+>         size = access_width(w, kind)

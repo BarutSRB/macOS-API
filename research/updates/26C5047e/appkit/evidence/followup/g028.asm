@@ -1,0 +1,19 @@
+18b272fe8	pacibsp
+18b272fec	stp x20,x19,[sp, #-0x20]!
+18b272ff0	stp x29,x30,[sp, #0x10]
+18b272ff4	add x29,sp,#0x10
+18b272ff8	mov x19,x0
+18b272ffc	adrp x8,0x1eb4fa000
+18b273000	ldr x8,[x8, #0xba0]
+18b273004	ldr x0,[x0, x8#0x0]
+18b273008	bl 0x190108fb0
+18b27300c	adrp x8,0x1eb4fa000
+18b273010	ldr x8,[x8, #0xba8]
+18b273014	add x0,x19,x8
+18b273018	ldp x29,x30,[sp, #0x10]
+18b27301c	ldp x20,x19,[sp], #0x20
+18b273020	autibsp
+18b273024	eor x16,x30,x30, LSL #0x1
+18b273028	tbz x16,#0x3e,0x18b273030
+18b27302c	brk #0xc471
+18b273030	b 0x190109d70

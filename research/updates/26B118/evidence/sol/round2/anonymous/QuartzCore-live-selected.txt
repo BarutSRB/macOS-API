@@ -1,0 +1,282 @@
+COMMAND /usr/bin/dyld_info -disassemble /System/Library/Frameworks/QuartzCore.framework/Versions/A/QuartzCore
+
+== 0x18df39450 .. 0x18df396a4 ==
+607008: 0x18DF39450   pacibsp                       
+607009: 0x18DF39454   sub      sp, sp, #0x80        
+607010: 0x18DF39458   stp      x26, x25, [sp, #0x30] 
+607011: 0x18DF3945C   stp      x24, x23, [sp, #0x40] 
+607012: 0x18DF39460   stp      x22, x21, [sp, #0x50] 
+607013: 0x18DF39464   stp      x20, x19, [sp, #0x60] 
+607014: 0x18DF39468   stp      x29, x30, [sp, #0x70] 
+607015: 0x18DF3946C   add      x29, sp, #0x70       
+607016: 0x18DF39470   mov      x20, x0              
+607017: 0x18DF39474   adrp     x8, 336523           ; 0x1e01c4000
+607018: 0x18DF39478   ldr      x8, [x8, #0x920]     
+607019: 0x18DF3947C   ldr      x8, [x8]             
+607020: 0x18DF39480   str      x8, [sp, #0x28]      
+607021: 0x18DF39484   adrp     x0, 382662           ; 0x1eb5ff000
+607022: 0x18DF39488   add      x0, x0, #0x6d0       ; __ZN2CA6Render6Server17_audit_token_lockE
+607023: 0x18DF3948C   bl       0x19010d0b0          
+607024: 0x18DF39490   adrp     x22, 382662          ; 0x1eb5ff000
+607025: 0x18DF39494   ldr      x0, [x22, #0x6b8]    ; __ZN2CA6Render6Server18_audit_token_cacheE
+607026: 0x18DF39498   cbz      x0, 0x18df39514      
+607027: 0x18DF3949C   mov      x8, #0x0             
+607028: 0x18DF394A0   mov      x9, x0               
+607029: 0x18DF394A4   ldr      w10, [x20, #0x14]    
+607030: 0x18DF394A8   ldr      x19, [x9]            
+607031: 0x18DF394AC   ldr      w11, [x19, #0x14]    
+607032: 0x18DF394B0   cmp      w11, w10             
+607033: 0x18DF394B4   b.ne     0x18df394dc          
+607034: 0x18DF394B8   ldp      x11, x12, [x19]      
+607035: 0x18DF394BC   ldp      x13, x14, [x20]      
+607036: 0x18DF394C0   ldp      x15, x16, [x19, #0x10] 
+607037: 0x18DF394C4   ldp      x17, x1, [x20, #0x10] 
+607038: 0x18DF394C8   cmp      x11, x13             
+607039: 0x18DF394CC   ccmp     x12, x14, #0x0, eq   
+607040: 0x18DF394D0   ccmp     x15, x17, #0x0, eq   
+607041: 0x18DF394D4   ccmp     x16, x1, #0x0, eq    
+607042: 0x18DF394D8   b.eq     0x18df3961c          
+607043: 0x18DF394DC   ldr      x9, [x9, #0x8]       
+607044: 0x18DF394E0   add      x8, x8, #0x1         
+607045: 0x18DF394E4   cbnz     x9, 0x18df394a8      
+607046: 0x18DF394E8   cmp      x8, #0x10            
+607047: 0x18DF394EC   b.lo     0x18df39514          
+607048: 0x18DF394F0   mov      x9, x0               
+607049: 0x18DF394F4   mov      x8, x9               
+607050: 0x18DF394F8   ldr      x9, [x9, #0x8]       
+607051: 0x18DF394FC   cbnz     x9, 0x18df394f4      
+607052: 0x18DF39500   ldr      x19, [x8]            
+607053: 0x18DF39504   mov      x1, x19              
+607054: 0x18DF39508   bl       _x_list_remove       
+607055: 0x18DF3950C   str      x0, [x22, #0x6b8]    
+607056: 0x18DF39510   b        0x18df39548          
+607057: 0x18DF39514   adrp     x8, 391683           ; 0x1ed93c000
+607058: 0x18DF39518   ldr      x8, [x8, #0x258]     ; __ZZ17x_malloc_get_zoneE4once
+607059: 0x18DF3951C   cmn      x8, #0x1             
+607060: 0x18DF39520   b.ne     0x18df3967c          
+607061: 0x18DF39524   adrp     x8, 391683           ; 0x1ed93c000
+607062: 0x18DF39528   ldr      x0, [x8, #0x6e0]     ; __ZL11malloc_zone
+607063: 0x18DF3952C   mov      x2, #0x4f5f          
+607064: 0x18DF39530   movk     x2, #0x8aa1, lsl #16 
+607065: 0x18DF39534   movk     x2, #0x40, lsl #32   
+607066: 0x18DF39538   movk     x2, #0x100, lsl #48  
+607067: 0x18DF3953C   mov      w1, #0x24            
+607068: 0x18DF39540   bl       0x19010cac0          
+607069: 0x18DF39544   mov      x19, x0              
+607070: 0x18DF39548   ldp      q0, q1, [x20]        
+607071: 0x18DF3954C   stp      q0, q1, [x19]        
+607072: 0x18DF39550   ldp      q0, q1, [x20]        
+607073: 0x18DF39554   stp      q0, q1, [sp]         
+607074: 0x18DF39558   mov      x1, sp               
+607075: 0x18DF3955C   mov      x0, #0x0             
+607076: 0x18DF39560   bl       0x19010a610          
+607077: 0x18DF39564   cbz      x0, 0x18df395ec      
+607078: 0x18DF39568   mov      x20, x0              
+607079: 0x18DF3956C   mov      x24, #0x0            
+607080: 0x18DF39570   mov      w23, #0x0            
+607081: 0x18DF39574   adrp     x25, 338124          ; 0x1e0805000
+607082: 0x18DF39578   add      x25, x25, #0xf38     ; __ZZN2CA6Render6Server28entitlements_for_audit_tokenERK13audit_token_tE3str
+607083: 0x18DF3957C   ldr      x1, [x25, x24, lsl #3] 
+607084: 0x18DF39580   mov      x0, x20              
+607085: 0x18DF39584   mov      x2, #0x0             
+607086: 0x18DF39588   bl       0x19010a5e0          
+607087: 0x18DF3958C   cbz      x0, 0x18df395a8      
+607088: 0x18DF39590   mov      x21, x0              
+607089: 0x18DF39594   bl       _CA_CFBoolValue      
+607090: 0x18DF39598   lsl      w8, w0, w24          
+607091: 0x18DF3959C   orr      w23, w8, w23         
+607092: 0x18DF395A0   mov      x0, x21              
+607093: 0x18DF395A4   bl       0x1900f8370          
+607094: 0x18DF395A8   add      x24, x24, #0x1       
+607095: 0x18DF395AC   cmp      x24, #0x11           
+607096: 0x18DF395B0   b.ne     0x18df3957c          
+607097: 0x18DF395B4   mov      x24, #0x0            
+607098: 0x18DF395B8   mov      w25, #0x3            
+607099: 0x18DF395BC   adrp     x26, 338124          ; 0x1e0805000
+607100: 0x18DF395C0   add      x26, x26, #0xf20     ; __ZZN2CA6Render6Server33has_restricted_client_entitlementEP9__SecTaskE12entitlements
+607101: 0x18DF395C4   ldr      x1, [x26, x24, lsl #3] 
+607102: 0x18DF395C8   mov      x0, x20              
+607103: 0x18DF395CC   mov      x2, #0x0             
+607104: 0x18DF395D0   bl       0x19010a5e0          
+607105: 0x18DF395D4   mov      x21, x0              
+607106: 0x18DF395D8   cbnz     x0, 0x18df395f4      
+607107: 0x18DF395DC   add      x24, x24, #0x1       
+607108: 0x18DF395E0   subs     x25, x25, #0x1       
+607109: 0x18DF395E4   b.eq     0x18df395fc          
+607110: 0x18DF395E8   b        0x18df395c4          
+607111: 0x18DF395EC   mov      w21, #0x0            
+607112: 0x18DF395F0   b        0x18df39610          
+607113: 0x18DF395F4   mov      x0, x21              
+607114: 0x18DF395F8   bl       0x1900f8370          
+607115: 0x18DF395FC   orr      w8, w23, #0x20000    
+607116: 0x18DF39600   cmp      x21, #0x0            
+607117: 0x18DF39604   csel     w21, w23, w8, eq     
+607118: 0x18DF39608   mov      x0, x20              
+607119: 0x18DF3960C   bl       0x1900f8370          
+607120: 0x18DF39610   str      w21, [x19, #0x20]    
+607121: 0x18DF39614   ldr      x0, [x22, #0x6b8]    
+607122: 0x18DF39618   b        0x18df39628          
+607123: 0x18DF3961C   mov      x1, x19              
+607124: 0x18DF39620   bl       _x_list_remove       
+607125: 0x18DF39624   str      x0, [x22, #0x6b8]    
+607126: 0x18DF39628   mov      x1, x19              
+607127: 0x18DF3962C   bl       _x_list_prepend      
+607128: 0x18DF39630   str      x0, [x22, #0x6b8]    
+607129: 0x18DF39634   ldr      w19, [x19, #0x20]    
+607130: 0x18DF39638   adrp     x0, 382662           ; 0x1eb5ff000
+607131: 0x18DF3963C   add      x0, x0, #0x6d0       ; __ZN2CA6Render6Server17_audit_token_lockE
+607132: 0x18DF39640   bl       0x19010d0d0          
+607133: 0x18DF39644   ldr      x8, [sp, #0x28]      
+607134: 0x18DF39648   adrp     x9, 336523           ; 0x1e01c4000
+607135: 0x18DF3964C   ldr      x9, [x9, #0x920]     
+607136: 0x18DF39650   ldr      x9, [x9]             
+607137: 0x18DF39654   cmp      x9, x8               
+607138: 0x18DF39658   b.ne     0x18df396a0          
+607139: 0x18DF3965C   mov      x0, x19              
+607140: 0x18DF39660   ldp      x29, x30, [sp, #0x70] 
+607141: 0x18DF39664   ldp      x20, x19, [sp, #0x60] 
+607142: 0x18DF39668   ldp      x22, x21, [sp, #0x50] 
+607143: 0x18DF3966C   ldp      x24, x23, [sp, #0x40] 
+607144: 0x18DF39670   ldp      x26, x25, [sp, #0x30] 
+607145: 0x18DF39674   add      sp, sp, #0x80        
+607146: 0x18DF39678   retab                         
+607147: 0x18DF3967C   adrp     x0, 391683           ; 0x1ed93c000
+607148: 0x18DF39680   add      x0, x0, #0x258       ; __ZZ17x_malloc_get_zoneE4once
+607149: 0x18DF39684   adrp     x16, -585            ; 0x18dcf0000
+607150: 0x18DF39688   add      x16, x16, #0x2bc     ; __ZL16malloc_zone_initv
+607151: 0x18DF3968C   paciza   x16                  
+607152: 0x18DF39690   mov      x2, x16              
+607153: 0x18DF39694   mov      x1, #0x0             
+607154: 0x18DF39698   bl       0x19010f8c0          
+607155: 0x18DF3969C   b        0x18df39524          
+607156: 0x18DF396A0   bl       0x1900f9ac0          
+
+== 0x18e0f022c .. 0x18e0f0340 ==
+1062545: 0x18E0F022C   pacibsp                       
+1062546: 0x18E0F0230   stp      x28, x27, [sp, #-0x60]! 
+1062547: 0x18E0F0234   stp      x26, x25, [sp, #0x10] 
+1062548: 0x18E0F0238   stp      x24, x23, [sp, #0x20] 
+1062549: 0x18E0F023C   stp      x22, x21, [sp, #0x30] 
+1062550: 0x18E0F0240   stp      x20, x19, [sp, #0x40] 
+1062551: 0x18E0F0244   stp      x29, x30, [sp, #0x50] 
+1062552: 0x18E0F0248   add      x29, sp, #0x50       
+1062553: 0x18E0F024C   sub      sp, sp, #0x690       
+1062554: 0x18E0F0250   mov      x20, x1              
+1062555: 0x18E0F0254   adrp     x8, 336084           ; 0x1e01c4000
+1062556: 0x18E0F0258   ldr      x8, [x8, #0x920]     
+1062557: 0x18E0F025C   ldr      x8, [x8]             
+1062558: 0x18E0F0260   stur     x8, [x29, #-0x60]    
+1062559: 0x18E0F0264   ldr      w8, [x0]             
+1062560: 0x18E0F0268   tbnz     w8, #0x1f, 0x18e0f0298 
+1062561: 0x18E0F026C   ldr      w8, [x0, #0x4]       
+1062562: 0x18E0F0270   cmp      w8, #0x28            
+1062563: 0x18E0F0274   b.ne     0x18e0f0298          
+1062564: 0x18E0F0278   mov      x8, x0               
+1062565: 0x18E0F027C   ldr      w9, [x8, #0x28]!     
+1062566: 0x18E0F0280   cbnz     w9, 0x18e0f0290      
+1062567: 0x18E0F0284   ldr      w9, [x8, #0x4]       
+1062568: 0x18E0F0288   cmp      w9, #0x1f            
+1062569: 0x18E0F028C   b.hi     0x18e0f02e8          
+1062570: 0x18E0F0290   mov      w8, #-0x135          
+1062571: 0x18E0F0294   b        0x18e0f029c          
+1062572: 0x18E0F0298   mov      w8, #-0x130          
+1062573: 0x18E0F029C   str      w8, [x20, #0x20]     
+1062574: 0x18E0F02A0   adrp     x8, 336084           ; 0x1e01c4000
+1062575: 0x18E0F02A4   ldr      x8, [x8, #0xb28]     
+1062576: 0x18E0F02A8   ldr      x8, [x8]             
+1062577: 0x18E0F02AC   str      x8, [x20, #0x18]     
+1062578: 0x18E0F02B0   ldur     x8, [x29, #-0x60]    
+1062579: 0x18E0F02B4   adrp     x9, 336084           ; 0x1e01c4000
+1062580: 0x18E0F02B8   ldr      x9, [x9, #0x920]     
+1062581: 0x18E0F02BC   ldr      x9, [x9]             
+1062582: 0x18E0F02C0   cmp      x9, x8               
+1062583: 0x18E0F02C4   b.ne     0x18e0f0cc0          
+1062584: 0x18E0F02C8   add      sp, sp, #0x690       
+1062585: 0x18E0F02CC   ldp      x29, x30, [sp, #0x50] 
+1062586: 0x18E0F02D0   ldp      x20, x19, [sp, #0x40] 
+1062587: 0x18E0F02D4   ldp      x22, x21, [sp, #0x30] 
+1062588: 0x18E0F02D8   ldp      x24, x23, [sp, #0x20] 
+1062589: 0x18E0F02DC   ldp      x26, x25, [sp, #0x10] 
+1062590: 0x18E0F02E0   ldp      x28, x27, [sp], #0x60 
+1062591: 0x18E0F02E4   retab                         
+1062592: 0x18E0F02E8   ldr      w23, [x0, #0x20]     
+1062593: 0x18E0F02EC   ldur     q0, [x8, #0x14]      
+1062594: 0x18E0F02F0   ldur     q1, [x8, #0x24]      
+1062595: 0x18E0F02F4   stp      q0, q1, [sp, #0x60]  
+1062596: 0x18E0F02F8   add      x0, sp, #0x60        
+1062597: 0x18E0F02FC   bl       __ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t 
+1062598: 0x18E0F0300   tbnz     w0, #0x8, 0x18e0f0310 
+1062599: 0x18E0F0304   mov      w8, #0x4001          
+1062600: 0x18E0F0308   movk     w8, #0xfb29, lsl #16 
+1062601: 0x18E0F030C   b        0x18e0f029c          
+1062602: 0x18E0F0310   adrp     x8, 382225           ; 0x1eb601000
+1062603: 0x18E0F0314   ldr      x8, [x8, #0x358]     ; __ZZN2CA6Render15ContextRecorder15shared_recorderEvE4once
+1062604: 0x18E0F0318   cmn      x8, #0x1             
+1062605: 0x18E0F031C   b.ne     0x18e0f0ca8          
+1062606: 0x18E0F0320   adrp     x8, 382225           ; 0x1eb601000
+1062607: 0x18E0F0324   ldr      x21, [x8, #0x350]    ; __ZZN2CA6Render15ContextRecorder15shared_recorderEvE8instance
+1062608: 0x18E0F0328   mov      x0, x23              
+1062609: 0x18E0F032C   bl       __ZN2CA6Render7Context13context_by_idEj 
+1062610: 0x18E0F0330   cbz      x0, 0x18e0f0384      
+1062611: 0x18E0F0334   mov      x19, x0              
+1062612: 0x18E0F0338   mov      x0, x21              
+1062613: 0x18E0F033C   bl       0x19010d0b0          
+
+== 0x18e0f0dd4 .. 0x18e0f0eb8 ==
+1063292: 0x18E0F0DD4   pacibsp                       
+1063293: 0x18E0F0DD8   sub      sp, sp, #0x60        
+1063294: 0x18E0F0DDC   stp      x22, x21, [sp, #0x30] 
+1063295: 0x18E0F0DE0   stp      x20, x19, [sp, #0x40] 
+1063296: 0x18E0F0DE4   stp      x29, x30, [sp, #0x50] 
+1063297: 0x18E0F0DE8   add      x29, sp, #0x50       
+1063298: 0x18E0F0DEC   mov      x19, x1              
+1063299: 0x18E0F0DF0   adrp     x8, 336084           ; 0x1e01c4000
+1063300: 0x18E0F0DF4   ldr      x8, [x8, #0x920]     
+1063301: 0x18E0F0DF8   ldr      x8, [x8]             
+1063302: 0x18E0F0DFC   str      x8, [sp, #0x28]      
+1063303: 0x18E0F0E00   ldr      w8, [x0]             
+1063304: 0x18E0F0E04   tbnz     w8, #0x1f, 0x18e0f0e34 
+1063305: 0x18E0F0E08   ldr      w8, [x0, #0x4]       
+1063306: 0x18E0F0E0C   cmp      w8, #0x24            
+1063307: 0x18E0F0E10   b.ne     0x18e0f0e34          
+1063308: 0x18E0F0E14   mov      x8, x0               
+1063309: 0x18E0F0E18   ldr      w9, [x8, #0x24]!     
+1063310: 0x18E0F0E1C   cbnz     w9, 0x18e0f0e2c      
+1063311: 0x18E0F0E20   ldr      w9, [x8, #0x4]       
+1063312: 0x18E0F0E24   cmp      w9, #0x20            
+1063313: 0x18E0F0E28   b.hs     0x18e0f0e78          
+1063314: 0x18E0F0E2C   mov      w8, #-0x135          
+1063315: 0x18E0F0E30   b        0x18e0f0e38          
+1063316: 0x18E0F0E34   mov      w8, #-0x130          
+1063317: 0x18E0F0E38   str      w8, [x19, #0x20]     
+1063318: 0x18E0F0E3C   adrp     x8, 336084           ; 0x1e01c4000
+1063319: 0x18E0F0E40   ldr      x8, [x8, #0xb28]     
+1063320: 0x18E0F0E44   ldr      x8, [x8]             
+1063321: 0x18E0F0E48   str      x8, [x19, #0x18]     
+1063322: 0x18E0F0E4C   ldr      x8, [sp, #0x28]      
+1063323: 0x18E0F0E50   adrp     x9, 336084           ; 0x1e01c4000
+1063324: 0x18E0F0E54   ldr      x9, [x9, #0x920]     
+1063325: 0x18E0F0E58   ldr      x9, [x9]             
+1063326: 0x18E0F0E5C   cmp      x9, x8               
+1063327: 0x18E0F0E60   b.ne     0x18e0f1054          
+1063328: 0x18E0F0E64   ldp      x29, x30, [sp, #0x50] 
+1063329: 0x18E0F0E68   ldp      x20, x19, [sp, #0x40] 
+1063330: 0x18E0F0E6C   ldp      x22, x21, [sp, #0x30] 
+1063331: 0x18E0F0E70   add      sp, sp, #0x60        
+1063332: 0x18E0F0E74   retab                         
+1063333: 0x18E0F0E78   ldr      w21, [x0, #0x20]     
+1063334: 0x18E0F0E7C   ldur     q0, [x8, #0x14]      
+1063335: 0x18E0F0E80   ldur     q1, [x8, #0x24]      
+1063336: 0x18E0F0E84   stp      q0, q1, [sp]         
+1063337: 0x18E0F0E88   mov      x0, sp               
+1063338: 0x18E0F0E8C   bl       __ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t 
+1063339: 0x18E0F0E90   tbnz     w0, #0x8, 0x18e0f0ea0 
+1063340: 0x18E0F0E94   mov      w8, #0x4001          
+1063341: 0x18E0F0E98   movk     w8, #0xfb29, lsl #16 
+1063342: 0x18E0F0E9C   b        0x18e0f0e38          
+1063343: 0x18E0F0EA0   adrp     x8, 382225           ; 0x1eb601000
+1063344: 0x18E0F0EA4   ldr      x8, [x8, #0x358]     ; __ZZN2CA6Render15ContextRecorder15shared_recorderEvE4once
+1063345: 0x18E0F0EA8   cmn      x8, #0x1             
+1063346: 0x18E0F0EAC   b.ne     0x18e0f103c          
+1063347: 0x18E0F0EB0   adrp     x8, 382225           ; 0x1eb601000
+1063348: 0x18E0F0EB4   ldr      x20, [x8, #0x350]    ; __ZZN2CA6Render15ContextRecorder15shared_recorderEvE8instance

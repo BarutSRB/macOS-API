@@ -1,0 +1,140 @@
+
+/Users/barut/macOS-API-Research/snapshots/27.2-26B123-arm64e/Binaries/SkyLight:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+000000018269d7d0 <_CGSCanCoalesceEvents>:
+18269d7d0: d503237f    	pacibsp
+18269d7d4: d10183ff    	sub	sp, sp, #0x60
+18269d7d8: a9057bfd    	stp	x29, x30, [sp, #0x50]
+18269d7dc: 910143fd    	add	x29, sp, #0x50
+18269d7e0: 52800008    	mov	w8, #0x0                ; =0
+18269d7e4: f02ed969    	adrp	x9, 0x1e01cc000 <_objc_msgSend$zeroingContainer+0x5d4cd760>
+18269d7e8: f943f929    	ldr	x9, [x9, #0x7f0]
+18269d7ec: f9400129    	ldr	x9, [x9]
+18269d7f0: f81f83a9    	stur	x9, [x29, #-0x8]
+18269d7f4: b4000441    	cbz	x1, 0x18269d87c <_CGSCanCoalesceEvents+0xac>
+18269d7f8: b4000422    	cbz	x2, 0x18269d87c <_CGSCanCoalesceEvents+0xac>
+18269d7fc: b9400828    	ldr	w8, [x1, #0x8]
+18269d800: b9400849    	ldr	w9, [x2, #0x8]
+18269d804: 6b09011f    	cmp	w8, w9
+18269d808: 54000381    	b.ne	0x18269d878 <_CGSCanCoalesceEvents+0xa8>
+18269d80c: b9403829    	ldr	w9, [x1, #0x38]
+18269d810: b940384a    	ldr	w10, [x2, #0x38]
+18269d814: 4a090149    	eor	w9, w10, w9
+18269d818: 37f80309    	tbnz	w9, #0x1f, 0x18269d878 <_CGSCanCoalesceEvents+0xa8>
+18269d81c: f9407029    	ldr	x9, [x1, #0xe0]
+18269d820: b4000089    	cbz	x9, 0x18269d830 <_CGSCanCoalesceEvents+0x60>
+18269d824: ad430520    	ldp	q0, q1, [x9, #0x60]
+18269d828: ad0107e0    	stp	q0, q1, [sp, #0x20]
+18269d82c: 14000003    	b	0x18269d838 <_CGSCanCoalesceEvents+0x68>
+18269d830: 6f00e400    	movi.2d	v0, #0000000000000000
+18269d834: ad0103e0    	stp	q0, q0, [sp, #0x20]
+18269d838: f9407049    	ldr	x9, [x2, #0xe0]
+18269d83c: b4000089    	cbz	x9, 0x18269d84c <_CGSCanCoalesceEvents+0x7c>
+18269d840: ad430520    	ldp	q0, q1, [x9, #0x60]
+18269d844: ad0007e0    	stp	q0, q1, [sp]
+18269d848: 14000003    	b	0x18269d854 <_CGSCanCoalesceEvents+0x84>
+18269d84c: 6f00e400    	movi.2d	v0, #0000000000000000
+18269d850: ad0003e0    	stp	q0, q0, [sp]
+18269d854: a9422be9    	ldp	x9, x10, [sp, #0x20]
+18269d858: a94033eb    	ldp	x11, x12, [sp]
+18269d85c: a9433bed    	ldp	x13, x14, [sp, #0x30]
+18269d860: a94143ef    	ldp	x15, x16, [sp, #0x10]
+18269d864: eb0b013f    	cmp	x9, x11
+18269d868: fa4c0140    	ccmp	x10, x12, #0x0, eq
+18269d86c: fa4f01a0    	ccmp	x13, x15, #0x0, eq
+18269d870: fa5001c0    	ccmp	x14, x16, #0x0, eq
+18269d874: 54000180    	b.eq	0x18269d8a4 <_CGSCanCoalesceEvents+0xd4>
+18269d878: 52800008    	mov	w8, #0x0                ; =0
+18269d87c: f85f83a9    	ldur	x9, [x29, #-0x8]
+18269d880: f02ed96a    	adrp	x10, 0x1e01cc000 <_objc_msgSend$zeroingContainer+0x5d4cd760>
+18269d884: f943f94a    	ldr	x10, [x10, #0x7f0]
+18269d888: f940014a    	ldr	x10, [x10]
+18269d88c: eb09015f    	cmp	x10, x9
+18269d890: 54000aa1    	b.ne	0x18269d9e4 <_CGSCanCoalesceEvents+0x214>
+18269d894: aa0803e0    	mov	x0, x8
+18269d898: a9457bfd    	ldp	x29, x30, [sp, #0x50]
+18269d89c: 910183ff    	add	sp, sp, #0x60
+18269d8a0: d65f0fff    	retab
+18269d8a4: 52800029    	mov	w9, #0x1                ; =1
+18269d8a8: 1ac82129    	lsl	w9, w9, w8
+18269d8ac: 6a00013f    	tst	w9, w0
+18269d8b0: 54000340    	b.eq	0x18269d918 <_CGSCanCoalesceEvents+0x148>
+18269d8b4: 52801c0a    	mov	w10, #0xe0              ; =224
+18269d8b8: 72a1000a    	movk	w10, #0x800, lsl #16
+18269d8bc: 6a0a013f    	tst	w9, w10
+18269d8c0: 540001e0    	b.eq	0x18269d8fc <_CGSCanCoalesceEvents+0x12c>
+18269d8c4: 39424429    	ldrb	w9, [x1, #0x91]
+18269d8c8: 3942444a    	ldrb	w10, [x2, #0x91]
+18269d8cc: 6b0a013f    	cmp	w9, w10
+18269d8d0: 54fffd41    	b.ne	0x18269d878 <_CGSCanCoalesceEvents+0xa8>
+18269d8d4: 39424829    	ldrb	w9, [x1, #0x92]
+18269d8d8: 3942484a    	ldrb	w10, [x2, #0x92]
+18269d8dc: 6b0a013f    	cmp	w9, w10
+18269d8e0: 54fffcc1    	b.ne	0x18269d878 <_CGSCanCoalesceEvents+0xa8>
+18269d8e4: 7100053f    	cmp	w9, #0x1
+18269d8e8: 540000a1    	b.ne	0x18269d8fc <_CGSCanCoalesceEvents+0x12c>
+18269d8ec: 79414829    	ldrh	w9, [x1, #0xa4]
+18269d8f0: 7941484a    	ldrh	w10, [x2, #0xa4]
+18269d8f4: 6b0a013f    	cmp	w9, w10
+18269d8f8: 54fffc01    	b.ne	0x18269d878 <_CGSCanCoalesceEvents+0xa8>
+18269d8fc: 7100751f    	cmp	w8, #0x1d
+18269d900: 54000260    	b.eq	0x18269d94c <_CGSCanCoalesceEvents+0x17c>
+18269d904: 71005d1f    	cmp	w8, #0x17
+18269d908: 540003e1    	b.ne	0x18269d984 <_CGSCanCoalesceEvents+0x1b4>
+18269d90c: 79412828    	ldrh	w8, [x1, #0x94]
+18269d910: 79412849    	ldrh	w9, [x2, #0x94]
+18269d914: 14000024    	b	0x18269d9a4 <_CGSCanCoalesceEvents+0x1d4>
+18269d918: 7100711f    	cmp	w8, #0x1c
+18269d91c: 54000340    	b.eq	0x18269d984 <_CGSCanCoalesceEvents+0x1b4>
+18269d920: 7100591f    	cmp	w8, #0x16
+18269d924: 54000340    	b.eq	0x18269d98c <_CGSCanCoalesceEvents+0x1bc>
+18269d928: 7100291f    	cmp	w8, #0xa
+18269d92c: 54fffa61    	b.ne	0x18269d878 <_CGSCanCoalesceEvents+0xa8>
+18269d930: 79411428    	ldrh	w8, [x1, #0x8a]
+18269d934: 34fffa28    	cbz	w8, 0x18269d878 <_CGSCanCoalesceEvents+0xa8>
+18269d938: 79411448    	ldrh	w8, [x2, #0x8a]
+18269d93c: 34fff9e8    	cbz	w8, 0x18269d878 <_CGSCanCoalesceEvents+0xa8>
+18269d940: 79412028    	ldrh	w8, [x1, #0x90]
+18269d944: 79412049    	ldrh	w9, [x2, #0x90]
+18269d948: 1400000d    	b	0x18269d97c <_CGSCanCoalesceEvents+0x1ac>
+18269d94c: b9408828    	ldr	w8, [x1, #0x88]
+18269d950: b9408849    	ldr	w9, [x2, #0x88]
+18269d954: 6b09011f    	cmp	w8, w9
+18269d958: 54fff901    	b.ne	0x18269d878 <_CGSCanCoalesceEvents+0xa8>
+18269d95c: 7100211f    	cmp	w8, #0x8
+18269d960: 54000280    	b.eq	0x18269d9b0 <_CGSCanCoalesceEvents+0x1e0>
+18269d964: 71001d1f    	cmp	w8, #0x7
+18269d968: 54000060    	b.eq	0x18269d974 <_CGSCanCoalesceEvents+0x1a4>
+18269d96c: 7100151f    	cmp	w8, #0x5
+18269d970: 54fff841    	b.ne	0x18269d878 <_CGSCanCoalesceEvents+0xa8>
+18269d974: 39425828    	ldrb	w8, [x1, #0x96]
+18269d978: 39425849    	ldrb	w9, [x2, #0x96]
+18269d97c: 6b09011f    	cmp	w8, w9
+18269d980: 54fff7c1    	b.ne	0x18269d878 <_CGSCanCoalesceEvents+0xa8>
+18269d984: 52800028    	mov	w8, #0x1                ; =1
+18269d988: 17ffffbd    	b	0x18269d87c <_CGSCanCoalesceEvents+0xac>
+18269d98c: b940b428    	ldr	w8, [x1, #0xb4]
+18269d990: b940b449    	ldr	w9, [x2, #0xb4]
+18269d994: 6b09011f    	cmp	w8, w9
+18269d998: 54fff701    	b.ne	0x18269d878 <_CGSCanCoalesceEvents+0xa8>
+18269d99c: b940a828    	ldr	w8, [x1, #0xa8]
+18269d9a0: b940a849    	ldr	w9, [x2, #0xa8]
+18269d9a4: 6b09011f    	cmp	w8, w9
+18269d9a8: 1a9f17e8    	cset	w8, eq
+18269d9ac: 17ffffb4    	b	0x18269d87c <_CGSCanCoalesceEvents+0xac>
+18269d9b0: 39425828    	ldrb	w8, [x1, #0x96]
+18269d9b4: 39425849    	ldrb	w9, [x2, #0x96]
+18269d9b8: 6b09011f    	cmp	w8, w9
+18269d9bc: 54fff5e1    	b.ne	0x18269d878 <_CGSCanCoalesceEvents+0xa8>
+18269d9c0: bd40a820    	ldr	s0, [x1, #0xa8]
+18269d9c4: bd40a841    	ldr	s1, [x2, #0xa8]
+18269d9c8: 1e212000    	fcmp	s0, s1
+18269d9cc: 54fff561    	b.ne	0x18269d878 <_CGSCanCoalesceEvents+0xa8>
+18269d9d0: bd40ac20    	ldr	s0, [x1, #0xac]
+18269d9d4: bd40ac41    	ldr	s1, [x2, #0xac]
+18269d9d8: 1e212000    	fcmp	s0, s1
+18269d9dc: 54fff4e1    	b.ne	0x18269d878 <_CGSCanCoalesceEvents+0xa8>
+18269d9e0: 17ffffe9    	b	0x18269d984 <_CGSCanCoalesceEvents+0x1b4>
+18269d9e4: 956739d7    	bl	0x18806c140 <_objc_msgSend$zeroingContainer+0x536d8a0>

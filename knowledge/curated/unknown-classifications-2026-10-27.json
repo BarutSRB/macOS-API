@@ -1,0 +1,1839 @@
+[
+  {
+    "id": "classification-20261027-appkit-nswindow",
+    "title": "NSWindow: public classification assessment",
+    "finding_type": "overview",
+    "status": "static_analysis",
+    "summary": "Exact class declaration is present in the installed AppKit public NSWindow.h and Apple public documentation identifies externalID c:objc(cs)NSWindow.",
+    "apis": [
+      {
+        "name": "NSWindow",
+        "framework": "AppKit",
+        "kind": "type",
+        "visibility": "public",
+        "sip_requirement": "unknown"
+      }
+    ],
+    "signatures": [],
+    "tested_contexts": [],
+    "analyzed_contexts": [
+      {
+        "build": "26B118",
+        "version": "27.2",
+        "architecture": "arm64e",
+        "scope": "Static installed SDK 27.0 public-header and current Apple documentation inspection, 2026-10-27; no runtime API calls.",
+        "sdk_version": "27.0",
+        "xcode_version": "27.0",
+        "xcode_build": "27A5209h",
+        "documentation_retrieved_on": "2026-10-27"
+      }
+    ],
+    "restrictions": [
+      "Static classification only; no API invocation or fresh behavior verification, and no SIP change or requirement was tested.",
+      "This classification covers the class identity only; it does not classify private methods, properties, ivars or SPI on that public class as public.",
+      "This review does not establish that SIP must be disabled; prior operation-specific restrictions and test results remain unchanged."
+    ],
+    "probe_results": [],
+    "evidence": [
+      {
+        "path": "research/classification/2026-10-27/public-graphics/sdk-declarations.txt",
+        "line_start": 1,
+        "line_end": 13,
+        "role": "public_sdk_declaration"
+      },
+      {
+        "path": "research/classification/2026-10-27/public-graphics/official-declarations.txt",
+        "line_start": 1,
+        "line_end": 8,
+        "role": "official_public_documentation"
+      }
+    ],
+    "source_urls": [
+      "https://developer.apple.com/documentation/appkit/nswindow",
+      "https://developer.apple.com/tutorials/data/documentation/appkit/nswindow.json"
+    ],
+    "prior_findings": [
+      "core-catalog-073",
+      "core-catalog-074"
+    ],
+    "supersedes": []
+  },
+  {
+    "id": "classification-20261027-colorsync-cgdisplaycreateuuidfromdisplayid",
+    "title": "CGDisplayCreateUUIDFromDisplayID: public classification assessment",
+    "finding_type": "overview",
+    "status": "static_analysis",
+    "summary": "ColorSync public ColorSyncDevice.h declares the exact C function; Apple public ColorSync documentation maps externalID c:@F@CGDisplayCreateUUIDFromDisplayID to that function. The CG prefix does not make CoreGraphics its declaration owner.",
+    "apis": [
+      {
+        "name": "CGDisplayCreateUUIDFromDisplayID",
+        "framework": "ColorSync",
+        "kind": "function",
+        "visibility": "public",
+        "sip_requirement": "unknown"
+      }
+    ],
+    "signatures": [],
+    "tested_contexts": [],
+    "analyzed_contexts": [
+      {
+        "build": "26B118",
+        "version": "27.2",
+        "architecture": "arm64e",
+        "scope": "Static installed SDK 27.0 public-header and current Apple documentation inspection, 2026-10-27; no runtime API calls.",
+        "sdk_version": "27.0",
+        "xcode_version": "27.0",
+        "xcode_build": "27A5209h",
+        "documentation_retrieved_on": "2026-10-27"
+      }
+    ],
+    "restrictions": [
+      "Static classification only; no API invocation or fresh behavior verification, and no SIP change or requirement was tested.",
+      "Public declaration/module evidence and runtime implementation owner or transitive lookup evidence are separate; preserve the archive ColorSync owner observation and original lookup context.",
+      "This review does not establish that SIP must be disabled; prior operation-specific restrictions and test results remain unchanged."
+    ],
+    "probe_results": [],
+    "evidence": [
+      {
+        "path": "research/classification/2026-10-27/public-graphics/sdk-declarations.txt",
+        "line_start": 57,
+        "line_end": 69,
+        "role": "public_sdk_declaration"
+      },
+      {
+        "path": "research/classification/2026-10-27/public-graphics/official-declarations.txt",
+        "line_start": 28,
+        "line_end": 35,
+        "role": "official_public_documentation"
+      }
+    ],
+    "source_urls": [
+      "https://developer.apple.com/documentation/colorsync/cgdisplaycreateuuidfromdisplayid(_:)",
+      "https://developer.apple.com/tutorials/data/documentation/colorsync/cgdisplaycreateuuidfromdisplayid%28_%3A%29.json"
+    ],
+    "prior_findings": [
+      "legacy-symbol-owner-corrections"
+    ],
+    "supersedes": []
+  },
+  {
+    "id": "classification-20261027-coredisplay-cgxdisplaydevicegethdrscalingfactor",
+    "title": "CGXDisplayDeviceGetHDRScalingFactor: unknown classification assessment",
+    "finding_type": "overview",
+    "status": "static_analysis",
+    "summary": "Exact export exists in the installed macOS 27.0 SDK stub and 26B118 runtime capture. No API-specific public declaration, positive SPI header, or authoritative public/private classification was established within the bounded primary-source review. Historical server-internal/crash findings constrain usage for two functions but do not by themselves establish documentation visibility or a SIP-disable requirement.",
+    "apis": [
+      {
+        "name": "CGXDisplayDeviceGetHDRScalingFactor",
+        "framework": "CoreDisplay",
+        "kind": "function",
+        "visibility": "unknown",
+        "sip_requirement": "unknown"
+      }
+    ],
+    "signatures": [],
+    "tested_contexts": [],
+    "analyzed_contexts": [
+      {
+        "build": null,
+        "version": null,
+        "architecture": null,
+        "scope": "Static review of pinned Apple source distributions downloaded 2026-10-27; not a macOS runtime probe."
+      },
+      {
+        "build": null,
+        "version": "27.0",
+        "architecture": null,
+        "scope": "Installed macOS SDK header/TBD reads only; SDK identity retained in sdk-SDKSettings.json."
+      }
+    ],
+    "restrictions": [
+      "No live probe was run; source release/commit context is not a tested macOS build.",
+      "SIP-disable requirement is unknown. Neither a private interface nor a runtime failure establishes that SIP must be disabled.",
+      "The existing 26A428 working-catalog report says external calls crash because server tables are uninitialized; this is retained without rerunning it.",
+      "This review does not establish that SIP must be disabled; prior operation-specific restrictions and test results remain unchanged."
+    ],
+    "probe_results": [],
+    "evidence": [
+      {
+        "path": "research/private-apis/privateapi.md",
+        "line_start": 824,
+        "line_end": 831,
+        "role": "historical_declaration_claim"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/sdk-CoreDisplay.tbd",
+        "line_start": 1,
+        "line_end": 7,
+        "role": "sdk_export_library_identity"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/sdk-CoreDisplay.tbd",
+        "line_start": 31,
+        "line_end": 34,
+        "role": "sdk_export_presence"
+      },
+      {
+        "path": "research/private-apis/workingapi.md",
+        "line_start": 243,
+        "line_end": 248,
+        "role": "historical_server_internal_probe_report"
+      },
+      {
+        "path": "snapshots/27.2-26B118-arm64e/Cache/exports.tsv.gz",
+        "line_start": 86330,
+        "line_end": 86330,
+        "role": "archived_runtime_export_presence"
+      }
+    ],
+    "source_urls": [],
+    "prior_findings": [
+      "core-catalog-056",
+      "core-probe-extended-248"
+    ],
+    "supersedes": []
+  },
+  {
+    "id": "classification-20261027-coredisplay-cgxdisplaygetvbltiming",
+    "title": "CGXDisplayGetVBLTiming: unknown classification assessment",
+    "finding_type": "overview",
+    "status": "static_analysis",
+    "summary": "Exact export exists in the installed macOS 27.0 SDK stub and 26B118 runtime capture. No API-specific public declaration, positive SPI header, or authoritative public/private classification was established within the bounded primary-source review. Historical server-internal/crash findings constrain usage for two functions but do not by themselves establish documentation visibility or a SIP-disable requirement.",
+    "apis": [
+      {
+        "name": "CGXDisplayGetVBLTiming",
+        "framework": "CoreDisplay",
+        "kind": "function",
+        "visibility": "unknown",
+        "sip_requirement": "unknown"
+      }
+    ],
+    "signatures": [],
+    "tested_contexts": [],
+    "analyzed_contexts": [
+      {
+        "build": null,
+        "version": null,
+        "architecture": null,
+        "scope": "Static review of pinned Apple source distributions downloaded 2026-10-27; not a macOS runtime probe."
+      },
+      {
+        "build": null,
+        "version": "27.0",
+        "architecture": null,
+        "scope": "Installed macOS SDK header/TBD reads only; SDK identity retained in sdk-SDKSettings.json."
+      }
+    ],
+    "restrictions": [
+      "No live probe was run; source release/commit context is not a tested macOS build.",
+      "SIP-disable requirement is unknown. Neither a private interface nor a runtime failure establishes that SIP must be disabled.",
+      "The existing 26A428 working-catalog report says external calls crash because server tables are uninitialized; this is retained without rerunning it.",
+      "This review does not establish that SIP must be disabled; prior operation-specific restrictions and test results remain unchanged."
+    ],
+    "probe_results": [],
+    "evidence": [
+      {
+        "path": "research/private-apis/privateapi.md",
+        "line_start": 814,
+        "line_end": 822,
+        "role": "historical_declaration_claim"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/sdk-CoreDisplay.tbd",
+        "line_start": 1,
+        "line_end": 7,
+        "role": "sdk_export_library_identity"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/sdk-CoreDisplay.tbd",
+        "line_start": 52,
+        "line_end": 55,
+        "role": "sdk_export_presence"
+      },
+      {
+        "path": "research/private-apis/workingapi.md",
+        "line_start": 243,
+        "line_end": 248,
+        "role": "historical_server_internal_probe_report"
+      },
+      {
+        "path": "snapshots/27.2-26B118-arm64e/Cache/exports.tsv.gz",
+        "line_start": 86372,
+        "line_end": 86372,
+        "role": "archived_runtime_export_presence"
+      }
+    ],
+    "source_urls": [],
+    "prior_findings": [
+      "core-catalog-055",
+      "core-probe-extended-248"
+    ],
+    "supersedes": []
+  },
+  {
+    "id": "classification-20261027-coredisplay-cgxishdrenabled",
+    "title": "CGXIsHDREnabled: unknown classification assessment",
+    "finding_type": "overview",
+    "status": "static_analysis",
+    "summary": "Exact export exists in the installed macOS 27.0 SDK stub and 26B118 runtime capture. No API-specific public declaration, positive SPI header, or authoritative public/private classification was established within the bounded primary-source review. Historical server-internal/crash findings constrain usage for two functions but do not by themselves establish documentation visibility or a SIP-disable requirement.",
+    "apis": [
+      {
+        "name": "CGXIsHDREnabled",
+        "framework": "CoreDisplay",
+        "kind": "function",
+        "visibility": "unknown",
+        "sip_requirement": "unknown"
+      }
+    ],
+    "signatures": [],
+    "tested_contexts": [],
+    "analyzed_contexts": [
+      {
+        "build": null,
+        "version": null,
+        "architecture": null,
+        "scope": "Static review of pinned Apple source distributions downloaded 2026-10-27; not a macOS runtime probe."
+      },
+      {
+        "build": null,
+        "version": "27.0",
+        "architecture": null,
+        "scope": "Installed macOS SDK header/TBD reads only; SDK identity retained in sdk-SDKSettings.json."
+      }
+    ],
+    "restrictions": [
+      "No live probe was run; source release/commit context is not a tested macOS build.",
+      "SIP-disable requirement is unknown. Neither a private interface nor a runtime failure establishes that SIP must be disabled.",
+      "The historical paired HDR section contains a declaration claim, but the working-catalog crash sentence does not name CGXIsHDREnabled; do not extend the other functions' crash result to this API.",
+      "This review does not establish that SIP must be disabled; prior operation-specific restrictions and test results remain unchanged."
+    ],
+    "probe_results": [],
+    "evidence": [
+      {
+        "path": "research/private-apis/privateapi.md",
+        "line_start": 824,
+        "line_end": 831,
+        "role": "historical_declaration_claim"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/sdk-CoreDisplay.tbd",
+        "line_start": 1,
+        "line_end": 7,
+        "role": "sdk_export_library_identity"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/sdk-CoreDisplay.tbd",
+        "line_start": 65,
+        "line_end": 68,
+        "role": "sdk_export_presence"
+      },
+      {
+        "path": "snapshots/27.2-26B118-arm64e/Cache/exports.tsv.gz",
+        "line_start": 86410,
+        "line_end": 86410,
+        "role": "archived_runtime_export_presence"
+      }
+    ],
+    "source_urls": [],
+    "prior_findings": [
+      "core-catalog-056"
+    ],
+    "supersedes": []
+  },
+  {
+    "id": "classification-20261027-coregraphics-cgcolorspacecreatewithiccdata",
+    "title": "CGColorSpaceCreateWithICCData: public classification assessment",
+    "finding_type": "overview",
+    "status": "static_analysis",
+    "summary": "CoreGraphics public CGColorSpace.h declares the exact C function; Apple public documentation for CGColorSpace.init(iccData:) carries exact C externalID c:@F@CGColorSpaceCreateWithICCData.",
+    "apis": [
+      {
+        "name": "CGColorSpaceCreateWithICCData",
+        "framework": "CoreGraphics",
+        "kind": "function",
+        "visibility": "public",
+        "sip_requirement": "unknown"
+      }
+    ],
+    "signatures": [],
+    "tested_contexts": [],
+    "analyzed_contexts": [
+      {
+        "build": "26B118",
+        "version": "27.2",
+        "architecture": "arm64e",
+        "scope": "Static installed SDK 27.0 public-header and current Apple documentation inspection, 2026-10-27; no runtime API calls.",
+        "sdk_version": "27.0",
+        "xcode_version": "27.0",
+        "xcode_build": "27A5209h",
+        "documentation_retrieved_on": "2026-10-27"
+      }
+    ],
+    "restrictions": [
+      "Static classification only; no API invocation or fresh behavior verification, and no SIP change or requirement was tested.",
+      "This review does not establish that SIP must be disabled; prior operation-specific restrictions and test results remain unchanged."
+    ],
+    "probe_results": [],
+    "evidence": [
+      {
+        "path": "research/classification/2026-10-27/public-graphics/sdk-declarations.txt",
+        "line_start": 43,
+        "line_end": 55,
+        "role": "public_sdk_declaration"
+      },
+      {
+        "path": "research/classification/2026-10-27/public-graphics/official-declarations.txt",
+        "line_start": 37,
+        "line_end": 44,
+        "role": "official_public_documentation"
+      }
+    ],
+    "source_urls": [
+      "https://developer.apple.com/documentation/coregraphics/cgcolorspace/init(iccdata:)",
+      "https://developer.apple.com/tutorials/data/documentation/coregraphics/cgcolorspace/init%28iccdata%3A%29.json"
+    ],
+    "prior_findings": [
+      "updates-26b118-icc-cache"
+    ],
+    "supersedes": []
+  },
+  {
+    "id": "classification-20261027-coregraphics-cgpdfcontextbeginnonstructuralmarkedcontentsequence",
+    "title": "CGPDFContextBeginNonStructuralMarkedContentSequence: public classification assessment",
+    "finding_type": "overview",
+    "status": "static_analysis",
+    "summary": "Current Apple public documentation explicitly identifies externalID c:@F@CGPDFContextBeginNonStructuralMarkedContentSequence and supplies its Objective-C/C declaration. The public online contract is affirmative evidence despite its absence from installed SDK 27.0 public headers.",
+    "apis": [
+      {
+        "name": "CGPDFContextBeginNonStructuralMarkedContentSequence",
+        "framework": "CoreGraphics",
+        "kind": "function",
+        "visibility": "public",
+        "sip_requirement": "unknown"
+      }
+    ],
+    "signatures": [],
+    "tested_contexts": [],
+    "analyzed_contexts": [
+      {
+        "build": "26B118",
+        "version": "27.2",
+        "architecture": "arm64e",
+        "scope": "Static installed SDK 27.0 public-header and current Apple documentation inspection, 2026-10-27; no runtime API calls.",
+        "sdk_version": "27.0",
+        "xcode_version": "27.0",
+        "xcode_build": "27A5209h",
+        "documentation_retrieved_on": "2026-10-27"
+      }
+    ],
+    "restrictions": [
+      "Static classification only; no API invocation or fresh behavior verification, and no SIP change or requirement was tested.",
+      "Exact name is absent from the installed macOS 27.0 SDK public CoreGraphics headers; the current online documentation and installed SDK are different snapshots.",
+      "The Apple Core Graphics web listing was labeled Beta at retrieval. Public documentation does not establish successful use on every older captured build, and no arrival-date inference is made.",
+      "This review does not establish that SIP must be disabled; prior operation-specific restrictions and test results remain unchanged."
+    ],
+    "probe_results": [],
+    "evidence": [
+      {
+        "path": "research/classification/2026-10-27/public-graphics/official-declarations.txt",
+        "line_start": 46,
+        "line_end": 53,
+        "role": "official_public_documentation"
+      },
+      {
+        "path": "research/classification/2026-10-27/public-graphics/pdf-sdk-search.json",
+        "line_start": 1,
+        "line_end": 11,
+        "role": "installed_sdk_absence"
+      }
+    ],
+    "source_urls": [
+      "https://developer.apple.com/documentation/coregraphics/cgcontext/beginnonstructuralmarkedcontentsequence(_:)",
+      "https://developer.apple.com/tutorials/data/documentation/coregraphics/cgcontext/beginnonstructuralmarkedcontentsequence%28_%3A%29.json"
+    ],
+    "prior_findings": [
+      "legacy-pdf-marked-content-not-rename"
+    ],
+    "supersedes": []
+  },
+  {
+    "id": "classification-20261027-coregraphics-cgpdfpageaddxobject",
+    "title": "CGPDFPageAddXObject: unknown classification assessment",
+    "finding_type": "overview",
+    "status": "static_analysis",
+    "summary": "Existing archive records the runtime export, but no exact public declaration was found in the 50 installed CoreGraphics public headers or the bounded current Apple documentation checks. Absence from those sources does not prove private status, so keep unknown.",
+    "apis": [
+      {
+        "name": "CGPDFPageAddXObject",
+        "framework": "CoreGraphics",
+        "kind": "function",
+        "visibility": "unknown",
+        "sip_requirement": "unknown"
+      }
+    ],
+    "signatures": [],
+    "tested_contexts": [],
+    "analyzed_contexts": [
+      {
+        "build": "26B118",
+        "version": "27.2",
+        "architecture": "arm64e",
+        "scope": "Static installed SDK 27.0 public-header and current Apple documentation inspection, 2026-10-27; no runtime API calls.",
+        "sdk_version": "27.0",
+        "xcode_version": "27.0",
+        "xcode_build": "27A5209h",
+        "documentation_retrieved_on": "2026-10-27"
+      }
+    ],
+    "restrictions": [
+      "Static classification only; no API invocation or fresh behavior verification, and no SIP change or requirement was tested.",
+      "Exact name is absent from the installed macOS 27.0 SDK public CoreGraphics headers; the current online documentation and installed SDK are different snapshots.",
+      "No exact callable C signature or SIP-disabled requirement was established. A 404 or no indexed search result is not proof of private API status.",
+      "This review does not establish that SIP must be disabled; prior operation-specific restrictions and test results remain unchanged."
+    ],
+    "probe_results": [],
+    "evidence": [
+      {
+        "path": "research/classification/2026-10-27/public-graphics/pdf-sdk-search.json",
+        "line_start": 1,
+        "line_end": 11,
+        "role": "installed_sdk_absence"
+      },
+      {
+        "path": "research/classification/2026-10-27/public-graphics/pdf-documentation-checks.json",
+        "line_start": 1,
+        "line_end": 58,
+        "role": "bounded_documentation_checks"
+      },
+      {
+        "path": "legacy/macos26api/comparisons/macos-27.0-26A5388g-to-26A5406e-2026-08-11/reports/NOTABLE_PRIVATE_API_CHANGES.md",
+        "line_start": 21,
+        "line_end": 23,
+        "role": "historical_runtime_export_observation"
+      }
+    ],
+    "source_urls": [
+      "https://developer.apple.com/documentation/coregraphics/cgpdfpage"
+    ],
+    "prior_findings": [
+      "legacy-pdf-marked-content-not-rename"
+    ],
+    "supersedes": []
+  },
+  {
+    "id": "classification-20261027-hiservices-axmaxsize",
+    "title": "AXMaxSize: unknown classification assessment",
+    "finding_type": "overview",
+    "status": "static_analysis",
+    "summary": "Raw AX attribute string used by existing research, not a declared public constant or function found in the analyzed SDK. No exact Apple public declaration or explicit private/SPI designation was established. The public NSWindow.minSize/maxSize APIs are different, owning-app properties.",
+    "apis": [
+      {
+        "name": "AXMaxSize",
+        "framework": "HIServices",
+        "kind": "attribute",
+        "visibility": "unknown",
+        "sip_requirement": "unknown"
+      }
+    ],
+    "signatures": [],
+    "tested_contexts": [],
+    "analyzed_contexts": [
+      {
+        "build": "26B118",
+        "version": "27.2",
+        "architecture": "arm64e",
+        "scope": "Static review of the existing captured runtime export inventory; no live API calls."
+      },
+      {
+        "build": "unknown",
+        "version": "27.0",
+        "architecture": "SDK multiple architectures",
+        "scope": "Installed Xcode public SDK header/Swift-interface scan; SDK identity in public-header-scan.json. No runtime test."
+      }
+    ],
+    "restrictions": [
+      "No API in this group was proven public, explicitly private/SPI, or SIP-required by the available API-specific primary evidence.",
+      "No live probe, SIP change, entitlement experiment, process interaction, or capture was performed.",
+      "Existing prior tests remain attached to their original build; this classification pass is static analysis.",
+      "This review does not establish that SIP must be disabled; prior operation-specific restrictions and test results remain unchanged."
+    ],
+    "probe_results": [],
+    "evidence": [
+      {
+        "path": "research/classification/2026-10-27/hiservices/public-header-scan.json",
+        "line_start": 1,
+        "line_end": 39,
+        "role": "bounded_public_SDK_negative_evidence_not_private_proof"
+      },
+      {
+        "path": "research/updates/26B5112a/live-investigation/resize/README.md",
+        "line_start": 21,
+        "line_end": 25,
+        "role": "prior_target_specific_unsupported_attribute_probe"
+      }
+    ],
+    "source_urls": [
+      "https://developer.apple.com/documentation/appkit/nswindow/maxsize"
+    ],
+    "prior_findings": [
+      "updates-foreign-ax-size-clamp"
+    ],
+    "supersedes": []
+  },
+  {
+    "id": "classification-20261027-hiservices-axminsize",
+    "title": "AXMinSize: unknown classification assessment",
+    "finding_type": "overview",
+    "status": "static_analysis",
+    "summary": "Raw AX attribute string used by existing research, not a declared public constant or function found in the analyzed SDK. No exact Apple public declaration or explicit private/SPI designation was established. The public NSWindow.minSize/maxSize APIs are different, owning-app properties.",
+    "apis": [
+      {
+        "name": "AXMinSize",
+        "framework": "HIServices",
+        "kind": "attribute",
+        "visibility": "unknown",
+        "sip_requirement": "unknown"
+      }
+    ],
+    "signatures": [],
+    "tested_contexts": [],
+    "analyzed_contexts": [
+      {
+        "build": "26B118",
+        "version": "27.2",
+        "architecture": "arm64e",
+        "scope": "Static review of the existing captured runtime export inventory; no live API calls."
+      },
+      {
+        "build": "unknown",
+        "version": "27.0",
+        "architecture": "SDK multiple architectures",
+        "scope": "Installed Xcode public SDK header/Swift-interface scan; SDK identity in public-header-scan.json. No runtime test."
+      }
+    ],
+    "restrictions": [
+      "No API in this group was proven public, explicitly private/SPI, or SIP-required by the available API-specific primary evidence.",
+      "No live probe, SIP change, entitlement experiment, process interaction, or capture was performed.",
+      "Existing prior tests remain attached to their original build; this classification pass is static analysis.",
+      "This review does not establish that SIP must be disabled; prior operation-specific restrictions and test results remain unchanged."
+    ],
+    "probe_results": [],
+    "evidence": [
+      {
+        "path": "research/classification/2026-10-27/hiservices/public-header-scan.json",
+        "line_start": 1,
+        "line_end": 39,
+        "role": "bounded_public_SDK_negative_evidence_not_private_proof"
+      },
+      {
+        "path": "research/updates/26B5112a/live-investigation/resize/README.md",
+        "line_start": 21,
+        "line_end": 25,
+        "role": "prior_target_specific_unsupported_attribute_probe"
+      }
+    ],
+    "source_urls": [
+      "https://developer.apple.com/documentation/appkit/nswindow/minsize"
+    ],
+    "prior_findings": [
+      "updates-foreign-ax-size-clamp"
+    ],
+    "supersedes": []
+  },
+  {
+    "id": "classification-20261027-hiservices-axobserveraddnotificationasync",
+    "title": "AXObserverAddNotificationAsync: unknown classification assessment",
+    "finding_type": "overview",
+    "status": "static_analysis",
+    "summary": "Captured HIServices export exists, but no declaration was found in the analyzed public SDK and no exact API-specific Apple/WebKit SPI designation was obtained. Export presence and omission from this SDK alone do not settle public/private access classification.",
+    "apis": [
+      {
+        "name": "AXObserverAddNotificationAsync",
+        "framework": "HIServices",
+        "kind": "function",
+        "visibility": "unknown",
+        "sip_requirement": "unknown"
+      }
+    ],
+    "signatures": [],
+    "tested_contexts": [],
+    "analyzed_contexts": [
+      {
+        "build": "26B118",
+        "version": "27.2",
+        "architecture": "arm64e",
+        "scope": "Static review of the existing captured runtime export inventory; no live API calls."
+      },
+      {
+        "build": "unknown",
+        "version": "27.0",
+        "architecture": "SDK multiple architectures",
+        "scope": "Installed Xcode public SDK header/Swift-interface scan; SDK identity in public-header-scan.json. No runtime test."
+      }
+    ],
+    "restrictions": [
+      "No API in this group was proven public, explicitly private/SPI, or SIP-required by the available API-specific primary evidence.",
+      "No live probe, SIP change, entitlement experiment, process interaction, or capture was performed.",
+      "Existing prior tests remain attached to their original build; this classification pass is static analysis.",
+      "This review does not establish that SIP must be disabled; prior operation-specific restrictions and test results remain unchanged."
+    ],
+    "probe_results": [],
+    "evidence": [
+      {
+        "path": "research/classification/2026-10-27/hiservices/public-header-scan.json",
+        "line_start": 1,
+        "line_end": 39,
+        "role": "bounded_public_SDK_negative_evidence_not_private_proof"
+      },
+      {
+        "path": "snapshots/27.2-26B118-arm64e/Cache/exports.tsv.gz",
+        "line_start": 53802,
+        "line_end": 53802,
+        "role": "captured_export_presence_not_access_classification"
+      }
+    ],
+    "source_urls": [
+      "https://raw.githubusercontent.com/WebKit/WebKit/main/Source/WebCore/PAL/pal/spi/mac/HIServicesSPI.h"
+    ],
+    "prior_findings": [
+      "core-catalog-003",
+      "core-probe-baseline-3"
+    ],
+    "supersedes": []
+  },
+  {
+    "id": "classification-20261027-hiservices-axuielementcopyhierarchy",
+    "title": "AXUIElementCopyHierarchy: unknown classification assessment",
+    "finding_type": "overview",
+    "status": "static_analysis",
+    "summary": "Captured HIServices export exists, but no declaration was found in the analyzed public SDK and no exact API-specific Apple/WebKit SPI designation was obtained. Export presence and omission from this SDK alone do not settle public/private access classification.",
+    "apis": [
+      {
+        "name": "AXUIElementCopyHierarchy",
+        "framework": "HIServices",
+        "kind": "function",
+        "visibility": "unknown",
+        "sip_requirement": "unknown"
+      }
+    ],
+    "signatures": [],
+    "tested_contexts": [],
+    "analyzed_contexts": [
+      {
+        "build": "26B118",
+        "version": "27.2",
+        "architecture": "arm64e",
+        "scope": "Static review of the existing captured runtime export inventory; no live API calls."
+      },
+      {
+        "build": "unknown",
+        "version": "27.0",
+        "architecture": "SDK multiple architectures",
+        "scope": "Installed Xcode public SDK header/Swift-interface scan; SDK identity in public-header-scan.json. No runtime test."
+      }
+    ],
+    "restrictions": [
+      "No API in this group was proven public, explicitly private/SPI, or SIP-required by the available API-specific primary evidence.",
+      "No live probe, SIP change, entitlement experiment, process interaction, or capture was performed.",
+      "Existing prior tests remain attached to their original build; this classification pass is static analysis.",
+      "This review does not establish that SIP must be disabled; prior operation-specific restrictions and test results remain unchanged."
+    ],
+    "probe_results": [],
+    "evidence": [
+      {
+        "path": "research/classification/2026-10-27/hiservices/public-header-scan.json",
+        "line_start": 1,
+        "line_end": 39,
+        "role": "bounded_public_SDK_negative_evidence_not_private_proof"
+      },
+      {
+        "path": "snapshots/27.2-26B118-arm64e/Cache/exports.tsv.gz",
+        "line_start": 53825,
+        "line_end": 53825,
+        "role": "captured_export_presence_not_access_classification"
+      }
+    ],
+    "source_urls": [
+      "https://raw.githubusercontent.com/WebKit/WebKit/main/Source/WebCore/PAL/pal/spi/mac/HIServicesSPI.h"
+    ],
+    "prior_findings": [
+      "core-catalog-070",
+      "core-correction-catalog-070",
+      "core-probe-extended-276"
+    ],
+    "supersedes": []
+  },
+  {
+    "id": "classification-20261027-hiservices-coredockgetautohideenabled",
+    "title": "CoreDockGetAutoHideEnabled: unknown classification assessment",
+    "finding_type": "overview",
+    "status": "static_analysis",
+    "summary": "Captured HIServices export exists, but no declaration was found in the analyzed public SDK and no exact API-specific Apple/WebKit SPI designation was obtained. Export presence and omission from this SDK alone do not settle public/private access classification.",
+    "apis": [
+      {
+        "name": "CoreDockGetAutoHideEnabled",
+        "framework": "HIServices",
+        "kind": "function",
+        "visibility": "unknown",
+        "sip_requirement": "unknown"
+      }
+    ],
+    "signatures": [],
+    "tested_contexts": [],
+    "analyzed_contexts": [
+      {
+        "build": "26B118",
+        "version": "27.2",
+        "architecture": "arm64e",
+        "scope": "Static review of the existing captured runtime export inventory; no live API calls."
+      },
+      {
+        "build": "unknown",
+        "version": "27.0",
+        "architecture": "SDK multiple architectures",
+        "scope": "Installed Xcode public SDK header/Swift-interface scan; SDK identity in public-header-scan.json. No runtime test."
+      }
+    ],
+    "restrictions": [
+      "No API in this group was proven public, explicitly private/SPI, or SIP-required by the available API-specific primary evidence.",
+      "No live probe, SIP change, entitlement experiment, process interaction, or capture was performed.",
+      "Existing prior tests remain attached to their original build; this classification pass is static analysis.",
+      "This review does not establish that SIP must be disabled; prior operation-specific restrictions and test results remain unchanged."
+    ],
+    "probe_results": [],
+    "evidence": [
+      {
+        "path": "research/classification/2026-10-27/hiservices/public-header-scan.json",
+        "line_start": 1,
+        "line_end": 39,
+        "role": "bounded_public_SDK_negative_evidence_not_private_proof"
+      },
+      {
+        "path": "snapshots/27.2-26B118-arm64e/Cache/exports.tsv.gz",
+        "line_start": 53867,
+        "line_end": 53867,
+        "role": "captured_export_presence_not_access_classification"
+      }
+    ],
+    "source_urls": [
+      "https://raw.githubusercontent.com/WebKit/WebKit/main/Source/WebCore/PAL/pal/spi/mac/HIServicesSPI.h"
+    ],
+    "prior_findings": [
+      "core-catalog-014",
+      "core-probe-baseline-14b"
+    ],
+    "supersedes": []
+  },
+  {
+    "id": "classification-20261027-hiservices-coredockgetorientationandpinning",
+    "title": "CoreDockGetOrientationAndPinning: unknown classification assessment",
+    "finding_type": "overview",
+    "status": "static_analysis",
+    "summary": "Captured HIServices export exists, but no declaration was found in the analyzed public SDK and no exact API-specific Apple/WebKit SPI designation was obtained. Export presence and omission from this SDK alone do not settle public/private access classification.",
+    "apis": [
+      {
+        "name": "CoreDockGetOrientationAndPinning",
+        "framework": "HIServices",
+        "kind": "function",
+        "visibility": "unknown",
+        "sip_requirement": "unknown"
+      }
+    ],
+    "signatures": [],
+    "tested_contexts": [],
+    "analyzed_contexts": [
+      {
+        "build": "26B118",
+        "version": "27.2",
+        "architecture": "arm64e",
+        "scope": "Static review of the existing captured runtime export inventory; no live API calls."
+      },
+      {
+        "build": "unknown",
+        "version": "27.0",
+        "architecture": "SDK multiple architectures",
+        "scope": "Installed Xcode public SDK header/Swift-interface scan; SDK identity in public-header-scan.json. No runtime test."
+      }
+    ],
+    "restrictions": [
+      "No API in this group was proven public, explicitly private/SPI, or SIP-required by the available API-specific primary evidence.",
+      "No live probe, SIP change, entitlement experiment, process interaction, or capture was performed.",
+      "Existing prior tests remain attached to their original build; this classification pass is static analysis.",
+      "This review does not establish that SIP must be disabled; prior operation-specific restrictions and test results remain unchanged."
+    ],
+    "probe_results": [],
+    "evidence": [
+      {
+        "path": "research/classification/2026-10-27/hiservices/public-header-scan.json",
+        "line_start": 1,
+        "line_end": 39,
+        "role": "bounded_public_SDK_negative_evidence_not_private_proof"
+      },
+      {
+        "path": "snapshots/27.2-26B118-arm64e/Cache/exports.tsv.gz",
+        "line_start": 53877,
+        "line_end": 53877,
+        "role": "captured_export_presence_not_access_classification"
+      }
+    ],
+    "source_urls": [
+      "https://raw.githubusercontent.com/WebKit/WebKit/main/Source/WebCore/PAL/pal/spi/mac/HIServicesSPI.h"
+    ],
+    "prior_findings": [
+      "core-catalog-014",
+      "core-probe-baseline-14c"
+    ],
+    "supersedes": []
+  },
+  {
+    "id": "classification-20261027-hiservices-axuielementgetisprocesssuspended",
+    "title": "_AXUIElementGetIsProcessSuspended: unknown classification assessment",
+    "finding_type": "overview",
+    "status": "static_analysis",
+    "summary": "Captured HIServices export exists, but no declaration was found in the analyzed public SDK and no exact API-specific Apple/WebKit SPI designation was obtained. Export presence and omission from this SDK alone do not settle public/private access classification.",
+    "apis": [
+      {
+        "name": "_AXUIElementGetIsProcessSuspended",
+        "framework": "HIServices",
+        "kind": "function",
+        "visibility": "unknown",
+        "sip_requirement": "unknown"
+      }
+    ],
+    "signatures": [],
+    "tested_contexts": [],
+    "analyzed_contexts": [
+      {
+        "build": "26B118",
+        "version": "27.2",
+        "architecture": "arm64e",
+        "scope": "Static review of the existing captured runtime export inventory; no live API calls."
+      },
+      {
+        "build": "unknown",
+        "version": "27.0",
+        "architecture": "SDK multiple architectures",
+        "scope": "Installed Xcode public SDK header/Swift-interface scan; SDK identity in public-header-scan.json. No runtime test."
+      }
+    ],
+    "restrictions": [
+      "No API in this group was proven public, explicitly private/SPI, or SIP-required by the available API-specific primary evidence.",
+      "No live probe, SIP change, entitlement experiment, process interaction, or capture was performed.",
+      "Existing prior tests remain attached to their original build; this classification pass is static analysis.",
+      "This review does not establish that SIP must be disabled; prior operation-specific restrictions and test results remain unchanged."
+    ],
+    "probe_results": [],
+    "evidence": [
+      {
+        "path": "research/classification/2026-10-27/hiservices/public-header-scan.json",
+        "line_start": 1,
+        "line_end": 39,
+        "role": "bounded_public_SDK_negative_evidence_not_private_proof"
+      },
+      {
+        "path": "snapshots/27.2-26B118-arm64e/Cache/exports.tsv.gz",
+        "line_start": 54296,
+        "line_end": 54296,
+        "role": "captured_export_presence_not_access_classification"
+      }
+    ],
+    "source_urls": [
+      "https://raw.githubusercontent.com/WebKit/WebKit/main/Source/WebCore/PAL/pal/spi/mac/HIServicesSPI.h"
+    ],
+    "prior_findings": [
+      "core-catalog-002",
+      "core-probe-baseline-2"
+    ],
+    "supersedes": []
+  },
+  {
+    "id": "classification-20261027-hiservices-kaxuielementcopyhierarchymaxarraycountkey",
+    "title": "kAXUIElementCopyHierarchyMaxArrayCountKey: unknown classification assessment",
+    "finding_type": "overview",
+    "status": "static_analysis",
+    "summary": "Captured HIServices export exists, but no declaration was found in the analyzed public SDK and no exact API-specific Apple/WebKit SPI designation was obtained. Export presence and omission from this SDK alone do not settle public/private access classification.",
+    "apis": [
+      {
+        "name": "kAXUIElementCopyHierarchyMaxArrayCountKey",
+        "framework": "HIServices",
+        "kind": "constant",
+        "visibility": "unknown",
+        "sip_requirement": "unknown"
+      }
+    ],
+    "signatures": [],
+    "tested_contexts": [],
+    "analyzed_contexts": [
+      {
+        "build": "26B118",
+        "version": "27.2",
+        "architecture": "arm64e",
+        "scope": "Static review of the existing captured runtime export inventory; no live API calls."
+      },
+      {
+        "build": "unknown",
+        "version": "27.0",
+        "architecture": "SDK multiple architectures",
+        "scope": "Installed Xcode public SDK header/Swift-interface scan; SDK identity in public-header-scan.json. No runtime test."
+      }
+    ],
+    "restrictions": [
+      "No API in this group was proven public, explicitly private/SPI, or SIP-required by the available API-specific primary evidence.",
+      "No live probe, SIP change, entitlement experiment, process interaction, or capture was performed.",
+      "Existing prior tests remain attached to their original build; this classification pass is static analysis.",
+      "This review does not establish that SIP must be disabled; prior operation-specific restrictions and test results remain unchanged."
+    ],
+    "probe_results": [],
+    "evidence": [
+      {
+        "path": "research/classification/2026-10-27/hiservices/public-header-scan.json",
+        "line_start": 1,
+        "line_end": 39,
+        "role": "bounded_public_SDK_negative_evidence_not_private_proof"
+      },
+      {
+        "path": "snapshots/27.2-26B118-arm64e/Cache/exports.tsv.gz",
+        "line_start": 54407,
+        "line_end": 54407,
+        "role": "captured_export_presence_not_access_classification"
+      }
+    ],
+    "source_urls": [
+      "https://raw.githubusercontent.com/WebKit/WebKit/main/Source/WebCore/PAL/pal/spi/mac/HIServicesSPI.h"
+    ],
+    "prior_findings": [
+      "core-catalog-070",
+      "core-correction-catalog-070"
+    ],
+    "supersedes": []
+  },
+  {
+    "id": "classification-20261027-hiservices-kaxuielementcopyhierarchymaxdepthkey",
+    "title": "kAXUIElementCopyHierarchyMaxDepthKey: unknown classification assessment",
+    "finding_type": "overview",
+    "status": "static_analysis",
+    "summary": "Captured HIServices export exists, but no declaration was found in the analyzed public SDK and no exact API-specific Apple/WebKit SPI designation was obtained. Export presence and omission from this SDK alone do not settle public/private access classification.",
+    "apis": [
+      {
+        "name": "kAXUIElementCopyHierarchyMaxDepthKey",
+        "framework": "HIServices",
+        "kind": "constant",
+        "visibility": "unknown",
+        "sip_requirement": "unknown"
+      }
+    ],
+    "signatures": [],
+    "tested_contexts": [],
+    "analyzed_contexts": [
+      {
+        "build": "26B118",
+        "version": "27.2",
+        "architecture": "arm64e",
+        "scope": "Static review of the existing captured runtime export inventory; no live API calls."
+      },
+      {
+        "build": "unknown",
+        "version": "27.0",
+        "architecture": "SDK multiple architectures",
+        "scope": "Installed Xcode public SDK header/Swift-interface scan; SDK identity in public-header-scan.json. No runtime test."
+      }
+    ],
+    "restrictions": [
+      "No API in this group was proven public, explicitly private/SPI, or SIP-required by the available API-specific primary evidence.",
+      "No live probe, SIP change, entitlement experiment, process interaction, or capture was performed.",
+      "Existing prior tests remain attached to their original build; this classification pass is static analysis.",
+      "This review does not establish that SIP must be disabled; prior operation-specific restrictions and test results remain unchanged."
+    ],
+    "probe_results": [],
+    "evidence": [
+      {
+        "path": "research/classification/2026-10-27/hiservices/public-header-scan.json",
+        "line_start": 1,
+        "line_end": 39,
+        "role": "bounded_public_SDK_negative_evidence_not_private_proof"
+      },
+      {
+        "path": "snapshots/27.2-26B118-arm64e/Cache/exports.tsv.gz",
+        "line_start": 54408,
+        "line_end": 54408,
+        "role": "captured_export_presence_not_access_classification"
+      }
+    ],
+    "source_urls": [
+      "https://raw.githubusercontent.com/WebKit/WebKit/main/Source/WebCore/PAL/pal/spi/mac/HIServicesSPI.h"
+    ],
+    "prior_findings": [
+      "core-catalog-070",
+      "core-correction-catalog-070"
+    ],
+    "supersedes": []
+  },
+  {
+    "id": "classification-20261027-hiservices-kaxuielementcopyhierarchyreturnattributeerrorskey",
+    "title": "kAXUIElementCopyHierarchyReturnAttributeErrorsKey: unknown classification assessment",
+    "finding_type": "overview",
+    "status": "static_analysis",
+    "summary": "Captured HIServices export exists, but no declaration was found in the analyzed public SDK and no exact API-specific Apple/WebKit SPI designation was obtained. Export presence and omission from this SDK alone do not settle public/private access classification.",
+    "apis": [
+      {
+        "name": "kAXUIElementCopyHierarchyReturnAttributeErrorsKey",
+        "framework": "HIServices",
+        "kind": "constant",
+        "visibility": "unknown",
+        "sip_requirement": "unknown"
+      }
+    ],
+    "signatures": [],
+    "tested_contexts": [],
+    "analyzed_contexts": [
+      {
+        "build": "26B118",
+        "version": "27.2",
+        "architecture": "arm64e",
+        "scope": "Static review of the existing captured runtime export inventory; no live API calls."
+      },
+      {
+        "build": "unknown",
+        "version": "27.0",
+        "architecture": "SDK multiple architectures",
+        "scope": "Installed Xcode public SDK header/Swift-interface scan; SDK identity in public-header-scan.json. No runtime test."
+      }
+    ],
+    "restrictions": [
+      "No API in this group was proven public, explicitly private/SPI, or SIP-required by the available API-specific primary evidence.",
+      "No live probe, SIP change, entitlement experiment, process interaction, or capture was performed.",
+      "Existing prior tests remain attached to their original build; this classification pass is static analysis.",
+      "This review does not establish that SIP must be disabled; prior operation-specific restrictions and test results remain unchanged."
+    ],
+    "probe_results": [],
+    "evidence": [
+      {
+        "path": "research/classification/2026-10-27/hiservices/public-header-scan.json",
+        "line_start": 1,
+        "line_end": 39,
+        "role": "bounded_public_SDK_negative_evidence_not_private_proof"
+      },
+      {
+        "path": "snapshots/27.2-26B118-arm64e/Cache/exports.tsv.gz",
+        "line_start": 54412,
+        "line_end": 54412,
+        "role": "captured_export_presence_not_access_classification"
+      }
+    ],
+    "source_urls": [
+      "https://raw.githubusercontent.com/WebKit/WebKit/main/Source/WebCore/PAL/pal/spi/mac/HIServicesSPI.h"
+    ],
+    "prior_findings": [
+      "core-catalog-070",
+      "core-correction-catalog-070"
+    ],
+    "supersedes": []
+  },
+  {
+    "id": "classification-20261027-hiservices-kaxuielementcopyhierarchyskipinspectionforattributeskey",
+    "title": "kAXUIElementCopyHierarchySkipInspectionForAttributesKey: unknown classification assessment",
+    "finding_type": "overview",
+    "status": "static_analysis",
+    "summary": "Captured HIServices export exists, but no declaration was found in the analyzed public SDK and no exact API-specific Apple/WebKit SPI designation was obtained. Export presence and omission from this SDK alone do not settle public/private access classification.",
+    "apis": [
+      {
+        "name": "kAXUIElementCopyHierarchySkipInspectionForAttributesKey",
+        "framework": "HIServices",
+        "kind": "constant",
+        "visibility": "unknown",
+        "sip_requirement": "unknown"
+      }
+    ],
+    "signatures": [],
+    "tested_contexts": [],
+    "analyzed_contexts": [
+      {
+        "build": "26B118",
+        "version": "27.2",
+        "architecture": "arm64e",
+        "scope": "Static review of the existing captured runtime export inventory; no live API calls."
+      },
+      {
+        "build": "unknown",
+        "version": "27.0",
+        "architecture": "SDK multiple architectures",
+        "scope": "Installed Xcode public SDK header/Swift-interface scan; SDK identity in public-header-scan.json. No runtime test."
+      }
+    ],
+    "restrictions": [
+      "No API in this group was proven public, explicitly private/SPI, or SIP-required by the available API-specific primary evidence.",
+      "No live probe, SIP change, entitlement experiment, process interaction, or capture was performed.",
+      "Existing prior tests remain attached to their original build; this classification pass is static analysis.",
+      "This review does not establish that SIP must be disabled; prior operation-specific restrictions and test results remain unchanged."
+    ],
+    "probe_results": [],
+    "evidence": [
+      {
+        "path": "research/classification/2026-10-27/hiservices/public-header-scan.json",
+        "line_start": 1,
+        "line_end": 39,
+        "role": "bounded_public_SDK_negative_evidence_not_private_proof"
+      },
+      {
+        "path": "snapshots/27.2-26B118-arm64e/Cache/exports.tsv.gz",
+        "line_start": 54413,
+        "line_end": 54413,
+        "role": "captured_export_presence_not_access_classification"
+      }
+    ],
+    "source_urls": [
+      "https://raw.githubusercontent.com/WebKit/WebKit/main/Source/WebCore/PAL/pal/spi/mac/HIServicesSPI.h"
+    ],
+    "prior_findings": [
+      "core-catalog-070",
+      "core-correction-catalog-070"
+    ],
+    "supersedes": []
+  },
+  {
+    "id": "classification-20261027-hiservices-kaxuielementcopyhierarchytruncatestringskey",
+    "title": "kAXUIElementCopyHierarchyTruncateStringsKey: unknown classification assessment",
+    "finding_type": "overview",
+    "status": "static_analysis",
+    "summary": "Captured HIServices export exists, but no declaration was found in the analyzed public SDK and no exact API-specific Apple/WebKit SPI designation was obtained. Export presence and omission from this SDK alone do not settle public/private access classification.",
+    "apis": [
+      {
+        "name": "kAXUIElementCopyHierarchyTruncateStringsKey",
+        "framework": "HIServices",
+        "kind": "constant",
+        "visibility": "unknown",
+        "sip_requirement": "unknown"
+      }
+    ],
+    "signatures": [],
+    "tested_contexts": [],
+    "analyzed_contexts": [
+      {
+        "build": "26B118",
+        "version": "27.2",
+        "architecture": "arm64e",
+        "scope": "Static review of the existing captured runtime export inventory; no live API calls."
+      },
+      {
+        "build": "unknown",
+        "version": "27.0",
+        "architecture": "SDK multiple architectures",
+        "scope": "Installed Xcode public SDK header/Swift-interface scan; SDK identity in public-header-scan.json. No runtime test."
+      }
+    ],
+    "restrictions": [
+      "No API in this group was proven public, explicitly private/SPI, or SIP-required by the available API-specific primary evidence.",
+      "No live probe, SIP change, entitlement experiment, process interaction, or capture was performed.",
+      "Existing prior tests remain attached to their original build; this classification pass is static analysis.",
+      "This review does not establish that SIP must be disabled; prior operation-specific restrictions and test results remain unchanged."
+    ],
+    "probe_results": [],
+    "evidence": [
+      {
+        "path": "research/classification/2026-10-27/hiservices/public-header-scan.json",
+        "line_start": 1,
+        "line_end": 39,
+        "role": "bounded_public_SDK_negative_evidence_not_private_proof"
+      },
+      {
+        "path": "snapshots/27.2-26B118-arm64e/Cache/exports.tsv.gz",
+        "line_start": 54414,
+        "line_end": 54414,
+        "role": "captured_export_presence_not_access_classification"
+      }
+    ],
+    "source_urls": [
+      "https://raw.githubusercontent.com/WebKit/WebKit/main/Source/WebCore/PAL/pal/spi/mac/HIServicesSPI.h"
+    ],
+    "prior_findings": [
+      "core-catalog-070",
+      "core-correction-catalog-070"
+    ],
+    "supersedes": []
+  },
+  {
+    "id": "classification-20261027-iokit-iohideventsystemclientactivate",
+    "title": "IOHIDEventSystemClientActivate: private classification assessment",
+    "finding_type": "overview",
+    "status": "static_analysis",
+    "summary": "Exact Apple source caller uses the hid/IOHIDEventSystemClient private interface. Apple positively assigns that header to IOKit.private.modulemap and PrivateHeaders/hid installation; the separate installed public hidsystem header exposes a narrower property/service interface. Classification combines exact usage with positive private-header build metadata, not SDK absence alone.",
+    "apis": [
+      {
+        "name": "IOHIDEventSystemClientActivate",
+        "framework": "IOKit",
+        "kind": "function",
+        "visibility": "private",
+        "sip_requirement": "unknown"
+      }
+    ],
+    "signatures": [],
+    "tested_contexts": [],
+    "analyzed_contexts": [
+      {
+        "build": null,
+        "version": null,
+        "architecture": null,
+        "scope": "Static review of pinned Apple source distributions downloaded 2026-10-27; not a macOS runtime probe."
+      },
+      {
+        "build": null,
+        "version": "27.0",
+        "architecture": null,
+        "scope": "Installed macOS SDK header/TBD reads only; SDK identity retained in sdk-SDKSettings.json."
+      }
+    ],
+    "restrictions": [
+      "No live probe was run; source release/commit context is not a tested macOS build.",
+      "SIP-disable requirement is unknown. Neither a private interface nor a runtime failure establishes that SIP must be disabled.",
+      "This review does not establish that SIP must be disabled; prior operation-specific restrictions and test results remain unchanged."
+    ],
+    "probe_results": [],
+    "evidence": [
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/apple-IOKit.private.modulemap",
+        "line_start": 43,
+        "line_end": 57,
+        "role": "static_interface"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/IOKitUser.xcodeproj--project.pbxproj",
+        "line_start": 2540,
+        "line_end": 2578,
+        "role": "static_interface"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/sdk-public-IOHIDEventSystemClient.h",
+        "line_start": 33,
+        "line_end": 115,
+        "role": "sdk_public_interface_scope"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/apple-HIDEventSystemClient.m",
+        "line_start": 263,
+        "line_end": 272,
+        "role": "static_interface"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/apple-HIDEventSystemClient.m",
+        "line_start": 8,
+        "line_end": 14,
+        "role": "private_header_import"
+      },
+      {
+        "path": "snapshots/27.2-26B118-arm64e/Cache/exports.tsv.gz",
+        "line_start": 227280,
+        "line_end": 227280,
+        "role": "archived_runtime_export_presence"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/apple-IOKit.private.modulemap",
+        "line_start": 1,
+        "line_end": 3,
+        "role": "explicit_private_module_identity"
+      }
+    ],
+    "source_urls": [
+      "https://raw.githubusercontent.com/apple-oss-distributions/IOKitUser/323ead896d04424f87184d8f6ff0cce811aab106/Modules/IOKit.private.modulemap",
+      "https://raw.githubusercontent.com/apple-oss-distributions/IOKitUser/323ead896d04424f87184d8f6ff0cce811aab106/IOKitUser.xcodeproj/project.pbxproj",
+      "https://raw.githubusercontent.com/apple-oss-distributions/IOHIDFamily/777ccd9698845aadf711e32d843c8c9b777431d9/HID/HIDEventSystemClient.m"
+    ],
+    "prior_findings": [
+      "core-catalog-067",
+      "core-overview-catalog-open-questions"
+    ],
+    "supersedes": []
+  },
+  {
+    "id": "classification-20261027-iokit-iohideventsystemclientcancel",
+    "title": "IOHIDEventSystemClientCancel: private classification assessment",
+    "finding_type": "overview",
+    "status": "static_analysis",
+    "summary": "Exact Apple source caller uses the hid/IOHIDEventSystemClient private interface. Apple positively assigns that header to IOKit.private.modulemap and PrivateHeaders/hid installation; the separate installed public hidsystem header exposes a narrower property/service interface. Classification combines exact usage with positive private-header build metadata, not SDK absence alone.",
+    "apis": [
+      {
+        "name": "IOHIDEventSystemClientCancel",
+        "framework": "IOKit",
+        "kind": "function",
+        "visibility": "private",
+        "sip_requirement": "unknown"
+      }
+    ],
+    "signatures": [],
+    "tested_contexts": [],
+    "analyzed_contexts": [
+      {
+        "build": null,
+        "version": null,
+        "architecture": null,
+        "scope": "Static review of pinned Apple source distributions downloaded 2026-10-27; not a macOS runtime probe."
+      },
+      {
+        "build": null,
+        "version": "27.0",
+        "architecture": null,
+        "scope": "Installed macOS SDK header/TBD reads only; SDK identity retained in sdk-SDKSettings.json."
+      }
+    ],
+    "restrictions": [
+      "No live probe was run; source release/commit context is not a tested macOS build.",
+      "SIP-disable requirement is unknown. Neither a private interface nor a runtime failure establishes that SIP must be disabled.",
+      "This review does not establish that SIP must be disabled; prior operation-specific restrictions and test results remain unchanged."
+    ],
+    "probe_results": [],
+    "evidence": [
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/apple-IOKit.private.modulemap",
+        "line_start": 43,
+        "line_end": 57,
+        "role": "static_interface"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/IOKitUser.xcodeproj--project.pbxproj",
+        "line_start": 2540,
+        "line_end": 2578,
+        "role": "static_interface"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/sdk-public-IOHIDEventSystemClient.h",
+        "line_start": 33,
+        "line_end": 115,
+        "role": "sdk_public_interface_scope"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/apple-HIDEventSystemClient.m",
+        "line_start": 274,
+        "line_end": 277,
+        "role": "static_interface"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/apple-HIDEventSystemClient.m",
+        "line_start": 8,
+        "line_end": 14,
+        "role": "private_header_import"
+      },
+      {
+        "path": "snapshots/27.2-26B118-arm64e/Cache/exports.tsv.gz",
+        "line_start": 227281,
+        "line_end": 227281,
+        "role": "archived_runtime_export_presence"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/apple-IOKit.private.modulemap",
+        "line_start": 1,
+        "line_end": 3,
+        "role": "explicit_private_module_identity"
+      }
+    ],
+    "source_urls": [
+      "https://raw.githubusercontent.com/apple-oss-distributions/IOKitUser/323ead896d04424f87184d8f6ff0cce811aab106/Modules/IOKit.private.modulemap",
+      "https://raw.githubusercontent.com/apple-oss-distributions/IOKitUser/323ead896d04424f87184d8f6ff0cce811aab106/IOKitUser.xcodeproj/project.pbxproj",
+      "https://raw.githubusercontent.com/apple-oss-distributions/IOHIDFamily/777ccd9698845aadf711e32d843c8c9b777431d9/HID/HIDEventSystemClient.m"
+    ],
+    "prior_findings": [
+      "core-catalog-067",
+      "core-overview-catalog-open-questions"
+    ],
+    "supersedes": []
+  },
+  {
+    "id": "classification-20261027-iokit-iohideventsystemclientcreate",
+    "title": "IOHIDEventSystemClientCreate: unknown classification assessment",
+    "finding_type": "overview",
+    "status": "static_analysis",
+    "summary": "The archive proves this export exists and records creation in the 26A428 working catalog, but the bounded Apple sources inspected do not contain its exact positive SPI declaration/caller. Apple exports empty hid client header files in the inspected IOKitUser revisions. The private header family and public-SDK absence alone are not promoted to an exact classification.",
+    "apis": [
+      {
+        "name": "IOHIDEventSystemClientCreate",
+        "framework": "IOKit",
+        "kind": "function",
+        "visibility": "unknown",
+        "sip_requirement": "unknown"
+      }
+    ],
+    "signatures": [],
+    "tested_contexts": [],
+    "analyzed_contexts": [
+      {
+        "build": null,
+        "version": null,
+        "architecture": null,
+        "scope": "Static review of pinned Apple source distributions downloaded 2026-10-27; not a macOS runtime probe."
+      },
+      {
+        "build": null,
+        "version": "27.0",
+        "architecture": null,
+        "scope": "Installed macOS SDK header/TBD reads only; SDK identity retained in sdk-SDKSettings.json."
+      }
+    ],
+    "restrictions": [
+      "No live probe was run; source release/commit context is not a tested macOS build.",
+      "SIP-disable requirement is unknown. Neither a private interface nor a runtime failure establishes that SIP must be disabled.",
+      "Existing recorded 26A428 creation result remains historical context. It neither verifies event delivery nor establishes public API status.",
+      "This review does not establish that SIP must be disabled; prior operation-specific restrictions and test results remain unchanged."
+    ],
+    "probe_results": [],
+    "evidence": [
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/apple-IOKit.private.modulemap",
+        "line_start": 43,
+        "line_end": 57,
+        "role": "static_interface"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/IOKitUser.xcodeproj--project.pbxproj",
+        "line_start": 2540,
+        "line_end": 2578,
+        "role": "static_interface"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/sdk-public-IOHIDEventSystemClient.h",
+        "line_start": 33,
+        "line_end": 115,
+        "role": "sdk_public_interface_scope"
+      },
+      {
+        "path": "research/private-apis/privateapi.md",
+        "line_start": 1027,
+        "line_end": 1037,
+        "role": "historical_declaration_claim"
+      },
+      {
+        "path": "research/private-apis/workingapi.md",
+        "line_start": 269,
+        "line_end": 271,
+        "role": "historical_probe_report"
+      },
+      {
+        "path": "snapshots/27.2-26B118-arm64e/Cache/exports.tsv.gz",
+        "line_start": 227285,
+        "line_end": 227285,
+        "role": "archived_runtime_export_presence"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/apple-IOKit.private.modulemap",
+        "line_start": 1,
+        "line_end": 3,
+        "role": "explicit_private_module_identity"
+      }
+    ],
+    "source_urls": [
+      "https://raw.githubusercontent.com/apple-oss-distributions/IOKitUser/323ead896d04424f87184d8f6ff0cce811aab106/Modules/IOKit.private.modulemap",
+      "https://raw.githubusercontent.com/apple-oss-distributions/IOKitUser/323ead896d04424f87184d8f6ff0cce811aab106/IOKitUser.xcodeproj/project.pbxproj"
+    ],
+    "prior_findings": [
+      "core-catalog-067",
+      "core-overview-catalog-open-questions",
+      "core-probe-extended-271"
+    ],
+    "supersedes": []
+  },
+  {
+    "id": "classification-20261027-iokit-iohideventsystemclientregistereventblock",
+    "title": "IOHIDEventSystemClientRegisterEventBlock: private classification assessment",
+    "finding_type": "overview",
+    "status": "static_analysis",
+    "summary": "Exact Apple source caller uses the hid/IOHIDEventSystemClient private interface. Apple positively assigns that header to IOKit.private.modulemap and PrivateHeaders/hid installation; the separate installed public hidsystem header exposes a narrower property/service interface. Classification combines exact usage with positive private-header build metadata, not SDK absence alone.",
+    "apis": [
+      {
+        "name": "IOHIDEventSystemClientRegisterEventBlock",
+        "framework": "IOKit",
+        "kind": "function",
+        "visibility": "private",
+        "sip_requirement": "unknown"
+      }
+    ],
+    "signatures": [],
+    "tested_contexts": [],
+    "analyzed_contexts": [
+      {
+        "build": null,
+        "version": null,
+        "architecture": null,
+        "scope": "Static review of pinned Apple source distributions downloaded 2026-10-27; not a macOS runtime probe."
+      },
+      {
+        "build": null,
+        "version": "27.0",
+        "architecture": null,
+        "scope": "Installed macOS SDK header/TBD reads only; SDK identity retained in sdk-SDKSettings.json."
+      }
+    ],
+    "restrictions": [
+      "No live probe was run; source release/commit context is not a tested macOS build.",
+      "SIP-disable requirement is unknown. Neither a private interface nor a runtime failure establishes that SIP must be disabled.",
+      "Apple monitor call supplies four arguments (client, block, target, refcon), whereas preserved catalog privateapi.md:1032 supplies two. This static call-site discrepancy is not a complete replacement ABI declaration. Preserve the historical signature as a claim requiring correction/review.",
+      "This review does not establish that SIP must be disabled; prior operation-specific restrictions and test results remain unchanged."
+    ],
+    "probe_results": [],
+    "evidence": [
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/apple-IOKit.private.modulemap",
+        "line_start": 43,
+        "line_end": 57,
+        "role": "static_interface"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/IOKitUser.xcodeproj--project.pbxproj",
+        "line_start": 2540,
+        "line_end": 2578,
+        "role": "static_interface"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/sdk-public-IOHIDEventSystemClient.h",
+        "line_start": 33,
+        "line_end": 115,
+        "role": "sdk_public_interface_scope"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/apple-IOHIDEventSystemMonitor.c",
+        "line_start": 757,
+        "line_end": 766,
+        "role": "static_interface"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/apple-IOHIDEventSystemMonitor.c",
+        "line_start": 8,
+        "line_end": 14,
+        "role": "private_header_import"
+      },
+      {
+        "path": "research/private-apis/privateapi.md",
+        "line_start": 1031,
+        "line_end": 1035,
+        "role": "historical_signature_claim"
+      },
+      {
+        "path": "snapshots/27.2-26B118-arm64e/Cache/exports.tsv.gz",
+        "line_start": 227293,
+        "line_end": 227293,
+        "role": "archived_runtime_export_presence"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/apple-IOKit.private.modulemap",
+        "line_start": 1,
+        "line_end": 3,
+        "role": "explicit_private_module_identity"
+      }
+    ],
+    "source_urls": [
+      "https://raw.githubusercontent.com/apple-oss-distributions/IOKitUser/323ead896d04424f87184d8f6ff0cce811aab106/Modules/IOKit.private.modulemap",
+      "https://raw.githubusercontent.com/apple-oss-distributions/IOKitUser/323ead896d04424f87184d8f6ff0cce811aab106/IOKitUser.xcodeproj/project.pbxproj",
+      "https://raw.githubusercontent.com/apple-oss-distributions/IOHIDFamily/777ccd9698845aadf711e32d843c8c9b777431d9/tools/IOHIDEventSystemMonitor.c"
+    ],
+    "prior_findings": [
+      "core-catalog-067",
+      "core-overview-catalog-open-questions"
+    ],
+    "supersedes": []
+  },
+  {
+    "id": "classification-20261027-iokit-iohideventsystemclientschedulewithdispatchqueue",
+    "title": "IOHIDEventSystemClientScheduleWithDispatchQueue: private classification assessment",
+    "finding_type": "overview",
+    "status": "static_analysis",
+    "summary": "Exact Apple source caller uses the hid/IOHIDEventSystemClient private interface. Apple positively assigns that header to IOKit.private.modulemap and PrivateHeaders/hid installation; the separate installed public hidsystem header exposes a narrower property/service interface. Classification combines exact usage with positive private-header build metadata, not SDK absence alone.",
+    "apis": [
+      {
+        "name": "IOHIDEventSystemClientScheduleWithDispatchQueue",
+        "framework": "IOKit",
+        "kind": "function",
+        "visibility": "private",
+        "sip_requirement": "unknown"
+      }
+    ],
+    "signatures": [],
+    "tested_contexts": [],
+    "analyzed_contexts": [
+      {
+        "build": null,
+        "version": null,
+        "architecture": null,
+        "scope": "Static review of pinned Apple source distributions downloaded 2026-10-27; not a macOS runtime probe."
+      },
+      {
+        "build": null,
+        "version": "27.0",
+        "architecture": null,
+        "scope": "Installed macOS SDK header/TBD reads only; SDK identity retained in sdk-SDKSettings.json."
+      }
+    ],
+    "restrictions": [
+      "No live probe was run; source release/commit context is not a tested macOS build.",
+      "SIP-disable requirement is unknown. Neither a private interface nor a runtime failure establishes that SIP must be disabled.",
+      "The exact caller is pinned historical IOHIDFamily-1446.40.16 source; current 26B118 archive presence is separate evidence and does not revalidate its scheduling behavior.",
+      "This review does not establish that SIP must be disabled; prior operation-specific restrictions and test results remain unchanged."
+    ],
+    "probe_results": [],
+    "evidence": [
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/apple-IOKit.private.modulemap",
+        "line_start": 43,
+        "line_end": 57,
+        "role": "static_interface"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/IOKitUser.xcodeproj--project.pbxproj",
+        "line_start": 2540,
+        "line_end": 2578,
+        "role": "static_interface"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/sdk-public-IOHIDEventSystemClient.h",
+        "line_start": 33,
+        "line_end": 115,
+        "role": "sdk_public_interface_scope"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/apple-1446.40.16-TestIOHIDSystemIdleTime.m",
+        "line_start": 60,
+        "line_end": 70,
+        "role": "static_interface"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/apple-1446.40.16-TestIOHIDSystemIdleTime.m",
+        "line_start": 8,
+        "line_end": 14,
+        "role": "private_header_import"
+      },
+      {
+        "path": "snapshots/27.2-26B118-arm64e/Cache/exports.tsv.gz",
+        "line_start": 227302,
+        "line_end": 227302,
+        "role": "archived_runtime_export_presence"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/apple-IOKit.private.modulemap",
+        "line_start": 1,
+        "line_end": 3,
+        "role": "explicit_private_module_identity"
+      }
+    ],
+    "source_urls": [
+      "https://raw.githubusercontent.com/apple-oss-distributions/IOKitUser/323ead896d04424f87184d8f6ff0cce811aab106/Modules/IOKit.private.modulemap",
+      "https://raw.githubusercontent.com/apple-oss-distributions/IOKitUser/323ead896d04424f87184d8f6ff0cce811aab106/IOKitUser.xcodeproj/project.pbxproj",
+      "https://raw.githubusercontent.com/apple-oss-distributions/IOHIDFamily/9bffb7cdc7a8fa18fd6c2d84b35455b67d40a7f0/IOHIDFamilyUnitTests/TestIOHIDSystemIdleTime.m"
+    ],
+    "prior_findings": [
+      "core-catalog-067",
+      "core-overview-catalog-open-questions"
+    ],
+    "supersedes": []
+  },
+  {
+    "id": "classification-20261027-quartzcore-cadisplaylink",
+    "title": "CADisplayLink: public classification assessment",
+    "finding_type": "overview",
+    "status": "static_analysis",
+    "summary": "Exact class declaration is present in the installed QuartzCore public CADisplayLink.h, including macOS availability, and Apple public documentation identifies c:objc(cs)CADisplayLink.",
+    "apis": [
+      {
+        "name": "CADisplayLink",
+        "framework": "QuartzCore",
+        "kind": "type",
+        "visibility": "public",
+        "sip_requirement": "unknown"
+      }
+    ],
+    "signatures": [],
+    "tested_contexts": [],
+    "analyzed_contexts": [
+      {
+        "build": "26B118",
+        "version": "27.2",
+        "architecture": "arm64e",
+        "scope": "Static installed SDK 27.0 public-header and current Apple documentation inspection, 2026-10-27; no runtime API calls.",
+        "sdk_version": "27.0",
+        "xcode_version": "27.0",
+        "xcode_build": "27A5209h",
+        "documentation_retrieved_on": "2026-10-27"
+      }
+    ],
+    "restrictions": [
+      "Static classification only; no API invocation or fresh behavior verification, and no SIP change or requirement was tested.",
+      "This classification covers the class identity only; it does not classify private methods, properties, ivars or SPI on that public class as public.",
+      "This review does not establish that SIP must be disabled; prior operation-specific restrictions and test results remain unchanged."
+    ],
+    "probe_results": [],
+    "evidence": [
+      {
+        "path": "research/classification/2026-10-27/public-graphics/sdk-declarations.txt",
+        "line_start": 15,
+        "line_end": 27,
+        "role": "public_sdk_declaration"
+      },
+      {
+        "path": "research/classification/2026-10-27/public-graphics/official-declarations.txt",
+        "line_start": 10,
+        "line_end": 17,
+        "role": "official_public_documentation"
+      }
+    ],
+    "source_urls": [
+      "https://developer.apple.com/documentation/quartzcore/cadisplaylink",
+      "https://developer.apple.com/tutorials/data/documentation/quartzcore/cadisplaylink.json"
+    ],
+    "prior_findings": [
+      "spaces-gesture-physics"
+    ],
+    "supersedes": []
+  },
+  {
+    "id": "classification-20261027-quartzcore-calayer",
+    "title": "CALayer: public classification assessment",
+    "finding_type": "overview",
+    "status": "static_analysis",
+    "summary": "Exact class declaration is present in the installed QuartzCore public CALayer.h and Apple public documentation identifies c:objc(cs)CALayer.",
+    "apis": [
+      {
+        "name": "CALayer",
+        "framework": "QuartzCore",
+        "kind": "type",
+        "visibility": "public",
+        "sip_requirement": "unknown"
+      }
+    ],
+    "signatures": [],
+    "tested_contexts": [],
+    "analyzed_contexts": [
+      {
+        "build": "26B118",
+        "version": "27.2",
+        "architecture": "arm64e",
+        "scope": "Static installed SDK 27.0 public-header and current Apple documentation inspection, 2026-10-27; no runtime API calls.",
+        "sdk_version": "27.0",
+        "xcode_version": "27.0",
+        "xcode_build": "27A5209h",
+        "documentation_retrieved_on": "2026-10-27"
+      }
+    ],
+    "restrictions": [
+      "Static classification only; no API invocation or fresh behavior verification, and no SIP change or requirement was tested.",
+      "This classification covers the class identity only; it does not classify private methods, properties, ivars or SPI on that public class as public.",
+      "This review does not establish that SIP must be disabled; prior operation-specific restrictions and test results remain unchanged."
+    ],
+    "probe_results": [],
+    "evidence": [
+      {
+        "path": "research/classification/2026-10-27/public-graphics/sdk-declarations.txt",
+        "line_start": 29,
+        "line_end": 41,
+        "role": "public_sdk_declaration"
+      },
+      {
+        "path": "research/classification/2026-10-27/public-graphics/official-declarations.txt",
+        "line_start": 19,
+        "line_end": 26,
+        "role": "official_public_documentation"
+      }
+    ],
+    "source_urls": [
+      "https://developer.apple.com/documentation/quartzcore/calayer",
+      "https://developer.apple.com/tutorials/data/documentation/quartzcore/calayer.json"
+    ],
+    "prior_findings": [
+      "spaces-vertical-adaptation-proposal"
+    ],
+    "supersedes": []
+  }
+]

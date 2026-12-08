@@ -1,0 +1,14 @@
+182b07584	pacibsp
+182b07588	stp x29,x30,[sp, #-0x10]!
+182b0758c	mov x29,sp
+182b07590	bl 0x182b226ac
+182b07594	adrp x2,0x1e225d000
+182b07598	add x2,x2,#0x4d0
+182b0759c	mov x0,#0x0
+182b075a0	mov w1,#0x0
+182b075a4	ldp x29,x30,[sp], #0x10
+182b075a8	autibsp
+182b075ac	eor x16,x30,x30, LSL #0x1
+182b075b0	tbz x16,#0x3e,0x182b075b8
+182b075b4	brk #0xc471
+182b075b8	b 0x18293c7dc

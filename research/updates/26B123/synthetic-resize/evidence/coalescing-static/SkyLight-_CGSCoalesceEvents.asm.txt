@@ -1,0 +1,165 @@
+
+/Users/barut/macOS-API-Research/snapshots/27.2-26B123-arm64e/Binaries/SkyLight:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+00000001826a2a98 <_CGSCoalesceEvents>:
+1826a2a98: d503237f    	pacibsp
+1826a2a9c: a9bd57f6    	stp	x22, x21, [sp, #-0x30]!
+1826a2aa0: a9014ff4    	stp	x20, x19, [sp, #0x10]
+1826a2aa4: a9027bfd    	stp	x29, x30, [sp, #0x20]
+1826a2aa8: 910083fd    	add	x29, sp, #0x20
+1826a2aac: aa0003f3    	mov	x19, x0
+1826a2ab0: 52800000    	mov	w0, #0x0                ; =0
+1826a2ab4: b40011f3    	cbz	x19, 0x1826a2cf0 <_CGSCoalesceEvents+0x258>
+1826a2ab8: aa0103f4    	mov	x20, x1
+1826a2abc: b40011a1    	cbz	x1, 0x1826a2cf0 <_CGSCoalesceEvents+0x258>
+1826a2ac0: b9400a88    	ldr	w8, [x20, #0x8]
+1826a2ac4: b9400a69    	ldr	w9, [x19, #0x8]
+1826a2ac8: 6b09011f    	cmp	w8, w9
+1826a2acc: 54001101    	b.ne	0x1826a2cec <_CGSCoalesceEvents+0x254>
+1826a2ad0: 7100751f    	cmp	w8, #0x1d
+1826a2ad4: 54001028    	b.hi	0x1826a2cd8 <_CGSCoalesceEvents+0x240>
+1826a2ad8: 52800029    	mov	w9, #0x1                ; =1
+1826a2adc: 1ac82129    	lsl	w9, w9, w8
+1826a2ae0: 52801c0a    	mov	w10, #0xe0              ; =224
+1826a2ae4: 72a1000a    	movk	w10, #0x800, lsl #16
+1826a2ae8: 6a0a013f    	tst	w9, w10
+1826a2aec: 540001e0    	b.eq	0x1826a2b28 <_CGSCoalesceEvents+0x90>
+1826a2af0: 79412a68    	ldrh	w8, [x19, #0x94]
+1826a2af4: 79412a89    	ldrh	w9, [x20, #0x94]
+1826a2af8: 0b080135    	add	w21, w9, w8
+1826a2afc: 79412e68    	ldrh	w8, [x19, #0x96]
+1826a2b00: 79412e89    	ldrh	w9, [x20, #0x96]
+1826a2b04: 0b080136    	add	w22, w9, w8
+1826a2b08: aa1303e0    	mov	x0, x19
+1826a2b0c: 940007e1    	bl	0x1826a4a90 <_CGSEventReclaimObjects>
+1826a2b10: aa1303e0    	mov	x0, x19
+1826a2b14: aa1403e1    	mov	x1, x20
+1826a2b18: 97ffe935    	bl	0x18269cfec <_CGSDeepCopyEventRecord>
+1826a2b1c: 79012a75    	strh	w21, [x19, #0x94]
+1826a2b20: 79012e76    	strh	w22, [x19, #0x96]
+1826a2b24: 14000051    	b	0x1826a2c68 <_CGSCoalesceEvents+0x1d0>
+1826a2b28: 52a2080a    	mov	w10, #0x10400000        ; =272629760
+1826a2b2c: 6a0a013f    	tst	w9, w10
+1826a2b30: 54000a40    	b.eq	0x1826a2c78 <_CGSCoalesceEvents+0x1e0>
+1826a2b34: b940ba88    	ldr	w8, [x20, #0xb8]
+1826a2b38: b940ba69    	ldr	w9, [x19, #0xb8]
+1826a2b3c: 12000108    	and	w8, w8, #0x1
+1826a2b40: 2a090108    	orr	w8, w8, w9
+1826a2b44: b900ba68    	str	w8, [x19, #0xb8]
+1826a2b48: b9409288    	ldr	w8, [x20, #0x90]
+1826a2b4c: 29522a69    	ldp	w9, w10, [x19, #0x90]
+1826a2b50: 0b08012b    	add	w11, w9, w8
+1826a2b54: b900926b    	str	w11, [x19, #0x90]
+1826a2b58: b9409688    	ldr	w8, [x20, #0x94]
+1826a2b5c: 0b080149    	add	w9, w10, w8
+1826a2b60: b9009669    	str	w9, [x19, #0x94]
+1826a2b64: b9409a88    	ldr	w8, [x20, #0x98]
+1826a2b68: b9409a6a    	ldr	w10, [x19, #0x98]
+1826a2b6c: 0b080148    	add	w8, w10, w8
+1826a2b70: b9009a68    	str	w8, [x19, #0x98]
+1826a2b74: b940ba8a    	ldr	w10, [x20, #0xb8]
+1826a2b78: 3608006a    	tbz	w10, #0x1, 0x1826a2b84 <_CGSCoalesceEvents+0xec>
+1826a2b7c: 7941128c    	ldrh	w12, [x20, #0x88]
+1826a2b80: 3400020c    	cbz	w12, 0x1826a2bc0 <_CGSCoalesceEvents+0x128>
+1826a2b84: 3100057f    	cmn	w11, #0x1
+1826a2b88: 1a9fd7ec    	cset	w12, gt
+1826a2b8c: 72003d7f    	tst	w11, #0xffff
+1826a2b90: 1a9f17ed    	cset	w13, eq
+1826a2b94: 1a9f158c    	csinc	w12, w12, wzr, ne
+1826a2b98: 5200018c    	eor	w12, w12, #0x1
+1826a2b9c: 0b4b418c    	add	w12, w12, w11, lsr #16
+1826a2ba0: 72003d9f    	tst	w12, #0xffff
+1826a2ba4: 1a9f05ad    	csinc	w13, w13, wzr, eq
+1826a2ba8: 131f7d6b    	asr	w11, w11, #31
+1826a2bac: 3200016b    	orr	w11, w11, #0x1
+1826a2bb0: 710001bf    	cmp	w13, #0x0
+1826a2bb4: 1a8b118b    	csel	w11, w12, w11, ne
+1826a2bb8: 7901126b    	strh	w11, [x19, #0x88]
+1826a2bbc: 3608006a    	tbz	w10, #0x1, 0x1826a2bc8 <_CGSCoalesceEvents+0x130>
+1826a2bc0: 7941168b    	ldrh	w11, [x20, #0x8a]
+1826a2bc4: 3400020b    	cbz	w11, 0x1826a2c04 <_CGSCoalesceEvents+0x16c>
+1826a2bc8: 3100053f    	cmn	w9, #0x1
+1826a2bcc: 1a9fd7eb    	cset	w11, gt
+1826a2bd0: 72003d3f    	tst	w9, #0xffff
+1826a2bd4: 1a9f17ec    	cset	w12, eq
+1826a2bd8: 1a9f156b    	csinc	w11, w11, wzr, ne
+1826a2bdc: 5200016b    	eor	w11, w11, #0x1
+1826a2be0: 0b49416b    	add	w11, w11, w9, lsr #16
+1826a2be4: 72003d7f    	tst	w11, #0xffff
+1826a2be8: 1a9f058c    	csinc	w12, w12, wzr, eq
+1826a2bec: 131f7d29    	asr	w9, w9, #31
+1826a2bf0: 32000129    	orr	w9, w9, #0x1
+1826a2bf4: 7100019f    	cmp	w12, #0x0
+1826a2bf8: 1a891169    	csel	w9, w11, w9, ne
+1826a2bfc: 79011669    	strh	w9, [x19, #0x8a]
+1826a2c00: 3608006a    	tbz	w10, #0x1, 0x1826a2c0c <_CGSCoalesceEvents+0x174>
+1826a2c04: 79411a89    	ldrh	w9, [x20, #0x8c]
+1826a2c08: 340001a9    	cbz	w9, 0x1826a2c3c <_CGSCoalesceEvents+0x1a4>
+1826a2c0c: 7100011f    	cmp	w8, #0x0
+1826a2c10: 1a9fa7e9    	cset	w9, lt
+1826a2c14: 72003d0a    	ands	w10, w8, #0xffff
+1826a2c18: 1a8903e9    	csel	w9, wzr, w9, eq
+1826a2c1c: 0b484129    	add	w9, w9, w8, lsr #16
+1826a2c20: 79011a69    	strh	w9, [x19, #0x8c]
+1826a2c24: 340000ca    	cbz	w10, 0x1826a2c3c <_CGSCoalesceEvents+0x1a4>
+1826a2c28: 72003d3f    	tst	w9, #0xffff
+1826a2c2c: 54000081    	b.ne	0x1826a2c3c <_CGSCoalesceEvents+0x1a4>
+1826a2c30: 131f7d08    	asr	w8, w8, #31
+1826a2c34: 32000108    	orr	w8, w8, #0x1
+1826a2c38: 79011a68    	strh	w8, [x19, #0x8c]
+1826a2c3c: b9409e88    	ldr	w8, [x20, #0x9c]
+1826a2c40: 2953aa69    	ldp	w9, w10, [x19, #0x9c]
+1826a2c44: 0b080128    	add	w8, w9, w8
+1826a2c48: b9009e68    	str	w8, [x19, #0x9c]
+1826a2c4c: b940a288    	ldr	w8, [x20, #0xa0]
+1826a2c50: 0b080148    	add	w8, w10, w8
+1826a2c54: b900a268    	str	w8, [x19, #0xa0]
+1826a2c58: b940a688    	ldr	w8, [x20, #0xa4]
+1826a2c5c: b940a669    	ldr	w9, [x19, #0xa4]
+1826a2c60: 0b080128    	add	w8, w9, w8
+1826a2c64: b900a668    	str	w8, [x19, #0xa4]
+1826a2c68: f9401a88    	ldr	x8, [x20, #0x30]
+1826a2c6c: f9001a68    	str	x8, [x19, #0x30]
+1826a2c70: 52800020    	mov	w0, #0x1                ; =1
+1826a2c74: 1400001f    	b	0x1826a2cf0 <_CGSCoalesceEvents+0x258>
+1826a2c78: 7100751f    	cmp	w8, #0x1d
+1826a2c7c: 540002e1    	b.ne	0x1826a2cd8 <_CGSCoalesceEvents+0x240>
+1826a2c80: b9408a68    	ldr	w8, [x19, #0x88]
+1826a2c84: b9408a89    	ldr	w9, [x20, #0x88]
+1826a2c88: 6b09011f    	cmp	w8, w9
+1826a2c8c: 54000301    	b.ne	0x1826a2cec <_CGSCoalesceEvents+0x254>
+1826a2c90: 7100151f    	cmp	w8, #0x5
+1826a2c94: 54000360    	b.eq	0x1826a2d00 <_CGSCoalesceEvents+0x268>
+1826a2c98: 71001d1f    	cmp	w8, #0x7
+1826a2c9c: 54000320    	b.eq	0x1826a2d00 <_CGSCoalesceEvents+0x268>
+1826a2ca0: 7100211f    	cmp	w8, #0x8
+1826a2ca4: 54000241    	b.ne	0x1826a2cec <_CGSCoalesceEvents+0x254>
+1826a2ca8: bd40a680    	ldr	s0, [x20, #0xa4]
+1826a2cac: 2d548a61    	ldp	s1, s2, [x19, #0xa4]
+1826a2cb0: 1e212800    	fadd	s0, s0, s1
+1826a2cb4: bd00a660    	str	s0, [x19, #0xa4]
+1826a2cb8: bd40aa80    	ldr	s0, [x20, #0xa8]
+1826a2cbc: 1e222800    	fadd	s0, s0, s2
+1826a2cc0: bd00aa60    	str	s0, [x19, #0xa8]
+1826a2cc4: bd40ae80    	ldr	s0, [x20, #0xac]
+1826a2cc8: bd40ae61    	ldr	s1, [x19, #0xac]
+1826a2ccc: 1e212800    	fadd	s0, s0, s1
+1826a2cd0: bd00ae60    	str	s0, [x19, #0xac]
+1826a2cd4: 17ffffe5    	b	0x1826a2c68 <_CGSCoalesceEvents+0x1d0>
+1826a2cd8: aa1303e0    	mov	x0, x19
+1826a2cdc: 9400076d    	bl	0x1826a4a90 <_CGSEventReclaimObjects>
+1826a2ce0: aa1303e0    	mov	x0, x19
+1826a2ce4: aa1403e1    	mov	x1, x20
+1826a2ce8: 97ffe8c1    	bl	0x18269cfec <_CGSDeepCopyEventRecord>
+1826a2cec: 52800000    	mov	w0, #0x0                ; =0
+1826a2cf0: a9427bfd    	ldp	x29, x30, [sp, #0x20]
+1826a2cf4: a9414ff4    	ldp	x20, x19, [sp, #0x10]
+1826a2cf8: a8c357f6    	ldp	x22, x21, [sp], #0x30
+1826a2cfc: d65f0fff    	retab
+1826a2d00: bd40a680    	ldr	s0, [x20, #0xa4]
+1826a2d04: bd40a661    	ldr	s1, [x19, #0xa4]
+1826a2d08: 1e212800    	fadd	s0, s0, s1
+1826a2d0c: bd00a660    	str	s0, [x19, #0xa4]
+1826a2d10: 17ffffd6    	b	0x1826a2c68 <_CGSCoalesceEvents+0x1d0>

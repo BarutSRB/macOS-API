@@ -1,0 +1,223 @@
+{
+  "context": {
+    "version": "27.3",
+    "build": "26C5035r",
+    "cache_architecture": "arm64e",
+    "helpers": "arm64 Mach-O executables (see binary-identities.json)",
+    "sip": "enabled",
+    "date": "2026-11-04",
+    "omniwm_head": "42a11f1497b6487f1792b0b3f61a45de59effc7c",
+    "claude_live_review": "provider safeguards error; no technical reply or approval",
+    "independent_review": "one Codex source/evidence reviewer"
+  },
+  "displays": [
+    {
+      "id": 3,
+      "name": "VG27A",
+      "gainmap_support": true,
+      "centerhud_rectangles": {
+        "_centerHUDDefaultFrame": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "_centerHUDHardwareFrame": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "_centerHUDMinimalObstructionFrame": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "name": "INSIGNIA-TV",
+      "gainmap_support": true,
+      "centerhud_rectangles": {
+        "_centerHUDDefaultFrame": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "_centerHUDHardwareFrame": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "_centerHUDMinimalObstructionFrame": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "hardware_predicate": {
+    "symbol": "MGIsDeviceOneOfType",
+    "calling_contract": "one fixed pointer followed by three true variadic pointers and null terminator",
+    "operation": "gainmap_device_whitelist",
+    "identifier_provenance": "exact four 20-byte constants used by current QuartzCore CADeviceSupportsHWGainMap initializer",
+    "device_matches_backend_identifiers": false,
+    "identifier_count": 4,
+    "scope": "read-only predicate in ordinary process; no forced flags/settings; WindowServer cached byte not read",
+    "pid": 17450
+  },
+  "windows": {
+    "owner_pid": 16544,
+    "controller_pid": 16545,
+    "owner_cid": 861211,
+    "controller_cid": 622075,
+    "window_ids": [
+      1013,
+      1014
+    ],
+    "accessibility_role": "AXHelpTag; existing OmniWM unconditional exclusion",
+    "primary_flag_cases": 12,
+    "additional_flag_submissions": 3,
+    "total_flag_submissions": 15,
+    "own_primary_cases": 6,
+    "foreign_primary_cases": 6,
+    "native_differences": [],
+    "cg_differences": [],
+    "primary_case_capture_hashes": [
+      "bf6600a7d447a40eb87364998ae09bdc3abbac769520a9a662d373e6f5fce7cb"
+    ],
+    "layer_mode_cases": 6,
+    "layer_capture_hashes": [
+      "bf6600a7d447a40eb87364998ae09bdc3abbac769520a9a662d373e6f5fce7cb"
+    ],
+    "capture_files": 21,
+    "pixel_control_changed": true,
+    "pixel_control_restored": true,
+    "native_control_changed_frame": [
+      80,
+      120,
+      364,
+      272
+    ],
+    "native_control_restored_frame": [
+      80,
+      120,
+      340,
+      272
+    ],
+    "gainmap_flag_readback": "not available",
+    "hardware_scanout": "not measured",
+    "cleanup": [
+      {
+        "pid": 16545,
+        "exit_code": 0,
+        "closed_owned_windows": 0
+      },
+      {
+        "pid": 16544,
+        "exit_code": 0,
+        "closed_owned_windows": 2
+      }
+    ]
+  },
+  "touch": {
+    "private_entitlement_absent": true,
+    "generic_ndr_match": false,
+    "native_receiver_status": 1002,
+    "receiver_specific_interpretation": "denied on known current-build native-write layout; see probes/touch-reply-analysis.json",
+    "public_wrapper_calls": [
+      {
+        "enabled": false,
+        "transport_status": 0
+      },
+      {
+        "enabled": true,
+        "transport_status": 0
+      }
+    ],
+    "accepted_state_change_demonstrated": false,
+    "global_touch_state_readback": "not available"
+  },
+  "edge_trait": {
+    "allocation_contract": "Swift runtime allocBox chooses value size/alignment and release destroys initialized value",
+    "calling_contract": "Swift indirect result, not a C pointer-returning getter",
+    "operation": "edge_swipe_trait_value",
+    "scope": "trait value only; no recognizer registration, global gestures, input or window changes",
+    "constructed_and_destroyed": true,
+    "metadata_complete": true,
+    "pid": 15859
+  },
+  "intersector": {
+    "operation": "local_alpha_mask_intersection",
+    "passed": true,
+    "scope": "newly functional implementation using local generated bitmap only; no foreign window, input or display mutation",
+    "input": {
+      "threshold": 0.5,
+      "opaque_rect": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "seed": [
+        16,
+        16
+      ],
+      "width": 64,
+      "height": 64,
+      "format": 1111970369
+    },
+    "pid": 16641,
+    "cases": [
+      {
+        "serialized_bytes": 20,
+        "outside_hit": false,
+        "filled_mask": false,
+        "passed": true,
+        "top_rect": [
+          16,
+          16,
+          1,
+          1
+        ],
+        "decoded_outside_hit": false,
+        "inside_hit": false,
+        "root_count": 1,
+        "built": true,
+        "decoded_inside_hit": false
+      },
+      {
+        "serialized_bytes": 28,
+        "outside_hit": false,
+        "filled_mask": true,
+        "passed": true,
+        "top_rect": [
+          16,
+          16,
+          16,
+          16
+        ],
+        "decoded_outside_hit": false,
+        "inside_hit": true,
+        "root_count": 1,
+        "built": true,
+        "decoded_inside_hit": true
+      }
+    ]
+  },
+  "raw_evidence_hashes": {
+    "runs/pilot-02/observations.json": "610485f05d21ae81df5bb6e68cab8a5645757823f7a33cc6e58f452d4f403c9a",
+    "runs/windows-04/results.json": "c6f588cc367aa752a6612d209739f05f95eb7768a874559c4f96ea6de275f28f",
+    "runs/touch-03/observations.json": "ea893db3ed5aaaa93aaf2657766a3f2f083c2a745e5b705d4b9c5fb703f837e6",
+    "runs/touch-wrapper-01/observations.json": "0bd4c802ec9ed2b4bfc66bb3e855cd918b8806c1adb11a6b1a0816a9ae5fb5d9",
+    "runs/trait-01/observations.json": "8b0e89b37bd81fd651f6be87d058e01e04f3d7b49b7401f76853ddd14eac817e",
+    "runs/intersector-01/observations.json": "45c00a0ca57af637625b396b3e61f112cb826c50c3e2dc79d77aa248b61d9543",
+    "runs/hardware-01/observations.json": "3f6de1ba2f811949b4105164bedaebf04e9015ff3720a6b329de8c142bcc1409"
+  }
+}

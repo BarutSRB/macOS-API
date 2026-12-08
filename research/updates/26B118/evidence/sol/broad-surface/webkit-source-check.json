@@ -1,0 +1,29 @@
+{
+  "repository": "/Users/barut/OmniWM/OmniWM",
+  "head": "00ef6a69878da391fa3c86536419e9781c30ddfb",
+  "command": [
+    "rg",
+    "-n",
+    "WebKit|RCPEventStreamComposer|WKPressGestureRecognizer|_wk_drag",
+    "Package.swift",
+    "Sources",
+    "Tests"
+  ],
+  "exit_code": 0,
+  "stdout": "Sources/OmniWM/Core/Clipboard/ClipboardHistoryPasteboard.swift:25:        \"com.apple.WebKit.custom-pasteboard-data\",\n",
+  "stderr": "",
+  "interpretation": "At OmniWM 00ef6a69878da391fa3c86536419e9781c30ddfb, the broad query finds only a clipboard pasteboard-type string at ClipboardHistoryPasteboard.swift:25. The symbol/import/linkage query returns exit 1 with no matches in Package.swift, Sources or Tests; this bounded source search found no WebKit/RCP API usage.",
+  "specific_usage_query": {
+    "command": [
+      "rg",
+      "-n",
+      "RCPEventStreamComposer|WKPressGestureRecognizer|_wk_drag|import[[:space:]]+WebKit|linkedFramework\\(\"WebKit\"",
+      "Package.swift",
+      "Sources",
+      "Tests"
+    ],
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": ""
+  }
+}

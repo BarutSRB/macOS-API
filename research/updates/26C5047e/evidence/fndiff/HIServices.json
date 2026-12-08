@@ -1,0 +1,2210 @@
+{
+ "image": "HIServices",
+ "functions_old": 1905,
+ "functions_new": 2067,
+ "unnamed_old": 12,
+ "unnamed_new": 12,
+ "anchors": 1703,
+ "paired": 1903,
+ "unchanged": 1782,
+ "unchanged_with_unresolved_refs": 1256,
+ "unresolved_refs_in_unchanged": 8505,
+ "external_refs_old": 1193,
+ "external_refs_resolved_old": 2,
+ "external_refs_new": 1223,
+ "external_refs_resolved_new": 1,
+ "imports_added": [
+  "_CFErrorGetCode",
+  "_SecTaskCopyTeamIdentifier",
+  "__CFMessagePortCreateLocalEx",
+  "_arc4random_buf",
+  "_audit_token_to_pidversion",
+  "_clock_gettime_nsec_np",
+  "_csops_audittoken",
+  "_dispatch_queue_attr_make_with_qos_class",
+  "_notify_register_dispatch",
+  "_os_release",
+  "_os_state_add_handler",
+  "_strcmp",
+  "_strlcpy",
+  "_tcc_authorization_check_audit_token_with_indirect_object",
+  "_tcc_events_filter_create_with_criteria",
+  "_tcc_events_subscribe",
+  "_tcc_release",
+  "_xpc_array_create",
+  "_xpc_array_set_string",
+  "_xpc_dictionary_set_bool",
+  "_xpc_dictionary_set_data"
+ ],
+ "imports_removed": [
+  "_CFMessagePortCreatePerProcessLocal",
+  "_hypot"
+ ],
+ "changed": [
+  {
+   "old": "____RegisterAsSessionLauncherApplication_block_invoke",
+   "new": "____RegisterAsSessionLauncherApplication_block_invoke",
+   "old_addr": "0x1928adef0",
+   "new_addr": "0x1929e0ef0",
+   "old_size": 120,
+   "new_size": 120,
+   "token_delta": 1,
+   "kind": "data-layout",
+   "unresolved_new": 3
+  },
+  {
+   "old": "__AXUIElementRegisterServerWithRunLoop",
+   "new": "__AXUIElementRegisterServerWithRunLoop",
+   "old_addr": "0x1928aef18",
+   "new_addr": "0x1929e1f18",
+   "old_size": 776,
+   "new_size": 784,
+   "token_delta": 3,
+   "kind": "code",
+   "unresolved_new": 17
+  },
+  {
+   "old": "_InitializeDragIPC",
+   "new": "_InitializeDragIPC",
+   "old_addr": "0x1928b0a54",
+   "new_addr": "0x1929e39a4",
+   "old_size": 432,
+   "new_size": 440,
+   "token_delta": 8,
+   "kind": "code",
+   "unresolved_new": 19
+  },
+  {
+   "old": "__SendMessageToHISService",
+   "new": "__SendMessageToHISService",
+   "old_addr": "0x1928b1344",
+   "new_addr": "0x1929e429c",
+   "old_size": 452,
+   "new_size": 452,
+   "token_delta": 2,
+   "kind": "data-layout",
+   "unresolved_new": 21
+  },
+  {
+   "old": "_CoreDragCreateInternal",
+   "new": "_CoreDragCreateInternal",
+   "old_addr": "0x1928b66ec",
+   "new_addr": "0x1929e9644",
+   "old_size": 604,
+   "new_size": 604,
+   "token_delta": 1,
+   "kind": "code",
+   "unresolved_new": 18
+  },
+  {
+   "old": "_CoreDragChangeBehaviors",
+   "new": "_CoreDragChangeBehaviors",
+   "old_addr": "0x1928b70b0",
+   "new_addr": "0x1929ea008",
+   "old_size": 92,
+   "new_size": 124,
+   "token_delta": 12,
+   "kind": "code",
+   "unresolved_new": 0
+  },
+  {
+   "old": "_PinMouse",
+   "new": "_PinMouse",
+   "old_addr": "0x1928b8b14",
+   "new_addr": "0x1929eba8c",
+   "old_size": 20,
+   "new_size": 28,
+   "token_delta": 2,
+   "kind": "code",
+   "unresolved_new": 0
+  },
+  {
+   "old": "_CoreDragMessageHandler",
+   "new": "_CoreDragMessageHandler",
+   "old_addr": "0x1928bc420",
+   "new_addr": "0x1929ef3a0",
+   "old_size": 3380,
+   "new_size": 3948,
+   "token_delta": 804,
+   "kind": "code",
+   "unresolved_new": 30
+  },
+  {
+   "old": "_CoreDragMessageHandler#anon1",
+   "new": "_CoreDragMessageHandler#anon1",
+   "old_addr": "0x1928bd154",
+   "new_addr": "0x1929f030c",
+   "old_size": 48,
+   "new_size": 48,
+   "token_delta": 11,
+   "kind": "code",
+   "unresolved_new": 0
+  },
+  {
+   "old": "_BuildIPCPackage",
+   "new": "_BuildIPCPackage",
+   "old_addr": "0x1928bd2e8",
+   "new_addr": "0x1929f04a0",
+   "old_size": 1644,
+   "new_size": 1644,
+   "token_delta": 2,
+   "kind": "constant",
+   "unresolved_new": 54
+  },
+  {
+   "old": "_CoreDragTerminateReceiver",
+   "new": "_CoreDragTerminateReceiver",
+   "old_addr": "0x1928beee4",
+   "new_addr": "0x1929f2134",
+   "old_size": 136,
+   "new_size": 136,
+   "token_delta": 6,
+   "kind": "data-layout",
+   "unresolved_new": 1
+  },
+  {
+   "old": "_PerformReceiverSourceDiedTeardown",
+   "new": "_PerformReceiverSourceDiedTeardown",
+   "old_addr": "0x1928bef6c",
+   "new_addr": "0x1929f21bc",
+   "old_size": 240,
+   "new_size": 240,
+   "token_delta": 6,
+   "kind": "data-layout",
+   "unresolved_new": 1
+  },
+  {
+   "old": "_DisposeReceiverState",
+   "new": "_DisposeReceiverState",
+   "old_addr": "0x1928bf8ec",
+   "new_addr": "0x1929f2b3c",
+   "old_size": 180,
+   "new_size": 188,
+   "token_delta": 11,
+   "kind": "code",
+   "unresolved_new": 5
+  },
+  {
+   "old": "_SimulateReceiverMessage",
+   "new": "_SimulateReceiverMessage",
+   "old_addr": "0x1928c008c",
+   "new_addr": "0x1929f3338",
+   "old_size": 48,
+   "new_size": 48,
+   "token_delta": 1,
+   "kind": "data-layout",
+   "unresolved_new": 0
+  },
+  {
+   "old": "_OUTLINED_FUNCTION_20",
+   "new": "_OUTLINED_FUNCTION_20",
+   "old_addr": "0x1928c0258",
+   "new_addr": "0x1929f3520",
+   "old_size": 32,
+   "new_size": 20,
+   "token_delta": 8,
+   "kind": "code",
+   "unresolved_new": 0
+  },
+  {
+   "old": "_OUTLINED_FUNCTION_1#dup2",
+   "new": "_OUTLINED_FUNCTION_1#dup2",
+   "old_addr": "0x1928c00d0",
+   "new_addr": "0x1929f337c",
+   "old_size": 20,
+   "new_size": 20,
+   "token_delta": 2,
+   "kind": "code",
+   "unresolved_new": 1
+  },
+  {
+   "old": "_OUTLINED_FUNCTION_2#dup2",
+   "new": "_OUTLINED_FUNCTION_2#dup2",
+   "old_addr": "0x1928c00e4",
+   "new_addr": "0x1929f3390",
+   "old_size": 20,
+   "new_size": 20,
+   "token_delta": 2,
+   "kind": "code",
+   "unresolved_new": 1
+  },
+  {
+   "old": "_OUTLINED_FUNCTION_3#dup2",
+   "new": "_OUTLINED_FUNCTION_3#dup2",
+   "old_addr": "0x1928c00f8",
+   "new_addr": "0x1929f33a4",
+   "old_size": 16,
+   "new_size": 32,
+   "token_delta": 5,
+   "kind": "code",
+   "unresolved_new": 1
+  },
+  {
+   "old": "_OUTLINED_FUNCTION_8",
+   "new": "_OUTLINED_FUNCTION_8",
+   "old_addr": "0x1928c0168",
+   "new_addr": "0x1929f3424",
+   "old_size": 24,
+   "new_size": 12,
+   "token_delta": 6,
+   "kind": "code",
+   "unresolved_new": 0
+  },
+  {
+   "old": "_OUTLINED_FUNCTION_9",
+   "new": "_OUTLINED_FUNCTION_9",
+   "old_addr": "0x1928c0180",
+   "new_addr": "0x1929f3430",
+   "old_size": 24,
+   "new_size": 24,
+   "token_delta": 2,
+   "kind": "code",
+   "unresolved_new": 1
+  },
+  {
+   "old": "_OUTLINED_FUNCTION_10",
+   "new": "_OUTLINED_FUNCTION_10",
+   "old_addr": "0x1928c0198",
+   "new_addr": "0x1929f3448",
+   "old_size": 28,
+   "new_size": 12,
+   "token_delta": 4,
+   "kind": "code",
+   "unresolved_new": 0
+  },
+  {
+   "old": "_OUTLINED_FUNCTION_11",
+   "new": "_OUTLINED_FUNCTION_11",
+   "old_addr": "0x1928c01b4",
+   "new_addr": "0x1929f3454",
+   "old_size": 12,
+   "new_size": 28,
+   "token_delta": 4,
+   "kind": "code",
+   "unresolved_new": 0
+  },
+  {
+   "old": "_OUTLINED_FUNCTION_12",
+   "new": "_OUTLINED_FUNCTION_12",
+   "old_addr": "0x1928c01c0",
+   "new_addr": "0x1929f3470",
+   "old_size": 12,
+   "new_size": 16,
+   "token_delta": 3,
+   "kind": "code",
+   "unresolved_new": 0
+  },
+  {
+   "old": "_OUTLINED_FUNCTION_13",
+   "new": "_OUTLINED_FUNCTION_13",
+   "old_addr": "0x1928c01cc",
+   "new_addr": "0x1929f3480",
+   "old_size": 24,
+   "new_size": 16,
+   "token_delta": 5,
+   "kind": "code",
+   "unresolved_new": 0
+  },
+  {
+   "old": "_OUTLINED_FUNCTION_14",
+   "new": "_OUTLINED_FUNCTION_14",
+   "old_addr": "0x1928c01e4",
+   "new_addr": "0x1929f3490",
+   "old_size": 36,
+   "new_size": 24,
+   "token_delta": 6,
+   "kind": "code",
+   "unresolved_new": 1
+  },
+  {
+   "old": "_OUTLINED_FUNCTION_15",
+   "new": "_OUTLINED_FUNCTION_15",
+   "old_addr": "0x1928c0208",
+   "new_addr": "0x1929f34a8",
+   "old_size": 24,
+   "new_size": 24,
+   "token_delta": 6,
+   "kind": "code",
+   "unresolved_new": 0
+  },
+  {
+   "old": "_OUTLINED_FUNCTION_16",
+   "new": "_OUTLINED_FUNCTION_16",
+   "old_addr": "0x1928c0220",
+   "new_addr": "0x1929f34c0",
+   "old_size": 12,
+   "new_size": 36,
+   "token_delta": 9,
+   "kind": "code",
+   "unresolved_new": 0
+  },
+  {
+   "old": "_OUTLINED_FUNCTION_17",
+   "new": "_OUTLINED_FUNCTION_17",
+   "old_addr": "0x1928c022c",
+   "new_addr": "0x1929f34e4",
+   "old_size": 12,
+   "new_size": 24,
+   "token_delta": 6,
+   "kind": "code",
+   "unresolved_new": 1
+  },
+  {
+   "old": "_OUTLINED_FUNCTION_18",
+   "new": "_OUTLINED_FUNCTION_18",
+   "old_addr": "0x1928c0238",
+   "new_addr": "0x1929f34fc",
+   "old_size": 12,
+   "new_size": 24,
+   "token_delta": 6,
+   "kind": "code",
+   "unresolved_new": 1
+  },
+  {
+   "old": "_OUTLINED_FUNCTION_19",
+   "new": "_OUTLINED_FUNCTION_19",
+   "old_addr": "0x1928c0244",
+   "new_addr": "0x1929f3514",
+   "old_size": 20,
+   "new_size": 12,
+   "token_delta": 4,
+   "kind": "code",
+   "unresolved_new": 0
+  },
+  {
+   "old": "_OUTLINED_FUNCTION_21",
+   "new": "_OUTLINED_FUNCTION_21",
+   "old_addr": "0x1928c0278",
+   "new_addr": "0x1929f3534",
+   "old_size": 32,
+   "new_size": 12,
+   "token_delta": 8,
+   "kind": "code",
+   "unresolved_new": 0
+  },
+  {
+   "old": "_CoreDragStartDraggingAsync",
+   "new": "_CoreDragStartDraggingAsync",
+   "old_addr": "0x1928c0354",
+   "new_addr": "0x1929f3668",
+   "old_size": 2596,
+   "new_size": 2664,
+   "token_delta": 72,
+   "kind": "code",
+   "unresolved_new": 59
+  },
+  {
+   "old": "_CoreDragGestureChanged",
+   "new": "_CoreDragGestureChanged",
+   "old_addr": "0x1928c0f38",
+   "new_addr": "0x1929f4290",
+   "old_size": 732,
+   "new_size": 776,
+   "token_delta": 50,
+   "kind": "code",
+   "unresolved_new": 21
+  },
+  {
+   "old": "_TrackInApplication",
+   "new": "_TrackInApplication",
+   "old_addr": "0x1928c2b24",
+   "new_addr": "0x1929f5ea8",
+   "old_size": 1236,
+   "new_size": 1132,
+   "token_delta": 63,
+   "kind": "code",
+   "unresolved_new": 16
+  },
+  {
+   "old": "_AXAPIEnabled",
+   "new": "_AXAPIEnabled",
+   "old_addr": "0x1928c7b6c",
+   "new_addr": "0x1929faef0",
+   "old_size": 48,
+   "new_size": 4,
+   "token_delta": 12,
+   "kind": "code",
+   "unresolved_new": 0
+  },
+  {
+   "old": "_AXIsProcessTrusted",
+   "new": "_AXIsProcessTrusted",
+   "old_addr": "0x1928c7b9c",
+   "new_addr": "0x1929faef4",
+   "old_size": 48,
+   "new_size": 4,
+   "token_delta": 12,
+   "kind": "code",
+   "unresolved_new": 0
+  },
+  {
+   "old": "_AXIsProcessTrustedWithOptions",
+   "new": "_AXIsProcessTrustedWithOptions",
+   "old_addr": "0x1928c7bcc",
+   "new_addr": "0x1929faef8",
+   "old_size": 468,
+   "new_size": 3092,
+   "token_delta": 664,
+   "kind": "code",
+   "unresolved_new": 113
+  },
+  {
+   "old": "_AXUIElementCopyAttributeNames",
+   "new": "_AXUIElementCopyAttributeNames",
+   "old_addr": "0x1928c814c",
+   "new_addr": "0x1929fbe00",
+   "old_size": 1072,
+   "new_size": 1076,
+   "token_delta": 29,
+   "kind": "code",
+   "unresolved_new": 26
+  },
+  {
+   "old": "_AXUIElementCopyAttributeValue",
+   "new": "_AXUIElementCopyAttributeValue",
+   "old_addr": "0x1928c8c48",
+   "new_addr": "0x1929fc994",
+   "old_size": 528,
+   "new_size": 532,
+   "token_delta": 18,
+   "kind": "code",
+   "unresolved_new": 15
+  },
+  {
+   "old": "_AXUIElementGetAttributeValueCount",
+   "new": "_AXUIElementGetAttributeValueCount",
+   "old_addr": "0x1928c8f68",
+   "new_addr": "0x1929fcd14",
+   "old_size": 916,
+   "new_size": 920,
+   "token_delta": 27,
+   "kind": "code",
+   "unresolved_new": 23
+  },
+  {
+   "old": "_AXUIElementCopyAttributeValues",
+   "new": "_AXUIElementCopyAttributeValues",
+   "old_addr": "0x1928c92fc",
+   "new_addr": "0x1929fd0ac",
+   "old_size": 1284,
+   "new_size": 1288,
+   "token_delta": 30,
+   "kind": "code",
+   "unresolved_new": 28
+  },
+  {
+   "old": "_AXUIElementIsAttributeSettable",
+   "new": "_AXUIElementIsAttributeSettable",
+   "old_addr": "0x1928c9800",
+   "new_addr": "0x1929fd5b4",
+   "old_size": 936,
+   "new_size": 940,
+   "token_delta": 20,
+   "kind": "code",
+   "unresolved_new": 23
+  },
+  {
+   "old": "_AXUIElementCopyParameterizedAttributeNames",
+   "new": "_AXUIElementCopyParameterizedAttributeNames",
+   "old_addr": "0x1928c9ba8",
+   "new_addr": "0x1929fd960",
+   "old_size": 1008,
+   "new_size": 1012,
+   "token_delta": 33,
+   "kind": "code",
+   "unresolved_new": 24
+  },
+  {
+   "old": "_AXUIElementCopyParameterizedAttributeValue",
+   "new": "_AXUIElementCopyParameterizedAttributeValue",
+   "old_addr": "0x1928ca5ec",
+   "new_addr": "0x1929fe3a8",
+   "old_size": 552,
+   "new_size": 556,
+   "token_delta": 22,
+   "kind": "code",
+   "unresolved_new": 15
+  },
+  {
+   "old": "_AXUIElementSetAttributeValue",
+   "new": "_AXUIElementSetAttributeValue",
+   "old_addr": "0x1928ca814",
+   "new_addr": "0x1929fe5d4",
+   "old_size": 1228,
+   "new_size": 1232,
+   "token_delta": 9,
+   "kind": "code",
+   "unresolved_new": 27
+  },
+  {
+   "old": "_AXUIElementCopyMultipleAttributeValues",
+   "new": "_AXUIElementCopyMultipleAttributeValues",
+   "old_addr": "0x1928cace0",
+   "new_addr": "0x1929feaa4",
+   "old_size": 1356,
+   "new_size": 1360,
+   "token_delta": 9,
+   "kind": "code",
+   "unresolved_new": 29
+  },
+  {
+   "old": "_AXUIElementCopyActionNames",
+   "new": "_AXUIElementCopyActionNames",
+   "old_addr": "0x1928cb22c",
+   "new_addr": "0x1929feff4",
+   "old_size": 1052,
+   "new_size": 1056,
+   "token_delta": 27,
+   "kind": "code",
+   "unresolved_new": 25
+  },
+  {
+   "old": "_AXUIElementCopyActionDescription",
+   "new": "_AXUIElementCopyActionDescription",
+   "old_addr": "0x1928cb648",
+   "new_addr": "0x1929ff414",
+   "old_size": 1212,
+   "new_size": 1216,
+   "token_delta": 28,
+   "kind": "code",
+   "unresolved_new": 26
+  },
+  {
+   "old": "_AXUIElementPerformAction",
+   "new": "_AXUIElementPerformAction",
+   "old_addr": "0x1928cbb04",
+   "new_addr": "0x1929ff8d4",
+   "old_size": 904,
+   "new_size": 908,
+   "token_delta": 21,
+   "kind": "code",
+   "unresolved_new": 23
+  },
+  {
+   "old": "__AXUIElementCopyElementAtPositionIncludeIgnored",
+   "new": "__AXUIElementCopyElementAtPositionIncludeIgnored",
+   "old_addr": "0x1928cc4b4",
+   "new_addr": "0x192a00288",
+   "old_size": 564,
+   "new_size": 568,
+   "token_delta": 16,
+   "kind": "code",
+   "unresolved_new": 15
+  },
+  {
+   "old": "_AXUIElementPostKeyboardEvent",
+   "new": "_AXUIElementPostKeyboardEvent",
+   "old_addr": "0x1928cc7c0",
+   "new_addr": "0x192a00598",
+   "old_size": 856,
+   "new_size": 860,
+   "token_delta": 30,
+   "kind": "code",
+   "unresolved_new": 21
+  },
+  {
+   "old": "_isRemoteAppNotification",
+   "new": "_isRemoteAppNotification",
+   "old_addr": "0x1928cd1f0",
+   "new_addr": "0x192a00fcc",
+   "old_size": 196,
+   "new_size": 196,
+   "token_delta": 4,
+   "kind": "data-layout",
+   "unresolved_new": 8
+  },
+  {
+   "old": "_processObserverForRemoteProcessNotifications",
+   "new": "_processObserverForRemoteProcessNotifications",
+   "old_addr": "0x1928cd3a0",
+   "new_addr": "0x192a0117c",
+   "old_size": 652,
+   "new_size": 652,
+   "token_delta": 2,
+   "kind": "data-layout",
+   "unresolved_new": 17
+  },
+  {
+   "old": "__AXObserverRemoveNotificationAndCheckRemote",
+   "new": "__AXObserverRemoveNotificationAndCheckRemote",
+   "old_addr": "0x1928cd9b8",
+   "new_addr": "0x192a01794",
+   "old_size": 300,
+   "new_size": 300,
+   "token_delta": 1,
+   "kind": "data-layout",
+   "unresolved_new": 7
+  },
+  {
+   "old": "_apiNotifyCallback#dup2",
+   "new": "_apiNotifyCallback#dup2",
+   "old_addr": "0x1928cf72c",
+   "new_addr": "0x192a04a9c",
+   "old_size": 4,
+   "new_size": 12,
+   "token_delta": 2,
+   "kind": "code",
+   "unresolved_new": 0
+  },
+  {
+   "old": "__AXNotificationHandlerCreateWithCallback",
+   "new": "__AXNotificationHandlerCreateWithCallback",
+   "old_addr": "0x1928cfb34",
+   "new_addr": "0x192a04eac",
+   "old_size": 16,
+   "new_size": 20,
+   "token_delta": 1,
+   "kind": "code",
+   "unresolved_new": 0
+  },
+  {
+   "old": "__AXObserverCookieCreate",
+   "new": "__AXObserverCookieCreate",
+   "old_addr": "0x1928cfb44",
+   "new_addr": "0x192a04ec0",
+   "old_size": 140,
+   "new_size": 176,
+   "token_delta": 26,
+   "kind": "code",
+   "unresolved_new": 3
+  },
+  {
+   "old": "__AXUIElementPostNotificationWithInfo",
+   "new": "__AXUIElementPostNotificationWithInfo",
+   "old_addr": "0x1928cfbd0",
+   "new_addr": "0x192a04f70",
+   "old_size": 560,
+   "new_size": 1112,
+   "token_delta": 184,
+   "kind": "code",
+   "unresolved_new": 23
+  },
+  {
+   "old": "__isConnectionAllowedAPIAccess",
+   "new": "__isConnectionAllowedAPIAccess",
+   "old_addr": "0x1928d0da8",
+   "new_addr": "0x192a074b4",
+   "old_size": 952,
+   "new_size": 1344,
+   "token_delta": 207,
+   "kind": "code",
+   "unresolved_new": 15
+  },
+  {
+   "old": "_loadAccessibilityBundles",
+   "new": "_loadAccessibilityBundles",
+   "old_addr": "0x1928d1160",
+   "new_addr": "0x192a079f4",
+   "old_size": 276,
+   "new_size": 276,
+   "token_delta": 1,
+   "kind": "data-layout",
+   "unresolved_new": 5
+  },
+  {
+   "old": "__AXXMIGPostKeyEvent",
+   "new": "__AXXMIGPostKeyEvent",
+   "old_addr": "0x1928d34b0",
+   "new_addr": "0x192a09d44",
+   "old_size": 284,
+   "new_size": 284,
+   "token_delta": 1,
+   "kind": "data-layout",
+   "unresolved_new": 6
+  },
+  {
+   "old": "__AXXMIGAddNotification",
+   "new": "__AXXMIGAddNotification",
+   "old_addr": "0x1928d3620",
+   "new_addr": "0x192a09eb4",
+   "old_size": 824,
+   "new_size": 828,
+   "token_delta": 41,
+   "kind": "code",
+   "unresolved_new": 22
+  },
+  {
+   "old": "_axObserverDeadNameHandler",
+   "new": "_axObserverDeadNameHandler",
+   "old_addr": "0x1928d3958",
+   "new_addr": "0x192a0a1f0",
+   "old_size": 216,
+   "new_size": 220,
+   "token_delta": 4,
+   "kind": "code",
+   "unresolved_new": 6
+  },
+  {
+   "old": "__AXXMIGRemoveNotification",
+   "new": "__AXXMIGRemoveNotification",
+   "old_addr": "0x1928d3a74",
+   "new_addr": "0x192a0a310",
+   "old_size": 532,
+   "new_size": 536,
+   "token_delta": 3,
+   "kind": "code",
+   "unresolved_new": 11
+  },
+  {
+   "old": "_libAccessibilityBaseImplementationsLibraryCore",
+   "new": "_libAccessibilityBaseImplementationsLibraryCore",
+   "old_addr": "0x1928d53a8",
+   "new_addr": "0x192a0bc48",
+   "old_size": 276,
+   "new_size": 276,
+   "token_delta": 4,
+   "kind": "data-layout",
+   "unresolved_new": 6
+  },
+  {
+   "old": "___libAccessibilityBaseImplementationsLibraryCore_block_invoke",
+   "new": "___libAccessibilityBaseImplementationsLibraryCore_block_invoke",
+   "old_addr": "0x1928d54bc",
+   "new_addr": "0x192a0bd5c",
+   "old_size": 152,
+   "new_size": 152,
+   "token_delta": 3,
+   "kind": "data-layout",
+   "unresolved_new": 4
+  },
+  {
+   "old": "_get_AccessibilityBaseImplementationsNoopFuncSymbolLoc",
+   "new": "_get_AccessibilityBaseImplementationsNoopFuncSymbolLoc",
+   "old_addr": "0x1928d5570",
+   "new_addr": "0x192a0bdf4",
+   "old_size": 176,
+   "new_size": 176,
+   "token_delta": 1,
+   "kind": "data-layout",
+   "unresolved_new": 2
+  },
+  {
+   "old": "_recalculateApprovedClientCount",
+   "new": "_recalculateApprovedClientCount",
+   "old_addr": "0x1928d57b4",
+   "new_addr": "0x192a0c038",
+   "old_size": 520,
+   "new_size": 520,
+   "token_delta": 1,
+   "kind": "data-layout",
+   "unresolved_new": 15
+  },
+  {
+   "old": "_stopAXThread",
+   "new": "_stopAXThread",
+   "old_addr": "0x1928d5c44",
+   "new_addr": "0x192a0d320",
+   "old_size": 344,
+   "new_size": 344,
+   "token_delta": 1,
+   "kind": "data-layout",
+   "unresolved_new": 13
+  },
+  {
+   "old": "_libAccessibilityLibraryCore",
+   "new": "_libAccessibilityLibraryCore",
+   "old_addr": "0x1928d69fc",
+   "new_addr": "0x192a0e18c",
+   "old_size": 276,
+   "new_size": 276,
+   "token_delta": 4,
+   "kind": "data-layout",
+   "unresolved_new": 6
+  },
+  {
+   "old": "___libAccessibilityLibraryCore_block_invoke",
+   "new": "___libAccessibilityLibraryCore_block_invoke",
+   "old_addr": "0x1928d6b10",
+   "new_addr": "0x192a0e2a0",
+   "old_size": 152,
+   "new_size": 152,
+   "token_delta": 3,
+   "kind": "data-layout",
+   "unresolved_new": 4
+  },
+  {
+   "old": "_get_AXSButtonShapesEnabledSymbolLoc",
+   "new": "_get_AXSButtonShapesEnabledSymbolLoc",
+   "old_addr": "0x1928d6ba8",
+   "new_addr": "0x192a0e338",
+   "old_size": 176,
+   "new_size": 176,
+   "token_delta": 1,
+   "kind": "data-layout",
+   "unresolved_new": 2
+  },
+  {
+   "old": "_AccessibilityFoundationLibraryCore",
+   "new": "_AccessibilityFoundationLibraryCore",
+   "old_addr": "0x1928d6ce4",
+   "new_addr": "0x192a0e474",
+   "old_size": 208,
+   "new_size": 208,
+   "token_delta": 4,
+   "kind": "data-layout",
+   "unresolved_new": 5
+  },
+  {
+   "old": "___AccessibilityFoundationLibraryCore_block_invoke",
+   "new": "___AccessibilityFoundationLibraryCore_block_invoke",
+   "old_addr": "0x1928d6db4",
+   "new_addr": "0x192a0e544",
+   "old_size": 116,
+   "new_size": 116,
+   "token_delta": 3,
+   "kind": "data-layout",
+   "unresolved_new": 4
+  },
+  {
+   "old": "_getAXFCursorSetAndReturnSeedSymbolLoc",
+   "new": "_getAXFCursorSetAndReturnSeedSymbolLoc",
+   "old_addr": "0x1928d6e28",
+   "new_addr": "0x192a0e5b8",
+   "old_size": 176,
+   "new_size": 176,
+   "token_delta": 1,
+   "kind": "data-layout",
+   "unresolved_new": 2
+  },
+  {
+   "old": "_AccessibilityBundlesLibraryCore",
+   "new": "_AccessibilityBundlesLibraryCore",
+   "old_addr": "0x1928d7000",
+   "new_addr": "0x192a0e790",
+   "old_size": 208,
+   "new_size": 208,
+   "token_delta": 4,
+   "kind": "data-layout",
+   "unresolved_new": 5
+  },
+  {
+   "old": "___AccessibilityBundlesLibraryCore_block_invoke",
+   "new": "___AccessibilityBundlesLibraryCore_block_invoke",
+   "old_addr": "0x1928d70d0",
+   "new_addr": "0x192a0e860",
+   "old_size": 116,
+   "new_size": 116,
+   "token_delta": 3,
+   "kind": "data-layout",
+   "unresolved_new": 4
+  },
+  {
+   "old": "_getAXBBundleManagerLoadRequiredAXBundlesWithClientTokenSymbolLoc",
+   "new": "_getAXBBundleManagerLoadRequiredAXBundlesWithClientTokenSymbolLoc",
+   "old_addr": "0x1928d7144",
+   "new_addr": "0x192a0e8d4",
+   "old_size": 212,
+   "new_size": 212,
+   "token_delta": 1,
+   "kind": "data-layout",
+   "unresolved_new": 3
+  },
+  {
+   "old": "_getAXBBundleManagerLoadAXBundlesWithClientTokenSymbolLoc",
+   "new": "_getAXBBundleManagerLoadAXBundlesWithClientTokenSymbolLoc",
+   "old_addr": "0x1928d72c4",
+   "new_addr": "0x192a0ea54",
+   "old_size": 212,
+   "new_size": 212,
+   "token_delta": 1,
+   "kind": "data-layout",
+   "unresolved_new": 3
+  },
+  {
+   "old": "_AXValueCreate",
+   "new": "_AXValueCreate",
+   "old_addr": "0x1928dedf0",
+   "new_addr": "0x192a18768",
+   "old_size": 148,
+   "new_size": 148,
+   "token_delta": 1,
+   "kind": "data-layout",
+   "unresolved_new": 2
+  },
+  {
+   "old": "_AXValueGetValue",
+   "new": "_AXValueGetValue",
+   "old_addr": "0x1928deee0",
+   "new_addr": "0x192a18858",
+   "old_size": 108,
+   "new_size": 108,
+   "token_delta": 1,
+   "kind": "data-layout",
+   "unresolved_new": 1
+  },
+  {
+   "old": "___encodePathElementIntoData",
+   "new": "___encodePathElementIntoData",
+   "old_addr": "0x1928e3db8",
+   "new_addr": "0x192a1d730",
+   "old_size": 200,
+   "new_size": 200,
+   "token_delta": 1,
+   "kind": "data-layout",
+   "unresolved_new": 4
+  },
+  {
+   "old": "__ZL24deferredBlockOpportunity_block_invoke_2",
+   "new": "__ZL24deferredBlockOpportunity_block_invoke_2",
+   "old_addr": "0x1928ecfe4",
+   "new_addr": "0x192a26970",
+   "old_size": 1236,
+   "new_size": 1236,
+   "token_delta": 2,
+   "kind": "data-layout",
+   "unresolved_new": 44
+  },
+  {
+   "old": "_OUTLINED_FUNCTION_4#dup15",
+   "new": "_OUTLINED_FUNCTION_4#dup15",
+   "old_addr": "0x1928f04d4",
+   "new_addr": "0x192a2a0b8",
+   "old_size": 20,
+   "new_size": 20,
+   "token_delta": 1,
+   "kind": "data-layout",
+   "unresolved_new": 0
+  },
+  {
+   "old": "_CoreDragTerminateReceiver.cold.1",
+   "new": "_CoreDragTerminateReceiver.cold.1",
+   "old_addr": "0x1928fa260",
+   "new_addr": "0x192a33e44",
+   "old_size": 56,
+   "new_size": 56,
+   "token_delta": 1,
+   "kind": "code",
+   "unresolved_new": 0
+  },
+  {
+   "old": "_PerformReceiverSourceDiedTeardown.cold.1",
+   "new": "_PerformReceiverSourceDiedTeardown.cold.1",
+   "old_addr": "0x1928fa298",
+   "new_addr": "0x192a33e7c",
+   "old_size": 64,
+   "new_size": 64,
+   "token_delta": 2,
+   "kind": "code",
+   "unresolved_new": 0
+  },
+  {
+   "old": "_GetRemoteDragPort.cold.1",
+   "new": "_GetRemoteDragPort.cold.1",
+   "old_addr": "0x1928fa2d8",
+   "new_addr": "0x192a33ebc",
+   "old_size": 88,
+   "new_size": 84,
+   "token_delta": 2,
+   "kind": "code",
+   "unresolved_new": 1
+  },
+  {
+   "old": "_RemotePortInvalidationCallback.cold.1",
+   "new": "_RemotePortInvalidationCallback.cold.1",
+   "old_addr": "0x1928fa37c",
+   "new_addr": "0x192a33f5c",
+   "old_size": 108,
+   "new_size": 108,
+   "token_delta": 1,
+   "kind": "code",
+   "unresolved_new": 1
+  },
+  {
+   "old": "_SendDragIPCMessage.cold.1",
+   "new": "_SendDragIPCMessage.cold.1",
+   "old_addr": "0x1928fa43c",
+   "new_addr": "0x192a3401c",
+   "old_size": 124,
+   "new_size": 112,
+   "token_delta": 4,
+   "kind": "code",
+   "unresolved_new": 0
+  },
+  {
+   "old": "_SendDragIPCMessage.cold.2",
+   "new": "_SendDragIPCMessage.cold.2",
+   "old_addr": "0x1928fa4b8",
+   "new_addr": "0x192a3408c",
+   "old_size": 56,
+   "new_size": 56,
+   "token_delta": 1,
+   "kind": "code",
+   "unresolved_new": 0
+  },
+  {
+   "old": "_SendDragIPCMessage.cold.3",
+   "new": "_SendDragIPCMessage.cold.3",
+   "old_addr": "0x1928fa4f0",
+   "new_addr": "0x192a340c4",
+   "old_size": 56,
+   "new_size": 56,
+   "token_delta": 1,
+   "kind": "code",
+   "unresolved_new": 0
+  },
+  {
+   "old": "_SendDragIPCMessage.cold.4",
+   "new": "_SendDragIPCMessage.cold.4",
+   "old_addr": "0x1928fa528",
+   "new_addr": "0x192a340fc",
+   "old_size": 124,
+   "new_size": 112,
+   "token_delta": 4,
+   "kind": "code",
+   "unresolved_new": 0
+  },
+  {
+   "old": "_BuildIPCPackage.cold.1",
+   "new": "_BuildIPCPackage.cold.1",
+   "old_addr": "0x1928fa5a4",
+   "new_addr": "0x192a3416c",
+   "old_size": 120,
+   "new_size": 120,
+   "token_delta": 3,
+   "kind": "code",
+   "unresolved_new": 1
+  },
+  {
+   "old": "_BuildIPCPackage.cold.2",
+   "new": "_BuildIPCPackage.cold.2",
+   "old_addr": "0x1928fa61c",
+   "new_addr": "0x192a341e4",
+   "old_size": 44,
+   "new_size": 44,
+   "token_delta": 1,
+   "kind": "code",
+   "unresolved_new": 0
+  },
+  {
+   "old": "_BuildIPCPackage.cold.3",
+   "new": "_BuildIPCPackage.cold.3",
+   "old_addr": "0x1928fa648",
+   "new_addr": "0x192a34210",
+   "old_size": 56,
+   "new_size": 56,
+   "token_delta": 1,
+   "kind": "code",
+   "unresolved_new": 0
+  },
+  {
+   "old": "_BuildIPCPackage.cold.4",
+   "new": "_BuildIPCPackage.cold.4",
+   "old_addr": "0x1928fa680",
+   "new_addr": "0x192a34248",
+   "old_size": 120,
+   "new_size": 120,
+   "token_delta": 3,
+   "kind": "code",
+   "unresolved_new": 1
+  },
+  {
+   "old": "_BuildIPCPackage.cold.6",
+   "new": "_BuildIPCPackage.cold.6",
+   "old_addr": "0x1928fa6f8",
+   "new_addr": "0x192a342c0",
+   "old_size": 56,
+   "new_size": 56,
+   "token_delta": 1,
+   "kind": "code",
+   "unresolved_new": 0
+  },
+  {
+   "old": "_BuildIPCPackage.cold.7",
+   "new": "_BuildIPCPackage.cold.7",
+   "old_addr": "0x1928fa730",
+   "new_addr": "0x192a342f8",
+   "old_size": 44,
+   "new_size": 44,
+   "token_delta": 1,
+   "kind": "code",
+   "unresolved_new": 0
+  },
+  {
+   "old": "_DisposeReceiverState.cold.1",
+   "new": "_DisposeReceiverState.cold.1",
+   "old_addr": "0x1928fa75c",
+   "new_addr": "0x192a34324",
+   "old_size": 64,
+   "new_size": 64,
+   "token_delta": 2,
+   "kind": "code",
+   "unresolved_new": 0
+  },
+  {
+   "old": "_CopyIPCPackageToInfo.cold.1",
+   "new": "_CopyIPCPackageToInfo.cold.1",
+   "old_addr": "0x1928fa79c",
+   "new_addr": "0x192a343ec",
+   "old_size": 88,
+   "new_size": 84,
+   "token_delta": 2,
+   "kind": "code",
+   "unresolved_new": 1
+  },
+  {
+   "old": "_CopyIPCPackageToInfo.cold.2",
+   "new": "_CopyIPCPackageToInfo.cold.2",
+   "old_addr": "0x1928fa7f4",
+   "new_addr": "0x192a34440",
+   "old_size": 56,
+   "new_size": 56,
+   "token_delta": 1,
+   "kind": "code",
+   "unresolved_new": 0
+  },
+  {
+   "old": "_CopyIPCPackageToInfo.cold.3",
+   "new": "_CopyIPCPackageToInfo.cold.3",
+   "old_addr": "0x1928fa82c",
+   "new_addr": "0x192a34478",
+   "old_size": 44,
+   "new_size": 44,
+   "token_delta": 1,
+   "kind": "code",
+   "unresolved_new": 0
+  },
+  {
+   "old": "_CopyIPCPackageToInfo.cold.4",
+   "new": "_CopyIPCPackageToInfo.cold.4",
+   "old_addr": "0x1928fa858",
+   "new_addr": "0x192a344a4",
+   "old_size": 56,
+   "new_size": 56,
+   "token_delta": 1,
+   "kind": "code",
+   "unresolved_new": 0
+  },
+  {
+   "old": "_CopyIPCPackageToInfo.cold.5",
+   "new": "_CopyIPCPackageToInfo.cold.5",
+   "old_addr": "0x1928fa890",
+   "new_addr": "0x192a344dc",
+   "old_size": 56,
+   "new_size": 56,
+   "token_delta": 1,
+   "kind": "code",
+   "unresolved_new": 0
+  },
+  {
+   "old": "_CopyIPCPackageToInfo.cold.6",
+   "new": "_CopyIPCPackageToInfo.cold.6",
+   "old_addr": "0x1928fa8c8",
+   "new_addr": "0x192a34514",
+   "old_size": 44,
+   "new_size": 44,
+   "token_delta": 1,
+   "kind": "code",
+   "unresolved_new": 0
+  },
+  {
+   "old": "_CopyIPCPackageToInfo.cold.7",
+   "new": "_CopyIPCPackageToInfo.cold.7",
+   "old_addr": "0x1928fa8f4",
+   "new_addr": "0x192a34540",
+   "old_size": 44,
+   "new_size": 44,
+   "token_delta": 1,
+   "kind": "code",
+   "unresolved_new": 0
+  },
+  {
+   "old": "_CopyIPCPackageToInfo.cold.8",
+   "new": "_CopyIPCPackageToInfo.cold.8",
+   "old_addr": "0x1928fa920",
+   "new_addr": "0x192a3456c",
+   "old_size": 44,
+   "new_size": 44,
+   "token_delta": 1,
+   "kind": "code",
+   "unresolved_new": 0
+  },
+  {
+   "old": "_CopyIPCPackageToInfo.cold.9",
+   "new": "_CopyIPCPackageToInfo.cold.9",
+   "old_addr": "0x1928fa94c",
+   "new_addr": "0x192a34598",
+   "old_size": 44,
+   "new_size": 44,
+   "token_delta": 1,
+   "kind": "code",
+   "unresolved_new": 0
+  },
+  {
+   "old": "_UnregisterDragInfo.cold.1",
+   "new": "_UnregisterDragInfo.cold.1",
+   "old_addr": "0x1928faa20",
+   "new_addr": "0x192a3466c",
+   "old_size": 56,
+   "new_size": 56,
+   "token_delta": 1,
+   "kind": "code",
+   "unresolved_new": 0
+  },
+  {
+   "old": "_CoreDragStartDraggingAsync.cold.1",
+   "new": "_CoreDragStartDraggingAsync.cold.1",
+   "old_addr": "0x1928faa58",
+   "new_addr": "0x192a346a4",
+   "old_size": 56,
+   "new_size": 56,
+   "token_delta": 1,
+   "kind": "code",
+   "unresolved_new": 0
+  },
+  {
+   "old": "_SendOneDragCompletedMessage.cold.1",
+   "new": "_SendOneDragCompletedMessage.cold.1",
+   "old_addr": "0x1928facf8",
+   "new_addr": "0x192a34944",
+   "old_size": 56,
+   "new_size": 56,
+   "token_delta": 1,
+   "kind": "code",
+   "unresolved_new": 0
+  },
+  {
+   "old": "_StartTrackingInApplication.cold.1",
+   "new": "_StartTrackingInApplication.cold.1",
+   "old_addr": "0x1928fad30",
+   "new_addr": "0x192a3497c",
+   "old_size": 56,
+   "new_size": 56,
+   "token_delta": 1,
+   "kind": "code",
+   "unresolved_new": 0
+  },
+  {
+   "old": "_TrackInApplication.cold.1",
+   "new": "_TrackInApplication.cold.1",
+   "old_addr": "0x1928fad68",
+   "new_addr": "0x192a349b4",
+   "old_size": 56,
+   "new_size": 56,
+   "token_delta": 1,
+   "kind": "code",
+   "unresolved_new": 0
+  },
+  {
+   "old": "__axIPCRequester.cold.1",
+   "new": "__axIPCRequester.cold.1",
+   "old_addr": "0x1928fcfdc",
+   "new_addr": "0x192a36c44",
+   "old_size": 20,
+   "new_size": 20,
+   "token_delta": 1,
+   "kind": "data-layout",
+   "unresolved_new": 1
+  },
+  {
+   "old": "____axRequester_block_invoke.cold.1",
+   "new": "____axRequester_block_invoke.cold.1",
+   "old_addr": "0x1928fd038",
+   "new_addr": "0x192a36cb8",
+   "old_size": 20,
+   "new_size": 20,
+   "token_delta": 1,
+   "kind": "data-layout",
+   "unresolved_new": 1
+  },
+  {
+   "old": "__isConnectionAllowedAPIAccess.cold.1",
+   "new": "__isConnectionAllowedAPIAccess.cold.1",
+   "old_addr": "0x1928fd0d4",
+   "new_addr": "0x192a36da4",
+   "old_size": 40,
+   "new_size": 40,
+   "token_delta": 1,
+   "kind": "data-layout",
+   "unresolved_new": 1
+  },
+  {
+   "old": "__copyAutomationTypeAttribute.cold.1",
+   "new": "__copyAutomationTypeAttribute.cold.1",
+   "old_addr": "0x1928fd0fc",
+   "new_addr": "0x192a36dcc",
+   "old_size": 40,
+   "new_size": 40,
+   "token_delta": 1,
+   "kind": "data-layout",
+   "unresolved_new": 1
+  },
+  {
+   "old": "__AXXMIGCopyHierarchy.cold.1",
+   "new": "__AXXMIGCopyHierarchy.cold.1",
+   "old_addr": "0x1928fd124",
+   "new_addr": "0x192a36df4",
+   "old_size": 40,
+   "new_size": 40,
+   "token_delta": 1,
+   "kind": "data-layout",
+   "unresolved_new": 1
+  },
+  {
+   "old": "_HIS_XPC_GetApplicationPolicyForURLs",
+   "new": "_HIS_XPC_GetApplicationPolicyForURLs",
+   "old_addr": "0x1929089f4",
+   "new_addr": "0x192a427b4",
+   "old_size": 356,
+   "new_size": 356,
+   "token_delta": 1,
+   "kind": "data-layout",
+   "unresolved_new": 13
+  },
+  {
+   "old": "_hasAuthorizationForControlComputer",
+   "new": "_hasAuthorizationForControlComputer",
+   "old_addr": "0x1928cf0e4",
+   "new_addr": "0x192a03558",
+   "old_size": 948,
+   "new_size": 960,
+   "token_delta": 16,
+   "kind": "code",
+   "unresolved_new": 43
+  },
+  {
+   "old": "__AXRegisterControlComputerAccess",
+   "new": "__AXRegisterControlComputerAccess",
+   "old_addr": "0x1928c7da0",
+   "new_addr": "0x192a0277c",
+   "old_size": 932,
+   "new_size": 12,
+   "token_delta": 211,
+   "kind": "code",
+   "unresolved_new": 0
+  }
+ ],
+ "added": [
+  {
+   "name": "_CoreDragMessageHandlerWithTrailer",
+   "addr": "0x1929f2050",
+   "size": 152
+  },
+  {
+   "name": "_RejectUnexpectedMessage",
+   "addr": "0x1929f2bf8",
+   "size": 84
+  },
+  {
+   "name": "_OUTLINED_FUNCTION_22",
+   "addr": "0x1929f3540",
+   "size": 12
+  },
+  {
+   "name": "_OUTLINED_FUNCTION_23",
+   "addr": "0x1929f354c",
+   "size": 32
+  },
+  {
+   "name": "_OUTLINED_FUNCTION_24",
+   "addr": "0x1929f356c",
+   "size": 32
+  },
+  {
+   "name": "_OUTLINED_FUNCTION_25",
+   "addr": "0x1929f358c",
+   "size": 32
+  },
+  {
+   "name": "_CoreDragGetUnfrozenMouseLocation",
+   "addr": "0x1929f70e0",
+   "size": 104
+  },
+  {
+   "name": "__AXPerAppPermissionsEnabled",
+   "addr": "0x1929fbb0c",
+   "size": 4
+  },
+  {
+   "name": "_isProcessTrusted",
+   "addr": "0x1929fbb10",
+   "size": 744
+  },
+  {
+   "name": "_displayAccessibilityControlComputerDialogIfNeeded",
+   "addr": "0x1929fc3cc",
+   "size": 148
+  },
+  {
+   "name": "_displayAccessibilityControlComputerDialogIfNeededForElement",
+   "addr": "0x1929fccb8",
+   "size": 92
+  },
+  {
+   "name": "__AXRegisterControlComputerAccessForDestination",
+   "addr": "0x192a02788",
+   "size": 128
+  },
+  {
+   "name": "_registerControlComputerAccessForDestination",
+   "addr": "0x192a02808",
+   "size": 476
+  },
+  {
+   "name": "__AXRegisterControlComputerAccessFromSource",
+   "addr": "0x192a029e4",
+   "size": 360
+  },
+  {
+   "name": "_getResponsibleProcessForPid",
+   "addr": "0x192a02b4c",
+   "size": 140
+  },
+  {
+   "name": "_notifySystemOfAttemptToControlDestination",
+   "addr": "0x192a02bd8",
+   "size": 984
+  },
+  {
+   "name": "_logDestinationLookupFailed",
+   "addr": "0x192a02fb0",
+   "size": 124
+  },
+  {
+   "name": "__AXLogControlComputerAccessSourceLookupFailed",
+   "addr": "0x192a0302c",
+   "size": 96
+  },
+  {
+   "name": "_logTrustedCheck",
+   "addr": "0x192a03c38",
+   "size": 536
+  },
+  {
+   "name": "___selfPidversion_block_invoke",
+   "addr": "0x192a03e50",
+   "size": 100
+  },
+  {
+   "name": "_logRequest",
+   "addr": "0x192a03eb4",
+   "size": 552
+  },
+  {
+   "name": "_clearDidNotifySystemOfAttemptToControlDestinationCacheIfTCCChanged",
+   "addr": "0x192a040dc",
+   "size": 204
+  },
+  {
+   "name": "_notifySystemOfAttemptToControlComputerWithMessageKeys",
+   "addr": "0x192a041a8",
+   "size": 620
+  },
+  {
+   "name": "___registerControlComputerAccessForDestinationBundleIdentifiers_block_invoke",
+   "addr": "0x192a04414",
+   "size": 84
+  },
+  {
+   "name": "___clearDidNotifySystemOfAttemptToControlDestinationCacheIfTCCChanged_block_invoke",
+   "addr": "0x192a04468",
+   "size": 28
+  },
+  {
+   "name": "_runningAsRoot",
+   "addr": "0x192a044a0",
+   "size": 176
+  },
+  {
+   "name": "___notifySystemOfAttemptToControlComputerWithMessageKeys_block_invoke_2",
+   "addr": "0x192a04554",
+   "size": 60
+  },
+  {
+   "name": "_registerControlComputerAccessWithMessageKeys",
+   "addr": "0x192a04590",
+   "size": 624
+  },
+  {
+   "name": "___isProcessTrustedForAllApplications_block_invoke",
+   "addr": "0x192a04800",
+   "size": 20
+  },
+  {
+   "name": "___notifySystemOfAttemptToControlDestination_block_invoke",
+   "addr": "0x192a0496c",
+   "size": 148
+  },
+  {
+   "name": "_OUTLINED_FUNCTION_1#dup7",
+   "addr": "0x192a04a20",
+   "size": 20
+  },
+  {
+   "name": "_reportDisplayInUseIfNeeded",
+   "addr": "0x192a053c8",
+   "size": 1176
+  },
+  {
+   "name": "__AXSetAuditTokenAccessDecisionCallback",
+   "addr": "0x192a061bc",
+   "size": 12
+  },
+  {
+   "name": "__AXPerAppLogEnvironmentOnce",
+   "addr": "0x192a0628c",
+   "size": 136
+  },
+  {
+   "name": "____AXPerAppLogEnvironmentOnce_block_invoke",
+   "addr": "0x192a06314",
+   "size": 476
+  },
+  {
+   "name": "__AXPerTargetDecisionForThisProcessToBundleIdentifier",
+   "addr": "0x192a064f0",
+   "size": 296
+  },
+  {
+   "name": "_getkTCCServiceAccessibilityPerTarget",
+   "addr": "0x192a06618",
+   "size": 36
+  },
+  {
+   "name": "__AXAnyTargetAccessAvailable",
+   "addr": "0x192a0663c",
+   "size": 56
+  },
+  {
+   "name": "____AXAnyTargetAccessAvailable_block_invoke",
+   "addr": "0x192a06674",
+   "size": 88
+  },
+  {
+   "name": "__AXAnyTargetAccessForSelf",
+   "addr": "0x192a066cc",
+   "size": 12
+  },
+  {
+   "name": "____AXAnyTargetAccessForSelf_block_invoke",
+   "addr": "0x192a066d8",
+   "size": 156
+  },
+  {
+   "name": "__AXAccessDecisionForRequester",
+   "addr": "0x192a06774",
+   "size": 260
+  },
+  {
+   "name": "_accessDecisionForRequester",
+   "addr": "0x192a06878",
+   "size": 652
+  },
+  {
+   "name": "_logAccessDecision",
+   "addr": "0x192a06b04",
+   "size": 1064
+  },
+  {
+   "name": "_clearAllMachPortAccessStatusAndLog",
+   "addr": "0x192a0c2c0",
+   "size": 348
+  },
+  {
+   "name": "___reportDisplayInUseIfNeeded_block_invoke",
+   "addr": "0x192a0c624",
+   "size": 144
+  },
+  {
+   "name": "___reportDisplayInUseIfNeeded_block_invoke.189",
+   "addr": "0x192a0c6b4",
+   "size": 44
+  },
+  {
+   "name": "_copyIdentifierOrDash",
+   "addr": "0x192a0c6e0",
+   "size": 104
+  },
+  {
+   "name": "_TCCLibraryCore",
+   "addr": "0x192a0c748",
+   "size": 208
+  },
+  {
+   "name": "_getkTCCServiceAccessibilityPerTargetSymbolLoc",
+   "addr": "0x192a0c818",
+   "size": 212
+  },
+  {
+   "name": "___TCCLibraryCore_block_invoke",
+   "addr": "0x192a0c8ec",
+   "size": 116
+  },
+  {
+   "name": "___getkTCCServiceAccessibilityPerTargetSymbolLoc_block_invoke",
+   "addr": "0x192a0c960",
+   "size": 80
+  },
+  {
+   "name": "_TCCLibrary",
+   "addr": "0x192a0c9b0",
+   "size": 92
+  },
+  {
+   "name": "_gettcc_indirect_object_create_with_target_app_audit_tokenSymbolLoc",
+   "addr": "0x192a0ca0c",
+   "size": 212
+  },
+  {
+   "name": "___gettcc_indirect_object_create_with_target_app_audit_tokenSymbolLoc_block_invoke",
+   "addr": "0x192a0cae0",
+   "size": 80
+  },
+  {
+   "name": "_gettcc_indirect_object_create_with_target_app_bundle_identifierSymbolLoc",
+   "addr": "0x192a0cb30",
+   "size": 212
+  },
+  {
+   "name": "___gettcc_indirect_object_create_with_target_app_bundle_identifierSymbolLoc_block_invoke",
+   "addr": "0x192a0cc04",
+   "size": 80
+  },
+  {
+   "name": "_gettcc_authorization_get_fine_grained_statusSymbolLoc",
+   "addr": "0x192a0cc54",
+   "size": 212
+  },
+  {
+   "name": "___gettcc_authorization_get_fine_grained_statusSymbolLoc_block_invoke",
+   "addr": "0x192a0cd28",
+   "size": 80
+  },
+  {
+   "name": "___accessDecisionForRequester_block_invoke",
+   "addr": "0x192a0cd78",
+   "size": 44
+  },
+  {
+   "name": "_isProcessOfThisApp",
+   "addr": "0x192a0cda4",
+   "size": 124
+  },
+  {
+   "name": "_ourResponsiblePid",
+   "addr": "0x192a0ce20",
+   "size": 96
+  },
+  {
+   "name": "_finishClientAccessRevalidation",
+   "addr": "0x192a0ce80",
+   "size": 188
+  },
+  {
+   "name": "___revalidateClientAccess_block_invoke",
+   "addr": "0x192a0cf3c",
+   "size": 360
+  },
+  {
+   "name": "_clientAccessDecision",
+   "addr": "0x192a0d0a4",
+   "size": 508
+  },
+  {
+   "name": "___clientAccessRevalidationModes_block_invoke",
+   "addr": "0x192a0d2a0",
+   "size": 128
+  },
+  {
+   "name": "____isConnectionAllowedAPIAccess_block_invoke",
+   "addr": "0x192a0d6b4",
+   "size": 12
+  },
+  {
+   "name": "_recordClientAccess",
+   "addr": "0x192a0d6c0",
+   "size": 168
+  },
+  {
+   "name": "_AXTCCChangeObserverCreateCriteria",
+   "addr": "0x192a0f528",
+   "size": 104
+  },
+  {
+   "name": "_AXTCCChangeClearIfChanged",
+   "addr": "0x192a0f590",
+   "size": 36
+  },
+  {
+   "name": "_AXTCCChangeObserverCanReachTCCD",
+   "addr": "0x192a0f5b4",
+   "size": 80
+  },
+  {
+   "name": "_AXTCCChangeObserverStart",
+   "addr": "0x192a0f604",
+   "size": 44
+  },
+  {
+   "name": "___AXTCCChangeObserverStart_block_invoke",
+   "addr": "0x192a0f630",
+   "size": 980
+  },
+  {
+   "name": "_observeDarwinNotification",
+   "addr": "0x192a0fa04",
+   "size": 132
+  },
+  {
+   "name": "___AXTCCChangeObserverStart_block_invoke.13",
+   "addr": "0x192a0fa88",
+   "size": 224
+  },
+  {
+   "name": "_AXTCCChangeGeneration",
+   "addr": "0x192a0fb68",
+   "size": 12
+  },
+  {
+   "name": "_AXTCCChangeObserverIsObserving",
+   "addr": "0x192a0fb74",
+   "size": 16
+  },
+  {
+   "name": "_TCCLibraryCore#dup2",
+   "addr": "0x192a0fb84",
+   "size": 208
+  },
+  {
+   "name": "___TCCLibraryCore_block_invoke#dup2",
+   "addr": "0x192a0fc54",
+   "size": 116
+  },
+  {
+   "name": "___getkTCCServiceAccessibilityPerTargetSymbolLoc_block_invoke#dup2",
+   "addr": "0x192a0fcc8",
+   "size": 140
+  },
+  {
+   "name": "___observeDarwinNotification_block_invoke",
+   "addr": "0x192a0fd54",
+   "size": 20
+  },
+  {
+   "name": "___subscribeToTCCEvents_block_invoke",
+   "addr": "0x192a0fd68",
+   "size": 20
+  },
+  {
+   "name": "_AXPerTargetDecisionForRight",
+   "addr": "0x192a0fd7c",
+   "size": 36
+  },
+  {
+   "name": "_AXShouldCheckPerTargetAccess",
+   "addr": "0x192a0fda0",
+   "size": 52
+  },
+  {
+   "name": "_AXAccessDecisionForPerTargetDecision",
+   "addr": "0x192a0fdd4",
+   "size": 16
+  },
+  {
+   "name": "_AXConnectionApprovalForAccessDecision",
+   "addr": "0x192a0fde4",
+   "size": 52
+  },
+  {
+   "name": "_AXShouldReportRefusalForDestination",
+   "addr": "0x192a0fe18",
+   "size": 20
+  },
+  {
+   "name": "_AXShouldCacheAccessDenial",
+   "addr": "0x192a0fe2c",
+   "size": 16
+  },
+  {
+   "name": "_AXAnyTargetAccessEvaluate",
+   "addr": "0x192a0fe3c",
+   "size": 312
+  },
+  {
+   "name": "_AXAnyTargetAccessCacheLifetime",
+   "addr": "0x192a0ff74",
+   "size": 48
+  },
+  {
+   "name": "_AXShouldRegisterTrustCheck",
+   "addr": "0x192a0ffa4",
+   "size": 16
+  },
+  {
+   "name": "_AXTrustedCheckBooleanOption",
+   "addr": "0x192a0ffb4",
+   "size": 168
+  },
+  {
+   "name": "_AXTrustedCheckIsTrustedForPerTargetDecision",
+   "addr": "0x192a1005c",
+   "size": 16
+  },
+  {
+   "name": "_AXTrustedCheckCopyTargetBundleIdentifiers",
+   "addr": "0x192a1006c",
+   "size": 532
+  },
+  {
+   "name": "_AXTrustedCheckPromptForTargets",
+   "addr": "0x192a10280",
+   "size": 28
+  },
+  {
+   "name": "_AXPerAppPermissionsFeatureEnabled",
+   "addr": "0x192a1029c",
+   "size": 40
+  },
+  {
+   "name": "_AXAuthWarnRequestCacheInsert",
+   "addr": "0x192a102c4",
+   "size": 268
+  },
+  {
+   "name": "_AXAuthWarnRequestCacheSweepEntry",
+   "addr": "0x192a103d0",
+   "size": 204
+  },
+  {
+   "name": "_AXPerAppLogServer",
+   "addr": "0x192a1049c",
+   "size": 56
+  },
+  {
+   "name": "___AXPerAppLogServer_block_invoke",
+   "addr": "0x192a104d4",
+   "size": 48
+  },
+  {
+   "name": "_AXPerAppLogClient",
+   "addr": "0x192a10504",
+   "size": 56
+  },
+  {
+   "name": "___AXPerAppLogClient_block_invoke",
+   "addr": "0x192a1053c",
+   "size": 48
+  },
+  {
+   "name": "_AXPerAppLogObserver",
+   "addr": "0x192a1056c",
+   "size": 56
+  },
+  {
+   "name": "___AXPerAppLogObserver_block_invoke",
+   "addr": "0x192a105a4",
+   "size": 48
+  },
+  {
+   "name": "_AXPerAppBoolToken",
+   "addr": "0x192a105d4",
+   "size": 28
+  },
+  {
+   "name": "_AXPerAppTriStateToken",
+   "addr": "0x192a105f0",
+   "size": 40
+  },
+  {
+   "name": "_AXPerAppServiceToken",
+   "addr": "0x192a10618",
+   "size": 36
+  },
+  {
+   "name": "_AXPerAppDisplayToken",
+   "addr": "0x192a1063c",
+   "size": 36
+  },
+  {
+   "name": "_AXPerAppRightToken",
+   "addr": "0x192a10660",
+   "size": 108
+  },
+  {
+   "name": "_AXPerAppErrorToken",
+   "addr": "0x192a106cc",
+   "size": 84
+  },
+  {
+   "name": "_AXPerAppDecisionToken",
+   "addr": "0x192a10720",
+   "size": 36
+  },
+  {
+   "name": "_AXPerAppSigningToken",
+   "addr": "0x192a10744",
+   "size": 92
+  },
+  {
+   "name": "_AXPerAppProcessToken",
+   "addr": "0x192a107a0",
+   "size": 108
+  },
+  {
+   "name": "_AXPerAppSanitizeIdentifier",
+   "addr": "0x192a1080c",
+   "size": 92
+  },
+  {
+   "name": "_AXPerAppBranchToken",
+   "addr": "0x192a10868",
+   "size": 36
+  },
+  {
+   "name": "_AXPerAppApprovalToken",
+   "addr": "0x192a1088c",
+   "size": 40
+  },
+  {
+   "name": "_AXPerAppApprovalForConnection",
+   "addr": "0x192a108b4",
+   "size": 40
+  },
+  {
+   "name": "_AXPerAppSkipToken",
+   "addr": "0x192a108dc",
+   "size": 40
+  },
+  {
+   "name": "_AXPerAppSkipIsFailure",
+   "addr": "0x192a10904",
+   "size": 24
+  },
+  {
+   "name": "_AXPerAppRequestSideToken",
+   "addr": "0x192a1091c",
+   "size": 36
+  },
+  {
+   "name": "_AXPerAppRequestSentToken",
+   "addr": "0x192a10940",
+   "size": 44
+  },
+  {
+   "name": "_AXPerAppRequestReasonToken",
+   "addr": "0x192a1096c",
+   "size": 40
+  },
+  {
+   "name": "_AXPerAppRequestDeliveryToken",
+   "addr": "0x192a10994",
+   "size": 44
+  },
+  {
+   "name": "_AXPerAppDisplayInUseResultToken",
+   "addr": "0x192a109c0",
+   "size": 36
+  },
+  {
+   "name": "_AXPerAppActivityToken",
+   "addr": "0x192a109e4",
+   "size": 44
+  },
+  {
+   "name": "_AXPerAppTrustedAccessToken",
+   "addr": "0x192a10a10",
+   "size": 36
+  },
+  {
+   "name": "_AXPerAppTrustedAccessForAnyTargetRight",
+   "addr": "0x192a10a34",
+   "size": 16
+  },
+  {
+   "name": "_AXPerAppRequestIDGenerate",
+   "addr": "0x192a10a44",
+   "size": 180
+  },
+  {
+   "name": "_AXPerAppRequestIDIsValid",
+   "addr": "0x192a10af8",
+   "size": 72
+  },
+  {
+   "name": "_AXPerAppRequestIDToken",
+   "addr": "0x192a10b40",
+   "size": 68
+  },
+  {
+   "name": "_AXPerAppDecisionTraceInit",
+   "addr": "0x192a10b84",
+   "size": 32
+  },
+  {
+   "name": "_AXPerAppLogCeilingAllowsAt",
+   "addr": "0x192a10ba4",
+   "size": 100
+  },
+  {
+   "name": "_AXPerAppLogLimiterShouldLogAt",
+   "addr": "0x192a10c08",
+   "size": 488
+  },
+  {
+   "name": "_AXPerAppLogLimiterShouldLog",
+   "addr": "0x192a10df0",
+   "size": 92
+  },
+  {
+   "name": "_AXPerAppDecisionLogLimiter",
+   "addr": "0x192a10e4c",
+   "size": 12
+  },
+  {
+   "name": "_AXPerAppRequestLogKey",
+   "addr": "0x192a10e58",
+   "size": 32
+  },
+  {
+   "name": "_AXPerAppTrustedLogKey",
+   "addr": "0x192a10e78",
+   "size": 32
+  },
+  {
+   "name": "_AXPerAppCountDecision",
+   "addr": "0x192a10e98",
+   "size": 52
+  },
+  {
+   "name": "_AXPerAppCountCacheClear",
+   "addr": "0x192a10ecc",
+   "size": 20
+  },
+  {
+   "name": "_AXPerAppCountRequestSent",
+   "addr": "0x192a10ee0",
+   "size": 48
+  },
+  {
+   "name": "_AXPerAppCountRequestSuppressed",
+   "addr": "0x192a10f10",
+   "size": 36
+  },
+  {
+   "name": "_AXPerAppCountDisplayInUseSlot",
+   "addr": "0x192a10f34",
+   "size": 20
+  },
+  {
+   "name": "_AXPerAppStateCopyData",
+   "addr": "0x192a10f48",
+   "size": 744
+  },
+  {
+   "name": "_AXPerAppStateSetCount",
+   "addr": "0x192a11230",
+   "size": 164
+  },
+  {
+   "name": "_AXClientAccessVerdictKindForApproval",
+   "addr": "0x192a112d4",
+   "size": 32
+  },
+  {
+   "name": "_AXClientAccessVerdictRecord",
+   "addr": "0x192a112f4",
+   "size": 288
+  },
+  {
+   "name": "_slotForNewVerdict",
+   "addr": "0x192a11414",
+   "size": 224
+  },
+  {
+   "name": "_AXClientAccessDeliveryForClient",
+   "addr": "0x192a114f4",
+   "size": 464
+  },
+  {
+   "name": "_AXClientAccessRevalidationDidFinish",
+   "addr": "0x192a116c4",
+   "size": 76
+  },
+  {
+   "name": "_HIS_AXDisplayInUseEnabled",
+   "addr": "0x192a220b8",
+   "size": 20
+  },
+  {
+   "name": "_HIS_XPC_AXDisplayInUseReport",
+   "addr": "0x192a29c18",
+   "size": 236
+  },
+  {
+   "name": "_HIS_XPC_RegisterControlComputerAccessFromSource",
+   "addr": "0x192a29dc4",
+   "size": 364
+  },
+  {
+   "name": "_RejectUnexpectedMessage.cold.1",
+   "addr": "0x192a34364",
+   "size": 136
+  },
+  {
+   "name": "_AXIsProcessTrustedWithOptions.cold.4",
+   "addr": "0x192a36c28",
+   "size": 28
+  },
+  {
+   "name": "_logDestinationLookupFailed.cold.1",
+   "addr": "0x192a36ca0",
+   "size": 24
+  },
+  {
+   "name": "__AXUIElementPostNotificationWithInfo.cold.1",
+   "addr": "0x192a36ce4",
+   "size": 40
+  },
+  {
+   "name": "_reportDisplayInUseIfNeeded.cold.1",
+   "addr": "0x192a36d0c",
+   "size": 20
+  },
+  {
+   "name": "__AXAnyTargetAccessAvailable.cold.1",
+   "addr": "0x192a36d20",
+   "size": 20
+  },
+  {
+   "name": "_AXTCCChangeObserverStart.cold.1",
+   "addr": "0x192a36e1c",
+   "size": 20
+  },
+  {
+   "name": "___AXTCCChangeObserverStart_block_invoke.cold.1",
+   "addr": "0x192a36e30",
+   "size": 68
+  },
+  {
+   "name": "_observeDarwinNotification.cold.1",
+   "addr": "0x192a36e74",
+   "size": 92
+  },
+  {
+   "name": "_AXPerAppLogServer.cold.1",
+   "addr": "0x192a36ed0",
+   "size": 20
+  },
+  {
+   "name": "_AXPerAppLogClient.cold.1",
+   "addr": "0x192a36ee4",
+   "size": 20
+  },
+  {
+   "name": "_AXPerAppLogObserver.cold.1",
+   "addr": "0x192a36ef8",
+   "size": 20
+  }
+ ],
+ "removed": [
+  {
+   "name": "__updateAPISecurityStatus",
+   "addr": "0x1928af234",
+   "size": 184
+  },
+  {
+   "name": "___notifySystemOfAttemptToControlComputer_block_invoke_2",
+   "addr": "0x1928cf69c",
+   "size": 8
+  }
+ ]
+}

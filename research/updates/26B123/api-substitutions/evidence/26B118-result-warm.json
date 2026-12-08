@@ -1,0 +1,322 @@
+{
+  "backing_scale" : 2,
+  "batch_concurrent_fetch_vs_one_enum" : {
+    "distinct_onscreen_ids_used" : 4,
+    "ids_padded_by_repeating_to" : 16,
+    "rounds" : 30,
+    "summary" : {
+      "enum" : {
+        "incomplete" : 0,
+        "max_ms" : 14.18,
+        "mean_ms" : 13.09803333333333,
+        "median_ms" : 13.312666666666665,
+        "min_ms" : 11.824375,
+        "n" : 30,
+        "p90_ms" : 13.834208333333335
+      },
+      "fetch_x1" : {
+        "incomplete" : 0,
+        "max_ms" : 10.353291666666665,
+        "mean_ms" : 7.9853097222222233,
+        "median_ms" : 7.8238541666666661,
+        "min_ms" : 7.5339166666666673,
+        "n" : 30,
+        "p90_ms" : 8.4055833333333343
+      },
+      "fetch_x4" : {
+        "incomplete" : 0,
+        "max_ms" : 31.544833333333333,
+        "mean_ms" : 30.521027777777778,
+        "median_ms" : 30.443166666666666,
+        "min_ms" : 29.652416666666667,
+        "n" : 30,
+        "p90_ms" : 30.992708333333333
+      },
+      "fetch_x8" : {
+        "incomplete" : 0,
+        "max_ms" : 61.489583333333336,
+        "mean_ms" : 60.458644444444438,
+        "median_ms" : 60.4495,
+        "min_ms" : 59.170499999999997,
+        "n" : 30,
+        "p90_ms" : 61.320958333333337
+      },
+      "fetch_x16" : {
+        "incomplete" : 0,
+        "max_ms" : 132.681625,
+        "mean_ms" : 121.12058472222222,
+        "median_ms" : 120.07695833333332,
+        "min_ms" : 117.12145833333332,
+        "n" : 30,
+        "p90_ms" : 123.38891666666667
+      }
+    },
+    "warmup_rounds_discarded" : 2
+  },
+  "blocked_variants" : {
+    "getWindowForWindowId" : {
+      "ms" : 0.23166666666666666,
+      "result" : "nil",
+      "windowID" : 0
+    },
+    "initWithWindowId" : {
+      "ms" : 0.23445833333333335,
+      "result" : "nil"
+    }
+  },
+  "cleanup_panel_visible" : false,
+  "coverage_layer0" : {
+    "enum_offscreen_fetch_found" : 0,
+    "enum_offscreen_fetch_missing" : 44,
+    "enum_onscreen_fetch_found" : 4,
+    "enum_onscreen_fetch_missing" : 0,
+    "layer0_windows_in_full_enumeration" : 48,
+    "miss_errors" : [
+      "com.apple.ScreenCaptureKit.SCStreamErrorDomain -3812"
+    ]
+  },
+  "enumeration_counts" : {
+    "applications" : 16,
+    "displays" : 2,
+    "windows" : 58
+  },
+  "external_input_posted" : false,
+  "foreign_metadata_match" : {
+    "expected_pid" : 1391,
+    "fetch_layer" : 0,
+    "fetch_onscreen" : true,
+    "fetch_owner_pid" : 1391
+  },
+  "foreign_window" : {
+    "layer" : 0,
+    "owner_pid" : 1391,
+    "windowID" : 38
+  },
+  "interleaved" : {
+    "errors_seen" : [
+
+    ],
+    "iterations" : 100,
+    "order" : "rotated per iteration",
+    "summary" : {
+      "enum" : {
+        "failures" : 0,
+        "max_ms" : 17.578083333333332,
+        "mean_ms" : 13.13301583333333,
+        "median_ms" : 13.391291666666667,
+        "min_ms" : 11.418541666666666,
+        "n" : 100,
+        "p90_ms" : 13.763541666666667
+      },
+      "fetchForeign" : {
+        "failures" : 0,
+        "max_ms" : 9.8713333333333342,
+        "mean_ms" : 7.8516933333333361,
+        "median_ms" : 7.7806458333333337,
+        "min_ms" : 7.4717500000000001,
+        "n" : 100,
+        "p90_ms" : 8.0815416666666664
+      },
+      "fetchOwn" : {
+        "failures" : 0,
+        "max_ms" : 8.6847916666666656,
+        "mean_ms" : 7.8132995833333334,
+        "median_ms" : 7.7901041666666666,
+        "min_ms" : 7.4004583333333329,
+        "n" : 100,
+        "p90_ms" : 8.0639166666666675
+      },
+      "option8Own" : {
+        "failures" : 0,
+        "max_ms" : 8.3609583333333326,
+        "mean_ms" : 7.7422475000000013,
+        "median_ms" : 7.7159999999999993,
+        "min_ms" : 7.2656666666666672,
+        "n" : 100,
+        "p90_ms" : 8.0360416666666676
+      }
+    },
+    "thread_qos" : "user-interactive serial queue (not main)",
+    "warmup_iterations_discarded" : 3
+  },
+  "metadata" : {
+    "enum" : {
+      "active" : true,
+      "frame" : "{{60, 1180}, {320, 200}}",
+      "has_title" : 1,
+      "layer" : 0,
+      "onScreen" : true,
+      "owner_pid" : 64019,
+      "owner_present" : 1,
+      "present" : true,
+      "windowID" : 245
+    },
+    "fetch" : {
+      "active" : true,
+      "frame" : "{{60, 1180}, {320, 200}}",
+      "has_title" : 1,
+      "layer" : 0,
+      "onScreen" : true,
+      "owner_pid" : 64019,
+      "owner_present" : 1,
+      "present" : true,
+      "windowID" : 245
+    },
+    "fetch_class" : "SCWindow",
+    "fetch_isEqual_enum" : true
+  },
+  "mode" : "warm",
+  "own_window_id" : 245,
+  "parity" : {
+    "fully_offscreen_ordered_in" : {
+      "cgwindow_bounds" : {
+        "Height" : 200,
+        "Width" : 320,
+        "X" : 6480,
+        "Y" : 1140
+      },
+      "cgwindow_onscreen" : true,
+      "lookup" : {
+        "enum" : {
+          "active" : true,
+          "frame" : "{{6480, 1140}, {320, 200}}",
+          "has_title" : 1,
+          "layer" : 0,
+          "onScreen" : true,
+          "owner_pid" : 64019,
+          "owner_present" : 1,
+          "present" : true,
+          "windowID" : 245
+        },
+        "enum_error" : "",
+        "enum_ms" : 12.351916666666666,
+        "fetch" : {
+          "active" : true,
+          "frame" : "{{6480, 1140}, {320, 200}}",
+          "has_title" : 1,
+          "layer" : 0,
+          "onScreen" : true,
+          "owner_pid" : 64019,
+          "owner_present" : 1,
+          "present" : true,
+          "windowID" : 245
+        },
+        "fetch_error" : "",
+        "fetch_ms" : 7.9405000000000001
+      },
+      "requested_frame" : "{{6480, 100}, {320, 200}}"
+    },
+    "nonexistent_id" : {
+      "error" : "Failed due to an invalid parameter",
+      "error_code" : -3812,
+      "error_domain" : "com.apple.ScreenCaptureKit.SCStreamErrorDomain",
+      "ms" : 8.1299166666666665,
+      "window" : "nil"
+    },
+    "ordered_out" : {
+      "cgwindow_onscreen" : "absent",
+      "lookup" : {
+        "enum" : {
+          "active" : false,
+          "frame" : "{{60, 1180}, {320, 200}}",
+          "has_title" : 1,
+          "layer" : 0,
+          "onScreen" : false,
+          "owner_pid" : 64019,
+          "owner_present" : 1,
+          "present" : true,
+          "windowID" : 245
+        },
+        "enum_error" : "",
+        "enum_ms" : 14.907375,
+        "fetch" : {
+          "present" : false
+        },
+        "fetch_error" : "com.apple.ScreenCaptureKit.SCStreamErrorDomain -3812",
+        "fetch_ms" : 7.9835416666666665
+      }
+    }
+  },
+  "permission_requested" : false,
+  "pixels" : {
+    "configuration" : "DragGhostController: width\/height = 320x200 pt * backing scale, scalesToFit, preservesAspectRatio, ignoreShadowsSingleWindow, no cursor\/audio",
+    "filters_isEqual" : true,
+    "first_capture" : {
+      "diw_enum_window" : {
+        "blue" : 64000,
+        "cgimage_bpc" : 8,
+        "cgimage_colorspace" : "<CGColorSpace 0x7ac0c02840> (kCGColorSpaceICCBased; kCGColorSpaceModelRGB; VG27A)",
+        "filter_contentRect" : "{{60, 1180}, {320, 200}}",
+        "filter_pointPixelScale" : 2,
+        "green" : 64000,
+        "height" : 400,
+        "red" : 64000,
+        "transparent" : 0,
+        "width" : 640,
+        "yellow" : 64000
+      },
+      "diw_fetched_window" : {
+        "blue" : 64000,
+        "cgimage_bpc" : 8,
+        "cgimage_colorspace" : "<CGColorSpace 0x7ac0c02840> (kCGColorSpaceICCBased; kCGColorSpaceModelRGB; VG27A)",
+        "filter_contentRect" : "{{60, 1180}, {320, 200}}",
+        "filter_pointPixelScale" : 2,
+        "green" : 64000,
+        "height" : 400,
+        "red" : 64000,
+        "transparent" : 0,
+        "width" : 640,
+        "yellow" : 64000
+      }
+    },
+    "first_round_equal" : {
+      "fetched_vs_enum" : true
+    },
+    "rounds" : 20,
+    "summary" : {
+      "diw_enum_window" : {
+        "capture" : {
+          "max_ms" : 65.988624999999999,
+          "mean_ms" : 20.938025,
+          "median_ms" : 18.895875,
+          "min_ms" : 16.802333333333333,
+          "n" : 20,
+          "p90_ms" : 19.388500000000001
+        },
+        "filter_init" : {
+          "max_ms" : 0.046041666666666661,
+          "mean_ms" : 0.0107125,
+          "median_ms" : 0.0090625000000000011,
+          "min_ms" : 0.0064999999999999997,
+          "n" : 20,
+          "p90_ms" : 0.010666666666666666
+        },
+        "rounds_pixel_equal_to_first_diw_enum_capture" : 20
+      },
+      "diw_fetched_window" : {
+        "capture" : {
+          "max_ms" : 22.567041666666668,
+          "mean_ms" : 18.557922916666666,
+          "median_ms" : 18.383916666666664,
+          "min_ms" : 16.689041666666665,
+          "n" : 20,
+          "p90_ms" : 19.925750000000001
+        },
+        "filter_init" : {
+          "max_ms" : 0.011916666666666666,
+          "mean_ms" : 0.008958333333333332,
+          "median_ms" : 0.0086250000000000007,
+          "min_ms" : 0.0072500000000000004,
+          "n" : 20,
+          "p90_ms" : 0.010458333333333333
+        },
+        "rounds_pixel_equal_to_first_diw_enum_capture" : 20
+      }
+    }
+  },
+  "readiness_cgwindowlist_onscreen_320x200" : true,
+  "reason" : "completed",
+  "requested_frame" : "{{60, 60}, {320, 200}}",
+  "screen_capture_permission_preflight" : true,
+  "success" : true
+}

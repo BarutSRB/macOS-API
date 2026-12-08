@@ -1,0 +1,1510 @@
+image: HIServices
+old: _CoreDragStartDraggingAsync @ 0x192737354 size 2496
+new: _CoreDragStartDraggingAsync @ 0x192738354 size 2596
+kind: code token_delta: 63
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -24,24 +24,49 @@
+ ["BL", ["FN", "_GetDragInfo", 0]]
+ 340000c0
+-128006e8
++12800ee8
+ 6a0802bf
+ 540000a0
+ 12800638
+-["B", ["SELF", 2036]]
++["B", ["SELF", 2136]]
+ 1280e738
+-["B", ["SELF", 2036]]
++["B", ["SELF", 2136]]
+ ["BL", ["UNRESOLVED"]]
+ ["STORE", 4177526803, ["DATA", "__DATA", "__bss", "_sCurrentDrag", 0]]
+ f94017f3
+ 6d0523e9
++3dc017e0
++3d800fe0
+ b9400668
+-53047ea9
+ 720002bf
+-5280024a
+-5280004b
+-1a8a016a
+-3315012a
+-2a080148
++52800249
++5280004a
++1a890149
++2a090109
++531962a8
++12150108
++2a080128
+ b9000668
++710102bf
++54000243
++aa1303e8
++fc438d01
++b9405d0a
++3219014a
++b9005d0a
++5281000a
++72a0040a
++2a0a0129
++b81cc109
++1e7e1000
++1e602020
++54000081
++fd402261
++1e602020
++54000060
++3dc00100
++3d800fe0
++fd40b260
++9100c3e0
++["BL", ["FN", "_CDConvertDeviceToPixelCGPoint", 0]]
+ fd40b260
+ 910143e0
+@@ -49,5 +74,6 @@
+ 3dc017e0
+ 3c828260
+-3c838260
++3dc00fe1
++3c838261
+ 3c858260
+ b9006a74
+@@ -63,17 +89,17 @@
+ ["STORE", 4177526815, ["DATA", "__DATA", "__bss", "_sCurrentDrag", 0]]
+ ["BL", ["UNRESOLVED"]]
+-["B", ["SELF", 2036]]
++["B", ["SELF", 2136]]
+ b9401278
+ ["BL", ["UNRESOLVED"]]
+ 6b00031f
+ 54000140
+-b90033ff
++b90023ff
+ ["BL", ["UNRESOLVED"]]
+ b9409e61
+-9100c3e2
++910083e2
+ ["BL", ["UNRESOLVED"]]
+ f900067f
+ ["BL", ["UNRESOLVED"]]
+-b94033e8
++b94023e8
+ 29022260
+ 6d4507e0
+@@ -118,6 +144,5 @@
+ ["ADDR", 2432696320, ["DATA?", "__AUTH_CONST", "__cfstring"]]
+ ["BL", ["FN", "_CoreDragPostAccessibilityNotification", 0]]
+-71007ebf
+-54002c88
++37282c95
+ 5280003a
+ d29a3d22
+@@ -225,5 +250,5 @@
+ b4001dc8
+ ["STORE", 4177526810, ["DATA", "__DATA", "__bss", "_DeviceIDSupportsPressure._lastSeenDeviceID.1", 0]]
+-["B", ["SELF", 1896]]
++["B", ["SELF", 1996]]
+ ["LOAD", 4181721112, ["DATA", "__DATA", "__common", "_gEventProc", 0]]
+ ["BL", ["UNRESOLVED"]]
+@@ -292,8 +317,8 @@
+ 5280001b
+ d2800019
+-["B", ["SELF", 1540]]
++["B", ["SELF", 1640]]
+ 5280001b
+ d2800019
+-["B", ["SELF", 1536]]
++["B", ["SELF", 1636]]
+ 7100281f
+ 540007c0
+@@ -353,8 +378,8 @@
+ 4ea01c09
+ 4ea11c2a
+-["B", ["SELF", 808]]
++["B", ["SELF", 908]]
+ 5280001b
+ 5280003a
+-["B", ["SELF", 1544]]
++["B", ["SELF", 1644]]
+ f9402be0
+ 52800101
+@@ -362,5 +387,5 @@
+ b4000a80
+ 5280001b
+-["B", ["SELF", 1532]]
++["B", ["SELF", 1632]]
+ f9402be0
+ ["BL", ["UNRESOLVED"]]
+@@ -388,5 +413,5 @@
+ 910133e1
+ aa1903e0
+-["B", ["SELF", 1652]]
++["B", ["SELF", 1752]]
+ f940d668
+ b40000e8
+@@ -399,5 +424,5 @@
+ 3dc00fe0
+ 3d8017e0
+-["B", ["SELF", 1676]]
++["B", ["SELF", 1776]]
+ b9404ff6
+ 3dc017e0
+@@ -427,15 +452,15 @@
+ 7100091f
+ 54ffdaa1
+-["B", ["SELF", 1948]]
++["B", ["SELF", 2048]]
+ 5280001b
+ ["STORE", 956301343, ["DATA", "__DATA", "__bss", "_DeviceIDSupportsPressure._answerForLastSeenDeviceID", 0]]
+ ["STORE", 4177526810, ["DATA", "__DATA", "__bss", "_DeviceIDSupportsPressure._lastSeenDeviceID.0", 0]]
+-["B", ["SELF", 1908]]
++["B", ["SELF", 2008]]
+ ["STORE", 956301343, ["DATA", "__DATA", "__bss", "_DeviceIDSupportsPressure._answerForLastSeenDeviceID", 0]]
+-["B", ["SELF", 1896]]
++["B", ["SELF", 1996]]
+ ["STORE", 4177526810, ["DATA", "__DATA", "__bss", "_DeviceIDSupportsPressure._lastSeenDeviceID.0", 0]]
+ ["STORE", 4177526815, ["DATA", "__DATA", "__bss", "_DeviceIDSupportsPressure._lastSeenDeviceID.1", 0]]
+ ["STORE", 956301320, ["DATA", "__DATA", "__bss", "_DeviceIDSupportsPressure._answerForLastSeenDeviceID", 0]]
+-["B", ["SELF", 1896]]
++["B", ["SELF", 1996]]
+ f9402be0
+ ["BL", ["FN", "_CoreDragCreateCFStringFromCGEvent", 0]]
+@@ -449,5 +474,5 @@
+ aa1903e0
+ ["BL", ["UNRESOLVED"]]
+-["B", ["SELF", 1532]]
++["B", ["SELF", 1632]]
+ ["STORE", 4177526810, ["DATA", "__DATA", "__bss", "_DeviceIDSupportsPressure._lastSeenDeviceID.0", 0]]
+ aa1803e0
+@@ -455,5 +480,5 @@
+ 5280001b
+ 5280003a
+-["B", ["SELF", 1560]]
++["B", ["SELF", 1660]]
+ f940ea60
+ 52800001
+@@ -463,5 +488,5 @@
+ d2800003
+ ["BL", ["FN", "_CoreDragGestureChanged", 0]]
+-["B", ["SELF", 2032]]
++["B", ["SELF", 2132]]
+ ["BL", ["FN", "___HIServicesLogDragAndDrop", 0]]
+ aa0003f5
+@@ -484,5 +509,5 @@
+ ["BL", ["FN", "_CoreDragEndDragging", 0]]
+ aa0003f8
+-["B", ["SELF", 2036]]
++["B", ["SELF", 2136]]
+ 52800018
+ f9403fe8
+@@ -505,5 +530,5 @@
+ aa1503e1
+ ["BL", ["FN", "_CoreDragStartDraggingAsync.cold.1", 0]]
+-["B", ["SELF", 556]]
++["B", ["SELF", 656]]
+ b9409268
+ 71000d1f
+@@ -512,5 +537,5 @@
+ ["ADDR", 2432696329, ["DATA", "__DATA_CONST", "__const", "_StringFromDragState.dragStateNames", 0]]
+ f8687928
+-["B", ["SELF", 2160]]
++["B", ["SELF", 2260]]
+ ["ADDR", 2432696328, ["STR", "unknown"]]
+ f9000be8
+@@ -522,5 +547,5 @@
+ aa0003f6
+ d280001b
+-528003dc
++528003fc
+ 3900001f
+ b940067a
+@@ -587,4 +612,4 @@
+ 52800405
+ ["BL", ["UNRESOLVED"]]
+-["B", ["SELF", 1968]]
+-["BL", ["UNRESOLVED"]]
++["B", ["SELF", 2068]]
++["BL", ["UNRESOLVED"]]
+
+== 26B5112a disassembly (extracted Binaries/HIServices) ==
+0000000192737354 <_CoreDragStartDraggingAsync>:
+192737354:     	pacibsp
+192737358:     	sub	sp, sp, #0x100
+19273735c:     	stp	d11, d10, [sp, #0x80]
+192737360:     	stp	d9, d8, [sp, #0x90]
+192737364:     	stp	x28, x27, [sp, #0xa0]
+192737368:     	stp	x26, x25, [sp, #0xb0]
+19273736c:     	stp	x24, x23, [sp, #0xc0]
+192737370:     	stp	x22, x21, [sp, #0xd0]
+192737374:     	stp	x20, x19, [sp, #0xe0]
+192737378:     	stp	x29, x30, [sp, #0xf0]
+19273737c:     	add	x29, sp, #0xf0
+192737380:     	mov	x22, x4
+192737384:     	mov	x23, x3
+192737388:     	mov	x21, x2
+19273738c:     	mov	x20, x1
+192737390:     	mov.16b	v8, v1
+192737394:     	mov.16b	v9, v0
+192737398:     	mov	x19, x0
+19273739c:     	adrp	x8, 0x1e01c8000 <_objc_msgSend$wait:+0x4da3b920>
+1927373a0:     	ldr	x8, [x8, #0x8a8]
+1927373a4:     	ldr	x8, [x8]
+1927373a8:     	str	x8, [sp, #0x78]
+1927373ac:     	str	xzr, [sp, #0x28]
+1927373b0:     	add	x1, sp, #0x28
+1927373b4:     	bl	0x19272dca4 <_GetDragInfo>
+1927373b8:     	cbz	w0, 0x1927373d0 <_CoreDragStartDraggingAsync+0x7c>
+1927373bc:     	mov	w8, #-0x38              ; =-56
+1927373c0:     	tst	w21, w8
+1927373c4:     	b.eq	0x1927373d8 <_CoreDragStartDraggingAsync+0x84>
+1927373c8:     	mov	w24, #-0x32             ; =-50
+1927373cc:     	b	0x192737b48 <_CoreDragStartDraggingAsync+0x7f4>
+1927373d0:     	mov	w24, #-0x73a            ; =-1850
+1927373d4:     	b	0x192737b48 <_CoreDragStartDraggingAsync+0x7f4>
+1927373d8:     	bl	0x19810aa80 <_objc_msgSend$wait:+0x597e3a0>
+1927373dc:     	adrp	x25, 0x1eb87d000 <_xpc_string_get_string_ptr+0x1eb87d000>
+1927373e0:     	str	x19, [x25, #0x9c0]
+1927373e4:     	ldr	x19, [sp, #0x28]
+1927373e8:     	stp	d9, d8, [sp, #0x50]
+1927373ec:     	ldr	w8, [x19, #0x4]
+1927373f0:     	lsr	w9, w21, #4
+1927373f4:     	tst	w21, #0x1
+1927373f8:     	mov	w10, #0x12              ; =18
+1927373fc:     	mov	w11, #0x2               ; =2
+192737400:     	csel	w10, w11, w10, eq
+192737404:     	bfi	w10, w9, #11, #1
+192737408:     	orr	w8, w10, w8
+19273740c:     	str	w8, [x19, #0x4]
+192737410:     	ldr	d0, [x19, #0x160]
+192737414:     	add	x0, sp, #0x50
+192737418:     	bl	0x19272e200 <_CDConvertDeviceToPixelCGPoint>
+19273741c:     	ldr	q0, [sp, #0x50]
+192737420:     	stur	q0, [x19, #0x28]
+192737424:     	stur	q0, [x19, #0x38]
+192737428:     	stur	q0, [x19, #0x58]
+19273742c:     	str	w20, [x19, #0x68]
+192737430:     	ldp	d0, d1, [sp, #0x50]
+192737434:     	add	x1, x19, #0x8
+192737438:     	mov	x0, x19
+19273743c:     	bl	0x19272e21c <_GetDragTarget>
+192737440:     	ldp	d0, d1, [sp, #0x50]
+192737444:     	mov	x0, x19
+192737448:     	bl	0x19272e434 <_InitDragWindow>
+19273744c:     	cbz	w0, 0x192737460 <_CoreDragStartDraggingAsync+0x10c>
+192737450:     	mov	x24, x0
+192737454:     	str	xzr, [x25, #0x9c0]
+192737458:     	bl	0x19810ab10 <_objc_msgSend$wait:+0x597e430>
+19273745c:     	b	0x192737b48 <_CoreDragStartDraggingAsync+0x7f4>
+192737460:     	ldr	w24, [x19, #0x10]
+192737464:     	bl	0x198104540 <_objc_msgSend$wait:+0x5977e60>
+192737468:     	cmp	w24, w0
+19273746c:     	b.eq	0x192737494 <_CoreDragStartDraggingAsync+0x140>
+192737470:     	str	wzr, [sp, #0x30]
+192737474:     	bl	0x19810b570 <_objc_msgSend$wait:+0x597ee90>
+192737478:     	ldr	w1, [x19, #0x9c]
+19273747c:     	add	x2, sp, #0x30
+192737480:     	bl	0x19810b520 <_objc_msgSend$wait:+0x597ee40>
+192737484:     	str	xzr, [x19, #0x8]
+192737488:     	bl	0x198104540 <_objc_msgSend$wait:+0x5977e60>
+19273748c:     	ldr	w8, [sp, #0x30]
+192737490:     	stp	w0, w8, [x19, #0x10]
+192737494:     	ldp	d0, d1, [sp, #0x50]
+192737498:     	add	x1, x19, #0x18
+19273749c:     	mov	x0, x19
+1927374a0:     	bl	0x19272e21c <_GetDragTarget>
+1927374a4:     	ldr	w8, [x19, #0x94]
+1927374a8:     	orr	w8, w8, #0x4
+1927374ac:     	str	w8, [x19, #0x94]
+1927374b0:     	ldr	w8, [x19, #0x4]
+1927374b4:     	mov	w9, #0x9                ; =9
+1927374b8:     	orr	w8, w8, w9
+1927374bc:     	str	w8, [x19, #0x4]
+1927374c0:     	mov	x0, x19
+1927374c4:     	mov	w1, #0x0                ; =0
+1927374c8:     	bl	0x19272e71c <_HandleDockTrashIconAndLabel>
+1927374cc:     	ldr	x0, [x19, #0x1c8]
+1927374d0:     	bl	0x19275702c <_PasteboardGetCFPasteboard>
+1927374d4:     	bl	0x19810ab40 <_objc_msgSend$wait:+0x597e460>
+1927374d8:     	str	x0, [x19, #0x248]
+1927374dc:     	str	xzr, [sp, #0x20]
+1927374e0:     	add	x0, sp, #0x20
+1927374e4:     	bl	0x19272482c <_GetCurrentProcess>
+1927374e8:     	add	x0, sp, #0x20
+1927374ec:     	mov	w1, #0xa00              ; =2560
+1927374f0:     	bl	0x19810b8f0 <_objc_msgSend$wait:+0x597f210>
+1927374f4:     	cbnz	w0, 0x19273750c <_CoreDragStartDraggingAsync+0x1b8>
+1927374f8:     	ldr	w8, [x19, #0x4]
+1927374fc:     	orr	w8, w8, #0x1000
+192737500:     	str	w8, [x19, #0x4]
+192737504:     	ldr	x8, [sp, #0x20]
+192737508:     	str	x8, [x19, #0x2b8]
+19273750c:     	cbz	x23, 0x192737518 <_CoreDragStartDraggingAsync+0x1c4>
+192737510:     	str	x23, [x19, #0x2a8]
+192737514:     	str	x22, [x19, #0x2b0]
+192737518:     	ldr	x8, [x19, #0x1b0]
+19273751c:     	cbz	x8, 0x192737530 <_CoreDragStartDraggingAsync+0x1dc>
+192737520:     	mov	x0, x19
+192737524:     	mov	w1, #0x0                ; =0
+192737528:     	mov	w2, #0x0                ; =0
+19273752c:     	bl	0x192737d14 <_ConfigureSpringLoading>
+192737530:     	adrp	x0, 0x1e3292000 <_xpc_string_get_string_ptr+0x1e3292000>
+192737534:     	add	x0, x0, #0x1b0
+192737538:     	bl	0x19272ed90 <_CoreDragPostAccessibilityNotification>
+19273753c:     	cmp	w21, #0x1f
+192737540:     	b.hi	0x192737ad0 <_CoreDragStartDraggingAsync+0x77c>
+192737544:     	mov	w26, #0x1               ; =1
+192737548:     	mov	x2, #0xd1e9             ; =53737
+19273754c:     	movk	x2, #0x5aa1, lsl #16
+192737550:     	movk	x2, #0x40, lsl #32
+192737554:     	movk	x2, #0x100, lsl #48
+192737558:     	mov	w0, #0x1                ; =1
+19273755c:     	mov	w1, #0x38               ; =56
+192737560:     	bl	0x1981045f0 <_objc_msgSend$wait:+0x5977f10>
+192737564:     	mov	x20, x0
+192737568:     	str	wzr, [x0]
+19273756c:     	bl	0x192761e14 <___HIServicesLogDragAndDrop>
+192737570:     	mov	x21, x0
+192737574:     	mov	w1, #0x2                ; =2
+192737578:     	bl	0x198104890 <_objc_msgSend$wait:+0x59781b0>
+19273757c:     	cbnz	w0, 0x192737b8c <_CoreDragStartDraggingAsync+0x838>
+192737580:     	ldr	w8, [x20]
+192737584:     	adrp	x9, 0x1e01a5000 <_objc_msgSend$wait:+0x4da18920>
+192737588:     	ldr	x9, [x9, #0x670]
+19273758c:     	ldr	x9, [x9]
+192737590:     	str	x9, [sp, #0x18]
+192737594:     	adrp	x25, 0x1eb87d000 <_xpc_string_get_string_ptr+0x1eb87d000>
+192737598:     	adrp	x28, 0x1eb87d000 <_xpc_string_get_string_ptr+0x1eb87d000>
+19273759c:     	cmp	w8, #0xa
+1927375a0:     	b.hi	0x192737a34 <_CoreDragStartDraggingAsync+0x6e0>
+1927375a4:     	lsl	w8, w26, w8
+1927375a8:     	mov	w9, #0x490              ; =1168
+1927375ac:     	tst	w8, w9
+1927375b0:     	b.eq	0x192737a34 <_CoreDragStartDraggingAsync+0x6e0>
+1927375b4:     	ldr	w21, [x19, #0x238]
+1927375b8:     	ldr	d8, [x19, #0x240]
+1927375bc:     	ldr	w9, [x19, #0x4]
+1927375c0:     	and	w23, w9, #0x1
+1927375c4:     	adrp	x8, 0x1ed9f4000 <_sArbitrationServerPid+0x2176000>
+1927375c8:     	ldr	x8, [x8, #0xc58]
+1927375cc:     	cbz	x8, 0x192737710 <_CoreDragStartDraggingAsync+0x3bc>
+1927375d0:     	ldp	d9, d10, [x19, #0x28]
+1927375d4:     	ldr	w24, [x19, #0x6c]
+1927375d8:     	tst	w9, #0x20000000
+1927375dc:     	mov	x9, #0x40               ; =64
+1927375e0:     	movk	x9, #0x1, lsl #32
+1927375e4:     	csel	x2, x9, xzr, eq
+1927375e8:     	mov	w9, #0x3cfc             ; =15612
+1927375ec:     	movk	w9, #0xe40, lsl #16
+1927375f0:     	mov	w10, #0x3cfc            ; =15612
+1927375f4:     	movk	w10, #0x2e40, lsl #16
+1927375f8:     	csel	x1, x10, x9, eq
+1927375fc:     	str	xzr, [sp, #0x50]
+192737600:     	ldr	x0, [x19, #0x1d0]
+192737604:     	adrp	x9, 0x1ed9f4000 <_sArbitrationServerPid+0x2176000>
+192737608:     	ldr	x5, [x9, #0xc48]
+19273760c:     	add	x4, sp, #0x50
+192737610:     	mov	w3, #0x1                ; =1
+192737614:     	blraaz	x8
+192737618:     	ldr	x0, [sp, #0x50]
+19273761c:     	cbz	x0, 0x192737820 <_CoreDragStartDraggingAsync+0x4cc>
+192737620:     	bl	0x19810b240 <_objc_msgSend$wait:+0x597eb60>
+192737624:     	mov	w27, #0x0               ; =0
+192737628:     	cmp	w0, #0x9
+19273762c:     	b.gt	0x19273782c <_CoreDragStartDraggingAsync+0x4d8>
+192737630:     	sub	w8, w0, #0x2
+192737634:     	cmp	w8, #0x6
+192737638:     	b.hs	0x192737950 <_CoreDragStartDraggingAsync+0x5fc>
+19273763c:     	ldr	x0, [sp, #0x50]
+192737640:     	bl	0x19810b230 <_objc_msgSend$wait:+0x597eb50>
+192737644:     	mov.16b	v9, v0
+192737648:     	mov.16b	v10, v1
+19273764c:     	ldr	x0, [sp, #0x50]
+192737650:     	bl	0x19810b210 <_objc_msgSend$wait:+0x597eb30>
+192737654:     	mov	x24, x0
+192737658:     	ldr	x0, [sp, #0x50]
+19273765c:     	mov	w1, #0x57               ; =87
+192737660:     	bl	0x19810b220 <_objc_msgSend$wait:+0x597eb40>
+192737664:     	mov	x26, x0
+192737668:     	ldr	x0, [sp, #0x50]
+19273766c:     	mov	w1, #0x6c               ; =108
+192737670:     	bl	0x19810b220 <_objc_msgSend$wait:+0x597eb40>
+192737674:     	cmp	x0, #0x0
+192737678:     	cset	w23, ne
+19273767c:     	ldr	x25, [sp, #0x50]
+192737680:     	and	w22, w24, #0x7fffffff
+192737684:     	adrp	x9, 0x1eb87d000 <_xpc_string_get_string_ptr+0x1eb87d000>
+192737688:     	cbz	x26, 0x19273791c <_CoreDragStartDraggingAsync+0x5c8>
+19273768c:     	ldr	x8, [x9, #0x8a0]
+192737690:     	adrp	x9, 0x1eb87d000 <_xpc_string_get_string_ptr+0x1eb87d000>
+192737694:     	ldr	x9, [x9, #0x8a8]
+192737698:     	cmp	x26, x8
+19273769c:     	ccmp	x26, x9, #0x4, ne
+1927376a0:     	b.eq	0x192737ac4 <_CoreDragStartDraggingAsync+0x770>
+1927376a4:     	mov	x0, x26
+1927376a8:     	bl	0x19810c2b0 <_objc_msgSend$wait:+0x597fbd0>
+1927376ac:     	bl	0x19810c2a0 <_objc_msgSend$wait:+0x597fbc0>
+1927376b0:     	cbz	x0, 0x192737a50 <_CoreDragStartDraggingAsync+0x6fc>
+1927376b4:     	mov	x24, x0
+1927376b8:     	str	xzr, [sp, #0x50]
+1927376bc:     	add	x2, sp, #0x50
+1927376c0:     	ldr	x1, [sp, #0x18]
+1927376c4:     	bl	0x19810a8e0 <_objc_msgSend$wait:+0x597e200>
+1927376c8:     	cbz	w0, 0x192737a64 <_CoreDragStartDraggingAsync+0x710>
+1927376cc:     	str	xzr, [sp, #0x30]
+1927376d0:     	ldr	x0, [sp, #0x50]
+1927376d4:     	add	x2, sp, #0x30
+1927376d8:     	mov	w1, #0xe                ; =14
+1927376dc:     	bl	0x1981063b0 <_objc_msgSend$wait:+0x5979cd0>
+1927376e0:     	ldr	x8, [sp, #0x30]
+1927376e4:     	cmp	x8, #0x0
+1927376e8:     	cset	w8, ne
+1927376ec:     	ldrb	w9, [x28, #0x898]
+1927376f0:     	cmp	w9, w8
+1927376f4:     	b.ne	0x192737a6c <_CoreDragStartDraggingAsync+0x718>
+1927376f8:     	adrp	x9, 0x1eb87d000 <_xpc_string_get_string_ptr+0x1eb87d000>
+1927376fc:     	ldr	x8, [x9, #0x8a0]
+192737700:     	cbz	x8, 0x192737ab8 <_CoreDragStartDraggingAsync+0x764>
+192737704:     	adrp	x8, 0x1eb87d000 <_xpc_string_get_string_ptr+0x1eb87d000>
+192737708:     	str	x26, [x8, #0x8a8]
+19273770c:     	b	0x192737abc <_CoreDragStartDraggingAsync+0x768>
+192737710:     	ldr	x24, [x25, #0xfc0]
+192737714:     	bl	0x19810b3f0 <_objc_msgSend$wait:+0x597ed10>
+192737718:     	mov.16b	v9, v0
+19273771c:     	mov.16b	v10, v1
+192737720:     	mov	w0, #0x0                ; =0
+192737724:     	mov	w1, #0x0                ; =0
+192737728:     	bl	0x19810b530 <_objc_msgSend$wait:+0x597ee50>
+19273772c:     	cmp	w0, #0x0
+192737730:     	mov	w8, #0x10000            ; =65536
+192737734:     	csel	w22, w8, wzr, ne
+192737738:     	mov	w0, #0x0                ; =0
+19273773c:     	mov	w1, #0x1                ; =1
+192737740:     	bl	0x19810b530 <_objc_msgSend$wait:+0x597ee50>
+192737744:     	orr	w8, w22, #0x20000
+192737748:     	cmp	w0, #0x0
+19273774c:     	csel	w22, w8, w22, ne
+192737750:     	mov	w0, #0x0                ; =0
+192737754:     	mov	w1, #0x2                ; =2
+192737758:     	bl	0x19810b530 <_objc_msgSend$wait:+0x597ee50>
+19273775c:     	orr	w8, w22, #0x40000
+192737760:     	cmp	w0, #0x0
+192737764:     	csel	w22, w8, w22, ne
+192737768:     	mov	w0, #0x0                ; =0
+19273776c:     	mov	w1, #0x3                ; =3
+192737770:     	bl	0x19810b530 <_objc_msgSend$wait:+0x597ee50>
+192737774:     	orr	w8, w22, #0x80000
+192737778:     	cmp	w0, #0x0
+19273777c:     	csel	w22, w8, w22, ne
+192737780:     	mov	w0, #0x0                ; =0
+192737784:     	mov	w1, #0x4                ; =4
+192737788:     	bl	0x19810b530 <_objc_msgSend$wait:+0x597ee50>
+19273778c:     	orr	w8, w22, #0x100000
+192737790:     	cmp	w0, #0x0
+192737794:     	csel	w22, w8, w22, ne
+192737798:     	mov	w0, #0x0                ; =0
+19273779c:     	mov	w1, #0x5                ; =5
+1927377a0:     	bl	0x19810b530 <_objc_msgSend$wait:+0x597ee50>
+1927377a4:     	orr	w8, w22, #0x200000
+1927377a8:     	cmp	w0, #0x0
+1927377ac:     	csel	w22, w8, w22, ne
+1927377b0:     	mov	w0, #0x0                ; =0
+1927377b4:     	mov	w1, #0x6                ; =6
+1927377b8:     	bl	0x19810b530 <_objc_msgSend$wait:+0x597ee50>
+1927377bc:     	orr	w8, w22, #0x400000
+1927377c0:     	cmp	w0, #0x0
+1927377c4:     	csel	w22, w8, w22, ne
+1927377c8:     	cbz	x24, 0x192737814 <_CoreDragStartDraggingAsync+0x4c0>
+1927377cc:     	ldr	x8, [x25, #0xfc0]
+1927377d0:     	ldr	x0, [x19, #0x1d0]
+1927377d4:     	adrp	x9, 0x1ed9f4000 <_sArbitrationServerPid+0x2176000>
+1927377d8:     	ldr	x1, [x9, #0xc48]
+1927377dc:     	blraaz	x8
+1927377e0:     	mov	w0, #0x0                ; =0
+1927377e4:     	mov	w1, #0x0                ; =0
+1927377e8:     	bl	0x19810b280 <_objc_msgSend$wait:+0x597eba0>
+1927377ec:     	mov	w23, #0x1               ; =1
+1927377f0:     	tbnz	w0, #0x0, 0x192737814 <_CoreDragStartDraggingAsync+0x4c0>
+1927377f4:     	mov	w0, #0x0                ; =0
+1927377f8:     	mov	w1, #0x1                ; =1
+1927377fc:     	bl	0x19810b280 <_objc_msgSend$wait:+0x597eba0>
+192737800:     	tbnz	w0, #0x0, 0x192737814 <_CoreDragStartDraggingAsync+0x4c0>
+192737804:     	mov	w0, #0x0                ; =0
+192737808:     	mov	w1, #0x2                ; =2
+19273780c:     	bl	0x19810b280 <_objc_msgSend$wait:+0x597eba0>
+192737810:     	mov	x23, x0
+192737814:     	mov	w27, #0x0               ; =0
+192737818:     	mov	x25, #0x0               ; =0
+19273781c:     	b	0x192737958 <_CoreDragStartDraggingAsync+0x604>
+192737820:     	mov	w27, #0x0               ; =0
+192737824:     	mov	x25, #0x0               ; =0
+192737828:     	b	0x192737954 <_CoreDragStartDraggingAsync+0x600>
+19273782c:     	cmp	w0, #0xa
+192737830:     	b.eq	0x192737928 <_CoreDragStartDraggingAsync+0x5d4>
+192737834:     	cmp	w0, #0xc
+192737838:     	b.eq	0x192737940 <_CoreDragStartDraggingAsync+0x5ec>
+19273783c:     	cmp	w0, #0x1d
+192737840:     	b.ne	0x192737950 <_CoreDragStartDraggingAsync+0x5fc>
+192737844:     	ldrb	w8, [x19, #0x7]
+192737848:     	tbnz	w8, #0x5, 0x192737938 <_CoreDragStartDraggingAsync+0x5e4>
+19273784c:     	ldr	x0, [sp, #0x50]
+192737850:     	mov	w1, #0x57               ; =87
+192737854:     	bl	0x19810b220 <_objc_msgSend$wait:+0x597eb40>
+192737858:     	mov	x26, x0
+19273785c:     	ldr	x0, [sp, #0x50]
+192737860:     	mov	w1, #0x6e               ; =110
+192737864:     	bl	0x19810b220 <_objc_msgSend$wait:+0x597eb40>
+192737868:     	cmp	x0, #0x20
+19273786c:     	b.ne	0x192737908 <_CoreDragStartDraggingAsync+0x5b4>
+192737870:     	ldr	x0, [sp, #0x50]
+192737874:     	mov	w1, #0x8f               ; =143
+192737878:     	bl	0x19810b220 <_objc_msgSend$wait:+0x597eb40>
+19273787c:     	mov	w21, w0
+192737880:     	str	xzr, [sp, #0x30]
+192737884:     	adrp	x8, 0x1ed9f4000 <_sArbitrationServerPid+0x2176000>
+192737888:     	ldr	x8, [x8, #0xc58]
+19273788c:     	ldr	x0, [x19, #0x1d0]
+192737890:     	adrp	x9, 0x1ed9f4000 <_sArbitrationServerPid+0x2176000>
+192737894:     	ldr	x5, [x9, #0xc48]
+192737898:     	add	x4, sp, #0x30
+19273789c:     	mov	x1, #0x0                ; =0
+1927378a0:     	mov	x2, #0x100000000        ; =4294967296
+1927378a4:     	mov	w3, #0x0                ; =0
+1927378a8:     	blraaz	x8
+1927378ac:     	ldr	x8, [sp, #0x30]
+1927378b0:     	cbz	x8, 0x1927378ec <_CoreDragStartDraggingAsync+0x598>
+1927378b4:     	ldr	x0, [sp, #0x50]
+1927378b8:     	bl	0x198102b60 <_objc_msgSend$wait:+0x5976480>
+1927378bc:     	ldr	x0, [sp, #0x30]
+1927378c0:     	str	x0, [sp, #0x50]
+1927378c4:     	mov	w1, #0x8f               ; =143
+1927378c8:     	bl	0x19810b220 <_objc_msgSend$wait:+0x597eb40>
+1927378cc:     	cmp	x0, x21
+1927378d0:     	b.lt	0x1927378e4 <_CoreDragStartDraggingAsync+0x590>
+1927378d4:     	ldr	x0, [sp, #0x50]
+1927378d8:     	mov	w1, #0x8f               ; =143
+1927378dc:     	bl	0x19810b220 <_objc_msgSend$wait:+0x597eb40>
+1927378e0:     	mov	w21, w0
+1927378e4:     	ldr	x8, [sp, #0x30]
+1927378e8:     	cbnz	x8, 0x192737880 <_CoreDragStartDraggingAsync+0x52c>
+1927378ec:     	movi.2d	v8, #0000000000000000
+1927378f0:     	cmp	x21, #0x2
+1927378f4:     	b.lo	0x192737908 <_CoreDragStartDraggingAsync+0x5b4>
+1927378f8:     	ldr	x0, [sp, #0x50]
+1927378fc:     	mov	w1, #0x94               ; =148
+192737900:     	bl	0x19810b200 <_objc_msgSend$wait:+0x597eb20>
+192737904:     	mov.16b	v8, v0
+192737908:     	ldr	x0, [sp, #0x50]
+19273790c:     	bl	0x19810b230 <_objc_msgSend$wait:+0x597eb50>
+192737910:     	mov.16b	v9, v0
+192737914:     	mov.16b	v10, v1
+192737918:     	b	0x19273767c <_CoreDragStartDraggingAsync+0x328>
+19273791c:     	mov	w27, #0x0               ; =0
+192737920:     	mov	w26, #0x1               ; =1
+192737924:     	b	0x19273795c <_CoreDragStartDraggingAsync+0x608>
+192737928:     	ldr	x0, [sp, #0x50]
+19273792c:     	mov	w1, #0x8                ; =8
+192737930:     	bl	0x19810b220 <_objc_msgSend$wait:+0x597eb40>
+192737934:     	cbz	x0, 0x192737a84 <_CoreDragStartDraggingAsync+0x730>
+192737938:     	mov	w27, #0x0               ; =0
+19273793c:     	b	0x192737950 <_CoreDragStartDraggingAsync+0x5fc>
+192737940:     	ldr	x0, [sp, #0x50]
+192737944:     	bl	0x19810b210 <_objc_msgSend$wait:+0x597eb30>
+192737948:     	mov	w27, #0x0               ; =0
+19273794c:     	mov	x24, x0
+192737950:     	ldr	x25, [sp, #0x50]
+192737954:     	and	w22, w24, #0x7fffffff
+192737958:     	adrp	x9, 0x1eb87d000 <_xpc_string_get_string_ptr+0x1eb87d000>
+19273795c:     	adrp	x8, 0x1eb87d000 <_xpc_string_get_string_ptr+0x1eb87d000>
+192737960:     	str	xzr, [x8, #0x8a8]
+192737964:     	str	xzr, [x9, #0x8a0]
+192737968:     	strb	wzr, [x28, #0x898]
+19273796c:     	ldrb	w24, [x28, #0x898]
+192737970:     	stp	d9, d10, [sp, #0x50]
+192737974:     	str	w22, [sp, #0x4c]
+192737978:     	ldr	q0, [sp, #0x50]
+19273797c:     	str	q0, [sp, #0x30]
+192737980:     	ldr	x8, [x19, #0x1b0]
+192737984:     	cbz	x8, 0x1927379b0 <_CoreDragStartDraggingAsync+0x65c>
+192737988:     	ldr	q0, [sp, #0x50]
+19273798c:     	stur	q0, [x19, #0x28]
+192737990:     	str	w22, [x19, #0x6c]
+192737994:     	str	w21, [x19, #0x238]
+192737998:     	str	d8, [x19, #0x240]
+19273799c:     	ldr	x2, [x19, #0x1b8]
+1927379a0:     	ldr	x3, [x19, #0x1d0]
+1927379a4:     	add	x1, sp, #0x4c
+1927379a8:     	mov	x0, x25
+1927379ac:     	b	0x1927379c8 <_CoreDragStartDraggingAsync+0x674>
+1927379b0:     	ldr	x8, [x19, #0x1a8]
+1927379b4:     	cbz	x8, 0x1927379d0 <_CoreDragStartDraggingAsync+0x67c>
+1927379b8:     	ldr	x2, [x19, #0x1b8]
+1927379bc:     	ldr	x3, [x19, #0x1d0]
+1927379c0:     	add	x0, sp, #0x50
+1927379c4:     	add	x1, sp, #0x4c
+1927379c8:     	blraaz	x8
+1927379cc:     	cbz	w0, 0x1927379dc <_CoreDragStartDraggingAsync+0x688>
+1927379d0:     	ldr	q0, [sp, #0x30]
+1927379d4:     	str	q0, [sp, #0x50]
+1927379d8:     	b	0x1927379e0 <_CoreDragStartDraggingAsync+0x68c>
+1927379dc:     	ldr	w22, [sp, #0x4c]
+1927379e0:     	ldr	q0, [sp, #0x50]
+1927379e4:     	stur	q0, [x19, #0x28]
+1927379e8:     	str	w22, [x19, #0x6c]
+1927379ec:     	str	w21, [x19, #0x238]
+1927379f0:     	str	d8, [x19, #0x240]
+1927379f4:     	cbz	x25, 0x192737a00 <_CoreDragStartDraggingAsync+0x6ac>
+1927379f8:     	mov	x0, x25
+1927379fc:     	bl	0x198102b60 <_objc_msgSend$wait:+0x5976480>
+192737a00:     	mov	x0, x19
+192737a04:     	mov	x1, x24
+192737a08:     	mov	x2, x27
+192737a0c:     	bl	0x1927385e8 <_UpdateOnDemandSpringLoadingFlags>
+192737a10:     	ldr	x8, [x19, #0x1b0]
+192737a14:     	cbz	x8, 0x192737a20 <_CoreDragStartDraggingAsync+0x6cc>
+192737a18:     	mov	x0, x19
+192737a1c:     	bl	0x19272eb94 <_ReconfigureOnDemandSpringLoading>
+192737a20:     	adrp	x25, 0x1eb87d000 <_xpc_string_get_string_ptr+0x1eb87d000>
+192737a24:     	tbnz	w23, #0x0, 0x192737a34 <_CoreDragStartDraggingAsync+0x6e0>
+192737a28:     	ldr	w8, [x19, #0x4]
+192737a2c:     	and	w8, w8, #0xfffffffe
+192737a30:     	str	w8, [x19, #0x4]
+192737a34:     	mov	x0, x19
+192737a38:     	mov	x1, x20
+192737a3c:     	bl	0x192738730 <_IterateDragLoop>
+192737a40:     	ldr	w8, [x20]
+192737a44:     	cmp	w8, #0x2
+192737a48:     	b.ne	0x19273759c <_CoreDragStartDraggingAsync+0x248>
+192737a4c:     	b	0x192737af0 <_CoreDragStartDraggingAsync+0x79c>
+192737a50:     	mov	w27, #0x0               ; =0
+192737a54:     	strb	wzr, [x28, #0x898]
+192737a58:     	adrp	x8, 0x1eb87d000 <_xpc_string_get_string_ptr+0x1eb87d000>
+192737a5c:     	str	x26, [x8, #0x8a0]
+192737a60:     	b	0x192737ac8 <_CoreDragStartDraggingAsync+0x774>
+192737a64:     	strb	wzr, [x28, #0x898]
+192737a68:     	b	0x192737abc <_CoreDragStartDraggingAsync+0x768>
+192737a6c:     	adrp	x9, 0x1eb87d000 <_xpc_string_get_string_ptr+0x1eb87d000>
+192737a70:     	str	x26, [x9, #0x8a0]
+192737a74:     	adrp	x9, 0x1eb87d000 <_xpc_string_get_string_ptr+0x1eb87d000>
+192737a78:     	str	xzr, [x9, #0x8a8]
+192737a7c:     	strb	w8, [x28, #0x898]
+192737a80:     	b	0x192737abc <_CoreDragStartDraggingAsync+0x768>
+192737a84:     	ldr	x0, [sp, #0x50]
+192737a88:     	bl	0x192765e74 <_CoreDragCreateCFStringFromCGEvent>
+192737a8c:     	cbz	x0, 0x192737938 <_CoreDragStartDraggingAsync+0x5e4>
+192737a90:     	mov	x25, x0
+192737a94:     	adrp	x1, 0x1e3292000 <_xpc_string_get_string_ptr+0x1e3292000>
+192737a98:     	add	x1, x1, #0x2f0
+192737a9c:     	mov	x2, #0x0                ; =0
+192737aa0:     	bl	0x198105440 <_objc_msgSend$wait:+0x5978d60>
+192737aa4:     	cmp	x0, #0x0
+192737aa8:     	cset	w27, eq
+192737aac:     	mov	x0, x25
+192737ab0:     	bl	0x198102b60 <_objc_msgSend$wait:+0x5976480>
+192737ab4:     	b	0x192737950 <_CoreDragStartDraggingAsync+0x5fc>
+192737ab8:     	str	x26, [x9, #0x8a0]
+192737abc:     	mov	x0, x24
+192737ac0:     	bl	0x198102b60 <_objc_msgSend$wait:+0x5976480>
+192737ac4:     	mov	w27, #0x0               ; =0
+192737ac8:     	mov	w26, #0x1               ; =1
+192737acc:     	b	0x19273796c <_CoreDragStartDraggingAsync+0x618>
+192737ad0:     	ldr	x0, [x19, #0x1d0]
+192737ad4:     	mov	w1, #0x0                ; =0
+192737ad8:     	mov.16b	v0, v9
+192737adc:     	mov.16b	v1, v8
+192737ae0:     	mov	x2, x20
+192737ae4:     	mov	x3, #0x0                ; =0
+192737ae8:     	bl	0x192737ed4 <_CoreDragGestureChanged>
+192737aec:     	b	0x192737b44 <_CoreDragStartDraggingAsync+0x7f0>
+192737af0:     	bl	0x192761e14 <___HIServicesLogDragAndDrop>
+192737af4:     	mov	x21, x0
+192737af8:     	mov	w1, #0x2                ; =2
+192737afc:     	bl	0x198104890 <_objc_msgSend$wait:+0x59781b0>
+192737b00:     	cbnz	w0, 0x192737b9c <_CoreDragStartDraggingAsync+0x848>
+192737b04:     	mov	x0, x19
+192737b08:     	bl	0x192738b4c <_CallTrackingEndedProc>
+192737b0c:     	mov	x0, x20
+192737b10:     	bl	0x198104520 <_objc_msgSend$wait:+0x5977e40>
+192737b14:     	ldr	x0, [sp, #0x28]
+192737b18:     	ldr	w8, [x0, #0x4]
+192737b1c:     	mov	w9, #0x44000000         ; =1140850688
+192737b20:     	and	w9, w8, w9
+192737b24:     	and	w8, w8, #0x10000000
+192737b28:     	cmp	w9, #0x0
+192737b2c:     	ccmp	w8, #0x0, #0x0, ne
+192737b30:     	b.eq	0x192737b44 <_CoreDragStartDraggingAsync+0x7f0>
+192737b34:     	mov	w1, #0x1                ; =1
+192737b38:     	bl	0x1927381b0 <_CoreDragEndDragging>
+192737b3c:     	mov	x24, x0
+192737b40:     	b	0x192737b48 <_CoreDragStartDraggingAsync+0x7f4>
+192737b44:     	mov	w24, #0x0               ; =0
+192737b48:     	ldr	x8, [sp, #0x78]
+192737b4c:     	adrp	x9, 0x1e01c8000 <_objc_msgSend$wait:+0x4da3b920>
+192737b50:     	ldr	x9, [x9, #0x8a8]
+192737b54:     	ldr	x9, [x9]
+192737b58:     	cmp	x9, x8
+192737b5c:     	b.ne	0x192737d10 <_CoreDragStartDraggingAsync+0x9bc>
+192737b60:     	mov	x0, x24
+192737b64:     	ldp	x29, x30, [sp, #0xf0]
+192737b68:     	ldp	x20, x19, [sp, #0xe0]
+192737b6c:     	ldp	x22, x21, [sp, #0xd0]
+192737b70:     	ldp	x24, x23, [sp, #0xc0]
+192737b74:     	ldp	x26, x25, [sp, #0xb0]
+192737b78:     	ldp	x28, x27, [sp, #0xa0]
+192737b7c:     	ldp	d9, d8, [sp, #0x90]
+192737b80:     	ldp	d11, d10, [sp, #0x80]
+192737b84:     	add	sp, sp, #0x100
+192737b88:     	retab
+192737b8c:     	mov	x0, x19
+192737b90:     	mov	x1, x21
+192737b94:     	bl	0x1927719e0 <_CoreDragStartDraggingAsync.cold.1>
+192737b98:     	b	0x192737580 <_CoreDragStartDraggingAsync+0x22c>
+192737b9c:     	ldr	w8, [x19, #0x90]
+192737ba0:     	cmp	w8, #0x3
+192737ba4:     	str	x21, [sp, #0x18]
+192737ba8:     	b.hi	0x192737bbc <_CoreDragStartDraggingAsync+0x868>
+192737bac:     	adrp	x9, 0x1e0b08000 <_objc_msgSend$wait:+0x4e37b920>
+192737bb0:     	add	x9, x9, #0x880
+192737bb4:     	ldr	x8, [x9, x8, lsl #3]
+192737bb8:     	b	0x192737bc4 <_CoreDragStartDraggingAsync+0x870>
+192737bbc:     	adrp	x8, 0x192781000 <__ZZL15GetCmdKeyStringjhsE16kModifierStrings+0x88>
+192737bc0:     	add	x8, x8, #0x886
+192737bc4:     	str	x8, [sp, #0x10]
+192737bc8:     	ldr	x8, [x19, #0x1d0]
+192737bcc:     	str	x8, [sp, #0x8]
+192737bd0:     	adrp	x0, 0x1eec17000 <_gCGEventReceiveProc+0x12223a8>
+192737bd4:     	add	x0, x0, #0x290
+192737bd8:     	ldr	x8, [x0]
+192737bdc:     	blraaz	x8
+192737be0:     	mov	x22, x0
+192737be4:     	mov	x27, #0x0               ; =0
+192737be8:     	mov	w28, #0x1e              ; =30
+192737bec:     	strb	wzr, [x0]
+192737bf0:     	ldr	w26, [x19, #0x4]
+192737bf4:     	adrp	x24, 0x1e0b08000 <_objc_msgSend$wait:+0x4e37b920>
+192737bf8:     	add	x24, x24, #0x8a0
+192737bfc:     	adrp	x23, 0x192781000 <__ZZL15GetCmdKeyStringjhsE16kModifierStrings+0x88>
+192737c00:     	add	x23, x23, #0xb3e
+192737c04:     	ldr	w8, [x19, #0x4]
+192737c08:     	add	x21, x24, x27, lsl #4
+192737c0c:     	ldr	w25, [x21]
+192737c10:     	tst	w25, w8
+192737c14:     	b.eq	0x192737c4c <_CoreDragStartDraggingAsync+0x8f8>
+192737c18:     	ldrb	w8, [x22]
+192737c1c:     	cbz	w8, 0x192737c34 <_CoreDragStartDraggingAsync+0x8e0>
+192737c20:     	mov	x0, x22
+192737c24:     	mov	x1, x23
+192737c28:     	mov	w2, #0x400              ; =1024
+192737c2c:     	mov	w3, #0x400              ; =1024
+192737c30:     	bl	0x19810c270 <_objc_msgSend$wait:+0x597fb90>
+192737c34:     	ldr	x1, [x21, #0x8]
+192737c38:     	mov	x0, x22
+192737c3c:     	mov	w2, #0x400              ; =1024
+192737c40:     	mov	w3, #0x400              ; =1024
+192737c44:     	bl	0x19810c270 <_objc_msgSend$wait:+0x597fb90>
+192737c48:     	bic	w26, w26, w25
+192737c4c:     	add	x27, x27, #0x1
+192737c50:     	subs	x28, x28, #0x1
+192737c54:     	b.ne	0x192737c04 <_CoreDragStartDraggingAsync+0x8b0>
+192737c58:     	ldr	x21, [sp, #0x18]
+192737c5c:     	cbz	w26, 0x192737cac <_CoreDragStartDraggingAsync+0x958>
+192737c60:     	str	x26, [sp]
+192737c64:     	adrp	x2, 0x192781000 <__ZZL15GetCmdKeyStringjhsE16kModifierStrings+0x88>
+192737c68:     	add	x2, x2, #0xb40
+192737c6c:     	add	x0, sp, #0x50
+192737c70:     	mov	w1, #0x10               ; =16
+192737c74:     	bl	0x198107d60 <_objc_msgSend$wait:+0x597b680>
+192737c78:     	ldrb	w8, [x22]
+192737c7c:     	cbz	w8, 0x192737c98 <_CoreDragStartDraggingAsync+0x944>
+192737c80:     	adrp	x1, 0x192781000 <__ZZL15GetCmdKeyStringjhsE16kModifierStrings+0x88>
+192737c84:     	add	x1, x1, #0xb3e
+192737c88:     	mov	x0, x22
+192737c8c:     	mov	w2, #0x400              ; =1024
+192737c90:     	mov	w3, #0x400              ; =1024
+192737c94:     	bl	0x19810c270 <_objc_msgSend$wait:+0x597fb90>
+192737c98:     	add	x1, sp, #0x50
+192737c9c:     	mov	x0, x22
+192737ca0:     	mov	w2, #0x400              ; =1024
+192737ca4:     	mov	w3, #0x400              ; =1024
+192737ca8:     	bl	0x19810c270 <_objc_msgSend$wait:+0x597fb90>
+192737cac:     	ldrb	w8, [x22]
+192737cb0:     	adrp	x9, 0x192781000 <__ZZL15GetCmdKeyStringjhsE16kModifierStrings+0x88>
+192737cb4:     	add	x9, x9, #0xb45
+192737cb8:     	cmp	w8, #0x0
+192737cbc:     	csel	x8, x9, x22, eq
+192737cc0:     	adrp	x9, 0x19277f000 <_HIS_XPC_CFPreferencesSetValue+0x1dc>
+192737cc4:     	ldr	d0, [x9, #0xec0]
+192737cc8:     	str	s0, [sp, #0x50]
+192737ccc:     	ldp	x9, x10, [sp, #0x8]
+192737cd0:     	stur	x9, [sp, #0x54]
+192737cd4:     	mov	w9, #0x820              ; =2080
+192737cd8:     	strh	w9, [sp, #0x5c]
+192737cdc:     	stur	x10, [sp, #0x5e]
+192737ce0:     	strh	w9, [sp, #0x66]
+192737ce4:     	str	x8, [sp, #0x68]
+192737ce8:     	adrp	x0, 0x192723000 <_xpc_string_get_string_ptr+0x192723000>
+192737cec:     	add	x0, x0, #0x0
+192737cf0:     	adrp	x3, 0x192787000 <_xpc_string_get_string_ptr+0x192787000>
+192737cf4:     	add	x3, x3, #0xfce
+192737cf8:     	add	x4, sp, #0x50
+192737cfc:     	mov	x1, x21
+192737d00:     	mov	w2, #0x2                ; =2
+192737d04:     	mov	w5, #0x20               ; =32
+192737d08:     	bl	0x198106f80 <_objc_msgSend$wait:+0x597a8a0>
+192737d0c:     	b	0x192737b04 <_CoreDragStartDraggingAsync+0x7b0>
+192737d10:     	bl	0x198104300 <_objc_msgSend$wait:+0x5977c20>
+
+== 26B118 disassembly (extracted Binaries/HIServices) ==
+0000000192738354 <_CoreDragStartDraggingAsync>:
+192738354:     	pacibsp
+192738358:     	sub	sp, sp, #0x100
+19273835c:     	stp	d11, d10, [sp, #0x80]
+192738360:     	stp	d9, d8, [sp, #0x90]
+192738364:     	stp	x28, x27, [sp, #0xa0]
+192738368:     	stp	x26, x25, [sp, #0xb0]
+19273836c:     	stp	x24, x23, [sp, #0xc0]
+192738370:     	stp	x22, x21, [sp, #0xd0]
+192738374:     	stp	x20, x19, [sp, #0xe0]
+192738378:     	stp	x29, x30, [sp, #0xf0]
+19273837c:     	add	x29, sp, #0xf0
+192738380:     	mov	x22, x4
+192738384:     	mov	x23, x3
+192738388:     	mov	x21, x2
+19273838c:     	mov	x20, x1
+192738390:     	mov.16b	v8, v1
+192738394:     	mov.16b	v9, v0
+192738398:     	mov	x19, x0
+19273839c:     	adrp	x8, 0x1e01c4000 <_objc_msgSend$wait:+0x4da368a0>
+1927383a0:     	ldr	x8, [x8, #0x920]
+1927383a4:     	ldr	x8, [x8]
+1927383a8:     	str	x8, [sp, #0x78]
+1927383ac:     	str	xzr, [sp, #0x28]
+1927383b0:     	add	x1, sp, #0x28
+1927383b4:     	bl	0x19272eca4 <_GetDragInfo>
+1927383b8:     	cbz	w0, 0x1927383d0 <_CoreDragStartDraggingAsync+0x7c>
+1927383bc:     	mov	w8, #-0x78              ; =-120
+1927383c0:     	tst	w21, w8
+1927383c4:     	b.eq	0x1927383d8 <_CoreDragStartDraggingAsync+0x84>
+1927383c8:     	mov	w24, #-0x32             ; =-50
+1927383cc:     	b	0x192738bac <_CoreDragStartDraggingAsync+0x858>
+1927383d0:     	mov	w24, #-0x73a            ; =-1850
+1927383d4:     	b	0x192738bac <_CoreDragStartDraggingAsync+0x858>
+1927383d8:     	bl	0x19810aa80 <_objc_msgSend$wait:+0x597d320>
+1927383dc:     	adrp	x25, 0x1eb881000 <_xpc_string_get_string_ptr+0x1eb881000>
+1927383e0:     	str	x19, [x25, #0xbe0]
+1927383e4:     	ldr	x19, [sp, #0x28]
+1927383e8:     	stp	d9, d8, [sp, #0x50]
+1927383ec:     	ldr	q0, [sp, #0x50]
+1927383f0:     	str	q0, [sp, #0x30]
+1927383f4:     	ldr	w8, [x19, #0x4]
+1927383f8:     	tst	w21, #0x1
+1927383fc:     	mov	w9, #0x12               ; =18
+192738400:     	mov	w10, #0x2               ; =2
+192738404:     	csel	w9, w10, w9, eq
+192738408:     	orr	w9, w8, w9
+19273840c:     	lsl	w8, w21, #7
+192738410:     	and	w8, w8, #0x800
+192738414:     	orr	w8, w9, w8
+192738418:     	str	w8, [x19, #0x4]
+19273841c:     	cmp	w21, #0x40
+192738420:     	b.lo	0x192738468 <_CoreDragStartDraggingAsync+0x114>
+192738424:     	mov	x8, x19
+192738428:     	ldr	d1, [x8, #0x38]!
+19273842c:     	ldr	w10, [x8, #0x5c]
+192738430:     	orr	w10, w10, #0x80
+192738434:     	str	w10, [x8, #0x5c]
+192738438:     	mov	w10, #0x800             ; =2048
+19273843c:     	movk	w10, #0x20, lsl #16
+192738440:     	orr	w9, w9, w10
+192738444:     	stur	w9, [x8, #-0x34]
+192738448:     	fmov	d0, #-1.00000000
+19273844c:     	fcmp	d1, d0
+192738450:     	b.ne	0x192738460 <_CoreDragStartDraggingAsync+0x10c>
+192738454:     	ldr	d1, [x19, #0x40]
+192738458:     	fcmp	d1, d0
+19273845c:     	b.eq	0x192738468 <_CoreDragStartDraggingAsync+0x114>
+192738460:     	ldr	q0, [x8]
+192738464:     	str	q0, [sp, #0x30]
+192738468:     	ldr	d0, [x19, #0x160]
+19273846c:     	add	x0, sp, #0x30
+192738470:     	bl	0x19272f200 <_CDConvertDeviceToPixelCGPoint>
+192738474:     	ldr	d0, [x19, #0x160]
+192738478:     	add	x0, sp, #0x50
+19273847c:     	bl	0x19272f200 <_CDConvertDeviceToPixelCGPoint>
+192738480:     	ldr	q0, [sp, #0x50]
+192738484:     	stur	q0, [x19, #0x28]
+192738488:     	ldr	q1, [sp, #0x30]
+19273848c:     	stur	q1, [x19, #0x38]
+192738490:     	stur	q0, [x19, #0x58]
+192738494:     	str	w20, [x19, #0x68]
+192738498:     	ldp	d0, d1, [sp, #0x50]
+19273849c:     	add	x1, x19, #0x8
+1927384a0:     	mov	x0, x19
+1927384a4:     	bl	0x19272f21c <_GetDragTarget>
+1927384a8:     	ldp	d0, d1, [sp, #0x50]
+1927384ac:     	mov	x0, x19
+1927384b0:     	bl	0x19272f434 <_InitDragWindow>
+1927384b4:     	cbz	w0, 0x1927384c8 <_CoreDragStartDraggingAsync+0x174>
+1927384b8:     	mov	x24, x0
+1927384bc:     	str	xzr, [x25, #0xbe0]
+1927384c0:     	bl	0x19810ab10 <_objc_msgSend$wait:+0x597d3b0>
+1927384c4:     	b	0x192738bac <_CoreDragStartDraggingAsync+0x858>
+1927384c8:     	ldr	w24, [x19, #0x10]
+1927384cc:     	bl	0x198104540 <_objc_msgSend$wait:+0x5976de0>
+1927384d0:     	cmp	w24, w0
+1927384d4:     	b.eq	0x1927384fc <_CoreDragStartDraggingAsync+0x1a8>
+1927384d8:     	str	wzr, [sp, #0x20]
+1927384dc:     	bl	0x19810b570 <_objc_msgSend$wait:+0x597de10>
+1927384e0:     	ldr	w1, [x19, #0x9c]
+1927384e4:     	add	x2, sp, #0x20
+1927384e8:     	bl	0x19810b520 <_objc_msgSend$wait:+0x597ddc0>
+1927384ec:     	str	xzr, [x19, #0x8]
+1927384f0:     	bl	0x198104540 <_objc_msgSend$wait:+0x5976de0>
+1927384f4:     	ldr	w8, [sp, #0x20]
+1927384f8:     	stp	w0, w8, [x19, #0x10]
+1927384fc:     	ldp	d0, d1, [sp, #0x50]
+192738500:     	add	x1, x19, #0x18
+192738504:     	mov	x0, x19
+192738508:     	bl	0x19272f21c <_GetDragTarget>
+19273850c:     	ldr	w8, [x19, #0x94]
+192738510:     	orr	w8, w8, #0x4
+192738514:     	str	w8, [x19, #0x94]
+192738518:     	ldr	w8, [x19, #0x4]
+19273851c:     	mov	w9, #0x9                ; =9
+192738520:     	orr	w8, w8, w9
+192738524:     	str	w8, [x19, #0x4]
+192738528:     	mov	x0, x19
+19273852c:     	mov	w1, #0x0                ; =0
+192738530:     	bl	0x19272f71c <_HandleDockTrashIconAndLabel>
+192738534:     	ldr	x0, [x19, #0x1c8]
+192738538:     	bl	0x1927580a4 <_PasteboardGetCFPasteboard>
+19273853c:     	bl	0x19810ab40 <_objc_msgSend$wait:+0x597d3e0>
+192738540:     	str	x0, [x19, #0x248]
+192738544:     	str	xzr, [sp, #0x20]
+192738548:     	add	x0, sp, #0x20
+19273854c:     	bl	0x19272582c <_GetCurrentProcess>
+192738550:     	add	x0, sp, #0x20
+192738554:     	mov	w1, #0xa00              ; =2560
+192738558:     	bl	0x19810b8f0 <_objc_msgSend$wait:+0x597e190>
+19273855c:     	cbnz	w0, 0x192738574 <_CoreDragStartDraggingAsync+0x220>
+192738560:     	ldr	w8, [x19, #0x4]
+192738564:     	orr	w8, w8, #0x1000
+192738568:     	str	w8, [x19, #0x4]
+19273856c:     	ldr	x8, [sp, #0x20]
+192738570:     	str	x8, [x19, #0x2b8]
+192738574:     	cbz	x23, 0x192738580 <_CoreDragStartDraggingAsync+0x22c>
+192738578:     	str	x23, [x19, #0x2a8]
+19273857c:     	str	x22, [x19, #0x2b0]
+192738580:     	ldr	x8, [x19, #0x1b0]
+192738584:     	cbz	x8, 0x192738598 <_CoreDragStartDraggingAsync+0x244>
+192738588:     	mov	x0, x19
+19273858c:     	mov	w1, #0x0                ; =0
+192738590:     	mov	w2, #0x0                ; =0
+192738594:     	bl	0x192738d78 <_ConfigureSpringLoading>
+192738598:     	adrp	x0, 0x1e3289000 <___block_descriptor_48_e8_32o_e33_v24?0^{__CFRunLoopObserver=}8Q16l+0x8>
+19273859c:     	add	x0, x0, #0xf88
+1927385a0:     	bl	0x19272fd90 <_CoreDragPostAccessibilityNotification>
+1927385a4:     	tbnz	w21, #0x5, 0x192738b34 <_CoreDragStartDraggingAsync+0x7e0>
+1927385a8:     	mov	w26, #0x1               ; =1
+1927385ac:     	mov	x2, #0xd1e9             ; =53737
+1927385b0:     	movk	x2, #0x5aa1, lsl #16
+1927385b4:     	movk	x2, #0x40, lsl #32
+1927385b8:     	movk	x2, #0x100, lsl #48
+1927385bc:     	mov	w0, #0x1                ; =1
+1927385c0:     	mov	w1, #0x38               ; =56
+1927385c4:     	bl	0x1981045f0 <_objc_msgSend$wait:+0x5976e90>
+1927385c8:     	mov	x20, x0
+1927385cc:     	str	wzr, [x0]
+1927385d0:     	bl	0x192762e8c <___HIServicesLogDragAndDrop>
+1927385d4:     	mov	x21, x0
+1927385d8:     	mov	w1, #0x2                ; =2
+1927385dc:     	bl	0x198104890 <_objc_msgSend$wait:+0x5977130>
+1927385e0:     	cbnz	w0, 0x192738bf0 <_CoreDragStartDraggingAsync+0x89c>
+1927385e4:     	ldr	w8, [x20]
+1927385e8:     	adrp	x9, 0x1e01a1000 <_objc_msgSend$wait:+0x4da138a0>
+1927385ec:     	ldr	x9, [x9, #0x708]
+1927385f0:     	ldr	x9, [x9]
+1927385f4:     	str	x9, [sp, #0x18]
+1927385f8:     	adrp	x25, 0x1eb882000 <__ZZL15GetCmdKeyStringjhsE6sCache+0x1a8>
+1927385fc:     	adrp	x28, 0x1eb881000 <_xpc_string_get_string_ptr+0x1eb881000>
+192738600:     	cmp	w8, #0xa
+192738604:     	b.hi	0x192738a98 <_CoreDragStartDraggingAsync+0x744>
+192738608:     	lsl	w8, w26, w8
+19273860c:     	mov	w9, #0x490              ; =1168
+192738610:     	tst	w8, w9
+192738614:     	b.eq	0x192738a98 <_CoreDragStartDraggingAsync+0x744>
+192738618:     	ldr	w21, [x19, #0x238]
+19273861c:     	ldr	d8, [x19, #0x240]
+192738620:     	ldr	w9, [x19, #0x4]
+192738624:     	and	w23, w9, #0x1
+192738628:     	adrp	x8, 0x1ed9fc000 <_sArbitrationServerPid+0x2179de0>
+19273862c:     	ldr	x8, [x8, #0xc68]
+192738630:     	cbz	x8, 0x192738774 <_CoreDragStartDraggingAsync+0x420>
+192738634:     	ldp	d9, d10, [x19, #0x28]
+192738638:     	ldr	w24, [x19, #0x6c]
+19273863c:     	tst	w9, #0x20000000
+192738640:     	mov	x9, #0x40               ; =64
+192738644:     	movk	x9, #0x1, lsl #32
+192738648:     	csel	x2, x9, xzr, eq
+19273864c:     	mov	w9, #0x3cfc             ; =15612
+192738650:     	movk	w9, #0xe40, lsl #16
+192738654:     	mov	w10, #0x3cfc            ; =15612
+192738658:     	movk	w10, #0x2e40, lsl #16
+19273865c:     	csel	x1, x10, x9, eq
+192738660:     	str	xzr, [sp, #0x50]
+192738664:     	ldr	x0, [x19, #0x1d0]
+192738668:     	adrp	x9, 0x1ed9fc000 <_sArbitrationServerPid+0x2179de0>
+19273866c:     	ldr	x5, [x9, #0xc58]
+192738670:     	add	x4, sp, #0x50
+192738674:     	mov	w3, #0x1                ; =1
+192738678:     	blraaz	x8
+19273867c:     	ldr	x0, [sp, #0x50]
+192738680:     	cbz	x0, 0x192738884 <_CoreDragStartDraggingAsync+0x530>
+192738684:     	bl	0x19810b240 <_objc_msgSend$wait:+0x597dae0>
+192738688:     	mov	w27, #0x0               ; =0
+19273868c:     	cmp	w0, #0x9
+192738690:     	b.gt	0x192738890 <_CoreDragStartDraggingAsync+0x53c>
+192738694:     	sub	w8, w0, #0x2
+192738698:     	cmp	w8, #0x6
+19273869c:     	b.hs	0x1927389b4 <_CoreDragStartDraggingAsync+0x660>
+1927386a0:     	ldr	x0, [sp, #0x50]
+1927386a4:     	bl	0x19810b230 <_objc_msgSend$wait:+0x597dad0>
+1927386a8:     	mov.16b	v9, v0
+1927386ac:     	mov.16b	v10, v1
+1927386b0:     	ldr	x0, [sp, #0x50]
+1927386b4:     	bl	0x19810b210 <_objc_msgSend$wait:+0x597dab0>
+1927386b8:     	mov	x24, x0
+1927386bc:     	ldr	x0, [sp, #0x50]
+1927386c0:     	mov	w1, #0x57               ; =87
+1927386c4:     	bl	0x19810b220 <_objc_msgSend$wait:+0x597dac0>
+1927386c8:     	mov	x26, x0
+1927386cc:     	ldr	x0, [sp, #0x50]
+1927386d0:     	mov	w1, #0x6c               ; =108
+1927386d4:     	bl	0x19810b220 <_objc_msgSend$wait:+0x597dac0>
+1927386d8:     	cmp	x0, #0x0
+1927386dc:     	cset	w23, ne
+1927386e0:     	ldr	x25, [sp, #0x50]
+1927386e4:     	and	w22, w24, #0x7fffffff
+1927386e8:     	adrp	x9, 0x1eb881000 <_xpc_string_get_string_ptr+0x1eb881000>
+1927386ec:     	cbz	x26, 0x192738980 <_CoreDragStartDraggingAsync+0x62c>
+1927386f0:     	ldr	x8, [x9, #0xac0]
+1927386f4:     	adrp	x9, 0x1eb881000 <_xpc_string_get_string_ptr+0x1eb881000>
+1927386f8:     	ldr	x9, [x9, #0xac8]
+1927386fc:     	cmp	x26, x8
+192738700:     	ccmp	x26, x9, #0x4, ne
+192738704:     	b.eq	0x192738b28 <_CoreDragStartDraggingAsync+0x7d4>
+192738708:     	mov	x0, x26
+19273870c:     	bl	0x19810c2b0 <_objc_msgSend$wait:+0x597eb50>
+192738710:     	bl	0x19810c2a0 <_objc_msgSend$wait:+0x597eb40>
+192738714:     	cbz	x0, 0x192738ab4 <_CoreDragStartDraggingAsync+0x760>
+192738718:     	mov	x24, x0
+19273871c:     	str	xzr, [sp, #0x50]
+192738720:     	add	x2, sp, #0x50
+192738724:     	ldr	x1, [sp, #0x18]
+192738728:     	bl	0x19810a8e0 <_objc_msgSend$wait:+0x597d180>
+19273872c:     	cbz	w0, 0x192738ac8 <_CoreDragStartDraggingAsync+0x774>
+192738730:     	str	xzr, [sp, #0x30]
+192738734:     	ldr	x0, [sp, #0x50]
+192738738:     	add	x2, sp, #0x30
+19273873c:     	mov	w1, #0xe                ; =14
+192738740:     	bl	0x1981063b0 <_objc_msgSend$wait:+0x5978c50>
+192738744:     	ldr	x8, [sp, #0x30]
+192738748:     	cmp	x8, #0x0
+19273874c:     	cset	w8, ne
+192738750:     	ldrb	w9, [x28, #0xab8]
+192738754:     	cmp	w9, w8
+192738758:     	b.ne	0x192738ad0 <_CoreDragStartDraggingAsync+0x77c>
+19273875c:     	adrp	x9, 0x1eb881000 <_xpc_string_get_string_ptr+0x1eb881000>
+192738760:     	ldr	x8, [x9, #0xac0]
+192738764:     	cbz	x8, 0x192738b1c <_CoreDragStartDraggingAsync+0x7c8>
+192738768:     	adrp	x8, 0x1eb881000 <_xpc_string_get_string_ptr+0x1eb881000>
+19273876c:     	str	x26, [x8, #0xac8]
+192738770:     	b	0x192738b20 <_CoreDragStartDraggingAsync+0x7cc>
+192738774:     	ldr	x24, [x25, #0x1e0]
+192738778:     	bl	0x19810b3f0 <_objc_msgSend$wait:+0x597dc90>
+19273877c:     	mov.16b	v9, v0
+192738780:     	mov.16b	v10, v1
+192738784:     	mov	w0, #0x0                ; =0
+192738788:     	mov	w1, #0x0                ; =0
+19273878c:     	bl	0x19810b530 <_objc_msgSend$wait:+0x597ddd0>
+192738790:     	cmp	w0, #0x0
+192738794:     	mov	w8, #0x10000            ; =65536
+192738798:     	csel	w22, w8, wzr, ne
+19273879c:     	mov	w0, #0x0                ; =0
+1927387a0:     	mov	w1, #0x1                ; =1
+1927387a4:     	bl	0x19810b530 <_objc_msgSend$wait:+0x597ddd0>
+1927387a8:     	orr	w8, w22, #0x20000
+1927387ac:     	cmp	w0, #0x0
+1927387b0:     	csel	w22, w8, w22, ne
+1927387b4:     	mov	w0, #0x0                ; =0
+1927387b8:     	mov	w1, #0x2                ; =2
+1927387bc:     	bl	0x19810b530 <_objc_msgSend$wait:+0x597ddd0>
+1927387c0:     	orr	w8, w22, #0x40000
+1927387c4:     	cmp	w0, #0x0
+1927387c8:     	csel	w22, w8, w22, ne
+1927387cc:     	mov	w0, #0x0                ; =0
+1927387d0:     	mov	w1, #0x3                ; =3
+1927387d4:     	bl	0x19810b530 <_objc_msgSend$wait:+0x597ddd0>
+1927387d8:     	orr	w8, w22, #0x80000
+1927387dc:     	cmp	w0, #0x0
+1927387e0:     	csel	w22, w8, w22, ne
+1927387e4:     	mov	w0, #0x0                ; =0
+1927387e8:     	mov	w1, #0x4                ; =4
+1927387ec:     	bl	0x19810b530 <_objc_msgSend$wait:+0x597ddd0>
+1927387f0:     	orr	w8, w22, #0x100000
+1927387f4:     	cmp	w0, #0x0
+1927387f8:     	csel	w22, w8, w22, ne
+1927387fc:     	mov	w0, #0x0                ; =0
+192738800:     	mov	w1, #0x5                ; =5
+192738804:     	bl	0x19810b530 <_objc_msgSend$wait:+0x597ddd0>
+192738808:     	orr	w8, w22, #0x200000
+19273880c:     	cmp	w0, #0x0
+192738810:     	csel	w22, w8, w22, ne
+192738814:     	mov	w0, #0x0                ; =0
+192738818:     	mov	w1, #0x6                ; =6
+19273881c:     	bl	0x19810b530 <_objc_msgSend$wait:+0x597ddd0>
+192738820:     	orr	w8, w22, #0x400000
+192738824:     	cmp	w0, #0x0
+192738828:     	csel	w22, w8, w22, ne
+19273882c:     	cbz	x24, 0x192738878 <_CoreDragStartDraggingAsync+0x524>
+192738830:     	ldr	x8, [x25, #0x1e0]
+192738834:     	ldr	x0, [x19, #0x1d0]
+192738838:     	adrp	x9, 0x1ed9fc000 <_sArbitrationServerPid+0x2179de0>
+19273883c:     	ldr	x1, [x9, #0xc58]
+192738840:     	blraaz	x8
+192738844:     	mov	w0, #0x0                ; =0
+192738848:     	mov	w1, #0x0                ; =0
+19273884c:     	bl	0x19810b280 <_objc_msgSend$wait:+0x597db20>
+192738850:     	mov	w23, #0x1               ; =1
+192738854:     	tbnz	w0, #0x0, 0x192738878 <_CoreDragStartDraggingAsync+0x524>
+192738858:     	mov	w0, #0x0                ; =0
+19273885c:     	mov	w1, #0x1                ; =1
+192738860:     	bl	0x19810b280 <_objc_msgSend$wait:+0x597db20>
+192738864:     	tbnz	w0, #0x0, 0x192738878 <_CoreDragStartDraggingAsync+0x524>
+192738868:     	mov	w0, #0x0                ; =0
+19273886c:     	mov	w1, #0x2                ; =2
+192738870:     	bl	0x19810b280 <_objc_msgSend$wait:+0x597db20>
+192738874:     	mov	x23, x0
+192738878:     	mov	w27, #0x0               ; =0
+19273887c:     	mov	x25, #0x0               ; =0
+192738880:     	b	0x1927389bc <_CoreDragStartDraggingAsync+0x668>
+192738884:     	mov	w27, #0x0               ; =0
+192738888:     	mov	x25, #0x0               ; =0
+19273888c:     	b	0x1927389b8 <_CoreDragStartDraggingAsync+0x664>
+192738890:     	cmp	w0, #0xa
+192738894:     	b.eq	0x19273898c <_CoreDragStartDraggingAsync+0x638>
+192738898:     	cmp	w0, #0xc
+19273889c:     	b.eq	0x1927389a4 <_CoreDragStartDraggingAsync+0x650>
+1927388a0:     	cmp	w0, #0x1d
+1927388a4:     	b.ne	0x1927389b4 <_CoreDragStartDraggingAsync+0x660>
+1927388a8:     	ldrb	w8, [x19, #0x7]
+1927388ac:     	tbnz	w8, #0x5, 0x19273899c <_CoreDragStartDraggingAsync+0x648>
+1927388b0:     	ldr	x0, [sp, #0x50]
+1927388b4:     	mov	w1, #0x57               ; =87
+1927388b8:     	bl	0x19810b220 <_objc_msgSend$wait:+0x597dac0>
+1927388bc:     	mov	x26, x0
+1927388c0:     	ldr	x0, [sp, #0x50]
+1927388c4:     	mov	w1, #0x6e               ; =110
+1927388c8:     	bl	0x19810b220 <_objc_msgSend$wait:+0x597dac0>
+1927388cc:     	cmp	x0, #0x20
+1927388d0:     	b.ne	0x19273896c <_CoreDragStartDraggingAsync+0x618>
+1927388d4:     	ldr	x0, [sp, #0x50]
+1927388d8:     	mov	w1, #0x8f               ; =143
+1927388dc:     	bl	0x19810b220 <_objc_msgSend$wait:+0x597dac0>
+1927388e0:     	mov	w21, w0
+1927388e4:     	str	xzr, [sp, #0x30]
+1927388e8:     	adrp	x8, 0x1ed9fc000 <_sArbitrationServerPid+0x2179de0>
+1927388ec:     	ldr	x8, [x8, #0xc68]
+1927388f0:     	ldr	x0, [x19, #0x1d0]
+1927388f4:     	adrp	x9, 0x1ed9fc000 <_sArbitrationServerPid+0x2179de0>
+1927388f8:     	ldr	x5, [x9, #0xc58]
+1927388fc:     	add	x4, sp, #0x30
+192738900:     	mov	x1, #0x0                ; =0
+192738904:     	mov	x2, #0x100000000        ; =4294967296
+192738908:     	mov	w3, #0x0                ; =0
+19273890c:     	blraaz	x8
+192738910:     	ldr	x8, [sp, #0x30]
+192738914:     	cbz	x8, 0x192738950 <_CoreDragStartDraggingAsync+0x5fc>
+192738918:     	ldr	x0, [sp, #0x50]
+19273891c:     	bl	0x198102b60 <_objc_msgSend$wait:+0x5975400>
+192738920:     	ldr	x0, [sp, #0x30]
+192738924:     	str	x0, [sp, #0x50]
+192738928:     	mov	w1, #0x8f               ; =143
+19273892c:     	bl	0x19810b220 <_objc_msgSend$wait:+0x597dac0>
+192738930:     	cmp	x0, x21
+192738934:     	b.lt	0x192738948 <_CoreDragStartDraggingAsync+0x5f4>
+192738938:     	ldr	x0, [sp, #0x50]
+19273893c:     	mov	w1, #0x8f               ; =143
+192738940:     	bl	0x19810b220 <_objc_msgSend$wait:+0x597dac0>
+192738944:     	mov	w21, w0
+192738948:     	ldr	x8, [sp, #0x30]
+19273894c:     	cbnz	x8, 0x1927388e4 <_CoreDragStartDraggingAsync+0x590>
+192738950:     	movi.2d	v8, #0000000000000000
+192738954:     	cmp	x21, #0x2
+192738958:     	b.lo	0x19273896c <_CoreDragStartDraggingAsync+0x618>
+19273895c:     	ldr	x0, [sp, #0x50]
+192738960:     	mov	w1, #0x94               ; =148
+192738964:     	bl	0x19810b200 <_objc_msgSend$wait:+0x597daa0>
+192738968:     	mov.16b	v8, v0
+19273896c:     	ldr	x0, [sp, #0x50]
+192738970:     	bl	0x19810b230 <_objc_msgSend$wait:+0x597dad0>
+192738974:     	mov.16b	v9, v0
+192738978:     	mov.16b	v10, v1
+19273897c:     	b	0x1927386e0 <_CoreDragStartDraggingAsync+0x38c>
+192738980:     	mov	w27, #0x0               ; =0
+192738984:     	mov	w26, #0x1               ; =1
+192738988:     	b	0x1927389c0 <_CoreDragStartDraggingAsync+0x66c>
+19273898c:     	ldr	x0, [sp, #0x50]
+192738990:     	mov	w1, #0x8                ; =8
+192738994:     	bl	0x19810b220 <_objc_msgSend$wait:+0x597dac0>
+192738998:     	cbz	x0, 0x192738ae8 <_CoreDragStartDraggingAsync+0x794>
+19273899c:     	mov	w27, #0x0               ; =0
+1927389a0:     	b	0x1927389b4 <_CoreDragStartDraggingAsync+0x660>
+1927389a4:     	ldr	x0, [sp, #0x50]
+1927389a8:     	bl	0x19810b210 <_objc_msgSend$wait:+0x597dab0>
+1927389ac:     	mov	w27, #0x0               ; =0
+1927389b0:     	mov	x24, x0
+1927389b4:     	ldr	x25, [sp, #0x50]
+1927389b8:     	and	w22, w24, #0x7fffffff
+1927389bc:     	adrp	x9, 0x1eb881000 <_xpc_string_get_string_ptr+0x1eb881000>
+1927389c0:     	adrp	x8, 0x1eb881000 <_xpc_string_get_string_ptr+0x1eb881000>
+1927389c4:     	str	xzr, [x8, #0xac8]
+1927389c8:     	str	xzr, [x9, #0xac0]
+1927389cc:     	strb	wzr, [x28, #0xab8]
+1927389d0:     	ldrb	w24, [x28, #0xab8]
+1927389d4:     	stp	d9, d10, [sp, #0x50]
+1927389d8:     	str	w22, [sp, #0x4c]
+1927389dc:     	ldr	q0, [sp, #0x50]
+1927389e0:     	str	q0, [sp, #0x30]
+1927389e4:     	ldr	x8, [x19, #0x1b0]
+1927389e8:     	cbz	x8, 0x192738a14 <_CoreDragStartDraggingAsync+0x6c0>
+1927389ec:     	ldr	q0, [sp, #0x50]
+1927389f0:     	stur	q0, [x19, #0x28]
+1927389f4:     	str	w22, [x19, #0x6c]
+1927389f8:     	str	w21, [x19, #0x238]
+1927389fc:     	str	d8, [x19, #0x240]
+192738a00:     	ldr	x2, [x19, #0x1b8]
+192738a04:     	ldr	x3, [x19, #0x1d0]
+192738a08:     	add	x1, sp, #0x4c
+192738a0c:     	mov	x0, x25
+192738a10:     	b	0x192738a2c <_CoreDragStartDraggingAsync+0x6d8>
+192738a14:     	ldr	x8, [x19, #0x1a8]
+192738a18:     	cbz	x8, 0x192738a34 <_CoreDragStartDraggingAsync+0x6e0>
+192738a1c:     	ldr	x2, [x19, #0x1b8]
+192738a20:     	ldr	x3, [x19, #0x1d0]
+192738a24:     	add	x0, sp, #0x50
+192738a28:     	add	x1, sp, #0x4c
+192738a2c:     	blraaz	x8
+192738a30:     	cbz	w0, 0x192738a40 <_CoreDragStartDraggingAsync+0x6ec>
+192738a34:     	ldr	q0, [sp, #0x30]
+192738a38:     	str	q0, [sp, #0x50]
+192738a3c:     	b	0x192738a44 <_CoreDragStartDraggingAsync+0x6f0>
+192738a40:     	ldr	w22, [sp, #0x4c]
+192738a44:     	ldr	q0, [sp, #0x50]
+192738a48:     	stur	q0, [x19, #0x28]
+192738a4c:     	str	w22, [x19, #0x6c]
+192738a50:     	str	w21, [x19, #0x238]
+192738a54:     	str	d8, [x19, #0x240]
+192738a58:     	cbz	x25, 0x192738a64 <_CoreDragStartDraggingAsync+0x710>
+192738a5c:     	mov	x0, x25
+192738a60:     	bl	0x198102b60 <_objc_msgSend$wait:+0x5975400>
+192738a64:     	mov	x0, x19
+192738a68:     	mov	x1, x24
+192738a6c:     	mov	x2, x27
+192738a70:     	bl	0x19273964c <_UpdateOnDemandSpringLoadingFlags>
+192738a74:     	ldr	x8, [x19, #0x1b0]
+192738a78:     	cbz	x8, 0x192738a84 <_CoreDragStartDraggingAsync+0x730>
+192738a7c:     	mov	x0, x19
+192738a80:     	bl	0x19272fb94 <_ReconfigureOnDemandSpringLoading>
+192738a84:     	adrp	x25, 0x1eb882000 <__ZZL15GetCmdKeyStringjhsE6sCache+0x1a8>
+192738a88:     	tbnz	w23, #0x0, 0x192738a98 <_CoreDragStartDraggingAsync+0x744>
+192738a8c:     	ldr	w8, [x19, #0x4]
+192738a90:     	and	w8, w8, #0xfffffffe
+192738a94:     	str	w8, [x19, #0x4]
+192738a98:     	mov	x0, x19
+192738a9c:     	mov	x1, x20
+192738aa0:     	bl	0x192739794 <_IterateDragLoop>
+192738aa4:     	ldr	w8, [x20]
+192738aa8:     	cmp	w8, #0x2
+192738aac:     	b.ne	0x192738600 <_CoreDragStartDraggingAsync+0x2ac>
+192738ab0:     	b	0x192738b54 <_CoreDragStartDraggingAsync+0x800>
+192738ab4:     	mov	w27, #0x0               ; =0
+192738ab8:     	strb	wzr, [x28, #0xab8]
+192738abc:     	adrp	x8, 0x1eb881000 <_xpc_string_get_string_ptr+0x1eb881000>
+192738ac0:     	str	x26, [x8, #0xac0]
+192738ac4:     	b	0x192738b2c <_CoreDragStartDraggingAsync+0x7d8>
+192738ac8:     	strb	wzr, [x28, #0xab8]
+192738acc:     	b	0x192738b20 <_CoreDragStartDraggingAsync+0x7cc>
+192738ad0:     	adrp	x9, 0x1eb881000 <_xpc_string_get_string_ptr+0x1eb881000>
+192738ad4:     	str	x26, [x9, #0xac0]
+192738ad8:     	adrp	x9, 0x1eb881000 <_xpc_string_get_string_ptr+0x1eb881000>
+192738adc:     	str	xzr, [x9, #0xac8]
+192738ae0:     	strb	w8, [x28, #0xab8]
+192738ae4:     	b	0x192738b20 <_CoreDragStartDraggingAsync+0x7cc>
+192738ae8:     	ldr	x0, [sp, #0x50]
+192738aec:     	bl	0x192766eec <_CoreDragCreateCFStringFromCGEvent>
+192738af0:     	cbz	x0, 0x19273899c <_CoreDragStartDraggingAsync+0x648>
+192738af4:     	mov	x25, x0
+192738af8:     	adrp	x1, 0x1e328a000 <_xpc_string_get_string_ptr+0x1e328a000>
+192738afc:     	add	x1, x1, #0xc8
+192738b00:     	mov	x2, #0x0                ; =0
+192738b04:     	bl	0x198105440 <_objc_msgSend$wait:+0x5977ce0>
+192738b08:     	cmp	x0, #0x0
+192738b0c:     	cset	w27, eq
+192738b10:     	mov	x0, x25
+192738b14:     	bl	0x198102b60 <_objc_msgSend$wait:+0x5975400>
+192738b18:     	b	0x1927389b4 <_CoreDragStartDraggingAsync+0x660>
+192738b1c:     	str	x26, [x9, #0xac0]
+192738b20:     	mov	x0, x24
+192738b24:     	bl	0x198102b60 <_objc_msgSend$wait:+0x5975400>
+192738b28:     	mov	w27, #0x0               ; =0
+192738b2c:     	mov	w26, #0x1               ; =1
+192738b30:     	b	0x1927389d0 <_CoreDragStartDraggingAsync+0x67c>
+192738b34:     	ldr	x0, [x19, #0x1d0]
+192738b38:     	mov	w1, #0x0                ; =0
+192738b3c:     	mov.16b	v0, v9
+192738b40:     	mov.16b	v1, v8
+192738b44:     	mov	x2, x20
+192738b48:     	mov	x3, #0x0                ; =0
+192738b4c:     	bl	0x192738f38 <_CoreDragGestureChanged>
+192738b50:     	b	0x192738ba8 <_CoreDragStartDraggingAsync+0x854>
+192738b54:     	bl	0x192762e8c <___HIServicesLogDragAndDrop>
+192738b58:     	mov	x21, x0
+192738b5c:     	mov	w1, #0x2                ; =2
+192738b60:     	bl	0x198104890 <_objc_msgSend$wait:+0x5977130>
+192738b64:     	cbnz	w0, 0x192738c00 <_CoreDragStartDraggingAsync+0x8ac>
+192738b68:     	mov	x0, x19
+192738b6c:     	bl	0x192739bb0 <_CallTrackingEndedProc>
+192738b70:     	mov	x0, x20
+192738b74:     	bl	0x198104520 <_objc_msgSend$wait:+0x5976dc0>
+192738b78:     	ldr	x0, [sp, #0x28]
+192738b7c:     	ldr	w8, [x0, #0x4]
+192738b80:     	mov	w9, #0x44000000         ; =1140850688
+192738b84:     	and	w9, w8, w9
+192738b88:     	and	w8, w8, #0x10000000
+192738b8c:     	cmp	w9, #0x0
+192738b90:     	ccmp	w8, #0x0, #0x0, ne
+192738b94:     	b.eq	0x192738ba8 <_CoreDragStartDraggingAsync+0x854>
+192738b98:     	mov	w1, #0x1                ; =1
+192738b9c:     	bl	0x192739214 <_CoreDragEndDragging>
+192738ba0:     	mov	x24, x0
+192738ba4:     	b	0x192738bac <_CoreDragStartDraggingAsync+0x858>
+192738ba8:     	mov	w24, #0x0               ; =0
+192738bac:     	ldr	x8, [sp, #0x78]
+192738bb0:     	adrp	x9, 0x1e01c4000 <_objc_msgSend$wait:+0x4da368a0>
+192738bb4:     	ldr	x9, [x9, #0x920]
+192738bb8:     	ldr	x9, [x9]
+192738bbc:     	cmp	x9, x8
+192738bc0:     	b.ne	0x192738d74 <_CoreDragStartDraggingAsync+0xa20>
+192738bc4:     	mov	x0, x24
+192738bc8:     	ldp	x29, x30, [sp, #0xf0]
+192738bcc:     	ldp	x20, x19, [sp, #0xe0]
+192738bd0:     	ldp	x22, x21, [sp, #0xd0]
+192738bd4:     	ldp	x24, x23, [sp, #0xc0]
+192738bd8:     	ldp	x26, x25, [sp, #0xb0]
+192738bdc:     	ldp	x28, x27, [sp, #0xa0]
+192738be0:     	ldp	d9, d8, [sp, #0x90]
+192738be4:     	ldp	d11, d10, [sp, #0x80]
+192738be8:     	add	sp, sp, #0x100
+192738bec:     	retab
+192738bf0:     	mov	x0, x19
+192738bf4:     	mov	x1, x21
+192738bf8:     	bl	0x192772a58 <_CoreDragStartDraggingAsync.cold.1>
+192738bfc:     	b	0x1927385e4 <_CoreDragStartDraggingAsync+0x290>
+192738c00:     	ldr	w8, [x19, #0x90]
+192738c04:     	cmp	w8, #0x3
+192738c08:     	str	x21, [sp, #0x18]
+192738c0c:     	b.hi	0x192738c20 <_CoreDragStartDraggingAsync+0x8cc>
+192738c10:     	adrp	x9, 0x1e0b04000 <_objc_msgSend$wait:+0x4e3768a0>
+192738c14:     	add	x9, x9, #0x998
+192738c18:     	ldr	x8, [x9, x8, lsl #3]
+192738c1c:     	b	0x192738c28 <_CoreDragStartDraggingAsync+0x8d4>
+192738c20:     	adrp	x8, 0x192782000 <__ZZL15GetCmdKeyStringjhsE16kModifierStrings+0x18>
+192738c24:     	add	x8, x8, #0x8f6
+192738c28:     	str	x8, [sp, #0x10]
+192738c2c:     	ldr	x8, [x19, #0x1d0]
+192738c30:     	str	x8, [sp, #0x8]
+192738c34:     	adrp	x0, 0x1eec27000 <_gCGEventReceiveProc+0x122a398>
+192738c38:     	add	x0, x0, #0x310
+192738c3c:     	ldr	x8, [x0]
+192738c40:     	blraaz	x8
+192738c44:     	mov	x22, x0
+192738c48:     	mov	x27, #0x0               ; =0
+192738c4c:     	mov	w28, #0x1f              ; =31
+192738c50:     	strb	wzr, [x0]
+192738c54:     	ldr	w26, [x19, #0x4]
+192738c58:     	adrp	x24, 0x1e0b04000 <_objc_msgSend$wait:+0x4e3768a0>
+192738c5c:     	add	x24, x24, #0x9b8
+192738c60:     	adrp	x23, 0x192782000 <__ZZL15GetCmdKeyStringjhsE16kModifierStrings+0x18>
+192738c64:     	add	x23, x23, #0xbd0
+192738c68:     	ldr	w8, [x19, #0x4]
+192738c6c:     	add	x21, x24, x27, lsl #4
+192738c70:     	ldr	w25, [x21]
+192738c74:     	tst	w25, w8
+192738c78:     	b.eq	0x192738cb0 <_CoreDragStartDraggingAsync+0x95c>
+192738c7c:     	ldrb	w8, [x22]
+192738c80:     	cbz	w8, 0x192738c98 <_CoreDragStartDraggingAsync+0x944>
+192738c84:     	mov	x0, x22
+192738c88:     	mov	x1, x23
+192738c8c:     	mov	w2, #0x400              ; =1024
+192738c90:     	mov	w3, #0x400              ; =1024
+192738c94:     	bl	0x19810c270 <_objc_msgSend$wait:+0x597eb10>
+192738c98:     	ldr	x1, [x21, #0x8]
+192738c9c:     	mov	x0, x22
+192738ca0:     	mov	w2, #0x400              ; =1024
+192738ca4:     	mov	w3, #0x400              ; =1024
+192738ca8:     	bl	0x19810c270 <_objc_msgSend$wait:+0x597eb10>
+192738cac:     	bic	w26, w26, w25
+192738cb0:     	add	x27, x27, #0x1
+192738cb4:     	subs	x28, x28, #0x1
+192738cb8:     	b.ne	0x192738c68 <_CoreDragStartDraggingAsync+0x914>
+192738cbc:     	ldr	x21, [sp, #0x18]
+192738cc0:     	cbz	w26, 0x192738d10 <_CoreDragStartDraggingAsync+0x9bc>
+192738cc4:     	str	x26, [sp]
+192738cc8:     	adrp	x2, 0x192782000 <__ZZL15GetCmdKeyStringjhsE16kModifierStrings+0x18>
+192738ccc:     	add	x2, x2, #0xbd2
+192738cd0:     	add	x0, sp, #0x50
+192738cd4:     	mov	w1, #0x10               ; =16
+192738cd8:     	bl	0x198107d60 <_objc_msgSend$wait:+0x597a600>
+192738cdc:     	ldrb	w8, [x22]
+192738ce0:     	cbz	w8, 0x192738cfc <_CoreDragStartDraggingAsync+0x9a8>
+192738ce4:     	adrp	x1, 0x192782000 <__ZZL15GetCmdKeyStringjhsE16kModifierStrings+0x18>
+192738ce8:     	add	x1, x1, #0xbd0
+192738cec:     	mov	x0, x22
+192738cf0:     	mov	w2, #0x400              ; =1024
+192738cf4:     	mov	w3, #0x400              ; =1024
+192738cf8:     	bl	0x19810c270 <_objc_msgSend$wait:+0x597eb10>
+192738cfc:     	add	x1, sp, #0x50
+192738d00:     	mov	x0, x22
+192738d04:     	mov	w2, #0x400              ; =1024
+192738d08:     	mov	w3, #0x400              ; =1024
+192738d0c:     	bl	0x19810c270 <_objc_msgSend$wait:+0x597eb10>
+192738d10:     	ldrb	w8, [x22]
+192738d14:     	adrp	x9, 0x192782000 <__ZZL15GetCmdKeyStringjhsE16kModifierStrings+0x18>
+192738d18:     	add	x9, x9, #0xbd7
+192738d1c:     	cmp	w8, #0x0
+192738d20:     	csel	x8, x9, x22, eq
+192738d24:     	adrp	x9, 0x192780000 <_HIS_XPC_CFPreferencesSetValue+0x164>
+192738d28:     	ldr	d0, [x9, #0xf30]
+192738d2c:     	str	s0, [sp, #0x50]
+192738d30:     	ldp	x9, x10, [sp, #0x8]
+192738d34:     	stur	x9, [sp, #0x54]
+192738d38:     	mov	w9, #0x820              ; =2080
+192738d3c:     	strh	w9, [sp, #0x5c]
+192738d40:     	stur	x10, [sp, #0x5e]
+192738d44:     	strh	w9, [sp, #0x66]
+192738d48:     	str	x8, [sp, #0x68]
+192738d4c:     	adrp	x0, 0x192724000 <_xpc_string_get_string_ptr+0x192724000>
+192738d50:     	add	x0, x0, #0x0
+192738d54:     	adrp	x3, 0x192789000 <_xpc_string_get_string_ptr+0x192789000>
+192738d58:     	add	x3, x3, #0x60
+192738d5c:     	add	x4, sp, #0x50
+192738d60:     	mov	x1, x21
+192738d64:     	mov	w2, #0x2                ; =2
+192738d68:     	mov	w5, #0x20               ; =32
+192738d6c:     	bl	0x198106f80 <_objc_msgSend$wait:+0x5979820>
+192738d70:     	b	0x192738b68 <_CoreDragStartDraggingAsync+0x814>
+192738d74:     	bl	0x198104300 <_objc_msgSend$wait:+0x5976ba0>

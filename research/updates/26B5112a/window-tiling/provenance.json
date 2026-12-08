@@ -1,0 +1,49 @@
+{
+  "macos_version": "27.2",
+  "build": "26B5112a",
+  "snapshot_architecture": "arm64e",
+  "binary": "../../../../snapshots/27.2-26B5112a-arm64e/Binaries/AppKit",
+  "sha256": "30e9f1439992185225c46d7c335786087ff3ec66d592cbff33fc7f8417a8ef92",
+  "commands": [
+    [
+      "xcrun",
+      "otool",
+      "-tvV",
+      "/Users/barut/Desktop/macOS-API-Research/snapshots/27.2-26B5112a-arm64e/Binaries/AppKit"
+    ]
+  ],
+  "functions": [
+    "-[NSWindow _windowTilingMenu]",
+    "-[NSWindow _zoomLeft:]",
+    "-[NSWindow _zoomRight:]",
+    "-[NSWindow _zoomTop:]",
+    "-[NSWindow _zoomBottom:]",
+    "-[NSWindow _zoomFill:]",
+    "-[NSWindow _zoomCenter:]",
+    "-[NSWindow _zoomUntile:]",
+    "-[NSWindow _zoomTopLeft:]",
+    "-[NSWindow _zoomTopRight:]",
+    "-[NSWindow _zoomBottomLeft:]",
+    "-[NSWindow _zoomBottomRight:]",
+    "-[NSWindow _zoomLeftAndRight:]",
+    "-[NSWindow _zoomRightAndLeft:]",
+    "-[NSWindow _zoomTopAndBottom:]",
+    "-[NSWindow _zoomBottomAndTop:]",
+    "-[NSWindow _zoomQuarters:]",
+    "-[NSWindow _tileLeft:]",
+    "-[NSWindow _tileRight:]",
+    "__NSWindowMenuUpdateSidecarItems",
+    "__NSWindowMenuPopulateFullScreenTileMenu",
+    "__NSWindowMenuFixSidecarItemTargets",
+    "__NSWindowMenuAddDefaultSidecarItems",
+    "__NSWindowMenuCreatePopupSidecarMenu",
+    "-[NSWMWindowCoordinator requestTilingForWindow:tilingPosition:]",
+    "___63-[NSWMWindowCoordinator requestTilingForWindow:tilingPosition:]_block_invoke",
+    "__NSAddMoveAndResizeByHalvesItems",
+    "__NSAddMoveAndResizeByQuartersItems"
+  ],
+  "missing_functions": [],
+  "disassembly_tool": "Apple otool via xcrun",
+  "evidence_type": "static shipped-artifact disassembly; no menu command executed",
+  "rea_decompilation": "unavailable: Ghidra Java heap exhausted while importing dependent dyld cache images"
+}

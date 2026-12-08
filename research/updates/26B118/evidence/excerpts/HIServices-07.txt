@@ -1,0 +1,642 @@
+image: HIServices
+old: __ZL24deferredBlockOpportunity_block_invoke_2 @ 0x192763f6c size 1236
+new: __ZL24deferredBlockOpportunity_block_invoke_2 @ 0x192764fe4 size 1236
+kind: data-layout token_delta: 2
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -209,7 +209,7 @@
+ aa1703e0
+ ["BL", ["UNRESOLVED"]]
+-b9426b08
++b9427b08
+ 51000508
+-b9026b08
++b9027b08
+ ["BL", ["UNRESOLVED"]]
+ ["B", ["SELF", 1212]]
+
+== 26B5112a disassembly (extracted Binaries/HIServices) ==
+0000000192763f6c <__ZL24deferredBlockOpportunity_block_invoke_2>:
+192763f6c:     	pacibsp
+192763f70:     	sub	sp, sp, #0x180
+192763f74:     	stp	d9, d8, [sp, #0x110]
+192763f78:     	stp	x28, x27, [sp, #0x120]
+192763f7c:     	stp	x26, x25, [sp, #0x130]
+192763f80:     	stp	x24, x23, [sp, #0x140]
+192763f84:     	stp	x22, x21, [sp, #0x150]
+192763f88:     	stp	x20, x19, [sp, #0x160]
+192763f8c:     	stp	x29, x30, [sp, #0x170]
+192763f90:     	add	x29, sp, #0x170
+192763f94:     	add	x9, sp, #0x58
+192763f98:     	add	x8, x9, #0x18
+192763f9c:     	adrp	x16, 0x192764000 <__ZL24deferredBlockOpportunity_block_invoke_2+0x94>
+192763fa0:     	add	x16, x16, #0x440
+192763fa4:     	pacia	x16, x8
+192763fa8:     	str	x16, [sp, #0x28]
+192763fac:     	add	x8, x9, #0x20
+192763fb0:     	adrp	x16, 0x192764000 <__ZL24deferredBlockOpportunity_block_invoke_2+0x94>
+192763fb4:     	add	x16, x16, #0x450
+192763fb8:     	pacia	x16, x8
+192763fbc:     	str	x16, [sp, #0x20]
+192763fc0:     	add	x8, sp, #0x30
+192763fc4:     	adrp	x16, 0x1e01c8000 <_objc_msgSend$wait:+0x4da3b920>
+192763fc8:     	ldr	x16, [x16, #0x888]
+192763fcc:     	mov	x17, x8
+192763fd0:     	movk	x17, #0x6ae1, lsl #48
+192763fd4:     	pacda	x16, x17
+192763fd8:     	mov	x21, x16
+192763fdc:     	add	x8, x8, #0x10
+192763fe0:     	adrp	x16, 0x192764000 <__ZL24deferredBlockOpportunity_block_invoke_2+0x94>
+192763fe4:     	add	x16, x16, #0x45c
+192763fe8:     	pacia	x16, x8
+192763fec:     	mov	x22, x16
+192763ff0:     	sub	x28, x29, #0x98
+192763ff4:     	add	x26, x28, #0x18
+192763ff8:     	add	x27, x28, #0x20
+192763ffc:     	add	x8, sp, #0x88
+192764000:     	add	x8, x8, #0x10
+192764004:     	str	x8, [sp, #0x18]
+192764008:     	add	x8, sp, #0xb0
+19276400c:     	add	x19, x8, #0x10
+192764010:     	adrp	x8, 0x192780000 <__ZL5sFont+0x50>
+192764014:     	ldr	d8, [x8, #0xe58]
+192764018:     	adrp	x8, 0x192780000 <__ZL5sFont+0x50>
+19276401c:     	ldr	d9, [x8, #0xe00]
+192764020:     	adrp	x20, 0x1e3291000 <__ZTI13ICPrefUpdater>
+192764024:     	add	x20, x20, #0x250
+192764028:     	adrp	x24, 0x1ed9f4000 <_sArbitrationServerPid+0x2176000>
+19276402c:     	adrp	x8, 0x19277f000 <_HIS_XPC_CFPreferencesSetValue+0x1dc>
+192764030:     	ldr	d0, [x8, #0xee0]
+192764034:     	str	q0, [sp]
+192764038:     	add	x8, sp, #0x58
+19276403c:     	stp	xzr, x8, [sp, #0x58]
+192764040:     	str	d8, [sp, #0x68]
+192764044:     	ldp	x9, x10, [sp, #0x20]
+192764048:     	stp	x10, x9, [sp, #0x70]
+19276404c:     	str	xzr, [sp, #0x80]
+192764050:     	str	x21, [sp, #0x30]
+192764054:     	str	d9, [sp, #0x38]
+192764058:     	stp	x22, x20, [sp, #0x40]
+19276405c:     	str	x8, [sp, #0x50]
+192764060:     	add	x0, sp, #0x30
+192764064:     	bl	0x192762140 <__ZL23whileHoldingLockPerformP16os_unfair_lock_sU13block_pointerFvvE>
+192764068:     	ldr	x8, [sp, #0x60]
+19276406c:     	ldr	x25, [x8, #0x28]
+192764070:     	cbz	x25, 0x192764390 <__ZL24deferredBlockOpportunity_block_invoke_2+0x424>
+192764074:     	stp	xzr, x28, [x29, #-0x98]
+192764078:     	stur	d8, [x29, #-0x88]
+19276407c:     	adrp	x16, 0x192763000 <___47+[HIRunLoopSemaphore _observe:whilePerforming:]_block_invoke_2+0x1e0>
+192764080:     	add	x16, x16, #0x2d4
+192764084:     	pacia	x16, x26
+192764088:     	stur	x16, [x29, #-0x80]
+19276408c:     	adrp	x16, 0x192763000 <___47+[HIRunLoopSemaphore _observe:whilePerforming:]_block_invoke_2+0x1e0>
+192764090:     	add	x16, x16, #0x2e4
+192764094:     	pacia	x16, x27
+192764098:     	stp	x16, xzr, [x29, #-0x78]
+19276409c:     	adrp	x8, 0x1e016d000 <_objc_msgSend$wait:+0x4d9e0920>
+1927640a0:     	ldr	x0, [x8, #0xa80]
+1927640a4:     	bl	0x1981046d0 <_objc_msgSend$wait:+0x5977ff0>
+1927640a8:     	ldur	x8, [x29, #-0x90]
+1927640ac:     	str	x0, [x8, #0x28]
+1927640b0:     	cbz	x0, 0x1927642b4 <__ZL24deferredBlockOpportunity_block_invoke_2+0x348>
+1927640b4:     	ldr	w8, [x24, #0x268]
+1927640b8:     	add	w8, w8, #0x1
+1927640bc:     	str	w8, [x24, #0x268]
+1927640c0:     	cmp	w8, #0x2
+1927640c4:     	b.lo	0x19276413c <__ZL24deferredBlockOpportunity_block_invoke_2+0x1d0>
+1927640c8:     	adrp	x8, 0x1ed9f4000 <_sArbitrationServerPid+0x2176000>
+1927640cc:     	ldr	x8, [x8, #0xc20]
+1927640d0:     	cmn	x8, #0x1
+1927640d4:     	b.ne	0x1927642fc <__ZL24deferredBlockOpportunity_block_invoke_2+0x390>
+1927640d8:     	adrp	x8, 0x1ed9f4000 <_sArbitrationServerPid+0x2176000>
+1927640dc:     	ldrb	w8, [x8, #0xc18]
+1927640e0:     	tbz	w8, #0x0, 0x19276413c <__ZL24deferredBlockOpportunity_block_invoke_2+0x1d0>
+1927640e4:     	adrp	x0, 0x192783000 <_xpc_string_get_string_ptr+0x192783000>
+1927640e8:     	add	x0, x0, #0x449
+1927640ec:     	adrp	x1, 0x192786000 <_xpc_string_get_string_ptr+0x192786000>
+1927640f0:     	add	x1, x1, #0x409
+1927640f4:     	bl	0x198104880 <_objc_msgSend$wait:+0x59781a0>
+1927640f8:     	mov	x23, x0
+1927640fc:     	mov	w1, #0x0                ; =0
+192764100:     	bl	0x198104890 <_objc_msgSend$wait:+0x59781b0>
+192764104:     	cbz	w0, 0x19276413c <__ZL24deferredBlockOpportunity_block_invoke_2+0x1d0>
+192764108:     	ldr	w8, [x24, #0x268]
+19276410c:     	ldr	q0, [sp]
+192764110:     	str	s0, [sp, #0xb0]
+192764114:     	str	w8, [sp, #0xb4]
+192764118:     	add	x4, sp, #0xb0
+19276411c:     	adrp	x0, 0x192723000 <_xpc_string_get_string_ptr+0x192723000>
+192764120:     	add	x0, x0, #0x0
+192764124:     	mov	x1, x23
+192764128:     	mov	w2, #0x0                ; =0
+19276412c:     	adrp	x3, 0x192789000 <_xpc_string_get_string_ptr+0x192789000>
+192764130:     	add	x3, x3, #0xa32
+192764134:     	mov	w5, #0x8                ; =8
+192764138:     	bl	0x198104340 <_objc_msgSend$wait:+0x5977c60>
+19276413c:     	mov	x8, x25
+192764140:     	ldr	x9, [x8, #0x10]!
+192764144:     	mov	x0, x25
+192764148:     	blraa	x9, x8
+19276414c:     	ldr	w8, [x24, #0x268]
+192764150:     	cmp	w8, #0x2
+192764154:     	b.lo	0x1927641cc <__ZL24deferredBlockOpportunity_block_invoke_2+0x260>
+192764158:     	adrp	x8, 0x1ed9f4000 <_sArbitrationServerPid+0x2176000>
+19276415c:     	ldr	x8, [x8, #0xc20]
+192764160:     	cmn	x8, #0x1
+192764164:     	b.ne	0x192764304 <__ZL24deferredBlockOpportunity_block_invoke_2+0x398>
+192764168:     	adrp	x8, 0x1ed9f4000 <_sArbitrationServerPid+0x2176000>
+19276416c:     	ldrb	w8, [x8, #0xc18]
+192764170:     	tbz	w8, #0x0, 0x1927641cc <__ZL24deferredBlockOpportunity_block_invoke_2+0x260>
+192764174:     	adrp	x0, 0x192783000 <_xpc_string_get_string_ptr+0x192783000>
+192764178:     	add	x0, x0, #0x449
+19276417c:     	adrp	x1, 0x192786000 <_xpc_string_get_string_ptr+0x192786000>
+192764180:     	add	x1, x1, #0x409
+192764184:     	bl	0x198104880 <_objc_msgSend$wait:+0x59781a0>
+192764188:     	mov	x23, x0
+19276418c:     	mov	w1, #0x0                ; =0
+192764190:     	bl	0x198104890 <_objc_msgSend$wait:+0x59781b0>
+192764194:     	cbz	w0, 0x1927641cc <__ZL24deferredBlockOpportunity_block_invoke_2+0x260>
+192764198:     	ldr	w8, [x24, #0x268]
+19276419c:     	ldr	q0, [sp]
+1927641a0:     	str	s0, [sp, #0xb0]
+1927641a4:     	str	w8, [sp, #0xb4]
+1927641a8:     	add	x4, sp, #0xb0
+1927641ac:     	adrp	x0, 0x192723000 <_xpc_string_get_string_ptr+0x192723000>
+1927641b0:     	add	x0, x0, #0x0
+1927641b4:     	mov	x1, x23
+1927641b8:     	mov	w2, #0x0                ; =0
+1927641bc:     	adrp	x3, 0x192789000 <_xpc_string_get_string_ptr+0x192789000>
+1927641c0:     	add	x3, x3, #0xa58
+1927641c4:     	mov	w5, #0x8                ; =8
+1927641c8:     	bl	0x198104340 <_objc_msgSend$wait:+0x5977c60>
+1927641cc:     	ldr	w8, [x24, #0x268]
+1927641d0:     	sub	w8, w8, #0x1
+1927641d4:     	str	w8, [x24, #0x268]
+1927641d8:     	add	x8, sp, #0x88
+1927641dc:     	adrp	x16, 0x1e01c8000 <_objc_msgSend$wait:+0x4da3b920>
+1927641e0:     	ldr	x16, [x16, #0x888]
+1927641e4:     	mov	x17, x8
+1927641e8:     	movk	x17, #0x6ae1, lsl #48
+1927641ec:     	pacda	x16, x17
+1927641f0:     	str	x16, [sp, #0x88]
+1927641f4:     	str	d9, [sp, #0x90]
+1927641f8:     	ldr	x8, [sp, #0x18]
+1927641fc:     	adrp	x16, 0x192764000 <__ZL24deferredBlockOpportunity_block_invoke_2+0x94>
+192764200:     	add	x16, x16, #0x4d8
+192764204:     	pacia	x16, x8
+192764208:     	stp	x16, x20, [sp, #0x98]
+19276420c:     	str	x28, [sp, #0xa8]
+192764210:     	add	x0, sp, #0x88
+192764214:     	bl	0x1927644cc <__ZL50__LIKELY_AN_OVER_RELEASE_BUG_IN_APPLICATION_CODE__U13block_pointerFvvE>
+192764218:     	sub	x0, x29, #0x98
+19276421c:     	mov	w1, #0x8                ; =8
+192764220:     	bl	0x198104230 <_objc_msgSend$wait:+0x5977b50>
+192764224:     	mov	w23, #0x0               ; =0
+192764228:     	ldr	x8, [sp, #0x60]
+19276422c:     	ldr	x8, [x8, #0x28]
+192764230:     	stp	xzr, x28, [x29, #-0x98]
+192764234:     	stur	d8, [x29, #-0x88]
+192764238:     	adrp	x16, 0x192764000 <__ZL24deferredBlockOpportunity_block_invoke_2+0x94>
+19276423c:     	add	x16, x16, #0x440
+192764240:     	pacia	x16, x26
+192764244:     	stur	x16, [x29, #-0x80]
+192764248:     	adrp	x16, 0x192764000 <__ZL24deferredBlockOpportunity_block_invoke_2+0x94>
+19276424c:     	add	x16, x16, #0x450
+192764250:     	pacia	x16, x27
+192764254:     	stp	x16, x8, [x29, #-0x78]
+192764258:     	add	x8, sp, #0xb0
+19276425c:     	adrp	x16, 0x1e01c8000 <_objc_msgSend$wait:+0x4da3b920>
+192764260:     	ldr	x16, [x16, #0x888]
+192764264:     	mov	x17, x8
+192764268:     	movk	x17, #0x6ae1, lsl #48
+19276426c:     	pacda	x16, x17
+192764270:     	str	x16, [sp, #0xb0]
+192764274:     	str	d9, [sp, #0xb8]
+192764278:     	adrp	x16, 0x192764000 <__ZL24deferredBlockOpportunity_block_invoke_2+0x94>
+19276427c:     	add	x16, x16, #0x4e8
+192764280:     	pacia	x16, x19
+192764284:     	stp	x16, x20, [sp, #0xc0]
+192764288:     	str	x28, [sp, #0xd0]
+19276428c:     	add	x0, sp, #0xb0
+192764290:     	bl	0x1927644cc <__ZL50__LIKELY_AN_OVER_RELEASE_BUG_IN_APPLICATION_CODE__U13block_pointerFvvE>
+192764294:     	sub	x0, x29, #0x98
+192764298:     	mov	w1, #0x8                ; =8
+19276429c:     	bl	0x198104230 <_objc_msgSend$wait:+0x5977b50>
+1927642a0:     	cbnz	w23, 0x1927643c0 <__ZL24deferredBlockOpportunity_block_invoke_2+0x454>
+1927642a4:     	add	x0, sp, #0x58
+1927642a8:     	mov	w1, #0x8                ; =8
+1927642ac:     	bl	0x198104230 <_objc_msgSend$wait:+0x5977b50>
+1927642b0:     	b	0x192764038 <__ZL24deferredBlockOpportunity_block_invoke_2+0xcc>
+1927642b4:     	adrp	x8, 0x1e016d000 <_objc_msgSend$wait:+0x4d9e0920>
+1927642b8:     	ldr	x0, [x8, #0xa58]
+1927642bc:     	bl	0x1980274c0 <_objc_msgSend$wait:+0x589ade0>
+1927642c0:     	mov	x23, x0
+1927642c4:     	adrp	x8, 0x1e016d000 <_objc_msgSend$wait:+0x4d9e0920>
+1927642c8:     	ldr	x0, [x8, #0xf20]
+1927642cc:     	adrp	x2, 0x192786000 <_xpc_string_get_string_ptr+0x192786000>
+1927642d0:     	add	x2, x2, #0x30a
+1927642d4:     	bl	0x198026b00 <_objc_msgSend$wait:+0x589a420>
+1927642d8:     	mov	x2, x0
+1927642dc:     	mov	x0, x23
+1927642e0:     	adrp	x3, 0x1e3297000 <_xpc_string_get_string_ptr+0x1e3297000>
+1927642e4:     	add	x3, x3, #0x3b0
+1927642e8:     	mov	w4, #0xc0               ; =192
+1927642ec:     	adrp	x5, 0x1e3297000 <_xpc_string_get_string_ptr+0x1e3297000>
+1927642f0:     	add	x5, x5, #0xab0
+1927642f4:     	bl	0x198027510 <_objc_msgSend$wait:+0x589ae30>
+1927642f8:     	b	0x1927640b4 <__ZL24deferredBlockOpportunity_block_invoke_2+0x148>
+1927642fc:     	bl	0x19277d7a0 <__ZL24deferredBlockOpportunity_block_invoke_2.cold.2>
+192764300:     	b	0x1927640d8 <__ZL24deferredBlockOpportunity_block_invoke_2+0x16c>
+192764304:     	bl	0x19277d7a0 <__ZL24deferredBlockOpportunity_block_invoke_2.cold.2>
+192764308:     	b	0x192764168 <__ZL24deferredBlockOpportunity_block_invoke_2+0x1fc>
+19276430c:     	bl	0x198107a10 <_objc_msgSend$wait:+0x597b330>
+192764310:     	bl	0x19277ca04 <__HIE_Crash>
+192764314:     	b	0x192764428 <__ZL24deferredBlockOpportunity_block_invoke_2+0x4bc>
+192764318:     	mov	x25, x0
+19276431c:     	bl	0x198107a30 <_objc_msgSend$wait:+0x597b350>
+192764320:     	b	0x192764374 <__ZL24deferredBlockOpportunity_block_invoke_2+0x408>
+192764324:     	bl	0x198107a10 <_objc_msgSend$wait:+0x597b330>
+192764328:     	bl	0x19277ca04 <__HIE_Crash>
+19276432c:     	b	0x192764428 <__ZL24deferredBlockOpportunity_block_invoke_2+0x4bc>
+192764330:     	mov	x23, x0
+192764334:     	bl	0x198107a30 <_objc_msgSend$wait:+0x597b350>
+192764338:     	mov	x0, x23
+19276433c:     	bl	0x198107a10 <_objc_msgSend$wait:+0x597b330>
+192764340:     	ldr	w8, [x24, #0x268]
+192764344:     	sub	w8, w8, #0x1
+192764348:     	str	w8, [x24, #0x268]
+19276434c:     	bl	0x19810c4f0 <_objc_msgSend$wait:+0x597fe10>
+192764350:     	b	0x192764428 <__ZL24deferredBlockOpportunity_block_invoke_2+0x4bc>
+192764354:     	mov	x25, x0
+192764358:     	bl	0x198107a30 <_objc_msgSend$wait:+0x597b350>
+19276435c:     	b	0x192764374 <__ZL24deferredBlockOpportunity_block_invoke_2+0x408>
+192764360:     	bl	0x198107a10 <_objc_msgSend$wait:+0x597b330>
+192764364:     	bl	0x19277ca04 <__HIE_Crash>
+192764368:     	b	0x192764428 <__ZL24deferredBlockOpportunity_block_invoke_2+0x4bc>
+19276436c:     	mov	x25, x0
+192764370:     	bl	0x198107a30 <_objc_msgSend$wait:+0x597b350>
+192764374:     	sub	x0, x29, #0x98
+192764378:     	mov	w1, #0x8                ; =8
+19276437c:     	bl	0x198104230 <_objc_msgSend$wait:+0x5977b50>
+192764380:     	mov	x0, x25
+192764384:     	bl	0x198107a10 <_objc_msgSend$wait:+0x597b330>
+192764388:     	mov	w23, #0x1               ; =1
+19276438c:     	b	0x192764228 <__ZL24deferredBlockOpportunity_block_invoke_2+0x2bc>
+192764390:     	add	x0, sp, #0x58
+192764394:     	mov	w1, #0x8                ; =8
+192764398:     	bl	0x198104230 <_objc_msgSend$wait:+0x5977b50>
+19276439c:     	ldp	x29, x30, [sp, #0x170]
+1927643a0:     	ldp	x20, x19, [sp, #0x160]
+1927643a4:     	ldp	x22, x21, [sp, #0x150]
+1927643a8:     	ldp	x24, x23, [sp, #0x140]
+1927643ac:     	ldp	x26, x25, [sp, #0x130]
+1927643b0:     	ldp	x28, x27, [sp, #0x120]
+1927643b4:     	ldp	d9, d8, [sp, #0x110]
+1927643b8:     	add	sp, sp, #0x180
+1927643bc:     	retab
+1927643c0:     	bl	0x19810c4f0 <_objc_msgSend$wait:+0x597fe10>
+1927643c4:     	b	0x192764428 <__ZL24deferredBlockOpportunity_block_invoke_2+0x4bc>
+1927643c8:     	bl	0x19275fe04 <___clang_call_terminate>
+1927643cc:     	mov	x19, x0
+1927643d0:     	sub	x0, x29, #0x98
+1927643d4:     	mov	w1, #0x8                ; =8
+1927643d8:     	bl	0x198104230 <_objc_msgSend$wait:+0x5977b50>
+1927643dc:     	mov	x0, x19
+1927643e0:     	bl	0x198107a10 <_objc_msgSend$wait:+0x597b330>
+1927643e4:     	bl	0x19277ca04 <__HIE_Crash>
+1927643e8:     	b	0x192764428 <__ZL24deferredBlockOpportunity_block_invoke_2+0x4bc>
+1927643ec:     	mov	x19, x0
+1927643f0:     	bl	0x198107a30 <_objc_msgSend$wait:+0x597b350>
+1927643f4:     	cbnz	w23, 0x192764404 <__ZL24deferredBlockOpportunity_block_invoke_2+0x498>
+1927643f8:     	b	0x192764410 <__ZL24deferredBlockOpportunity_block_invoke_2+0x4a4>
+1927643fc:     	bl	0x19275fe04 <___clang_call_terminate>
+192764400:     	mov	x19, x0
+192764404:     	bl	0x198107a30 <_objc_msgSend$wait:+0x597b350>
+192764408:     	b	0x192764410 <__ZL24deferredBlockOpportunity_block_invoke_2+0x4a4>
+19276440c:     	mov	x19, x0
+192764410:     	add	x0, sp, #0x58
+192764414:     	mov	w1, #0x8                ; =8
+192764418:     	bl	0x198104230 <_objc_msgSend$wait:+0x5977b50>
+19276441c:     	mov	x0, x19
+192764420:     	bl	0x198107a10 <_objc_msgSend$wait:+0x597b330>
+192764424:     	bl	0x19277ca04 <__HIE_Crash>
+192764428:     	brk	#0x1
+19276442c:     	mov	x19, x0
+192764430:     	bl	0x198107a30 <_objc_msgSend$wait:+0x597b350>
+192764434:     	mov	x0, x19
+192764438:     	bl	0x198104280 <_objc_msgSend$wait:+0x5977ba0>
+19276443c:     	bl	0x19275fe04 <___clang_call_terminate>
+
+== 26B118 disassembly (extracted Binaries/HIServices) ==
+0000000192764fe4 <__ZL24deferredBlockOpportunity_block_invoke_2>:
+192764fe4:     	pacibsp
+192764fe8:     	sub	sp, sp, #0x180
+192764fec:     	stp	d9, d8, [sp, #0x110]
+192764ff0:     	stp	x28, x27, [sp, #0x120]
+192764ff4:     	stp	x26, x25, [sp, #0x130]
+192764ff8:     	stp	x24, x23, [sp, #0x140]
+192764ffc:     	stp	x22, x21, [sp, #0x150]
+192765000:     	stp	x20, x19, [sp, #0x160]
+192765004:     	stp	x29, x30, [sp, #0x170]
+192765008:     	add	x29, sp, #0x170
+19276500c:     	add	x9, sp, #0x58
+192765010:     	add	x8, x9, #0x18
+192765014:     	adrp	x16, 0x192765000 <__ZL24deferredBlockOpportunity_block_invoke_2+0x1c>
+192765018:     	add	x16, x16, #0x4b8
+19276501c:     	pacia	x16, x8
+192765020:     	str	x16, [sp, #0x28]
+192765024:     	add	x8, x9, #0x20
+192765028:     	adrp	x16, 0x192765000 <__ZL24deferredBlockOpportunity_block_invoke_2+0x1c>
+19276502c:     	add	x16, x16, #0x4c8
+192765030:     	pacia	x16, x8
+192765034:     	str	x16, [sp, #0x20]
+192765038:     	add	x8, sp, #0x30
+19276503c:     	adrp	x16, 0x1e01c4000 <_objc_msgSend$wait:+0x4da368a0>
+192765040:     	ldr	x16, [x16, #0x900]
+192765044:     	mov	x17, x8
+192765048:     	movk	x17, #0x6ae1, lsl #48
+19276504c:     	pacda	x16, x17
+192765050:     	mov	x21, x16
+192765054:     	add	x8, x8, #0x10
+192765058:     	adrp	x16, 0x192765000 <__ZL24deferredBlockOpportunity_block_invoke_2+0x1c>
+19276505c:     	add	x16, x16, #0x4d4
+192765060:     	pacia	x16, x8
+192765064:     	mov	x22, x16
+192765068:     	sub	x28, x29, #0x98
+19276506c:     	add	x26, x28, #0x18
+192765070:     	add	x27, x28, #0x20
+192765074:     	add	x8, sp, #0x88
+192765078:     	add	x8, x8, #0x10
+19276507c:     	str	x8, [sp, #0x18]
+192765080:     	add	x8, sp, #0xb0
+192765084:     	add	x19, x8, #0x10
+192765088:     	adrp	x8, 0x192781000 <_HIServicesVersionNumber+0xe8>
+19276508c:     	ldr	d8, [x8, #0xec8]
+192765090:     	adrp	x8, 0x192781000 <_HIServicesVersionNumber+0xe8>
+192765094:     	ldr	d9, [x8, #0xe70]
+192765098:     	adrp	x20, 0x1e3289000 <___block_descriptor_48_e8_32o_e33_v24?0^{__CFRunLoopObserver=}8Q16l+0x8>
+19276509c:     	add	x20, x20, #0x28
+1927650a0:     	adrp	x24, 0x1ed9fc000 <_sArbitrationServerPid+0x2179de0>
+1927650a4:     	adrp	x8, 0x192780000 <_HIS_XPC_CFPreferencesSetValue+0x164>
+1927650a8:     	ldr	d0, [x8, #0xf50]
+1927650ac:     	str	q0, [sp]
+1927650b0:     	add	x8, sp, #0x58
+1927650b4:     	stp	xzr, x8, [sp, #0x58]
+1927650b8:     	str	d8, [sp, #0x68]
+1927650bc:     	ldp	x9, x10, [sp, #0x20]
+1927650c0:     	stp	x10, x9, [sp, #0x70]
+1927650c4:     	str	xzr, [sp, #0x80]
+1927650c8:     	str	x21, [sp, #0x30]
+1927650cc:     	str	d9, [sp, #0x38]
+1927650d0:     	stp	x22, x20, [sp, #0x40]
+1927650d4:     	str	x8, [sp, #0x50]
+1927650d8:     	add	x0, sp, #0x30
+1927650dc:     	bl	0x1927631b8 <__ZL23whileHoldingLockPerformP16os_unfair_lock_sU13block_pointerFvvE>
+1927650e0:     	ldr	x8, [sp, #0x60]
+1927650e4:     	ldr	x25, [x8, #0x28]
+1927650e8:     	cbz	x25, 0x192765408 <__ZL24deferredBlockOpportunity_block_invoke_2+0x424>
+1927650ec:     	stp	xzr, x28, [x29, #-0x98]
+1927650f0:     	stur	d8, [x29, #-0x88]
+1927650f4:     	adrp	x16, 0x192764000 <___47+[HIRunLoopSemaphore _observe:whilePerforming:]_block_invoke_2+0x168>
+1927650f8:     	add	x16, x16, #0x34c
+1927650fc:     	pacia	x16, x26
+192765100:     	stur	x16, [x29, #-0x80]
+192765104:     	adrp	x16, 0x192764000 <___47+[HIRunLoopSemaphore _observe:whilePerforming:]_block_invoke_2+0x168>
+192765108:     	add	x16, x16, #0x35c
+19276510c:     	pacia	x16, x27
+192765110:     	stp	x16, xzr, [x29, #-0x78]
+192765114:     	adrp	x8, 0x1e0169000 <_objc_msgSend$wait:+0x4d9db8a0>
+192765118:     	ldr	x0, [x8, #0xa20]
+19276511c:     	bl	0x1981046d0 <_objc_msgSend$wait:+0x5976f70>
+192765120:     	ldur	x8, [x29, #-0x90]
+192765124:     	str	x0, [x8, #0x28]
+192765128:     	cbz	x0, 0x19276532c <__ZL24deferredBlockOpportunity_block_invoke_2+0x348>
+19276512c:     	ldr	w8, [x24, #0x278]
+192765130:     	add	w8, w8, #0x1
+192765134:     	str	w8, [x24, #0x278]
+192765138:     	cmp	w8, #0x2
+19276513c:     	b.lo	0x1927651b4 <__ZL24deferredBlockOpportunity_block_invoke_2+0x1d0>
+192765140:     	adrp	x8, 0x1ed9fc000 <_sArbitrationServerPid+0x2179de0>
+192765144:     	ldr	x8, [x8, #0xc30]
+192765148:     	cmn	x8, #0x1
+19276514c:     	b.ne	0x192765374 <__ZL24deferredBlockOpportunity_block_invoke_2+0x390>
+192765150:     	adrp	x8, 0x1ed9fc000 <_sArbitrationServerPid+0x2179de0>
+192765154:     	ldrb	w8, [x8, #0xc28]
+192765158:     	tbz	w8, #0x0, 0x1927651b4 <__ZL24deferredBlockOpportunity_block_invoke_2+0x1d0>
+19276515c:     	adrp	x0, 0x192784000 <_xpc_string_get_string_ptr+0x192784000>
+192765160:     	add	x0, x0, #0x4db
+192765164:     	adrp	x1, 0x192787000 <_xpc_string_get_string_ptr+0x192787000>
+192765168:     	add	x1, x1, #0x49b
+19276516c:     	bl	0x198104880 <_objc_msgSend$wait:+0x5977120>
+192765170:     	mov	x23, x0
+192765174:     	mov	w1, #0x0                ; =0
+192765178:     	bl	0x198104890 <_objc_msgSend$wait:+0x5977130>
+19276517c:     	cbz	w0, 0x1927651b4 <__ZL24deferredBlockOpportunity_block_invoke_2+0x1d0>
+192765180:     	ldr	w8, [x24, #0x278]
+192765184:     	ldr	q0, [sp]
+192765188:     	str	s0, [sp, #0xb0]
+19276518c:     	str	w8, [sp, #0xb4]
+192765190:     	add	x4, sp, #0xb0
+192765194:     	adrp	x0, 0x192724000 <_xpc_string_get_string_ptr+0x192724000>
+192765198:     	add	x0, x0, #0x0
+19276519c:     	mov	x1, x23
+1927651a0:     	mov	w2, #0x0                ; =0
+1927651a4:     	adrp	x3, 0x19278a000 <_xpc_string_get_string_ptr+0x19278a000>
+1927651a8:     	add	x3, x3, #0xac4
+1927651ac:     	mov	w5, #0x8                ; =8
+1927651b0:     	bl	0x198104340 <_objc_msgSend$wait:+0x5976be0>
+1927651b4:     	mov	x8, x25
+1927651b8:     	ldr	x9, [x8, #0x10]!
+1927651bc:     	mov	x0, x25
+1927651c0:     	blraa	x9, x8
+1927651c4:     	ldr	w8, [x24, #0x278]
+1927651c8:     	cmp	w8, #0x2
+1927651cc:     	b.lo	0x192765244 <__ZL24deferredBlockOpportunity_block_invoke_2+0x260>
+1927651d0:     	adrp	x8, 0x1ed9fc000 <_sArbitrationServerPid+0x2179de0>
+1927651d4:     	ldr	x8, [x8, #0xc30]
+1927651d8:     	cmn	x8, #0x1
+1927651dc:     	b.ne	0x19276537c <__ZL24deferredBlockOpportunity_block_invoke_2+0x398>
+1927651e0:     	adrp	x8, 0x1ed9fc000 <_sArbitrationServerPid+0x2179de0>
+1927651e4:     	ldrb	w8, [x8, #0xc28]
+1927651e8:     	tbz	w8, #0x0, 0x192765244 <__ZL24deferredBlockOpportunity_block_invoke_2+0x260>
+1927651ec:     	adrp	x0, 0x192784000 <_xpc_string_get_string_ptr+0x192784000>
+1927651f0:     	add	x0, x0, #0x4db
+1927651f4:     	adrp	x1, 0x192787000 <_xpc_string_get_string_ptr+0x192787000>
+1927651f8:     	add	x1, x1, #0x49b
+1927651fc:     	bl	0x198104880 <_objc_msgSend$wait:+0x5977120>
+192765200:     	mov	x23, x0
+192765204:     	mov	w1, #0x0                ; =0
+192765208:     	bl	0x198104890 <_objc_msgSend$wait:+0x5977130>
+19276520c:     	cbz	w0, 0x192765244 <__ZL24deferredBlockOpportunity_block_invoke_2+0x260>
+192765210:     	ldr	w8, [x24, #0x278]
+192765214:     	ldr	q0, [sp]
+192765218:     	str	s0, [sp, #0xb0]
+19276521c:     	str	w8, [sp, #0xb4]
+192765220:     	add	x4, sp, #0xb0
+192765224:     	adrp	x0, 0x192724000 <_xpc_string_get_string_ptr+0x192724000>
+192765228:     	add	x0, x0, #0x0
+19276522c:     	mov	x1, x23
+192765230:     	mov	w2, #0x0                ; =0
+192765234:     	adrp	x3, 0x19278a000 <_xpc_string_get_string_ptr+0x19278a000>
+192765238:     	add	x3, x3, #0xaea
+19276523c:     	mov	w5, #0x8                ; =8
+192765240:     	bl	0x198104340 <_objc_msgSend$wait:+0x5976be0>
+192765244:     	ldr	w8, [x24, #0x278]
+192765248:     	sub	w8, w8, #0x1
+19276524c:     	str	w8, [x24, #0x278]
+192765250:     	add	x8, sp, #0x88
+192765254:     	adrp	x16, 0x1e01c4000 <_objc_msgSend$wait:+0x4da368a0>
+192765258:     	ldr	x16, [x16, #0x900]
+19276525c:     	mov	x17, x8
+192765260:     	movk	x17, #0x6ae1, lsl #48
+192765264:     	pacda	x16, x17
+192765268:     	str	x16, [sp, #0x88]
+19276526c:     	str	d9, [sp, #0x90]
+192765270:     	ldr	x8, [sp, #0x18]
+192765274:     	adrp	x16, 0x192765000 <__ZL24deferredBlockOpportunity_block_invoke_2+0x1c>
+192765278:     	add	x16, x16, #0x550
+19276527c:     	pacia	x16, x8
+192765280:     	stp	x16, x20, [sp, #0x98]
+192765284:     	str	x28, [sp, #0xa8]
+192765288:     	add	x0, sp, #0x88
+19276528c:     	bl	0x192765544 <__ZL50__LIKELY_AN_OVER_RELEASE_BUG_IN_APPLICATION_CODE__U13block_pointerFvvE>
+192765290:     	sub	x0, x29, #0x98
+192765294:     	mov	w1, #0x8                ; =8
+192765298:     	bl	0x198104230 <_objc_msgSend$wait:+0x5976ad0>
+19276529c:     	mov	w23, #0x0               ; =0
+1927652a0:     	ldr	x8, [sp, #0x60]
+1927652a4:     	ldr	x8, [x8, #0x28]
+1927652a8:     	stp	xzr, x28, [x29, #-0x98]
+1927652ac:     	stur	d8, [x29, #-0x88]
+1927652b0:     	adrp	x16, 0x192765000 <__ZL24deferredBlockOpportunity_block_invoke_2+0x1c>
+1927652b4:     	add	x16, x16, #0x4b8
+1927652b8:     	pacia	x16, x26
+1927652bc:     	stur	x16, [x29, #-0x80]
+1927652c0:     	adrp	x16, 0x192765000 <__ZL24deferredBlockOpportunity_block_invoke_2+0x1c>
+1927652c4:     	add	x16, x16, #0x4c8
+1927652c8:     	pacia	x16, x27
+1927652cc:     	stp	x16, x8, [x29, #-0x78]
+1927652d0:     	add	x8, sp, #0xb0
+1927652d4:     	adrp	x16, 0x1e01c4000 <_objc_msgSend$wait:+0x4da368a0>
+1927652d8:     	ldr	x16, [x16, #0x900]
+1927652dc:     	mov	x17, x8
+1927652e0:     	movk	x17, #0x6ae1, lsl #48
+1927652e4:     	pacda	x16, x17
+1927652e8:     	str	x16, [sp, #0xb0]
+1927652ec:     	str	d9, [sp, #0xb8]
+1927652f0:     	adrp	x16, 0x192765000 <__ZL24deferredBlockOpportunity_block_invoke_2+0x1c>
+1927652f4:     	add	x16, x16, #0x560
+1927652f8:     	pacia	x16, x19
+1927652fc:     	stp	x16, x20, [sp, #0xc0]
+192765300:     	str	x28, [sp, #0xd0]
+192765304:     	add	x0, sp, #0xb0
+192765308:     	bl	0x192765544 <__ZL50__LIKELY_AN_OVER_RELEASE_BUG_IN_APPLICATION_CODE__U13block_pointerFvvE>
+19276530c:     	sub	x0, x29, #0x98
+192765310:     	mov	w1, #0x8                ; =8
+192765314:     	bl	0x198104230 <_objc_msgSend$wait:+0x5976ad0>
+192765318:     	cbnz	w23, 0x192765438 <__ZL24deferredBlockOpportunity_block_invoke_2+0x454>
+19276531c:     	add	x0, sp, #0x58
+192765320:     	mov	w1, #0x8                ; =8
+192765324:     	bl	0x198104230 <_objc_msgSend$wait:+0x5976ad0>
+192765328:     	b	0x1927650b0 <__ZL24deferredBlockOpportunity_block_invoke_2+0xcc>
+19276532c:     	adrp	x8, 0x1e0169000 <_objc_msgSend$wait:+0x4d9db8a0>
+192765330:     	ldr	x0, [x8, #0x9f0]
+192765334:     	bl	0x1980274c0 <_objc_msgSend$wait:+0x5899d60>
+192765338:     	mov	x23, x0
+19276533c:     	adrp	x8, 0x1e0169000 <_objc_msgSend$wait:+0x4d9db8a0>
+192765340:     	ldr	x0, [x8, #0xec0]
+192765344:     	adrp	x2, 0x192787000 <_xpc_string_get_string_ptr+0x192787000>
+192765348:     	add	x2, x2, #0x39c
+19276534c:     	bl	0x198026b00 <_objc_msgSend$wait:+0x58993a0>
+192765350:     	mov	x2, x0
+192765354:     	mov	x0, x23
+192765358:     	adrp	x3, 0x1e328f000 <_xpc_string_get_string_ptr+0x1e328f000>
+19276535c:     	add	x3, x3, #0x188
+192765360:     	mov	w4, #0xc0               ; =192
+192765364:     	adrp	x5, 0x1e328f000 <_xpc_string_get_string_ptr+0x1e328f000>
+192765368:     	add	x5, x5, #0x888
+19276536c:     	bl	0x198027510 <_objc_msgSend$wait:+0x5899db0>
+192765370:     	b	0x19276512c <__ZL24deferredBlockOpportunity_block_invoke_2+0x148>
+192765374:     	bl	0x19277e818 <__ZL24deferredBlockOpportunity_block_invoke_2.cold.2>
+192765378:     	b	0x192765150 <__ZL24deferredBlockOpportunity_block_invoke_2+0x16c>
+19276537c:     	bl	0x19277e818 <__ZL24deferredBlockOpportunity_block_invoke_2.cold.2>
+192765380:     	b	0x1927651e0 <__ZL24deferredBlockOpportunity_block_invoke_2+0x1fc>
+192765384:     	bl	0x198107a10 <_objc_msgSend$wait:+0x597a2b0>
+192765388:     	bl	0x19277da7c <__HIE_Crash>
+19276538c:     	b	0x1927654a0 <__ZL24deferredBlockOpportunity_block_invoke_2+0x4bc>
+192765390:     	mov	x25, x0
+192765394:     	bl	0x198107a30 <_objc_msgSend$wait:+0x597a2d0>
+192765398:     	b	0x1927653ec <__ZL24deferredBlockOpportunity_block_invoke_2+0x408>
+19276539c:     	bl	0x198107a10 <_objc_msgSend$wait:+0x597a2b0>
+1927653a0:     	bl	0x19277da7c <__HIE_Crash>
+1927653a4:     	b	0x1927654a0 <__ZL24deferredBlockOpportunity_block_invoke_2+0x4bc>
+1927653a8:     	mov	x23, x0
+1927653ac:     	bl	0x198107a30 <_objc_msgSend$wait:+0x597a2d0>
+1927653b0:     	mov	x0, x23
+1927653b4:     	bl	0x198107a10 <_objc_msgSend$wait:+0x597a2b0>
+1927653b8:     	ldr	w8, [x24, #0x278]
+1927653bc:     	sub	w8, w8, #0x1
+1927653c0:     	str	w8, [x24, #0x278]
+1927653c4:     	bl	0x19810c4f0 <_objc_msgSend$wait:+0x597ed90>
+1927653c8:     	b	0x1927654a0 <__ZL24deferredBlockOpportunity_block_invoke_2+0x4bc>
+1927653cc:     	mov	x25, x0
+1927653d0:     	bl	0x198107a30 <_objc_msgSend$wait:+0x597a2d0>
+1927653d4:     	b	0x1927653ec <__ZL24deferredBlockOpportunity_block_invoke_2+0x408>
+1927653d8:     	bl	0x198107a10 <_objc_msgSend$wait:+0x597a2b0>
+1927653dc:     	bl	0x19277da7c <__HIE_Crash>
+1927653e0:     	b	0x1927654a0 <__ZL24deferredBlockOpportunity_block_invoke_2+0x4bc>
+1927653e4:     	mov	x25, x0
+1927653e8:     	bl	0x198107a30 <_objc_msgSend$wait:+0x597a2d0>
+1927653ec:     	sub	x0, x29, #0x98
+1927653f0:     	mov	w1, #0x8                ; =8
+1927653f4:     	bl	0x198104230 <_objc_msgSend$wait:+0x5976ad0>
+1927653f8:     	mov	x0, x25
+1927653fc:     	bl	0x198107a10 <_objc_msgSend$wait:+0x597a2b0>
+192765400:     	mov	w23, #0x1               ; =1
+192765404:     	b	0x1927652a0 <__ZL24deferredBlockOpportunity_block_invoke_2+0x2bc>
+192765408:     	add	x0, sp, #0x58
+19276540c:     	mov	w1, #0x8                ; =8
+192765410:     	bl	0x198104230 <_objc_msgSend$wait:+0x5976ad0>
+192765414:     	ldp	x29, x30, [sp, #0x170]
+192765418:     	ldp	x20, x19, [sp, #0x160]
+19276541c:     	ldp	x22, x21, [sp, #0x150]
+192765420:     	ldp	x24, x23, [sp, #0x140]
+192765424:     	ldp	x26, x25, [sp, #0x130]
+192765428:     	ldp	x28, x27, [sp, #0x120]
+19276542c:     	ldp	d9, d8, [sp, #0x110]
+192765430:     	add	sp, sp, #0x180
+192765434:     	retab
+192765438:     	bl	0x19810c4f0 <_objc_msgSend$wait:+0x597ed90>
+19276543c:     	b	0x1927654a0 <__ZL24deferredBlockOpportunity_block_invoke_2+0x4bc>
+192765440:     	bl	0x192760e7c <___clang_call_terminate>
+192765444:     	mov	x19, x0
+192765448:     	sub	x0, x29, #0x98
+19276544c:     	mov	w1, #0x8                ; =8
+192765450:     	bl	0x198104230 <_objc_msgSend$wait:+0x5976ad0>
+192765454:     	mov	x0, x19
+192765458:     	bl	0x198107a10 <_objc_msgSend$wait:+0x597a2b0>
+19276545c:     	bl	0x19277da7c <__HIE_Crash>
+192765460:     	b	0x1927654a0 <__ZL24deferredBlockOpportunity_block_invoke_2+0x4bc>
+192765464:     	mov	x19, x0
+192765468:     	bl	0x198107a30 <_objc_msgSend$wait:+0x597a2d0>
+19276546c:     	cbnz	w23, 0x19276547c <__ZL24deferredBlockOpportunity_block_invoke_2+0x498>
+192765470:     	b	0x192765488 <__ZL24deferredBlockOpportunity_block_invoke_2+0x4a4>
+192765474:     	bl	0x192760e7c <___clang_call_terminate>
+192765478:     	mov	x19, x0
+19276547c:     	bl	0x198107a30 <_objc_msgSend$wait:+0x597a2d0>
+192765480:     	b	0x192765488 <__ZL24deferredBlockOpportunity_block_invoke_2+0x4a4>
+192765484:     	mov	x19, x0
+192765488:     	add	x0, sp, #0x58
+19276548c:     	mov	w1, #0x8                ; =8
+192765490:     	bl	0x198104230 <_objc_msgSend$wait:+0x5976ad0>
+192765494:     	mov	x0, x19
+192765498:     	bl	0x198107a10 <_objc_msgSend$wait:+0x597a2b0>
+19276549c:     	bl	0x19277da7c <__HIE_Crash>
+1927654a0:     	brk	#0x1
+1927654a4:     	mov	x19, x0
+1927654a8:     	bl	0x198107a30 <_objc_msgSend$wait:+0x597a2d0>
+1927654ac:     	mov	x0, x19
+1927654b0:     	bl	0x198104280 <_objc_msgSend$wait:+0x5976b20>
+1927654b4:     	bl	0x192760e7c <___clang_call_terminate>

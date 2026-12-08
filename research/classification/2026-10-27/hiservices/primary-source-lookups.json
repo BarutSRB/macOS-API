@@ -1,0 +1,44 @@
+{
+  "analyzed_on": "2026-10-27",
+  "primary_sources_consulted": [
+    {
+      "url": "https://raw.githubusercontent.com/WebKit/WebKit/main/Source/WebCore/PAL/pal/spi/mac/HIServicesSPI.h",
+      "result": "Apple-copyright WebKit PAL SPI header retrieved; its USE(APPLE_INTERNAL_SDK) branch includes ApplicationServicesPriv.h, but none of the requested 12 names occurs. It cannot positively classify these APIs.",
+      "authority": "WebKit source, primary project source"
+    },
+    {
+      "url": "https://developer.apple.com/documentation/appkit/nswindow/minsize",
+      "result": "Apple DocC page exists for the distinct NSWindow.minSize property; does not establish AXMinSize as a public AX attribute.",
+      "authority": "Apple documentation"
+    },
+    {
+      "url": "https://developer.apple.com/documentation/appkit/nswindow/maxsize",
+      "result": "Apple DocC page exists for the distinct NSWindow.maxSize property; does not establish AXMaxSize as a public AX attribute.",
+      "authority": "Apple documentation"
+    },
+    {
+      "url": "https://developer.apple.com/documentation/applicationservices/1462085-axuielementcopyattributevalue",
+      "result": "Apple DocC page exists for the distinct public generic attribute-reading function. It does not make every passed attribute string public.",
+      "authority": "Apple documentation"
+    }
+  ],
+  "exact_name_searches": [
+    {
+      "query": "\"AXUIElementPriv.h\" \"AXUIElementCopyHierarchy\"",
+      "result": "No exact API-specific Apple/WebKit public-header or SPI designation retrieved."
+    },
+    {
+      "query": "\"AXUIElementPriv.h\" \"AXObserverAddNotificationAsync\"",
+      "result": "No exact API-specific Apple/WebKit public-header or SPI designation retrieved."
+    },
+    {
+      "query": "\"CoreDockPriv.h\"",
+      "result": "No exact API-specific Apple/WebKit public-header or SPI designation retrieved."
+    },
+    {
+      "query": "\"AXMinSize\" \"NSAccessibilityPrivate.h\"",
+      "result": "No exact API-specific Apple/WebKit public-header or SPI designation retrieved."
+    }
+  ],
+  "excluded_sources": "Community/reconstructed CoreDock or AX headers and third-party private labels were not used as decisive Apple public/private classification evidence."
+}

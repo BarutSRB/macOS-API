@@ -1,0 +1,367 @@
+image: AppKit
+old: -[NSMenuTrackingSession trackEntered:window:] @ 0x18a9cb624 size 692
+new: -[NSMenuTrackingSession trackEntered:window:] @ 0x18a9b2184 size 692
+kind: constant token_delta: 1
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -133,5 +133,5 @@
+ aa1703e2
+ aa1603e3
+-5281c085
++5281c045
+ ["BL", ["UNRESOLVED"]]
+ aa1803e0
+
+== 26B5112a disassembly (extracted Binaries/AppKit) ==
+000000018a9cb624 <-[NSMenuTrackingSession trackEntered:window:]>:
+18a9cb624:     	pacibsp
+18a9cb628:     	stp	d9, d8, [sp, #-0x70]!
+18a9cb62c:     	stp	x28, x27, [sp, #0x10]
+18a9cb630:     	stp	x26, x25, [sp, #0x20]
+18a9cb634:     	stp	x24, x23, [sp, #0x30]
+18a9cb638:     	stp	x22, x21, [sp, #0x40]
+18a9cb63c:     	stp	x20, x19, [sp, #0x50]
+18a9cb640:     	stp	x29, x30, [sp, #0x60]
+18a9cb644:     	add	x29, sp, #0x60
+18a9cb648:     	mov	x20, x3
+18a9cb64c:     	mov	x23, x1
+18a9cb650:     	mov	x22, x0
+18a9cb654:     	mov	x0, x2
+18a9cb658:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0d0>
+18a9cb65c:     	mov	x19, x0
+18a9cb660:     	mov	x0, x20
+18a9cb664:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0d0>
+18a9cb668:     	mov	x20, x0
+18a9cb66c:     	add	x0, x22, #0x10
+18a9cb670:     	bl	0x19010ce00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f000>
+18a9cb674:     	mov	x24, x0
+18a9cb678:     	bl	0x19004ccf0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44aeef0>
+18a9cb67c:     	bl	0x19010cd00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456ef00>
+18a9cb680:     	mov	x21, x0
+18a9cb684:     	mov	x0, x24
+18a9cb688:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18a9cb68c:     	mov	x0, x19
+18a9cb690:     	bl	0x190062780 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c4980>
+18a9cb694:     	mov.16b	v8, v0
+18a9cb698:     	mov.16b	v9, v1
+18a9cb69c:     	add	x0, x22, #0x10
+18a9cb6a0:     	bl	0x19010ce00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f000>
+18a9cb6a4:     	mov	x24, x0
+18a9cb6a8:     	cbz	x0, 0x18a9cb6cc <-[NSMenuTrackingSession trackEntered:window:]+0xa8>
+18a9cb6ac:     	cbz	x21, 0x18a9cb6cc <-[NSMenuTrackingSession trackEntered:window:]+0xa8>
+18a9cb6b0:     	add	x0, x22, #0x10
+18a9cb6b4:     	bl	0x19010ce00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f000>
+18a9cb6b8:     	mov	x25, x0
+18a9cb6bc:     	cmp	x21, x0
+18a9cb6c0:     	b.eq	0x18a9cb784 <-[NSMenuTrackingSession trackEntered:window:]+0x160>
+18a9cb6c4:     	mov	x0, x25
+18a9cb6c8:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18a9cb6cc:     	mov	x0, x24
+18a9cb6d0:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18a9cb6d4:     	cbz	x20, 0x18a9cb81c <-[NSMenuTrackingSession trackEntered:window:]+0x1f8>
+18a9cb6d8:     	mov	x0, x20
+18a9cb6dc:     	bl	0x190054430 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44b6630>
+18a9cb6e0:     	mov.16b	v4, v0
+18a9cb6e4:     	mov.16b	v5, v1
+18a9cb6e8:     	mov.16b	v6, v2
+18a9cb6ec:     	mov.16b	v7, v3
+18a9cb6f0:     	mov.16b	v0, v8
+18a9cb6f4:     	mov.16b	v1, v9
+18a9cb6f8:     	mov.16b	v2, v4
+18a9cb6fc:     	mov.16b	v3, v5
+18a9cb700:     	mov.16b	v4, v6
+18a9cb704:     	mov.16b	v5, v7
+18a9cb708:     	mov	w0, #0x0                ; =0
+18a9cb70c:     	bl	0x190109020 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456b220>
+18a9cb710:     	cbz	w0, 0x18a9cb744 <-[NSMenuTrackingSession trackEntered:window:]+0x120>
+18a9cb714:     	mov	x0, x20
+18a9cb718:     	bl	0x190043690 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a5890>
+18a9cb71c:     	bl	0x19010cd00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456ef00>
+18a9cb720:     	mov	x23, x0
+18a9cb724:     	mov	x0, x22
+18a9cb728:     	mov	x1, x19
+18a9cb72c:     	mov	x2, x23
+18a9cb730:     	bl	0x18a9c9610 <-[NSMenuTrackingSession _handleContextMenuMouseEntered:impl:]>
+18a9cb734:     	mov	x22, x0
+18a9cb738:     	mov	x0, x23
+18a9cb73c:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18a9cb740:     	b	0x18a9cb748 <-[NSMenuTrackingSession trackEntered:window:]+0x124>
+18a9cb744:     	mov	w22, #0x1               ; =1
+18a9cb748:     	mov	x0, x21
+18a9cb74c:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18a9cb750:     	mov	x0, x20
+18a9cb754:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18a9cb758:     	mov	x0, x19
+18a9cb75c:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18a9cb760:     	mov	x0, x22
+18a9cb764:     	ldp	x29, x30, [sp, #0x60]
+18a9cb768:     	ldp	x20, x19, [sp, #0x50]
+18a9cb76c:     	ldp	x22, x21, [sp, #0x40]
+18a9cb770:     	ldp	x24, x23, [sp, #0x30]
+18a9cb774:     	ldp	x26, x25, [sp, #0x20]
+18a9cb778:     	ldp	x28, x27, [sp, #0x10]
+18a9cb77c:     	ldp	d9, d8, [sp], #0x70
+18a9cb780:     	retab
+18a9cb784:     	mov	x0, x21
+18a9cb788:     	bl	0x19008d2c0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44ef4c0>
+18a9cb78c:     	bl	0x19010cd00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456ef00>
+18a9cb790:     	mov	x27, x0
+18a9cb794:     	bl	0x19008e680 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44f0880>
+18a9cb798:     	bl	0x19010cd00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456ef00>
+18a9cb79c:     	mov	x26, x0
+18a9cb7a0:     	mov	x0, x27
+18a9cb7a4:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18a9cb7a8:     	cbz	x26, 0x18a9cb6c4 <-[NSMenuTrackingSession trackEntered:window:]+0xa0>
+18a9cb7ac:     	mov	x0, x26
+18a9cb7b0:     	bl	0x190054430 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44b6630>
+18a9cb7b4:     	mov.16b	v4, v0
+18a9cb7b8:     	mov.16b	v5, v1
+18a9cb7bc:     	mov.16b	v6, v2
+18a9cb7c0:     	mov.16b	v7, v3
+18a9cb7c4:     	mov.16b	v0, v8
+18a9cb7c8:     	mov.16b	v1, v9
+18a9cb7cc:     	mov.16b	v2, v4
+18a9cb7d0:     	mov.16b	v3, v5
+18a9cb7d4:     	mov.16b	v4, v6
+18a9cb7d8:     	mov.16b	v5, v7
+18a9cb7dc:     	bl	0x1901090d0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456b2d0>
+18a9cb7e0:     	mov	x27, x0
+18a9cb7e4:     	mov	x0, x26
+18a9cb7e8:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18a9cb7ec:     	mov	x0, x25
+18a9cb7f0:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18a9cb7f4:     	mov	x0, x24
+18a9cb7f8:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18a9cb7fc:     	cbz	w27, 0x18a9cb6d4 <-[NSMenuTrackingSession trackEntered:window:]+0xb0>
+18a9cb800:     	add	x0, x22, #0x10
+18a9cb804:     	bl	0x19010ce00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f000>
+18a9cb808:     	mov	x23, x0
+18a9cb80c:     	mov	x2, x19
+18a9cb810:     	bl	0x190055c30 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44b7e30>
+18a9cb814:     	mov	w22, #0x1               ; =1
+18a9cb818:     	b	0x18a9cb738 <-[NSMenuTrackingSession trackEntered:window:]+0x114>
+18a9cb81c:     	adrp	x8, 0x1e016d000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545cf200>
+18a9cb820:     	ldr	x0, [x8, #0xa58]
+18a9cb824:     	bl	0x19004bb10 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44add10>
+18a9cb828:     	bl	0x19010cd00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456ef00>
+18a9cb82c:     	mov	x24, x0
+18a9cb830:     	adrp	x4, 0x1e2899000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1adba0a39>
+18a9cb834:     	add	x4, x4, #0x6f0
+18a9cb838:     	adrp	x6, 0x1e2899000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1adba0a39>
+18a9cb83c:     	add	x6, x6, #0x890
+18a9cb840:     	mov	x2, x23
+18a9cb844:     	mov	x3, x22
+18a9cb848:     	mov	w5, #0xe04              ; =3588
+18a9cb84c:     	bl	0x190055b70 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44b7d70>
+18a9cb850:     	mov	x0, x24
+18a9cb854:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18a9cb858:     	b	0x18a9cb6d8 <-[NSMenuTrackingSession trackEntered:window:]+0xb4>
+18a9cb85c:     	mov	x22, x0
+18a9cb860:     	b	0x18a9cb890 <-[NSMenuTrackingSession trackEntered:window:]+0x26c>
+18a9cb864:     	b	0x18a9cb898 <-[NSMenuTrackingSession trackEntered:window:]+0x274>
+18a9cb868:     	mov	x22, x0
+18a9cb86c:     	mov	x0, x27
+18a9cb870:     	b	0x18a9cb884 <-[NSMenuTrackingSession trackEntered:window:]+0x260>
+18a9cb874:     	mov	x22, x0
+18a9cb878:     	b	0x18a9cb888 <-[NSMenuTrackingSession trackEntered:window:]+0x264>
+18a9cb87c:     	mov	x22, x0
+18a9cb880:     	mov	x0, x26
+18a9cb884:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18a9cb888:     	mov	x0, x25
+18a9cb88c:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18a9cb890:     	mov	x0, x24
+18a9cb894:     	b	0x18a9cb8a0 <-[NSMenuTrackingSession trackEntered:window:]+0x27c>
+18a9cb898:     	mov	x22, x0
+18a9cb89c:     	mov	x0, x23
+18a9cb8a0:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18a9cb8a4:     	b	0x18a9cb8b8 <-[NSMenuTrackingSession trackEntered:window:]+0x294>
+18a9cb8a8:     	mov	x22, x0
+18a9cb8ac:     	mov	x21, x24
+18a9cb8b0:     	b	0x18a9cb8b8 <-[NSMenuTrackingSession trackEntered:window:]+0x294>
+18a9cb8b4:     	mov	x22, x0
+18a9cb8b8:     	mov	x0, x21
+18a9cb8bc:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18a9cb8c0:     	mov	x0, x20
+18a9cb8c4:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18a9cb8c8:     	mov	x0, x19
+18a9cb8cc:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18a9cb8d0:     	mov	x0, x22
+18a9cb8d4:     	bl	0x1900f84e0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x455a6e0>
+
+== 26B118 disassembly (extracted Binaries/AppKit) ==
+000000018a9b2184 <-[NSMenuTrackingSession trackEntered:window:]>:
+18a9b2184:     	pacibsp
+18a9b2188:     	stp	d9, d8, [sp, #-0x70]!
+18a9b218c:     	stp	x28, x27, [sp, #0x10]
+18a9b2190:     	stp	x26, x25, [sp, #0x20]
+18a9b2194:     	stp	x24, x23, [sp, #0x30]
+18a9b2198:     	stp	x22, x21, [sp, #0x40]
+18a9b219c:     	stp	x20, x19, [sp, #0x50]
+18a9b21a0:     	stp	x29, x30, [sp, #0x60]
+18a9b21a4:     	add	x29, sp, #0x60
+18a9b21a8:     	mov	x20, x3
+18a9b21ac:     	mov	x23, x1
+18a9b21b0:     	mov	x22, x0
+18a9b21b4:     	mov	x0, x2
+18a9b21b8:     	bl	0x19010cee0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569be0>
+18a9b21bc:     	mov	x19, x0
+18a9b21c0:     	mov	x0, x20
+18a9b21c4:     	bl	0x19010cee0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569be0>
+18a9b21c8:     	mov	x20, x0
+18a9b21cc:     	add	x0, x22, #0x10
+18a9b21d0:     	bl	0x19010ce10 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569b10>
+18a9b21d4:     	mov	x24, x0
+18a9b21d8:     	bl	0x19004cd00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a9a00>
+18a9b21dc:     	bl	0x19010cd10 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569a10>
+18a9b21e0:     	mov	x21, x0
+18a9b21e4:     	mov	x0, x24
+18a9b21e8:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18a9b21ec:     	mov	x0, x19
+18a9b21f0:     	bl	0x1900627b0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44bf4b0>
+18a9b21f4:     	mov.16b	v8, v0
+18a9b21f8:     	mov.16b	v9, v1
+18a9b21fc:     	add	x0, x22, #0x10
+18a9b2200:     	bl	0x19010ce10 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569b10>
+18a9b2204:     	mov	x24, x0
+18a9b2208:     	cbz	x0, 0x18a9b222c <-[NSMenuTrackingSession trackEntered:window:]+0xa8>
+18a9b220c:     	cbz	x21, 0x18a9b222c <-[NSMenuTrackingSession trackEntered:window:]+0xa8>
+18a9b2210:     	add	x0, x22, #0x10
+18a9b2214:     	bl	0x19010ce10 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569b10>
+18a9b2218:     	mov	x25, x0
+18a9b221c:     	cmp	x21, x0
+18a9b2220:     	b.eq	0x18a9b22e4 <-[NSMenuTrackingSession trackEntered:window:]+0x160>
+18a9b2224:     	mov	x0, x25
+18a9b2228:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18a9b222c:     	mov	x0, x24
+18a9b2230:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18a9b2234:     	cbz	x20, 0x18a9b237c <-[NSMenuTrackingSession trackEntered:window:]+0x1f8>
+18a9b2238:     	mov	x0, x20
+18a9b223c:     	bl	0x190054450 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44b1150>
+18a9b2240:     	mov.16b	v4, v0
+18a9b2244:     	mov.16b	v5, v1
+18a9b2248:     	mov.16b	v6, v2
+18a9b224c:     	mov.16b	v7, v3
+18a9b2250:     	mov.16b	v0, v8
+18a9b2254:     	mov.16b	v1, v9
+18a9b2258:     	mov.16b	v2, v4
+18a9b225c:     	mov.16b	v3, v5
+18a9b2260:     	mov.16b	v4, v6
+18a9b2264:     	mov.16b	v5, v7
+18a9b2268:     	mov	w0, #0x0                ; =0
+18a9b226c:     	bl	0x190109030 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4565d30>
+18a9b2270:     	cbz	w0, 0x18a9b22a4 <-[NSMenuTrackingSession trackEntered:window:]+0x120>
+18a9b2274:     	mov	x0, x20
+18a9b2278:     	bl	0x1900436a0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a03a0>
+18a9b227c:     	bl	0x19010cd10 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569a10>
+18a9b2280:     	mov	x23, x0
+18a9b2284:     	mov	x0, x22
+18a9b2288:     	mov	x1, x19
+18a9b228c:     	mov	x2, x23
+18a9b2290:     	bl	0x18a9affe0 <-[NSMenuTrackingSession _handleContextMenuMouseEntered:impl:]>
+18a9b2294:     	mov	x22, x0
+18a9b2298:     	mov	x0, x23
+18a9b229c:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18a9b22a0:     	b	0x18a9b22a8 <-[NSMenuTrackingSession trackEntered:window:]+0x124>
+18a9b22a4:     	mov	w22, #0x1               ; =1
+18a9b22a8:     	mov	x0, x21
+18a9b22ac:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18a9b22b0:     	mov	x0, x20
+18a9b22b4:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18a9b22b8:     	mov	x0, x19
+18a9b22bc:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18a9b22c0:     	mov	x0, x22
+18a9b22c4:     	ldp	x29, x30, [sp, #0x60]
+18a9b22c8:     	ldp	x20, x19, [sp, #0x50]
+18a9b22cc:     	ldp	x22, x21, [sp, #0x40]
+18a9b22d0:     	ldp	x24, x23, [sp, #0x30]
+18a9b22d4:     	ldp	x26, x25, [sp, #0x20]
+18a9b22d8:     	ldp	x28, x27, [sp, #0x10]
+18a9b22dc:     	ldp	d9, d8, [sp], #0x70
+18a9b22e0:     	retab
+18a9b22e4:     	mov	x0, x21
+18a9b22e8:     	bl	0x19008d340 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44ea040>
+18a9b22ec:     	bl	0x19010cd10 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569a10>
+18a9b22f0:     	mov	x27, x0
+18a9b22f4:     	bl	0x19008e700 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44eb400>
+18a9b22f8:     	bl	0x19010cd10 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569a10>
+18a9b22fc:     	mov	x26, x0
+18a9b2300:     	mov	x0, x27
+18a9b2304:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18a9b2308:     	cbz	x26, 0x18a9b2224 <-[NSMenuTrackingSession trackEntered:window:]+0xa0>
+18a9b230c:     	mov	x0, x26
+18a9b2310:     	bl	0x190054450 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44b1150>
+18a9b2314:     	mov.16b	v4, v0
+18a9b2318:     	mov.16b	v5, v1
+18a9b231c:     	mov.16b	v6, v2
+18a9b2320:     	mov.16b	v7, v3
+18a9b2324:     	mov.16b	v0, v8
+18a9b2328:     	mov.16b	v1, v9
+18a9b232c:     	mov.16b	v2, v4
+18a9b2330:     	mov.16b	v3, v5
+18a9b2334:     	mov.16b	v4, v6
+18a9b2338:     	mov.16b	v5, v7
+18a9b233c:     	bl	0x1901090e0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4565de0>
+18a9b2340:     	mov	x27, x0
+18a9b2344:     	mov	x0, x26
+18a9b2348:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18a9b234c:     	mov	x0, x25
+18a9b2350:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18a9b2354:     	mov	x0, x24
+18a9b2358:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18a9b235c:     	cbz	w27, 0x18a9b2234 <-[NSMenuTrackingSession trackEntered:window:]+0xb0>
+18a9b2360:     	add	x0, x22, #0x10
+18a9b2364:     	bl	0x19010ce10 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569b10>
+18a9b2368:     	mov	x23, x0
+18a9b236c:     	mov	x2, x19
+18a9b2370:     	bl	0x190055c50 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44b2950>
+18a9b2374:     	mov	w22, #0x1               ; =1
+18a9b2378:     	b	0x18a9b2298 <-[NSMenuTrackingSession trackEntered:window:]+0x114>
+18a9b237c:     	adrp	x8, 0x1e0169000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545c5d00>
+18a9b2380:     	ldr	x0, [x8, #0x9f0]
+18a9b2384:     	bl	0x19004bb20 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a8820>
+18a9b2388:     	bl	0x19010cd10 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569a10>
+18a9b238c:     	mov	x24, x0
+18a9b2390:     	adrp	x4, 0x1e2890000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ada429d4>
+18a9b2394:     	add	x4, x4, #0x660
+18a9b2398:     	adrp	x6, 0x1e2890000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ada429d4>
+18a9b239c:     	add	x6, x6, #0x800
+18a9b23a0:     	mov	x2, x23
+18a9b23a4:     	mov	x3, x22
+18a9b23a8:     	mov	w5, #0xe02              ; =3586
+18a9b23ac:     	bl	0x190055b90 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44b2890>
+18a9b23b0:     	mov	x0, x24
+18a9b23b4:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18a9b23b8:     	b	0x18a9b2238 <-[NSMenuTrackingSession trackEntered:window:]+0xb4>
+18a9b23bc:     	mov	x22, x0
+18a9b23c0:     	b	0x18a9b23f0 <-[NSMenuTrackingSession trackEntered:window:]+0x26c>
+18a9b23c4:     	b	0x18a9b23f8 <-[NSMenuTrackingSession trackEntered:window:]+0x274>
+18a9b23c8:     	mov	x22, x0
+18a9b23cc:     	mov	x0, x27
+18a9b23d0:     	b	0x18a9b23e4 <-[NSMenuTrackingSession trackEntered:window:]+0x260>
+18a9b23d4:     	mov	x22, x0
+18a9b23d8:     	b	0x18a9b23e8 <-[NSMenuTrackingSession trackEntered:window:]+0x264>
+18a9b23dc:     	mov	x22, x0
+18a9b23e0:     	mov	x0, x26
+18a9b23e4:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18a9b23e8:     	mov	x0, x25
+18a9b23ec:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18a9b23f0:     	mov	x0, x24
+18a9b23f4:     	b	0x18a9b2400 <-[NSMenuTrackingSession trackEntered:window:]+0x27c>
+18a9b23f8:     	mov	x22, x0
+18a9b23fc:     	mov	x0, x23
+18a9b2400:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18a9b2404:     	b	0x18a9b2418 <-[NSMenuTrackingSession trackEntered:window:]+0x294>
+18a9b2408:     	mov	x22, x0
+18a9b240c:     	mov	x21, x24
+18a9b2410:     	b	0x18a9b2418 <-[NSMenuTrackingSession trackEntered:window:]+0x294>
+18a9b2414:     	mov	x22, x0
+18a9b2418:     	mov	x0, x21
+18a9b241c:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18a9b2420:     	mov	x0, x20
+18a9b2424:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18a9b2428:     	mov	x0, x19
+18a9b242c:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18a9b2430:     	mov	x0, x22
+18a9b2434:     	bl	0x1900f84e0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x45551e0>

@@ -1,0 +1,945 @@
+image: CoreGraphics
+old: _img_data_lock_depth @ 0x1821a904c size 1300
+new: _img_data_lock_depth @ 0x1821a9180 size 1312
+kind: code token_delta: 82
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -21,5 +21,5 @@
+ f9400808
+ eb08003f
+-1a9f17fb
++1a9f17f5
+ 540000e1
+ b9402a69
+@@ -27,5 +27,5 @@
+ 93407d2a
+ 1e2e1008
+-aa0903f8
++aa0903f7
+ ["B", ["SELF", 260]]
+ 9e630020
+@@ -37,5 +37,5 @@
+ 5280000f
+ 93407c2a
+-aa0103f8
++aa0103f7
+ ["B", ["SELF", 248]]
+ b940226a
+@@ -55,9 +55,9 @@
+ 1a8ab02a
+ 6b0f014a
+-54001aad
++54001a8d
+ 1e620140
+ 1e620121
+ 1e611800
+-aa0a03f8
++aa0a03f7
+ d10243a9
+ f90027e9
+@@ -71,5 +71,5 @@
+ 8b2dc06b
+ 1e2e1009
+-aa0d03f5
++aa0d03f4
+ ["B", ["SELF", 484]]
+ 9e630040
+@@ -81,5 +81,5 @@
+ 52800010
+ 8b22c06b
+-aa0203f5
++aa0203f4
+ ["B", ["SELF", 464]]
+ 93407d6c
+@@ -100,5 +100,5 @@
+ 1a8bb04b
+ 6b10016d
+-5400150d
++540014ed
+ 93407dab
+ 8b0c006e
+@@ -113,10 +113,10 @@
+ 1e620181
+ 1e611800
+-aa0d03f5
+-5280001b
++aa0d03f4
++52800015
+ d10243ac
+ f90027ec
+ 1e624009
+-93407eac
++93407e8c
+ 910223ed
+ 6f00e400
+@@ -131,59 +131,58 @@
+ 3c8281a0
+ eb01015f
+-9a81315a
++9a81315b
+ eb02017f
+-9a82316d
+-2911b7fa
++9a823178
++2911e3fb
+ b940008a
+ d356fd4b
+-9b0b7f4b
++9b0b7f6b
+ d343fd6b
+ 91007d6b
+-927be17c
+-b900a7fc
++927be17a
++b900a7fa
+ f940226b
+-b90027ef
+-b90017f0
++29043ff0
+ b500014b
+-93407f0b
+-eb0b035f
++93407eeb
++eb0b037f
+ 540000e1
+-eb0c01bf
++eb0c031f
+ 540000a1
+-aa0503f9
+-d2800017
+-52800036
+-["B", ["SELF", 688]]
+-aa0503f9
++aa0503f6
++d280000c
++5280003c
++["B", ["SELF", 684]]
++aa0503f6
+ 121e054b
+ 5310554a
+ 11001d4a
+ 927d0d4a
+-9b0a7f4a
++9b0a7f6a
+ d343fd4a
+ 91000d4a
+ 927eed4a
+ 7100217f
+-1a8a038b
+-9a8a03f7
++1a8a034b
++9a8a03ec
+ b900abeb
+ 7100017f
+-1a9f17f6
++1a9f17fc
+ f940066a
+ ["ADDR", 2432696331, ["STR", "CGSImageData HeightMismatch"]]
+-f9000fe2
++a9010be1
+ eb09005f
+ 9a8b03e9
+ ["ADDR", 2432696331, ["STR", "CGSImageData WidthMismatch"]]
+-f90007e1
+ eb08003f
+ 9a8b0128
+ ["ADDR", 2432696329, ["STR", "CGSImageData DepthMismatch"]]
+-aa0403f4
++aa0403f9
+ eb04015f
+ 9a890104
+-8b1c02e0
+-f90017ed
+-aa0d03e1
++f90017ec
++8b1a0180
++f90007e0
++aa1803e1
+ 528003e2
+ aa0603e3
+@@ -192,29 +191,29 @@
+ f9400808
+ f9005be8
+-36000096
++3600009c
+ d2800008
+-aa1403eb
+-["B", ["SELF", 820]]
+-aa1403eb
++aa1903eb
++["B", ["SELF", 816]]
++aa1903eb
+ f94017e9
+-b4000057
+-9b092388
+-aa1503f4
+-aa0003f7
++b4000049
++9b182348
++aa1403f9
++aa0003fa
+ 6d428261
+-910223f5
+-fc04c2a0
++910223f4
++fc04c280
+ 3cc38260
+-3c8582a0
++3c858280
+ f9005fe8
+ 52802028
+ b9008be8
+-2913d3f8
+-291953f8
++2913e7f7
++291967f7
+ f9400668
+ b9400108
+ 529fffe9
+ 529fe00a
+-7100073f
++710006df
+ 1a890149
+ 290627e8
+@@ -227,8 +226,8 @@
+ 3cc48260
+ 3c8583e0
+-370000db
++370000d5
+ 2f00e400
+ fc1803a0
+-fc0ac2a0
++fc0ac280
+ bc1703a8
+ bc17c3a9
+@@ -261,5 +260,5 @@
+ b9400100
+ ["BL", ["UNRESOLVED"]]
+-["B", ["SELF", 1104]]
++["B", ["SELF", 1100]]
+ f9405be0
+ ["BL", ["UNRESOLVED"]]
+@@ -267,33 +266,35 @@
+ ["BL", ["FN", "_CGSImageDataUnlock", 0]]
+ d2800013
+-["B", ["SELF", 1232]]
++["B", ["SELF", 1244]]
+ aa0103e0
+ ["BL", ["UNRESOLVED"]]
+ a9007edf
+ b9409a60
+-f94017eb
+-340000a0
++34000080
+ b9409e61
+-34000061
+-["BL", ["UNRESOLVED"]]
+-f94017eb
++34000041
++["BL", ["UNRESOLVED"]]
+ f9004e7f
+ f85683a8
+ f9400509
+-f94007ea
+-f9000a6a
+-f9400fea
+-f9000e6a
+-29052e7a
+-b94017ea
+-4b0b014a
+-0b14014a
+-b94027eb
++a9412beb
++a9012a6b
++2905627b
++29442fea
++4b18014a
++0b19014a
+ 29042a6b
+ f9405fea
+-3cc282a0
+-5280010b
++3cc28280
++f94007eb
++9b187d6b
++9e66000c
++f94017ed
++9b187dad
++eb0c015f
++9a8d016c
++5280010d
+ f100015f
+-9a8b03ea
++9a8d03ea
+ f86a6929
+ a9002269
+@@ -301,5 +302,7 @@
+ fc4a43e0
+ fd001a60
+-a905fe77
++9a8c03e8
++a904a26b
++a905fe7a
+ f85883a8
+ ["LOAD", 4181721097, ["UNRESOLVED"]]
+
+== 26B5112a disassembly (extracted Binaries/CoreGraphics) ==
+00000001821a904c <_img_data_lock_depth>:
+1821a904c:     	pacibsp
+1821a9050:     	sub	sp, sp, #0x1d0
+1821a9054:     	stp	d9, d8, [sp, #0x160]
+1821a9058:     	stp	x28, x27, [sp, #0x170]
+1821a905c:     	stp	x26, x25, [sp, #0x180]
+1821a9060:     	stp	x24, x23, [sp, #0x190]
+1821a9064:     	stp	x22, x21, [sp, #0x1a0]
+1821a9068:     	stp	x20, x19, [sp, #0x1b0]
+1821a906c:     	stp	x29, x30, [sp, #0x1c0]
+1821a9070:     	add	x29, sp, #0x1c0
+1821a9074:     	mov	x19, x0
+1821a9078:     	adrp	x8, 0x1e01c8000 <_cglsTexImagePBuffer+0x1ab70db0e>
+1821a907c:     	ldr	x8, [x8, #0x8a8]
+1821a9080:     	ldr	x8, [x8]
+1821a9084:     	stur	x8, [x29, #-0x78]
+1821a9088:     	stur	x4, [x29, #-0x98]
+1821a908c:     	movi.2d	v0, #0000000000000000
+1821a9090:     	stp	q0, q0, [sp, #0x60]
+1821a9094:     	stp	q0, q0, [sp, #0x40]
+1821a9098:     	str	q0, [sp, #0x30]
+1821a909c:     	stp	xzr, xzr, [sp, #0x40]
+1821a90a0:     	ldr	x8, [x0, #0x10]
+1821a90a4:     	cmp	x1, x8
+1821a90a8:     	cset	w27, eq
+1821a90ac:     	b.ne	0x1821a90c8 <_img_data_lock_depth+0x7c>
+1821a90b0:     	ldr	w9, [x19, #0x28]
+1821a90b4:     	ldr	w15, [x19, #0x20]
+1821a90b8:     	sxtw	x10, w9
+1821a90bc:     	fmov	s8, #1.00000000
+1821a90c0:     	mov	x24, x9
+1821a90c4:     	b	0x1821a9150 <_img_data_lock_depth+0x104>
+1821a90c8:     	ucvtf	d0, x1
+1821a90cc:     	ucvtf	d1, x8
+1821a90d0:     	fdiv	d0, d0, d1
+1821a90d4:     	ldrsw	x9, [x19, #0x28]
+1821a90d8:     	cmp	x8, x9
+1821a90dc:     	b.ne	0x1821a90f0 <_img_data_lock_depth+0xa4>
+1821a90e0:     	mov	w15, #0x0               ; =0
+1821a90e4:     	sxtw	x10, w1
+1821a90e8:     	mov	x24, x1
+1821a90ec:     	b	0x1821a9144 <_img_data_lock_depth+0xf8>
+1821a90f0:     	ldr	w10, [x19, #0x20]
+1821a90f4:     	scvtf	d1, w10
+1821a90f8:     	mov	x11, #0x3f70000000000000 ; =4571153621781053440
+1821a90fc:     	fmov	d2, x11
+1821a9100:     	fmadd	d1, d1, d0, d2
+1821a9104:     	fcvtms	w11, d1
+1821a9108:     	bic	w15, w11, w11, asr #31
+1821a910c:     	add	w10, w10, w9
+1821a9110:     	scvtf	d1, w10
+1821a9114:     	mov	x10, #-0x4090000000000000 ; =-4652218415073722368
+1821a9118:     	fmov	d2, x10
+1821a911c:     	fmadd	d0, d1, d0, d2
+1821a9120:     	fcvtps	w10, d0
+1821a9124:     	cmp	x1, w10, sxtw
+1821a9128:     	csel	w10, w1, w10, lt
+1821a912c:     	subs	w10, w10, w15
+1821a9130:     	b.le	0x1821a9484 <_img_data_lock_depth+0x438>
+1821a9134:     	scvtf	d0, w10
+1821a9138:     	scvtf	d1, w9
+1821a913c:     	fdiv	d0, d0, d1
+1821a9140:     	mov	x24, x10
+1821a9144:     	sub	x9, x29, #0x90
+1821a9148:     	str	x9, [sp, #0x48]
+1821a914c:     	fcvt	s8, d0
+1821a9150:     	ldr	x9, [x19, #0x18]
+1821a9154:     	cmp	x2, x9
+1821a9158:     	b.ne	0x1821a9178 <_img_data_lock_depth+0x12c>
+1821a915c:     	ldr	w16, [x19, #0x24]
+1821a9160:     	ldr	w13, [x19, #0x2c]
+1821a9164:     	sxtw	x12, w13
+1821a9168:     	add	x11, x3, w13, sxtw
+1821a916c:     	fmov	s9, #1.00000000
+1821a9170:     	mov	x21, x13
+1821a9174:     	b	0x1821a9230 <_img_data_lock_depth+0x1e4>
+1821a9178:     	ucvtf	d0, x2
+1821a917c:     	ucvtf	d1, x9
+1821a9180:     	fdiv	d0, d0, d1
+1821a9184:     	ldr	w11, [x19, #0x2c]
+1821a9188:     	cmp	x9, x11
+1821a918c:     	b.ne	0x1821a91a0 <_img_data_lock_depth+0x154>
+1821a9190:     	mov	w16, #0x0               ; =0
+1821a9194:     	add	x11, x3, w2, sxtw
+1821a9198:     	mov	x21, x2
+1821a919c:     	b	0x1821a921c <_img_data_lock_depth+0x1d0>
+1821a91a0:     	sxtw	x12, w11
+1821a91a4:     	ldr	w11, [x19, #0x24]
+1821a91a8:     	scvtf	d1, w11
+1821a91ac:     	mov	x13, #0x3f70000000000000 ; =4571153621781053440
+1821a91b0:     	fmov	d2, x13
+1821a91b4:     	fmadd	d1, d1, d0, d2
+1821a91b8:     	fcvtms	w13, d1
+1821a91bc:     	bic	w16, w13, w13, asr #31
+1821a91c0:     	add	w11, w11, w12
+1821a91c4:     	scvtf	d1, w11
+1821a91c8:     	mov	x11, #-0x4090000000000000 ; =-4652218415073722368
+1821a91cc:     	fmov	d2, x11
+1821a91d0:     	fmadd	d1, d1, d0, d2
+1821a91d4:     	fcvtps	w11, d1
+1821a91d8:     	cmp	x2, w11, sxtw
+1821a91dc:     	csel	w11, w2, w11, lt
+1821a91e0:     	subs	w13, w11, w16
+1821a91e4:     	b.le	0x1821a9484 <_img_data_lock_depth+0x438>
+1821a91e8:     	sxtw	x11, w13
+1821a91ec:     	add	x14, x3, x12
+1821a91f0:     	ucvtf	d1, x14
+1821a91f4:     	mov	x14, #-0x4090000000000000 ; =-4652218415073722368
+1821a91f8:     	fmov	d2, x14
+1821a91fc:     	fmadd	d0, d1, d0, d2
+1821a9200:     	fcvtps	x14, d0
+1821a9204:     	cmp	x3, #0x0
+1821a9208:     	csel	x11, x11, x14, eq
+1821a920c:     	scvtf	d0, w13
+1821a9210:     	scvtf	d1, w12
+1821a9214:     	fdiv	d0, d0, d1
+1821a9218:     	mov	x21, x13
+1821a921c:     	mov	w27, #0x0               ; =0
+1821a9220:     	sub	x12, x29, #0x90
+1821a9224:     	str	x12, [sp, #0x48]
+1821a9228:     	fcvt	s9, d0
+1821a922c:     	sxtw	x12, w21
+1821a9230:     	add	x13, sp, #0x88
+1821a9234:     	movi.2d	v0, #0000000000000000
+1821a9238:     	stp	q0, q0, [sp, #0x90]
+1821a923c:     	str	xzr, [sp, #0x120]
+1821a9240:     	stur	q0, [x13, #0x88]
+1821a9244:     	stur	q0, [x13, #0x78]
+1821a9248:     	stur	q0, [x13, #0x68]
+1821a924c:     	stur	q0, [x13, #0x58]
+1821a9250:     	stur	q0, [x13, #0x48]
+1821a9254:     	stur	q0, [x13, #0x38]
+1821a9258:     	stur	q0, [x13, #0x28]
+1821a925c:     	cmp	x10, x1
+1821a9260:     	csel	x26, x10, x1, lo
+1821a9264:     	cmp	x11, x2
+1821a9268:     	csel	x13, x11, x2, lo
+1821a926c:     	stp	w26, w13, [sp, #0x8c]
+1821a9270:     	ldr	w10, [x4]
+1821a9274:     	lsr	x11, x10, #22
+1821a9278:     	mul	x11, x26, x11
+1821a927c:     	lsr	x11, x11, #3
+1821a9280:     	add	x11, x11, #0x1f
+1821a9284:     	and	x28, x11, #0x3fffffffffffffe0
+1821a9288:     	str	w28, [sp, #0xa4]
+1821a928c:     	ldr	x11, [x19, #0x40]
+1821a9290:     	str	w15, [sp, #0x24]
+1821a9294:     	str	w16, [sp, #0x14]
+1821a9298:     	cbnz	x11, 0x1821a92c0 <_img_data_lock_depth+0x274>
+1821a929c:     	sxtw	x11, w24
+1821a92a0:     	cmp	x26, x11
+1821a92a4:     	b.ne	0x1821a92c0 <_img_data_lock_depth+0x274>
+1821a92a8:     	cmp	x13, x12
+1821a92ac:     	b.ne	0x1821a92c0 <_img_data_lock_depth+0x274>
+1821a92b0:     	mov	x25, x5
+1821a92b4:     	mov	x23, #0x0               ; =0
+1821a92b8:     	mov	w22, #0x1               ; =1
+1821a92bc:     	b	0x1821a92fc <_img_data_lock_depth+0x2b0>
+1821a92c0:     	mov	x25, x5
+1821a92c4:     	and	w11, w10, #0xc
+1821a92c8:     	ubfx	w10, w10, #16, #6
+1821a92cc:     	add	w10, w10, #0x7
+1821a92d0:     	and	x10, x10, #0x78
+1821a92d4:     	mul	x10, x26, x10
+1821a92d8:     	lsr	x10, x10, #3
+1821a92dc:     	add	x10, x10, #0x3
+1821a92e0:     	and	x10, x10, #0x3ffffffffffffffc
+1821a92e4:     	cmp	w11, #0x8
+1821a92e8:     	csel	w11, w28, w10, eq
+1821a92ec:     	csel	x23, xzr, x10, eq
+1821a92f0:     	str	w11, [sp, #0xa8]
+1821a92f4:     	cmp	w11, #0x0
+1821a92f8:     	cset	w22, eq
+1821a92fc:     	ldr	x10, [x19, #0x8]
+1821a9300:     	adrp	x11, 0x18264c000 <_yysyntax_error.yyor+0x2b8ca>
+1821a9304:     	add	x11, x11, #0x7
+1821a9308:     	str	x2, [sp, #0x18]
+1821a930c:     	cmp	x2, x9
+1821a9310:     	csel	x9, xzr, x11, eq
+1821a9314:     	adrp	x11, 0x18264b000 <_yysyntax_error.yyor+0x2a8ca>
+1821a9318:     	add	x11, x11, #0xfec
+1821a931c:     	str	x1, [sp, #0x8]
+1821a9320:     	cmp	x1, x8
+1821a9324:     	csel	x8, x9, x11, eq
+1821a9328:     	adrp	x9, 0x18264b000 <_yysyntax_error.yyor+0x2a8ca>
+1821a932c:     	add	x9, x9, #0xfd1
+1821a9330:     	mov	x20, x4
+1821a9334:     	cmp	x10, x4
+1821a9338:     	csel	x4, x8, x9, eq
+1821a933c:     	add	x0, x23, x28
+1821a9340:     	str	x13, [sp, #0x28]
+1821a9344:     	mov	x1, x13
+1821a9348:     	mov	w2, #0x1f               ; =31
+1821a934c:     	mov	x3, x6
+1821a9350:     	bl	0x181f1972c <_create_image_data_handle>
+1821a9354:     	cbz	x0, 0x1821a9484 <_img_data_lock_depth+0x438>
+1821a9358:     	ldr	x8, [x0, #0x10]
+1821a935c:     	str	x8, [sp, #0xb0]
+1821a9360:     	tbz	w22, #0x0, 0x1821a9370 <_img_data_lock_depth+0x324>
+1821a9364:     	mov	x8, #0x0                ; =0
+1821a9368:     	mov	x11, x20
+1821a936c:     	b	0x1821a9380 <_img_data_lock_depth+0x334>
+1821a9370:     	mov	x11, x20
+1821a9374:     	ldr	x9, [sp, #0x28]
+1821a9378:     	cbz	x23, 0x1821a9380 <_img_data_lock_depth+0x334>
+1821a937c:     	madd	x8, x28, x9, x8
+1821a9380:     	mov	x20, x21
+1821a9384:     	mov	x23, x0
+1821a9388:     	ldp	d1, d0, [x19, #0x28]
+1821a938c:     	add	x21, sp, #0x88
+1821a9390:     	stur	d0, [x21, #0x4c]
+1821a9394:     	ldur	q0, [x19, #0x38]
+1821a9398:     	stur	q0, [x21, #0x58]
+1821a939c:     	str	x8, [sp, #0xb8]
+1821a93a0:     	mov	w8, #0x101              ; =257
+1821a93a4:     	str	w8, [sp, #0x88]
+1821a93a8:     	stp	w24, w20, [sp, #0x9c]
+1821a93ac:     	stp	w24, w20, [sp, #0xc8]
+1821a93b0:     	ldr	x8, [x19, #0x8]
+1821a93b4:     	ldr	w8, [x8]
+1821a93b8:     	mov	w9, #0xffff             ; =65535
+1821a93bc:     	mov	w10, #0xff00            ; =65280
+1821a93c0:     	cmp	w25, #0x1
+1821a93c4:     	csel	w9, w10, w9, eq
+1821a93c8:     	stp	w8, w9, [sp, #0x30]
+1821a93cc:     	mov	w8, #0x3f800000         ; =1065353216
+1821a93d0:     	str	w8, [sp, #0x38]
+1821a93d4:     	str	d1, [sp, #0x50]
+1821a93d8:     	ldr	x8, [x19, #0x60]
+1821a93dc:     	stp	xzr, x8, [sp, #0x68]
+1821a93e0:     	str	x19, [sp, #0x78]
+1821a93e4:     	ldur	q0, [x19, #0x48]
+1821a93e8:     	stur	q0, [sp, #0x58]
+1821a93ec:     	tbnz	w27, #0x0, 0x1821a9404 <_img_data_lock_depth+0x3b8>
+1821a93f0:     	movi	d0, #0000000000000000
+1821a93f4:     	stur	d0, [x29, #-0x80]
+1821a93f8:     	stur	d0, [x21, #0xac]
+1821a93fc:     	stur	s8, [x29, #-0x90]
+1821a9400:     	stur	s9, [x29, #-0x84]
+1821a9404:     	ldr	x8, [x11, #0x28]
+1821a9408:     	sub	x0, x29, #0x98
+1821a940c:     	add	x1, sp, #0x88
+1821a9410:     	add	x2, sp, #0x30
+1821a9414:     	blraaz	x8
+1821a9418:     	cbz	w0, 0x1821a947c <_img_data_lock_depth+0x430>
+1821a941c:     	ldr	x0, [x19, #0x58]
+1821a9420:     	bl	0x181f2b630 <_CGSImageDataHandleRelease>
+1821a9424:     	str	xzr, [x19, #0x58]
+1821a9428:     	ldr	x0, [x19, #0x80]
+1821a942c:     	cbz	x0, 0x1821a9434 <_img_data_lock_depth+0x3e8>
+1821a9430:     	bl	0x181f1b6a0 <_CGAccessSessionRelease>
+1821a9434:     	str	xzr, [x19, #0x80]
+1821a9438:     	ldr	x22, [x19, #0x88]
+1821a943c:     	cbz	x22, 0x1821a9450 <_img_data_lock_depth+0x404>
+1821a9440:     	ldr	x0, [x22]
+1821a9444:     	bl	0x181f1b7f0 <_CGImageBlockSetRelease>
+1821a9448:     	mov	x0, x22
+1821a944c:     	bl	0x18806c3d0 <_cglsTexImagePBuffer+0x1535b1ede>
+1821a9450:     	mov	x22, x19
+1821a9454:     	ldr	x1, [x22, #0xa8]!
+1821a9458:     	stur	xzr, [x22, #-0x20]
+1821a945c:     	cbz	x1, 0x1821a94a0 <_img_data_lock_depth+0x454>
+1821a9460:     	ldr	x2, [x19, #0xb0]
+1821a9464:     	cbz	x2, 0x1821a9494 <_img_data_lock_depth+0x448>
+1821a9468:     	adrp	x8, 0x1e01c8000 <_cglsTexImagePBuffer+0x1ab70db0e>
+1821a946c:     	ldr	x8, [x8, #0xb30]
+1821a9470:     	ldr	w0, [x8]
+1821a9474:     	bl	0x18806c8c0 <_cglsTexImagePBuffer+0x1535b23ce>
+1821a9478:     	b	0x1821a949c <_img_data_lock_depth+0x450>
+1821a947c:     	ldr	x0, [sp, #0xb0]
+1821a9480:     	bl	0x18806c3d0 <_cglsTexImagePBuffer+0x1535b1ede>
+1821a9484:     	mov	x0, x19
+1821a9488:     	bl	0x181f2b568 <_CGSImageDataUnlock>
+1821a948c:     	mov	x19, #0x0               ; =0
+1821a9490:     	b	0x1821a951c <_img_data_lock_depth+0x4d0>
+1821a9494:     	mov	x0, x1
+1821a9498:     	bl	0x18806c3d0 <_cglsTexImagePBuffer+0x1535b1ede>
+1821a949c:     	stp	xzr, xzr, [x22]
+1821a94a0:     	ldr	w0, [x19, #0x98]
+1821a94a4:     	ldr	x11, [sp, #0x28]
+1821a94a8:     	cbz	w0, 0x1821a94bc <_img_data_lock_depth+0x470>
+1821a94ac:     	ldr	w1, [x19, #0x9c]
+1821a94b0:     	cbz	w1, 0x1821a94bc <_img_data_lock_depth+0x470>
+1821a94b4:     	bl	0x18807ac90 <_cglsTexImagePBuffer+0x1535c079e>
+1821a94b8:     	ldr	x11, [sp, #0x28]
+1821a94bc:     	str	xzr, [x19, #0x98]
+1821a94c0:     	ldur	x8, [x29, #-0x98]
+1821a94c4:     	ldr	x9, [x8, #0x8]
+1821a94c8:     	ldr	x10, [sp, #0x8]
+1821a94cc:     	str	x10, [x19, #0x10]
+1821a94d0:     	ldr	x10, [sp, #0x18]
+1821a94d4:     	str	x10, [x19, #0x18]
+1821a94d8:     	stp	w26, w11, [x19, #0x28]
+1821a94dc:     	ldr	w10, [sp, #0x14]
+1821a94e0:     	sub	w10, w10, w11
+1821a94e4:     	add	w10, w10, w20
+1821a94e8:     	ldr	w11, [sp, #0x24]
+1821a94ec:     	stp	w11, w10, [x19, #0x20]
+1821a94f0:     	ldr	x10, [sp, #0xb8]
+1821a94f4:     	ldur	q0, [x21, #0x28]
+1821a94f8:     	mov	w11, #0x8               ; =8
+1821a94fc:     	cmp	x10, #0x0
+1821a9500:     	csel	x10, xzr, x11, eq
+1821a9504:     	ldr	x9, [x9, x10]
+1821a9508:     	stp	x9, x8, [x19]
+1821a950c:     	stur	q0, [x19, #0x38]
+1821a9510:     	ldur	d0, [sp, #0xa4]
+1821a9514:     	str	d0, [x19, #0x30]
+1821a9518:     	stp	x23, xzr, [x19, #0x58]
+1821a951c:     	ldur	x8, [x29, #-0x78]
+1821a9520:     	adrp	x9, 0x1e01c8000 <_cglsTexImagePBuffer+0x1ab70db0e>
+1821a9524:     	ldr	x9, [x9, #0x8a8]
+1821a9528:     	ldr	x9, [x9]
+1821a952c:     	cmp	x9, x8
+1821a9530:     	b.ne	0x1821a955c <_img_data_lock_depth+0x510>
+1821a9534:     	mov	x0, x19
+1821a9538:     	ldp	x29, x30, [sp, #0x1c0]
+1821a953c:     	ldp	x20, x19, [sp, #0x1b0]
+1821a9540:     	ldp	x22, x21, [sp, #0x1a0]
+1821a9544:     	ldp	x24, x23, [sp, #0x190]
+1821a9548:     	ldp	x26, x25, [sp, #0x180]
+1821a954c:     	ldp	x28, x27, [sp, #0x170]
+1821a9550:     	ldp	d9, d8, [sp, #0x160]
+1821a9554:     	add	sp, sp, #0x1d0
+1821a9558:     	retab
+1821a955c:     	bl	0x18806c140 <_cglsTexImagePBuffer+0x1535b1c4e>
+
+== 26B118 disassembly (extracted Binaries/CoreGraphics) ==
+00000001821a9180 <_img_data_lock_depth>:
+1821a9180:     	pacibsp
+1821a9184:     	sub	sp, sp, #0x1d0
+1821a9188:     	stp	d9, d8, [sp, #0x160]
+1821a918c:     	stp	x28, x27, [sp, #0x170]
+1821a9190:     	stp	x26, x25, [sp, #0x180]
+1821a9194:     	stp	x24, x23, [sp, #0x190]
+1821a9198:     	stp	x22, x21, [sp, #0x1a0]
+1821a919c:     	stp	x20, x19, [sp, #0x1b0]
+1821a91a0:     	stp	x29, x30, [sp, #0x1c0]
+1821a91a4:     	add	x29, sp, #0x1c0
+1821a91a8:     	mov	x19, x0
+1821a91ac:     	adrp	x8, 0x1e01c4000 <_cglsTexImagePBuffer+0x1ab5b4aa9>
+1821a91b0:     	ldr	x8, [x8, #0x920]
+1821a91b4:     	ldr	x8, [x8]
+1821a91b8:     	stur	x8, [x29, #-0x78]
+1821a91bc:     	stur	x4, [x29, #-0x98]
+1821a91c0:     	movi.2d	v0, #0000000000000000
+1821a91c4:     	stp	q0, q0, [sp, #0x60]
+1821a91c8:     	stp	q0, q0, [sp, #0x40]
+1821a91cc:     	str	q0, [sp, #0x30]
+1821a91d0:     	stp	xzr, xzr, [sp, #0x40]
+1821a91d4:     	ldr	x8, [x0, #0x10]
+1821a91d8:     	cmp	x1, x8
+1821a91dc:     	cset	w21, eq
+1821a91e0:     	b.ne	0x1821a91fc <_img_data_lock_depth+0x7c>
+1821a91e4:     	ldr	w9, [x19, #0x28]
+1821a91e8:     	ldr	w15, [x19, #0x20]
+1821a91ec:     	sxtw	x10, w9
+1821a91f0:     	fmov	s8, #1.00000000
+1821a91f4:     	mov	x23, x9
+1821a91f8:     	b	0x1821a9284 <_img_data_lock_depth+0x104>
+1821a91fc:     	ucvtf	d0, x1
+1821a9200:     	ucvtf	d1, x8
+1821a9204:     	fdiv	d0, d0, d1
+1821a9208:     	ldrsw	x9, [x19, #0x28]
+1821a920c:     	cmp	x8, x9
+1821a9210:     	b.ne	0x1821a9224 <_img_data_lock_depth+0xa4>
+1821a9214:     	mov	w15, #0x0               ; =0
+1821a9218:     	sxtw	x10, w1
+1821a921c:     	mov	x23, x1
+1821a9220:     	b	0x1821a9278 <_img_data_lock_depth+0xf8>
+1821a9224:     	ldr	w10, [x19, #0x20]
+1821a9228:     	scvtf	d1, w10
+1821a922c:     	mov	x11, #0x3f70000000000000 ; =4571153621781053440
+1821a9230:     	fmov	d2, x11
+1821a9234:     	fmadd	d1, d1, d0, d2
+1821a9238:     	fcvtms	w11, d1
+1821a923c:     	bic	w15, w11, w11, asr #31
+1821a9240:     	add	w10, w10, w9
+1821a9244:     	scvtf	d1, w10
+1821a9248:     	mov	x10, #-0x4090000000000000 ; =-4652218415073722368
+1821a924c:     	fmov	d2, x10
+1821a9250:     	fmadd	d0, d1, d0, d2
+1821a9254:     	fcvtps	w10, d0
+1821a9258:     	cmp	x1, w10, sxtw
+1821a925c:     	csel	w10, w1, w10, lt
+1821a9260:     	subs	w10, w10, w15
+1821a9264:     	b.le	0x1821a95b4 <_img_data_lock_depth+0x434>
+1821a9268:     	scvtf	d0, w10
+1821a926c:     	scvtf	d1, w9
+1821a9270:     	fdiv	d0, d0, d1
+1821a9274:     	mov	x23, x10
+1821a9278:     	sub	x9, x29, #0x90
+1821a927c:     	str	x9, [sp, #0x48]
+1821a9280:     	fcvt	s8, d0
+1821a9284:     	ldr	x9, [x19, #0x18]
+1821a9288:     	cmp	x2, x9
+1821a928c:     	b.ne	0x1821a92ac <_img_data_lock_depth+0x12c>
+1821a9290:     	ldr	w16, [x19, #0x24]
+1821a9294:     	ldr	w13, [x19, #0x2c]
+1821a9298:     	sxtw	x12, w13
+1821a929c:     	add	x11, x3, w13, sxtw
+1821a92a0:     	fmov	s9, #1.00000000
+1821a92a4:     	mov	x20, x13
+1821a92a8:     	b	0x1821a9364 <_img_data_lock_depth+0x1e4>
+1821a92ac:     	ucvtf	d0, x2
+1821a92b0:     	ucvtf	d1, x9
+1821a92b4:     	fdiv	d0, d0, d1
+1821a92b8:     	ldr	w11, [x19, #0x2c]
+1821a92bc:     	cmp	x9, x11
+1821a92c0:     	b.ne	0x1821a92d4 <_img_data_lock_depth+0x154>
+1821a92c4:     	mov	w16, #0x0               ; =0
+1821a92c8:     	add	x11, x3, w2, sxtw
+1821a92cc:     	mov	x20, x2
+1821a92d0:     	b	0x1821a9350 <_img_data_lock_depth+0x1d0>
+1821a92d4:     	sxtw	x12, w11
+1821a92d8:     	ldr	w11, [x19, #0x24]
+1821a92dc:     	scvtf	d1, w11
+1821a92e0:     	mov	x13, #0x3f70000000000000 ; =4571153621781053440
+1821a92e4:     	fmov	d2, x13
+1821a92e8:     	fmadd	d1, d1, d0, d2
+1821a92ec:     	fcvtms	w13, d1
+1821a92f0:     	bic	w16, w13, w13, asr #31
+1821a92f4:     	add	w11, w11, w12
+1821a92f8:     	scvtf	d1, w11
+1821a92fc:     	mov	x11, #-0x4090000000000000 ; =-4652218415073722368
+1821a9300:     	fmov	d2, x11
+1821a9304:     	fmadd	d1, d1, d0, d2
+1821a9308:     	fcvtps	w11, d1
+1821a930c:     	cmp	x2, w11, sxtw
+1821a9310:     	csel	w11, w2, w11, lt
+1821a9314:     	subs	w13, w11, w16
+1821a9318:     	b.le	0x1821a95b4 <_img_data_lock_depth+0x434>
+1821a931c:     	sxtw	x11, w13
+1821a9320:     	add	x14, x3, x12
+1821a9324:     	ucvtf	d1, x14
+1821a9328:     	mov	x14, #-0x4090000000000000 ; =-4652218415073722368
+1821a932c:     	fmov	d2, x14
+1821a9330:     	fmadd	d0, d1, d0, d2
+1821a9334:     	fcvtps	x14, d0
+1821a9338:     	cmp	x3, #0x0
+1821a933c:     	csel	x11, x11, x14, eq
+1821a9340:     	scvtf	d0, w13
+1821a9344:     	scvtf	d1, w12
+1821a9348:     	fdiv	d0, d0, d1
+1821a934c:     	mov	x20, x13
+1821a9350:     	mov	w21, #0x0               ; =0
+1821a9354:     	sub	x12, x29, #0x90
+1821a9358:     	str	x12, [sp, #0x48]
+1821a935c:     	fcvt	s9, d0
+1821a9360:     	sxtw	x12, w20
+1821a9364:     	add	x13, sp, #0x88
+1821a9368:     	movi.2d	v0, #0000000000000000
+1821a936c:     	stp	q0, q0, [sp, #0x90]
+1821a9370:     	str	xzr, [sp, #0x120]
+1821a9374:     	stur	q0, [x13, #0x88]
+1821a9378:     	stur	q0, [x13, #0x78]
+1821a937c:     	stur	q0, [x13, #0x68]
+1821a9380:     	stur	q0, [x13, #0x58]
+1821a9384:     	stur	q0, [x13, #0x48]
+1821a9388:     	stur	q0, [x13, #0x38]
+1821a938c:     	stur	q0, [x13, #0x28]
+1821a9390:     	cmp	x10, x1
+1821a9394:     	csel	x27, x10, x1, lo
+1821a9398:     	cmp	x11, x2
+1821a939c:     	csel	x24, x11, x2, lo
+1821a93a0:     	stp	w27, w24, [sp, #0x8c]
+1821a93a4:     	ldr	w10, [x4]
+1821a93a8:     	lsr	x11, x10, #22
+1821a93ac:     	mul	x11, x27, x11
+1821a93b0:     	lsr	x11, x11, #3
+1821a93b4:     	add	x11, x11, #0x1f
+1821a93b8:     	and	x26, x11, #0x3fffffffffffffe0
+1821a93bc:     	str	w26, [sp, #0xa4]
+1821a93c0:     	ldr	x11, [x19, #0x40]
+1821a93c4:     	stp	w16, w15, [sp, #0x20]
+1821a93c8:     	cbnz	x11, 0x1821a93f0 <_img_data_lock_depth+0x270>
+1821a93cc:     	sxtw	x11, w23
+1821a93d0:     	cmp	x27, x11
+1821a93d4:     	b.ne	0x1821a93f0 <_img_data_lock_depth+0x270>
+1821a93d8:     	cmp	x24, x12
+1821a93dc:     	b.ne	0x1821a93f0 <_img_data_lock_depth+0x270>
+1821a93e0:     	mov	x22, x5
+1821a93e4:     	mov	x12, #0x0               ; =0
+1821a93e8:     	mov	w28, #0x1               ; =1
+1821a93ec:     	b	0x1821a942c <_img_data_lock_depth+0x2ac>
+1821a93f0:     	mov	x22, x5
+1821a93f4:     	and	w11, w10, #0xc
+1821a93f8:     	ubfx	w10, w10, #16, #6
+1821a93fc:     	add	w10, w10, #0x7
+1821a9400:     	and	x10, x10, #0x78
+1821a9404:     	mul	x10, x27, x10
+1821a9408:     	lsr	x10, x10, #3
+1821a940c:     	add	x10, x10, #0x3
+1821a9410:     	and	x10, x10, #0x3ffffffffffffffc
+1821a9414:     	cmp	w11, #0x8
+1821a9418:     	csel	w11, w26, w10, eq
+1821a941c:     	csel	x12, xzr, x10, eq
+1821a9420:     	str	w11, [sp, #0xa8]
+1821a9424:     	cmp	w11, #0x0
+1821a9428:     	cset	w28, eq
+1821a942c:     	ldr	x10, [x19, #0x8]
+1821a9430:     	adrp	x11, 0x18264c000 <_yysyntax_error.yyor+0x2b74a>
+1821a9434:     	add	x11, x11, #0x187
+1821a9438:     	stp	x1, x2, [sp, #0x10]
+1821a943c:     	cmp	x2, x9
+1821a9440:     	csel	x9, xzr, x11, eq
+1821a9444:     	adrp	x11, 0x18264c000 <_yysyntax_error.yyor+0x2b74a>
+1821a9448:     	add	x11, x11, #0x16c
+1821a944c:     	cmp	x1, x8
+1821a9450:     	csel	x8, x9, x11, eq
+1821a9454:     	adrp	x9, 0x18264c000 <_yysyntax_error.yyor+0x2b74a>
+1821a9458:     	add	x9, x9, #0x151
+1821a945c:     	mov	x25, x4
+1821a9460:     	cmp	x10, x4
+1821a9464:     	csel	x4, x8, x9, eq
+1821a9468:     	str	x12, [sp, #0x28]
+1821a946c:     	add	x0, x12, x26
+1821a9470:     	str	x0, [sp, #0x8]
+1821a9474:     	mov	x1, x24
+1821a9478:     	mov	w2, #0x1f               ; =31
+1821a947c:     	mov	x3, x6
+1821a9480:     	bl	0x181f19860 <_create_image_data_handle>
+1821a9484:     	cbz	x0, 0x1821a95b4 <_img_data_lock_depth+0x434>
+1821a9488:     	ldr	x8, [x0, #0x10]
+1821a948c:     	str	x8, [sp, #0xb0]
+1821a9490:     	tbz	w28, #0x0, 0x1821a94a0 <_img_data_lock_depth+0x320>
+1821a9494:     	mov	x8, #0x0                ; =0
+1821a9498:     	mov	x11, x25
+1821a949c:     	b	0x1821a94b0 <_img_data_lock_depth+0x330>
+1821a94a0:     	mov	x11, x25
+1821a94a4:     	ldr	x9, [sp, #0x28]
+1821a94a8:     	cbz	x9, 0x1821a94b0 <_img_data_lock_depth+0x330>
+1821a94ac:     	madd	x8, x26, x24, x8
+1821a94b0:     	mov	x25, x20
+1821a94b4:     	mov	x26, x0
+1821a94b8:     	ldp	d1, d0, [x19, #0x28]
+1821a94bc:     	add	x20, sp, #0x88
+1821a94c0:     	stur	d0, [x20, #0x4c]
+1821a94c4:     	ldur	q0, [x19, #0x38]
+1821a94c8:     	stur	q0, [x20, #0x58]
+1821a94cc:     	str	x8, [sp, #0xb8]
+1821a94d0:     	mov	w8, #0x101              ; =257
+1821a94d4:     	str	w8, [sp, #0x88]
+1821a94d8:     	stp	w23, w25, [sp, #0x9c]
+1821a94dc:     	stp	w23, w25, [sp, #0xc8]
+1821a94e0:     	ldr	x8, [x19, #0x8]
+1821a94e4:     	ldr	w8, [x8]
+1821a94e8:     	mov	w9, #0xffff             ; =65535
+1821a94ec:     	mov	w10, #0xff00            ; =65280
+1821a94f0:     	cmp	w22, #0x1
+1821a94f4:     	csel	w9, w10, w9, eq
+1821a94f8:     	stp	w8, w9, [sp, #0x30]
+1821a94fc:     	mov	w8, #0x3f800000         ; =1065353216
+1821a9500:     	str	w8, [sp, #0x38]
+1821a9504:     	str	d1, [sp, #0x50]
+1821a9508:     	ldr	x8, [x19, #0x60]
+1821a950c:     	stp	xzr, x8, [sp, #0x68]
+1821a9510:     	str	x19, [sp, #0x78]
+1821a9514:     	ldur	q0, [x19, #0x48]
+1821a9518:     	stur	q0, [sp, #0x58]
+1821a951c:     	tbnz	w21, #0x0, 0x1821a9534 <_img_data_lock_depth+0x3b4>
+1821a9520:     	movi	d0, #0000000000000000
+1821a9524:     	stur	d0, [x29, #-0x80]
+1821a9528:     	stur	d0, [x20, #0xac]
+1821a952c:     	stur	s8, [x29, #-0x90]
+1821a9530:     	stur	s9, [x29, #-0x84]
+1821a9534:     	ldr	x8, [x11, #0x28]
+1821a9538:     	sub	x0, x29, #0x98
+1821a953c:     	add	x1, sp, #0x88
+1821a9540:     	add	x2, sp, #0x30
+1821a9544:     	blraaz	x8
+1821a9548:     	cbz	w0, 0x1821a95ac <_img_data_lock_depth+0x42c>
+1821a954c:     	ldr	x0, [x19, #0x58]
+1821a9550:     	bl	0x181f2b764 <_CGSImageDataHandleRelease>
+1821a9554:     	str	xzr, [x19, #0x58]
+1821a9558:     	ldr	x0, [x19, #0x80]
+1821a955c:     	cbz	x0, 0x1821a9564 <_img_data_lock_depth+0x3e4>
+1821a9560:     	bl	0x181f1b7d4 <_CGAccessSessionRelease>
+1821a9564:     	str	xzr, [x19, #0x80]
+1821a9568:     	ldr	x22, [x19, #0x88]
+1821a956c:     	cbz	x22, 0x1821a9580 <_img_data_lock_depth+0x400>
+1821a9570:     	ldr	x0, [x22]
+1821a9574:     	bl	0x181f1b924 <_CGImageBlockSetRelease>
+1821a9578:     	mov	x0, x22
+1821a957c:     	bl	0x18806c3d0 <_cglsTexImagePBuffer+0x15345ce79>
+1821a9580:     	mov	x22, x19
+1821a9584:     	ldr	x1, [x22, #0xa8]!
+1821a9588:     	stur	xzr, [x22, #-0x20]
+1821a958c:     	cbz	x1, 0x1821a95d0 <_img_data_lock_depth+0x450>
+1821a9590:     	ldr	x2, [x19, #0xb0]
+1821a9594:     	cbz	x2, 0x1821a95c4 <_img_data_lock_depth+0x444>
+1821a9598:     	adrp	x8, 0x1e01c4000 <_cglsTexImagePBuffer+0x1ab5b4aa9>
+1821a959c:     	ldr	x8, [x8, #0xba8]
+1821a95a0:     	ldr	w0, [x8]
+1821a95a4:     	bl	0x18806c8c0 <_cglsTexImagePBuffer+0x15345d369>
+1821a95a8:     	b	0x1821a95cc <_img_data_lock_depth+0x44c>
+1821a95ac:     	ldr	x0, [sp, #0xb0]
+1821a95b0:     	bl	0x18806c3d0 <_cglsTexImagePBuffer+0x15345ce79>
+1821a95b4:     	mov	x0, x19
+1821a95b8:     	bl	0x181f2b69c <_CGSImageDataUnlock>
+1821a95bc:     	mov	x19, #0x0               ; =0
+1821a95c0:     	b	0x1821a965c <_img_data_lock_depth+0x4dc>
+1821a95c4:     	mov	x0, x1
+1821a95c8:     	bl	0x18806c3d0 <_cglsTexImagePBuffer+0x15345ce79>
+1821a95cc:     	stp	xzr, xzr, [x22]
+1821a95d0:     	ldr	w0, [x19, #0x98]
+1821a95d4:     	cbz	w0, 0x1821a95e4 <_img_data_lock_depth+0x464>
+1821a95d8:     	ldr	w1, [x19, #0x9c]
+1821a95dc:     	cbz	w1, 0x1821a95e4 <_img_data_lock_depth+0x464>
+1821a95e0:     	bl	0x18807ac90 <_cglsTexImagePBuffer+0x15346b739>
+1821a95e4:     	str	xzr, [x19, #0x98]
+1821a95e8:     	ldur	x8, [x29, #-0x98]
+1821a95ec:     	ldr	x9, [x8, #0x8]
+1821a95f0:     	ldp	x11, x10, [sp, #0x10]
+1821a95f4:     	stp	x11, x10, [x19, #0x10]
+1821a95f8:     	stp	w27, w24, [x19, #0x28]
+1821a95fc:     	ldp	w10, w11, [sp, #0x20]
+1821a9600:     	sub	w10, w10, w24
+1821a9604:     	add	w10, w10, w25
+1821a9608:     	stp	w11, w10, [x19, #0x20]
+1821a960c:     	ldr	x10, [sp, #0xb8]
+1821a9610:     	ldur	q0, [x20, #0x28]
+1821a9614:     	ldr	x11, [sp, #0x8]
+1821a9618:     	mul	x11, x11, x24
+1821a961c:     	fmov	x12, d0
+1821a9620:     	ldr	x13, [sp, #0x28]
+1821a9624:     	mul	x13, x13, x24
+1821a9628:     	cmp	x10, x12
+1821a962c:     	csel	x12, x11, x13, eq
+1821a9630:     	mov	w13, #0x8               ; =8
+1821a9634:     	cmp	x10, #0x0
+1821a9638:     	csel	x10, xzr, x13, eq
+1821a963c:     	ldr	x9, [x9, x10]
+1821a9640:     	stp	x9, x8, [x19]
+1821a9644:     	stur	q0, [x19, #0x38]
+1821a9648:     	ldur	d0, [sp, #0xa4]
+1821a964c:     	str	d0, [x19, #0x30]
+1821a9650:     	csel	x8, xzr, x12, eq
+1821a9654:     	stp	x11, x8, [x19, #0x48]
+1821a9658:     	stp	x26, xzr, [x19, #0x58]
+1821a965c:     	ldur	x8, [x29, #-0x78]
+1821a9660:     	adrp	x9, 0x1e01c4000 <_cglsTexImagePBuffer+0x1ab5b4aa9>
+1821a9664:     	ldr	x9, [x9, #0x920]
+1821a9668:     	ldr	x9, [x9]
+1821a966c:     	cmp	x9, x8
+1821a9670:     	b.ne	0x1821a969c <_img_data_lock_depth+0x51c>
+1821a9674:     	mov	x0, x19
+1821a9678:     	ldp	x29, x30, [sp, #0x1c0]
+1821a967c:     	ldp	x20, x19, [sp, #0x1b0]
+1821a9680:     	ldp	x22, x21, [sp, #0x1a0]
+1821a9684:     	ldp	x24, x23, [sp, #0x190]
+1821a9688:     	ldp	x26, x25, [sp, #0x180]
+1821a968c:     	ldp	x28, x27, [sp, #0x170]
+1821a9690:     	ldp	d9, d8, [sp, #0x160]
+1821a9694:     	add	sp, sp, #0x1d0
+1821a9698:     	retab
+1821a969c:     	bl	0x18806c140 <_cglsTexImagePBuffer+0x15345cbe9>

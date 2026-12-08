@@ -1,0 +1,5 @@
+18ab59060	adrp x8,0x1ed98b000
+18ab59064	ldrsw x8,[x8, #0x32c]
+18ab59068	add x0,x0,x8
+18ab5906c	mov x1,#0x0
+18ab59070	b 0x190108fc0

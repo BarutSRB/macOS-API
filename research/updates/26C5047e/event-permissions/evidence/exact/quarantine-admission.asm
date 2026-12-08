@@ -1,0 +1,33 @@
+18286bccc	pacibsp
+18286bcd0	stp x22,x21,[sp, #-0x30]!
+18286bcd4	stp x20,x19,[sp, #0x10]
+18286bcd8	stp x29,x30,[sp, #0x20]
+18286bcdc	add x29,sp,#0x20
+18286bce0	mov x19,x2
+18286bce4	mov x21,x1
+18286bce8	mov x20,x0
+18286bcec	bl 0x18286b790
+18286bcf0	cbz w0,0x18286bd24
+18286bcf4	mov x0,x21
+18286bcf8	bl 0x1828f6d80
+18286bcfc	mov x21,x0
+18286bd00	mov x0,x20
+18286bd04	bl 0x182893c14
+18286bd08	mov x2,x0
+18286bd0c	mov x0,x20
+18286bd10	mov x1,x21
+18286bd14	bl 0x18286b7d0
+18286bd18	tbz w0,#0x0,0x18286bd2c
+18286bd1c	movi v0.2D,#0x0
+18286bd20	stp q0,q0,[x20, #0xf0]
+18286bd24	mov w0,#0x1
+18286bd28	b 0x18286bd40
+18286bd2c	mov x0,x20
+18286bd30	mov x1,x21
+18286bd34	mov x2,x19
+18286bd38	bl 0x18286bb88
+18286bd3c	mov w0,#0x0
+18286bd40	ldp x29,x30,[sp, #0x20]
+18286bd44	ldp x20,x19,[sp, #0x10]
+18286bd48	ldp x22,x21,[sp], #0x30
+18286bd4c	retab

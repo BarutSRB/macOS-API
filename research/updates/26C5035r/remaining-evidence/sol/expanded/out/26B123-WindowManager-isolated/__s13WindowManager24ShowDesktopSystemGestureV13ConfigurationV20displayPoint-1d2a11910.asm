@@ -1,0 +1,6 @@
+1d2a11910	adrp x16,0x1d29f9000
+1d2a11914	add x16,x16,#0x5a4
+1d2a11918	mov x17,x0
+1d2a1191c	movk x17,#0xf45, LSL #48
+1d2a11920	pacia x16,x17
+1d2a11924	b 0x1d2a098c0

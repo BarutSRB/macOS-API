@@ -1,0 +1,1015 @@
+image: HIToolbox
+old: _isPrefsSetInputSourceEnabled @ 0x18f09c200 size 1988
+new: _isPrefsSetInputSourceEnabled @ 0x18f0a202c size 1988
+kind: data-layout token_delta: 1
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -413,5 +413,5 @@
+ ["BL", ["FN", "_isRecoveryOS", 0]]
+ ["BL", ["FN", "_OUTLINED_FUNCTION_26#dup11", 0]]
+-f9425108
++f9425d08
+ ["LOAD", 4181721097, ["UNRESOLVED"]]
+ 9a880128
+
+== 26B5112a disassembly (extracted Binaries/HIToolbox) ==
+000000018f09c200 <_isPrefsSetInputSourceEnabled>:
+18f09c200:     	pacibsp
+18f09c204:     	sub	sp, sp, #0xb0
+18f09c208:     	stp	x28, x27, [sp, #0x50]
+18f09c20c:     	stp	x26, x25, [sp, #0x60]
+18f09c210:     	stp	x24, x23, [sp, #0x70]
+18f09c214:     	stp	x22, x21, [sp, #0x80]
+18f09c218:     	stp	x20, x19, [sp, #0x90]
+18f09c21c:     	stp	x29, x30, [sp, #0xa0]
+18f09c220:     	add	x29, sp, #0xa0
+18f09c224:     	mov	x27, x2
+18f09c228:     	mov	x20, x1
+18f09c22c:     	mov	x19, x0
+18f09c230:     	bl	0x18f09c9c4 <_isPrefsGetInputSourceIsEnabled>
+18f09c234:     	cmp	w0, w20
+18f09c238:     	b.eq	0x18f09c968 <_isPrefsSetInputSourceEnabled+0x768>
+18f09c23c:     	adrp	x22, 0x1e0160000 <_objc_msgSend$zone+0x51029840>
+18f09c240:     	ldr	x22, [x22, #0x68]
+18f09c244:     	cbnz	w27, 0x18f09c274 <_isPrefsSetInputSourceEnabled+0x74>
+18f09c248:     	mov	w0, #0x0                ; =0
+18f09c24c:     	mov	x1, #0x0                ; =0
+18f09c250:     	bl	0x18ef25410 <_CopyInputSourceEnabledPrefs>
+18f09c254:     	mov	x28, x0
+18f09c258:     	cbnz	x0, 0x18f09c29c <_isPrefsSetInputSourceEnabled+0x9c>
+18f09c25c:     	bl	0x18ef246a0 <_GetInputSourceEnabledPrefsIncludingThirdParty>
+18f09c260:     	cbz	x0, 0x18f09c288 <_isPrefsSetInputSourceEnabled+0x88>
+18f09c264:     	mov	x1, x0
+18f09c268:     	mov	x0, #0x0                ; =0
+18f09c26c:     	bl	0x1900f80d0 <_objc_msgSend$zone+0xfc1910>
+18f09c270:     	b	0x18f09c280 <_isPrefsSetInputSourceEnabled+0x80>
+18f09c274:     	mov	w0, #0x1                ; =1
+18f09c278:     	mov	x1, #0x0                ; =0
+18f09c27c:     	bl	0x18ef25410 <_CopyInputSourceEnabledPrefs>
+18f09c280:     	mov	x28, x0
+18f09c284:     	cbnz	x0, 0x18f09c29c <_isPrefsSetInputSourceEnabled+0x9c>
+18f09c288:     	ldr	x0, [x22]
+18f09c28c:     	bl	0x18ef264cc <_OUTLINED_FUNCTION_19>
+18f09c290:     	mov	x1, #0x0                ; =0
+18f09c294:     	bl	0x1900f80e0 <_objc_msgSend$zone+0xfc1920>
+18f09c298:     	mov	x28, x0
+18f09c29c:     	mov	x0, x28
+18f09c2a0:     	mov	x1, x19
+18f09c2a4:     	bl	0x18f09caec <_CheckCreateDefaultEnabledInputModes>
+18f09c2a8:     	mov	x1, x0
+18f09c2ac:     	mov	x0, x28
+18f09c2b0:     	mov	w2, #0x1                ; =1
+18f09c2b4:     	bl	0x18ef2521c <_CreateMergedPrefsDescriptorArrays>
+18f09c2b8:     	mov	x21, x0
+18f09c2bc:     	cbz	x0, 0x18f09c94c <_isPrefsSetInputSourceEnabled+0x74c>
+18f09c2c0:     	mov	x0, x21
+18f09c2c4:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfc1940>
+18f09c2c8:     	mov	x2, x0
+18f09c2cc:     	mov	x0, x21
+18f09c2d0:     	mov	x1, #0x0                ; =0
+18f09c2d4:     	mov	x3, x19
+18f09c2d8:     	bl	0x190102e00 <_objc_msgSend$zone+0xfcc640>
+18f09c2dc:     	mov	x1, x0
+18f09c2e0:     	cbnz	w20, 0x18f09c2f8 <_isPrefsSetInputSourceEnabled+0xf8>
+18f09c2e4:     	cmn	x1, #0x1
+18f09c2e8:     	b.eq	0x18f09c30c <_isPrefsSetInputSourceEnabled+0x10c>
+18f09c2ec:     	mov	x0, x21
+18f09c2f0:     	bl	0x1900f8130 <_objc_msgSend$zone+0xfc1970>
+18f09c2f4:     	b	0x18f09c30c <_isPrefsSetInputSourceEnabled+0x10c>
+18f09c2f8:     	cmn	x1, #0x1
+18f09c2fc:     	b.ne	0x18f09c30c <_isPrefsSetInputSourceEnabled+0x10c>
+18f09c300:     	mov	x0, x21
+18f09c304:     	mov	x1, x19
+18f09c308:     	bl	0x1900f8090 <_objc_msgSend$zone+0xfc18d0>
+18f09c30c:     	mov	x0, x21
+18f09c310:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfc1940>
+18f09c314:     	str	x0, [sp, #0x20]
+18f09c318:     	mov	x0, x21
+18f09c31c:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfc1940>
+18f09c320:     	cbz	x0, 0x18f09c8ac <_isPrefsSetInputSourceEnabled+0x6ac>
+18f09c324:     	ldr	x19, [x22]
+18f09c328:     	bl	0x18ef264cc <_OUTLINED_FUNCTION_19>
+18f09c32c:     	mov	x0, x19
+18f09c330:     	mov	x1, #0x0                ; =0
+18f09c334:     	bl	0x1900f80e0 <_objc_msgSend$zone+0xfc1920>
+18f09c338:     	cbz	x0, 0x18f09c8ac <_isPrefsSetInputSourceEnabled+0x6ac>
+18f09c33c:     	mov	x23, x0
+18f09c340:     	str	x19, [sp, #0x30]
+18f09c344:     	mov	x0, x21
+18f09c348:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfc1940>
+18f09c34c:     	cmp	x0, #0x1
+18f09c350:     	b.lt	0x18f09c3bc <_isPrefsSetInputSourceEnabled+0x1bc>
+18f09c354:     	mov	x19, x0
+18f09c358:     	mov	x20, #0x0               ; =0
+18f09c35c:     	adrp	x22, 0x1e2e90000 <_ShowHideProcess+0x1ae03ef16>
+18f09c360:     	add	x22, x22, #0xa80
+18f09c364:     	adrp	x24, 0x1e2e91000 <_ShowHideProcess+0x1ae03ff16>
+18f09c368:     	add	x24, x24, #0x500
+18f09c36c:     	adrp	x25, 0x1e2e8f000 <_ShowHideProcess+0x1ae03df16>
+18f09c370:     	add	x25, x25, #0x580
+18f09c374:     	mov	x0, x21
+18f09c378:     	mov	x1, x20
+18f09c37c:     	bl	0x1900f8120 <_objc_msgSend$zone+0xfc1960>
+18f09c380:     	mov	x26, x0
+18f09c384:     	mov	x1, x22
+18f09c388:     	bl	0x1900f8240 <_objc_msgSend$zone+0xfc1a80>
+18f09c38c:     	mov	x1, x24
+18f09c390:     	bl	0x190103110 <_objc_msgSend$zone+0xfcc950>
+18f09c394:     	cbz	w0, 0x18f09c3b0 <_isPrefsSetInputSourceEnabled+0x1b0>
+18f09c398:     	mov	x0, x26
+18f09c39c:     	mov	x1, x25
+18f09c3a0:     	bl	0x1900f8240 <_objc_msgSend$zone+0xfc1a80>
+18f09c3a4:     	mov	x1, x0
+18f09c3a8:     	mov	x0, x23
+18f09c3ac:     	bl	0x1900f8090 <_objc_msgSend$zone+0xfc18d0>
+18f09c3b0:     	add	x20, x20, #0x1
+18f09c3b4:     	cmp	x19, x20
+18f09c3b8:     	b.ne	0x18f09c374 <_isPrefsSetInputSourceEnabled+0x174>
+18f09c3bc:     	mov	x0, x21
+18f09c3c0:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfc1940>
+18f09c3c4:     	cmp	x0, #0x1
+18f09c3c8:     	b.lt	0x18f09c784 <_isPrefsSetInputSourceEnabled+0x584>
+18f09c3cc:     	stp	x23, xzr, [sp, #0x38]
+18f09c3d0:     	str	x28, [sp, #0x18]
+18f09c3d4:     	str	w27, [sp, #0xc]
+18f09c3d8:     	add	x23, x0, #0x1
+18f09c3dc:     	adrp	x19, 0x1e2e90000 <_ShowHideProcess+0x1ae03ef16>
+18f09c3e0:     	add	x19, x19, #0xa80
+18f09c3e4:     	adrp	x20, 0x1e2e8f000 <_ShowHideProcess+0x1ae03df16>
+18f09c3e8:     	add	x20, x20, #0x5a0
+18f09c3ec:     	adrp	x26, 0x1e0160000 <_objc_msgSend$zone+0x51029840>
+18f09c3f0:     	ldr	x26, [x26, #0x638]
+18f09c3f4:     	adrp	x27, 0x1e2e8f000 <_ShowHideProcess+0x1ae03df16>
+18f09c3f8:     	add	x27, x27, #0x580
+18f09c3fc:     	adrp	x28, 0x1e0160000 <_objc_msgSend$zone+0x51029840>
+18f09c400:     	ldr	x28, [x28, #0x608]
+18f09c404:     	sub	x1, x23, #0x2
+18f09c408:     	mov	x0, x21
+18f09c40c:     	bl	0x1900f8120 <_objc_msgSend$zone+0xfc1960>
+18f09c410:     	mov	x22, x0
+18f09c414:     	mov	x1, x19
+18f09c418:     	bl	0x1900f8240 <_objc_msgSend$zone+0xfc1a80>
+18f09c41c:     	mov	x1, x20
+18f09c420:     	bl	0x190103110 <_objc_msgSend$zone+0xfcc950>
+18f09c424:     	cbz	w0, 0x18f09c4e8 <_isPrefsSetInputSourceEnabled+0x2e8>
+18f09c428:     	mov	x0, x22
+18f09c42c:     	mov	x1, x27
+18f09c430:     	bl	0x1900f8240 <_objc_msgSend$zone+0xfc1a80>
+18f09c434:     	mov	x25, x0
+18f09c438:     	ldr	x24, [sp, #0x38]
+18f09c43c:     	mov	x0, x24
+18f09c440:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfc1940>
+18f09c444:     	mov	x2, x0
+18f09c448:     	mov	x0, x24
+18f09c44c:     	mov	x1, #0x0                ; =0
+18f09c450:     	mov	x3, x25
+18f09c454:     	bl	0x190102e00 <_objc_msgSend$zone+0xfcc640>
+18f09c458:     	cmn	x0, #0x1
+18f09c45c:     	b.ne	0x18f09c4e8 <_isPrefsSetInputSourceEnabled+0x2e8>
+18f09c460:     	str	xzr, [sp, #0x48]
+18f09c464:     	mov	x0, x22
+18f09c468:     	mov	x1, x20
+18f09c46c:     	bl	0x1900f8240 <_objc_msgSend$zone+0xfc1a80>
+18f09c470:     	mov	x22, x0
+18f09c474:     	ldr	x0, [sp, #0x40]
+18f09c478:     	cbnz	x0, 0x18f09c498 <_isPrefsSetInputSourceEnabled+0x298>
+18f09c47c:     	ldr	x0, [sp, #0x30]
+18f09c480:     	mov	x1, #0x0                ; =0
+18f09c484:     	adrp	x2, 0x1e0160000 <_objc_msgSend$zone+0x51029840>
+18f09c488:     	ldr	x2, [x2, #0x628]
+18f09c48c:     	mov	x3, x26
+18f09c490:     	bl	0x1900f81f0 <_objc_msgSend$zone+0xfc1a30>
+18f09c494:     	cbz	x0, 0x18f09c988 <_isPrefsSetInputSourceEnabled+0x788>
+18f09c498:     	add	x2, sp, #0x48
+18f09c49c:     	str	x0, [sp, #0x40]
+18f09c4a0:     	mov	x1, x25
+18f09c4a4:     	bl	0x1900f8250 <_objc_msgSend$zone+0xfc1a90>
+18f09c4a8:     	cbnz	w0, 0x18f09c4dc <_isPrefsSetInputSourceEnabled+0x2dc>
+18f09c4ac:     	ldr	x0, [sp, #0x30]
+18f09c4b0:     	mov	x1, #0x0                ; =0
+18f09c4b4:     	mov	x2, x28
+18f09c4b8:     	bl	0x1900f80e0 <_objc_msgSend$zone+0xfc1920>
+18f09c4bc:     	str	x0, [sp, #0x48]
+18f09c4c0:     	cbz	x0, 0x18f09c98c <_isPrefsSetInputSourceEnabled+0x78c>
+18f09c4c4:     	mov	x2, x0
+18f09c4c8:     	ldr	x0, [sp, #0x40]
+18f09c4cc:     	mov	x1, x25
+18f09c4d0:     	bl	0x1900f8280 <_objc_msgSend$zone+0xfc1ac0>
+18f09c4d4:     	ldr	x0, [sp, #0x48]
+18f09c4d8:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfc1bb0>
+18f09c4dc:     	ldr	x0, [sp, #0x48]
+18f09c4e0:     	mov	x1, x22
+18f09c4e4:     	bl	0x1900f8090 <_objc_msgSend$zone+0xfc18d0>
+18f09c4e8:     	sub	x23, x23, #0x1
+18f09c4ec:     	cmp	x23, #0x1
+18f09c4f0:     	b.hi	0x18f09c404 <_isPrefsSetInputSourceEnabled+0x204>
+18f09c4f4:     	ldr	x0, [sp, #0x40]
+18f09c4f8:     	cbz	x0, 0x18f09c9b4 <_isPrefsSetInputSourceEnabled+0x7b4>
+18f09c4fc:     	bl	0x1900f8210 <_objc_msgSend$zone+0xfc1a50>
+18f09c500:     	ldr	x28, [sp, #0x18]
+18f09c504:     	ldr	x25, [sp, #0x30]
+18f09c508:     	cbz	x0, 0x18f09c9a0 <_isPrefsSetInputSourceEnabled+0x7a0>
+18f09c50c:     	mov	x19, x0
+18f09c510:     	bl	0x18ef263d0 <_OUTLINED_FUNCTION_3>
+18f09c514:     	mov	w1, #0x8                ; =8
+18f09c518:     	bl	0x1900f9fa0 <_objc_msgSend$zone+0xfc37e0>
+18f09c51c:     	cbz	x0, 0x18f09c9a0 <_isPrefsSetInputSourceEnabled+0x7a0>
+18f09c520:     	mov	x24, x0
+18f09c524:     	str	x21, [sp, #0x10]
+18f09c528:     	ldr	x0, [sp, #0x40]
+18f09c52c:     	mov	x1, x24
+18f09c530:     	mov	x2, #0x0                ; =0
+18f09c534:     	bl	0x1900f8220 <_objc_msgSend$zone+0xfc1a60>
+18f09c538:     	cmp	x19, #0x1
+18f09c53c:     	str	x24, [sp, #0x28]
+18f09c540:     	b.lt	0x18f09c78c <_isPrefsSetInputSourceEnabled+0x58c>
+18f09c544:     	mov	x23, #0x0               ; =0
+18f09c548:     	adrp	x22, 0x1e2e90000 <_ShowHideProcess+0x1ae03ef16>
+18f09c54c:     	add	x22, x22, #0x300
+18f09c550:     	mov	x21, x19
+18f09c554:     	ldr	x27, [x24, x23, lsl #3]
+18f09c558:     	mov	x0, x27
+18f09c55c:     	bl	0x18ef1e854 <_islcCreateInputMethodURLFromBundleID>
+18f09c560:     	cbz	x0, 0x18f09c888 <_isPrefsSetInputSourceEnabled+0x688>
+18f09c564:     	mov	x20, x0
+18f09c568:     	mov	x1, x27
+18f09c56c:     	bl	0x18f09af38 <_islcCopyInputModeInfo_NoLoad>
+18f09c570:     	mov	x19, x0
+18f09c574:     	mov	x0, x20
+18f09c578:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfc1bb0>
+18f09c57c:     	cbz	x19, 0x18f09c758 <_isPrefsSetInputSourceEnabled+0x558>
+18f09c580:     	mov	x0, x19
+18f09c584:     	bl	0x1900f8210 <_objc_msgSend$zone+0xfc1a50>
+18f09c588:     	mov	x28, x0
+18f09c58c:     	mov	w1, #0x8                ; =8
+18f09c590:     	bl	0x18ef263d0 <_OUTLINED_FUNCTION_3>
+18f09c594:     	bl	0x1900f9fa0 <_objc_msgSend$zone+0xfc37e0>
+18f09c598:     	cbz	x0, 0x18f09c888 <_isPrefsSetInputSourceEnabled+0x688>
+18f09c59c:     	mov	x26, x0
+18f09c5a0:     	mov	x0, x19
+18f09c5a4:     	mov	x1, x26
+18f09c5a8:     	mov	x2, #0x0                ; =0
+18f09c5ac:     	bl	0x1900f8220 <_objc_msgSend$zone+0xfc1a60>
+18f09c5b0:     	cmp	x28, #0x1
+18f09c5b4:     	b.lt	0x18f09c738 <_isPrefsSetInputSourceEnabled+0x538>
+18f09c5b8:     	mov	x20, #0x0               ; =0
+18f09c5bc:     	mov	x24, #0x0               ; =0
+18f09c5c0:     	str	xzr, [sp, #0x48]
+18f09c5c4:     	ldr	x1, [x26, x24, lsl #3]
+18f09c5c8:     	mov	x0, x19
+18f09c5cc:     	bl	0x1900f8240 <_objc_msgSend$zone+0xfc1a80>
+18f09c5d0:     	add	x2, sp, #0x48
+18f09c5d4:     	mov	x1, x22
+18f09c5d8:     	bl	0x1900f8250 <_objc_msgSend$zone+0xfc1a90>
+18f09c5dc:     	cbz	w0, 0x18f09c614 <_isPrefsSetInputSourceEnabled+0x414>
+18f09c5e0:     	ldr	x0, [sp, #0x48]
+18f09c5e4:     	bl	0x1900f8160 <_objc_msgSend$zone+0xfc19a0>
+18f09c5e8:     	cbz	w0, 0x18f09c614 <_isPrefsSetInputSourceEnabled+0x414>
+18f09c5ec:     	cbnz	x20, 0x18f09c608 <_isPrefsSetInputSourceEnabled+0x408>
+18f09c5f0:     	mov	x0, x25
+18f09c5f4:     	mov	x1, #0x0                ; =0
+18f09c5f8:     	bl	0x18ef264cc <_OUTLINED_FUNCTION_19>
+18f09c5fc:     	bl	0x1900f80e0 <_objc_msgSend$zone+0xfc1920>
+18f09c600:     	mov	x20, x0
+18f09c604:     	cbz	x0, 0x18f09c884 <_isPrefsSetInputSourceEnabled+0x684>
+18f09c608:     	ldr	x1, [x26, x24, lsl #3]
+18f09c60c:     	mov	x0, x20
+18f09c610:     	bl	0x1900f8090 <_objc_msgSend$zone+0xfc18d0>
+18f09c614:     	add	x24, x24, #0x1
+18f09c618:     	subs	x28, x28, #0x1
+18f09c61c:     	b.ne	0x18f09c5c0 <_isPrefsSetInputSourceEnabled+0x3c0>
+18f09c620:     	ldr	x24, [sp, #0x28]
+18f09c624:     	cbz	x20, 0x18f09c738 <_isPrefsSetInputSourceEnabled+0x538>
+18f09c628:     	ldr	x1, [x24, x23, lsl #3]
+18f09c62c:     	ldr	x0, [sp, #0x40]
+18f09c630:     	bl	0x1900f8240 <_objc_msgSend$zone+0xfc1a80>
+18f09c634:     	cbz	x0, 0x18f09c714 <_isPrefsSetInputSourceEnabled+0x514>
+18f09c638:     	mov	x28, x0
+18f09c63c:     	mov	x0, x20
+18f09c640:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfc1940>
+18f09c644:     	mov	x24, x0
+18f09c648:     	mov	x0, x28
+18f09c64c:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfc1940>
+18f09c650:     	cmp	x24, x0
+18f09c654:     	b.ne	0x18f09c714 <_isPrefsSetInputSourceEnabled+0x514>
+18f09c658:     	mov	x0, x20
+18f09c65c:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfc1940>
+18f09c660:     	bl	0x18ef26518 <_OUTLINED_FUNCTION_22>
+18f09c664:     	cbz	x0, 0x18f09c714 <_isPrefsSetInputSourceEnabled+0x514>
+18f09c668:     	mov	x24, x0
+18f09c66c:     	mov	x0, x20
+18f09c670:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfc1940>
+18f09c674:     	mov	x2, x0
+18f09c678:     	mov	x0, x20
+18f09c67c:     	mov	x1, #0x0                ; =0
+18f09c680:     	mov	x3, x24
+18f09c684:     	bl	0x190102e20 <_objc_msgSend$zone+0xfcc660>
+18f09c688:     	mov	x0, x20
+18f09c68c:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfc1940>
+18f09c690:     	bl	0x18ef264f4 <_OUTLINED_FUNCTION_21>
+18f09c694:     	mov	x25, x0
+18f09c698:     	mov	x0, x24
+18f09c69c:     	bl	0x1900f9dc0 <_objc_msgSend$zone+0xfc3600>
+18f09c6a0:     	cbz	x25, 0x18f09c714 <_isPrefsSetInputSourceEnabled+0x514>
+18f09c6a4:     	mov	x0, x28
+18f09c6a8:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfc1940>
+18f09c6ac:     	bl	0x18ef26518 <_OUTLINED_FUNCTION_22>
+18f09c6b0:     	cbz	x0, 0x18f09c778 <_isPrefsSetInputSourceEnabled+0x578>
+18f09c6b4:     	mov	x24, x0
+18f09c6b8:     	mov	x0, x28
+18f09c6bc:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfc1940>
+18f09c6c0:     	mov	x2, x0
+18f09c6c4:     	mov	x0, x28
+18f09c6c8:     	mov	x1, #0x0                ; =0
+18f09c6cc:     	mov	x3, x24
+18f09c6d0:     	bl	0x190102e20 <_objc_msgSend$zone+0xfcc660>
+18f09c6d4:     	mov	x0, x28
+18f09c6d8:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfc1940>
+18f09c6dc:     	bl	0x18ef264f4 <_OUTLINED_FUNCTION_21>
+18f09c6e0:     	mov	x28, x0
+18f09c6e4:     	mov	x0, x24
+18f09c6e8:     	bl	0x1900f9dc0 <_objc_msgSend$zone+0xfc3600>
+18f09c6ec:     	cbz	x28, 0x18f09c778 <_isPrefsSetInputSourceEnabled+0x578>
+18f09c6f0:     	mov	x0, x25
+18f09c6f4:     	mov	x1, x28
+18f09c6f8:     	bl	0x190103110 <_objc_msgSend$zone+0xfcc950>
+18f09c6fc:     	mov	x24, x0
+18f09c700:     	mov	x0, x25
+18f09c704:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfc1bb0>
+18f09c708:     	mov	x0, x28
+18f09c70c:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfc1bb0>
+18f09c710:     	cbnz	w24, 0x18f09c720 <_isPrefsSetInputSourceEnabled+0x520>
+18f09c714:     	ldr	x0, [sp, #0x40]
+18f09c718:     	mov	x1, x27
+18f09c71c:     	bl	0x1900f8260 <_objc_msgSend$zone+0xfc1aa0>
+18f09c720:     	mov	x0, x26
+18f09c724:     	bl	0x1900f9dc0 <_objc_msgSend$zone+0xfc3600>
+18f09c728:     	mov	x0, x20
+18f09c72c:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfc1bb0>
+18f09c730:     	ldp	x24, x25, [sp, #0x28]
+18f09c734:     	b	0x18f09c74c <_isPrefsSetInputSourceEnabled+0x54c>
+18f09c738:     	ldr	x0, [sp, #0x40]
+18f09c73c:     	mov	x1, x27
+18f09c740:     	bl	0x1900f8260 <_objc_msgSend$zone+0xfc1aa0>
+18f09c744:     	mov	x0, x26
+18f09c748:     	bl	0x1900f9dc0 <_objc_msgSend$zone+0xfc3600>
+18f09c74c:     	mov	x0, x19
+18f09c750:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfc1bb0>
+18f09c754:     	b	0x18f09c764 <_isPrefsSetInputSourceEnabled+0x564>
+18f09c758:     	ldr	x0, [sp, #0x40]
+18f09c75c:     	mov	x1, x27
+18f09c760:     	bl	0x1900f8260 <_objc_msgSend$zone+0xfc1aa0>
+18f09c764:     	add	x23, x23, #0x1
+18f09c768:     	mov	x19, x21
+18f09c76c:     	cmp	x23, x21
+18f09c770:     	b.ne	0x18f09c550 <_isPrefsSetInputSourceEnabled+0x350>
+18f09c774:     	b	0x18f09c78c <_isPrefsSetInputSourceEnabled+0x58c>
+18f09c778:     	mov	x0, x25
+18f09c77c:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfc1bb0>
+18f09c780:     	b	0x18f09c714 <_isPrefsSetInputSourceEnabled+0x514>
+18f09c784:     	mov	x0, x23
+18f09c788:     	b	0x18f09c8a8 <_isPrefsSetInputSourceEnabled+0x6a8>
+18f09c78c:     	ldr	x0, [sp, #0x40]
+18f09c790:     	bl	0x1900f8210 <_objc_msgSend$zone+0xfc1a50>
+18f09c794:     	mov	x19, x0
+18f09c798:     	mov	w1, #0x8                ; =8
+18f09c79c:     	bl	0x18ef263d0 <_OUTLINED_FUNCTION_3>
+18f09c7a0:     	bl	0x1900f9fa0 <_objc_msgSend$zone+0xfc37e0>
+18f09c7a4:     	cbz	x0, 0x18f09c888 <_isPrefsSetInputSourceEnabled+0x688>
+18f09c7a8:     	mov	x20, x0
+18f09c7ac:     	ldr	x0, [sp, #0x40]
+18f09c7b0:     	mov	x1, x20
+18f09c7b4:     	mov	x2, #0x0                ; =0
+18f09c7b8:     	bl	0x1900f8220 <_objc_msgSend$zone+0xfc1a60>
+18f09c7bc:     	adrp	x3, 0x1e0160000 <_objc_msgSend$zone+0x51029840>
+18f09c7c0:     	ldr	x3, [x3, #0x608]
+18f09c7c4:     	mov	x0, x25
+18f09c7c8:     	mov	x1, x20
+18f09c7cc:     	mov	x2, x19
+18f09c7d0:     	bl	0x1900f80c0 <_objc_msgSend$zone+0xfc1900>
+18f09c7d4:     	mov	x19, x0
+18f09c7d8:     	mov	x0, x20
+18f09c7dc:     	bl	0x1900f9dc0 <_objc_msgSend$zone+0xfc3600>
+18f09c7e0:     	cbz	x19, 0x18f09c888 <_isPrefsSetInputSourceEnabled+0x688>
+18f09c7e4:     	ldr	x21, [sp, #0x10]
+18f09c7e8:     	mov	x0, x21
+18f09c7ec:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfc1940>
+18f09c7f0:     	cmp	x0, #0x1
+18f09c7f4:     	b.lt	0x18f09c87c <_isPrefsSetInputSourceEnabled+0x67c>
+18f09c7f8:     	add	x23, x0, #0x1
+18f09c7fc:     	adrp	x20, 0x1e2e90000 <_ShowHideProcess+0x1ae03ef16>
+18f09c800:     	add	x20, x20, #0xa80
+18f09c804:     	adrp	x22, 0x1e2e8f000 <_ShowHideProcess+0x1ae03df16>
+18f09c808:     	add	x22, x22, #0x5a0
+18f09c80c:     	adrp	x25, 0x1e2e8f000 <_ShowHideProcess+0x1ae03df16>
+18f09c810:     	add	x25, x25, #0x580
+18f09c814:     	sub	x26, x23, #0x2
+18f09c818:     	mov	x0, x21
+18f09c81c:     	mov	x1, x26
+18f09c820:     	bl	0x1900f8120 <_objc_msgSend$zone+0xfc1960>
+18f09c824:     	mov	x24, x0
+18f09c828:     	mov	x1, x20
+18f09c82c:     	bl	0x1900f8240 <_objc_msgSend$zone+0xfc1a80>
+18f09c830:     	mov	x1, x22
+18f09c834:     	bl	0x190103110 <_objc_msgSend$zone+0xfcc950>
+18f09c838:     	cbz	w0, 0x18f09c870 <_isPrefsSetInputSourceEnabled+0x670>
+18f09c83c:     	mov	x0, x24
+18f09c840:     	mov	x1, x25
+18f09c844:     	bl	0x1900f8240 <_objc_msgSend$zone+0xfc1a80>
+18f09c848:     	mov	x24, x0
+18f09c84c:     	mov	x0, x19
+18f09c850:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfc1940>
+18f09c854:     	bl	0x18ef26430 <_OUTLINED_FUNCTION_9>
+18f09c858:     	mov	x3, x24
+18f09c85c:     	bl	0x1900f80b0 <_objc_msgSend$zone+0xfc18f0>
+18f09c860:     	cbz	w0, 0x18f09c870 <_isPrefsSetInputSourceEnabled+0x670>
+18f09c864:     	mov	x0, x21
+18f09c868:     	mov	x1, x26
+18f09c86c:     	bl	0x1900f8130 <_objc_msgSend$zone+0xfc1970>
+18f09c870:     	sub	x23, x23, #0x1
+18f09c874:     	cmp	x23, #0x1
+18f09c878:     	b.hi	0x18f09c814 <_isPrefsSetInputSourceEnabled+0x614>
+18f09c87c:     	mov	x0, x19
+18f09c880:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfc1bb0>
+18f09c884:     	ldr	x24, [sp, #0x28]
+18f09c888:     	mov	x0, x24
+18f09c88c:     	bl	0x1900f9dc0 <_objc_msgSend$zone+0xfc3600>
+18f09c890:     	ldr	w27, [sp, #0xc]
+18f09c894:     	ldp	x21, x28, [sp, #0x10]
+18f09c898:     	ldr	x0, [sp, #0x38]
+18f09c89c:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfc1bb0>
+18f09c8a0:     	ldr	x0, [sp, #0x40]
+18f09c8a4:     	cbz	x0, 0x18f09c8ac <_isPrefsSetInputSourceEnabled+0x6ac>
+18f09c8a8:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfc1bb0>
+18f09c8ac:     	bl	0x18ef254f8 <_isRecoveryOS>
+18f09c8b0:     	bl	0x18ef26560 <_OUTLINED_FUNCTION_26>
+18f09c8b4:     	ldr	x8, [x8, #0x4a0]
+18f09c8b8:     	adrp	x9, 0x1e0160000 <_objc_msgSend$zone+0x51029840>
+18f09c8bc:     	ldr	x9, [x9, #0x4c8]
+18f09c8c0:     	csel	x8, x9, x8, eq
+18f09c8c4:     	ldr	x19, [x8]
+18f09c8c8:     	cbnz	w27, 0x18f09c8e0 <_isPrefsSetInputSourceEnabled+0x6e0>
+18f09c8cc:     	adrp	x23, 0x1e2e8e000 <_ShowHideProcess+0x1ae03cf16>
+18f09c8d0:     	add	x23, x23, #0xe00
+18f09c8d4:     	bl	0x18ef96594 <_HLTBGetBundleIDName>
+18f09c8d8:     	mov	x20, x0
+18f09c8dc:     	b	0x18f09c8f0 <_isPrefsSetInputSourceEnabled+0x6f0>
+18f09c8e0:     	adrp	x20, 0x1e2e91000 <_ShowHideProcess+0x1ae03ff16>
+18f09c8e4:     	add	x20, x20, #0xc40
+18f09c8e8:     	adrp	x23, 0x1e2e91000 <_ShowHideProcess+0x1ae03ff16>
+18f09c8ec:     	add	x23, x23, #0xc60
+18f09c8f0:     	ldr	x8, [sp, #0x20]
+18f09c8f4:     	cmp	x8, #0x0
+18f09c8f8:     	csel	x1, xzr, x21, eq
+18f09c8fc:     	bl	0x18ef263e4 <_OUTLINED_FUNCTION_4>
+18f09c900:     	ldr	x22, [x8]
+18f09c904:     	mov	x0, x23
+18f09c908:     	mov	x2, x20
+18f09c90c:     	mov	x3, x19
+18f09c910:     	mov	x4, x22
+18f09c914:     	mov	x5, x27
+18f09c918:     	mov	w6, #0x1                ; =1
+18f09c91c:     	bl	0x18ef24e58 <_TIS_CFPreferencesSetValue>
+18f09c920:     	adrp	x8, 0x1ed945000 <__MergedGlobals+0xb8>
+18f09c924:     	ldr	x8, [x8, #0x8f0]
+18f09c928:     	cmn	x8, #0x1
+18f09c92c:     	b.ne	0x18f09c998 <_isPrefsSetInputSourceEnabled+0x798>
+18f09c930:     	adrp	x8, 0x1ed945000 <__MergedGlobals+0xb8>
+18f09c934:     	ldrb	w8, [x8, #0x8d4]
+18f09c938:     	cbz	w8, 0x18f09c94c <_isPrefsSetInputSourceEnabled+0x74c>
+18f09c93c:     	mov	x0, x20
+18f09c940:     	mov	x1, x19
+18f09c944:     	mov	x2, x22
+18f09c948:     	bl	0x190123d60 <_objc_msgSend$zone+0xfed5a0>
+18f09c94c:     	bl	0x18f09c014 <_isPrefsInvalidateEnabledInputSources>
+18f09c950:     	cbz	x28, 0x18f09c95c <_isPrefsSetInputSourceEnabled+0x75c>
+18f09c954:     	mov	x0, x28
+18f09c958:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfc1bb0>
+18f09c95c:     	cbz	x21, 0x18f09c968 <_isPrefsSetInputSourceEnabled+0x768>
+18f09c960:     	mov	x0, x21
+18f09c964:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfc1bb0>
+18f09c968:     	ldp	x29, x30, [sp, #0xa0]
+18f09c96c:     	ldp	x20, x19, [sp, #0x90]
+18f09c970:     	ldp	x22, x21, [sp, #0x80]
+18f09c974:     	ldp	x24, x23, [sp, #0x70]
+18f09c978:     	ldp	x26, x25, [sp, #0x60]
+18f09c97c:     	ldp	x28, x27, [sp, #0x50]
+18f09c980:     	add	sp, sp, #0xb0
+18f09c984:     	retab
+18f09c988:     	str	xzr, [sp, #0x40]
+18f09c98c:     	ldr	w27, [sp, #0xc]
+18f09c990:     	ldr	x28, [sp, #0x18]
+18f09c994:     	b	0x18f09c898 <_isPrefsSetInputSourceEnabled+0x698>
+18f09c998:     	bl	0x18ef26594 <_OUTLINED_FUNCTION_29>
+18f09c99c:     	b	0x18f09c930 <_isPrefsSetInputSourceEnabled+0x730>
+18f09c9a0:     	ldr	x0, [sp, #0x38]
+18f09c9a4:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfc1bb0>
+18f09c9a8:     	ldr	w27, [sp, #0xc]
+18f09c9ac:     	ldr	x0, [sp, #0x40]
+18f09c9b0:     	b	0x18f09c8a8 <_isPrefsSetInputSourceEnabled+0x6a8>
+18f09c9b4:     	ldr	x0, [sp, #0x38]
+18f09c9b8:     	ldr	w27, [sp, #0xc]
+18f09c9bc:     	ldr	x28, [sp, #0x18]
+18f09c9c0:     	b	0x18f09c8a8 <_isPrefsSetInputSourceEnabled+0x6a8>
+
+== 26B118 disassembly (extracted Binaries/HIToolbox) ==
+000000018f0a202c <_isPrefsSetInputSourceEnabled>:
+18f0a202c:     	pacibsp
+18f0a2030:     	sub	sp, sp, #0xb0
+18f0a2034:     	stp	x28, x27, [sp, #0x50]
+18f0a2038:     	stp	x26, x25, [sp, #0x60]
+18f0a203c:     	stp	x24, x23, [sp, #0x70]
+18f0a2040:     	stp	x22, x21, [sp, #0x80]
+18f0a2044:     	stp	x20, x19, [sp, #0x90]
+18f0a2048:     	stp	x29, x30, [sp, #0xa0]
+18f0a204c:     	add	x29, sp, #0xa0
+18f0a2050:     	mov	x27, x2
+18f0a2054:     	mov	x20, x1
+18f0a2058:     	mov	x19, x0
+18f0a205c:     	bl	0x18f0a27f0 <_isPrefsGetInputSourceIsEnabled>
+18f0a2060:     	cmp	w0, w20
+18f0a2064:     	b.eq	0x18f0a2794 <_isPrefsSetInputSourceEnabled+0x768>
+18f0a2068:     	adrp	x22, 0x1e015c000 <_objc_msgSend$zone+0x5101f3e0>
+18f0a206c:     	ldr	x22, [x22, #0x78]
+18f0a2070:     	cbnz	w27, 0x18f0a20a0 <_isPrefsSetInputSourceEnabled+0x74>
+18f0a2074:     	mov	w0, #0x0                ; =0
+18f0a2078:     	mov	x1, #0x0                ; =0
+18f0a207c:     	bl	0x18ef2a410 <_CopyInputSourceEnabledPrefs>
+18f0a2080:     	mov	x28, x0
+18f0a2084:     	cbnz	x0, 0x18f0a20c8 <_isPrefsSetInputSourceEnabled+0x9c>
+18f0a2088:     	bl	0x18ef296a0 <_GetInputSourceEnabledPrefsIncludingThirdParty>
+18f0a208c:     	cbz	x0, 0x18f0a20b4 <_isPrefsSetInputSourceEnabled+0x88>
+18f0a2090:     	mov	x1, x0
+18f0a2094:     	mov	x0, #0x0                ; =0
+18f0a2098:     	bl	0x1900f80d0 <_objc_msgSend$zone+0xfbb4b0>
+18f0a209c:     	b	0x18f0a20ac <_isPrefsSetInputSourceEnabled+0x80>
+18f0a20a0:     	mov	w0, #0x1                ; =1
+18f0a20a4:     	mov	x1, #0x0                ; =0
+18f0a20a8:     	bl	0x18ef2a410 <_CopyInputSourceEnabledPrefs>
+18f0a20ac:     	mov	x28, x0
+18f0a20b0:     	cbnz	x0, 0x18f0a20c8 <_isPrefsSetInputSourceEnabled+0x9c>
+18f0a20b4:     	ldr	x0, [x22]
+18f0a20b8:     	bl	0x18ef2b4cc <_OUTLINED_FUNCTION_19>
+18f0a20bc:     	mov	x1, #0x0                ; =0
+18f0a20c0:     	bl	0x1900f80e0 <_objc_msgSend$zone+0xfbb4c0>
+18f0a20c4:     	mov	x28, x0
+18f0a20c8:     	mov	x0, x28
+18f0a20cc:     	mov	x1, x19
+18f0a20d0:     	bl	0x18f0a2918 <_CheckCreateDefaultEnabledInputModes>
+18f0a20d4:     	mov	x1, x0
+18f0a20d8:     	mov	x0, x28
+18f0a20dc:     	mov	w2, #0x1                ; =1
+18f0a20e0:     	bl	0x18ef2a21c <_CreateMergedPrefsDescriptorArrays>
+18f0a20e4:     	mov	x21, x0
+18f0a20e8:     	cbz	x0, 0x18f0a2778 <_isPrefsSetInputSourceEnabled+0x74c>
+18f0a20ec:     	mov	x0, x21
+18f0a20f0:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfbb4e0>
+18f0a20f4:     	mov	x2, x0
+18f0a20f8:     	mov	x0, x21
+18f0a20fc:     	mov	x1, #0x0                ; =0
+18f0a2100:     	mov	x3, x19
+18f0a2104:     	bl	0x190102e10 <_objc_msgSend$zone+0xfc61f0>
+18f0a2108:     	mov	x1, x0
+18f0a210c:     	cbnz	w20, 0x18f0a2124 <_isPrefsSetInputSourceEnabled+0xf8>
+18f0a2110:     	cmn	x1, #0x1
+18f0a2114:     	b.eq	0x18f0a2138 <_isPrefsSetInputSourceEnabled+0x10c>
+18f0a2118:     	mov	x0, x21
+18f0a211c:     	bl	0x1900f8130 <_objc_msgSend$zone+0xfbb510>
+18f0a2120:     	b	0x18f0a2138 <_isPrefsSetInputSourceEnabled+0x10c>
+18f0a2124:     	cmn	x1, #0x1
+18f0a2128:     	b.ne	0x18f0a2138 <_isPrefsSetInputSourceEnabled+0x10c>
+18f0a212c:     	mov	x0, x21
+18f0a2130:     	mov	x1, x19
+18f0a2134:     	bl	0x1900f8090 <_objc_msgSend$zone+0xfbb470>
+18f0a2138:     	mov	x0, x21
+18f0a213c:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfbb4e0>
+18f0a2140:     	str	x0, [sp, #0x20]
+18f0a2144:     	mov	x0, x21
+18f0a2148:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfbb4e0>
+18f0a214c:     	cbz	x0, 0x18f0a26d8 <_isPrefsSetInputSourceEnabled+0x6ac>
+18f0a2150:     	ldr	x19, [x22]
+18f0a2154:     	bl	0x18ef2b4cc <_OUTLINED_FUNCTION_19>
+18f0a2158:     	mov	x0, x19
+18f0a215c:     	mov	x1, #0x0                ; =0
+18f0a2160:     	bl	0x1900f80e0 <_objc_msgSend$zone+0xfbb4c0>
+18f0a2164:     	cbz	x0, 0x18f0a26d8 <_isPrefsSetInputSourceEnabled+0x6ac>
+18f0a2168:     	mov	x23, x0
+18f0a216c:     	str	x19, [sp, #0x30]
+18f0a2170:     	mov	x0, x21
+18f0a2174:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfbb4e0>
+18f0a2178:     	cmp	x0, #0x1
+18f0a217c:     	b.lt	0x18f0a21e8 <_isPrefsSetInputSourceEnabled+0x1bc>
+18f0a2180:     	mov	x19, x0
+18f0a2184:     	mov	x20, #0x0               ; =0
+18f0a2188:     	adrp	x22, 0x1e2e88000 <_ShowHideProcess+0x1adee1e65>
+18f0a218c:     	add	x22, x22, #0x750
+18f0a2190:     	adrp	x24, 0x1e2e89000 <_ShowHideProcess+0x1adee2e65>
+18f0a2194:     	add	x24, x24, #0x1d0
+18f0a2198:     	adrp	x25, 0x1e2e87000 <_ShowHideProcess+0x1adee0e65>
+18f0a219c:     	add	x25, x25, #0x250
+18f0a21a0:     	mov	x0, x21
+18f0a21a4:     	mov	x1, x20
+18f0a21a8:     	bl	0x1900f8120 <_objc_msgSend$zone+0xfbb500>
+18f0a21ac:     	mov	x26, x0
+18f0a21b0:     	mov	x1, x22
+18f0a21b4:     	bl	0x1900f8240 <_objc_msgSend$zone+0xfbb620>
+18f0a21b8:     	mov	x1, x24
+18f0a21bc:     	bl	0x190103120 <_objc_msgSend$zone+0xfc6500>
+18f0a21c0:     	cbz	w0, 0x18f0a21dc <_isPrefsSetInputSourceEnabled+0x1b0>
+18f0a21c4:     	mov	x0, x26
+18f0a21c8:     	mov	x1, x25
+18f0a21cc:     	bl	0x1900f8240 <_objc_msgSend$zone+0xfbb620>
+18f0a21d0:     	mov	x1, x0
+18f0a21d4:     	mov	x0, x23
+18f0a21d8:     	bl	0x1900f8090 <_objc_msgSend$zone+0xfbb470>
+18f0a21dc:     	add	x20, x20, #0x1
+18f0a21e0:     	cmp	x19, x20
+18f0a21e4:     	b.ne	0x18f0a21a0 <_isPrefsSetInputSourceEnabled+0x174>
+18f0a21e8:     	mov	x0, x21
+18f0a21ec:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfbb4e0>
+18f0a21f0:     	cmp	x0, #0x1
+18f0a21f4:     	b.lt	0x18f0a25b0 <_isPrefsSetInputSourceEnabled+0x584>
+18f0a21f8:     	stp	x23, xzr, [sp, #0x38]
+18f0a21fc:     	str	x28, [sp, #0x18]
+18f0a2200:     	str	w27, [sp, #0xc]
+18f0a2204:     	add	x23, x0, #0x1
+18f0a2208:     	adrp	x19, 0x1e2e88000 <_ShowHideProcess+0x1adee1e65>
+18f0a220c:     	add	x19, x19, #0x750
+18f0a2210:     	adrp	x20, 0x1e2e87000 <_ShowHideProcess+0x1adee0e65>
+18f0a2214:     	add	x20, x20, #0x270
+18f0a2218:     	adrp	x26, 0x1e015c000 <_objc_msgSend$zone+0x5101f3e0>
+18f0a221c:     	ldr	x26, [x26, #0x650]
+18f0a2220:     	adrp	x27, 0x1e2e87000 <_ShowHideProcess+0x1adee0e65>
+18f0a2224:     	add	x27, x27, #0x250
+18f0a2228:     	adrp	x28, 0x1e015c000 <_objc_msgSend$zone+0x5101f3e0>
+18f0a222c:     	ldr	x28, [x28, #0x620]
+18f0a2230:     	sub	x1, x23, #0x2
+18f0a2234:     	mov	x0, x21
+18f0a2238:     	bl	0x1900f8120 <_objc_msgSend$zone+0xfbb500>
+18f0a223c:     	mov	x22, x0
+18f0a2240:     	mov	x1, x19
+18f0a2244:     	bl	0x1900f8240 <_objc_msgSend$zone+0xfbb620>
+18f0a2248:     	mov	x1, x20
+18f0a224c:     	bl	0x190103120 <_objc_msgSend$zone+0xfc6500>
+18f0a2250:     	cbz	w0, 0x18f0a2314 <_isPrefsSetInputSourceEnabled+0x2e8>
+18f0a2254:     	mov	x0, x22
+18f0a2258:     	mov	x1, x27
+18f0a225c:     	bl	0x1900f8240 <_objc_msgSend$zone+0xfbb620>
+18f0a2260:     	mov	x25, x0
+18f0a2264:     	ldr	x24, [sp, #0x38]
+18f0a2268:     	mov	x0, x24
+18f0a226c:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfbb4e0>
+18f0a2270:     	mov	x2, x0
+18f0a2274:     	mov	x0, x24
+18f0a2278:     	mov	x1, #0x0                ; =0
+18f0a227c:     	mov	x3, x25
+18f0a2280:     	bl	0x190102e10 <_objc_msgSend$zone+0xfc61f0>
+18f0a2284:     	cmn	x0, #0x1
+18f0a2288:     	b.ne	0x18f0a2314 <_isPrefsSetInputSourceEnabled+0x2e8>
+18f0a228c:     	str	xzr, [sp, #0x48]
+18f0a2290:     	mov	x0, x22
+18f0a2294:     	mov	x1, x20
+18f0a2298:     	bl	0x1900f8240 <_objc_msgSend$zone+0xfbb620>
+18f0a229c:     	mov	x22, x0
+18f0a22a0:     	ldr	x0, [sp, #0x40]
+18f0a22a4:     	cbnz	x0, 0x18f0a22c4 <_isPrefsSetInputSourceEnabled+0x298>
+18f0a22a8:     	ldr	x0, [sp, #0x30]
+18f0a22ac:     	mov	x1, #0x0                ; =0
+18f0a22b0:     	adrp	x2, 0x1e015c000 <_objc_msgSend$zone+0x5101f3e0>
+18f0a22b4:     	ldr	x2, [x2, #0x638]
+18f0a22b8:     	mov	x3, x26
+18f0a22bc:     	bl	0x1900f81f0 <_objc_msgSend$zone+0xfbb5d0>
+18f0a22c0:     	cbz	x0, 0x18f0a27b4 <_isPrefsSetInputSourceEnabled+0x788>
+18f0a22c4:     	add	x2, sp, #0x48
+18f0a22c8:     	str	x0, [sp, #0x40]
+18f0a22cc:     	mov	x1, x25
+18f0a22d0:     	bl	0x1900f8250 <_objc_msgSend$zone+0xfbb630>
+18f0a22d4:     	cbnz	w0, 0x18f0a2308 <_isPrefsSetInputSourceEnabled+0x2dc>
+18f0a22d8:     	ldr	x0, [sp, #0x30]
+18f0a22dc:     	mov	x1, #0x0                ; =0
+18f0a22e0:     	mov	x2, x28
+18f0a22e4:     	bl	0x1900f80e0 <_objc_msgSend$zone+0xfbb4c0>
+18f0a22e8:     	str	x0, [sp, #0x48]
+18f0a22ec:     	cbz	x0, 0x18f0a27b8 <_isPrefsSetInputSourceEnabled+0x78c>
+18f0a22f0:     	mov	x2, x0
+18f0a22f4:     	ldr	x0, [sp, #0x40]
+18f0a22f8:     	mov	x1, x25
+18f0a22fc:     	bl	0x1900f8280 <_objc_msgSend$zone+0xfbb660>
+18f0a2300:     	ldr	x0, [sp, #0x48]
+18f0a2304:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfbb750>
+18f0a2308:     	ldr	x0, [sp, #0x48]
+18f0a230c:     	mov	x1, x22
+18f0a2310:     	bl	0x1900f8090 <_objc_msgSend$zone+0xfbb470>
+18f0a2314:     	sub	x23, x23, #0x1
+18f0a2318:     	cmp	x23, #0x1
+18f0a231c:     	b.hi	0x18f0a2230 <_isPrefsSetInputSourceEnabled+0x204>
+18f0a2320:     	ldr	x0, [sp, #0x40]
+18f0a2324:     	cbz	x0, 0x18f0a27e0 <_isPrefsSetInputSourceEnabled+0x7b4>
+18f0a2328:     	bl	0x1900f8210 <_objc_msgSend$zone+0xfbb5f0>
+18f0a232c:     	ldr	x28, [sp, #0x18]
+18f0a2330:     	ldr	x25, [sp, #0x30]
+18f0a2334:     	cbz	x0, 0x18f0a27cc <_isPrefsSetInputSourceEnabled+0x7a0>
+18f0a2338:     	mov	x19, x0
+18f0a233c:     	bl	0x18ef2b3d0 <_OUTLINED_FUNCTION_3>
+18f0a2340:     	mov	w1, #0x8                ; =8
+18f0a2344:     	bl	0x1900f9fa0 <_objc_msgSend$zone+0xfbd380>
+18f0a2348:     	cbz	x0, 0x18f0a27cc <_isPrefsSetInputSourceEnabled+0x7a0>
+18f0a234c:     	mov	x24, x0
+18f0a2350:     	str	x21, [sp, #0x10]
+18f0a2354:     	ldr	x0, [sp, #0x40]
+18f0a2358:     	mov	x1, x24
+18f0a235c:     	mov	x2, #0x0                ; =0
+18f0a2360:     	bl	0x1900f8220 <_objc_msgSend$zone+0xfbb600>
+18f0a2364:     	cmp	x19, #0x1
+18f0a2368:     	str	x24, [sp, #0x28]
+18f0a236c:     	b.lt	0x18f0a25b8 <_isPrefsSetInputSourceEnabled+0x58c>
+18f0a2370:     	mov	x23, #0x0               ; =0
+18f0a2374:     	adrp	x22, 0x1e2e87000 <_ShowHideProcess+0x1adee0e65>
+18f0a2378:     	add	x22, x22, #0xfd0
+18f0a237c:     	mov	x21, x19
+18f0a2380:     	ldr	x27, [x24, x23, lsl #3]
+18f0a2384:     	mov	x0, x27
+18f0a2388:     	bl	0x18ef23854 <_islcCreateInputMethodURLFromBundleID>
+18f0a238c:     	cbz	x0, 0x18f0a26b4 <_isPrefsSetInputSourceEnabled+0x688>
+18f0a2390:     	mov	x20, x0
+18f0a2394:     	mov	x1, x27
+18f0a2398:     	bl	0x18f0a0d64 <_islcCopyInputModeInfo_NoLoad>
+18f0a239c:     	mov	x19, x0
+18f0a23a0:     	mov	x0, x20
+18f0a23a4:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfbb750>
+18f0a23a8:     	cbz	x19, 0x18f0a2584 <_isPrefsSetInputSourceEnabled+0x558>
+18f0a23ac:     	mov	x0, x19
+18f0a23b0:     	bl	0x1900f8210 <_objc_msgSend$zone+0xfbb5f0>
+18f0a23b4:     	mov	x28, x0
+18f0a23b8:     	mov	w1, #0x8                ; =8
+18f0a23bc:     	bl	0x18ef2b3d0 <_OUTLINED_FUNCTION_3>
+18f0a23c0:     	bl	0x1900f9fa0 <_objc_msgSend$zone+0xfbd380>
+18f0a23c4:     	cbz	x0, 0x18f0a26b4 <_isPrefsSetInputSourceEnabled+0x688>
+18f0a23c8:     	mov	x26, x0
+18f0a23cc:     	mov	x0, x19
+18f0a23d0:     	mov	x1, x26
+18f0a23d4:     	mov	x2, #0x0                ; =0
+18f0a23d8:     	bl	0x1900f8220 <_objc_msgSend$zone+0xfbb600>
+18f0a23dc:     	cmp	x28, #0x1
+18f0a23e0:     	b.lt	0x18f0a2564 <_isPrefsSetInputSourceEnabled+0x538>
+18f0a23e4:     	mov	x20, #0x0               ; =0
+18f0a23e8:     	mov	x24, #0x0               ; =0
+18f0a23ec:     	str	xzr, [sp, #0x48]
+18f0a23f0:     	ldr	x1, [x26, x24, lsl #3]
+18f0a23f4:     	mov	x0, x19
+18f0a23f8:     	bl	0x1900f8240 <_objc_msgSend$zone+0xfbb620>
+18f0a23fc:     	add	x2, sp, #0x48
+18f0a2400:     	mov	x1, x22
+18f0a2404:     	bl	0x1900f8250 <_objc_msgSend$zone+0xfbb630>
+18f0a2408:     	cbz	w0, 0x18f0a2440 <_isPrefsSetInputSourceEnabled+0x414>
+18f0a240c:     	ldr	x0, [sp, #0x48]
+18f0a2410:     	bl	0x1900f8160 <_objc_msgSend$zone+0xfbb540>
+18f0a2414:     	cbz	w0, 0x18f0a2440 <_isPrefsSetInputSourceEnabled+0x414>
+18f0a2418:     	cbnz	x20, 0x18f0a2434 <_isPrefsSetInputSourceEnabled+0x408>
+18f0a241c:     	mov	x0, x25
+18f0a2420:     	mov	x1, #0x0                ; =0
+18f0a2424:     	bl	0x18ef2b4cc <_OUTLINED_FUNCTION_19>
+18f0a2428:     	bl	0x1900f80e0 <_objc_msgSend$zone+0xfbb4c0>
+18f0a242c:     	mov	x20, x0
+18f0a2430:     	cbz	x0, 0x18f0a26b0 <_isPrefsSetInputSourceEnabled+0x684>
+18f0a2434:     	ldr	x1, [x26, x24, lsl #3]
+18f0a2438:     	mov	x0, x20
+18f0a243c:     	bl	0x1900f8090 <_objc_msgSend$zone+0xfbb470>
+18f0a2440:     	add	x24, x24, #0x1
+18f0a2444:     	subs	x28, x28, #0x1
+18f0a2448:     	b.ne	0x18f0a23ec <_isPrefsSetInputSourceEnabled+0x3c0>
+18f0a244c:     	ldr	x24, [sp, #0x28]
+18f0a2450:     	cbz	x20, 0x18f0a2564 <_isPrefsSetInputSourceEnabled+0x538>
+18f0a2454:     	ldr	x1, [x24, x23, lsl #3]
+18f0a2458:     	ldr	x0, [sp, #0x40]
+18f0a245c:     	bl	0x1900f8240 <_objc_msgSend$zone+0xfbb620>
+18f0a2460:     	cbz	x0, 0x18f0a2540 <_isPrefsSetInputSourceEnabled+0x514>
+18f0a2464:     	mov	x28, x0
+18f0a2468:     	mov	x0, x20
+18f0a246c:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfbb4e0>
+18f0a2470:     	mov	x24, x0
+18f0a2474:     	mov	x0, x28
+18f0a2478:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfbb4e0>
+18f0a247c:     	cmp	x24, x0
+18f0a2480:     	b.ne	0x18f0a2540 <_isPrefsSetInputSourceEnabled+0x514>
+18f0a2484:     	mov	x0, x20
+18f0a2488:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfbb4e0>
+18f0a248c:     	bl	0x18ef2b518 <_OUTLINED_FUNCTION_22>
+18f0a2490:     	cbz	x0, 0x18f0a2540 <_isPrefsSetInputSourceEnabled+0x514>
+18f0a2494:     	mov	x24, x0
+18f0a2498:     	mov	x0, x20
+18f0a249c:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfbb4e0>
+18f0a24a0:     	mov	x2, x0
+18f0a24a4:     	mov	x0, x20
+18f0a24a8:     	mov	x1, #0x0                ; =0
+18f0a24ac:     	mov	x3, x24
+18f0a24b0:     	bl	0x190102e30 <_objc_msgSend$zone+0xfc6210>
+18f0a24b4:     	mov	x0, x20
+18f0a24b8:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfbb4e0>
+18f0a24bc:     	bl	0x18ef2b4f4 <_OUTLINED_FUNCTION_21>
+18f0a24c0:     	mov	x25, x0
+18f0a24c4:     	mov	x0, x24
+18f0a24c8:     	bl	0x1900f9dc0 <_objc_msgSend$zone+0xfbd1a0>
+18f0a24cc:     	cbz	x25, 0x18f0a2540 <_isPrefsSetInputSourceEnabled+0x514>
+18f0a24d0:     	mov	x0, x28
+18f0a24d4:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfbb4e0>
+18f0a24d8:     	bl	0x18ef2b518 <_OUTLINED_FUNCTION_22>
+18f0a24dc:     	cbz	x0, 0x18f0a25a4 <_isPrefsSetInputSourceEnabled+0x578>
+18f0a24e0:     	mov	x24, x0
+18f0a24e4:     	mov	x0, x28
+18f0a24e8:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfbb4e0>
+18f0a24ec:     	mov	x2, x0
+18f0a24f0:     	mov	x0, x28
+18f0a24f4:     	mov	x1, #0x0                ; =0
+18f0a24f8:     	mov	x3, x24
+18f0a24fc:     	bl	0x190102e30 <_objc_msgSend$zone+0xfc6210>
+18f0a2500:     	mov	x0, x28
+18f0a2504:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfbb4e0>
+18f0a2508:     	bl	0x18ef2b4f4 <_OUTLINED_FUNCTION_21>
+18f0a250c:     	mov	x28, x0
+18f0a2510:     	mov	x0, x24
+18f0a2514:     	bl	0x1900f9dc0 <_objc_msgSend$zone+0xfbd1a0>
+18f0a2518:     	cbz	x28, 0x18f0a25a4 <_isPrefsSetInputSourceEnabled+0x578>
+18f0a251c:     	mov	x0, x25
+18f0a2520:     	mov	x1, x28
+18f0a2524:     	bl	0x190103120 <_objc_msgSend$zone+0xfc6500>
+18f0a2528:     	mov	x24, x0
+18f0a252c:     	mov	x0, x25
+18f0a2530:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfbb750>
+18f0a2534:     	mov	x0, x28
+18f0a2538:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfbb750>
+18f0a253c:     	cbnz	w24, 0x18f0a254c <_isPrefsSetInputSourceEnabled+0x520>
+18f0a2540:     	ldr	x0, [sp, #0x40]
+18f0a2544:     	mov	x1, x27
+18f0a2548:     	bl	0x1900f8260 <_objc_msgSend$zone+0xfbb640>
+18f0a254c:     	mov	x0, x26
+18f0a2550:     	bl	0x1900f9dc0 <_objc_msgSend$zone+0xfbd1a0>
+18f0a2554:     	mov	x0, x20
+18f0a2558:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfbb750>
+18f0a255c:     	ldp	x24, x25, [sp, #0x28]
+18f0a2560:     	b	0x18f0a2578 <_isPrefsSetInputSourceEnabled+0x54c>
+18f0a2564:     	ldr	x0, [sp, #0x40]
+18f0a2568:     	mov	x1, x27
+18f0a256c:     	bl	0x1900f8260 <_objc_msgSend$zone+0xfbb640>
+18f0a2570:     	mov	x0, x26
+18f0a2574:     	bl	0x1900f9dc0 <_objc_msgSend$zone+0xfbd1a0>
+18f0a2578:     	mov	x0, x19
+18f0a257c:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfbb750>
+18f0a2580:     	b	0x18f0a2590 <_isPrefsSetInputSourceEnabled+0x564>
+18f0a2584:     	ldr	x0, [sp, #0x40]
+18f0a2588:     	mov	x1, x27
+18f0a258c:     	bl	0x1900f8260 <_objc_msgSend$zone+0xfbb640>
+18f0a2590:     	add	x23, x23, #0x1
+18f0a2594:     	mov	x19, x21
+18f0a2598:     	cmp	x23, x21
+18f0a259c:     	b.ne	0x18f0a237c <_isPrefsSetInputSourceEnabled+0x350>
+18f0a25a0:     	b	0x18f0a25b8 <_isPrefsSetInputSourceEnabled+0x58c>
+18f0a25a4:     	mov	x0, x25
+18f0a25a8:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfbb750>
+18f0a25ac:     	b	0x18f0a2540 <_isPrefsSetInputSourceEnabled+0x514>
+18f0a25b0:     	mov	x0, x23
+18f0a25b4:     	b	0x18f0a26d4 <_isPrefsSetInputSourceEnabled+0x6a8>
+18f0a25b8:     	ldr	x0, [sp, #0x40]
+18f0a25bc:     	bl	0x1900f8210 <_objc_msgSend$zone+0xfbb5f0>
+18f0a25c0:     	mov	x19, x0
+18f0a25c4:     	mov	w1, #0x8                ; =8
+18f0a25c8:     	bl	0x18ef2b3d0 <_OUTLINED_FUNCTION_3>
+18f0a25cc:     	bl	0x1900f9fa0 <_objc_msgSend$zone+0xfbd380>
+18f0a25d0:     	cbz	x0, 0x18f0a26b4 <_isPrefsSetInputSourceEnabled+0x688>
+18f0a25d4:     	mov	x20, x0
+18f0a25d8:     	ldr	x0, [sp, #0x40]
+18f0a25dc:     	mov	x1, x20
+18f0a25e0:     	mov	x2, #0x0                ; =0
+18f0a25e4:     	bl	0x1900f8220 <_objc_msgSend$zone+0xfbb600>
+18f0a25e8:     	adrp	x3, 0x1e015c000 <_objc_msgSend$zone+0x5101f3e0>
+18f0a25ec:     	ldr	x3, [x3, #0x620]
+18f0a25f0:     	mov	x0, x25
+18f0a25f4:     	mov	x1, x20
+18f0a25f8:     	mov	x2, x19
+18f0a25fc:     	bl	0x1900f80c0 <_objc_msgSend$zone+0xfbb4a0>
+18f0a2600:     	mov	x19, x0
+18f0a2604:     	mov	x0, x20
+18f0a2608:     	bl	0x1900f9dc0 <_objc_msgSend$zone+0xfbd1a0>
+18f0a260c:     	cbz	x19, 0x18f0a26b4 <_isPrefsSetInputSourceEnabled+0x688>
+18f0a2610:     	ldr	x21, [sp, #0x10]
+18f0a2614:     	mov	x0, x21
+18f0a2618:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfbb4e0>
+18f0a261c:     	cmp	x0, #0x1
+18f0a2620:     	b.lt	0x18f0a26a8 <_isPrefsSetInputSourceEnabled+0x67c>
+18f0a2624:     	add	x23, x0, #0x1
+18f0a2628:     	adrp	x20, 0x1e2e88000 <_ShowHideProcess+0x1adee1e65>
+18f0a262c:     	add	x20, x20, #0x750
+18f0a2630:     	adrp	x22, 0x1e2e87000 <_ShowHideProcess+0x1adee0e65>
+18f0a2634:     	add	x22, x22, #0x270
+18f0a2638:     	adrp	x25, 0x1e2e87000 <_ShowHideProcess+0x1adee0e65>
+18f0a263c:     	add	x25, x25, #0x250
+18f0a2640:     	sub	x26, x23, #0x2
+18f0a2644:     	mov	x0, x21
+18f0a2648:     	mov	x1, x26
+18f0a264c:     	bl	0x1900f8120 <_objc_msgSend$zone+0xfbb500>
+18f0a2650:     	mov	x24, x0
+18f0a2654:     	mov	x1, x20
+18f0a2658:     	bl	0x1900f8240 <_objc_msgSend$zone+0xfbb620>
+18f0a265c:     	mov	x1, x22
+18f0a2660:     	bl	0x190103120 <_objc_msgSend$zone+0xfc6500>
+18f0a2664:     	cbz	w0, 0x18f0a269c <_isPrefsSetInputSourceEnabled+0x670>
+18f0a2668:     	mov	x0, x24
+18f0a266c:     	mov	x1, x25
+18f0a2670:     	bl	0x1900f8240 <_objc_msgSend$zone+0xfbb620>
+18f0a2674:     	mov	x24, x0
+18f0a2678:     	mov	x0, x19
+18f0a267c:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfbb4e0>
+18f0a2680:     	bl	0x18ef2b430 <_OUTLINED_FUNCTION_9>
+18f0a2684:     	mov	x3, x24
+18f0a2688:     	bl	0x1900f80b0 <_objc_msgSend$zone+0xfbb490>
+18f0a268c:     	cbz	w0, 0x18f0a269c <_isPrefsSetInputSourceEnabled+0x670>
+18f0a2690:     	mov	x0, x21
+18f0a2694:     	mov	x1, x26
+18f0a2698:     	bl	0x1900f8130 <_objc_msgSend$zone+0xfbb510>
+18f0a269c:     	sub	x23, x23, #0x1
+18f0a26a0:     	cmp	x23, #0x1
+18f0a26a4:     	b.hi	0x18f0a2640 <_isPrefsSetInputSourceEnabled+0x614>
+18f0a26a8:     	mov	x0, x19
+18f0a26ac:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfbb750>
+18f0a26b0:     	ldr	x24, [sp, #0x28]
+18f0a26b4:     	mov	x0, x24
+18f0a26b8:     	bl	0x1900f9dc0 <_objc_msgSend$zone+0xfbd1a0>
+18f0a26bc:     	ldr	w27, [sp, #0xc]
+18f0a26c0:     	ldp	x21, x28, [sp, #0x10]
+18f0a26c4:     	ldr	x0, [sp, #0x38]
+18f0a26c8:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfbb750>
+18f0a26cc:     	ldr	x0, [sp, #0x40]
+18f0a26d0:     	cbz	x0, 0x18f0a26d8 <_isPrefsSetInputSourceEnabled+0x6ac>
+18f0a26d4:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfbb750>
+18f0a26d8:     	bl	0x18ef2a4f8 <_isRecoveryOS>
+18f0a26dc:     	bl	0x18ef2b560 <_OUTLINED_FUNCTION_26>
+18f0a26e0:     	ldr	x8, [x8, #0x4b8]
+18f0a26e4:     	adrp	x9, 0x1e015c000 <_objc_msgSend$zone+0x5101f3e0>
+18f0a26e8:     	ldr	x9, [x9, #0x4e0]
+18f0a26ec:     	csel	x8, x9, x8, eq
+18f0a26f0:     	ldr	x19, [x8]
+18f0a26f4:     	cbnz	w27, 0x18f0a270c <_isPrefsSetInputSourceEnabled+0x6e0>
+18f0a26f8:     	adrp	x23, 0x1e2e86000 <_ShowHideProcess+0x1adedfe65>
+18f0a26fc:     	add	x23, x23, #0xad0
+18f0a2700:     	bl	0x18ef9b594 <_HLTBGetBundleIDName>
+18f0a2704:     	mov	x20, x0
+18f0a2708:     	b	0x18f0a271c <_isPrefsSetInputSourceEnabled+0x6f0>
+18f0a270c:     	adrp	x20, 0x1e2e89000 <_ShowHideProcess+0x1adee2e65>
+18f0a2710:     	add	x20, x20, #0x910
+18f0a2714:     	adrp	x23, 0x1e2e89000 <_ShowHideProcess+0x1adee2e65>
+18f0a2718:     	add	x23, x23, #0x930
+18f0a271c:     	ldr	x8, [sp, #0x20]
+18f0a2720:     	cmp	x8, #0x0
+18f0a2724:     	csel	x1, xzr, x21, eq
+18f0a2728:     	bl	0x18ef2b3e4 <_OUTLINED_FUNCTION_4>
+18f0a272c:     	ldr	x22, [x8]
+18f0a2730:     	mov	x0, x23
+18f0a2734:     	mov	x2, x20
+18f0a2738:     	mov	x3, x19
+18f0a273c:     	mov	x4, x22
+18f0a2740:     	mov	x5, x27
+18f0a2744:     	mov	w6, #0x1                ; =1
+18f0a2748:     	bl	0x18ef29e58 <_TIS_CFPreferencesSetValue>
+18f0a274c:     	adrp	x8, 0x1ed94d000 <__MergedGlobals+0xb8>
+18f0a2750:     	ldr	x8, [x8, #0x8f0]
+18f0a2754:     	cmn	x8, #0x1
+18f0a2758:     	b.ne	0x18f0a27c4 <_isPrefsSetInputSourceEnabled+0x798>
+18f0a275c:     	adrp	x8, 0x1ed94d000 <__MergedGlobals+0xb8>
+18f0a2760:     	ldrb	w8, [x8, #0x8d4]
+18f0a2764:     	cbz	w8, 0x18f0a2778 <_isPrefsSetInputSourceEnabled+0x74c>
+18f0a2768:     	mov	x0, x20
+18f0a276c:     	mov	x1, x19
+18f0a2770:     	mov	x2, x22
+18f0a2774:     	bl	0x190123d70 <_objc_msgSend$zone+0xfe7150>
+18f0a2778:     	bl	0x18f0a1e40 <_isPrefsInvalidateEnabledInputSources>
+18f0a277c:     	cbz	x28, 0x18f0a2788 <_isPrefsSetInputSourceEnabled+0x75c>
+18f0a2780:     	mov	x0, x28
+18f0a2784:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfbb750>
+18f0a2788:     	cbz	x21, 0x18f0a2794 <_isPrefsSetInputSourceEnabled+0x768>
+18f0a278c:     	mov	x0, x21
+18f0a2790:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfbb750>
+18f0a2794:     	ldp	x29, x30, [sp, #0xa0]
+18f0a2798:     	ldp	x20, x19, [sp, #0x90]
+18f0a279c:     	ldp	x22, x21, [sp, #0x80]
+18f0a27a0:     	ldp	x24, x23, [sp, #0x70]
+18f0a27a4:     	ldp	x26, x25, [sp, #0x60]
+18f0a27a8:     	ldp	x28, x27, [sp, #0x50]
+18f0a27ac:     	add	sp, sp, #0xb0
+18f0a27b0:     	retab
+18f0a27b4:     	str	xzr, [sp, #0x40]
+18f0a27b8:     	ldr	w27, [sp, #0xc]
+18f0a27bc:     	ldr	x28, [sp, #0x18]
+18f0a27c0:     	b	0x18f0a26c4 <_isPrefsSetInputSourceEnabled+0x698>
+18f0a27c4:     	bl	0x18ef2b594 <_OUTLINED_FUNCTION_29>
+18f0a27c8:     	b	0x18f0a275c <_isPrefsSetInputSourceEnabled+0x730>
+18f0a27cc:     	ldr	x0, [sp, #0x38]
+18f0a27d0:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfbb750>
+18f0a27d4:     	ldr	w27, [sp, #0xc]
+18f0a27d8:     	ldr	x0, [sp, #0x40]
+18f0a27dc:     	b	0x18f0a26d4 <_isPrefsSetInputSourceEnabled+0x6a8>
+18f0a27e0:     	ldr	x0, [sp, #0x38]
+18f0a27e4:     	ldr	w27, [sp, #0xc]
+18f0a27e8:     	ldr	x28, [sp, #0x18]
+18f0a27ec:     	b	0x18f0a26d4 <_isPrefsSetInputSourceEnabled+0x6a8>

@@ -1,0 +1,55 @@
+image: AppKit
+old: -[NSCoreDragManager beginTouchDraggingSessionWithItems:fromWindow:windowLocation:clipRect:source:modifierFlags:] @ 0x18a924a5c size 20
+new: -[NSCoreDragManager beginTouchDraggingSessionWithItems:fromWindow:windowLocation:clipRect:source:modifierFlags:] @ 0x18a90b464 size 68
+kind: code token_delta: 14
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -1,4 +1,15 @@
+-aa0503e6
+-["ADDR", 2432696327, ["DATA?", "__AUTH_CONST", "__cfstring"]]
++d503237f
++d10083ff
++a9017bfd
++910043fd
++aa0503e7
++["LOAD", 4181721096, ["UNRESOLVED"]]
++6d401d06
++["ADDR", 2432696328, ["DATA?", "__AUTH_CONST", "__cfstring"]]
++f90003e8
+ 52800025
+-["B", ["UNRESOLVED"]]
++52800006
++["BL", ["UNRESOLVED"]]
++a9417bfd
++910083ff
++d65f0fff
+
+== 26B5112a disassembly (extracted Binaries/AppKit) ==
+000000018a924a5c <-[NSCoreDragManager beginTouchDraggingSessionWithItems:fromWindow:windowLocation:clipRect:source:modifierFlags:]>:
+18a924a5c:     	mov	x6, x5
+18a924a60:     	adrp	x7, 0x1e2889000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1adb90a39>
+18a924a64:     	add	x7, x7, #0x4d0
+18a924a68:     	mov	w5, #0x1                ; =1
+18a924a6c:     	b	0x1900062f0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44684f0>
+
+== 26B118 disassembly (extracted Binaries/AppKit) ==
+000000018a90b464 <-[NSCoreDragManager beginTouchDraggingSessionWithItems:fromWindow:windowLocation:clipRect:source:modifierFlags:]>:
+18a90b464:     	pacibsp
+18a90b468:     	sub	sp, sp, #0x20
+18a90b46c:     	stp	x29, x30, [sp, #0x10]
+18a90b470:     	add	x29, sp, #0x10
+18a90b474:     	mov	x7, x5
+18a90b478:     	adrp	x8, 0x1e0169000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545c5d00>
+18a90b47c:     	ldr	x8, [x8, #0x9a0]
+18a90b480:     	ldp	d6, d7, [x8]
+18a90b484:     	adrp	x8, 0x1e2880000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ada329d4>
+18a90b488:     	add	x8, x8, #0x400
+18a90b48c:     	str	x8, [sp]
+18a90b490:     	mov	w5, #0x1                ; =1
+18a90b494:     	mov	w6, #0x0                ; =0
+18a90b498:     	bl	0x190006300 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4463000>
+18a90b49c:     	ldp	x29, x30, [sp, #0x10]
+18a90b4a0:     	add	sp, sp, #0x20
+18a90b4a4:     	retab

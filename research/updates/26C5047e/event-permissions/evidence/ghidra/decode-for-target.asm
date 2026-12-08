@@ -1,0 +1,48 @@
+1826d5de4	pacibsp
+1826d5de8	stp x20,x19,[sp, #-0x20]!
+1826d5dec	stp x29,x30,[sp, #0x10]
+1826d5df0	add x29,sp,#0x10
+1826d5df4	mov x20,x1
+1826d5df8	mov x19,x0
+1826d5dfc	bl 0x18288f368
+1826d5e00	ldrb w8,[x19, #0x54]
+1826d5e04	tbz w8,#0x2,0x1826d5e10
+1826d5e08	ldr w8,[x19, #0x48]
+1826d5e0c	cbz w8,0x1826d5e2c
+1826d5e10	ldr w8,[x19, #0x8]
+1826d5e14	and w8,w8,#0xfffffffe
+1826d5e18	cmp w8,#0xa
+1826d5e1c	b.ne 0x1826d5e2c
+1826d5e20	ldrh w8,[x19, #0x90]
+1826d5e24	cmp w8,#0x7f
+1826d5e28	b.eq 0x1826d5e94
+1826d5e2c	mov x0,x19
+1826d5e30	bl 0x18286b790
+1826d5e34	cbz w0,0x1826d5e60
+1826d5e38	ldr w8,[x19, #0x8]
+1826d5e3c	cmp w8,#0x1e
+1826d5e40	b.hi 0x1826d5e54
+1826d5e44	mov w9,#0xa0e1
+1826d5e48	movk w9,#0x4981, LSL #16
+1826d5e4c	lsr w8,w9,w8
+1826d5e50	tbnz w8,#0x0,0x1826d5e60
+1826d5e54	mov x0,x19
+1826d5e58	bl 0x182893c14
+1826d5e5c	tbz w0,#0x0,0x1826d5e84
+1826d5e60	ldr x0,[x20]
+1826d5e64	mov x1,x19
+1826d5e68	ldp x29,x30,[sp, #0x10]
+1826d5e6c	ldp x20,x19,[sp], #0x20
+1826d5e70	autibsp
+1826d5e74	eor x16,x30,x30, LSL #0x1
+1826d5e78	tbz x16,#0x3e,0x1826d5e80
+1826d5e7c	brk #0xc471
+1826d5e80	b 0x1826d7d14
+1826d5e84	adrp x0,0x182c82000
+1826d5e88	add x0,x0,#0xa9e
+1826d5e8c	mov x1,x19
+1826d5e90	bl 0x18286b64c
+1826d5e94	mov w0,#0x3e9
+1826d5e98	ldp x29,x30,[sp, #0x10]
+1826d5e9c	ldp x20,x19,[sp], #0x20
+1826d5ea0	retab

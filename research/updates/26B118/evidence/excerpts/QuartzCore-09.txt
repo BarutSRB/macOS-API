@@ -1,0 +1,158 @@
+image: QuartzCore
+old: +[CADistanceFieldLayer defaultValueForKey:] @ 0x18e07fcec size 260
+new: +[CADistanceFieldLayer defaultValueForKey:] @ 0x18e084cec size 260
+kind: data-layout token_delta: 2
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -19,5 +19,5 @@
+ 38bfc108
+ 36000328
+-f9408a60
++f9418a60
+ ["B", ["SELF", 144]]
+ ["ADDR", 2432696320, ["DATA?", "__AUTH_CONST", "__cfstring"]]
+@@ -43,5 +43,5 @@
+ 34fffca0
+ ["BL", ["FN", "__ZL5blackv", 0]]
+-f9008a60
++f9018a60
+ ["ADDR", 2432696320, ["DATA", "__DATA", "__bss", "__ZGVZ43+[CADistanceFieldLayer defaultValueForKey:]E5color", 0]]
+ ["BL", ["UNRESOLVED"]]
+
+== 26B5112a disassembly (extracted Binaries/QuartzCore) ==
+000000018e07fcec <+[CADistanceFieldLayer defaultValueForKey:]>:
+18e07fcec:     	pacibsp
+18e07fcf0:     	sub	sp, sp, #0x40
+18e07fcf4:     	stp	x20, x19, [sp, #0x20]
+18e07fcf8:     	stp	x29, x30, [sp, #0x30]
+18e07fcfc:     	add	x29, sp, #0x30
+18e07fd00:     	mov	x19, x2
+18e07fd04:     	mov	x20, x0
+18e07fd08:     	adrp	x8, 0x1e01c8000 <_objc_msgSend$zoom+0x520528a0>
+18e07fd0c:     	ldr	x8, [x8, #0x8a8]
+18e07fd10:     	ldr	x8, [x8]
+18e07fd14:     	str	x8, [sp, #0x18]
+18e07fd18:     	mov	x0, x2
+18e07fd1c:     	mov	w1, #0x1                ; =1
+18e07fd20:     	bl	0x18dcedc88 <_CAInternAtom>
+18e07fd24:     	cmp	w0, #0x27d
+18e07fd28:     	b.eq	0x18e07fd50 <+[CADistanceFieldLayer defaultValueForKey:]+0x64>
+18e07fd2c:     	cmp	w0, #0x115
+18e07fd30:     	b.ne	0x18e07fd5c <+[CADistanceFieldLayer defaultValueForKey:]+0x70>
+18e07fd34:     	adrp	x8, 0x1eb5fe000 <__ZZ34+[CASDFOutputEffect CA_attributes]E4dict>
+18e07fd38:     	add	x8, x8, #0x118
+18e07fd3c:     	ldaprb	w8, [x8]
+18e07fd40:     	adrp	x19, 0x1eb5fe000 <__ZZ34+[CASDFOutputEffect CA_attributes]E4dict>
+18e07fd44:     	tbz	w8, #0x0, 0x18e07fda8 <+[CADistanceFieldLayer defaultValueForKey:]+0xbc>
+18e07fd48:     	ldr	x0, [x19, #0x110]
+18e07fd4c:     	b	0x18e07fd7c <+[CADistanceFieldLayer defaultValueForKey:]+0x90>
+18e07fd50:     	adrp	x0, 0x1e2d1e000 <_xpc_uint64_get_value+0x1e2d1e000>
+18e07fd54:     	add	x0, x0, #0xc60
+18e07fd58:     	b	0x18e07fd7c <+[CADistanceFieldLayer defaultValueForKey:]+0x90>
+18e07fd5c:     	adrp	x8, 0x1e081e000 <_xpc_uint64_get_value+0x1e081e000>
+18e07fd60:     	ldr	x8, [x8, #0x208]
+18e07fd64:     	stp	x20, x8, [sp, #0x8]
+18e07fd68:     	adrp	x8, 0x1f4831000 <__ZZN2CA6Render10Transition17lookup_transitionEjE18builtin_transition+0x5c84988>
+18e07fd6c:     	add	x1, x8, #0xb0
+18e07fd70:     	add	x0, sp, #0x8
+18e07fd74:     	mov	x2, x19
+18e07fd78:     	bl	0x19010ce50 <_objc_msgSend$zoom+0x1f976f0>
+18e07fd7c:     	ldr	x8, [sp, #0x18]
+18e07fd80:     	adrp	x9, 0x1e01c8000 <_objc_msgSend$zoom+0x520528a0>
+18e07fd84:     	ldr	x9, [x9, #0x8a8]
+18e07fd88:     	ldr	x9, [x9]
+18e07fd8c:     	cmp	x9, x8
+18e07fd90:     	b.ne	0x18e07fda4 <+[CADistanceFieldLayer defaultValueForKey:]+0xb8>
+18e07fd94:     	ldp	x29, x30, [sp, #0x30]
+18e07fd98:     	ldp	x20, x19, [sp, #0x20]
+18e07fd9c:     	add	sp, sp, #0x40
+18e07fda0:     	retab
+18e07fda4:     	bl	0x1900f9ac0 <_objc_msgSend$zoom+0x1f84360>
+18e07fda8:     	adrp	x0, 0x1eb5fe000 <__ZZ34+[CASDFOutputEffect CA_attributes]E4dict>
+18e07fdac:     	add	x0, x0, #0x118
+18e07fdb0:     	bl	0x1900f9a30 <_objc_msgSend$zoom+0x1f842d0>
+18e07fdb4:     	cbz	w0, 0x18e07fd48 <+[CADistanceFieldLayer defaultValueForKey:]+0x5c>
+18e07fdb8:     	bl	0x18e07fdf0 <__ZL5blackv>
+18e07fdbc:     	str	x0, [x19, #0x110]
+18e07fdc0:     	adrp	x0, 0x1eb5fe000 <__ZZ34+[CASDFOutputEffect CA_attributes]E4dict>
+18e07fdc4:     	add	x0, x0, #0x118
+18e07fdc8:     	bl	0x1900f9a40 <_objc_msgSend$zoom+0x1f842e0>
+18e07fdcc:     	b	0x18e07fd48 <+[CADistanceFieldLayer defaultValueForKey:]+0x5c>
+18e07fdd0:     	mov	x19, x0
+18e07fdd4:     	adrp	x0, 0x1eb5fe000 <__ZZ34+[CASDFOutputEffect CA_attributes]E4dict>
+18e07fdd8:     	add	x0, x0, #0x118
+18e07fddc:     	bl	0x1900f9a20 <_objc_msgSend$zoom+0x1f842c0>
+18e07fde0:     	b	0x18e07fde8 <+[CADistanceFieldLayer defaultValueForKey:]+0xfc>
+18e07fde4:     	mov	x19, x0
+18e07fde8:     	mov	x0, x19
+18e07fdec:     	bl	0x1900f84e0 <_objc_msgSend$zoom+0x1f82d80>
+
+== 26B118 disassembly (extracted Binaries/QuartzCore) ==
+000000018e084cec <+[CADistanceFieldLayer defaultValueForKey:]>:
+18e084cec:     	pacibsp
+18e084cf0:     	sub	sp, sp, #0x40
+18e084cf4:     	stp	x20, x19, [sp, #0x20]
+18e084cf8:     	stp	x29, x30, [sp, #0x30]
+18e084cfc:     	add	x29, sp, #0x30
+18e084d00:     	mov	x19, x2
+18e084d04:     	mov	x20, x0
+18e084d08:     	adrp	x8, 0x1e01c4000 <_objc_msgSend$zoom+0x52049820>
+18e084d0c:     	ldr	x8, [x8, #0x920]
+18e084d10:     	ldr	x8, [x8]
+18e084d14:     	str	x8, [sp, #0x18]
+18e084d18:     	mov	x0, x2
+18e084d1c:     	mov	w1, #0x1                ; =1
+18e084d20:     	bl	0x18dcf2c88 <_CAInternAtom>
+18e084d24:     	cmp	w0, #0x27d
+18e084d28:     	b.eq	0x18e084d50 <+[CADistanceFieldLayer defaultValueForKey:]+0x64>
+18e084d2c:     	cmp	w0, #0x115
+18e084d30:     	b.ne	0x18e084d5c <+[CADistanceFieldLayer defaultValueForKey:]+0x70>
+18e084d34:     	adrp	x8, 0x1eb602000 <__ZL13debug_message+0x58>
+18e084d38:     	add	x8, x8, #0x318
+18e084d3c:     	ldaprb	w8, [x8]
+18e084d40:     	adrp	x19, 0x1eb602000 <__ZL13debug_message+0x58>
+18e084d44:     	tbz	w8, #0x0, 0x18e084da8 <+[CADistanceFieldLayer defaultValueForKey:]+0xbc>
+18e084d48:     	ldr	x0, [x19, #0x310]
+18e084d4c:     	b	0x18e084d7c <+[CADistanceFieldLayer defaultValueForKey:]+0x90>
+18e084d50:     	adrp	x0, 0x1e2d16000 <_xpc_uint64_get_value+0x1e2d16000>
+18e084d54:     	add	x0, x0, #0x8d0
+18e084d58:     	b	0x18e084d7c <+[CADistanceFieldLayer defaultValueForKey:]+0x90>
+18e084d5c:     	adrp	x8, 0x1e081a000 <_xpc_uint64_get_value+0x1e081a000>
+18e084d60:     	ldr	x8, [x8, #0x2f8]
+18e084d64:     	stp	x20, x8, [sp, #0x8]
+18e084d68:     	adrp	x8, 0x1f47be000 <__ZZN2CA6Render10Transition17lookup_transitionEjE18builtin_transition+0x5c01948>
+18e084d6c:     	add	x1, x8, #0x728
+18e084d70:     	add	x0, sp, #0x8
+18e084d74:     	mov	x2, x19
+18e084d78:     	bl	0x19010ce60 <_objc_msgSend$zoom+0x1f92680>
+18e084d7c:     	ldr	x8, [sp, #0x18]
+18e084d80:     	adrp	x9, 0x1e01c4000 <_objc_msgSend$zoom+0x52049820>
+18e084d84:     	ldr	x9, [x9, #0x920]
+18e084d88:     	ldr	x9, [x9]
+18e084d8c:     	cmp	x9, x8
+18e084d90:     	b.ne	0x18e084da4 <+[CADistanceFieldLayer defaultValueForKey:]+0xb8>
+18e084d94:     	ldp	x29, x30, [sp, #0x30]
+18e084d98:     	ldp	x20, x19, [sp, #0x20]
+18e084d9c:     	add	sp, sp, #0x40
+18e084da0:     	retab
+18e084da4:     	bl	0x1900f9ac0 <_objc_msgSend$zoom+0x1f7f2e0>
+18e084da8:     	adrp	x0, 0x1eb602000 <__ZL13debug_message+0x58>
+18e084dac:     	add	x0, x0, #0x318
+18e084db0:     	bl	0x1900f9a30 <_objc_msgSend$zoom+0x1f7f250>
+18e084db4:     	cbz	w0, 0x18e084d48 <+[CADistanceFieldLayer defaultValueForKey:]+0x5c>
+18e084db8:     	bl	0x18e084df0 <__ZL5blackv>
+18e084dbc:     	str	x0, [x19, #0x310]
+18e084dc0:     	adrp	x0, 0x1eb602000 <__ZL13debug_message+0x58>
+18e084dc4:     	add	x0, x0, #0x318
+18e084dc8:     	bl	0x1900f9a40 <_objc_msgSend$zoom+0x1f7f260>
+18e084dcc:     	b	0x18e084d48 <+[CADistanceFieldLayer defaultValueForKey:]+0x5c>
+18e084dd0:     	mov	x19, x0
+18e084dd4:     	adrp	x0, 0x1eb602000 <__ZL13debug_message+0x58>
+18e084dd8:     	add	x0, x0, #0x318
+18e084ddc:     	bl	0x1900f9a20 <_objc_msgSend$zoom+0x1f7f240>
+18e084de0:     	b	0x18e084de8 <+[CADistanceFieldLayer defaultValueForKey:]+0xfc>
+18e084de4:     	mov	x19, x0
+18e084de8:     	mov	x0, x19
+18e084dec:     	bl	0x1900f84e0 <_objc_msgSend$zoom+0x1f7dd00>

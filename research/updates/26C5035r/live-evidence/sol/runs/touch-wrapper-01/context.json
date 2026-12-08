@@ -1,0 +1,36 @@
+{
+  "os": {
+    "argv": [
+      "sw_vers"
+    ],
+    "exit_code": 0,
+    "stdout": "ProductName:\t\tmacOS\nProductVersion:\t\t27.3\nBuildVersion:\t\t26C5035r\n",
+    "stderr": ""
+  },
+  "sip": {
+    "argv": [
+      "csrutil",
+      "status"
+    ],
+    "exit_code": 0,
+    "stdout": "System Integrity Protection status: enabled.\n",
+    "stderr": ""
+  },
+  "clang": {
+    "argv": [
+      "xcrun",
+      "clang",
+      "--version"
+    ],
+    "exit_code": 0,
+    "stdout": "Apple clang version 21.0.0 (clang-2100.3.23.3)\nTarget: arm64-apple-darwin27.3.0\nThread model: posix\nInstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin\n",
+    "stderr": ""
+  },
+  "variant": [
+    "--wrapper-only"
+  ],
+  "sources": {
+    "TouchProbe.m": "646ac00e7a3152797c0bbd621b23381f868fb9643893ff4a1a001586a6038d95",
+    "run-isolated.py": "cf1e6711ac43d6939e885cce47de7cfc16c80e2df4623644c4a0cca25babdf6f"
+  }
+}

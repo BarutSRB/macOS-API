@@ -1,0 +1,66 @@
+
+/Users/barut/macOS-API-Research/snapshots/27.2-26B123-arm64e/Binaries/AppKit:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+000000018af20548 <-[NSTouch(InternalExtensions) _initWithIdentity:uid:device:view:properties:]>:
+18af20548: d503237f    	pacibsp
+18af2054c: a9bc5ff8    	stp	x24, x23, [sp, #-0x40]!
+18af20550: a90157f6    	stp	x22, x21, [sp, #0x10]
+18af20554: a9024ff4    	stp	x20, x19, [sp, #0x20]
+18af20558: a9037bfd    	stp	x29, x30, [sp, #0x30]
+18af2055c: 9100c3fd    	add	x29, sp, #0x30
+18af20560: aa0603f3    	mov	x19, x6
+18af20564: aa0503f6    	mov	x22, x5
+18af20568: aa0403f5    	mov	x21, x4
+18af2056c: aa0303f7    	mov	x23, x3
+18af20570: aa0203f8    	mov	x24, x2
+18af20574: 9544e07f    	bl	0x190058770 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44b5470>
+18af20578: aa0003f4    	mov	x20, x0
+18af2057c: b4000520    	cbz	x0, 0x18af20620 <-[NSTouch(InternalExtensions) _initWithIdentity:uid:device:view:properties:]+0xd8>
+18af20580: aa1803e0    	mov	x0, x24
+18af20584: 9547b257    	bl	0x19010cee0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569be0>
+18af20588: f9000a80    	str	x0, [x20, #0x10]
+18af2058c: f9400668    	ldr	x8, [x19, #0x8]
+18af20590: f9000688    	str	x8, [x20, #0x8]
+18af20594: f9000e97    	str	x23, [x20, #0x18]
+18af20598: f9400e68    	ldr	x8, [x19, #0x18]
+18af2059c: f9001288    	str	x8, [x20, #0x20]
+18af205a0: 3cc28260    	ldur	q0, [x19, #0x28]
+18af205a4: 3c828280    	stur	q0, [x20, #0x28]
+18af205a8: 3cc38260    	ldur	q0, [x19, #0x38]
+18af205ac: 3d801680    	str	q0, [x20, #0x50]
+18af205b0: aa1603e0    	mov	x0, x22
+18af205b4: 9547b24b    	bl	0x19010cee0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569be0>
+18af205b8: f9002280    	str	x0, [x20, #0x40]
+18af205bc: aa1503e0    	mov	x0, x21
+18af205c0: 9547b248    	bl	0x19010cee0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569be0>
+18af205c4: f9003680    	str	x0, [x20, #0x68]
+18af205c8: aa1503e0    	mov	x0, x21
+18af205cc: 954598e5    	bl	0x190086960 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44e3660>
+18af205d0: 52800048    	mov	w8, #0x2                ; =2
+18af205d4: 6d070680    	stp	d0, d1, [x20, #0x70]
+18af205d8: f9400269    	ldr	x9, [x19]
+18af205dc: f9003289    	str	x9, [x20, #0x60]
+18af205e0: fd402a60    	ldr	d0, [x19, #0x50]
+18af205e4: fd002680    	str	d0, [x20, #0x48]
+18af205e8: f940126a    	ldr	x10, [x19, #0x20]
+18af205ec: f900428a    	str	x10, [x20, #0x80]
+18af205f0: 3941626a    	ldrb	w10, [x19, #0x58]
+18af205f4: f100013f    	cmp	x9, #0x0
+18af205f8: 3940e289    	ldrb	w9, [x20, #0x38]
+18af205fc: 121e1529    	and	w9, w9, #0xfc
+18af20600: 1a9f0108    	csel	w8, w8, wzr, eq
+18af20604: 2a080148    	orr	w8, w10, w8
+18af20608: 2a090108    	orr	w8, w8, w9
+18af2060c: 3900e288    	strb	w8, [x20, #0x38]
+18af20610: fd402660    	ldr	d0, [x19, #0x48]
+18af20614: fd004680    	str	d0, [x20, #0x88]
+18af20618: f9400a68    	ldr	x8, [x19, #0x10]
+18af2061c: 39024288    	strb	w8, [x20, #0x90]
+18af20620: aa1403e0    	mov	x0, x20
+18af20624: a9437bfd    	ldp	x29, x30, [sp, #0x30]
+18af20628: a9424ff4    	ldp	x20, x19, [sp, #0x20]
+18af2062c: a94157f6    	ldp	x22, x21, [sp, #0x10]
+18af20630: a8c45ff8    	ldp	x24, x23, [sp], #0x40
+18af20634: d65f0fff    	retab

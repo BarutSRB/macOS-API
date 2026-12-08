@@ -1,0 +1,39 @@
+image: AppKit
+old: _$s6AppKit17MenuFrameAccessorVMa @ 0x18b39e390 size 32
+new: _$s6AppKit17MenuFrameAccessorVMa @ 0x18b39bf14 size 32
+kind: code token_delta: 2
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -1,6 +1,6 @@
+-["ADDR", 2432696321, ["DATA", "__DATA", "__data", "__OBJC_PROTOCOL_$_NSGestureRecognizerDelegate", 1312]]
++["ADDR", 2432696321, ["DATA", "__DATA", "__data", "__OBJC_PROTOCOL_$_NSStackViewDelegate", 792]]
+ ["ADDR", 2432696336, ["DATA?", "__TEXT", "__constg_swiftt"]]
+ d295d0d1
+ dac10a30
+ aa1003e2
+-["B", ["FN", "_block_destroy_helper#anon31#dup2", 0]]
++["B", ["FN", "_$s6AppKit19NSCoreViewResponderCMu#anon3", 0]]
+
+== 26B5112a disassembly (extracted Binaries/AppKit) ==
+000000018b39d778 <___swift_closure_destructor.60>:
+18b39e390:     	adrp	x1, 0x1eb43c000 <__OBJC_PROTOCOL_$_FBSceneClientProcess+0x40>
+18b39e394:     	add	x1, x1, #0x830
+18b39e398:     	adrp	x16, 0x18b8da000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x156be1a39>
+18b39e39c:     	add	x16, x16, #0xd2c
+18b39e3a0:     	mov	x17, #0xae86            ; =44678
+18b39e3a4:     	pacda	x16, x17
+18b39e3a8:     	mov	x2, x16
+18b39e3ac:     	b	0x18b2db54c <_block_destroy_helper+0xea8>
+
+== 26B118 disassembly (extracted Binaries/AppKit) ==
+000000018b39b2fc <___swift_closure_destructor.60>:
+18b39bf14:     	adrp	x1, 0x1eb43f000 <__OBJC_PROTOCOL_$_NSControlTextEditingDelegate+0x2a0>
+18b39bf18:     	add	x1, x1, #0xd30
+18b39bf1c:     	adrp	x16, 0x18b8f0000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x156aa29d4>
+18b39bf20:     	add	x16, x16, #0x7c0
+18b39bf24:     	mov	x17, #0xae86            ; =44678
+18b39bf28:     	pacda	x16, x17
+18b39bf2c:     	mov	x2, x16
+18b39bf30:     	b	0x18b2bccfc <___swift_closure_destructor+0x1e2c>

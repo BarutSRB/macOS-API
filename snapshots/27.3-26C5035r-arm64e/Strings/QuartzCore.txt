@@ -1,0 +1,7494 @@
+
+
+
+
+[32m============ Flatten Cache ============[0m\n\n
+[32m=======================================[0m\n\n[33m============= Reuse Pool ==============[0m\n\n
+[33m=======================================[0m\n\n
+[38;5;49m(ctx-%x pid-%x uid-%x)[0m\n   * [38;5;121mshapes [0m[bounds: %d %d %d %d] [opaque: %d %d %d %d] [dod: %d %d %d %d]\n   * [38;5;121mflags [0m[prot: %d] [handle: 0x%s] [disable: %d]\n   * [38;5;121msurface [0m[%d x %d] [%dMB] [prot: %d] [options: %d] [format: %c%c%c%c] [opaque: %d]\n\n
+ 
+     
+      
+          Time                      Usage              Operation Access       Value        Completed\n
+        %g %g %g %g\n
+     \n
+    %c%d = texture%s (texture%d, %s%d_%d) * f.w;\n
+    %c%d = texture%s (texture%d, %s%d_%d) * f.x + %c%d;\n
+    %c%d = texture%s (texture%d, %s%d_%d) * f.y + %c%d;\n
+    %c%d = texture%s (texture%d, %s%d_%d) * f.z + %c%d;\n
+    %s:\n
+    c = c * colorP%d[%d].x + colorP%d[%d].y;\n
+    c = c / max(s%d.a, .005);\n
+    c = c.r * colorP%d[%d].rgb + c.g * colorP%d[%d].rgb + c.b * colorP%d[%d].rgb + colorP%d[%d].rgb;\n
+    c = mix(c0, c1, b_mix);\n
+    c = texture2D(texture%d, c_st).rgb;\n
+    c = texture3D(texture%d, c).rgb;\n
+    c = vec4(mix(c0, c1, a_mix), 1.);\n
+    c.%c = texture2D(texture%d, vec2(c.%c*colorP%d[%d].%c, colorP%d[%d].%c)).r;\n
+    c.a = c.a * colorP%d[%d].z;\n
+    c.a = c.a < 0.0 ? t.a * -1.0 : t.a;
+    c.a = floor(c.a) * colorP%d[%d].w;\n
+    c.b = c.b * colorP%d[%d].z;\n
+    c.b = floor(c.b) * colorP%d[%d].w;\n
+    c.r = c.r < 0.0 ? t.r * -1.0 : t.r; c.g = c.g < 0.0 ? t.g * -1.0 : t.g; c.b = c.b < 0.0 ? t.b * -1.0 : t.b;\n
+    c.r = c.r < 0.0 ? t.r * -1.0: t.r; c.g = c.g < 0.0 ? t.g * -1.0 : t.g; c.b = c.b < 0.0 ? t.b * -1.0 : t.b;\n
+    c_st.g = c_st.g * colorP%d[%d].x * colorP%d[%d].w + colorP%d[%d].y * colorP%d[%d].w + c.b;\n
+    c_st.r = c_st.r * colorP%d[%d].x + colorP%d[%d].y;\n
+    c_stp.b = c_stp.b * colorP%d[%d].x * colorP%d[%d].w + colorP%d[%d].y * colorP%d[%d].w + c.a;\n
+    c_stp.g = c_stp.g * colorP%d[%d].x + colorP%d[%d].y;\n
+    c_stp.r = c_stp.r * colorP%d[%d].x + colorP%d[%d].y;\n
+    f = f.xzxz * f.yyww;\n
+    f.xy = fract(%s%d_0 / texmat%d.xy);\n
+    f.xy = fract(%s%d_0);\n
+    f.zw = vec2(1.) - f.xy;\n
+    gl_FragData[%d] = R;\n
+    gl_FragData[0].rgb = clamp(c, 0., gl_FragData[0].a);\n
+    highp vec4 f;\n
+    lowp float a_mix = fract(c.a);\n
+    lowp float b_mix = fract(c.b);\n
+    lowp vec3 c = gl_FragData[0].rgb + n*gl_FragData[0].a;\n
+    lowp vec3 c = s%d.rgb, t;\n
+    lowp vec3 c0 = texture2D(texture%d, c_st).rgb;\n
+    lowp vec3 c0 = texture3D(texture%d, c_stp).rgb;\n
+    lowp vec3 c1 = texture2D(texture%d, c_st + vec2(0., colorP%d[%d].w)).rgb;\n
+    lowp vec3 c1 = texture3D(texture%d, c_stp + vec3(0., 0., colorP%d[%d].w)).rgb;\n
+    lowp vec4 D = d%d;\n
+    lowp vec4 S = gl_FragData[%d];\n
+    lowp vec4 S = s1, D = d0;\n
+    lowp vec4 c = s%d, t;\n
+    mediump vec2 c_st = vec2(c.r * colorP%d[%d].x + colorP%d[%d].y, 0.5);\n
+    mediump vec2 c_st = vec2(c.r, c.g);\n
+    mediump vec3 c_stp = c.rgb;\n
+    mediump vec3 n = texture%sProj(texture%d, texcoordN).xyz;\n
+    n = (n - .5) * noise_scale;\n
+    s%d = vec4(c.rgb, 1.);\n
+    s%d.rgb = c * s%d.a;\n
+    s2 = R; s1 = d0;\n
+    t = abs(c);\n
+    t = pow(t, colorP%d[%d].rgb);\n
+    t = pow(t, colorP%d[%d].rgba);\n
+    t.a = t.a < -colorP%d[%d].a / colorP%d[%d].a ? 0.0 : pow (colorP%d[%d].a * t.a + colorP%d[%d].a, colorP%d[%d].a)\n
+    t.a = t.a < -colorP%d[%d].a / colorP%d[%d].a ? colorP%d[%d].a : pow (colorP%d[%d].a * t.a + colorP%d[%d].a, colorP%d[%d].a) + colorP%d[%d].a\n
+    t.a = t.a < colorP%d[%d].a ? colorP%d[%d].a * t.a + colorP%d[%d].a : pow (colorP%d[%d].a * t.a + colorP%d[%d].a, colorP%d[%d].a) + colorP%d[%d].a;\n
+    t.a = t.a < colorP%d[%d].a ? colorP%d[%d].a * t.a : pow(colorP%d[%d].a * t.a + colorP%d[%d].a,colorP%d[%d].a);\n
+    t.b = t.b < -colorP%d[%d].b / colorP%d[%d].b ? 0.0 : pow (colorP%d[%d].b * t.b + colorP%d[%d].b, colorP%d[%d].b)\n
+    t.b = t.b < -colorP%d[%d].b / colorP%d[%d].b ? colorP%d[%d].b : pow (colorP%d[%d].b * t.b + colorP%d[%d].b, colorP%d[%d].b) + colorP%d[%d].b\n
+    t.b = t.b < colorP%d[%d].b ? colorP%d[%d].b * t.b + colorP%d[%d].b : pow (colorP%d[%d].b * t.b + colorP%d[%d].b, colorP%d[%d].b) + colorP%d[%d].b;\n
+    t.b = t.b < colorP%d[%d].b ? colorP%d[%d].b * t.b : pow(colorP%d[%d].b * t.b + colorP%d[%d].b,colorP%d[%d].b);\n
+    t.g = t.g < -colorP%d[%d].g / colorP%d[%d].g ? 0.0 : pow (colorP%d[%d].g * t.g + colorP%d[%d].g, colorP%d[%d].g)\n
+    t.g = t.g < -colorP%d[%d].g / colorP%d[%d].g ? colorP%d[%d].g : pow (colorP%d[%d].g * t.g + colorP%d[%d].g, colorP%d[%d].g) + colorP%d[%d].g\n
+    t.g = t.g < colorP%d[%d].g ? colorP%d[%d].g * t.g + colorP%d[%d].g : pow (colorP%d[%d].g * t.g + colorP%d[%d].g, colorP%d[%d].g) + colorP%d[%d].g;\n
+    t.g = t.g < colorP%d[%d].g ? colorP%d[%d].g * t.g : pow(colorP%d[%d].g * t.g + colorP%d[%d].g,colorP%d[%d].g);\n
+    t.r = t.r < -colorP%d[%d].r / colorP%d[%d].r ? 0.0 : pow (colorP%d[%d].r * t.r + colorP%d[%d].r, colorP%d[%d].r)\n
+    t.r = t.r < -colorP%d[%d].r / colorP%d[%d].r ? colorP%d[%d].r : pow (colorP%d[%d].r * t.r + colorP%d[%d].r, colorP%d[%d].r) + colorP%d[%d].r\n
+    t.r = t.r < colorP%d[%d].r ? colorP%d[%d].r * t.r + colorP%d[%d].r : pow (colorP%d[%d].r * t.r + colorP%d[%d].r, colorP%d[%d].r) + colorP%d[%d].r;\n
+    t.r = t.r < colorP%d[%d].r ? colorP%d[%d].r * t.r : pow(colorP%d[%d].r * t.r + colorP%d[%d].r,colorP%d[%d].r);\n
+   * [38;5;227msurface [0m[%d x %d] [%dMB] [prot: %d] [options: %d] [format: %c%c%c%c]\n\n
+  %p deadline %f %s%s%s%s%s
+  %s vec4 %c%d = texture%s(texture%d, %s%d_%d);\n
+  %s vec4 %c%d;\n
+  %x: level %g; pid %d [%s]
+  %x: pid %d [%s]
+  %x; %spid %d [%s]
+  <null>\n
+  Blanked: %s\n
+  Bounds: (%d, %d, %d, %d)\n
+  Clone Source: Display %d\n
+  Clones: 
+  Clones: None\n
+  Extended Properties: %s\n
+  FlipBook Enabled: %s, Supressed: %s, Active: %s\n
+  Frame: (%d, %d, %d, %d)\n
+  Name: %s\n
+  Orientation: %s\n
+  Panel Physical Size: %.2f x %.2f inches\n
+  Panel Points Per Inch: %u\n
+  Region[%u] : %s %s ([%f %f] opacity %f frame: %u rot %f)\n
+  Region[%u] : inactive\n
+  Scale: (%.3f, %.3f)\n
+  System Identifiers: 
+  Transport: %s\n
+  Type: %s\n
+  Unique ID: %s\n
+  color = vertex_color;\n
+  gl_FragData[0] = %s;\n
+  gl_FragData[0] = vec4(0.0);\n
+  gl_PointSize = 1.0;\n
+  gl_Position = vertex_matrix * vertex_position;\n
+  lowp vec4 d%d = gl_LastFragData[%d];\n
+  lowp vec4 d%d = texture%sProj(texture%d, texcoordD);\n
+  lowp vec4 s%d = circleImage(%s%d_0);\n
+  lowp vec4 s%d = d0;\n
+  lowp vec4 s%d = renderImage(t%d.r);\n
+  lowp vec4 s%d = squareImage(%s%d_0);\n
+  lowp vec4 s%d = supercircleImage(%s%d_0);\n
+  lowp vec4 s%d = t%d*vec4(2.0) + vec4(-0.75);\n  s%d = vec4(s%d.zyx, 1.0);\n
+  lowp vec4 s%d = t%d.bbbb;\n
+  lowp vec4 s%d = t%d.gggg;\n
+  lowp vec4 s%d = t%d.rrrg;\n
+  lowp vec4 s%d = t%d.wzyx;\n
+  lowp vec4 s%d = t%d.yxwz;\n
+  lowp vec4 s%d = t%d.zyxw;\n
+  lowp vec4 s%d = vec4(0.);\n
+  lowp vec4 s%d = vec4(0., 0., 0., t%d.a);\n
+  lowp vec4 s%d = vec4(1.) - t%d;\n
+  lowp vec4 s%d = vec4(1.0);\n
+  lowp vec4 s%d = vec4(clamp(ycbcr_matrix%d * vec3(t%d.g + ycbcr_bias%d.x, t%d.rb + ycbcr_bias%d.yz), 0., 1.), 1.);\n
+  lowp vec4 s%d = vec4(clamp(ycbcr_matrix%d * vec3(t%d.r + ycbcr_bias%d.x, t%d.rg + ycbcr_bias%d.yz), 0., 1.), 1.);\n
+  lowp vec4 s%d = vec4(clamp(ycbcr_matrix%d * vec3(t%d.yzw + ycbcr_bias%d.xyz), 0., 1.)*t%d.x , t%d.x);\n
+  lowp vec4 s%d = vec4(t%d.a);\n
+  lowp vec4 s%d = vec4(t%d.r);\n
+  lowp vec4 s%d = vec4(t%d.rgb, 1.);\n
+  lowp vec4 s%d = vec4(t%d.rrr, 1.h);\n
+  lowp vec4 s%d = vec4(t%d.wzy, 1.);\n
+  lowp vec4 s%d = vec4(t%d.yxw, 1.);\n
+  lowp vec4 s%d = vec4(t%d.zyx, 1.);\n
+  lowp vec4 s1 = color;\n
+  lowp vec4 s2;\n
+  mediump vec2 tc%d_%d = clamp(texcoord%d_%d, coord_arg.xy, coord_arg.zw);\n
+  mediump vec2 tc%d_%d = conicCoord(texcoord%d_%d);\n
+  mediump vec2 tc%d_%d = fract(texcoord%d_%d) * coord_arg.xy + coord_arg.zw;\n
+  mediump vec2 tc%d_%d = radialCoord(texcoord%d_%d);\n
+  mediump vec2 tlum%d_%d = vec2(dot(%c%d.rgb, vec3(.2125, .7154, .0721)) * texcoord%d_%d.y + texcoord%d_%d.x, 0.5);\n
+  name 0x%lx = object %p 
+  return;\n}\n
+  slot %u:
+  texcoord%d_%d = (vertex_texcoord%d + vec2(%g, %g)) * texmat%d.xy + texmat%d.zw;\n
+  texcoord%d_%d = texcoord%d_0 * chroma_matrix%d.xy + chroma_matrix%d.zw;\n
+  texcoord%d_%d = texcoord%d_0;\n
+  texcoord%d_0 = vertex_texcoord%d * texmat%d.xy + texmat%d.zw;\n
+  texcoordD = vec3(gl_Position.xy * texmatD.xy + texmatD.zw * gl_Position.w, gl_Position.w);\n
+  texcoordN = vec3(gl_Position.xy * texmatW.xy + texmatW.zw * gl_Position.w, gl_Position.w * float(NOISE_SIZE));\n
+  {\n
+  }\n
+ "%s"
+ %.10g
+ %.4g
+ %0.3f
+ %S="%S"%s
+ %s
+ %x;
+ (
+ (%.2lf %s)
+ (%.4g %.4g %.4g %.4g %.4g)
+ (%.4g %.4g %.4g %.4g)
+ (%p)
+ (buffer [%d %d] %s%s)
+ (client-annotation: %s)
+ (colors
+ (colorspace "%s")
+ (decode-error)
+ (downsample 4-tap)
+ (downsample 8-tap)
+ (exceeds maximum surface size)
+ (group-flags%s
+ (local)
+ (locations
+ (offscreen-flags%s
+ (requested headroom: %f)
+ (secure)
+ (single-quad optimized)
+ (surface 0x%x [%d %d] %s%s)
+ (tint %.3g %.3g %.3g %.3g %.3g)
+ (userData: %llu, flags: %u)>
+ (visible)
+ (with clear)
+ * %@
+ + %@
+ - 
+ - %lu Images (%s%.2f %s)\n
+ -- affinity: released through another context
+ -- already on the render-target stack
+ -- belongs to another context
+ -- collect already in progress on this context
+ -- framebuffer surface belongs to another context
+ -- image data already released by another walker
+ -- not tracked
+ -- over-release: no holder remains to drop a reference
+ -- parked while still on the render-target stack
+ -- popped while not recorded as pushed
+ -- released while still on the render-target stack
+ -- was not tracked in this context's list
+ 0x%016llx
+ COALESCED
+ R(%0.4f, %0.4f) G(%0.4f, %0.4f) B(%0.4f, %0.4f) W(%0.4f, %0.4f)
+ Transient:
+ VRR,
+ [
+ [%.2lf %s]>
+ [%d %d %d %d]
+ [%s]
+ [id:%lx update_seed:%u]
+ allowed-remote-control
+ async
+ background_color
+ bottom
+ capture_assembly
+ changed
+ colormatching-disabled
+ contextual-assistance
+ debug_disabled
+ display
+ display-stream
+ edge_clear_incremental
+ empty
+ enable-dpb
+ flipped
+ glass_edge_replication
+ headroom %.3g
+ image seed %d
+ inhibit-cloning
+ initial
+ left
+ locked
+ maxX-maxY
+ maxX-minY
+ mesh
+ minX-maxY
+ minX-minY
+ never-clone
+ no_image_blocks
+ none
+ not-visible
+ occlusion-detection
+ opaque
+ placeholder
+ protected
+ reduced-polling
+ right
+ s:[%u x %u (%.2lf %s)] b:[%u x %u (%.2lf %s)] need-clear:%d%s, id:%p\n
+ s:framebuffer\n
+ screen_space_invalid
+ secure
+ snapshot
+ to %f
+ to (%f, %f)
+ to (%f, %f, %f, %f)
+ to [%f %f %f %f %f %f]
+ to [%f %f %f %f; %f %f %f %f; %f %f %f %f; %f %f %f %f]
+ top
+ unprotected
+ virtual,
+ volatile
+!
+!"Compute blurs must always be supported"
+!"Function must always be supported"
+!"Unimplemented texture function"
+!"implicit display not yet implemented"
+!(e->flags & kFlattenHalfStaged)
+!(l->node->flags & Render::kLayerNodeIgnoreContents)
+!CABackStoreIsUpdating_ (b)
+!ReadScalar<voffset_t>(buf_.data() + field_location->id)
+!_batching
+!_builtin_types
+!_ctx
+!_did_run
+!_locked_host_ctx || _locked_host_ctx == host_ctx
+!_points
+!_rendering
+!_reply_port
+!_sax_vtable
+!_surface
+!b->update_ctx
+!enabled || CADeviceDMRRCapable ()
+!f_names.empty ()
+!flattened_cache->lookup (cache_id)
+!fragment_spec.generic
+!g->is_finalizing ()
+!h || !command_stream ()
+!in_pending.empty ()
+!indicators.empty ()
+!invalidated_detached
+!is_complete ()
+!main_texture->has_display_transform ()
+!nested
+!nested || s->_frame_begin_time != 0
+!nested || s->_frame_commit_deadline != 0
+!nested || s->_frame_start_time != 0
+!next && "Imbalanced ContextState push/pop"
+!num_field_loc
+!s->_frame_depth
+!snapshot_data
+!snapshot_data || !commit_data
+!surf->needs_clear
+!surf->protection_options
+!timing_infos.empty ()
+!xPort
+!x_link_empty_p (&slab_ops) && slab_ops.prev == sop
+"
+"%@" "%@"
+"%s"
+"Duplicated Entry !!" && map.map.find ("acceleratesDrawing") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("actions") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("additive") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("allowsColorMatching") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("allowsDynamicSystemOOTF") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("allowsFilteredLuma") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("allowsLimitedHeadroom") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("autoresizingMask") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("beginTimeMode") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("bleedAmount") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("byValue") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("calculationMode") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("canDrawConcurrently") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("clearsContext") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("constraints") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("contentsCDRStrength") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("contentsDirtyRect") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("contentsEDRStrength") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("contentsFormat") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("contentsMaximumDesiredEDR") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("contentsOneValueDistance") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("contentsZeroValueDistance") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("contextId") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("continuousCorners") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("delegate") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("disablesOccludedBackdropBlurs") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("displayMaximumDesiredEDR") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("doubleSided") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("drawsAsynchronously") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("enabled") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("floating") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("frame") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("frameInterval") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("fromValue") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("frozen") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("gain") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("geometryFlipped") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("hidden") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("highFrameRateReason") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("hostingToken") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("ignoresOffscreenGroups") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("initialVelocity") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("instanceAlphaOffset") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("instanceBlueOffset") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("instanceCount") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("instanceDelay") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("instanceGreenOffset") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("instanceRedOffset") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("instanceTransform") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("invertsContentsAreFlipped") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("keyPath") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("keyTimes") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("layoutManager") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("lineDashPattern") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("lineDashPhase") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("margin") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("minificationFilterBias") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("motionBlurAmount") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("needsDisplayOnBoundsChange") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("needsLayoutOnGeometryChange") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("opaque") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("preferredFrameRateRange") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("preferredFrameRateRangeMaximum") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("preferredFrameRateRangePreferred") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("preferredFramesPerSecond") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("premultiplied") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("presentationModifiers") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("preservesFlip") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("resizesHostedContext") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("separated") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("sizeRequisition") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("sourceContextId") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("sourceLayerOpacityScale") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("sourceLayerRenderId") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("sourceSublayerDefinesBounds") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("stateTransitions") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("states") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("stopsSecureSuperlayersValidation") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("style") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("substituteColor") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("superlayer") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("toValue") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("toneMapToStandardDynamicRange") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("tracksLuma") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("tracksLumaWhileHidden") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("treatRec709AsSRGB") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("unsafeUnretainedDelegate") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("usesGlobalGroupNamespace") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("valueFunction") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("wantsDynamicContentScaling") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("wantsExtendedDynamicRangeContent") == map.map.end ()
+"Duplicated Entry !!" && map.map.find ("windowServerAware") == map.map.end ()
+"Duplicated Entry !!" && map.map.find (scratch_buf) == map.map.end ()
+#define NOISE_SIZE %d\n
+#define highp\n
+#define lowp\n
+#define mediump\n
+#extension GL_EXT_shader_framebuffer_fetch : require\n\n
+#version 120\n
+$
+%
+%*s%@\n
+%.3g
+%01d
+%02d
+%03d
+%04d
+%20s  SharedEvent IOSurface ID: 0x%16llx  Usage: %35s  Operation: %9s  Access: %6s  Value: 0x%16llx\n
+%20s %35s %9s %6s 0x%16llx %9s\n
+%20s %d\n
+%20s %s\n
+%6d %7d %7d %10d %20s %15s %15s %15s %15s %10d %15s\n
+%6s %7s %7s %10s %20s %15s %15s %15s %15s %10s %15s\n
+%@
+%@ %c
+%@ = 
+%@ Framebuffer
+%@%s%@%s%@%s%@
+%@-%zu
+%@.%@
+%@/%@
+%@/%s
+%@/assets
+%@: %@ is already a clone
+%@: %@ is not our clone
+%@: already added to runloop %p, cannot also be added to %p
+%@: attempted to add modifier past group's capacity
+%@: can't clone a display that's a clone
+%@: can't clone a display to itself
+%@: can't clone a display to nil
+%@: can't remove a nil clone display
+%@: cannot create group with 0 capacity
+%@: copied value count (%zu) doesn't match the initial count (%zu)
+%@: failed to allocate memory (%zu)
+%@: group capacity (%zu) too large
+%@: too large count (%zu) for value (%@)
+%@: trying to remove non-existent face %ld
+%@: trying to remove non-existent vertex %ld
+%@: trying to replace non-existent face %ld
+%@: trying to replace non-existent vertex %ld
+%@: value can't be nil
+%@: value has more elements (%zu) than initial value (%zu)
+%@: velocity value has more elements (%zu) than value (%zu)
+%@=%@
+%@_%@
+%S
+%WD = D/max(D.a, 0.005);\n
+%WR.a += DaSa;\n
+%WR.rgb += %s * DaSa;\n
+%WR.rgb += %s;\n
+%WR.rgb = min(R.rgb, R.a);\n
+%WS = S/max(S.a, 0.005);\n
+%Wlowp float DaSa = D.a*S.a;\n
+%Wlowp vec4 R = %s;\n
+%Wlowp vec4 R = D*(1. - S.a) + S*(1. - D.a);\n
+%a
+%c
+%d
+%d 
+%d segments
+%d transactions
+%d,%d,%d,%d,%s,%s,%s,%s,%s,%d,%s\n
+%d: %s (%s)\n
+%dx%d@%.3f %s, %s bandwidth
+%dx%d@%.3f, %d, %d, %s
+%f, 
+%f] averagePixel [
+%f]>
+%g
+%g %g %g %g %g %g c
+%g %g %g %g q
+%g %g l
+%g %g m
+%hd
+%hu
+%hx
+%ld
+%lld
+%llu
+%llx
+%lu
+%lx
+%p
+%p (eval %u; frames %u):\n
+%p: cannot update immutable CADisplay
+%s
+%s 
+%s  Detach Disable Reason: %llu\n
+%s  Detach Surface: %llu x %llu Displayed Surface: %llu x %llu\n
+%s  Speculative Release Surface ID: 0x%llx\n
+%s %c%c%c%c
+%s (%s)
+%s (CALayer)
+%s - %p, size = %zu, expected = %zu
+%s - CFObject (%lu) not handled
+%s - Expected %d params, got %d
+%s - Incorrect CompressedImage levels
+%s - Invalid value count %u
+%s - _attach_list = %p, type = %u
+%s - _buffer_point = %p, _buffer_end = %p
+%s - _buffer_point = %p, len = %zu, _buffer_end = %p
+%s - _contentsRect size %u
+%s - _instance_transform size %u
+%s - _interpolations = NULL
+%s - _locations = NULL
+%s - _values = NULL
+%s - array entries = %zu
+%s - array is %sretained, but %sretained is expected
+%s - atoms = NULL
+%s - buf = NULL
+%s - buf = NULL, size = %zu
+%s - buf size = %zu
+%s - code = %d
+%s - contentsCenter size %u
+%s - contentsRect size %u
+%s - contentsTransform size %u
+%s - cornerContentsCenter size %u
+%s - data = NULL
+%s - data = NULL, data_len = %zu
+%s - data ptr = NULL
+%s - decoded object of unexpected type: %d
+%s - dicitionary entries = %zu
+%s - enum %u out of range of %u
+%s - expected %u points, but decoded %u points
+%s - expected disposition = %u, received = %u
+%s - expected sublayer ids
+%s - failed shape allocation for size %d
+%s - incorrect type %d
+%s - internal inconsistency, was not given port ownership
+%s - invalid shape size of %u
+%s - key = %p, value = %p
+%s - max_size = %zu, size = %zu
+%s - max_size = %zu, tag = %zu
+%s - meshTransform = %p
+%s - nesting depth exceeded (%u)
+%s - null_pointer? %d, n_types %zu, types[0] = %d
+%s - ptr = NULL
+%s - ptr = NULL, required_type = %u, type = %u, id = %llu, error = %u
+%s - ptr == NULL, type = %u
+%s - required_type = %u, type = %u
+%s - size = %d
+%s - size mismatch %zu - %zu
+%s - stack alloc of size %zu failed
+%s - string = NULL
+%s - sublayerTransform size %u
+%s - suspiciously large array: %u
+%s - suspiciously large face count: %zu
+%s - suspiciously large ports array: %u
+%s - suspiciously large vector size: %u
+%s - suspiciously large vector size: %zu
+%s - suspiciously large vertex count: %zu
+%s - tag = %d
+%s - transform size %u
+%s - type = %u
+%s - unexpected filter tag %u
+%s - unexpected path type %u
+%s - value = NULL
+%s - width = %u
+%s - wrong type = %u
+%s : %d
+%s = %@.%s
+%s = %s; 
+%s IOSurfaceID: 0x%x  usage: %s  operation: %s  access: %s  value: 0x%llx\n
+%s [%d %d];
+%s display%s:\n
+%s display:\n\tTotal Frames:\t\t%d\n\tSkipped Frames:\t\t%d\n\tTotal Cloned Frames:\t%d\n\tSkipped Cloned Frames:\t%d\n\tNon-Dirty Frames:\t%d\n\n
+%s not supported on this platform
+%s%.4g
+%s%@
+%s%s
+%s%s%s%s%s%s
+%s%s%s%s%s%s%s%s
+%s)
+%s.%s
+%s.%s (%s)
+%s;
+%sca-image-%03d-%s-%d.png
+%srecording_%x_%ld.carp
+%u
+%u(%u:%x)
+%x
+%x %u\n
+&amp;
+&apos;
+&gt;
+&lt;
+&quot;
+(
+(%.3g %.3g %.3g %.3g %.3g)
+(%@ 
+(%g %g; %g %g)
+(%s
+(%s 
+(%s %f)
+(%s %s)
+(%s [%g %g %g %g %g %g])
+(%s [%g %g %g %g; %g %g %g %g; %g %g %g %g; %g %g %g %g])
+(%s)
+(%slayer %s[%.10g %.10g %.10g] [%.10g %.10g %.10g %.10g] [%g %g %g]
+()
+(0x%llx %s 0x%x, [%d %d; rot %d] %f (generation 0x%08x) (detach 0x%016llx) %s%s%s)
+(additive true)
+(affectsVelocity true)
+(allowed-content-hides-sublayers)
+(allowedContentsHideSublayers true)
+(allowedInContextTransform true)
+(allowsBackdropGroups true)
+(allowsColorMatching false)
+(allowsCornerContentsEdgeEffects true)
+(allowsDisplayCompositing true)
+(allowsDynamicSystemOOTF true)
+(allowsEdgeAntialiasing false)
+(allowsFilteredLuma true)
+(allowsGroupBlending false)
+(allowsGroupOpacity false)
+(allowsHitTesting false)
+(allowsInPlaceFiltering true)
+(allowsLimitedHeadroom true)
+(allowsOverdamping true)
+(allowsRemoteEffectHitTesting false)
+(allowsSubstituteColor true)
+(alphaThreshold %g)
+(angle %g)
+(animHandleFlags 0x%s)
+(anim_id %llu)
+(animation
+(animationFlags %u)
+(animations 
+(animations: 
+(animationsByState
+(array
+(autoreverses true)
+(backdrop-layer %ld
+(backdropRect [%g %g; %g %g])
+(backgroundColor 
+(backgroundColor (%.3g %.3g %.3g %.0g %.3g))
+(backgroundFilters 
+(backgroundFilters: 
+(beginTime %f)
+(blendFactor %.4f)
+(blendedTextures
+(borderColor 
+(borderColor (%.3g %.3g %.3g %.0g %.3g))
+(borderOffset %g)
+(borderPathIsBounds false)
+(borderWidth %g)
+(buffer [%d x %d] scale %g)
+(by 
+(calculationMode %s)
+(captureOnly true)
+(cell 
+(chameleon-layer
+(color %.3g %.3g %.3g %.3g)
+(color (%.3g %.3g %.3g %.0g %.3g))
+(colorMatchSkipPremultiply true)
+(colorStops %d
+(completed %s)
+(compositingFilter 
+(compositingFilter: 
+(compressed-image [%d %d] [%d] %s
+(contents 
+(contents-one-value-distance %g)
+(contents-zero-value-distance %g)
+(contentsAlignsToPixels true)
+(contentsCDRStrength %g)
+(contentsCenter 
+(contentsContainsSubtitles true)
+(contentsDither false)
+(contentsEDRStrength %g)
+(contentsGravity %s)
+(contentsHeadroom %g)
+(contentsMaximumDesiredEDR %g)
+(contentsMultiplyColor %.3g %.3g %.3g %.3g %.3g)
+(contentsOpaque true)
+(contentsRect 
+(contentsScale %g)
+(contentsScaling repeat)
+(contentsSwizzle %s)
+(contextData 
+(contextId %u)
+(cornerContents 
+(cornerContentsCenter 
+(cornerContentsMasksEdges true)
+(cornerCurve ID0)
+(cornerCurve ID1)
+(cornerCurve continuous)
+(cornerRadii (%g %g) (%g %g) (%g %g) (%g %g))
+(cornerRadii [%g %g] [%g %g] [%g %g] [%g %g])
+(cornerRadius %g)
+(createsCompositingGroup true)
+(createsShadowGroup true)
+(crossDisplay true)
+(ctxId %u)
+(cumulative true)
+(currentForwardDMTexture 
+(currentTexture 
+(curvature %g)
+(customColorMap true)
+(damping %g)
+(dashPattern 
+(dashPhase %g)
+(data %s)
+(deferred-image-slot 
+(definesDisplayRegionOfInterest true)
+(diffuseAmountScale %g)
+(diffuseHeightScale %g)
+(diffuseSpreadScale %g)
+(disableFilterCache true)
+(disableFoveation true)
+(disableResolutionTransition true)
+(disableUpdateMask%s%s%s%s%s%s%s%s%s%s%s)
+(discretizesTime true)
+(displayMaximumDesiredEDR %g)
+(distance-field-layer
+(doubleSided false)
+(duration %f)
+(edgeAntialiasingMask%s%s%s%s%s)
+(effect fill
+(effect glass-displacement
+(effect glass-highlight
+(effect gradient)
+(effect gradient-contour
+(effect key-fill-highlight
+(effect output
+(effect shadow
+(effect visualize)
+(effect-offset %g)
+(effectId %llu)
+(effects 
+(emitter-behavior %s
+(emitter-behavior %s)
+(enabled false)
+(endColor (%.3g %.3g %.3g %.0g %.3g))
+(endPoint [%.10g %.10g])
+(enhancementMode %d)
+(excludeSeparated true)
+(exclusionBitmapSeed %u)
+(experimental-culling)
+(face %d (%d %d %d %d) (%g %g %g %g))
+(fillAmount %g)
+(fillAngle %g)
+(fillColor 
+(fillColor #%08x 
+(fillColor %.3g %.3g %.3g %.3g %.3g)
+(fillColor (%.3g %.3g %.3g %.0g), gain (%.3g))
+(fillHeight %g)
+(fillHeightOffset %g)
+(fillHeightScale %g)
+(fillMode %s)
+(fillRule evenOdd)
+(fillSpread %g)
+(fillSpreadOffset %g)
+(fillSpreadScale %g)
+(filter 
+(filter %s
+(filters 
+(filters: 
+(flattenMode 
+(flipsHorizontalAxis true)
+(foregroundColor #%08x)
+(frame-number %hu)
+(frameInterval %f)
+(framingOptions 
+(framingSlot 
+(from 
+(fromState 
+(fullyOccluded)
+(function 
+(function %s)
+(gain %g)
+(gain-map-exclusion-layer
+(gain-map-layer
+(gaussian-radius %g)
+(generation 0x%08x)
+(geometryFlipped true)
+(gradient-layer
+(gradientOffset %g)
+(gradientType %s)
+(group "%s")
+(groupName 
+(groupNamespace global)
+(groupNamespace hostingNamespacedContext)
+(height %g)
+(hidden true)
+(hidesSourceLayer true)
+(hidesSourceLayerInOtherPortals true)
+(hit-tests-as-fill true)
+(hitTestsAsOpaque true)
+(hitTestsAsOpaqueSeparated true)
+(hitTestsContentsAlphaChannel true)
+(hosted-context-gravity %s)
+(hosted-ctx-can-zombify)
+(ignoreAnimations)
+(ignoresScreenClip true)
+(image 
+(image [%d %d] [%d] %s
+(image-provider [%d %d] [%d %d] [%d %d]
+(image-queue
+(image-queue: 
+(inherits-security true)
+(inheritsTiming false)
+(inputs 
+(interpolator %g)
+(interpolator (factor %g)
+(intersectsContents true)
+(inverseMeshed true)
+(invertsMask true)
+(invertsShadow true)
+(invertsShape true)
+(isSource %s)
+(keyAmount %g)
+(keyAngle %g)
+(keyColor (%.3g %.3g %.3g %.0g), gain (%.3g))
+(keyHeight %g)
+(keyHeightOffset %g)
+(keyHeightScale %g)
+(keyPath 
+(keySpread %g)
+(keySpreadOffset %g)
+(keySpreadScale %g)
+(keyTimes 
+(layer-host %x
+(layer-host %x; level %f; pid %d [%s]
+(layerRenderId %lu)
+(lineCap %s)
+(lineJoin %s)
+(lineWidth %g)
+(literalContentsCenter true)
+(lodBias %g)
+(lumaSubrect [%g %g; %g %g])
+(lumaUpdateRate %g)
+(magnificationFilter %s)
+(marginWidth %g)
+(mask 
+(maskOffset %g)
+(maskableByExclusionLayers true)
+(maskedCorners %s%s%s%s%s)
+(maskedCorners%s%s%s%s%s)
+(masksToBounds true)
+(mass %g)
+(match-move-animation
+(match-property-animation
+(matched %s)
+(matchesOpacity true)
+(matchesPosition true)
+(matchesTransform true)
+(maximum %g)
+(media-layer
+(merge-elements)
+(meshTransform
+(meshTransform 
+(meshTransform [invalid])
+(meshTransform-subdivide-level %d)
+(metal-texture [%d %d] %s
+(minificationFilter %s)
+(minimum %g)
+(miterLimit %g)
+(mode %s)
+(mode contents)
+(modifier
+(modifiers 
+(modifiers: 
+(name 
+(no texture)
+(noiseScale %g)
+(none)
+(null)
+(o%d 
+(offset %g)
+(offset [%g %g])
+(opacity %g)
+(opaque %s)
+(operation subtraction)
+(options 
+(p.compression & kCompressionLZFSE) && compression_decode_buffer != nullptr
+(path
+(path 
+(pattern [%g %g %g %g] [%g %g]
+(pinned true)
+(pixel-buffer %c%c%c%c [%d %d])
+(pixel-buffer [%d %d])
+(platterEnabled true) 
+(plugin-layer 0x%lx
+(pluginFlags 0x%x)
+(pluginGravity %s)
+(pluginId 0x%lx)
+(pluginType 
+(portal-layer 0x%lx
+(ports 
+(postChangeDuration %f)
+(preallocatesScreenArea true)
+(preferredDynamicRange %s)
+(preferredDynamicRangeExplicit true)
+(preloadsCache true)
+(premultiplied true)
+(privacy-indicator %u)
+(propertiesByState 
+(proxy %d 0x%llx)
+(proxy %d)
+(punchoutShadow true)
+(radius %g)
+(rasterizationPrefersDisplayCompositing true)
+(rasterizationPrefersWindowServerAwareBackdrops true)
+(rasterizationScale %g)
+(rasterizeInParentSpace true)
+(reducesCaptureBitDepth true)
+(remoteEffectGroup
+(remoteEffects 
+(remoteExternalEffect
+(remotePropertyEffect
+(removedOnCompletion false)
+(renderMode %s)
+(replicatorLayer %d)
+(resolutionTransitionStrength %g)
+(rimColor (%.3g %.3g %.3g %.0g %.3g))
+(rimOpacity %g)
+(rimPathIsBounds false)
+(rimWidth %g)
+(rotationFlags %d)
+(samples
+(scale %g)
+(sdf-element-layer
+(sdf-layer
+(secure) 
+(secure-indicator-layer
+(securityMode insecure)
+(securityMode unrestricted)
+(separatedId %llu) 
+(separatedId %lu)
+(separatedMarker %u)
+(separatedOptions 
+(separatedShadowCompositingFilter 
+(separatedShadowReceiverCompositingFilter 
+(separatedShadowReceiverMode 
+(separatedState none)
+(separatedState separated)
+(separatedState tracked)
+(sequestered true)
+(shadowAlpha %g)
+(shadowColor (%.3g %.3g %.3g %.0g %.3g))
+(shadowEffectOffset %g)
+(shadowEffectsOnWindowMaskOnly true)
+(shadowGradientEnd %g)
+(shadowGradientStart %g)
+(shadowOffset [%g %g])
+(shadowOpacity %g)
+(shadowPath 
+(shadowPathIsBounds true)
+(shadowRadius %g)
+(shape-layer
+(sharpness %g)
+(shmem %lu bytes)
+(shmem %lu)
+(shouldFlatten true)
+(shouldRasterize true)
+(shouldReflatten true)
+(skipHitTesting true)
+(smartFlatten true)
+(smoothness %g)
+(sortsSublayers false)
+(source 
+(source layer not found)
+(sourceContext %x)
+(sourceLayer 0x%lx)
+(sourceLayerOpacityScale %g)
+(sourcePoints 
+(sourceSublayerDefinesBounds true)
+(speed %f)
+(start security analysis) 
+(startColor (%.3g %.3g %.3g %.0g %.3g))
+(startPoint [%.10g %.10g])
+(stereo-texture [%d %d %d] %s
+(stiffness %g)
+(stop security analysis) 
+(stop-secure-superlayers-validation true)
+(stops-hit-test-transform-accumulation true)
+(strokeColor 
+(strokeColor %.3g %.3g %.3g %.3g %.3g)
+(strokeEnd %g)
+(strokeStart %g)
+(subclass 
+(sublayers 
+(sublayers (array
+(subtexture [%d %d %d %d] 
+(subtype %s)
+(surface 0x%x [%d %d] 
+(surface machport %u)
+(systemEffectRoot true)
+(t & MACH_PORT_TYPE_DEAD_NAME) == MACH_PORT_TYPE_DEAD_NAME
+(texture 
+(timeOffset %f)
+(timing begin %g speed %g offset %g duration %g clamp-min %g clamp-max %g)
+(timingFunction 
+(timingFunctions 
+(to 
+(toState 
+(toneMapMode %s)
+(toneMapToStandardDynamicRange true)
+(tracksLuma true)
+(tracksLumaWhileHidden true)
+(transforms-to-screen-space true)
+(transition %s
+(treatRec709AsSRGB true)
+(type %s)
+(uid %lu)
+(uniform true)
+(updateRate %f)
+(userInfo 
+(usesWebKitBehavior true)
+(value
+(values
+(values 
+(valuesByState 
+(vector
+(velocity %g)
+(vertex %d (%g %g) (%g %g %g))
+(wantsExtendedDynamicRangeContent true)
+(wantsPreciseOpaqueShape true)
+(window-layer
+(windowClientCtxId %u)
+(windowServerAware true)
+(zombificationMode always)
+(zombificationMode default)
+(zombificationMode never)
+(zoom %g)
+(~~~~ Truncated layers ~~~~)
+)
+))
+); 
+*
+*%slayer %s[%.10g %.10g %.10g %.10g]
+*_ptr != nullptr
+*itr._ptr != nullptr
++[CABatchHandle _newBatchWithPort:name:]
++[CAFenceHandle _newFenceFromServer:]
++[CAFenceHandle _newFenceWithPort:name:]
++[CAFenceHandle _newTxFenceWithPort:name:]
++[CAFenceHandle handleWithPort:data:error:]
++[CAHostingToken _newTokenWithPort:sid:cid:]
++[CAHostingToken tokenWithPort:data:error:]
+,
+, 
+, external sync %lux
+, high bandwidth
+, lineTime:%.3f
+, maxBandwidth:%llu
+, maxHeight:%d
+, maxWidth:%d
+, memoryless
+,%u(%u:%x)
+-
+-%u
+----------------------- ------------------------------ --------- ------ ------------------ ---------\n
+-[CABatchHandle _initWithPort:name:]
+-[CABatchHandle dealloc]
+-[CABatchHandle encodeWithCoder:]
+-[CABatchHandle init]
+-[CABatchInfo _initWithUnownedPort:name:]
+-[CABatchInfo dealloc]
+-[CAFenceHandle _copyPort]
+-[CAFenceHandle _initWithPort:name:tracing:]
+-[CAFenceHandle dealloc]
+-[CAFenceHandle encodeWithBlock:]
+-[CAFenceHandle encodeWithCoder:]
+-[CAFenceHandle init]
+-[CAFenceResolution _initWithTime:]
+-[CAFenceResolution init]
+-[CAHostingToken _initWithPort:data:]
+-[CAHostingToken _initWithPort:data:lenient:error:]
+-[CAHostingToken encodeWithBlock:]
+-[CAHostingToken init]
+-[CALayer _initWithReference:]
+-[CAMetalDrawable releasePrivateReferences:]
+-[CAWindowServerDisplay secureIndicatorsEnabled]
+-[CAWindowServerDisplay setSecureIndicatorsEnabled:]
+-[NSCoder(CACoderAdditions) CA_decodeObjectForKey:]
+-backingStore 
+-nextDrawable should not be called when using CAMetalDisplayLink.
+-no-base-mip
+-presentAfterMinimumDuration should not be called when using CAMetalDisplayLink.
+-presentAtTime should not be called when using CAMetalDisplayLink.
+-setMaximumDrawableCount should not be called when using CAMetalDisplayLink.
+.
+/>
+/AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-animation.cpp
+/AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-array.cpp
+/AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-backdrop-layer.cpp
+/AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-coding.cpp
+/AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-distance-field-layer.cpp
+/AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-emitter-layer.cpp
+/AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-filter.cpp
+/AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-function.mm
+/AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-gain-map-layer.cpp
+/AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-gradient-layer.cpp
+/AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-image-compressed.mm
+/AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-image-queue.cpp
+/AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-image.cpp
+/AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-key-value.cpp
+/AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-layer-host.cpp
+/AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-layer.cpp
+/AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-match-animation.cpp
+/AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-media-layer.cpp
+/AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-mesh-transform.cpp
+/AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-misc.cpp
+/AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-object.cpp
+/AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-path.cpp
+/AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-pattern.cpp
+/AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-pixel-buffer.cpp
+/AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-plugin-layer.cpp
+/AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-portal-layer.cpp
+/AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-proxy.cpp
+/AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-remote-effect.mm
+/AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-replicator-layer.cpp
+/AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-sdf-layer.cpp
+/AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-secure-indicator-layer.cpp
+/AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-shape-layer.cpp
+/AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-shmem.cpp
+/AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-string.cpp
+/AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-surface.cpp
+/AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-texture.cpp
+/AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-timing.cpp
+/AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-vector.cpp
+/AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-window-layer.cpp
+/Library/Logs/WindowServer/%s_%s.txt
+/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics
+/System/Library/Frameworks/CoreMedia.framework/Contents/MacOS/CoreMedia
+/System/Library/Frameworks/VideoToolbox.framework/Contents/MacOS/VideoToolbox
+/System/Library/PrivateFrameworks/HDRProcessing.framework
+/System/Library/PrivateFrameworks/HDRProcessing.framework/HDRProcessing
+/System/Library/PrivateFrameworks/IOGPU.framework/Contents/MacOS/IOGPU
+/System/Library/PrivateFrameworks/IOMobileFramebuffer.framework/Contents/MacOS/IOMobileFramebuffer
+/System/Library/PrivateFrameworks/IOMobileFramebuffer.framework/IOMobileFramebuffer
+/System/Library/PrivateFrameworks/SignpostMetrics.framework/Contents/MacOS/SignpostMetrics
+/System/Library/PrivateFrameworks/SkyLight.framework/Contents/MacOS/SkyLight
+/System/Library/PrivateFrameworks/SwiftUITracingSupport.framework/SwiftUITracingSupport
+/System/Volumes/macOS
+0
+0 degrees
+0071
+0081
+0123456789abcdef
+0551
+0553
+0556
+0x%x
+1
+12b yuv unsupported
+180 degrees
+180ccw
+180cw
+1DLUT
+1d
+2
+2.*D.rgb*S.rgb - (D.rgb / max(D.a, .005))*D.rgb*(2.*S.rgb - S.a)
+26C5035e
+270 degrees
+2C0h
+2C16
+2D
+2DRect
+3
+3D
+3DLUT
+3d
+3dl
+4444
+4DLUT
+4d
+77
+90 degrees
+90ccw
+90cw
+:
+:,( 
+; 
+; %.3g MB uploaded
+; %.3g MP area
+; %d %s (%.3gs duration, %.3gfps frame rate, %.3g %s, %.2gs gap)
+; %d cache miss%s
+; %d draw calls
+; animations = [
+; colorSpace = %@
+; colorspace "
+; commitPriority = %u
+; contentsFontAntialiasingFlags = 0x%x
+; contentsFormat = %@
+; level = %f
+; secure
+<%@:%p; 
+<%@:%p; contextId = 0x%x
+<%@:%p; keyPath = %@; additive = %d>
+<%@:%p; nits [
+<%@:%p; no constraints>
+<%S
+<%S%s
+<%s %p>\n{\n\tname = %s,\n\tdefaultValue = {%s}\n}
+</%S>
+<<Backboardd_Unlabeled>>
+<?xml version="1.0" encoding="UTF-8"?>\n
+<CABackingStore %p
+<CABackingStore %p>
+<CABatchHandle:%p name=%llx batch=%llx usable=%@>
+<CABatchHandle:%p name=%llx usable=%@>
+<CACFAnimation %p>
+<CACFCAMLParser %p>
+<CACFContext %p>
+<CACFFilter %p>
+<CACFLayer %p>
+<CACFMeshTransformRef %p>
+<CACFTimingFunction %p>
+<CACFValueFunction %p>
+<CACFVector %p>
+<CADisplay:%@ %@>
+<CADisplayMode %d x %d fmt:%s range:%s>
+<CADisplayMode %d x %d internal_panel (fixed)>
+<CADisplayTimer %p>
+<CAFenceHandle:%p name=%llx fence=%llx usable=%@>
+<CAFenceHandle:%p name=%llx usable=%@>
+<CAFenceResolution: %0.6f>
+<CAHostingToken:%u-%i-%x %@>
+<CAHostingToken:%u-%i-%x p=%x>
+<CAHostingToken:%u-%i-%x>
+<CAHostingToken:%x>
+<CAIOSurface %p
+<CAIOSurface %p>
+<CAImageProvider %p: %u x %u>
+<CAImageQueue %p>
+<CAMachPort %p mach_port = %u>
+<CAMachPort %p>
+<CARenderObject %p>
+<CASeparatedProxy %p
+<CAStateTransition fromState=%@ toState=%@ %@>
+<CAStateTransitionElement target=<%@: %p> key=%@ %@>
+<CAViewRef %p>
+<CAWindowServer:%p %@>
+<CAWindowServerDisplay:%p %@ %gx%g>
+<CAXPCImageQueueReceiver %p>\n
+<CAXPCImageQueueSample %p : IOSurfaceRef %p (id 0x%x), read %u, t %g>\n
+<compressed-image [%d %d] [%s]
+<image [%d %d] [%s]
+<image-provider [%d %d]>
+<keyPath>
+<metal-texture [%d %d] [%s]>
+<nil>
+<no name>
+<null>
+<script> element not supported
+<surface [%d %d] [%s] [%.2lf %s]>
+<undefined>
+<unknown>
+== Context %lu Image Cache - %lu Images (%s%.2f %s)\n
+== context %x%s%s%s; level %f; pid %d [%s] %s%s%sat time %f ==\n\n
+== context %x; level %g; pid %d [%s] %s%s%sat time %f ==\n\n
+=== 
+>
+@
+@"CAAnimation"24@?0@"CALayer"8@"NSString"16
+@?@:
+@@:
+@index(
+@index(%d)
+A `CAShapeLayer` is used with a path that's a rect, a rounded-rect, or an ellipse. Instead, use an appropriately transformed plain CALayer with `cornerRadius` set.
+A008
+A8
+A8asL8
+AAAA
+ABGR8
+ABGR_RGBA
+ABGR_RGBX
+AGXAccelerator
+ALPHA
+API
+ARGB10_XR
+ARGB8888
+ASTC_10x10
+ASTC_10x5
+ASTC_10x6
+ASTC_10x8
+ASTC_12x10
+ASTC_12x12
+ASTC_4x4
+ASTC_5x4
+ASTC_5x5
+ASTC_6x5
+ASTC_6x6
+ASTC_8x5
+ASTC_8x6
+ASTC_8x8
+AYCbCr
+Active
+AddAnimation
+AddBeginTime
+Af
+AffineTransform
+Ah
+AllowRemoteControlLayers
+AmbAdaptCurve
+AmbientBrightness
+AppleDisplayManagerAllocationGetV2
+AppleDisplayManagerRearrange
+AppleDisplayManagerReconfigComplete
+AppleDisplayManagerValidateAllocationSetEx
+AppleGraphicsControl
+AppleM2ScalerCSCDriver
+AppleM2ScalerParavirtDriver
+Area
+AssignedPointer
+Asynchronous
+Audio
+Automatic
+AutomaticAppKit
+B
+B100@?0{CGColorConversionIteratorData=Iqqqqqq^^{CGColorTRCData}^^{CGColorMatrixData}^^{CGColorNxMTransformData}}8q84q92
+B108@?0{CGColorConversionIteratorData=Iqqqqqq^^{CGColorTRCData}^^{CGColorMatrixData}^^{CGColorNxMTransformData}}8q84q92^q100
+B16@?0@"CAWindowServerDisplay"8
+B16@?0@8
+B16@?0Q8
+B16@?0^{?=IBQQ}8
+B16@?0^{?=III^{__CFString}^{__CFString}^{__CFString}^QQQQ^?dddIIB^{__CFArray}^{__CFData}^{__CFData}}8
+B24@?0@"CALocalDisplay"8^{?=IBQQ}16
+B24@?0@"CALocalDisplay"8^{?=III^{__CFString}^{__CFString}^{__CFString}^QQQQ^?dddIIB^{__CFArray}^{__CFData}^{__CFData}}16
+B24@?0@"NSString"8@16
+B8@?0
+B92@?0{CGColorConversionIteratorData=Iqqqqqq^^{CGColorTRCData}^^{CGColorMatrixData}^^{CGColorNxMTransformData}}8^{__CFDictionary=}84
+B@:
+BC1
+BC2
+BC3
+BC4_Snorm
+BC4_Unorm
+BC5_Snorm
+BC5_Unorm
+BC6
+BC6_Unorm
+BC7
+BGR10A2
+BGRA
+BGRA8888
+BGRA_RGBA
+BGRA_RGBX
+BGRX5551
+BGRX8888
+BIM
+BLACK
+BLSAssertion
+BLUE
+BackdropCopy
+Background Filters
+BackingStore
+BatchWaitLock
+Blackpoint
+Blend2XYZ
+Blending
+Block
+Blue
+Bool
+BrightOut_NoScale
+Bright_ScalingFactor
+Brightness
+BuiltIn
+Bypass
+C
+C16@?0@8
+C16@?0r^{?=QQI}8
+C@:
+CA Assembly Buffer
+CA Clone Surface
+CA Cloning Terminator Surface
+CA Cursor
+CA DispatchGroup
+CA Estimate Surface
+CA Forward DM
+CA Framebuffer
+CA Image Slot
+CA MSR Intermediate
+CA PSE Surface
+CA SDFGenerator Output
+CA Snapshot (Protected)
+CA Snapshot (Unprotected)
+CA Transient Framebuffer
+CA Whippet Drawable
+CA Whippet GetLayer
+CA::CG::DeallocQueue
+CA::CG::Queue
+CA::ColorProgram %p:\n
+CA::Context
+CA::Fence::Observer
+CA::OGL::CGLImage
+CA::Render::DeallocQueue
+CA::Transaction::Context::destroy
+CA::Transaction::sync_replies
+CAAllowMetalFrameInterpolation
+CAAnimation
+CAAnimationGroup
+CAAnimationImmutable
+CAAttr
+CAAttributeAnimation
+CABackStoreIsUpdating_ (b)
+CABackingStore
+CABackingStore.cpp
+CABackingStoreBeginUpdateWithFormat
+CABackingStoreBeginUpdate_
+CABackingStoreEndUpdate
+CABasicAnimation
+CABatchHandle.mm
+CABrightnessControl
+CABrightnessControl Sync Queue
+CABrightnessPreferences
+CACFAnimation
+CACFCAMLParser
+CACFContext
+CACFFilter
+CACFLayer
+CACFMeshTransform
+CACFTimingFunction
+CACFValueFunction
+CACFVector
+CACGContextEvaluator
+CACGUtil.cpp
+CACodingImageFormat
+CACodingImageOptions
+CACodingSkipHiddenLayers
+CACodingUserInfo
+CAColorMatrix
+CAColorProgram.cpp
+CAConstraint
+CAContentStream(%u)Surf(%u)
+CAContentStreamClientHandler
+CAContentStreamIntermediateSurf
+CAContextInternal.mm
+CACornerRadii
+CACornerRadii (%g %g; %g %g; %g %g; %g %g)
+CADebug
+CADebug disabled detached
+CADebugTxHandlers
+CADebug_RedundantLayoutFlash
+CADisableAutoSeparateBackdropLayers
+CADisableBackdrops
+CADisableChameleon
+CADisableCoalesceArcs
+CADisableColorMatching
+CADisableRemoteEffects
+CADisableShadingDither
+CADisplay
+CADisplay.%i.disallowedLayersNotification
+CADisplayLink
+CADisplayPersistence
+CADisplayPowerAssertion
+CADisplayPreferences
+CADisplayPresets
+CADisplayStateControl.%i
+CADisplayTimer
+CADynamicBackendSwitching
+CAEAGLLayer Drawable
+CAEDRMetadata
+CAEDRMetadata <%p> display min nits: %f, max nits: %f
+CAEmitterBehavior
+CAEmitterBehavior requires `behavior' attribute
+CAEmitterCell
+CAEnableDeepFramebuffer
+CAEnableDisplayICC
+CAEnableDisplayTonemap
+CAEnableFramebufferCompression
+CAEnableHDRTVModes
+CAEnableHarmonyXYZ
+CAEnableIOSurfaceCompression
+CAEnableMedina
+CAEnableMetalWhippet
+CAEnableToneMapAcceleratorSwitching
+CAEnableTwilight
+CAEncodeIOSurfacesAsCGImages
+CAFBCoder.cpp
+CAFenceBatchWaitLockAcquire
+CAFenceBatchWaitLockRelease
+CAFenceHandle.mm
+CAFenceResolution.mm
+CAFilter
+CAFilter requires `filter' attribute
+CAFilterEnabled
+CAFilterInputs
+CAFilterName
+CAFilterType
+CAForceSingleColorProgramCache
+CAFrameIntervalValidInterval
+CAFramingSlot
+CAGainMapGenerator.h
+CAGetColorSpace
+CAHostingToken.mm
+CAHostingTokenDataIsValid (data)
+CAIOSurface
+CAIRAllowList
+CAImageProvider
+CAImageQueue
+CAImageQueue.cpp
+CAInvalidCIFilter
+CAInvalidDisplayMode
+CAKeyframeAnimation
+CALAYER_ALLOWS_EDGE_ANTIALIASING
+CALAYER_ALLOWS_GROUP_OPACITY
+CALAYER_FORCE_VSYNC_OFF
+CALayer
+CALayer bounds contains NaN: [%g %g; %g %g]. Layer: %@
+CALayer position contains NaN: [%g %g]. Layer: %@
+CALayer.mm
+CALayerAllowsEdgeAntialiasing
+CALayerAllowsGroupOpacity
+CALayerAnimationKeys
+CALayerAnimations
+CALayerInvalid
+CALayerInvalidCGPath
+CALayerInvalidGeometry
+CALayerInvalidTree
+CALayerReadOnly
+CAML
+CAMLContext.cpp
+CAMLObjCContext.mm
+CAMachPort
+CAMachPortUtil.cpp
+CAMediaTimingFunction
+CAMediaTimingFunctionInvalid
+CAMediaTimingFunctionInvalidControlPoint
+CAMeshTransform
+CAMetalDrawableInvalidOperation
+CAMetalLayer
+CAMetalLayer Display Drawable
+CAMetalLayer Replay Drawable
+CAMetalLayer.Stalls
+CAMetalLayer.mm
+CAMetalLayer.residencySet
+CAMetalLayerInvalid
+CAMetalLayerInvalidMaximumDrawableCount
+CAMetalLayerInvalidOperation
+CAMetalLayerWantsCompositingDependencies
+CAObject.mm
+CAOffset
+CAOpenGLBufferPool
+CAPoint3D
+CAPoint3D (%g %g %g)
+CAPrefersHDR444
+CAPresentationModifier
+CAPresentationModifierGroup
+CAProcessMonitor Queue
+CARender.cpp
+CARenderCARPRender
+CARenderCARP_
+CARenderObject
+CAReverseSerialization.mm
+CASContentStreamStartStop
+CAScale
+CASecureIndicatorLayerInvalidName
+CASeparatedAddedToNewSuperlayer
+CASeparatedCreateCache
+CASeparatedDrawInContext
+CASeparatedFinalizeContext
+CASeparatedOptionMetadata
+CASeparatedOptionMetadataCreate
+CASeparatedProxy
+CASeparatedRemoveFromSuperlayer
+CASeparatedReplaceSublayerWith
+CASeparatedSetHidden
+CASeparatedSetSeparated
+CASeparatedSetSeparatedState
+CASeparatedSetSublayers
+CASeparatedTransformRelatedPropertyModified
+CASpringAnimation
+CASrcAttr
+CASrcId
+CAStateControllerTransition
+CAStateControllerTransitionusesSceneTimeBase
+CASupportsGCP
+CASurfaceUtil.mm
+CASynchronizeHangReport
+CATestDisplay
+CATiledLayerFlags
+CATimingReference.cpp
+CATintedImage
+CATransaction
+CATransactionInternal.mm
+CATransactionInvalidThread
+CATransform3D
+CATransform3D (%g %g %g %g; %g %g %g %g; %g %g %g %g; %g %g %g %g)
+CATransformLayer
+CATransition
+CAUseSWCursor
+CAVIEW_USE_GL
+CAVIEW_USE_METAL
+CAValueFunction
+CAValueFunctionName
+CAView
+CAView Drawable
+CAWindowServerDisplay
+CAWindowServerSurface
+CAXPCImageQueueReceiver
+CAXPCImageQueueSample
+CAXPCImageQueueSampleFinish
+CA_ACCEL_BACKING
+CA_ALLOW_EDR_MIRRORING
+CA_ALLOW_NON_DIGITAL_SIGNAL_CLONING
+CA_ALWAYS_ALLOW_CLONING
+CA_ALWAYS_RENDER
+CA_AMBIENT_BRIGHTNESS_NITS
+CA_ASE_MODE
+CA_ASSERT_MAIN_THREAD_TRANSACTIONS
+CA_ASYNC_WIRELESS
+CA_AUTO_FLUSH
+CA_BACKDROP_COMPUTE_AND_RENDER_FALLBACK
+CA_BACKDROP_COMPUTE_DEBUG_MAGENTA
+CA_BACKDROP_LUMA_RATE_OVERRIDE
+CA_BACKDROP_SCALE
+CA_BACKDROP_THROTTLE_CONSTANT
+CA_BACKING_STORE_REUSE_WASTE_LIMIT
+CA_BENCHMARK
+CA_BLEND_COLOR_SPACE
+CA_BUMP_METAL_LAYER_DRAWABLE_COUNT
+CA_CANVAS_HEIGHT
+CA_CANVAS_WIDTH
+CA_CAPTURE_FRAMES
+CA_CDR_STRENGTH_OVERRIDE
+CA_CGL_RENDERER_ID
+CA_CLAMP_EDR_PIXELS
+CA_CLAMP_PRESERVE_HUE
+CA_CLAMP_SRGB_PIXELS
+CA_CLONE_DISPLAY
+CA_CLONE_OVERSCAN_AMOUNT
+CA_COLOR_ACTIVE_REGIONS
+CA_COLOR_BACKDROPS
+CA_COLOR_BACKDROP_GROUPS
+CA_COLOR_BACKING_STORES
+CA_COLOR_CACHED
+CA_COLOR_COPY
+CA_COLOR_DETACHED
+CA_COLOR_DOWNSCALED
+CA_COLOR_EDR_PIXELS
+CA_COLOR_FLATTEN
+CA_COLOR_FLATTEN_OPAQUE
+CA_COLOR_FLIPBOOK
+CA_COLOR_FLUSH
+CA_COLOR_FORMATS
+CA_COLOR_FRAMEBUFFER_ALPHA
+CA_COLOR_HDR_IMAGES
+CA_COLOR_INHIBIT_CLONING
+CA_COLOR_INSECURE_INDICATOR
+CA_COLOR_LOW_LATENCY
+CA_COLOR_MATCHED
+CA_COLOR_MATCHING
+CA_COLOR_NON_DIRTY_FLUSH
+CA_COLOR_NO_WAIT
+CA_COLOR_OFFSCREEN
+CA_COLOR_OPAQUE
+CA_COLOR_P3_CLAMP
+CA_COLOR_PLUGINS
+CA_COLOR_REDUNDANT_LAYOUT
+CA_COLOR_ROI
+CA_COLOR_SDF_GROUP
+CA_COLOR_SDF_INLINE
+CA_COLOR_SECURE_INDICATOR_VALID_REGIONS
+CA_COLOR_SHADOW_EFFECTS
+CA_COLOR_SNAPSHOTS
+CA_COLOR_SUBPIXEL
+CA_COLOR_SUBTEXTURES
+CA_COLOR_SURFACE_UNPREMULTIPLY
+CA_COLOR_TERMINATED_CLONING
+CA_COLOR_UNPREMULTIPLIED
+CA_COLOR_UNTAGGED
+CA_COLOR_UPSCALED
+CA_COLOR_VELOCITY
+CA_COLOR_WHIPPET
+CA_CONTENT_AVERAGE_LIGHT_LEVEL_OVERRIDE
+CA_CONTENT_LIGHT_LEVEL_OVERRIDE
+CA_CRASH_DETACH_FAIL
+CA_DEBUG_OPTION_0
+CA_DEBUG_OPTION_1
+CA_DEBUG_OPTION_2
+CA_DEBUG_OPTION_3
+CA_DEBUG_TRANSACTIONS
+CA_DEBUG_VALUE_0
+CA_DEBUG_VALUE_1
+CA_DEBUG_VALUE_2
+CA_DEBUG_VALUE_3
+CA_DEFAULT_GAUSSIAN_EXPANSION
+CA_DETACH_ANY_PRIMARIES
+CA_DEVICE_DEPENDENT_CI
+CA_DISABLED_EXTENSIONS
+CA_DISABLE_48HZ_AUTO_VFD
+CA_DISABLE_48HZ_COLOR_AUTO_VFD
+CA_DISABLE_709_AS_SRGB
+CA_DISABLE_ADAPTIVE_GAIN
+CA_DISABLE_AGX_DEADLINE_WORKAROUND
+CA_DISABLE_AML
+CA_DISABLE_APL_FILTER
+CA_DISABLE_APT
+CA_DISABLE_ARBITRARY_PRESENTATION_LATENCY
+CA_DISABLE_ASE
+CA_DISABLE_ASE_RESTRICTIONS
+CA_DISABLE_ASYNC
+CA_DISABLE_ASYNC_SWAP_BEGIN
+CA_DISABLE_BACKDROP_CACHE
+CA_DISABLE_BACKDROP_COMPUTE
+CA_DISABLE_BANDWIDTH_CHECK
+CA_DISABLE_CGL
+CA_DISABLE_CLIENT_PREFERRED_LATENCY
+CA_DISABLE_COLORMATCH_UNTAGGED
+CA_DISABLE_COLOR_MANAGE_FLATTENED
+CA_DISABLE_COLOR_MATCHING
+CA_DISABLE_COLOR_PROGRAM_CACHE
+CA_DISABLE_COMPRESSED_CG_IMAGES
+CA_DISABLE_COMPUTE_BLUR
+CA_DISABLE_COMPUTE_CLASSIC_VAR_BLUR
+CA_DISABLE_COMPUTE_COPY_BASE_MIP
+CA_DISABLE_COMPUTE_DOWNSAMPLE_BLUR
+CA_DISABLE_CONSTRAINED_STILLS
+CA_DISABLE_CONTRAST_PRESERVATION
+CA_DISABLE_CURVE_SOLVER
+CA_DISABLE_DEFERRED_ANIM_CALLBACKS
+CA_DISABLE_DETACHED
+CA_DISABLE_DIRTY_REGIONS
+CA_DISABLE_DISPLAY_COLOR_ACCURACY_FIX
+CA_DISABLE_DISPLAY_EDR_FIXUP
+CA_DISABLE_DISPLAY_EDR_SCALING
+CA_DISABLE_DISPLAY_IDLE
+CA_DISABLE_DISPLAY_INFO_SHMEM
+CA_DISABLE_DISPLAY_OVERDRIVE_FIX
+CA_DISABLE_DISPLAY_ROTATION
+CA_DISABLE_DISPLAY_SCALING
+CA_DISABLE_EDR_HYSTERESIS
+CA_DISABLE_ENCODER_SHARING
+CA_DISABLE_FAST_SWAP_WAIT
+CA_DISABLE_FIFO_IMAGE_QUEUES
+CA_DISABLE_FILTERED_LUMA
+CA_DISABLE_FILTER_MERGING
+CA_DISABLE_FLATTEN_CPU_OPTIMIZATIONS
+CA_DISABLE_FLATTEN_ISOLATED_OPTIMIZATIONS
+CA_DISABLE_FLATTEN_SURFACE_REUSE
+CA_DISABLE_FLEX_GTC
+CA_DISABLE_FLIPBOOK_FRAME_DIAGNOSTICS
+CA_DISABLE_FRAMEBUFFER_COMPRESSION
+CA_DISABLE_FRAME_DOUBLING
+CA_DISABLE_FULLSCREEN_LOW_LATENCY_ELIGIBLE_PID
+CA_DISABLE_GAIN_MAP_EXCLUSION
+CA_DISABLE_GAIN_MAP_LAYERS
+CA_DISABLE_GENERIC_SHADERS
+CA_DISABLE_GPU_PATH_FILLER
+CA_DISABLE_HAGC
+CA_DISABLE_HDR10TV_TONEMAPPING
+CA_DISABLE_HDR10_SWAP_METADATA
+CA_DISABLE_HDR_DISPLAY_COMPENSATION
+CA_DISABLE_HDR_PREWARM
+CA_DISABLE_HIDDEN_CULLING
+CA_DISABLE_HW_GAIN_MAP
+CA_DISABLE_IMAGE_QUEUE_REDUCED_POLLING
+CA_DISABLE_INLINE_SDFS
+CA_DISABLE_INLINE_SDF_CONTAINMENT_CULL
+CA_DISABLE_INPLACE_SHADERS
+CA_DISABLE_LOGICAL_BOUNDS
+CA_DISABLE_LOSSY_TEXTURES
+CA_DISABLE_LOW_LATENCY
+CA_DISABLE_LOW_WORKLOAD_HINT
+CA_DISABLE_LUMA_BOOST
+CA_DISABLE_LUMA_COMPUTE
+CA_DISABLE_MIP_SKIP
+CA_DISABLE_MODE_SWITCHING
+CA_DISABLE_MSR_DESTINATION_FLAG
+CA_DISABLE_OCCLUSION
+CA_DISABLE_OCCLUSION_CULLING
+CA_DISABLE_OLED_TONEMAPPING
+CA_DISABLE_OOP_DISPLAY_OBSERVATION
+CA_DISABLE_OPAQUE_FRAMEBUFFER
+CA_DISABLE_PARTIAL_FLATTEN
+CA_DISABLE_PLUSL_CLAMP
+CA_DISABLE_PRECOMPILED_PIPELINES
+CA_DISABLE_PRESENT_ON_FINISH
+CA_DISABLE_PRIVACY_INDICATOR
+CA_DISABLE_PSE_MITIGATION
+CA_DISABLE_PURE_POWER_TRCS
+CA_DISABLE_RADIAL_GRADIENT_AS_GEOMETRY
+CA_DISABLE_REDUCED_POLLING
+CA_DISABLE_REFLECTION_COMPENSATION
+CA_DISABLE_REF_WHITE_TONEMAP
+CA_DISABLE_REMOTE_EFFECTS_UPDATES
+CA_DISABLE_RENDER
+CA_DISABLE_SCL_CURSOR
+CA_DISABLE_SDF_BLEND_OPTIMIZATIONS
+CA_DISABLE_SDF_CACHE
+CA_DISABLE_SDF_INTERFRAME_CACHE
+CA_DISABLE_SECURE_INDICATOR
+CA_DISABLE_SEPARATED_SHADOWS
+CA_DISABLE_SERVER_TIMER_EARLY_WAKEUP
+CA_DISABLE_SOFT_DIRTY_REGION
+CA_DISABLE_SPLX_COMPENSATION
+CA_DISABLE_SWAP_BRIGHTNESS
+CA_DISABLE_SWAP_ICC
+CA_DISABLE_SWAP_LAYERS
+CA_DISABLE_THROTTLE
+CA_DISABLE_TILE_SHADERS
+CA_DISABLE_TONEMAPPING
+CA_DISABLE_TONEMAP_CACHE
+CA_DISABLE_TONEMAP_PRESCALE
+CA_DISABLE_TWL
+CA_DISABLE_TWL_HDR_COEX
+CA_DISABLE_VARIABLE_BLUR_ZERO_FILL_EDGES
+CA_DISABLE_VELOCITY_TRACKING
+CA_DISABLE_VERTEX_COLOR_MATCHING
+CA_DISABLE_WINDOW_FLATTENING
+CA_DISABLE_WORKGROUP_INTERVAL
+CA_DISABLE_WV
+CA_DISPLAY_AUTO_LUMA_BOOST
+CA_DISPLAY_BRIGHTNESS_NITS
+CA_DISPLAY_COLOR_ACCURACY_FIX_NITS
+CA_DISPLAY_COLOR_SPACE
+CA_DISPLAY_COMPAT_QUANTA_MODE
+CA_DISPLAY_EDR_HEADROOM
+CA_DISPLAY_HYSTERESIS_NITS
+CA_DISPLAY_LINK_SHIFT
+CA_DISPLAY_OVERDRIVE_FIX_NITS
+CA_DISPLAY_OVERDRIVE_TEMPERATURE
+CA_DISPLAY_OVERSCANNED
+CA_DISPLAY_TYPE
+CA_DUMP_BACKDROPS
+CA_DUMP_DETACHED_SURFACES
+CA_DUMP_FLATTENED_SURFACES
+CA_DUMP_FRAMEBUFFERS
+CA_DUMP_HDR_SURFACES
+CA_DUMP_HIT_TEST_SURFACE
+CA_DUMP_IQ_SURFACES
+CA_DUMP_MSR_SURFACES
+CA_DUMP_PLUGIN_LAYERS
+CA_DUMP_SECURE_INDICATORS
+CA_DUMP_SNAPSHOTS
+CA_DUMP_SURFACES
+CA_DUMP_SURFACES_PER_DRAW
+CA_EAGER_PATH_BUFFER_CLEAR
+CA_EDR_CLAMP_LIMIT
+CA_EDR_HEADROOM_RAMP_DURATION
+CA_EDR_HEADROOM_RAMP_LIMIT
+CA_EDR_INTERP_METHOD
+CA_EDR_Metadata
+CA_EDR_STRENGTH_OVERRIDE
+CA_EMIT_CLIENT_EDR_REQUEST_DEBUG_SIGNPOSTS
+CA_EMIT_DEBUG_SIGNPOSTS
+CA_EMIT_FLATTEN_SIGNPOSTS
+CA_EMIT_FRAME_RATE_DEBUG_SIGNPOSTS
+CA_EMPTY_SHADERS
+CA_ENABLE_50HZ_CADENCE
+CA_ENABLE_CACHE_DROP_HINTS
+CA_ENABLE_CATALYST_DISPLAY
+CA_ENABLE_CC_EDGE_EFFECTS
+CA_ENABLE_COMPUTE_BLURS_FOR_SLICED_SHAPE
+CA_ENABLE_DYNAMIC_SYSTEM_OOTF
+CA_ENABLE_FLIPBOOK
+CA_ENABLE_FLIPBOOK_DEBUG_OVERLAY
+CA_ENABLE_FRAME_RATE_ARBITRATION
+CA_ENABLE_GAIN_MAP_ROUNDING
+CA_ENABLE_HIGH_FRAME_RATE_RESTRICTION
+CA_ENABLE_IMAGE_TRACKING
+CA_ENABLE_LAYER_UPDATE_BACKTRACES
+CA_ENABLE_LOCAL_DISPLAY
+CA_ENABLE_MEMORYLESS
+CA_ENABLE_OGL
+CA_ENABLE_PERF_SIGNPOSTS
+CA_ENABLE_PREFERS_TRIPLE_BUFFERED_LATENCY
+CA_ENABLE_PRESENTATION_LATENCY_TTL
+CA_ENABLE_RESOURCE_POINTER_NAMES
+CA_ENABLE_RESOURCE_TEMPLATE_NAMES
+CA_ENABLE_TEST_DISPLAY
+CA_ENABLE_VERBOSE_ENCODERS
+CA_ENABLE_VERBOSE_RESOURCES
+CA_EXPORT_COMPATIBLE_CONTENTS
+CA_EXTERNAL_DISPLAY_SCALE
+CA_FLATTEN_REUSE_POOL_SIZE
+CA_FORCE_120HZ
+CA_FORCE_ALTERNATE_LAYOUT_SNAPSHOT
+CA_FORCE_CIF10_FRAMEBUFFER
+CA_FORCE_COPY_SURFACE_BORDER_CLEAR
+CA_FORCE_COPY_SURFACE_GPU
+CA_FORCE_COPY_SURFACE_MSR
+CA_FORCE_DISABLE_EXTERNAL_APPLE_LOOK
+CA_FORCE_DISPLAY_INFO_SHMEM
+CA_FORCE_DOUBLE_BUFFERING
+CA_FORCE_ENABLE_EXTERNAL_APPLE_LOOK
+CA_FORCE_ENCODE_INPUT_TIME
+CA_FORCE_FLIPBOOK_LPR
+CA_FORCE_FP16_FRAMEBUFFER
+CA_FORCE_GENERIC_SHADERS
+CA_FORCE_IMAGE_TRACKING
+CA_FORCE_IMMEDIATE_RENDER_ELIGIBLE
+CA_FORCE_LOCAL_SERVER
+CA_FORCE_PREFERRED_TONEMAP_ACCELERATOR
+CA_FORCE_PURE_POWER_TRCS
+CA_FORCE_REFERENCE_TONEMAPPING
+CA_FORCE_REMOVE_ALL_SIL_COUNT
+CA_FORCE_RESOURCE_SYNC
+CA_FORCE_SDR_TONEMAP
+CA_FORCE_SYMMETRIC_RGB_SUBPIXEL_GAIN_MAP
+CA_FORCE_TRIPLE_BUFFERED_LATENCY
+CA_FORCE_WALK_TREE
+CA_FORCE_WALK_TREE_COUNT
+CA_FORCE_WV
+CA_FORCE_XR_TONEMAP
+CA_FORCE_YCBCR_SHADER_FALLBACK
+CA_FP16_MIN_HEADROOM
+CA_FRAMEBUFFER_EDR_HEADROOM
+CA_FRAME_RATE_POLICY
+CA_GAIN_MAP_EXCLUSION_GAIN_BLEND_MODE
+CA_GCP_GAMMA_OVERRIDE
+CA_GRAY_SQUARE_LEVEL
+CA_GRAY_SQUARE_SIZE
+CA_HDR10_SET_EDR_SCALE
+CA_HDR_OUTPUT_PIXEL_FORMAT
+CA_HDR_OUTPUT_PRIMARIES
+CA_HDR_OUTPUT_TRANSFER_FUNCTION
+CA_HDR_SCREEN_RECORDING_TARGET
+CA_HEARTBEAT_RATE
+CA_IGNORE_MACH_SEND_ERRORS
+CA_IGNORE_TAILSPIN_TIMER
+CA_INCLUDE_METAL_IN_FRAMELIFETIME
+CA_IOSURFACE_IMAGE
+CA_IQ_INTERPOLATION
+CA_LAYER_SURFACE
+CA_LAYER_UPDATE_SIGNPOSTS
+CA_LCD_HEIGHT
+CA_LCD_WIDTH
+CA_LEGACY_GAIN_MAP_INTERSECTION_GATING
+CA_LIB_EDR_HEADROOM_REQUEST
+CA_LOGICAL_COORDS
+CA_LOG_BRIGHTNESS_UPDATE_REASON
+CA_LOG_CLASS_DESCRIPTIONS
+CA_LOG_IMAGE_COPIES
+CA_LOG_IMAGE_QUEUE_FRAMES
+CA_LOG_IMPLICIT_TRANSACTIONS
+CA_LOG_MEMORY_USAGE
+CA_LOG_TRIPLE_BUFFERING
+CA_LOW_POWER_GL
+CA_LUMA_BOOST_NITS_MAX
+CA_LUMA_BOOST_NITS_MIN
+CA_LUMA_BOOST_SCALE
+CA_MAIN_DISPLAY_ORIENTATION
+CA_MAIN_DISPLAY_SCALE
+CA_MAX_TEXTURE_BYTES
+CA_MAX_TEXTURE_SIZE
+CA_MAX_TEXTURE_UNITS
+CA_MAX_TONEMAP_HEADROOM
+CA_MAX_VIEWPORT_SIZE
+CA_METAL_IMAGE
+CA_MINIMUM_FRAME_DURATION
+CA_NO_ACCEL
+CA_NO_FENCING
+CA_NO_TX_BATCH_SIGNPOSTS
+CA_OFFSCREEN_LIMIT
+CA_PERF_HUD
+CA_PERF_HUD_DISPLAY_DURATION
+CA_PERF_HUD_LEVEL
+CA_PERF_HUD_OPAQUE
+CA_PERF_HUD_ORIGIN
+CA_PERF_HUD_SCALE
+CA_PERF_INPUT_DELAY_THRESHOLD
+CA_PERF_OFFSCREEN_THRESHOLD
+CA_PERF_TIME_THRESHOLD
+CA_PERF_WARNINGS
+CA_PERSISTENT_HEAP_FACTOR
+CA_PREFERRED_TONEMAP_ACCELERATOR
+CA_PRINT_ALL_BRIGHTNESS_TRANSACTIONS
+CA_PRINT_ANIMATIONS
+CA_PRINT_AUTOMATIC_BACKDROP_SIZING
+CA_PRINT_BACKDROPS
+CA_PRINT_CACHE_DROP_HINTS
+CA_PRINT_CLIENT_PREFERRED_LATENCY
+CA_PRINT_COLOR_MATRIX
+CA_PRINT_COLOR_PROGRAMS
+CA_PRINT_CONTRAST_ENHANCER
+CA_PRINT_DETACHING
+CA_PRINT_DRM_CULLING
+CA_PRINT_DYNAMIC_SYSTEM_OOTF
+CA_PRINT_FILM_GRAIN
+CA_PRINT_FILTER_MERGING
+CA_PRINT_FLATTEN
+CA_PRINT_FRAME_INFO
+CA_PRINT_FRAME_RATE_ARBITRATION
+CA_PRINT_GAIN_MAPS
+CA_PRINT_HDR10_SWAP_METADATA
+CA_PRINT_HDR_PROCESSING
+CA_PRINT_HEADROOM_TRACKING
+CA_PRINT_HIT_TESTING
+CA_PRINT_HIT_TEST_SECURITY_ANALYSIS
+CA_PRINT_MEMORYLESS_OFFSCREENS
+CA_PRINT_MSR_COPY
+CA_PRINT_OBJECTS
+CA_PRINT_OCCLUSION
+CA_PRINT_OFFSCREENS
+CA_PRINT_PERF
+CA_PRINT_PORTALS
+CA_PRINT_REDUNDANT_LAYOUT
+CA_PRINT_RENDER_TRAVERSAL
+CA_PRINT_ROI
+CA_PRINT_SHADERS
+CA_PRINT_SHARED_EVENT
+CA_PRINT_SURFACE_HEAPS
+CA_PRINT_SURFACE_TRACKING
+CA_PRINT_TRANSACTIONS
+CA_PRINT_TREE
+CA_PRINT_UNCOMPRESSED_IOSURFACE
+CA_PRINT_UPDATE_TRAVERSAL
+CA_PRINT_VSYNC_OFF_LOGS
+CA_PRINT_ZOMBIE
+CA_PROTECTION_LEVEL
+CA_RECORD_TRANSACTIONS
+CA_REMOTE_CONTEXT
+CA_REUSE_REPLAY_BUFFER
+CA_REVEAL_SHADOWS
+CA_RUNNING_AVERAGE_PERF_HUD
+CA_RWTM_SOURCE_PEAK
+CA_SDF_DUPLICATE_MINIMUM_CACHE_COUNT
+CA_SDF_ELEMENT_MINIMUM_CACHE_COUNT
+CA_SDF_ENABLE_FILTERS
+CA_SDF_GAUSSIAN_EXPANSION
+CA_SDR_BRIGHTNESS_NITS
+CA_SERIALIZATION_VALIDATION_ENABLED
+CA_SIL_MANAGER_LOG_LEVEL
+CA_SIL_RENDER
+CA_SINGLE_BUFFERED
+CA_SLOW_TX_BATCH
+CA_SURFACE_ROUNDING
+CA_SYSTEM_GAMMA
+CA_TEST_HDR_BLENDING
+CA_TIMING_HINT_INTERVAL
+CA_TRACE_CLIENT_INFO
+CA_TRACE_PRESENT_ON_FINISH
+CA_TRACE_RENDERS
+CA_TRANSIENT_HEAP_FACTOR
+CA_TREAT_709_AS_SRGB
+CA_TRIGGER_TAILSPIN
+CA_USE_CGTEXTUREDATA
+CA_USE_IOMFB_EDRFACTOR
+CA_USE_PRESENT_ON_FINISH
+CA_VELOCITY_FRAME_RATE_UNCONSTRAINED
+CA_VFD_TABLE
+CA_VIBRANT_CLAMP_LIMIT
+CA_VIEW_OPAQUE
+CA_VSYNC_OFF
+CA_VSYNC_SIGNPOST
+CA_WV_PID
+CA_WV_TRACE
+CFBundleVersion
+CFGetTypeID (key) == CFStringGetTypeID ()
+CG
+CG.Performance
+CGAffineTransform
+CGAffineTransform (%g %g; %g %g; %g %g)
+CGColor
+CGColorPattern
+CGColorSpace
+CGContextSetFontAntialiasingMode
+CGFont
+CGIOSurfaceContextPassLimit
+CGImage
+CGImageSource
+CGPDFDocument
+CGPath
+CGPathRef with unreasonable count: [Elements: %ld, Points: %ld]
+CGPatternBounds
+CGPatternColored
+CGPatternImage
+CGPatternMatrix
+CGPatternStep
+CGPatternTiling
+CGPatternType
+CGPoint
+CGPoint (%g %g)
+CGRect
+CGRect (%g %g; %g %g)
+CGSize
+CGSize (%g %g)
+CI filters are not supported by this layer tree: %@.
+CIAddBlendMode
+CIAdditionCompositing
+CIAlphaAddBlendMode
+CIBehindBlendMode
+CICategoryCompositeOperation
+CIColor
+CIColorBlendMode
+CIColorBurnBlendMode
+CIColorDodgeBlendMode
+CIDarkenBlendMode
+CIDifferenceBlendMode
+CIExclusionBlendMode
+CIFilter
+CIFilterBehavior
+CIHardLightBlendMode
+CIHardMixBlendMode
+CIHueBlendMode
+CIImage
+CILightenBlendMode
+CILinearBurnBlendMode
+CILinearDodgeBlendMode
+CILinearLightBlendMode
+CILuminescentPremultiplyBlendMode
+CILuminosityBlendMode
+CIMaximumCompositing
+CIMinimumCompositing
+CIMultiplyBlendMode
+CIMultiplyCompositing
+CIOverlayBlendMode
+CIPinLightBlendMode
+CIRCLE
+CIRCLE_FIELD
+CISaturationBlendMode
+CIScreenBlendMode
+CISilhouetteAlphaBlendMode
+CISilhouetteLumaBlendMode
+CISoftLightBlendMode
+CISourceAtopCompositing
+CISourceInCompositing
+CISourceOutCompositing
+CISourceOverCompositing
+CIStencilAlphaBlendMode
+CIStencilLumaBlendMode
+CISubtractBlendMode
+CIVividLightBlendMode
+CLEAR
+CMGetDMVersionLevelFromRPU
+COMPUTE
+COUNT
+CVPixelBuffer
+Cache
+Camera
+Cannot allocate filename
+Cannot get temp directory
+Cannot host %x in context %x - pid %u [%s].\n
+Cannot include and exclude the same context
+Cannot open file stream: %s
+CarPlay
+CbYCrY
+CbYCrY8
+Char
+ChipID
+Chromaticity
+Circular
+Color
+ColorModes
+Colorimetry
+Compiling fragment shader: %s\n
+Compiling render pipeline: %s\n
+Compiling vertex shader: %s\n
+Completed
+Compressed
+CompressedImage port is MACH_PORT_NULL!
+ContentsGemoetry_fill_and_unbind_downsample
+Context %x (pid %d [%s]):\n
+Continuous
+Copied
+CopiedPointer
+CoreAnimation
+CoreAnimation Renderer
+CoreAnimation-%@.gputrace
+CoreAnimationErrorDomain
+CoreAnimationTraceRegister
+CoreUI
+CornerRadii
+CrYCb
+CreationProperties
+Cursor
+CursorPlane
+Curve Type %d unrecognized
+D
+D - S
+D*(1. - S.a)
+D*(1. - S.a) + S*(1. - D.a) + D*S
+D*S.a
+D.rgb*S.a - D.a*(S.a - 2.*S.rgb)
+D.rgb*S.a - D.a*(S.a - S.rgb)
+DEAD
+DEST
+DFR
+DICOM
+DP
+DVI
+Debug
+DefaultColorSpaceIsSRGB
+DefaultWhitePoint
+DeferLockShouldDeferContext
+Delegate does not support <script>.
+Delegate does not support script values.
+DeleteObject
+DeleteSlot
+Depth
+Deserialization of disallowed type: %s, process: %s
+DestinationCopy
+DestroyContext
+DeviceSupportsDCP
+DeviceSupportsGammaContrastPreservation
+DeviceSupportsTwilight
+Display
+Display %d
+Display %d ICC Interface Unsupported\n
+Display %d Source Layer %u 
+Display %d curve loc %d is null\n
+Display %d:\n
+Display %u Blend 
+Display %u Display 
+Display %u swap_set_icc_curve %s layer: %u mask: %x type: %s %s\n
+Display %u swap_set_icc_matrix %s layer: %u\n    {{%g, %g, %g},\n     {%g, %g, %g},\n     {%g, %g, %g}}\n
+Display.Performance
+Display.Trace
+DisplayAttributes
+DisplayContainerID
+DisplayDevice
+DisplayExternalSync
+DisplayManager
+DisplayPipePlaneBaseAlignment
+DisplayPipeStrideRequirements
+DisplayPort
+DisplayRotation
+DisplayScale
+DisplayState
+DistanceFieldLayer
+DoVi
+Dolby
+DolbyVision
+DolbyVisionChromaticity
+DolbyVisionDMVersion
+DolbyVisionHDMIData
+DolbyVisionLowLatency
+DolbyVisionSupports2160p60Hz
+DolbyVisionWhitePoint
+DolbyVision_LowLatency
+Double
+Downstream
+DownstreamFormat
+DstMid
+Dummy
+Dynamic Shadows
+DynamicRange
+EAGLContext
+EB
+EDRMetadata
+EDRPotentialHeadroom
+EDRReferenceHeadroom
+EOTF
+EmitterCell
+EmitterLayer
+Empty context list
+EndTable
+EndVector
+Error creating client ports! 0x%x
+Expected CALayer at root
+Expected CALayer at root.
+Ext
+External
+FAILED (surface not copied)
+FILL
+FILL_SMOOTH
+FVDSurfaceRectOfInterest
+FaceID
+Failed
+Failed to create pattern from image
+Failed to decode CompressedImage from data ptr: %p, len: %ld
+Failed to decode shmem data
+Failed to decode shmem from data ptr: %p, len: %zu
+Failed to decode shmem.
+Failed to load image
+Failed to load precompiled compute pipeline: %s\n
+Failed to load precompiled pipeline: %s\n
+Failed to open image
+Failed to re-create data_size, encoded: %zu,calculated: %zu
+Failed to read %zu payloads (%d)
+Failed to read payload section (%d)
+Failed to read recording info section (%d)
+Failed to write CARP file header
+False
+Fence_block_invoke
+Fill
+FilmGrain
+Filter
+Filter name not specified
+Filter420DisplayModes
+FilterDisplayModes
+FilterHighBitDepthDisplayModes
+FilterYUVDisplayModes
+Finished
+FixedHLGDegamma
+FixedPQDegamma
+FlattenCache
+FlattenCache_Change
+FlattenCache_Render
+FlattenCache_Reuse
+FlattenSurface-%d
+FlattenSurface-ReusePool
+FlipBook
+FlipBooks not supported on this platform\n
+Float
+ForceBT2020ForHDR10
+Format
+Frame_APCE
+FramingOptions
+FullFrameRequired
+GB
+GL_APPLE_client_storage
+GL_APPLE_fence
+GL_APPLE_float_pixels
+GL_APPLE_object_purgeable
+GL_APPLE_texture_range
+GL_APPLE_ycbcr_422
+GL_ARB_draw_buffers
+GL_ARB_fragment_shader
+GL_ARB_shader_objects
+GL_ARB_shading_language_100
+GL_ARB_texture_border_clamp
+GL_ARB_texture_non_power_of_two
+GL_ARB_texture_rectangle
+GL_ARB_texture_rg
+GL_ARB_vertex_shader
+GL_EXT_framebuffer_blit
+GL_EXT_framebuffer_multisample
+GL_EXT_framebuffer_object
+GL_EXT_texture_filter_anisotropic
+GL_EXT_texture_lod_bias
+GL_INVALID_ENUM
+GL_INVALID_FRAMEBUFFER_OPERATION;
+GL_INVALID_OPERATION
+GL_INVALID_VALUE
+GL_NO_ERROR
+GL_OUT_OF_MEMORY
+GL_STACK_OVERFLOW
+GL_STACK_UNDERFLOW
+GL_TABLE_TOO_LARGE
+GP0_Max_BW
+GP0_Obs_BW
+GP1_Max_BW
+GP1_Obs_BW
+GPBandwidth
+GPU
+GREEN
+Gamma
+Get
+Glass Displacement
+Glass Highlight
+GlyphCache
+Gradient
+Gradient Contour
+Gray8
+Green
+Group
+Group Blending
+Group Opacity
+HDMI
+HDR TV clone unsupported
+HDR10
+HDR10PlusData
+HDR10_420LimitedRange
+HDR10_422LimitedRange
+HDR10_444LimitedRange
+HDR10_RGBFullRange
+HDRProcessor
+HDRToneMappingMode
+HH:mm:ss.SSS
+HLG
+Handle Cache ID
+HardwarePropertyAccess
+Harmony
+HasExtendedColorDisplay
+HasHDMILegacyEDID
+Height
+Helvetica
+Hit Test Snapshot
+HorizontalAttributes
+HorizontalPipeCount
+Hosted Server Context ID
+I16@?0@8
+I20@?0@"CALayer"8B16
+I@:
+ID
+ID0
+ID1
+IDENTITY
+INVERT
+IODTNVRAM
+IOGPUDeviceCreate
+IOGPUDeviceSetDisplayParams
+IOMFBAsyncRGBCompressionSupport
+IOMFBAsyncSwapDisabledKey
+IOMFBBlendDisabledKey
+IOMFBCompressedSourceSurfaceWidth
+IOMFBCompressionSupport
+IOMFBContrastEnhancerStrength
+IOMFBDisableFlip
+IOMFBDisplayRefresh
+IOMFBExtContrastEnhancerStrength
+IOMFBExternalSyncCapability
+IOMFBHotplugKeysChangedKey
+IOMFBIntDcpUsedForExtWhenLidClose
+IOMFBMaxCompressedSizeInBytes
+IOMFBMaxSrcPixels
+IOMFBNumLayers
+IOMFBRGBMultiPlaneSupportKey
+IOMFBRGBSupportsCursorOnSCLregionKey
+IOMFBSCLCursorSwapFailedKey
+IOMFBScalingLimits
+IOMFBSkipSpinner
+IOMFBSupportHWSecureAnimation
+IOMFBSupportsGPLite
+IOMFBSupportsHeadOfLineSwaps
+IOMFBSupportsICC
+IOMFBSupportsLFC
+IOMFBSupportsRotation
+IOMFBSupportsSecureIndicator
+IOMFBSupportsVerificationOnlyKey
+IOMFBSwapAppleLookSupported
+IOMFBUUID
+IOMFBYUV420UnSupported
+IOMFBYUVPackedUnSupported
+IOMFBYUVSupportKey
+IOMobileFrameBufferSwapSetContrastPreservationStrength
+IOMobileFramebufferDisableReqDCPResetNotifications
+IOMobileFramebufferEnableReqDCPResetNotifications
+IOMobileFramebufferRelbufInfo
+IOMobileFramebufferSwapSecureLayer
+IOMobileFramebufferSwapSetAppleLook
+IOMobileFramebufferSwapSetLFCTimestamps
+IOMobileFramebufferSwapSetLayerEDRCompensation
+IOMobileFramebufferSwapSetPostBlendLayer
+IOMobileFramebufferSwapSetPostBlendLayerEventSignal
+IOMobileFramebufferSwapSetPostBlendLayerEventWait
+IOMobileFramebufferSwapSetResTransitionStrength
+IOMobileFramebufferSwapWait
+IOMobileFramebufferTimingSupportsExternalSync
+IOService
+IOSurface
+IOSurface (From app)
+IOSurfaceAcceleratorCapabilitiesASEMinRatio
+IOSurfaceAcceleratorCapabilitiesASEPolyMaxHRatio
+IOSurfaceAcceleratorCapabilitiesASEPolyMaxVRatio
+IOSurfaceAcceleratorCapabilitiesDict
+IOSurfaceAcceleratorCapabilitiesDirectionalScaling
+IOSurfaceAcceleratorCapabilitiesFilmGrain
+IOSurfaceAcceleratorCapabilitiesHDR
+IOSurfaceAcceleratorCapabilitiesMaxDestHeight
+IOSurfaceAcceleratorCapabilitiesMaxDestWidth
+IOSurfaceAcceleratorCapabilitiesMaxHDownscale
+IOSurfaceAcceleratorCapabilitiesMaxHUpscale
+IOSurfaceAcceleratorCapabilitiesMaxSourceHeight
+IOSurfaceAcceleratorCapabilitiesMaxSourceWidth
+IOSurfaceAcceleratorCapabilitiesMaxVDownscale
+IOSurfaceAcceleratorCapabilitiesMaxVUpscale
+IOSurfaceAcceleratorCapabilitiesMinDestHeight
+IOSurfaceAcceleratorCapabilitiesMinDestWidth
+IOSurfaceAcceleratorCapabilitiesMinSourceHeight
+IOSurfaceAcceleratorCapabilitiesMinSourceWidth
+IOSurfaceAcceleratorCapabilitiesVariableRateDirectionalScaling
+IOSurfaceAcceleratorFilterCoefficientsPostPointBits
+IOSurfaceAcceleratorFilterCoefficientsPrePointBits
+IOSurfaceAcceleratorFilterHorizontalPhasesCount
+IOSurfaceAcceleratorFilterHorizontalTapsCount
+IOSurfaceAcceleratorFilterVerticalPhasesCount
+IOSurfaceAcceleratorFilterVerticalTapsCount
+IOSurfaceBulkAttachments
+IOSurfaceData
+IOSurfaceFormatDictionary
+IOSurfaceGetAllocSize (_surface) >= data_size
+IOSurfaceInfo
+IOSurfacePlaneInfo
+IOSurfacePort
+IOSurfaceProperties
+IOSurfaceYCbCrMatrixInt
+IQCollectable
+IQDidChangeDisplay
+IQDidComposite
+IQDidPresent
+Idle
+IdleCachingMethod
+IdleState
+IgnoreUnsafeDisplayModes
+Ignoring element `%s'
+Ignoring trailing characters
+Ignoring trailing characters: %s
+Ignoring untyped attribute `%s'
+Image %p: texture (%lux%lu)\n
+Image %p; no texture\n
+Image failed to decode!
+ImageBrim1
+ImageBrim2
+ImageCaptureBackdrop
+ImageFilterBackdrop
+ImageFilterBackdropTemporarySurface
+ImageIO
+ImageOffscreen
+ImageProvier
+ImageRenderBackdrop
+ImageRenderBorder
+ImageRenderInterpolator
+ImageRenderPlugin
+ImageRenderPreparedLayers
+ImageRenderShape
+ImageRenderSolidBackground
+ImageRenderVibrantColor
+Inactive
+IncludeAllLayers
+Incorrect CompressedImage levels: %u
+Incorrect number of color components (need %d)
+Indicators
+Inf
+Int
+Integrated
+Internal
+InternalPanel
+InterpolatedFunction
+Invalid
+Invalid color matrix: %s (position %ld)
+Invalid constraint syntax
+Invalid handler
+Invalid indicator name %@
+Invalid number of arguments to 'c' path operator: %s
+Invalid number of arguments to 'h' path operator: %s
+Invalid number of arguments to 'l' path operator: %s
+Invalid number of arguments to 'm' path operator: %s
+Invalid number of arguments to 'q' path operator: %s
+Invalid number of arguments to 're' path operator: %s
+Invalid number of arguments to 't' path operator: %s
+Invalid number of arguments to 'v' path operator: %s
+Invalid number of arguments to 'y' path operator: %s
+Invalid number of numeric values in path: %s
+Invalid option
+Invalid path operator: %s
+Invalid transform: %s (position %ld)
+Invalid type `%s' (need `%s')
+IsOverscanned
+IsPreferred
+IsVirtual
+IsVirtualDevice
+KB
+Kbd
+Kbdd_TimgA2Xh_Isrc
+Kbdd_TimgA2Xhx_Isrc
+Kbdde_TimgA2Xh_Isrc
+Kbds_TimgA2Xh_Isrc
+Kbds_TimgA2Xhx_Isrc
+Kbds_TimgBsovA2Xh_Isrc
+Kbdsd_TimgA2Xh_Isrc
+Kbdsd_TimgA2Xhu_Isrc
+Kbdsd_TimgA2Xhue_Isrc
+Kbdsd_TimgA2Xhx_Isrc
+Key Fill Highlight
+L008
+L016
+L555
+L565
+L8
+L@:
+LA16
+LA8
+LA88
+LAh
+LCD
+LKCGPathPoint0_x
+LKCGPathPoint0_y
+LKCGPathPoint1_x
+LKCGPathPoint1_y
+LKCGPathPoint2_x
+LKCGPathPoint2_y
+LKCGPathSegments
+LKCGPathType
+LKState
+LKStateAddAnimation
+LKStateAddElement
+LKStateElement
+LKStateRemoveAnimation
+LKStateRemoveElement
+LKStateSetProperty
+LKStateSetValue
+LKStateTransition
+LKStateTransitionElement
+LK_BENCHMARK
+LLDoVi
+LX8
+LanczosResizeFilter
+Last Completed
+Last_Fence_or_Event_Time
+Layer
+LegacyManufacturerID
+LevelUpHDRExternalDisplayBrightnessControl
+Lf
+Lh
+Log
+Long
+LongLong
+Luminance
+MACH_PORT_VALID (batch_port)
+MACH_PORT_VALID (port)
+MB
+MIPI
+MSR
+MSR Clear Dst
+MSR Copy Dst
+MSR Copy Src
+MSR HDRProcessor Dst
+MSR HDRProcessor Src
+MTLPixelFormat
+MTMaterialView
+ManufacturerID
+Mask
+MaskCornersBegin
+Max
+MaxDisplayBandwidthLimitKey
+MaxFrameAverage
+MaxGPBandwidthLimitKey
+MaxGPLiteBandwidthLimitKey
+MaxGPSumBandwidthLimitKey
+MaxHorizontalImageSize
+MaxMultiPipeAggregateBandwidth
+MaxNits
+MaxNumLayers
+MaxSrcBufferHeight
+MaxSrcBufferWidth
+MaxSrcRectHeightForPipe
+MaxSrcRectTotal
+MaxSrcRectWidth
+MaxSrcRectWidthForPipe
+MaxSrcRotRectTotal
+MaxVerticalImageSize
+MaxVideoSrcDownscalingWidth
+Max_FrameTime
+MaximumVariableRefreshRate
+May not mark the main thread as a background transaction
+Mesh
+Metal
+Metal HDRProcessor
+Metal failed to build compute pipeline
+Metal failed to build render pipeline
+Metal failed to build render pipeline with tile shader
+Metal failed to load compute shader
+Metal failed to load fragment function
+Metal failed to load library
+Metal failed to load vertex function
+Metal failed to specialize fragment function
+Metal failed to specialize vertex function
+Metal.Performance
+Metal.Pipelines
+Metal.Pipelines.Stall
+Metal.Trace
+MetalContext
+MetalImage %p: texture (%c%c%c%c) (%lux%lu) (%lu bytes)\n
+Microphone
+MicrophoneAccessibility
+Min
+MinNits
+Min_FrameTime
+MinimumVariableRefreshRate
+MirroringMode
+Missing entitlement for secure layer!
+Missing entitlement for system layer!
+Multitouch
+MuxSwitchPolicy
+N/A
+NO
+NONE
+NOT
+NOT_A_STATE
+NSAffineTransform
+NSApplication
+NSArray
+NSData
+NSDictionary
+NSEventTrackingRunLoopMode
+NSFont
+NSGraphicsContext
+NSNumber
+NSSet
+NSString
+NSURL
+NSValue
+NSView
+NS_active
+NS_commitHandlers
+NS_completionHandlerSuspension
+NS_context
+NS_targetKeyPath
+NS_targetObject
+NS_targetValue
+NS_view
+NTSC_M
+NULL
+NaN
+Name: %s  IOSurfaceID: 0x%x  Value Completed: 0x%llx  All Finished: %s\n
+NativeFormatHorizontalPixels
+NativeFormatVerticalPixels
+New Flatten: Client flattened
+New Flatten: Reflattening a currently used entry
+New Flatten: smartFlatten proactive staging
+NewImageQueueSample
+Next::get_next (obj) == nullptr
+NightDrive
+Nil
+No
+No Flattened Entries [38;5;130m▼・ᴥ・▼[0m\n
+No Name
+No Surface or Display
+No such class `%s'
+No timing function data
+NonUniformTable
+Not Completed
+NotNested
+NotSupported
+Nothing in reuse pool [38;5;130m▼・ᴥ・▼[0m\n
+NotifyOnDisallowedCloningLayers
+Null <script> contents
+OGL
+OGL.Trace
+OGL_IMAGE_RECT_SDF
+OSVersion
+Occlusion
+Off
+Offscreen.Trace
+Offset: %f, Slope: %f, MaxNits: %d
+On
+One of the sublayers has a non-standard blend mode that causes the parent to create an offscreen group to limit the blending results to the immediate subtree. This is often not only unnecessary, but it also often breaks the expected design. Set `allowsGroupBlending` to NO.
+OpenGL
+Other
+Output
+OverrideCanvas
+OverrideCanvasHeight
+OverrideCanvasWidth
+P0081Xbmw_A3Xghfc
+P0081Xm_A2Xghfc
+P0081Xmw_A3Xghfc
+P2C16Xm_TbriA2Xhf_Isrc
+P2C16Xm_TbrjA2Xhf_Isrc_Isrc
+PAL_BGHID
+PB
+PBGRABacpXmw_A3Xhf
+PBGRABacpXmw_TcimA3Xhf_Ialp
+PBGRABacpXmw_TcimA3Xhf_Irrg
+PBGRABacpXmw_TcmaA3LlnXhf
+PBGRABacpXmw_TimgA3Xhf_Ialp
+PBGRABacpXmw_TimgA3Xhf_Icir
+PBGRABacpXmw_TimgA3Xhf_Iuec
+PBGRABacpXmw_TpblA3Xhf
+PBGRABacpXmw_Tpc0A3Xhf
+PBGRABacpXmw_Tpc1A3Xhf
+PBGRABacpXmw_TprcA3Xhf
+PBGRABacpXmw_Tps0A3Xhf
+PBGRABacpXmw_Ts1aA3Xhf_Ialp
+PBGRABacpXmw_Ts1aA3Xhf_Irrg
+PBGRABacpXmw_Ts1aA3Xhf_Isrc
+PBGRABaddXm_A2Xhfc
+PBGRABaddXm_TmuaA2Xhfc_Isrc_IsrcM1
+PBGRABamlXmw_A3Xhf
+PBGRABamlXmw_TcmaA3LlnXhf
+PBGRABamlXmw_TimgA3Xhf_Icir
+PBGRABamlXmw_TimgA3Xhf_Iuec
+PBGRABamlXmw_TirbA3Xhf_Isrc
+PBGRABamlXmw_TpblA3Xhf
+PBGRABamlXmw_Tpc0A3Xhf
+PBGRABamlXmw_Tpc1A3Xhf
+PBGRABamlXmw_TprcA3Xhf
+PBGRABdinXm_TimgA2Xhfc_Isup
+PBGRABdinXmw_TimgA3Xhf_Isrc
+PBGRABdotXmw_TimgA3Xhf_IsrcM1
+PBGRABdotXmw_TimgA3Xhfc_IsrcM1
+PBGRABmaxXmw_TbibA3S1Xhf
+PBGRABmulXmw_A3S1Xhfu
+PBGRABmulXmw_A3Xhf
+PBGRABmulXmw_TcmaA3S1LlnXhfu
+PBGRABmulXmw_TimgA3S1Xhfu_Icir
+PBGRABmulXmw_TimgA3S1Xhfu_Isqr
+PBGRABmulXmw_TimgA3S1Xhfu_IsrcN3Oc3mtc4nlnlnl
+PBGRABmulXmw_TimgA3S1Xhfu_Iuec
+PBGRABmulXmw_TimgA3Xhf_Icir
+PBGRABmulXmw_TimgA3Xhf_Iuec
+PBGRABmulXmw_TirbA3Xhf_Isrc
+PBGRABmulXmw_TpblA3S1Xhf
+PBGRABmulXmw_TpblA3Xhf
+PBGRABmulXmw_Tpc0A3Xhf
+PBGRABmulXmw_Tpc1A3Xhf
+PBGRABmulXmw_TprcA3Xhf
+PBGRABsinXmw_TimgA3Xhf_Isrc
+PBGRABsodXmw_A3Xhf
+PBGRABsodXmw_A3Xhfn
+PBGRABsodXmw_TcmaA3Xhfn
+PBGRABsodXmw_TimgA3Xhf_IsxrN3Oc3mtc4nlnlnlXq
+PBGRABsodXmw_TimgA3Xhf_IxrgN3Oc3mtc4nlnlnlXq
+PBGRABsodXmw_TirbA3Xhf_Isrc
+PBGRABsovXm_A2S1Xhfcu
+PBGRABsovXm_A2Xhfc
+PBGRABsovXm_TcimA2S1Xhfcu_Icir
+PBGRABsovXm_TcimA2S1Xhfcun_Ialp
+PBGRABsovXm_TcimA2Xhfc_Ialp
+PBGRABsovXm_TcimA2Xhfc_IalpCcl
+PBGRABsovXm_TcimA2Xhfc_Icir
+PBGRABsovXm_TcimA2Xhfc_Isrc
+PBGRABsovXm_TcimA2Xhfc_IsrcCcl
+PBGRABsovXm_TcimA2Xhfc_IsrcM1
+PBGRABsovXm_TcimA2Xhfc_Isup
+PBGRABsovXm_TcimA2Xhfcn_Ialp
+PBGRABsovXm_TcmaA2LlnXhfc
+PBGRABsovXm_TcmaA2S1LlnXhfcu
+PBGRABsovXm_TdffA2Xhfc_Irsd
+PBGRABsovXm_TdffA2Xhfc_Iscd
+PBGRABsovXm_Tds4A2Xhf_Isrc
+PBGRABsovXm_TgbgA2Xhf_Isrc_Isrc
+PBGRABsovXm_TgbhA2Xhf_Isrc_Isrc
+PBGRABsovXm_TgsgA2Xhf_Isrc
+PBGRABsovXm_TgshA2Xhf_Isrc
+PBGRABsovXm_TimgA2S1Xhfcu_Ialp
+PBGRABsovXm_TimgA2S1Xhfcu_IalpCcl
+PBGRABsovXm_TimgA2S1Xhfcu_Irsd
+PBGRABsovXm_TimgA2S1Xhfcu_Iscd
+PBGRABsovXm_TimgA2S1Xhfcu_Isrc
+PBGRABsovXm_TimgA2S1Xhfcu_IsrcM0
+PBGRABsovXm_TimgA2S1Xhfcu_Isrg
+PBGRABsovXm_TimgA2S1Xhfcun_Isrc
+PBGRABsovXm_TimgA2S1Xhfcun_IsrcN3Oc3mtc4nlnlnl
+PBGRABsovXm_TimgA2Xhfc_Ialp
+PBGRABsovXm_TimgA2Xhfc_IalpCcl
+PBGRABsovXm_TimgA2Xhfc_Icir
+PBGRABsovXm_TimgA2Xhfc_Isrc
+PBGRABsovXm_TimgA2Xhfc_IsrcCcl
+PBGRABsovXm_TimgA2Xhfc_IsrcCclN3Oc3mtc4nlnlnl
+PBGRABsovXm_TimgA2Xhfc_IsrcN3Oc3mtc4nlnlnl
+PBGRABsovXm_TimgA2Xhfc_Isrg
+PBGRABsovXm_TimgA2Xhfcn_Isrc
+PBGRABsovXm_TimgA2Xhfcn_IsrcCcl
+PBGRABsovXm_TimgA2Xhfcn_IsrcFmb
+PBGRABsovXm_TimgA2Xhfcn_IsrcFmbN3Oc3mtc4nlnlnl
+PBGRABsovXm_TimgA2Xhfcn_IsrcN3Oc3mtc4nlnlnl
+PBGRABsovXm_Tm1aA2Xhfc_Isup_Isup
+PBGRABsovXm_TmuaA2S1Xhfcu_Ialp_Isqr
+PBGRABsovXm_TmuaA2S1Xhfcu_Isrc_Isqr
+PBGRABsovXm_TmuaA2Xhfc_IalpCcl_Isqr
+PBGRABsovXm_TmuaA2Xhfc_Ialp_Isqr
+PBGRABsovXm_TmuaA2Xhfc_IsrcM1_Isqr
+PBGRABsovXm_TmuaA2Xhfc_Isrc_Isqr
+PBGRABsovXm_TmuaA2Xhfc_Isrc_IsrcM1
+PBGRABsovXm_TmuaA2Xhfc_Isrc_Isup
+PBGRABsovXm_TmuaA2Xhfcn_IsrcCcl_Isqr
+PBGRABsovXm_TmuaA2Xhfcn_IsrcFbx_Isqr
+PBGRABsovXm_TmuaA2Xhfcn_Isrc_Icir
+PBGRABsovXm_TpncA2Xhfcn_Irrg_Isup
+PBGRABsovXm_TrimA2Xhfc_Iref
+PBGRABsovXm_TrimA2Xhfc_Iscf
+PBGRABsovXmw_A3Xhf
+PBGRABsovXmw_A3Xhfc
+PBGRABsovXmw_A3Xhfn
+PBGRABsovXmw_TbibA3Xhf
+PBGRABsovXmw_Tc33A3Xhf_Isrc
+PBGRABsovXmw_Tc3sA3Xhf_Isrc
+PBGRABsovXmw_TcimA3Xhf_Ialp
+PBGRABsovXmw_TcimA3Xhf_Icir
+PBGRABsovXmw_TcimA3Xhf_Irrg
+PBGRABsovXmw_TcimA3Xhf_Isqr
+PBGRABsovXmw_TcimA3Xhf_Isrc
+PBGRABsovXmw_TcimA3Xhf_Iuec
+PBGRABsovXmw_TcmaA3LlnXhf
+PBGRABsovXmw_TimgA3Xhf_Icir
+PBGRABsovXmw_TimgA3Xhf_IsarN3Oc3mtc4nlnlnl
+PBGRABsovXmw_TimgA3Xhf_Isrc
+PBGRABsovXmw_TimgA3Xhf_IsrcM1
+PBGRABsovXmw_TimgA3Xhf_IsrcN3Oc3mtc4nlnlnl
+PBGRABsovXmw_TimgA3Xhf_Iuec
+PBGRABsovXmw_TimgA3Xhfc_Isrc
+PBGRABsovXmw_TimgA3Xhfc_IsrcCcl
+PBGRABsovXmw_TimgA3Xhfcn_Isrc
+PBGRABsovXmw_TimgA3Xhfcn_IsrcN3Oc3mtc4nlnlnl
+PBGRABsovXmw_TirbA3Xhf_Isrc
+PBGRABsovXmw_Tm1aA3Xhf_Icir_Icir
+PBGRABsovXmw_TmuaA3Xhf_IsrcN3Oc3mtc4nlnlnl_Isqr
+PBGRABsovXmw_TmuaA3Xhf_IxrgN3Oc3mtc4nlnlnlXq_Isqr
+PBGRABsovXmw_TpblA3Xhf
+PBGRABsovXmw_Tpc0A3Xhf
+PBGRABsovXmw_Tpc1A3Xhf
+PBGRABsovXmw_TpcrA3Xhf
+PBGRABsovXmw_TprcA3Xhf
+PBGRABsovXmw_Tps0A3Xhf
+PBGRABsovXmw_Tr2eA3Xhfn
+PBGRABsovXmw_Ts1aA3Xhf_Ialp
+PBGRABsovXmw_Ts1aA3Xhf_Irrg
+PBGRABsovXmw_Ts1aA3Xhf_Isrc
+PBGRABsovXmw_TsplA3Xhf_Isrc
+PBGRABsovXmw_TsplA3Xhf_IsrcM1
+PBGRABsovXmw_TstlA3Xhf
+PBGRAXbmw_A3Xghfc
+PBGRAXm_A2S1Xhfcu
+PBGRAXm_A2Xghfc
+PBGRAXm_A2Xhfc
+PBGRAXm_BbcmA2Xhfc
+PBGRAXm_BdsoA2Xhfc
+PBGRAXm_BlsoA2Xhfc
+PBGRAXm_BpldA2Xhfc
+PBGRAXm_BvcmA2Xhfc
+PBGRAXm_TatcA2S1Xhf
+PBGRAXm_TbdsA2Xhfc_Icir_IsrcM1
+PBGRAXm_TbdsA2Xhfc_Isup_Isrc
+PBGRAXm_TbdsA2Xhfc_Isup_IsrcM1
+PBGRAXm_TcimA2Xhfc_Icir
+PBGRAXm_TcimA2Xhfc_Isup
+PBGRAXm_TcimBaddA2S1Xhfcu_Isrc
+PBGRAXm_TcimBpldA2Xhfc_Ialp
+PBGRAXm_TcimBpldA2Xhfc_Icir
+PBGRAXm_TcimBpldA2Xhfc_Isup
+PBGRAXm_TdkfBvcmA2Xhfc_Irsd
+PBGRAXm_TdkfBvcmA2Xhfc_Iscd
+PBGRAXm_TdkfBvcmA2Xhfc_Isrc
+PBGRAXm_TdkfBvcmA2Xhfc_IsrcM1
+PBGRAXm_Tds4A2Xhf_Isrc
+PBGRAXm_TgshA2Xhf_Isrc
+PBGRAXm_TimgA2S1Xhfcu_Irsd
+PBGRAXm_TimgA2S1Xhfcu_Iscd
+PBGRAXm_TimgA2S1Xhfcu_Isrc
+PBGRAXm_TimgA2S1Xhfcu_IsrcM0
+PBGRAXm_TimgA2Xhf_Isrc
+PBGRAXm_TimgA2Xhfc_Icir
+PBGRAXm_TimgA2Xhfc_Isrc
+PBGRAXm_TimgA2Xhfc_IsrcCcl
+PBGRAXm_TimgA2Xhfc_Ixrg
+PBGRAXm_TimgA2Xhfc_IxrgN3Oc3mtc4nlnlnlXq
+PBGRAXm_TimgA2Xhfce_Isrc
+PBGRAXm_TimgA2Xhfcn_IsrcCcl
+PBGRAXm_TimgA2Xhfcn_IxrgN3Oc3c4nlnlnlnlXq
+PBGRAXm_TimgA2Xhfcn_IxrgN3Oc3mtc4nlnlnlXq
+PBGRAXm_TimgBbcmA2Xhfc_Isup
+PBGRAXm_TimgBdfuA2S1Xhfcu_Irsd
+PBGRAXm_TimgBdfuA2S1Xhfcu_Iscd
+PBGRAXm_TimgBvcmA2Xhfc_Ialp
+PBGRAXm_TimgBvcmA2Xhfc_Isup
+PBGRAXm_TipcA2Xhf_Isrc
+PBGRAXm_Tm1aBpldA2Xhfc_Isup_Isup
+PBGRAXm_TmpcA2Xhfc_Idst
+PBGRAXm_TmuaBpldA2Xhfc_IsrcM1_Isqr
+PBGRAXm_TmuaBpldA2Xhfc_Isrc_IsrcM1
+PBGRAXm_Tsb3A2Xhf_Isrc
+PBGRAXm_TsdrA2Xhfc_Idst
+PBGRAXm_TvrbA2Xhfn_Isrc_Isrc
+PBGRAXmw_A3S1Xhfcu
+PBGRAXmw_A3S1Xhfu
+PBGRAXmw_A3S1Xhfun
+PBGRAXmw_A3Xghfc
+PBGRAXmw_A3Xhf
+PBGRAXmw_A3Xhfc
+PBGRAXmw_A3Xhfn
+PBGRAXmw_BclrA3Xhf
+PBGRAXmw_BclrA3Xhfc
+PBGRAXmw_BsdsA3Xhf
+PBGRAXmw_BsdsA3Xhfn
+PBGRAXmw_TatcA3S1Xhf
+PBGRAXmw_TbcoBcpyA3Xhfc_IsrcM1
+PBGRAXmw_TbimBdinA3Xhf_Isrc_IsrcM1
+PBGRAXmw_TcimA3S1Xhfu_Ialp
+PBGRAXmw_TcimA3S1Xhfu_Irrg
+PBGRAXmw_TcimA3S1Xhfu_Isrc
+PBGRAXmw_TcimA3Xhf_Icir
+PBGRAXmw_TcimBmpyA3Xhf_Icir
+PBGRAXmw_TcmaA3LlnXhf
+PBGRAXmw_TcmaA3S1LlnXhfu
+PBGRAXmw_TcmaA3S1Xhfun
+PBGRAXmw_TcmaBltnA3LlnXhfc
+PBGRAXmw_TcmaBmpyA3LlnXhf
+PBGRAXmw_TimgA3S1Xhfu_Ialp
+PBGRAXmw_TimgA3S1Xhfu_Icir
+PBGRAXmw_TimgA3S1Xhfu_Isrc
+PBGRAXmw_TimgA3S1Xhfu_IsrcN3Oc3mtc4nlnlnl
+PBGRAXmw_TimgA3S1Xhfu_Iuec
+PBGRAXmw_TimgA3Xhf_Icir
+PBGRAXmw_TimgA3Xhf_IsarN3Oc3mtc4nlnlnl
+PBGRAXmw_TimgA3Xhf_Isrc
+PBGRAXmw_TimgA3Xhf_IsrcN3Oc3mtc4nlnlnl
+PBGRAXmw_TimgA3Xhf_IsxrN3Oc3mtc4nlnlnlXq
+PBGRAXmw_TimgA3Xhf_Ixrg
+PBGRAXmw_TimgA3Xhf_IxrgN3Oc3mtc4nlnlnlXq
+PBGRAXmw_TimgA3Xhfc_Isrc
+PBGRAXmw_TimgA3Xhfc_IsrcCcl
+PBGRAXmw_TimgA3Xhfc_Ixrg
+PBGRAXmw_TimgBaddA3S1Xhfu_Ialp
+PBGRAXmw_TimgBsdsA3Xhf_Isrc
+PBGRAXmw_TimgBsdsA3Xhf_IsrcN3Oc3mtc4nlnlnl
+PBGRAXmw_TirbA3Xhf_Isrc
+PBGRAXmw_TpblA3S1Xhf
+PBGRAXmw_TpblA3Xhf
+PBGRAXmw_Tpc0A3Xhf
+PBGRAXmw_Tpc1A3Xhf
+PBGRAXmw_TpcrA3Xhf
+PBGRAXmw_TprcA3Xhf
+PBGRAXmw_Tps0A3Xhf
+PBGRAXmw_Tr2eA3S1Xhfn
+PBGRAXmw_Ts1aA3S1Xhfu_Ialp
+PBGRAXmw_Ts1aA3S1Xhfu_Irrg
+PBGRAXmw_Ts1aA3S1Xhfu_Isrc
+PBGRAXmw_TsplA3S1Xhfu_Isrc
+PCCCabalEnable
+PL008BsovXmw_DsaA3Xhfc
+PL008BsovXmw_TbibA3Xhf
+PL008BsovXmw_TpblA3Xhf
+PL008BsovXmw_Tpc1A3Xhf
+PL008BsovXmw_TprcA3Xhf
+PL008BsovXmw_Tps0A3Xhf
+PL008Xbmw_A3Xghfc
+PL008Xmw_A3Xghfc
+PL008Xmw_BclrDsaA3Xhfc
+PL008Xmw_DsaA3Xhfc
+PL555Xbmw_A3Xghfc
+PL555Xm_A2Xghfc
+PL555Xmw_A3Xghfc
+PLA88BsovXmw_DsgA3Xhfc
+PLA88BsovXmw_TbibA3Xhf
+PLA88BsovXmw_TpblA3Xhf
+PLA88BsovXmw_Tpc1A3Xhf
+PLA88BsovXmw_TprcA3Xhf
+PLA88BsovXmw_Tps0A3Xhf
+PLA88Xbmw_A3Xghfc
+PLA88Xmw_A3Xghfc
+PLA88Xmw_BclrDsgA3Xhfc
+PLA88Xmw_DsgA3Xhfc
+PQDegamma
+PQEngamma
+PRGBABsovXm_TmuaA2Xhfc_Ixrg_Isqr
+PRGBAXbmw_A3Xghfc
+PRGBAXm_A2Xghfc
+PRGBAXm_A2Xhfc
+PRGBAXm_TimgA2Xhfc_Ixrg
+PRGBAXm_TimgA2Xhfcn_IxrgN3Oc3c4nlnlnlnlXq
+PRGBAXmw_A3Xghfc
+PRGhABdotXmw_TimgA3Xhfcu_IsrcM1
+PRGhABmulXmw_TirbA3Xhf_Isrc
+PRGhABsovXm_TimgA2Xhfcu_Irsd
+PRGhABsovXmw_A3Xhfcu
+PRGhABsovXmw_TbibA3Xhf
+PRGhABsovXmw_TcimA3Xhfcu_Ialp
+PRGhABsovXmw_TimgA3Xhfcu_Isrc
+PRGhABsovXmw_TimgA3Xhfcu_IsrcN3Oc3mtc4nlnlnl
+PRGhABsovXmw_TirbA3Xhf_Isrc
+PRGhABsovXmw_TpblA3Xhf
+PRGhABsovXmw_Tpc0A3Xhf
+PRGhABsovXmw_Tpc1A3Xhf
+PRGhABsovXmw_TpcrA3Xhf
+PRGhABsovXmw_TprcA3Xhf
+PRGhABsovXmw_Tps0A3Xhf
+PRGhABsovXmw_TsplA3Xhfcu_Isrc
+PRGhABsovXmw_TsplA3Xhfcu_IsrcM1
+PRGhABsovXmw_TstlA3Xhf
+PRGhAXbmw_A3Xghfc
+PRGhAXm_A2Xghfc
+PRGhAXm_A2Xhfcu
+PRGhAXm_TimgA2Xhfcu_Idfr
+PRGhAXm_TimgA2Xhfcu_Irsd
+PRGhAXm_TimgA2Xhfcu_Iscd
+PRGhAXm_TimgA2Xhfcu_Isrc
+PRGhAXm_TimgA2Xhfcue_Isrc
+PRGhAXm_TimgBdfuA2Xhfcu_Irsd
+PRGhAXm_TimgBdfuA2Xhfcu_Iscd
+PRGhAXm_TsdrA2Xhfcu_Idst
+PRGhAXmw_A3S1Xhfcu
+PRGhAXmw_A3Xghfc
+PRGhAXmw_A3Xhfcu
+PRGhAXmw_BclrA3Xhfcu
+PRGhAXmw_TatcA3S1Xhf
+PRGhAXmw_TbcoBcpyA3Xhfcu_IsrcM1
+PRGhAXmw_TcmaBltnA3LlnXhfcu
+PRGhAXmw_TimgA3Xhfcu_Isrc
+PRGhAXmw_TimgA3Xhfcu_IsrcCcl
+PRGhAXmw_TpblA3S1Xhf
+PRGhAXmw_TpcrA3Xhf
+PRGhAXmw_Tps0A3Xhf
+PVRTC_2
+PVRTC_4
+Pattern
+Pb3a8BsovXm_A2S1Xhfcu
+Pb3a8BsovXm_A2Xhfcx
+Pb3a8BsovXm_A2Xhfcxs
+Pb3a8BsovXm_TcimA2S1Xhfcu_Icir
+Pb3a8BsovXm_TcimA2Xhfcx_Ialp
+Pb3a8BsovXm_TcimA2Xhfcx_Icir
+Pb3a8BsovXm_TcimA2Xhfcx_Isrc
+Pb3a8BsovXm_TcimA2Xhfcx_IsrcM1
+Pb3a8BsovXm_TcimA2Xhfcx_Isup
+Pb3a8BsovXm_TcimA2Xhfcxn_Ialp
+Pb3a8BsovXm_TcimA2Xhfcxs_Ialp
+Pb3a8BsovXm_TcimA2Xhfcxs_Icir
+Pb3a8BsovXm_TcimA2Xhfcxs_Isrc
+Pb3a8BsovXm_TcimA2Xhfcxs_IsrcM1
+Pb3a8BsovXm_TcimA2Xhfcxsn_Ialp
+Pb3a8BsovXm_TcmaA2LlnXhfcx
+Pb3a8BsovXm_TgbgA2Xhf_Isrc_Isrc
+Pb3a8BsovXm_TgbhA2Xhf_Isrc_Isrc
+Pb3a8BsovXm_TgsgA2Xhf_Isrc
+Pb3a8BsovXm_TgshA2Xhf_Isrc
+Pb3a8BsovXm_TimgA2S1Xhfcu_Ialp
+Pb3a8BsovXm_TimgA2S1Xhfcu_IalpCcl
+Pb3a8BsovXm_TimgA2S1Xhfcu_Isrc
+Pb3a8BsovXm_TimgA2S1Xhfcu_Isrg
+Pb3a8BsovXm_TimgA2S1Xhfcun_Isrc
+Pb3a8BsovXm_TimgA2S1Xhfcun_IsrcN3Oc3mtc4nlnlnl
+Pb3a8BsovXm_TimgA2Xhfcx_Ialp
+Pb3a8BsovXm_TimgA2Xhfcx_IalpCcl
+Pb3a8BsovXm_TimgA2Xhfcx_Isrc
+Pb3a8BsovXm_TimgA2Xhfcx_IsrcCcl
+Pb3a8BsovXm_TimgA2Xhfcx_IsrcCclN3Oc3mtc4nlnlnl
+Pb3a8BsovXm_TimgA2Xhfcx_IsrcN3Oc3mtc4nlnlnl
+Pb3a8BsovXm_TimgA2Xhfcx_Isrg
+Pb3a8BsovXm_TimgA2Xhfcxes_Isrc
+Pb3a8BsovXm_TimgA2Xhfcxn_Isrc
+Pb3a8BsovXm_TimgA2Xhfcxn_IsrcCcl
+Pb3a8BsovXm_TimgA2Xhfcxn_IsrcFmb
+Pb3a8BsovXm_TimgA2Xhfcxs_Ialp
+Pb3a8BsovXm_TimgA2Xhfcxs_Isrc
+Pb3a8BsovXm_TimgA2Xhfcxs_IsrcCclN3Oc3mtc4nlnlnl
+Pb3a8BsovXm_TimgA2Xhfcxs_IsrcN3Oc3mtc4nlnlnl
+Pb3a8BsovXm_TimgA2Xhfcxsn_Isrc
+Pb3a8BsovXm_TimgA2Xhfcxsn_IsrcFmb
+Pb3a8BsovXm_TimgDclA2Xhfcxsn_Isrc
+Pb3a8BsovXm_Tm1aA2Xhfcx_Isup_Isup
+Pb3a8BsovXm_Tm1aA2Xhfcxs_Isup_Isup
+Pb3a8BsovXm_TmuaA2S1Xhfcu_Ialp_Isqr
+Pb3a8BsovXm_TmuaA2S1Xhfcu_Isrc_Isqr
+Pb3a8BsovXm_TmuaA2Xhfcx_IalpCcl_Isqr
+Pb3a8BsovXm_TmuaA2Xhfcx_Ialp_Isqr
+Pb3a8BsovXm_TmuaA2Xhfcx_IsrcM1_Isqr
+Pb3a8BsovXm_TmuaA2Xhfcx_IsrcN3Oc3mtc4nlnlnl_Isqr
+Pb3a8BsovXm_TmuaA2Xhfcx_Isrc_Isqr
+Pb3a8BsovXm_TmuaA2Xhfcx_Isrc_IsrcM1
+Pb3a8BsovXm_TmuaA2Xhfcxn_IsrcCcl_Isqr
+Pb3a8BsovXm_TmuaA2Xhfcxs_Ialp_Isqr
+Pb3a8BsovXm_TmuaA2Xhfcxs_IsrcM1_Isqr
+Pb3a8BsovXm_TmuaA2Xhfcxs_Isrc_Isqr
+Pb3a8BsovXm_TpncA2Xhfcxn_Irrg_Isup
+Pb3a8BsovXm_TrimA2Xhfcx_Iref
+Pb3a8BsovXm_TrimA2Xhfcx_Iscf
+Pb3a8BsovXm_TrimA2Xhfcxs_Iscf
+Pb3a8Xbmw_A3Xghfc
+Pb3a8Xm_A2S1Xhfcu
+Pb3a8Xm_A2Xghfc
+Pb3a8Xm_A2Xhfcx
+Pb3a8Xm_A2Xhfcxs
+Pb3a8Xm_BvcmA2Xhfcx
+Pb3a8Xm_TatcA2S1Xhf
+Pb3a8Xm_TbdsA2Xhfcx_Icir_IsrcM1
+Pb3a8Xm_TbdsA2Xhfcx_Isup_Isrc
+Pb3a8Xm_TbdsA2Xhfcxes_Isup_Isrc
+Pb3a8Xm_TcimA2S1Xhfcu_Icir
+Pb3a8Xm_TcimA2Xhfcx_Icir
+Pb3a8Xm_TcimA2Xhfcx_Isup
+Pb3a8Xm_TcimA2Xhfcxs_Isup
+Pb3a8Xm_TcimBpldA2Xhfcx_Icir
+Pb3a8Xm_TcimBpldA2Xhfcx_Isup
+Pb3a8Xm_TcimBpldA2Xhfcxs_Icir
+Pb3a8Xm_TdfgBvcmA2Xhfcx_Isrc
+Pb3a8Xm_TdkfBvcmA2Xhfcx_Irsd
+Pb3a8Xm_TdkfBvcmA2Xhfcx_Iscd
+Pb3a8Xm_TdkfBvcmA2Xhfcx_Isrc
+Pb3a8Xm_TdkfBvcmA2Xhfcx_IsrcM1
+Pb3a8Xm_TdkfBvcmA2Xhfcxs_Irsd
+Pb3a8Xm_TdkfBvcmA2Xhfcxs_Iscd
+Pb3a8Xm_TimgA2S1Xhfcu_IsrcM0
+Pb3a8Xm_TimgA2Xhfcx_Isrc
+Pb3a8Xm_TimgA2Xhfcxn_IsrcCcl
+Pb3a8Xm_TimgA2Xhfcxn_IxrgN3Oc3mtc4nlnlnlXq
+Pb3a8Xm_TimgA2Xhfcxsn_IxrgN3Oc3mtc4nlnlnlXq
+Pb3a8Xm_TipcA2Xhf_Isrc
+Pb3a8Xm_Tm1aBpldA2Xhfcx_Isup_Isup
+Pb3a8Xm_TmuaBpldA2Xhfcx_Isrc_IsrcM1
+Pb3a8Xm_TmuaBpldA2Xhfcxs_Isrc_IsrcM1
+Pb3a8Xmw_A3Xghfc
+Pb3a8Xmw_A3Xhfcx
+PendingInactive
+Performance_headroom
+Pipeline %s does not exist in offline compilation manifest\n
+Pipeline %s excludes %s\n
+Pipeline %s loaded successfully\n
+Pipeline %s requires %s\n
+PixelClock
+PixelEncoding
+PixelRepetition
+Pl64rXm_A2Xghfc
+PlaneBaseAlignmentLinear
+Plugin
+Point
+Point3D
+PolynomialCurve
+PostToneMap
+PoweredOff
+PreToneMap
+PreciseSyncRate
+PreferredTimingElements
+Presentation_delta
+Presentation_time
+PrimaryUsage
+PrimaryUsagePage
+Pro Display XDR
+Process %d
+Process %d (%s)
+ProcessName
+ProductAttributes
+ProductID
+ProductName
+Provenance
+PurpleGfxMem
+PurpleGfxMem2
+Pw30rBdinXm_TimgA2Xhfcx_Isup
+Pw30rBsovXm_A2Xhfcx
+Pw30rBsovXm_TcimA2Xhfcx_Ialp
+Pw30rBsovXm_TcimA2Xhfcx_Isup
+Pw30rBsovXm_TimgA2Xhfcx_Ialp
+Pw30rBsovXm_TimgA2Xhfcx_IalpCcl
+Pw30rBsovXm_TimgA2Xhfcx_Isrc
+Pw30rBsovXm_TimgA2Xhfcx_Isrg
+Pw30rBsovXm_TimgA2Xhfcxn_Isrc
+Pw30rXbmw_A3Xghfc
+Pw30rXm_A2Xghfc
+Pw30rXm_A2Xhfcx
+Pw30rXm_TimgA2Xhfcxn_IsrcCcl
+Pw30rXm_Tm1aBpldA2Xhfcx_Isup_Isup
+Pw30rXmw_A3Xghfc
+Pw40aBdinXm_TimgA2Xhfcx_Isup
+Pw40aBsovXm_A2S1Xhfcu
+Pw40aBsovXm_A2Xhfcx
+Pw40aBsovXm_TcimA2S1Xhfcu_Ialp
+Pw40aBsovXm_TcimA2Xhfcx_Ialp
+Pw40aBsovXm_TcimA2Xhfcx_Icir
+Pw40aBsovXm_TcimA2Xhfcx_Isrc
+Pw40aBsovXm_TcimA2Xhfcx_IsrcCcl
+Pw40aBsovXm_TcimA2Xhfcx_IsrcM1
+Pw40aBsovXm_TcimA2Xhfcx_Isup
+Pw40aBsovXm_TcimA2Xhfcxn_Ialp
+Pw40aBsovXm_TcimA2Xhfcxs_Ialp
+Pw40aBsovXm_TdffA2Xhfcx_Irsd
+Pw40aBsovXm_TdffA2Xhfcx_Iscd
+Pw40aBsovXm_TdffA2Xhfcx_Isrc
+Pw40aBsovXm_TgbgA2Xhf_Isrc_Isrc
+Pw40aBsovXm_TgbhA2Xhf_Isrc_Isrc
+Pw40aBsovXm_TgsgA2Xhf_Isrc
+Pw40aBsovXm_TgshA2Xhf_Isrc
+Pw40aBsovXm_TimgA2S1Xhfcu_Irsd
+Pw40aBsovXm_TimgA2S1Xhfcu_Iscd
+Pw40aBsovXm_TimgA2S1Xhfcu_Isrc
+Pw40aBsovXm_TimgA2S1Xhfcu_IsrcM0
+Pw40aBsovXm_TimgA2Xhfcx_Ialp
+Pw40aBsovXm_TimgA2Xhfcx_Icir
+Pw40aBsovXm_TimgA2Xhfcx_Isrc
+Pw40aBsovXm_TimgA2Xhfcx_IsrcCcl
+Pw40aBsovXm_TimgA2Xhfcx_IsrcN3Oc3mtc4nlnlnl
+Pw40aBsovXm_TimgA2Xhfcxn_Isrc
+Pw40aBsovXm_TimgA2Xhfcxn_IsrcN3Oc3mtc4nlnlnl
+Pw40aBsovXm_TmuaA2S1Xhfcu_Ialp_Isqr
+Pw40aBsovXm_TmuaA2Xhfcx_Ialp_Isqr
+Pw40aBsovXm_TmuaA2Xhfcx_IsrcM1_Isqr
+Pw40aBsovXm_TmuaA2Xhfcx_Isrc_Isrc
+Pw40aBsovXm_TmuaA2Xhfcx_Isrc_IsrcM1
+Pw40aBsovXm_TmuaA2Xhfcx_Isrc_Isup
+Pw40aBsovXm_TmuaA2Xhfcxn_IsrcFbxN3Oc3mtc4nlnlnl_Isqr
+Pw40aBsovXm_TpncA2Xhfcxn_Irrg_Isup
+Pw40aBsovXm_TrimA2Xhfcx_Iref
+Pw40aBsovXm_TrimA2Xhfcx_Iscf
+Pw40aXbmw_A3Xghfc
+Pw40aXm_A2S1Xhfcu
+Pw40aXm_A2Xghfc
+Pw40aXm_A2Xhfcx
+Pw40aXm_BbcmA2Xhfcx
+Pw40aXm_BpldA2Xhfcx
+Pw40aXm_TatcA2S1Xhf
+Pw40aXm_TdkfBvcmA2Xhfcx_Irsd
+Pw40aXm_TdkfBvcmA2Xhfcx_Iscd
+Pw40aXm_TdkfBvcmA2Xhfcx_Isrc
+Pw40aXm_TdkfBvcmA2Xhfcx_IsrcM1
+Pw40aXm_TdkfBvcmA2Xhfcxs_Irsd
+Pw40aXm_TdkfBvcmA2Xhfcxs_Iscd
+Pw40aXm_TdkfBvcmA2Xhfcxs_Isrc
+Pw40aXm_Tds4A2Xhf_Isrc
+Pw40aXm_TgsgA2Xhf_Isrc
+Pw40aXm_TgshA2Xhf_Isrc
+Pw40aXm_TimgA2S1Xhfcu_Irsd
+Pw40aXm_TimgA2S1Xhfcu_Iscd
+Pw40aXm_TimgA2S1Xhfcu_Isrc
+Pw40aXm_TimgA2Xhfcx_Isrc
+Pw40aXm_TimgBbcmA2Xhfcx_Isup
+Pw40aXm_TmpcA2Xhfcx_Idst
+Pw40aXm_Tsb3A2Xhf_Isrc
+Pw40aXm_TsdrA2Xhfcx_Idst
+Pw40aXm_TsplA2Xhfcx_Isrc
+Pw40aXmw_A3Xghfc
+Q
+Q16@?0@8
+Q8@?0
+Q@:
+Quadnode_downsample
+QuartzCore
+R10k
+RECT_FIELD
+RED
+RENDER
+RGB10
+RGB10A8_2P_XR
+RGB10_XR
+RGBA
+RGBA10XR
+RGBA16
+RGBA5
+RGBA8
+RGBA8ColorA8Mask
+RGBA8ColorRGBA8Mask
+RGBAf
+RGBAh
+RGBCalibrated_10bit
+RGBCalibrated_12bit
+RGBCalibrated_8bit
+RGBCalibrated_PQ_10bit
+RGBCalibrated_PQ_12bit
+RGBFullRange
+RGBLayer_MaxScale
+RGBLayer_MinScaleFraction
+RGBLimitedRange
+RGBX16
+RGBX8
+RGBXh
+RGB_10bit
+RGB_12bit
+RGB_8bit
+RGB_PQ_10bit
+RGB_PQ_12bit
+RGB_TRIPLANAR
+RGfA
+RGhA
+RGhA unsupported
+RPRotateTouches
+RR_GAUSSIAN
+RTPLC_Bright_Capped
+RTPLC_RT_Trig
+Read
+Rect
+Red
+ReferTo
+ReferenceSDRBrightness
+Reflatten: Client reflattened
+Reflatten: Unhide protected content
+Reflatten: display attributes change and HDR contents
+Reflatten: display headroom change and EDR contents
+Reflatten: new flatten for unrendered entry
+Reflatten: smartFlatten proactive staging
+Reflatten: surface needs mipmapping
+RemoveAllAnimations
+RemoveAnimation
+Render
+Render.Trace
+Render::Surface
+RenderImageRenderVibrantBackdrop
+RenderSurface
+Rendered into Flatten Surface
+ReplicatorLayer
+Requested_presentation
+Resulting function: %p\n
+Resulting pipeline state: %p (flags=%s)\n
+RetainedPointer
+Reuse Flattened: Client stay flattened
+Root element must be `caml'
+RotateTouches
+S
+S + D
+S + D*(1 - S)
+S + D*(1. - S.a)
+S + D;\nR.a = min(1., R.a);\nR.rgb = R.a - S.a - D.a + R.rgb
+S - D
+S*(1. - D.a)
+S*(1. - D.a) + D
+S*(1. - D.a) + D*(1. - S.a)
+S*(1. - D.a) + D*S.a
+S*D
+S*D.a
+S*D.a + D*(1. - S.a)
+S.rgb*D.a - D.rgb*S.a
+S.rgb*D.a / max(D.rgb*S.a, .005)
+S16@?0@8
+S8
+S@:
+SDF
+SDF-element-layer
+SDF-layer
+SDF-state
+SDFLayer
+SDF_A
+SDF_RGBA
+SDR
+SDRBrightnessInNits
+SLSDisplayCopyPresetData
+SLSDisplayGetActivePresetIndex
+SLSDisplayGetPresetCount
+SPLAT_AAA1
+SPLAT_RRR1
+SPLAT_RRRG
+SQUARE
+STROKE
+STROKE_SMOOTH
+SUPERCIRCLE
+SUPERCIRCLE_FIELD
+SUPERCIRCLE_ID0
+SUPERCIRCLE_ID1
+SUPERCIRCLE_SDF
+SWAP_ARGB
+SWAP_XRGB
+Scaling
+Score
+Secure Indicator State for Display %d\n
+SecureIndicator
+SecureIndicator.Telemetry
+SecurityAnalysis
+SerialNumber
+Server error %u
+SetLayerId
+SetObject
+SetSlot
+Shadow
+SharedEvent
+Shmem port is MACH_PORT_NULL!
+Short
+Signal
+Simple Background Color Masking
+Simple Shape Layer
+Simple Shape Masking
+Size
+Skipped
+Source
+SpringBoard
+Src2XYZ
+States
+Stream already stopped
+Stream is currently active
+StreamSurfProduced
+StrideLinearHorizontal
+StrideLinearVertical
+Studio Display
+Studio Display XDR
+Sublayers Blending
+Succeeded
+Supports2160p30
+Supports2160p60
+SupportsBT2020YCC
+SupportsEDIDModes
+SupportsHDRStaticMetadataType1
+SupportsPQEOTF
+SupportsPerseus
+SupportsRotation
+SupportsVariableRefreshRate
+Swap OnGlass
+Swap RGBLayer0
+Swap RGBLayer1
+Swap RGBLayer2
+Swap YUVLayer
+SyncRate
+SystemGamma
+TB
+TSMSGService
+TSSyncEntityManager
+TVOut
+TYPE
+Table
+Table: entries: %u, xEntries [%f ... %f], xMax: %f, yEntries [%f ... %f] yMax: %f
+Table: entries: %u, xMax: %f
+Test
+Texture 
+The %@ assertion (%@) is already active.
+The %@ assertion (%@) is already invalidated.
+The %@ assertion (%@) is deallocated without calling -invalidate first.
+The %@ assertion (%@) is not active.
+The layer has a fractional opacity which may require an offscreen pass for group opacity to prevent the semi-transparency on overlapping items to look weird. Try setting `allowsGroupOpacity` to NO and verifying that the results still look correct.
+The layer has a non standard `compositingFilter`, but its subtree has more than one sublayer at some point in the tree. This prevents pushing of blend mode down to a single sublayer and often requires an offscreen pass. If applicable try setting the `compositingFilter` directly on the leaves of the subtree instead of the root.
+The layer is masked by a `CAShapeLayer` with a path that's a rect, a rounded-rect, or an ellipse. Instead, use an appropriately transformed container layer with `cornerRadius` and `masksToBounds` set.
+The layer is using `backgroundFilters` which are a legacy API to do background filtering. Replace with a `CABackdropLayer` with appropriate `filters` set.
+The layer is using a simple layer with background color set as a mask. Instead, use a container layer of the same `frame` and `cornerRadius` as the mask, but with `masksToBounds` set to YES.
+The layer is using dynamic shadows which are expensive to render. If possible try setting `shadowPath`, or pre-rendering the shadow into an image and putting it under the layer.
+Thermal_throttle
+TiledImage
+ToneMapAMBAdaptation
+ToneMapAmbCurve
+ToneMapCurve
+ToneMapDeGamma
+ToneMapDpcCurve
+ToneMapDpcType
+ToneMapEDRAdaptation
+ToneMapEOTF
+ToneMapMIXFactor
+ToneMapMixFactor
+ToneMapOETF
+ToneMapOETFType
+ToneMapOOTF
+Total
+Total entries: %d\nTotal Memory: %dMB (%dMB)\nMemory Budget: %dMB\n
+Total entries: %d\nTotal Memory: %dMB\n\n
+Total utilization: %.2f%%, wasted memory: %.2lf %s\n\n
+Transaction
+Transaction.Stalls
+TransferSlot
+Transform
+Transition
+Transport
+True
+Type `%s' has no property setter
+Type0
+Type1
+Type2
+Type3
+Type4
+UIKit
+UNEVEN_CIRCLE
+UNEVEN_SUPERCIRCLE
+UNEVEN_SUPERCIRCLE_SDF
+UNKNOWN
+Unable to create colorspace: %s
+Unable to create filter: %@
+Unable to create filter: %s
+Unable to load CAPackage from URL: %@
+Unable to open pdf document
+Unable to open script: %s
+Unable to parse CAPackage from URL: %@
+Unable to parse CAPackage: %@
+Unattached contexts:\n
+Unblank
+Undefined
+Undefined property value for key `%s'
+Undefined script value `%s'
+Unexpected table count or missing samples
+Unflattened: Client unflattened
+Unflattened: Layer handle destroyed
+Unflattened: Unsuccessful smartFlatten staging
+Unflattened: smartFlatten display stream mismatch
+Unflattened: smartFlatten with no display stream
+Unknown
+Unknown Indicator
+Unknown NxM Transform Format
+Unknown SILState Value
+Unknown animation property: %d
+Unknown constraint attribute: %s
+Unknown function: %@
+Unknown layer property: %d
+Unknown namespace URI: %s
+Unknown object id: `%s'
+Unknown processes
+Unknown timing function: %@
+Unknown timing function: %s
+Unknown type `%s'
+Unknown value element `%s'
+Unknown value function: %s
+Unrecognized shader spec: %s\n
+Unref
+UnsafeColorElementIDs
+UnsignedChar
+UnsignedInt
+UnsignedLong
+UnsignedLongLong
+UnsignedShort
+Unspecified
+Unsupported Metal texture - %p
+Unsupported pixel description - %d color components, %d bits per component, %d bits per pixel, %d bitmap info
+UseCount
+UserAdjust
+UserGammaAdjustment
+Utilities
+Utilization: %.2f%%, wasted memory: %.2lf %s\n
+VGA
+VTPixelTransferSessionCreate
+VTPixelTransferSessionInvalidate
+VTPixelTransferSessionTransferImage
+VTSessionSetProperty
+Vbl_FrameTime
+Verifier
+VerticalAttributes
+VerticalPipeCount
+VideoClock
+Virtual
+Virtual-%d
+VirtualDisplayMode
+Visualization
+W30R
+W40a_Blending_OK
+WHITE
+Wait
+WeakPointer
+WeekOfManufacture
+Width
+WindowServer
+WindowServer.Display
+Wireless
+Write
+X
+XBGR8
+XRGB
+XRGB1555
+XRGB8888
+XYZ2Blend
+XYZ2Device
+Y
+Y = (%g*X+%g)^%g + %f [X >= %g],  Y = %g [X < %g]
+Y = (%g*X+%g)^%g + %g [X >= %g], Y = %g*X + %g [X < %g]
+Y = (%g*X+%g)^%g [X >= %g],  Y = %g*X [X < %g], Unused Params - e: %g, f: %g
+Y = (%g*X+%g)^%g [X >= %g],  Y = 0 [X < %g]
+Y = HLG Inverse OETF (Fixed)
+Y = PQ EOTF
+Y = PQ EOTF (Fixed)
+Y = PQ OETF
+Y = X^%f
+YCbCr
+YCbCr420LimitedRange
+YCbCr420_10bit
+YCbCr420_12bit
+YCbCr420_8bit
+YCbCr420_PQ_10bit
+YCbCr420_PQ_12bit
+YCbCr422LimitedRange
+YCbCr422_10bit
+YCbCr422_12bit
+YCbCr422_8bit
+YCbCr422_PQ_10bit
+YCbCr422_PQ_12bit
+YCbCr444LimitedRange
+YCbCr444_10bit
+YCbCr444_12bit
+YCbCr444_8bit
+YCbCr444_PQ_10bit
+YCbCr444_PQ_12bit
+YCbCrA_PACKED
+YCbCrA_TRIPLANAR
+YCbCr_BIPLANAR
+YCbYCr8
+YES
+YUVLayer_MaxScale
+YUVLayer_MinScaleFraction
+YearOfManufacture
+Yes
+Zombie
+[
+[%@] [%@] f 
+[%@] [%@] v 
+[%d %d %d %d]
+[%d pass%s
+[%d passes
+[%d] [
+[%g %g] [%g %g])
+[%s = %@.%s * %g + %g]
+[%s = %@.%s * %g]
+[%s = %@.%s + %g]
+[%s = %@.%s]
+[%s%s]
+[%u]
+[NO NAME]
+[coder isKindOfClass:[NSXPCCoder class]]
+[layer isKindOfClass:[self class]]
+[self isInvalidated]
+\n
+\n  %ux%u surface %p
+\n  (truncated)
+\n  Context utilization: %.2f%%, wasted memory: %.2lf %s\n
+\n Persistent:
+\n%*s
+\n%s
+\n** Render #%d tree at time %f **\n\n
+\n** Render objects at time %f **\n\n
+\n** Render tree at time %f (bounds %d,%d %dx%d) **\n\n
+\n*** Total Layers: %d, Hidden/Culled Layers: %d ***\n\n
+\nCA Display Trace Display ID:%d\n
+\nCA Shared Events per Surface Free:\n
+\nCA Shared Events per Surface Inuse:\n
+\nCA Shared Events per Surface Shared with Render::Surface:\n
+\nContext %x (pid %d [%s]):
+\nFilter A:
+\nFilter B:
+\n\n
+\n\t\t  [%zu] x=%.4f gain=%.6f
+\nvoid main() {\n
+\nvoid main(void) {\n
+\tPreset Information:\n
+\tUUID: %s\n
+\t\t %sPowerAssertion from %s[%d] since %.0f seconds ago\n
+\t\t ImplicitPowerAssertion\n
+\t\t%d, %d, %s, %d, %s, Display::%s, Display::%s, %s, %s\n
+\t\t%d: %d x %d, %g Hz,%s%s %s, %u-bit%s, %lux
+\t\t%s\n
+\tallowedHDRModes: 
+\tavailable modes:\n
+\tbounds: [%g %g %g %g]\n
+\tcloned: YES\n
+\tcloning: YES\n
+\tcloningDisabled: %s\n
+\tcloningState: %s -> %s\n
+\tcloningState: %s\n
+\tcloningSupported: YES\n
+\tconnectionSeed: %u\n
+\tcontainerID: %s\n
+\tcurrentMode: %d x %d, %g hz,%s%s %s, %u-bit%s, %lux
+\tcurrentOrientation: %d\n
+\tdisplayState: %s -> %s\n
+\tdisplayState: %s\n
+\tdisplayType: %s\n
+\tframe: [%g %g %g %g]\n
+\tframeRateAssertions:\n%s
+\theartbeatRate: %g Hz\n
+\tinternal modes:\n
+\tlatency: %g\n
+\tlogicalScale: %g x %g (min %g, max %g)\n
+\tminimumFrameDuration: %d\n
+\tnativeOrientation: %d\n
+\tnativeSize: %d x %d pixels\n
+\todLUTVersion: %d\n
+\toffline\n
+\toverscanAdjustment: %s\n
+\toverscanAmounts: [%g %g]\n
+\toverscanned: YES\n
+\tphysicalSize: %g in x %g in\n
+\tpixelsPerInch: %g x %g\n
+\tpointScale: %u\n
+\tpowerAssertions:\n%s
+\tpowerState: %s -> %s\n
+\tpowerState: %s\n
+\tpreferredHDRModes: 
+\tpreferredMode: %d x %d, %g hz,%s%s %s, %u-bit%s, %lux
+\tproductName: %s\n
+\trefreshRate: %g Hz\n
+\tsafeBounds: [%g %g %g %g]\n
+\tseed: %u\n
+\tsupportedHDRModes: 
+\tsupportsExtendedColors: YES\n
+\ttransportType: %s\n
+]
+^%p
+^v16@?0^{__CFString=}8
+^v@:
+_
+_MXSignpostMetricsSnapshot
+__CAAllowSubimage
+__CACodingContents
+_avail_surf.empty () && _used_surf.empty () && _pending_names_release.empty () && !_intermediate_surf.iosurface
+_batching
+_bool_key < CHAR_BIT * sizeof (Level::_bool_values)
+_buffer_end <= _buffer->size
+_buffer_size < limit_of_int_in_float_representability
+_bwait_readers_by_tid != nullptr
+_colorSpaceDidChange
+_command_buffer == nil
+_contentsFormatDidChange:
+_context_id != 0
+_current_surface != 0
+_decoder
+_destroyed
+_dirty_shape
+_display_changing > 0
+_emitted_points.size () == 0
+_encoder == nil
+_end > _begin && "pop_back on empty container"
+_fast_primitives
+_handle_name
+_has_receive_right
+_heap-miss
+_image_unit < 0
+_invalidated
+_lph
+_port == MACH_PORT_NULL && !_queue && !_source
+_rendering
+_serializer
+_shutdown_called
+_tid != 0
+_tid == tid
+_validateSendRight
+_vertex_idx[mode] <= _vertex_count[mode]
+`o' element must have `type' attribute
+`p' element must have `key' attribute
+a
+a50
+a75
+a: %f, b: %f, c0: %f, c1: %f, p: %f
+ab
+above
+abs(D.rgb*S.a - S.rgb*D.a)
+absolute
+acceleratesDrawing
+accepting
+accessibility
+acp
+acquire_scl_render_surface
+actions
+activate
+activate_and_wait
+active
+active: %i, invalidated: %i, reason: %@, identifier: %@
+activeIndicatorCount
+adc
+add
+add_context
+add_free_surface_to_pool
+add_transient_render_texture
+additive
+adi
+age
+aio_write failed : %s
+align <= PAGE_SIZE
+alignToMotion
+aligned_malloc
+alignmentMode
+all
+allocated
+allowedContentsHideSublayers
+allowedHDRModes
+allowedProtection
+allowed_contents_hide_sublayers
+allowed_in_context_transform
+allowsColorMatching
+allowsCornerContentsEdgeEffects
+allowsDisplayCompositing
+allowsDisplayCompositingWithCopy
+allowsDynamicSystemOOTF
+allowsEdgeAntialiasing
+allowsFilteredLuma
+allowsGroupBlending
+allowsGroupOpacity
+allowsHitTesting
+allowsHitTesting = NO
+allowsLimitedHeadroom
+allowsNextDrawableTimeout
+allowsOcclusionDetectionOverride
+allowsOverdamping
+allowsRecursiveScreenCapture
+allowsRemoteEffectHitTesting
+allows_backdrop_groups
+allows_corner_contents_edge_effects
+allows_display_compositing
+allows_edge_antialiasing
+allows_group_blending
+allows_group_opacity
+allows_hit_testing
+allows_in_place_filtering
+allows_overdamping
+allows_remote_effect_hit_testing
+allows_substitute_color
+alm
+alp
+alpha: %f, alphaPrime: %f, rangeMax: %f, gain %f
+alphaLinearPremultiply
+alphaOnly
+alphaRange
+alphaSmoothThreshold
+alphaSpeed
+alphaThreshold
+alpha_linear_premultiply
+alpha_range
+alpha_smooth_threshold
+alpha_speed
+alpha_threshold
+already linear
+alt
+alternateLayout
+always
+aml
+amount
+anchorPoint
+anchorPoint = CGPoint (0 0); 
+anchorPointZ
+anchor_point
+anchor_point_z
+angle
+anim-below
+anim-content
+anim-edr
+anim-fill
+anim-future
+anim-geom
+anim-image
+anim-image-dirty
+anim-now-below
+anim-other
+animatesFromModelValues
+animating-dirty-for-separated
+animation
+animationDelegate
+animationDuration
+animationEvents
+animationTimingFunction
+animation_from_render_animation
+animations
+animations.%@
+anims-changed
+apl
+apple1
+apple10
+apple11
+apple2
+apple3
+apple4
+apple5
+apple6
+apple7
+apple8
+apple9
+appliesRotation
+appliesScale
+appliesX
+appliesY
+applies_rotation
+applies_scale
+applies_x
+applies_y
+apply_apl_dimming
+ara
+archivedSeparatedId
+args
+arm-io
+array
+arx
+as
+asb
+asg
+asg77
+asg_50_frag
+asg_75_frag
+asg_frag
+asg_vert
+assemble_fragment_shader
+assembly
+asset
+asset->asset_bytes && asset->asset_bytes_size < UINT_MAX
+assets
+assets/image%d.%@
+ast
+asynchronous
+asynchronous-state
+at
+at least 
+atc
+attachment_clear_frag
+attempting to modify read-only animation %@
+attempting to modify read-only layer %@
+attractor
+attribute highp vec2 vertex_texcoord0, vertex_texcoord1;\n
+attribute highp vec4 vertex_position;\n
+attribute lowp vec4 vertex_color;\n
+attribute mediump vec3 vertex_normal;\n
+audio
+aup
+auto
+autoReverse
+autoSeparateBackdropLayers
+automatic
+autoresizingMask
+autoreverses
+availableModes
+average
+averageColor
+avoid detaching rgb
+axial
+axial_shading_frag
+axis
+axl
+ayc
+b
+b3a8
+b3a8 unsupported
+b4
+b8
+backToFront
+backdrop-0x%lx
+backdrop-0x%lx_%s
+backdrop-changed
+backdrop-copy
+backdrop-group
+backdrop-layer
+backdrop-state
+backdropNamespace
+backdrop_capture_compute_tile
+backdrop_rect
+backgroundColor
+backgroundFilters
+background_color
+background_color_phase
+background_filters
+backingStore 
+backwards
+bad_function_call was thrown in -fno-exceptions mode
+baseState
+basedOn
+basic-animation
+bcm
+bco
+bds
+beat
+beforeObject
+beforeObjectId
+begin <= end && "erase invalid iterator range"
+beginTime
+beginTimeMode
+begin_rendering
+begin_time
+begin_update
+behavior
+bevel
+bg-filters
+bgcolor
+bia
+bias
+bias_values
+bib
+bifurcationScale
+bim
+birthRate
+birth_rate
+bitmap-sample-blend
+bitmap-sample-exclude
+bitmapSampleAlphaThreshold
+bitmapSampleBlend
+bitmapSampleExclude
+bitmap_bpr
+bitmap_height
+bitmap_width
+bitsPerComponentHint
+blanking context
+bleedAmount
+blend-colorspace-XXXXXX.icc
+blend-modes
+blendFactor
+blendMode
+blend_color0
+blend_color1
+blending
+blk
+block
+bls-assertion
+blu
+blueRange
+blueSpeed
+blue_range
+blue_speed
+blur_copy_compute
+bool
+bool_value
+boot-args
+borderColor
+borderOffset
+borderPathIsBounds
+borderWidth
+border_color
+border_offset
+border_path_is_bounds
+border_width
+both
+bottom
+bottomLeft
+bottomLeftOrigin
+bottomRight
+bounds
+bounds = CGRect (%g %g; %g %g); 
+bounds_mismatch_cloned
+box
+box16Taps
+box8Taps
+bra
+bri
+brightness control not supported on this display
+brightnessTransactionPresentationTime
+brim_init
+brim_jump
+brim_outline
+brj
+bro
+brx
+buf_
+buffer
+buffer too small
+buffer_image_blit_frag
+buffer_image_blit_vert
+butt
+bvc
+bx
+byValue
+byr
+c
+c._impl->_commands.empty ()
+c._impl->_external_asset_size == 0 && c._impl->_external_asset == nullptr
+c.assets_count == assets_count
+c.function_supported ()
+c0
+c1
+c16@?0@8
+c1: %f, c2: %f, c3: %f, m: %f, n: %f
+c1x
+c1y
+c2
+c2x
+c2y
+c3
+c33
+c3a
+c3b
+c3s
+c3x
+c4
+c4b
+c4p
+c4x
+c@:
+ca_contexts
+ca_display_info
+ca_displaytrace
+ca_layers
+ca_no_dsc_dependency
+ca_objects
+ca_tracked_images-XXXXXX.csv
+cab
+cache
+cache_misses
+cachesInputImage
+caches_input_image
+calculate-average-luma
+calculate-average-luma-blit-surf
+calculate_average_luma
+calculationMode
+cam
+caml
+canBeObscured
+canDrawConcurrently
+canRenderAboveBlankingContext
+canZombify
+can_purge ()
+canary == CANARY_VALUE
+cancel_and_grow
+cannot add handler to %i from %i
+cannot add layer to one context while visible in another
+cannot change fixed rate link settings on an immutable CADisplay
+cannot change preferences on an immutable CADisplay
+cannot change properties on an immutable CADisplay
+cannot create font from name: %s
+cannot enable fixed rate links on non-internal panel
+cannotObscure
+capacity
+capture-backdrop-mesh-detached-surface
+capture-backdrop-mesh-filtered-surface
+captureDisplay
+captureMode
+captureModeCanonicalHDR
+captureModeCurrentHDR
+captureModeSDR
+capture_backdrop_surface_compute
+capture_only
+capturing-backdrop-below
+car-play-region-layer
+cbn
+cdg
+ced
+center
+cg-accel-drawable.cpp
+cg-draw-lines.cpp
+cg-iosurface-data-provider.cpp
+cg-iosurface-drawable.cpp
+cg-queue.cpp
+cg-renderer.cpp
+cg-transparency-layer.cpp
+ch
+chameleon-layer
+cheapAdditive
+cheapColorDodge
+cheapMaximum
+cheapScreen
+chip-revision
+chromaLocationBottomField
+chromaLocationTopField
+chromaSubsampling
+chroma_matrix0
+chroma_matrix1
+chromaticAberration
+chromaticAberrationMap
+chromatic_aberration
+chromatic_aberration_map
+cid
+cid != 0
+cifilter
+cim
+cir
+circle
+circular
+cl
+classDescription_locked
+cleanAperture
+clear
+clearIconBlendMode
+clear_region
+clearsContext
+cli
+clientIDToken
+client_port_number
+clm
+cloneMaster
+cloned
+cloned display says no
+cloned src too large
+cloned src too small
+clones
+clones said no
+cloning
+cloning state
+cloning-terminator-layer
+cloningSupported
+clr
+cma
+cn
+col
+collect
+color
+color * (1.0 - s0.a)
+color * (s0 / s0.a)
+color * s0
+color * s0 * (1.0 - s1.a)
+color * s0 * s1.a
+color * s0.a
+color transfer function unsupported
+color.alpha
+color.blue
+color.green
+color.red
+colorAdd
+colorBlendMode
+colorBrightness
+colorBurnBlendMode
+colorContrast
+colorCurves(s0)
+colorDodgeBlendMode
+colorHueRotate
+colorInvert
+colorInvertDisplayAware
+colorMap
+colorMatchSkipPremultiply
+colorMatrix
+colorMatrix4x4Bias(s0)
+colorMatrix4x4BiasDivideAlpha(s0)
+colorMonochrome
+colorOverDistance
+colorOverLife
+colorP0
+colorP1
+colorPrimariesIndex
+colorRange
+colorSaturate
+colorSpace
+colorSubtract
+color_burn
+color_darken
+color_dodge
+color_edr
+color_element_itr != _colors.end ()
+color_lighten
+color_map
+color_match_skip_premultiply
+color_matrix
+colors
+colorspace
+colorspace "%s"
+com.apple.CARenderServer
+com.apple.CoreAnimation.CADisplay.DisallowedLayersChanged
+com.apple.CoreAnimation.CAOpenGLLayer
+com.apple.CoreAnimation.CAWindowServer.DisplayChanged
+com.apple.CoreAnimation.CAWindowServer.SecureModeViolation
+com.apple.CoreAnimation.RenderImage
+com.apple.GL.event.frameboundary.end
+com.apple.ImageIO.created
+com.apple.QuartzCore-HDRProcessing
+com.apple.QuartzCore.DisplayExternalSync.polling
+com.apple.QuartzCore.cache-asynchronous
+com.apple.QuartzCore.content-stream
+com.apple.QuartzCore.debug
+com.apple.QuartzCore.display-state
+com.apple.QuartzCore.displayable-context
+com.apple.QuartzCore.flipbook
+com.apple.QuartzCore.get-client-port
+com.apple.QuartzCore.get-info
+com.apple.QuartzCore.global-capture
+com.apple.QuartzCore.no-contexts
+com.apple.QuartzCore.occlusion-override
+com.apple.QuartzCore.presets
+com.apple.QuartzCore.secure-capture
+com.apple.QuartzCore.secure-mode
+com.apple.QuartzCore.system-layers
+com.apple.QuartzCore.webkit-end-points
+com.apple.QuartzCore.webkit-limited-types
+com.apple.backboardd.carp_disk_writer
+com.apple.coreanimation
+com.apple.coreanimation-archive
+com.apple.coreanimation-bundle
+com.apple.coreanimation-xml
+com.apple.coreanimation.
+com.apple.coreanimation.%@
+com.apple.coreanimation.%s-surface-heap
+com.apple.coreanimation.%s-surface-heap-%@
+com.apple.coreanimation.AccelServer
+com.apple.coreanimation.CACoding
+com.apple.coreanimation.CAMachPortUtilReplyQueue
+com.apple.coreanimation.CAMetalLayerEventListenerQueue
+com.apple.coreanimation.CAMetalLayerTimeoutQueue
+com.apple.coreanimation.CARenderOGL
+com.apple.coreanimation.CARenderer
+com.apple.coreanimation.CAView
+com.apple.coreanimation.CGIOSurfaceContext
+com.apple.coreanimation.CGMetalContext
+com.apple.coreanimation.CompressionReadbackConverter
+com.apple.coreanimation.IOAccelSurface
+com.apple.coreanimation.IOMFBDisplay
+com.apple.coreanimation.Image
+com.apple.coreanimation.ImageBufferlessClientStorage
+com.apple.coreanimation.ImageClientStorage
+com.apple.coreanimation.SnapshotRenderer
+com.apple.coreanimation.Surface
+com.apple.coreanimation.VirtualServer
+com.apple.coreanimation.asg77-weights
+com.apple.coreanimation.assembly-encoder
+com.apple.coreanimation.binary-archive
+com.apple.coreanimation.buffer
+com.apple.coreanimation.buffer-client-storage
+com.apple.coreanimation.command-buffer
+com.apple.coreanimation.command-queue
+com.apple.coreanimation.compressed-image
+com.apple.coreanimation.compressed-image-linear
+com.apple.coreanimation.compute-downsample-blur
+com.apple.coreanimation.compute-downsample-blur-cdm-copy%s
+com.apple.coreanimation.cursor
+com.apple.coreanimation.cursor.%s
+com.apple.coreanimation.display
+com.apple.coreanimation.display.%s
+com.apple.coreanimation.frag.
+com.apple.coreanimation.framebuffer-surface
+com.apple.coreanimation.frameinfo
+com.apple.coreanimation.frameinfo.%s
+com.apple.coreanimation.gamma-lut
+com.apple.coreanimation.hdr_completion
+com.apple.coreanimation.hdr_submission
+com.apple.coreanimation.image-a8
+com.apple.coreanimation.imageprovider.concurrent
+com.apple.coreanimation.imagequeue_pageoff
+com.apple.coreanimation.interpolated_3d_lut
+com.apple.coreanimation.iosurface
+com.apple.coreanimation.iosurface-destination
+com.apple.coreanimation.memoryless-texture
+com.apple.coreanimation.metal-library
+com.apple.coreanimation.msr_runloop
+com.apple.coreanimation.mtl_completion
+com.apple.coreanimation.mtl_dealloc
+com.apple.coreanimation.mtl_submission
+com.apple.coreanimation.offscreen-encoder
+com.apple.coreanimation.offscreen-encoder:
+com.apple.coreanimation.path-buffer
+com.apple.coreanimation.pipelines
+com.apple.coreanimation.placeholder-cube
+com.apple.coreanimation.placeholder-texture
+com.apple.coreanimation.reinterpreted-surface
+com.apple.coreanimation.render-server
+com.apple.coreanimation.root_serial_queue
+com.apple.coreanimation.sdf_generator
+com.apple.coreanimation.signpost
+com.apple.coreanimation.surface
+com.apple.coreanimation.surface-source
+com.apple.coreanimation.surface_
+com.apple.coreanimation.vert.
+com.apple.coregraphics.ArrowS
+com.apple.coreui
+com.apple.developer.web-browser-engine.networking
+com.apple.developer.web-browser-engine.rendering
+com.apple.developer.web-browser-engine.webcontent
+com.apple.frontboard.visibility
+com.apple.mica
+com.apple.mica-player
+com.apple.opengles
+com.apple.swiftuitrace.coreanimation
+com.apple.system.console_mode_changed
+com.apple.system.fullscreen_gaming_session_changed
+com.ilm.openexr-image
+command
+command->context_id () == remote_ctx_id
+commandType
+commands
+commitAssets
+commitCommands
+commitTime
+commit_idx < UINT_MAX
+commit_idx < carp->_data_payload_index.size ()
+commit_transaction
+commit_transaction_block_invoke_2
+committed-below
+common1
+common2
+common3
+compile_count
+completed
+completionBlock
+component
+composite
+compositing-filters
+compositingFilter
+compositing_filter
+compressLuminance
+compress_asset
+compressed surface limits exceeded
+compressed-image
+compressedCGImages
+compressedCGImagesOddSizes
+compressed_pixel_format
+compute-variable-blur-mip-surface
+compute_apl
+compute_apl_fast
+compute_average_luma
+compute_clear
+compute_simd_blur_11
+compute_simd_blur_15
+compute_simd_blur_19
+compute_simd_blur_23
+compute_simd_blur_27
+compute_simd_blur_5
+compute_simd_blur_7
+compute_sum_luma
+con
+conic
+conic_shading_frag
+connectionSeed
+constrainedHigh
+constraints
+consumed
+container 
+containerId
+contentLightLevelInfo
+contents
+contents = %@; 
+contentsAlignsToPixels
+contentsAreFlipped
+contentsCDRStrength
+contentsCenter
+contentsContainsSubtitles
+contentsDirtyRect
+contentsDither
+contentsEDRStrength
+contentsFormat
+contentsFrameMode
+contentsGravity
+contentsHeadroom
+contentsMaximumDesiredEDR
+contentsOneValueDistance
+contentsOpaque
+contentsRect
+contentsScale
+contentsScale = %u; 
+contentsScaling
+contentsSwizzle
+contentsTransform
+contentsZeroValueDistance
+contents_aligns_to_pixels
+contents_center
+contents_contains_subtitles
+contents_dither
+contents_frame_count
+contents_frame_mode
+contents_frames_per_row
+contents_frames_per_second
+contents_gravity
+contents_headroom
+contents_multiply_color
+contents_opaque
+contents_rect
+contents_scale
+contents_scaling
+contents_swizzle
+contents_transform
+context
+contextColorspace
+contextData
+contextFlags
+contextId
+contextList
+context_id
+continuity_values
+continuous
+continuousCorners
+converted to fp16
+coord_arg
+coordinateOrigin
+copied
+copy
+copy-rgb-to-ycbcr-rgb-to-scaled
+copyBaseMipPipeline != nil
+copy_cgimage
+copy_data
+copy_dirty_shape
+copy_image
+copy_slab
+coreanimation_prelayout
+coreanimation_prelayout_linkedon_check
+cornerContentsCenter
+cornerContentsMasksEdges
+cornerRadii
+cornerRadius
+corner_contents
+corner_contents_center
+corner_contents_masks_edges
+corner_curve
+corner_radii
+corner_radius
+corrupt
+count < 32 * 1024 && dict->values ()->size () == count
+count <= MAX_COLOR_ATTACHMENTS
+count == 2
+count >= 16
+count >= 4
+count >= 5
+count >= 8
+count >=4 && count % 4 == 0
+cp
+cpy
+create
+create_builtin_types
+create_commit_description
+create_fragment_shader
+create_image_binding
+create_payload_description
+create_power_assertion
+create_sax_vtable
+create_surface_with_properties
+create_texture
+create_variable_blur_mip_surface
+create_variable_blur_mip_surface_compute
+createsCompositingGroup
+createsShadowGroup
+creates_compositing_group
+creates_shadow_group
+crf
+cross_display
+crv
+cs
+cst
+ctx-%x_%s(%d)
+ctx->_report_separated_layer_culled && "_report_separated_layer_culled discovering culled, separated layers"
+cu
+cubic
+cubicPaced
+cuboid
+cullMaxZ
+cullMinZ
+cullRect
+cull_max_z
+cull_min_z
+cull_rect
+culled
+culled above
+culled above and hitTestsAsOpaque = NO
+culled/disallows hit testing
+cumulative
+cur_
+cur_ >= scratch_ && scratch_ >= buf_
+currentMode
+currentOrientation
+currentPreset
+current_metal_surface () != nullptr
+current_surface () && "no such thing as current fbo"
+current_surface () == nullptr
+cursor
+curvature
+curve0
+curve1
+curve2
+curve3
+curve4
+curveHLGdegamma
+curveHLGengamma
+curveLUT
+curvePQdegamma
+curvePQengamma
+curveSRGBdegamma
+curveSRGBengamma
+curve_loc == IOMFBCurveLoc_Src2XYZ
+curves
+d
+d->_sil_power_assertion_count < 255
+d->_sil_power_assertion_count > 0
+d16@?0@8
+d16@?0d8
+d@:
+damping
+dap
+darkenBlendMode
+darkenSourceOver
+darkenSover(S, D)
+data
+data_size > 0
+db
+db2
+db4
+dcg
+debug
+debugDescription
+decode
+decode_array_object
+decode_atom
+decode_bytes
+decode_cfobject
+decode_colorspace
+decode_data
+decode_data_async
+decode_int128
+decode_int16
+decode_int32
+decode_int64
+decode_int8
+decode_int8_enum
+decode_keypath
+decode_ns_value
+decode_object
+decode_port
+decode_shape
+decompress_asset
+deep-below
+deep-content
+default
+defaultDisplay
+default_value
+defer
+deferred
+deferred-image-slot
+definesDisplayBounds
+delegate
+delegate = %@; 
+delete_image
+dep->prev_transform.atom == kCAAtom_transform
+dependent
+dependent-below
+dependent-root
+depthNormalization
+description
+desired_mipmap_levels != 0
+dest
+dest-copy
+destAtop
+destIn
+destLuminosityClamp
+destOut
+destOutPassthrough
+destOver
+destination
+destinationEDR
+destinationSDR
+destroy_power_assertion
+detached-below
+detached-content
+detached-dirty
+detached-invalid
+detached-src
+detected
+developerHUDProperties
+device
+df
+dfa
+dff
+dfg
+dfp
+dfr
+dfs
+dfu
+dfv
+dgd
+dgf
+dgg
+dgh
+dict
+did_display
+die1
+dif
+differenceBlendMode
+diffuseAmountScale
+diffuseHeightScale
+diffuseSpreadScale
+digital
+din
+dirty-new
+dirty-new-soft
+dirty-old
+dirty-old-soft
+disable-foveation
+disable-update-cloned
+disableActions
+disableEdgeAA
+disableFIFO
+disableFade
+disableFoveation
+disableGroupOpacity
+disableOutOfProcessDisplayObservation
+disableOverscan
+disableResolutionTransition
+disableRotation
+disableScaling
+disableSnapshotLayers
+disableUpdatesOnMainDisplay
+disableYUV
+disable_all
+disable_ca_shared_event
+disable_filter_cache
+disable_foveation
+disable_update_mask
+disabled
+disablesChangeNotifications
+disablesOccludedBackdropBlurs
+discrete
+discretizesTime
+discretizes_time
+displacementMap
+displacement_map
+display
+display %u: 
+display blending unsupported
+display changed
+display-%u-blend-colorspace-XXXXXX.icc
+display-%u-device-colorspace-XXXXXX.icc
+display-colorspace-XXXXXX.icc
+displayEDRFactor
+displayFilter
+displayId
+displayInfoShmem
+displayMaxNits
+displayMaximumDesiredEDR
+displayMinRefreshInterval
+displayName
+displayNamesVersion2
+displayPrimariesXB
+displayPrimariesXG
+displayPrimariesXR
+displayPrimariesYB
+displayPrimariesYG
+displayPrimariesYR
+displayRefreshRate
+displayRefreshStepMachTime
+displaySyncEnabled
+displayable
+displayed
+displays
+distance
+distance-field-layer
+distanceField
+distanceRange
+distances
+div
+divide
+divideBlendMode
+dkf
+dl->handle detached
+dlc
+dmrrEnabled
+dot
+doubleSided
+dov
+downsample_4_compute
+downsample_4_compute_final
+downsample_4_frag
+downsample_6_compute
+downsample_6_frag
+downsample_8_compute
+downsample_8_compute_final
+downsample_8_frag
+downsample_blur_2
+downsample_blur_2_compute
+downsample_blur_2_frag
+downsample_blur_4_compute
+downsample_blur_4_frag
+downsample_blur_vert
+downsample_box_4
+dp
+dpm
+drag
+draw
+draw-color-matrix
+draw-focus-ring
+draw-gaussian-blur-surface
+draw-op-render-color-surface
+draw-op-render-complex-shape
+draw-op-render-simplified-composite-surface
+draw-shadow
+draw_apl_dimming_factor
+draw_axis_aligned_rects
+draw_buffer_image_rects
+draw_call_count
+draw_count
+draw_elements
+draw_image_rects
+draw_lines
+draw_path_cubics
+draw_path_curves
+draw_path_rects
+draw_pixels
+draw_points
+draw_shape
+drawableSize
+drawsAsynchronously
+drk
+ds4
+ds6
+ds8
+dso
+dst
+duration
+dvi
+dx
+dy
+dynamic
+dynamicShadows
+e
+e->dirty_shape
+earliestAutomaticCommitTime
+easeIn
+easeInEaseOut
+easeOut
+edc
+edge_antialiasing_mask
+edge_mode == kVarBlurEdgeMirror
+edr
+edr %g 
+edr-below
+edr-content
+edr-content-passive
+edr-detached-below
+edr-detached-content
+edrFactor
+edrGain
+edrGainMultiply
+edrScaleinGP
+edr_clamp
+edr_scale
+effect
+effectID
+effectName
+effectOffset
+effect_offset
+effectiveScale
+effects
+ega
+egm
+elements
+emissionLatitude
+emissionLongitude
+emissionRange
+emission_latitude
+emission_longitude
+emission_range
+emit_flatten_signposts
+emit_glyphs
+emit_shadow
+emitter
+emitter-behavior
+emitter-cell
+emitter-layer
+emitter-state
+emitterBehaviors
+emitterCells
+emitterDepth
+emitterDuration
+emitterMode
+emitterRects
+emitterShape
+emitterZPosition
+emitter_behaviors
+emitter_cells
+emitter_depth
+emitter_duration
+emitter_mode
+emitter_path
+emitter_position
+emitter_rects
+emitter_shape
+emitter_size
+emitter_z_position
+empty ()
+en_US_POSIX
+enable-dpb
+enableBifurcation
+enableContext
+enableIgnoreAlphaFilters
+enablePixelDoubling
+enablePixelQuadrupling
+enable_hdr10plus
+enable_wa_long_catchup
+enabled
+encode
+encode_draw
+encode_fragment_uniforms
+encode_image_plane
+encode_image_queue_samples
+encode_uniform_image_arg
+encoded_asset_from_bytes
+end
+endAngle
+endColor
+endPoint
+endProgress
+end_angle
+end_display_changes
+end_point
+end_rendering
+enforceSecureMode
+enqueue_command_stream
+ensure_space
+entering
+entityOptions
+entry_count
+enum
+enumNames
+erase
+err == 0 && size_written >= 0 && (size_t) size_written == aio_info.info.aio_nbytes
+es
+even-odd
+exc
+excludeContextList
+exclude_separated
+exclusionBlendMode
+exclusionMode
+exclusion_bitmap_has_alpha
+expansionOpacity
+expansionRadius
+expansionSize
+expansionTargetZ
+expecting model layer not copy: %@
+experimentalCulling
+experimental_culling
+extended
+external
+external-animation
+externalDisplayAttributes
+extract_colors_as_ns_array
+f
+f16@?0@8
+f@:
+fade
+fadeInDuration
+fadeOutDuration
+failed
+failed to allocate
+failed trying to set maximumDrawableCount to %lu outside of the valid range of [2, %d]
+failed with
+fallback_draws
+false
+fc_attachment_count
+fc_base_color
+fc_blend_function
+fc_clamp_color
+fc_color_inputs%d
+fc_color_match_skip_premultiply%d
+fc_color_opaque%d
+fc_color_opcodes%d
+fc_color_opcodes_ext%d
+fc_coord_function%d
+fc_debug_xr
+fc_dest_count
+fc_dest_index
+fc_destination_function
+fc_extended_range
+fc_filter%d
+fc_framebuffer_fetch
+fc_generic
+fc_has_asg_77_weights
+fc_has_attachment_%d
+fc_has_color_cube%d
+fc_has_color_params
+fc_has_color_trc%d
+fc_has_edr_factor
+fc_has_gamma_luts
+fc_has_hdr_scale
+fc_has_image_%d%c
+fc_has_lod_bias
+fc_has_lut_tex
+fc_has_noise_scale
+fc_has_noise_tex
+fc_has_premultiply
+fc_has_ycbcr_matrix
+fc_image_count
+fc_image_function%d
+fc_memoryless_index%d
+fc_noise_width
+fc_perspective
+fc_plane_count%d
+fc_texcoord_count%d
+fc_texture_function
+fc_unbounded_range
+fc_vertex_layout
+fenceEnabled
+fetchFrozenSurfaces
+fieldCount
+fieldDetail
+fil
+fill
+fill-and-unbind-downsample
+fill-and-unbind-source
+fillAmount
+fillAngle
+fillColor
+fillHeight
+fillHeightOffset
+fillHeightScale
+fillMode
+fillRule
+fillSpread
+fillSpreadOffset
+fillSpreadScale
+fill_color
+fill_mode
+fill_rule
+filter
+filter < OGL_TEXTURE_FILTER_COUNT
+filters
+final
+finalize
+finalize_half_staged_entry
+finish
+finish_aio_write
+finish_frame
+finished
+fixedRateDisplayLink
+fixed_frag_lpf_cpf
+fixed_frag_lph_cpf
+fixed_frag_lph_cph
+fixed_vert_lpf_gen
+fixed_vert_lpf_spc
+fixed_vert_lph_gen
+fixed_vert_lph_spc
+flatbuffers.h
+flattenBackdrops
+flattenMode
+flattened-surface
+flattened_cache_add_surface
+flattened_cache_get_flatten_info
+flattening-below
+flexFlexLumaScaling
+flipbook
+flipsHorizontalAxis
+flips_horizontal_axis
+float
+floatRange
+floating
+fls
+flush
+flush_serialized_data
+flushed
+fo_removed_context
+fold_transparency_layer
+font
+force-esd-support
+forceCommitTime
+forceFixedRateLinksEnabled
+format unsupported by HDRProcessing
+formatOpaque
+formatWideGamut
+forwards
+fragment_spec.blend_function == OGL_BLEND_NONE
+frame
+frame.w >= 1.0 && frame.h >= 1.0
+frameIndex
+frameInterval
+frame_info_callback
+frame_interval != 0
+framebuffer
+framebufferOnly
+frames
+framing-options
+framing-slot
+framingOptions
+framingOptions.contextData
+framingOptions.enableContext
+framingOptions.options.contextFlags
+framingOptions.options.drawsAsynchronously
+framingOptions.ports
+framing_options
+fromBottom
+fromLeft
+fromRight
+fromState
+fromTop
+fromValue
+frozen
+fs
+full
+fullscreenGameMode
+fullyOccluded
+function
+function=%s spec=%s\n%s
+function=%s\n%s
+function_arg
+function_name != nil
+fvunlock
+fwrite failed : %s
+fx
+g
+g->flags () & kBackdropGroupInIsolatedUpdate
+gain
+gain-border
+gain-border-render-fill
+gain-fill
+gain-map-exclusion-layer
+gain-map-layer
+gainBorder
+gainBorderRenderFill
+gainFill
+gammaLevel
+gamut_BT2020
+gamut_P3
+gamut_SRGB
+gaussianBlur
+gaussianRadius
+gaussian_blur_transparency
+gaussian_radius
+gaussian_texture
+gba
+gbb
+gbc
+gbd
+gbe
+gbf
+gbg
+gbh
+generate-sdf-with-request
+generate_mipmaps_for_texture
+geometry
+geometryFlipped
+geometryScale
+getFramingResourceScale
+getFramingResourceWithData
+getFramingResourceWithOptions
+getOrRequestFramingResourceWithInOutOptions
+getOrRequestFramingResourceWithOptions
+getOrRequestFramingResourceWithOptionsTiled
+get_buffer
+get_commit
+get_compute_shader_type_for_ogl_type
+get_generic
+get_pipeline
+get_pipeline_spec
+get_setters_for_type_block_invoke
+get_texture_function () == OGL_TEX_APL_DIMMING
+get_texture_function () == OGL_TEX_BUFFER_IMAGE_BLIT
+get_texture_function () == OGL_TEX_IMAGE_RECT_BLIT
+get_texture_function () == OGL_TEX_PATH_CLEAR || get_texture_function () == OGL_TEX_PATH_BLIT || get_texture_function () == OGL_TEX_PATH_BLIT_EO || get_texture_function () == OGL_TEX_ATTACHMENT_CLEAR
+get_texture_function () == OGL_TEX_PATH_CUBIC_0 || get_texture_function () == OGL_TEX_PATH_CUBIC_1
+get_texture_function () == OGL_TEX_PATH_RECT
+get_texture_function () == OGL_TEX_PATH_STROKE_CURVE
+get_texture_function () == OGL_TEX_STROKE_ARC_INSTANCED
+get_texture_function () == OGL_TEX_STROKE_LINE
+get_texture_function() < OGL_TEX_PATH_FIRST || get_texture_function() > OGL_TEX_PATH_LAST
+gfg
+gfs
+gl_FragData[0] = %s;\n
+gl_FragData[0].aaaa
+gl_texture_filter
+glassBackground
+glassForeground
+glass_background_all
+glass_background_c
+glass_background_ce
+glass_background_cr
+glass_background_e
+glass_background_minimal
+glass_background_r
+glass_background_re
+glass_background_sdf_all
+glass_background_sdf_c
+glass_background_sdf_ce
+glass_background_sdf_cr
+glass_background_sdf_e
+glass_background_sdf_minimal
+glass_background_sdf_r
+glass_background_sdf_re
+glass_foreground
+glass_foreground_sdf
+global
+global-light
+globalLightAngle
+globalLightHeight
+globalLightOpacity
+globalLightSpread
+glyphScale
+grad
+gradient-layer
+gradient.width () == 5
+gradientOffset
+gradientOvalization
+gradient_ovalization
+greenRange
+greenSpeed
+green_range
+green_speed
+grn
+group
+group-animation
+groupBlending
+groupName
+groupOpacity
+group_name
+group_namespace
+grow_slab_op
+gsa
+gsb
+gsc
+gsd
+gse
+gsf
+gsg
+gsh
+h
+hagCurveToneMapping
+half_stage_entry
+handle
+hardLightBlendMode
+hasLatencies
+hasPreferredModes
+hasVersion
+hd
+hdmi
+hdr-tonemap-dst
+hdr-tonemap-src
+heartbeatRate
+height
+hg
+hidden
+hidden = YES or opacity = 0
+hides_source_layer
+hides_source_layer_in_other_portals
+high
+highFrameRateReason
+highp vec2 texcoord0_0 = vec2(gl_PointCoord.s, 1.0 - gl_PointCoord.t);\n
+hit flatten_tree
+hit sublayer
+hit-test-slot
+hit-tests-as-opaque-below
+hitTestBackgroundAverage
+hitTestBackgroundAverageContrastThreshold
+hitTestBackgroundBottomEdgeInset
+hitTestBackgroundFailingContrast
+hitTestBackgroundForeground
+hitTestBackgroundLeftEdgeInset
+hitTestBackgroundPassingContrast
+hitTestBackgroundRightEdgeInset
+hitTestBackgroundStandardDeviation
+hitTestBackgroundTopEdgeInset
+hitTestClientPort
+hitTestContextId
+hitTestCumulativeContentsTransform
+hitTestCumulativeLayerTransform
+hitTestCumulativeOpacity
+hitTestCumulativeTransform
+hitTestDetectedOcclusion
+hitTestIgnoreBlankingContext
+hitTestInsecureFiltered
+hitTestOcclusionType
+hitTestOptionExcludedIds
+hitTestSecurityAnalysisCumulativeLayerTransform
+hitTestSecurityAnalysisCumulativeOpacity
+hitTestSecurityAnalysisIsInsecureFiltered
+hitTestSecurityAnalysisOcclusionPercent
+hitTestSecurityAnalysisOcclusionType
+hitTestSecurityAnalysisParentsHaveInsecureLayerProperties
+hitTestSlotId
+hitTestWantsContextSecurityAnalysis
+hitTestWantsLayerBackgroundStatistics
+hitTestsAsOpaque
+hitTestsAsOpaque = YES and in bounds
+hitTestsAsOpaque(separated) = YES and in rounded bounds
+hitTestsContentsAlphaChannel
+hit_test_separated
+hit_tests_as_fill
+hit_tests_as_opaque
+hit_tests_contents_alpha_channel
+hlgLuminanceScaling
+hlt
+hom
+home_affordance_base
+horizontalOffset
+horizontalSpacing
+horizontally
+hostContextId
+hostProcessId
+hosted-below
+hosted_context_gravity
+hostingNamespacedContext
+hostingToken
+hot_spot_x
+hot_spot_y
+http://www.apple.com/CoreAnimation/1.0
+hue
+hueBlendMode
+hw.cpu64bit_capable
+hw.model
+hwModel
+i
+i < size()
+i > 0
+i16@?0@8
+i@:
+ib
+id
+id,Width,Height,Area,Format,Compressed,Source,Provenance,Copied,UseCount,ProcessName\n
+id0
+id1
+id_from_value
+ida
+identifier
+identifiers
+idle
+ifSupported
+ignore
+ignoreAccessibility
+ignoreAnimations
+ignoreContextualAssistance
+ignoreDisableUpdateMasks
+ignoreLayerFixup
+ignoreSublayers
+ignoresHitTest
+ignoresOffscreenGroups
+ignoresRestrictedHost
+ignores_screen_clip
+image
+image-capture-backdrop
+image-provider
+image-queue
+image-render-solid-background
+imageFormat
+imageQueueCapacity
+imageQueueIdentifier
+image_rect_blit_frag
+image_rect_blit_vert
+img
+implicit-backdrop-vibrant-color-matrix
+includeContextList
+included_count + excluded_count == contexts_count
+increment
+index
+index < 4
+index <= count ()
+index.xml
+indicatorType
+indicator_end_time
+indicator_frame_count
+indicator_start_time
+info != NULL
+inheritsTiming
+inherits_security
+inherits_timing
+inhibit-clone
+inhibit-clone-below
+init_state
+initial
+initialVelocity
+inline_color_shader
+inner-stroke
+innerStroke
+inplace_copy
+inputAberrationAmount
+inputAberrationAngle
+inputAberrationHeight
+inputAberrationOffset
+inputAdaptive
+inputAddWhite
+inputAllowsGroup
+inputAlphaValues
+inputAmount
+inputAngle
+inputAspectRatio
+inputBackColor0
+inputBackColor1
+inputBackEnabled
+inputBackdropAware
+inputBackgroundImage
+inputBias
+inputBleedAmount
+inputBleedBlurRadius
+inputBleedColorMatrixBlack
+inputBleedColorMatrixFillColor
+inputBleedColorMatrixSaturation
+inputBleedColorMatrixWhite
+inputBleedDarkenBlend
+inputBleedDistance0
+inputBleedDistance1
+inputBleedHeight
+inputBleedOffset
+inputBleedOpacity
+inputBleedSaturation
+inputBlueOffset
+inputBlueValues
+inputBlurDistance0
+inputBlurDistance1
+inputBlurDistance2
+inputBlurDistance3
+inputBlurDistance4
+inputBlurFillBlurRadius
+inputBlurFillDarkenOpacity
+inputBlurFillLightenOpacity
+inputBlurFillNormalOpacity
+inputBlurOpacity0
+inputBlurOpacity1
+inputBlurOpacity2
+inputBlurOpacity3
+inputBlurOpacity4
+inputBlurRadius
+inputBounds
+inputClamp
+inputClampPreserveHue
+inputColor
+inputColor0
+inputColor1
+inputColorMap
+inputColorMatrix
+inputDither
+inputEdgeEnd
+inputEdgeOpacityEnd
+inputEdgeOpacityStart
+inputEdgeStart
+inputEnd
+inputEndAngle
+inputExtendEdges
+inputExtent
+inputFaceColorMatrixBlack
+inputFaceColorMatrixFillColor
+inputFaceColorMatrixMaxLuma
+inputFaceColorMatrixMaxLumaSDR
+inputFaceColorMatrixSaturation
+inputFaceColorMatrixWhite
+inputFaceOpacity
+inputFade
+inputFrontColor
+inputFrontEnabled
+inputGreenOffset
+inputGreenValues
+inputHSVSpace
+inputHardEdges
+inputImage
+inputInnerRefractionAmount
+inputInnerRefractionHeight
+inputIntermediateBitDepth
+inputKeyFillHighlightAmount
+inputKeyFillHighlightAngle
+inputKeyFillHighlightColorBias
+inputKeyFillHighlightEffectOffset
+inputKeyFillHighlightHeight
+inputKeyFillHighlightSpread
+inputKeyFillHighlightSpreadSDR
+inputKeys
+inputLinear
+inputMaskImage
+inputMaxHeadroom
+inputNormalizeEdges
+inputNormalizeEdgesTransparent
+inputOffset
+inputOuterRefractionAmount
+inputOuterRefractionHeight
+inputOverlayOpacity
+inputPremultipliedValues
+inputQuality
+inputRadius
+inputRedOffset
+inputRedValues
+inputRefractionAmount
+inputRefractionDistance0
+inputRefractionDistance1
+inputRefractionHeight
+inputRefractionOffset
+inputRefractionOpacity
+inputReversed
+inputRingShadowBlurRadius
+inputRingShadowMask
+inputRingShadowOffset
+inputRingShadowOpacity
+inputRingShadowStrokeWidth
+inputSDRGradientDistance0
+inputSDRGradientDistance1
+inputSDRHoldingToneEnabled
+inputSDRHoldingToneWhite
+inputSDRShadowOpacity
+inputScale
+inputShadowAmount
+inputShadowBlurRadius
+inputShadowBounds
+inputShadowColor
+inputShadowColorMatrixBlack
+inputShadowColorMatrixFillColor
+inputShadowColorMatrixSaturation
+inputShadowColorMatrixWhite
+inputShadowDistanceOffset
+inputShadowHeight
+inputShadowOffset
+inputShadowOpacity
+inputShadowRadius
+inputShadowVibrancyContribution
+inputSourceSublayerName
+inputStart
+inputStartAngle
+inputTargetImage
+inputTime
+inputValues
+inputValuesTransparent
+inputZeroFillEdges
+input_value != nil
+inputs
+insecure
+insert
+insetBounds
+instanceAlphaOffset
+instanceBlueOffset
+instanceColor
+instanceCount
+instanceDelay
+instanceGreenOffset
+instanceRedOffset
+instanceTransform
+instance_color
+instance_count == 1
+int
+integer
+integral_device_scale () >= 1
+integrated
+intel
+interpolations
+interpolator
+interrupted
+intersectsContents
+interval
+inv
+invalid alignment
+invalid command: 0x%x, buffer size %zu, offset %zu
+invalid nonnull argument
+invalid pixel format
+invalid pixel format %lu
+invalid range (minimum: %.2f maximum: %.2f preferred: %.2f)
+invalidate
+inverse_meshed
+invert
+invertsContentsAreFlipped
+invertsMask
+invertsShadow
+inverts_mask
+inverts_shadow
+iosurface
+iosurface-%03d-%zu-%zu-%c%c%c%c-%s-XXXXXX.plist
+iosurfacePort
+iosurfaceRenderId
+ipc
+irb
+isHDRScreenRecording:
+isHLG
+isOpacityInheritanceEnabled
+isReference
+isReferenceLimited
+isUnsafe
+isVirtual
+is_bytes_payload (carp->_raw_payloads->payloads[c.raw_last - 1])
+is_snapshot_bytes_payload (_raw_payloads->payloads[raw_idx])
+is_texture_subtype (ctype)
+is_valid ()
+it->second.context.get () == ctx
+justified
+kCACFAnimationGroup
+kCACFBasicAnimation
+kCACFKeyframeAnimation
+kCACFLayer
+kCACFLayerHost
+kCACFPluginLayer
+kCACFSpringAnimation
+kCACFTransformLayer
+kCACFTransition
+kCAContextIgnoresHitTest
+kCADebugOptionsDidChange
+kCADetachReasonCodeDisplayRejected
+kCADetachReasonCodeGPUTonemappingRWTM
+kCADetachReasonCodeHasCenterGeometry
+kCADetachReasonCodeHasMixCoords
+kCADetachReasonCodeHasOuterEdgeSubFilter
+kCADetachReasonCodeHasRenderState
+kCADetachReasonCodeLayerFeatures
+kCADetachReasonCodeMismatchEDR
+kCADetachReasonCodeNested
+kCADetachReasonCodeNoDisplayCompositing
+kCADetachReasonCodeNoHandle
+kCADetachReasonCodeNonAffine
+kCADetachReasonCodeNonCanonicalLayer
+kCADetachReasonCodeNonOpaque
+kCADetachReasonCodeNonScreenSpace
+kCADetachReasonCodeNonWhite
+kCADetachReasonCodeNotClearAboveBlackBelow
+kCADetachReasonCodeNullSurface
+kCADetachReasonCodeOffscreen
+kCADetachReasonCodeRectClipped
+kCADetachReasonCodeRotation
+kCADetachReasonCodeSpansMultipleDisplays
+kCADetachReasonCodeUnderBackdrop
+kCADetachReasonCodeUsingClipPlanes
+kCADetachReasonCodeWindowServerRejected
+kCADetachReasonCodeZeroDeviceScale
+kCADisplayClonedFrameCount
+kCADisplayDeviceName
+kCADisplayDirtyFrameCount
+kCADisplayFrameCount
+kCADisplayId
+kCADisplayName
+kCADisplaySkippedClonedFrameCount
+kCADisplaySkippedFrameCount
+kCAMLWriterOptionsTestingReverseSerialization
+kCARendererClearsDestination
+kCARendererColorSpace
+kCARendererDeepBuffers
+kCARendererFlags
+kCARendererMetalCommandQueue
+kCAVirtualDisplayHeight
+kCAVirtualDisplayMinimumFrameDuration
+kCAVirtualDisplayName
+kCAVirtualDisplayPhysicalHeight
+kCAVirtualDisplayPhysicalWidth
+kCAVirtualDisplayPixelFormat
+kCAVirtualDisplayPixelFormatFollowsMode
+kCAVirtualDisplayUpdateRate
+kCAVirtualDisplayWidth
+kCGApplyToneMappingForBT2100
+kCGColorConversionInfoForceCreate
+kCGColorFlexLumaScaling
+kCGColorHLGLuminanceScaling
+kCGColorHLGSceneReferredMapping
+kCGColorNxMFixed16Format
+kCGColorNxMFloat16Format
+kCGColorNxMFloat32Format
+kCGColorNxMtoRGBX16Format
+kCGColorNxMtoRGBX8Format
+kCGColorNxMtoRGBXFloat16Format
+kCGColorNxMtoRGBXFloat32Format
+kCGColorPQToneMapping
+kCGColorReferenceWhiteToneMapping
+kCGColorSpace%s
+kCGConstrainedDynamicRange
+kCGContentAverageLightLevelNits
+kCGContentEDRStrength
+kCGContentToneMappingInfo
+kCGContextClear
+kCGContextErase
+kCGContextFlush
+kCGContextSynchronize
+kCGContextSynchronizeAttributes
+kCGContextWait
+kCGHLGInvOETFOpticalScale
+kCGHLGInvOETFTable
+kCGHLGInvOETFTableSize
+kCGHLGOETFOpticalScale
+kCGHeadroomAdaptiveGainCurveToneMapping
+kCGImageCompressedSurfaceRequest
+kCGPQEOTFOpticalScale
+kCGPQEOTFTable
+kCGPQEOTFTableSize
+kCGPQInvEOTFOpticalScale
+kCGSkipToneMappingForBT2100
+kCGSourceHeadroom
+kCGTargetDisplayWhite
+kCGTargetHeadroom
+kCGUseLegacyHDREcosystem
+kColorPixelFormat_DolbyVisionLowLatency
+kColorPixelFormat_DolbyVisionNative
+kColorPixelFormat_DolbyVisionTunneled
+kColorPixelFormat_RGBCalibrated_10
+kColorPixelFormat_RGBCalibrated_12
+kColorPixelFormat_RGBCalibrated_8
+kColorPixelFormat_RGBCalibrated_PQ_10
+kColorPixelFormat_RGBCalibrated_PQ_12
+kColorPixelFormat_RGB_10
+kColorPixelFormat_RGB_12
+kColorPixelFormat_RGB_8
+kColorPixelFormat_RGB_PQ_10
+kColorPixelFormat_RGB_PQ_12
+kColorPixelFormat_YCbCr420_10
+kColorPixelFormat_YCbCr420_12
+kColorPixelFormat_YCbCr420_8
+kColorPixelFormat_YCbCr420_PQ_10
+kColorPixelFormat_YCbCr420_PQ_12
+kColorPixelFormat_YCbCr422_10
+kColorPixelFormat_YCbCr422_12
+kColorPixelFormat_YCbCr422_8
+kColorPixelFormat_YCbCr422_PQ_10
+kColorPixelFormat_YCbCr422_PQ_12
+kColorPixelFormat_YCbCr444_10
+kColorPixelFormat_YCbCr444_12
+kColorPixelFormat_YCbCr444_8
+kColorPixelFormat_YCbCr444_PQ_10
+kColorPixelFormat_YCbCr444_PQ_12
+kColorRange_Full
+kColorRange_Limited
+kDisplayDetachReasonCodeColorMatrixNotSupported
+kDisplayDetachReasonCodeCompressedSizeTooLarge
+kDisplayDetachReasonCodeCompressionNotSupported
+kDisplayDetachReasonCodeDestRectTooLarge
+kDisplayDetachReasonCodeDisplayNotClearAbove
+kDisplayDetachReasonCodePassThrough
+kDisplayDetachReasonCodeTVCloneNotSupported
+kDisplayDetachReasonCodeYUVTooSmall
+kHDRProcessingAmbientLightInNitsKey
+kHDRProcessingApiInterfaceVersionKey
+kHDRProcessingCurrentMaxPanelNitsKey
+kHDRProcessingDestinationDisplayTypeDolbyVisionTV
+kHDRProcessingDestinationDisplayTypeHDR10TV
+kHDRProcessingDestinationDisplayTypeInternalPanel
+kHDRProcessingDestinationDisplayTypeInternalPanel0DBL
+kHDRProcessingDestinationDisplayTypeInternalPanel2DBL
+kHDRProcessingDestinationDisplayTypeInternalPanelLCD
+kHDRProcessingDestinationDisplayTypeInternalPanelMac
+kHDRProcessingDestinationDisplayTypeInternalPanelOLED
+kHDRProcessingDestinationDisplayTypeKey
+kHDRProcessingDestinationDisplayTypeLowLatencyDolbyVisionTV
+kHDRProcessingDestinationDisplayTypeReferenceDisplay
+kHDRProcessingDestinationDisplayTypeSDRTV
+kHDRProcessingDestinationKey
+kHDRProcessingDisplayAverageBrightnessInNitsKey
+kHDRProcessingDisplayAveragePixelThresholdKey
+kHDRProcessingDisplayAveragePixelWeightB
+kHDRProcessingDisplayAveragePixelWeightG
+kHDRProcessingDisplayAveragePixelWeightR
+kHDRProcessingDisplayChromaticityBx
+kHDRProcessingDisplayChromaticityBy
+kHDRProcessingDisplayChromaticityGx
+kHDRProcessingDisplayChromaticityGy
+kHDRProcessingDisplayChromaticityRx
+kHDRProcessingDisplayChromaticityRy
+kHDRProcessingDisplayChromaticityWx
+kHDRProcessingDisplayChromaticityWy
+kHDRProcessingDisplayColorFormatKey
+kHDRProcessingDisplayColorFormat_IPT422_12BITS
+kHDRProcessingDisplayColorFormat_YUV422_12BITS_DP
+kHDRProcessingDisplayColorFormat_YUV422_12BITS_HDMI
+kHDRProcessingDisplayContrastRatioKey
+kHDRProcessingDisplayDiagonalSizeInInchesKey
+kHDRProcessingDisplayDolbyVisionDMVersionKey
+kHDRProcessingDisplayKey
+kHDRProcessingDisplayMaximumBrightnessInNitsKey
+kHDRProcessingDisplayMinimumBrightnessInNitsKey
+kHDRProcessingDisplayPipelineCompensationType
+kHDRProcessingDisplayPipelineCompensationTypeHeadroomDependent
+kHDRProcessingDisplayPipelineCompensationTypeNone
+kHDRProcessingDisplayPipelineCompensationTypePurePower
+kHDRProcessingDisplayReflectionRatioKey
+kHDRProcessingDisplaySupportsAmbientAdaptationKey
+kHDRProcessingDisplaySustainedBrightnessInNitsKey
+kHDRProcessingDolbyVisionBackwardDMDictinary
+kHDRProcessingDolbyVisionBackwardDMMaximumValueKey
+kHDRProcessingDolbyVisionHDMIDataKey
+kHDRProcessingDolbyVisionRPUDataKey
+kHDRProcessingEDRFactorKey
+kHDRProcessingEdrRangeTypeKey
+kHDRProcessingEdrRangeTypeNonNormalized
+kHDRProcessingEdrRangeTypeNormalized
+kHDRProcessingForwardDMDictinaryKey
+kHDRProcessingGCPGammaValueKey
+kHDRProcessingHDRConstraintStrengthKey
+kHDRProcessingMaximumExtendedDynamicRangeColorComponentValueKey
+kHDRProcessingOperationEnum
+kHDRProcessingOrientationKey
+kHDRProcessingPixelFormatKey
+kHDRProcessingSDRMaxBrightnessInNits
+kHDRProcessingScreenCaptureSessionKey
+kHDRProcessingSourceContentBitDepthKey
+kHDRProcessingSourceContentHDRMaxBrightnessInNitsKey
+kHDRProcessingSourceContentKey
+kHDRProcessingSourceContentSDRMaxBrightnessInNitsKey
+kHDRProcessingSourceContentTypeDolbyVision
+kHDRProcessingSourceContentTypeHDR10
+kHDRProcessingSourceContentTypeHLG
+kHDRProcessingSourceContentTypeKey
+kHDRProcessingSurfaceAttributesKey
+kHDRProcessingUILayerScaleFactor
+kHDRProcessingVersion
+kIOSurfacePixelMetadata
+kServerDetachReasonCodeCursor
+kServerDetachReasonCodeDetachedShapeNotInDirtyShape
+kServerDetachReasonCodeDisplayRejected
+kServerDetachReasonCodeDisplayTonemappingNotSupported
+kServerDetachReasonCodeExceedDisplayBandwidthLimit
+kServerDetachReasonCodeExceedScalarSizeLimits
+kServerDetachReasonCodeGPUTonemapping
+kServerDetachReasonCodeMSRAllocationFailed
+kServerDetachReasonCodeMSRPixelFormatNotSupported
+kServerDetachReasonCodeOptedOutMSR
+kServerDetachReasonCodePresentOnFinish
+kServerDetachReasonCodeSurfaceCopyFailed
+kServerDetachReasonCodeUnused
+kServerDetachReasonCodeVSyncOffPixelFormatNotSupported
+kServerDetachReasonCodeVirtualizedDevice
+kSurfaceAcceleratorCapabilitiesAccessibility
+kSurfaceAcceleratorCapabilitiesColorManager
+kUSBContainerID
+kVTDownsamplingMode_Average
+kVTPixelTransferPropertyKey_DestinationICCProfile
+kVTPixelTransferPropertyKey_DestinationYCbCrMatrix
+kVTPixelTransferPropertyKey_DownsamplingMode
+kVTPixelTransferPropertyKey_EnableGPUAcceleratedTransfer
+kVTPixelTransferPropertyKey_EnableHardwareAcceleratedTransfer
+kVTPixelTransferPropertyKey_EnableHighSpeedTransfer
+kVTPixelTransferPropertyKey_EnableSoftwareTransfer
+kVTPixelTransferPropertyKey_RealTime
+kVTPixelTransferPropertyKey_WriteBlackPixelsOutsideDestRect
+kern.darkboot
+kern.hv_vmm_present
+kern.osversion
+key
+key && img && !lookup_transient_render_texture (key, false)
+key < (CHAR_BIT * sizeof (Level::_bool_values))
+key->function.f.image_func[i - 1] == OGL_IMAGE_IDENTITY || key->function.f.image_func[i - 1] == OGL_IMAGE_DEST
+key-path-value
+key-value
+keyAmount
+keyAngle
+keyColor
+keyHeight
+keyHeightOffset
+keyHeightScale
+keyPath
+keySpread
+keySpreadOffset
+keySpreadScale
+keyTimes
+keyframe-animation
+kfh
+kind
+l
+l <= front
+l10r
+l2s
+l64r
+l@:
+la
+label=%s\n%s
+lanczos
+lanczosResize
+landscapeLeft
+landscapeRight
+latencies
+latency
+layer
+layer %@ has a superlayer; so cannot be added to a context
+layer %@ is a part of cycle in its layer tree
+layer-host
+layer-host 
+layerId
+layerNames
+layer_id
+layout == VertexLayout_Surface
+layoutManager
+lbn
+lc
+ldg
+left
+level
+levels == 1
+levelsOfDetail
+levelsOfDetailBias
+li
+lifetime
+lifetime_range
+lift_blend_function
+light
+lightenBlendMode
+lightenSourceOver
+lightenSover(S, D)
+limitAveragePixelLuminance
+limited
+line
+lineCap
+lineDashPattern
+lineDashPhase
+lineJoin
+lineWidth
+line_cap
+line_join
+line_width
+line_width_element_itr != _line_widths.end ()
+linear
+linearBurnBlendMode
+linearDodgeBlendMode
+linearLightBlendMode
+linearPaced
+linearlySampledLinear
+literalContentsCenter
+literal_contents_center
+ll
+llt
+lm
+ln
+loadAsHDR
+local
+local-non-black
+local_nonblack_self
+local_quartzcore_uuid
+local_uuid_found
+locations
+locked
+lod_bias
+logicalScale
+low
+low-power-rendering-layer
+lowLatency
+lowPowerMode
+lowWorkload
+lowp
+lra
+lrc
+lrp
+ls
+lso
+ltn
+lub
+lum
+luma boost active
+luma_boost
+luma_subrect
+luma_update_rate
+luminanceCurve(s0, function_arg, color.a)
+luminanceCurveMap
+luminanceMap
+luminanceToAlpha
+luminosityBlendMode
+lut
+lut_index >= 0
+lut_index_from_trc_index
+m
+m11
+m12
+m13
+m14
+m15
+m1a
+m21
+m22
+m23
+m24
+m25
+m31
+m32
+m33
+m34
+m35
+m41
+m42
+m43
+m44
+m45
+mac2
+mach-lookup
+magnificationFilter
+magnification_filter
+main-screen-orientation
+main-screen-scale
+main.caml
+managedRenderServer
+map
+mapCacheAttribute
+marginWidth
+margin_width
+mark_composited
+markerId
+mask
+mask 
+mask = %@; 
+mask not hit
+mask-with-rect-draw
+maskOffset
+maskable
+maskableByExclusionLayers
+masked_corners
+masksToBounds
+masksToBounds = YES and not in bounds
+masks_to_bounds
+mass
+mass_range
+masteringDisplayColorVolume
+match-move-animation
+match-move-animation;
+match-property-animation
+match-property-animation;
+matchContent
+matched
+matches_dependence_transform
+matches_opacity
+matches_position
+matches_transform
+material
+matrix
+matrix(%@)
+max
+max(D.rgb*S.a, S.rgb*D.a)
+max(S, D)
+maxAverageBpp
+maxContentLightLevel
+maxDisplayMasteringLuminance
+maxDynamicOffset
+maxFrameAverageLightLevel
+maxPeakBpp
+maxX-maxY
+maxX-minY
+max_max_h
+max_max_w
+max_min_h
+max_min_w
+maximum
+maximumDrawableCount
+maximumFrameRate
+maximumTileScale
+maxx
+maxy
+may only -hitTest: a layer or its presentation layer
+mb
+media-layer
+medium
+mediump
+mergeElements
+merge_elements
+mesh
+mesh-transform
+meshData
+mesh_transform
+message
+met
+metal-texture
+metal3
+metallib
+metallib_url != nil
+meteor
+mic
+mic ax
+mica_
+middle
+midx
+midy
+min
+min(D.rgb*S.a, S.rgb*D.a)
+min(S, D)
+min(S.aaa, D.rgb*S.a*S.a/max(S.a - S.rgb, .005))
+minDisplayMasteringLuminance
+minX-maxY
+minX-minY
+min_max_h
+min_max_w
+min_min_h
+min_min_w
+minificationFilter
+minificationFilterBias
+minification_filter
+minimum
+minimumFrameDuration
+minmax
+minmax_dir
+minx
+miny
+mipi
+mipmapComputePipeline != nil
+mipmap_levels != 0
+mipmaps 
+missed
+miter
+miterLimit
+miter_limit
+mix(2.*D.rgb*S.rgb, 2.*(S.rgb*D.a + D.rgb*(S.a - S.rgb)) - S.a*D.a, step(.5*D.a, D.rgb))
+mix(2.*D.rgb*S.rgb, S.a*D.a - 2.*(D.a - D.rgb)*(S.a - S.rgb), step(.5*S.a, S.rgb))
+mix(color * s0.a, s0, function_arg.x)
+mix(color, s0, function_arg.x)
+mix(min(D.rgb*S.a, 2.*S.rgb*D.a), max(D.rgb*S.a, 2.*S.rgb*D.a - D.a*S.a), step(.5*S.a, S.rgb))
+mix(s0, s1, function_arg)
+mix(s1, d0, s0.a)
+mix(s1, s0, color.a)
+mix(s1, s2, s0.a)
+mode
+mode != OGL_PRIMITIVE_QUADS
+mode %@ is not valid for display %@
+modeDisplay
+modeLayer
+mode_supports_scl_cursor
+motionBlurAmount
+moveIn
+mpc
+mpy
+msg
+msr-dst
+msr-src
+msr/display scale unsupported
+mt
+mte.h
+mte_store_tag_small
+mua
+mul
+multiply
+multiplyBlendMode
+multiplyColor
+n
+n11
+n15
+n19
+n23
+n27
+name
+name = "%@"; 
+name > 0
+narrow_blur
+narrow_blur_11_compute
+narrow_blur_11_compute_final
+narrow_blur_11_frag
+narrow_blur_15_compute
+narrow_blur_15_compute_final
+narrow_blur_15_frag
+narrow_blur_19_compute
+narrow_blur_19_compute_final
+narrow_blur_19_frag
+narrow_blur_23_compute
+narrow_blur_23_compute_final
+narrow_blur_23_frag
+narrow_blur_27_compute
+narrow_blur_27_compute_final
+narrow_blur_27_frag
+narrow_blur_7_compute
+narrow_blur_7_compute_final
+narrow_blur_7_frag
+nativeOrientation
+nativeSize
+natural
+nb7
+ndin
+nearest
+needs low latency server
+needs-dest-alpha
+needs-dest-alpha-below
+needsDisplayOnBoundsChange
+needsLayoutOnGeometryChange
+nested
+never
+new
+new_size > old_size
+nextDelay
+nil
+nl
+no
+no hits
+no timing function control point with index: %d
+no-clip
+no-display
+no-opaque
+noReplayScaling
+no_root_handle
+node
+node->flatten_entry != nullptr
+node->layer
+node->layer->handle ()
+noise
+noise_scale
+non
+non 
+non-
+non-black
+non-clear
+non-zero
+nonDefaultColorspace
+nonblack_sibling_below
+nonclear_sibling_above
+nonclear_sublayer
+none
+normalBlendMode
+notificationAttached
+notificationDetached
+notificationEDR
+notificationFlipBookOff
+notificationFlipBookOn
+notificationPowerOff
+notificationPowerOn
+notificationSecureIndicatorOff
+notificationSecureIndicatorOn
+nr
+ns_object_from_render_object
+nsobject_from_values
+null
+o
+obj->type () == Render::kTypeImageQueue
+object
+object->type () == Render::kTypeImageQueue
+objectId
+occlusionBorder
+occlusionClipped
+occlusionLayer
+occlusionLayerLimit
+occlusionNone
+off
+off && off <= GetSize()
+offscreen:
+offscreen_reasons_count
+offset
+ogl-blur-compute.cpp
+ogl-blur.cpp
+ogl-cgl.cpp
+ogl-context.cpp
+ogl-context.h
+ogl-gl.cpp
+ogl-glyph-cache.cpp
+ogl-imaging.cpp
+ogl-layer.cpp
+ogl-metal.mm
+ogl-mosaic.cpp
+ogl-primitive.cpp
+ogl-renderer.cpp
+ogl-shape.cpp
+oglFlip
+oldestFirst
+oldestLast
+oldest_surf
+on
+onDraw
+onLayout
+onOrderIn
+onOrderOut
+onlyIfNull
+opa
+opacity
+opacityPair
+opaque
+opaque && "4DLUT must be opaque!"
+open
+operation
+operator()
+operator++
+operator[]
+optInIR
+optional
+options
+options.%@
+options.enableBifurcation
+order_of_phase
+orientationLatitude
+orientationLongitude
+orientationRange
+orientation_latitude
+orientation_longitude
+orientation_range
+origin
+origin.x
+origin.y
+originX
+originY
+origin_offset <= (starting_node->self_size () - sizeof (HitTestTree::Node)) / sizeof (Real) - 2
+other
+out-of-p3
+outer-stroke
+outerStroke
+outline
+outputImage
+outside top-left region
+overlayBlendMode
+overrideState
+overrides
+overscanAdjustment
+overscanAmount
+overscanAmounts
+overscanned
+ovl
+owningContext
+p
+p0
+p1
+p3_clamp
+p3c
+paced
+packed 10b yuv unsupported
+pageCurl
+pageUnCurl
+params->texture_format == 'BGRA'
+params_link->type == SeparatedLayerParamsLink::Culled && "unhandled separated report type"
+parent_layer
+park
+parked
+parseHDR10PlusSEI:outputMetadata:
+partial 
+particleType
+particle_type
+pass
+pass-through
+pass_count
+passes
+path
+path_blit_frag
+path_blit_frag_eo
+path_blit_vert
+path_clear_frag
+path_cubic_frag
+path_cubic_vert_0
+path_cubic_vert_1
+path_rect_frag
+path_rect_vert
+path_stroke_curve_frag
+path_stroke_curve_vert
+pattern
+pb
+pbl
+pc0
+pc1
+pcr
+pd
+pdfDocument element must specify src attribute
+pdi
+pending_count > 0
+peo
+percentage
+percentageDelta
+perlinBias(s0, function_arg.x)
+persistent
+persistent_heap_size
+perspective(%g) 
+phase_is_valid (phase)
+physicalSize
+pin
+pinLightBlendMode
+pinned
+pipeline && pipeline->is_complete ()
+pixel-buffer
+pixelAspectRatio
+pixelFormat
+pixel_aligned
+pixels != nullptr
+pixelsPerInch
+planar
+plane
+plane < OGL_MAX_PLANES_PER_IMAGE
+plane == 0
+platter
+platter.enabled
+pld
+plugin
+plugin-layer
+pluginGravity
+plusD
+plusDIgnoreAlpha
+plusL
+plusLIgnoreAlpha
+plusLIgnoreAlphaSourceOverBlend
+pnc
+point
+point3d
+pointScale
+points
+pointsPerMeter
+pop
+pop_back
+pop_slab_op
+pop_surface
+port_name
+port_number
+portal-layer
+portal-layer %x
+portal-state
+portrait
+portraitUpsideDown
+ports
+pos < (size ()) && "Out of bounds access"
+pos < size () && "Out of bounds access"
+position
+position = CGPoint (%g %g); 
+position.x
+position.y
+position.z
+positiveAngle
+post
+post-msr src rect too large
+postCommitDuration
+post_notification
+pqTonemap
+pr
+prc
+pre
+preallocatesBounds
+preallocates_screen_area
+preferences
+preferredFrameRateRange
+preferredFrameRateRangeMaximum
+preferredFrameRateRangeMinimum
+preferredFrameRateRangePreferred
+preferredFramesPerSecond
+preferredHDRModes
+preferredHdrType
+preferredMode
+preferredModes
+preferredUIScale
+preferred_dynamic_range
+preferred_dynamic_range_explicit
+preloadsCache
+preloads_cache
+premultiplied
+prepareContents
+prepare_layers_roi
+presentTimeInterval
+presentation modifier;
+presentation-modifier
+presentationMode
+presentationModifiers
+presentsWithTransaction
+preservesDepth
+preservesFlip
+preserves_depth
+previousDelay
+previous_sop->draw_op == previous_op
+primary
+priv
+privacyIndicatorType
+processId
+productName
+properties
+propertiesByState
+property
+protect-0
+protect-1
+protect-2
+protected 0x%llx 
+protectionOptions
+proxy
+proxyProperties
+ps0
+pt
+public.jpeg
+public.png
+publishedObjectNames
+publishedObjects
+punchout
+punchoutShadow
+punchout_shadow
+purge
+purge_pipeline_state
+push
+push_blend_function
+push_front
+push_into_atlas
+push_surface
+q16@?0@8
+q@:
+quartzcore_bundle != nil
+queued
+quickLookFrame
+r
+r == KERN_SUCCESS
+r == noErr
+r.update ()->_backdrop_invalidations_finalized
+r1
+r2e
+r3p
+r^v16@?0@8
+rac
+rad
+radial
+radial_2ep_frag
+radial_complex_shading_frag
+radial_shading_frag
+radius
+rampDuration
+random
+rasterizationPrefersDisplayCompositing
+rasterizationPrefersWindowServerAwareBackdrops
+rasterizationScale
+rasterizationScale = %u; 
+rasterization_prefers_display_compositing
+rasterization_prefers_window_server_aware_backdrops
+rasterization_scale
+rasterize
+rasterizeInParentSpace
+rasterize_in_parent_space
+rb
+rbw
+rd
+rd_cnt == 1
+re-enter collect on
+re-tagged linear
+read the ttl of
+read-display-identifier
+read_commit_from_file
+read_commit_from_file_with_raw_range
+read_write_surf_compute
+real
+reallocate_downward
+record_asset
+recorder
+rect
+rectangle
+rectangles
+red
+redRange
+redSpeed
+red_range
+red_speed
+reduces_capture_bit_depth
+ref
+referenceWhiteTonemap
+referenceWhiteTonemapV1
+reflatten
+refreshRate
+region < SCL_REGION_COUNT
+register_bool_key
+rejected context ID
+rejecting
+relative
+release
+release the image data of
+releaseFramingResource
+remote-effect
+remote-effect-group
+remote-effect-state-pair
+remote-external-effect
+remote-property-effect
+remote_effects
+removeImmediately
+removed
+removed contents
+removedOnCompletion
+removed_on_completion
+render
+render-backdrop-layer.cpp
+render-content-stream.cpp
+render-context-recorder.mm
+render-context.cpp
+render-fence.cpp
+render-flatten-cache.cpp
+render-image-cache.cpp
+render-image-queue.cpp
+render-image.cpp
+render-layer-node.cpp
+render-match-animation.cpp
+render-misc.cpp
+render-notification.cpp
+render-sdf-jump-surf-0
+render-sdf-jump-surf-1
+render-sdf-layer.cpp
+render-server.cpp
+render-updater.cpp
+renderMode
+render_contents_background
+render_mode
+render_state
+repeat
+repeatCount
+repeatDuration
+replaced layer %@ is not a sublayer of %@
+replay
+replayContexts
+replicatesEdges
+replicator-layer
+replicatorLayer %d
+report_escaped_layer
+reportedAncestorID
+requestEDR
+request_synchronize
+reset
+resize
+resizeAspect
+resizeAspectFill
+resizesHostedContext
+resolutionTransitionStrength
+resolve_blur_weight_frag
+restricted host pid %d; 
+result
+retain
+retain_surface
+reuseBackdrops
+reveal
+reverseFlip
+reversed
+rgb(
+rgb_to_420f
+ri != _bwait_readers_by_tid->end ()
+ri->second < UINT32_MAX
+right
+rim
+rimOpacity
+rimPathIsBounds
+rimWidth
+rim_color
+rim_opacity
+rim_outline
+rim_path_is_bounds
+rim_width
+rio
+root
+root->payload_type () != Payload0_AssetPayload
+rootDocument
+rootLayer
+rot0
+rot180
+rot270
+rot90
+rotate
+rotate(%gdeg) 
+rotate(%gdeg, 0, 1, 0) 
+rotate(%gdeg, 1, 0, 0) 
+rotateAuto
+rotateAutoReverse
+rotateX
+rotateY
+rotateZ
+rotation
+rotation.x
+rotation.y
+rotation.z
+rotationMode
+rotationRange
+rotation_mode
+rotation_range
+round
+rounds_to_integer
+rowbytes_for_packed_format
+rrg
+rs->op >= RenderState::distance_fill && rs->op <= RenderState::distance_outer_stroke
+rsd
+run
+run_deferred_animation_callbacks
+run_loop != nullptr
+rw
+ryb
+s
+s->_frame_depth
+s->contains_draw_op (prev_op->draw_op)
+s->contains_draw_op (previous_op)
+s0
+s0 + s1
+s0 / s0.a
+s1
+s16@?0@8
+s1a
+s2
+s2l
+s@:
+sRGB
+sa
+sa1
+safeBounds
+sai
+sample->index < sample->receiver->capacity
+sampleDisplayCount
+sampleDisplayInterval
+sampleHostMachTime
+sampleLocalLayerTime
+samplePresentaitonMachTime
+sample_id.name () == sample->id
+sap
+sar
+sat
+saturation
+saturationBlendMode
+sb3
+sbd
+sbi
+sbs
+sbt
+scale
+scale(%g) 
+scale(%g, %g, %g) 
+scale.x
+scale.xy
+scale.y
+scale.z
+scaleContent
+scaleRange
+scaleSpeed
+scaleX
+scaleXY
+scaleXYZ
+scaleY
+scaleZ
+scale_range
+scale_speed
+scaling
+scd
+scf
+scheduled
+scl-surface
+scn
+scratch_
+scratch_buf_size >= size
+scratch_data
+scratch_end
+screen
+screenBlendMode
+script
+scriptComponents
+scrollMode
+sd
+sdf-blur-dst
+sdf-blur-source
+sdf-element-layer
+sdf-layer
+sdf-node-retain-surface
+sdf_filter_vert
+sdf_gen_field
+sdf_gen_gradients
+sdr
+sdrNormalize
+sds
+secure
+secure-indicator
+secure-indicator-layer
+security_mode
+seed
+selectionTintColor
+self
+selfGenerated
+send
+send_rlfg_msg
+send_rmfc_msg
+separated
+separated-options
+separated-or-tracked-below
+separated-proxy
+separatedId
+separatedOptions
+separatedOptions.enableContext
+separatedThickness
+separated_options
+separated_shadow_compositing_filter
+separated_shadow_receiver_compositing_filter
+separated_shadow_receiver_mode
+separated_state
+sequence
+sequential
+sequestered
+serializationCache
+serializeLayerCreateCache
+serializeLayerDrawInContext
+serializeLayerFinalizeContext
+serialize_impl
+serverSyncEnabled
+server_id != 0 && client_id != 0
+set
+setAnimatesFromModelValues:
+setAnimationDuration:
+setAnimationTimingFunction:
+setCommitTime:
+setCompletionBlock:
+setDisableActions:
+setEarliestAutomaticCommitTime:
+setForceCommitTime:
+setFramingResource
+setFramingVisibleFrame
+setInputTime:
+setLum(D.rgb, lum(S.rgb))
+setLum(S.rgb, lum(D.rgb))
+setLum(setSat(D.rgb, sat(S.rgb)), lum(D.rgb))
+setLum(setSat(S.rgb, sat(D.rgb)), lum(D.rgb))
+set_blanked
+set_bool_value
+set_default_key_value
+set_dest
+set_destination_textures
+set_display_state_locked
+set_dmrr_enabled
+set_filter_inputs
+set_flipbook_disabled
+set_flipbook_enabled
+set_flipbook_suppressed
+set_flipbook_unsuppressed
+set_icc_matrix_and_trc
+set_metal_state
+set_pipeline_state
+set_shared_state
+set_slice
+set_surface_volatile
+set_swizzle
+set_unblanked
+sf
+sfb
+sg
+sgr
+shadow
+shadowAlpha
+shadowEffectOffset
+shadowEffectsOnWindowMaskOnly
+shadowGradientEnd
+shadowGradientStart
+shadowOpacity
+shadowPathIsBounds
+shadowRadius
+shadow_color
+shadow_effects_on_window_mask_only
+shadow_offset
+shadow_opacity
+shadow_path
+shadow_path_is_bounds
+shadow_radius
+shadows
+shape-layer
+shape-layer-path
+sharpness
+shearXY(%gdeg) 
+shearXZ(%gdeg) 
+shearYZ(%gdeg) 
+shmem
+shmemFlags
+shmemOffset
+shmemPort
+shmemSize
+shouldEnhanceWidth:height:destinationWidth:destinationHeight:
+shouldFlatten
+shouldRasterize
+shouldReflatten
+should_flatten
+should_rasterize
+should_reflatten
+si
+si0
+si1
+siblingId
+signal_and_remove_pending_asset_owners
+sil-type%u-frame%u-cpu
+sil-type%u-frame%u-gpu
+sil-type%u-stage1-gpu
+sil_mgr_force_instance_start_async_gated
+sil_mgr_instance_start_async
+simpleAttractor
+simpleBackgroundColorMask
+simpleShapeLayer
+simpleShapeLayerMask
+simple_rim
+sin
+single
+single_pass_blur_3
+size
+size () <= _capacity && "Invalid size"
+size < 64 && size % 16 == 0
+size >= 1
+size() < FLATBUFFERS_MAX_BUFFER_SIZE
+size.height
+size.width
+sizeHeight
+sizeRequisition
+sizeWidth
+size_ < FLATBUFFERS_MAX_BUFFER_SIZE
+skipCollect
+skipHitTesting
+skipHitTesting = YES
+skip_hit_testing
+skipping
+slab_ops.prev == sop
+slice < OGL_MAX_SLICES
+sliderMax
+sliderMin
+slotId
+slt
+smart
+smartFlatten
+smart_flatten
+smaxnits: %d
+smoothness
+snapshot-contexts
+snapshot-display
+snapshot-layer
+sod
+softLightBlendMode
+softRim
+soft_rim
+software-temp-surface
+sortsSublayers
+sorts_sublayers
+sot
+source
+sourceAtop
+sourceContextId
+sourceIn
+sourceLayer
+sourceLayerOpacityScale
+sourceLayerRenderId
+sourceOut
+sourceOver
+sourcePoints
+sourceSublayerDefinesBounds
+sourceSurfaceEDR
+source_points
+sov
+sover
+space_change
+spec.fragment_spec.blend_function == OGL_BLEND_NONE
+spec=%s\n%s
+speed
+sphere
+spin
+spinBias
+spinRange
+spin_bias
+spin_range
+spl
+spread
+spring-animation
+sprite
+sqr
+square
+sr1
+src
+src rect too large
+src rect too large for msr
+src surface too large
+srg
+srl
+srm
+st
+sta
+stage_entry
+standard
+start
+startAngle
+startColor
+startPoint
+startProgress
+startSecureSuperlayersValidation
+start_angle
+start_frame
+start_point
+state
+state != kSurfaceExempt
+state.opacity >= 0.0f
+stateTransitions
+state_image_binding (_state, tex_unit) != tex
+static
+std_vert0
+std_vert1
+std_vert2
+step(.005, S.rgb) * (D.a*S.a - S.a*S.a*(D.a - D.rgb)/max(S.rgb, .005))
+stereo-content
+stereo-metal-texture
+stiffness
+stk
+stl
+stopAfterContextList
+stopBeforeSlot
+stopSecureSuperlayersValidation
+stopsSecureSuperlayersValidation
+stops_hit_test_transform_accumulation
+stretch
+string
+stroke
+strokeColor
+strokeEnd
+strokeStart
+stroke_arc_frag
+stroke_arc_instanced_frag
+stroke_arc_instanced_vert
+stroke_arcs
+stroke_color
+stroke_end
+stroke_line_frag
+stroke_line_vert
+stroke_lines
+stroke_start
+sts
+style
+stylesDocument
+subclass
+subdivisionSteps
+sublayerTransform
+sublayer_transform
+sublayers
+sublayers = (
+sublayers array %@ contains non-layer %@
+sublayersBlending
+substituteColor
+subtexture
+subtractBlendMode
+subtractD
+subtractS
+subtractSIgnoreAlpha
+subtraction
+subtype
+success
+success && Server::is_running ()
+sum_apl_and_compute_dimming_factor
+sup
+superlayer
+supportedHDRModes
+supportsBifurcation
+supportsExtendedColors
+supportsIgnoreAlphaFilters
+supportsMetalTextures
+supportsRelativeScale
+supportsReportFramingPorts
+suppressed
+surf
+surf != nullptr
+surf->backing_attachment == 0
+surf->surf
+surf_size >= bytes_size
+surface
+surface_usage == kSurfaceUsageAssembly
+surfaces[0]
+surfaces[1]
+swap_end
+swap_region
+swizzle == Render::kLayerContentsSwizzleAAAA
+sxr
+syncEntities
+syncNotificationDidChangeFlipBookState
+syncNotificationDidChangePowerState
+syncNotificationEventState
+syncNotificationFromHotplug
+syncNotificationHotplugState
+syncNotificationWillChangeFlipBookState
+syncNotificationWillChangePowerState
+systemEffectRoot
+systemIdentifier
+systemIdentifiers
+system_effect_root
+t
+table_object_size < 0x10000
+tag
+tainted content in unentitled pid
+target
+target != this
+targetId
+target_state < kDisplayStateCount
+targetsSuperlayer
+targets_superlayer
+taskToken
+tc
+tension_values
+test
+tex->depth == 1 && "surface textures must be 2D"
+tex->textures[0] && "nil mtl texture?"
+texcoord
+texmat0
+texmat1
+texmatD
+texmatW
+texture%d
+texture.device == _device
+textureUsage
+texture_function_info[texture_function].is_fixed ()
+thermal
+thicknessAnchor
+throw
+ti.la->committed
+ti.la->deferred
+tile-image-geometry-bind-image
+tile_average_luma
+tile_average_luma_quad
+tile_downsample_1
+tile_downsample_2
+tile_downsample_4
+tile_downsample_8
+tile_downsample_surface
+tile_pipeline=%s_%s\n%s
+tile_simd_blur_11
+tile_simd_blur_15
+tile_simd_blur_19
+tile_simd_blur_23
+tile_simd_blur_27
+tile_simd_blur_5
+tile_simd_blur_7
+tiled-image
+tiling
+time
+timeInterval
+timeOffset
+time_offset
+timing
+timing-list
+timingFunction
+timingFunctions
+timing_function
+timing_functions
+tint
+tl
+tlum
+toState
+toValue
+toneMapToStandardDynamicRange
+tone_map_mode
+top
+topLeft
+topRight
+track
+trackBackdropReuseFailures
+tracksLuma
+tracksLumaWhileHidden
+transferFunctionIndex
+transform
+transform-
+transforms_to_screen_space
+transient
+transient 
+transient_heap_size
+transition
+transition-animation
+transitionToCloningState
+transitionToDisplayState
+translate
+translate(%g, %g, %g) 
+translateX
+translateY
+translateZ
+translation
+translation.x
+translation.y
+translation.z
+transparency
+transparency_atlas
+transportType
+treatRec709AsSRGB
+trilinear
+triple-buffered
+true
+truncationMode
+turn_off
+turn_on
+tx
+tx-%.6f-%u-%#x-%@.caar
+ty
+type
+type != kCompressionTypeNone
+type == VertexShader::Type_Fixed
+uec
+ues
+uintptr_t (dst) - uintptr_t (_encoded.frag_uniform) <= kMaxUniformSize
+uintptr_t (dst) - uintptr_t (uniform_buffer) <= uniform_size
+unblank
+uncollectable
+unconsumed
+uncullable
+undefined
+uniform %s sampler%s texture%d;\n
+uniform highp mat4 vertex_matrix;\n
+uniform highp vec4 chroma_matrix%d;\n
+uniform highp vec4 texmat0, texmat1, texmat2;\n
+uniform highp vec4 texmatD;\n
+uniform highp vec4 texmatW;\n
+uniform lowp float reversed;\n
+uniform lowp sampler%s texture%d;\n
+uniform lowp vec3 color_matrix[3];\n
+uniform lowp vec3 color_matrix[4];\n
+uniform lowp vec4 blend_color0;\n
+uniform lowp vec4 blend_color1;\n
+uniform lowp vec4 color_burn;\n
+uniform lowp vec4 color_darken;\n
+uniform lowp vec4 color_dodge;\n
+uniform lowp vec4 color_lighten;\n
+uniform lowp vec4 color_matrix[5];\n
+uniform lowp vec4 coord_arg;\n
+uniform lowp vec4 curves[4];\n
+uniform lowp vec4 function_arg;\n
+uniform mediump float noise_scale;\n
+uniform mediump mat3 ycbcr_matrix%d;\n
+uniform mediump vec3 ycbcr_bias%d;\n
+uniform mediump vec4 colorP%d[%d];\n
+uniform mediump vec4 render_state;\n
+union
+uniqueId
+unitPoint
+unitRect
+unitSize
+unitSpace
+universal-buffer-compression
+universal-lossy-buffer-compression
+unknown
+unknown error
+unknown timing function name: %@
+unknown:%u
+unlocked
+unmatched 
+unnamed
+unordered
+unref
+unref_group_list_isolated
+unrestricted
+unsafeUnretainedDelegate
+unsupported
+unsupported display
+unsupported extended range format
+unsupported passthrough format
+untrack
+up
+update
+update disabled protection
+update disabled protection but iq is protected
+update-below
+update-geom
+update-if-sibling
+update-image
+update_display_limits
+update_escaped_layer
+update_interval
+update_metal_texture_
+update_rate
+update_secure_indicators
+update_secure_indicators_statistics
+update_surface
+updates.transform
+uploaded_bytes
+ups
+upsample_frag
+upsample_vert
+usd
+use a foreign
+userAdjustmentLuminanceScale
+userAdjustmentTimestamp
+userAdjustmentXDelta
+userAdjustmentYDelta
+userInfo
+usesGlobalGroupNamespace
+usesNormalizedCoordinates
+usesWebKitBehavior
+uses_normalized_coordinates
+uses_web_kit_behavior
+uuid
+uuid: %@, mode: %@
+uuid: %@, mode: %@, latency:%g
+v->count () == 20
+v->count () == 5
+v116@?0I8I12Q16Q24Q32Q40I48B52B56B60f64f68f72Q76I84B88Q92Q100f108B112
+v12@?0B8
+v12@?0C8
+v12@?0f8
+v12@?0i8
+v144@?0@8{CATransform3D=dddddddddddddddd}16
+v16@?0@"<MTLCommandBuffer>"8
+v16@?0@"<RBSProcessMonitorConfiguring>"8
+v16@?0@"CAFenceResolution"8
+v16@?0B8C12
+v16@?0I8B12
+v16@?0Q8
+v16@?0^v8
+v16@?0^{?=i(?={?=I}{?=CCCCC[3i]i[3i]f[8I]}{?=CCCCCC})}8
+v16@?0^{CATimingReference=QQQ}8
+v16@?0^{_CAImageQueue=}8
+v16@?0r^{CARenderSerializerEncodedAssetsInfo=III^{CARenderSerializerEncodedAsset}}8
+v16@?0r^{CARenderSerializerEncodedBytesInfo=iI^vQ^{CARenderSerializerAssetID}I}8
+v16@?0r^{CARenderSerializerEventInfo=Ii}8
+v16@?0r^{CGPathElement=i^{CGPoint}}8
+v20@?0@8B16
+v20@?0@8C16
+v20@?0@8I16
+v20@?0@8S16
+v20@?0@8c16
+v20@?0@8f16
+v20@?0@8i16
+v20@?0@8s16
+v20@?0B8C12B16
+v20@?0C8I12I16
+v20@?0C8f12B16
+v20@?0i8B12B16
+v20@?0i8r^{?=[3f][9f][3f]}12
+v20@?0i8r^{?=i(?={?=fffffff}{?=If^f}{?=I[10I][10f][10[11f]]}{?=If^ff^f}{?=ffI}{?=fffff}{?=I}{?=fffff}{?=ffff}{?=fffff})}12
+v24@?0@"<MTLDevice>"8@"NSString"16
+v24@?0@"IOSurfaceSharedEvent"8Q16
+v24@?0@8Q16
+v24@?0@8d16
+v24@?0@8q16
+v24@?0@8r^v16
+v24@?0^v8I16I20
+v24@?0d8r^d16
+v24@?0i8I12^v16
+v24@?0r^{CGPathElement=i^{CGPoint}}8^B16
+v28@?0Q8@"NSObject<OS_dispatch_mach_msg>"16i24
+v28@?0Q8^{dispatch_mach_msg_s=}16i24
+v32@?0@"RBSProcessMonitor"8@"RBSProcessHandle"16@"RBSProcessStateUpdate"24
+v32@?0@8{CGPoint=dd}16
+v32@?0@8{CGSize=dd}16
+v32@?0^v8^v16^{__IOHIDServiceClient=}24
+v40@?0@8{CAPoint3D=ddd}16
+v40@?0^v8^v16^v24^{__IOHIDEvent=}32
+v48@?0@8{CGRect={CGPoint=dd}{CGSize=dd}}16
+v64@?0@8{CGAffineTransform=dddddd}16
+v64@?0Q8Q16Q24r^v32Q40Q48Q56
+v80@?0@8{CACornerRadii={CGSize=dd}{CGSize=dd}{CGSize=dd}{CGSize=dd}}16
+v8@?0
+v@:@
+v@:@?
+v@:B
+v@:C
+v@:I
+v@:L
+v@:Q
+v@:S
+v@:^v
+v@:c
+v@:d
+v@:f
+v@:i
+v@:l
+v@:q
+v@:s
+v@:{CACornerRadii={CGSize=dd}{CGSize=dd}{CGSize=dd}{CGSize=dd}}
+v@:{CAPoint3D=ddd}
+v@:{CATransform3D=dddddddddddddddd}
+v@:{CGAffineTransform=dddddd}
+v@:{CGPoint=dd}
+v@:{CGRect={CGPoint=dd}{CGSize=dd}}
+v@:{CGSize=dd}
+validate_occlusion
+validate_system_effect_root_occlusion
+value
+valueFunction
+valueOverDistance
+valueOverLife
+values
+valuesByState
+variableBlur
+variable_blur_clamp_downsample_frag
+variable_blur_copy_base_mip_compute
+variable_blur_downsample_compute
+variable_blur_downsample_compute_agx2
+variable_blur_downsample_frag
+variable_blur_frag
+variable_blur_vert
+varying highp vec2 texcoord%d_%d;\n
+varying highp vec2 texcoord%d_0;\n
+varying highp vec3 texcoordD;\n
+varying highp vec3 texcoordN;\n
+varying lowp vec4 color;\n
+vb
+vci
+vcm
+vdk
+vdr
+vds
+vec4 (D.rgb + S.rgb - (2. * D.rgb * S.rgb), S.a + D.a * (1. - S.a))
+vec4 (D.rgb + S.rgb, S.a + D.a * (1. - S.a))
+vec4((s0.r / s0.a) * color_matrix[0] + (s0.g / s0.a) * color_matrix[1] + (s0.b / s0.a) * color_matrix[2] + color_matrix[3], 1.)
+vec4((s0.r / s0.a) * color_matrix[0] + (s0.g / s0.a) * color_matrix[1] + (s0.b / s0.a) * color_matrix[2], 1.)
+vec4(0.)
+vec4(D.rgb, S.a * D.a)
+vec4(D.rgb, S.a)
+vec4(S.rgb * D.a + D.rgb * (1. - D.a * S.a), 1.0)
+vec4(color.rgb * color.a, color.a)
+vec4(mix(D.rgb, S.rgb, D.a), 1.0)
+vec4(s0.r * color_matrix[0] + s0.g * color_matrix[1] + s0.b * color_matrix[2] + s0.a * color_matrix[3], s0.a)
+vec4(s0.r * color_matrix[0] + s0.g * color_matrix[1] + s0.b * color_matrix[2], s0.a)
+vector
+velocity
+velocity-0
+velocity-1
+velocity-2
+velocity.x
+velocity.y
+velocity.z
+velocityRange
+velocity_range
+version
+version: %@, latencies: %@, preferredModes:%@
+vertex_color
+vertex_matrix
+vertex_point_size
+vertex_position
+vertex_texcoord0
+vertex_texcoord1
+verticalOffset
+verticalSpacing
+vertically
+vga
+vibrantColorMatrix
+vibrantColorMatrixSourceOver
+vibrantDark
+vibrantDark(S, D)
+vibrantDark(s0, d0)
+vibrantDarkReversed(S, D)
+vibrantDarkSourceOver
+vibrantDarkSourceOverReversed
+vibrantLight
+vibrantLight(S, D)
+vibrantLight(s0, d0)
+vibrantLightReversed(S, D)
+vibrantLightSourceOver
+vibrantLightSourceOverReversed
+vibrantLuminanceCurveIgnoreAlpha
+video destination outside bounds of display
+video source outside bounds of surface
+virtual
+vlc
+vlr
+vls
+vlt
+volume
+vrb
+vrc
+vrd
+w
+w30
+w30r
+w40a
+wantsDynamicContentScaling
+wantsExtendedDynamicRangeContent
+wantsHDR
+wantsIOSurfaceCompression
+wantsPreciseOpaqueShape
+wants_precise_opaque_shape
+wave
+weight
+whippet
+white point control not supported on this display
+whitePointX
+whitePointY
+wht
+width
+will_commit
+window-layer
+windowServerAware
+windowserver-apple-display.cpp
+windowserver-display.cpp
+windowserver-iomfb-display.cpp
+windowserver-iomfb-server.cpp
+windowserver-secure-indicators.mm
+windowserver-server.cpp
+wireless
+wireless-framebuffer
+within background color
+within border
+within contents
+within contents (no one-to-one mapping)
+within contents (opacities_at)
+within simple contents
+x
+x-list-template.h
+x-small-vector.h
+xAcceleration
+xPort
+x_acceleration
+x_link_empty_p (&_opaque_wipe_shape_stack) && "The stack of opaque_wipe_shapes should be empty"
+x_link_empty_p (&dst->slab_ops)
+x_power_of_two (alignment)
+xmlns
+xor
+xp
+xrg
+y
+y3p
+yAcceleration
+yCbCrMatrixIndex
+y_acceleration
+ybr
+ycbcr_bias0
+ycbcr_bias1
+ycbcr_matrix0
+ycbcr_matrix1
+ycp
+yes
+yf309VokHnvuZ4SyOixR5A
+yuv unsupported
+yyyy-MM-dd HH:mm:ss.SSS
+yyyy-MM-dd-HH-mm-ss
+yyyyMMdd-HHmmssSSS
+z
+zAcceleration
+zAnchor
+zPosition
+z_acceleration
+z_position
+zombificationMode
+zombification_mode
+zoom
+{%@:%p %@ basedOn %@ %@%s%s}
+{%@:%p %@:%p %@ %@ before %@}
+{%@:%p %@:%p %@ %@}
+{%@:%p %@:%p %@}
+{0x%llx : IOSurfaceRef %p (id 0x%x)}\n
+{?=dddddd}
+{CAColorMatrix=ffffffffffffffffffff}
+{CACornerRadii={CGSize=dd}{CGSize=dd}{CGSize=dd}{CGSize=dd}}
+{CACornerRadii={CGSize=dd}{CGSize=dd}{CGSize=dd}{CGSize=dd}}16@?0@8
+{CACornerRadii={CGSize=dd}{CGSize=dd}{CGSize=dd}{CGSize=dd}}@:
+{CAFrameRateRange=fff}
+{CAPoint3D=ddd}
+{CAPoint3D=ddd}16@?0@8
+{CAPoint3D=ddd}@:
+{CATransform3D=dddddddddddddddd}
+{CATransform3D=dddddddddddddddd}16@?0@8
+{CATransform3D=dddddddddddddddd}@:
+{CGAffineTransform=dddddd}
+{CGAffineTransform=dddddd}16@?0@8
+{CGAffineTransform=dddddd}@:
+{CGPoint=dd}
+{CGPoint=dd}16@?0@8
+{CGPoint=dd}@:
+{CGRect={CGPoint=dd}{CGSize=dd}}
+{CGRect={CGPoint=dd}{CGSize=dd}}16@?0@8
+{CGRect={CGPoint=dd}{CGSize=dd}}@:
+{CGSize=dd}
+{CGSize=dd}16@?0@8
+{CGSize=dd}@:
+{mask 
+{subclass 
+|
+|contents
+}
+}\n
+~AccelDrawable
+~ContentStream
+~Context
+~ContextState
+~IntrusiveList
+~Renderer
+~Server
+~Update

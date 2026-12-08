@@ -1,0 +1,321 @@
+
+SOURCE /Users/barut/Desktop/macOS-API-Research/research/updates/26B5112a/PROBE-HANDOFF.md lines 1-66
+1: # Resume broader OmniWM API probes
+2: 
+3: Saved 2026-10-14. **The user's objective is to find anything useful from newly observed macOS APIs across OmniWM: launcher, shell, gestures, overview, focus, animation, displays, capture, and other existing features. Resizing is only one candidate area. Do not make it the main investigation again.**
+4: 
+5: This is a handoff for a future explicitly requested probe session. Saving this file did not start more probes or authorize product changes.
+6: 
+7: ## Context and evidence to reuse
+8: 
+9: - Runtime comparison: **macOS 27.2, 26B5101f → 26B5112a, arm64e shared cache**. Disposable compiled probes were arm64. The last live check found **SIP enabled** and AX trust available; recheck rather than assuming this in another session.
+10: - Developer environment recorded in the capture: Xcode 27.0 build 27A5209h, SDK 27.0. A runtime export does not guarantee a normal SDK declaration or importable Swift module.
+11: - OmniWM source inspected at `b9c8d150` on `main`. Re-read current source before proposing integration; existing behavior may have changed.
+12: - Read the root [AGENTS.md](../../../AGENTS.md), then the [ranked broader assessment](BROAD-API-OPPORTUNITIES.md). It contains current-source links and existing alternatives for each candidate.
+13: - [Complete demangled export delta](omniwm-opportunities/triage/exports-demangled.tsv), [indexed export evidence](omniwm-opportunities/triage/exports-index.jsonl.gz), and [authoritative change records](../../../changes/27.2-26B5101f-arm64e--27.2-26B5112a-arm64e/changes.jsonl.gz). Record numbers below are 1-based records in that comparison.
+14: - [Own-object live results](live-investigation/other-candidates/README.md), [deep Ghidra findings](live-investigation/ghidra/FINDINGS.md), [WindowManagement client access](live-investigation/windowmanagement/README.md), and [controlled resize results](live-investigation/resize/README.md). Reuse saved identities, dossiers, sources, and projects before repeating analysis.
+15: 
+16: ## Probe queue
+17: 
+18: All rows remain **unproven for useful OmniWM integration**. The priority ranks promising research, not known working features.
+19: 
+20: | Priority / candidate | Already established | Next bounded probe | Evidence needed to call it useful |
+21: | --- | --- | --- | --- |
+22: | **1. Dark app icons** — `IntelligenceFlowShared.IconServicesAppIconResolver.darkAppIconPNGData(forBundleIdentifier:) async -> Data?`; record 8697 | New declaration explicitly returns optional dark-icon PNG data. Current launcher uses ISIconFactory/NSWorkspace without an explicit dark variant in the inspected path. No invocation tested. | Establish a correct typed/private binding and async ownership contract. Request icons for a few known installed bundle IDs; decode returned PNGs and compare with existing icon output at matched size/appearance. | Ordinary-client access works; usable images arrive; they provide a distinct dark variant or other concrete improvement over current output. Record nil/error cases and required permissions. |
+23: | **2. Native HUD / island geometry** — `MenuBarClient.HostedObstruction.rect(for:in:)`, takeover obstruction/inert-pill regions, springs, optional fence; records 8773/8774/8779/8790/8815/8818 | Declarations confirmed; representative symbols resolve. No system HUD state subscription or external read established. | Trace the actual client admission/subscription and producers. Try a read-only ordinary-client query where the contract is established; compare genuine returned geometry with own shell/notch layout. | Real system state is available and solves a specific coexistence/placement problem. Local synthetic objects or zero rectangles alone do not satisfy this. |
+24: | **3. Gesture arbitration/contact dropout** — four Gestures options; records 2114/2153/2175/2225 | Ghidra establishes option getter constants, not live recognition behavior. OmniWM already derives raw centroid movement and exposes gesture settings. | Establish the recognizer configuration/ownership contract, then compare owned-input sequences for lost contacts or competing recognizers against current handling. Keep global native gesture interference out of the first probe. | A reproducible useful behavior beyond current recognition, with correct begin/update/end/cancel handling. Raw movement availability alone is already covered. |
+25: | **4. Animation lifecycle** — `AnimationKit.InProcessAnimationManager` callbacks `didStartAdvancing(CAFrameRateRange)` / `didFinishAdvancing`; records 486–493 | New initializer symbols resolve. Current per-screen CADisplayLink and CAAnimation completions already cover scheduling/lifecycle. No callbacks or performance tested. | Establish the typed initializer and closure lifetime/executor contract. Animate an owned surface and record callback order, frame-rate requests, idle behavior, and cancellation. | Demonstrated coordination or a measured scheduling/power benefit over the existing path. Symbol availability or a callback firing alone is not an improvement. |
+26: | **5. Launcher search-action metadata** — `OmniSearch.GlobalResponse.appIntentData`, `OmniSearchTypes.LLMSearchResultList.appIntentData`; records 9178/9340 | New properties return optional `PegasusAPI.Apple_Parsec_Siri_V2alpha_PegasusAppIntentData`. Third-party search access and action execution are untested. | First establish access to genuine search responses; inspect returned metadata safely. Trace how an action is identified and executed before attempting any action. Start with a harmless owned action if execution is separately requested. | Useful action metadata for actual launcher results, plus a correct permitted execution route if action launching is the goal. A metadata getter is not an execution API. |
+27: | **6. Native own-view touch/drag** — new document-icon/window-move/split-divider recognizers and touch-drag declarations; AppKit records 20244–20507, C drag exports 78/79 | Three recognizers construct, attach to an owned NSView, and detach. Actual events, drag sessions, and lifecycle semantics were not tested. | Pick one concrete missing Overview/tab/shell interaction. Use an owned visible test view to check relevant input, cancellation, drag completion, and cleanup against existing public/current handlers. | A distinct interaction or lifecycle improvement, with actual events and no stale gesture/window state. Construction alone is insufficient. |
+28: | **7. Several native gesture activation regions** — Stage Manager/Campo/Notification Center configuration changes | Old/new Ghidra proves array storage/equality. Native recognizer access and system arbitration remain unresolved. | Verify whether ordinary code can participate in native recognition and whether multiple regions add a coexistence capability beyond current monitor selection/clipped hit paths. | A real native arbitration/integration benefit, not merely an array of rectangles OmniWM can already represent. |
+29: | **8. Exposé selection/dismiss reasons** — records 11521/11524 | Cases and XPC wrapper observed. Current Overview already separates selection/cancellation; no native event subscription established. | Look for an actual accessible notification/subscription and trace focus handoff. Begin with read-only observation; do not infer a subscription from the value wrapper. | Useful native overview state/focus coordination that current observation lacks. |
+30: 
+31: ## Important interpretation limits
+32: 
+33: The four gesture options belong to **different types**:
+34: 
+35: - `PanComponentV2.Options.ignoreFailedPoints` — raw value 2.
+36: - `EdgePanComponent.Options.disableBackProjection` — raw value 2.
+37: - `ScrollPanComponent.Options.preferNonAcceleratedScrollingDelta` — raw value 4.
+38: - `GestureRelationOptions.requiresCommonEvents` — raw value 1.
+39: 
+40: Do not combine these as one option set. The inspected getters store results through Swift's **indirect result pointer in x8**; they are not plain C integer-return functions. Do not call mangled Swift symbols using guessed C function pointers. Getter constants do not prove gesture semantics.
+41: 
+42: Use the [newer getter instruction evidence](live-investigation/ghidra/gestures-option-evidence.json) and the deep Ghidra findings for these constants; the earlier own-object candidate matrix predates that trace. Complete type layout/initializer contracts remain unresolved. The exact tested recognizer classes were `NSDocumentDragButtonIconDragGestureRecognizer`, `NSDocumentDragButtonWindowMoveGestureRecognizer`, and `_NSSplitViewDividerPanGestureRecognizer`.
+43: 
+44: Own AppKit anchor/animation-flag roundtrips prove receiver-local state only. The private SwiftUI `windowResizeAnchorContent()` symbol resolves, but normal SDK typechecking reported “no member.” Three recognizer objects were tested without input. Native stage access works, but this host returned zero geometry; the stage API existed in the older build.
+45: 
+46: The resize work is retained as supporting evidence, not the main queue: normal foreign AX clamped to 600×432, local NSWindow methods accepted smaller native content, and changing the new tiling metadata did not change ordinary AX enforcement. Fixture setter timings are not browser timings or screen-presentation measurements. Visual scaling was stopped before a live transform probe; only ABI disassembly was saved under [visual-scaling](live-investigation/visual-scaling/).
+47: 
+48: ## How to work through the queue
+49: 
+50: 1. Confirm the installed build, framework identity, current OmniWM owner, and existing supported solution. If the build differs, scope conclusions to the tested build; capture only when requested.
+51: 2. Select one candidate and define its useful result before building a probe. Resolve only the relevant missing ABI/access/ownership facts. Reuse existing Ghidra evidence and export results before closing a session.
+52: 3. Prefer disposable owned helpers/windows. Preserve raw snapshots and original notes. Do not alter OmniWM, the running WM, other user apps, protections, or settings as archive maintenance. A research result does not authorize integration.
+53: 4. Save each attempt under `research/updates/<tested-build>/probes/<candidate>/`: source, exact commands, stdout/stderr, exit status, macOS/build/architecture, framework UUID/hash, any required permissions, actual observations, and cleanup/restoration status. Failed or unavailable probes remain useful evidence.
+54: 5. Record a concise verdict: **usable with demonstrated benefit**, **callable but no added benefit**, **access/binding blocked**, or **unresolved**. Separate API return, observed state, rendering/input behavior, and measured benefit.
+55: 6. Stop that candidate when its bounded question is answered or a specific unresolved dependency is identified. Register new notes in `research/metadata.json` and run `./tools/api-history index`; preserve negative results so another session does not repeat them blindly.
+56: 
+57: Suggested results table for each probe: candidate; build/framework identity; binding/access; actual behavior; comparison with current OmniWM; verdict; evidence path; cleanup.
+58: 
+59: ## Prompt to resume in a new session
+60: 
+61: > Read `AGENTS.md` and `research/updates/26B5112a/PROBE-HANDOFF.md` in my Desktop `macOS-API-Research` folder. Probe the broader new API candidates for concrete OmniWM usefulness, starting with dark app icons. Reuse the saved evidence and test one candidate at a time. Keep the scope across launcher, shell, gestures, overview, animation, and other features; don't focus mainly on resizing. Save results and distinguish availability from demonstrated benefit. Do not change OmniWM source or the running window manager as part of this research.
+
+SOURCE /Users/barut/Desktop/macOS-API-Research/research/updates/26B5112a/live-investigation/windowmanagement/README.md lines 1-40
+1: # Live WindowManagement access investigation
+2: 
+3: Tested 2026-10-14 on macOS 27.2 build 26B5112a, arm64e. Disposable locally compiled Objective-C helpers ran as ordinary executables. This investigation changed no OmniWM source, system protections, settings, native tiling state, or user application windows.
+4: 
+5: **Result:** the new constraint value works locally, but the tested client/model/snapshot paths did not obtain another application's constraints. An ordinary client can read existing stage metadata. On this host that metadata contained zero rectangles and style 0, so it was not a usable replacement for current display work-area geometry. This is bounded evidence about the inspected paths, not proof that all possible foreign-window reads are unavailable.
+6: 
+7: ## Confirmed observations
+8: 
+9: | Probe | Observation | Meaning and limit |
+10: | --- | --- | --- |
+11: | Runtime declarations | `_WMWindowConstraints`, `_WMWindow`, `WMWindowPropertySnapshot`, `WMClientWindowManager` exist; live type encodings match the captured constructor/getter contracts. | Establishes the exact local ABI. Does not establish foreign access. |
+12: | Local constraint copy/archive | Minimum 600×400, maximum 1600×1000, preferred 900×650 survived a distinct copy and 314-byte secure archive/decode with equality preserved. | The metadata value and serialization work. These are synthetic values, not measurements of another app. |
+13: | Ordinary client stage read | `WMClientWindowManager.stages` lazily established a `BSServiceInitiatingConnection` with a `BSXPCServiceConnectionProxy<WMXPCServerInterface>` and returned two `WMStage` values. `stageFrames` returned two rectangle values. | Confirms this read-only service path works for the probe on this host. Does not establish a foreign window-property subscription. |
+14: | Client-owned caches | `_activeWindows` and `_cachedWindowIdentifierToWindowSnapshot` were nil, read on the client's serial queue. | No foreign-window constraint snapshot was present in the tested client. |
+15: | Identifier-only objects | A real disposable target's PID/window ID were verified through Core Graphics. Local `_WMWindow` and `WMWindowPropertySnapshot` objects initialized with its persistent identifier retained that string but returned nil `windowConstraints`. | Matching an identifier does not make these constructors perform a foreign lookup. Persistent identifier and server `windowIdentifier` equivalence is not assumed. |
+16: 
+17: The target identity for the successful identifier probe was PID **15119**, window **314**, persistent identifier `E11B98C1-7735-40EC-AE70-42A66150E89D`. Root-owned target changes and native/AX resize experiments are documented separately under [resize](../resize/). No target setters were invoked by these helpers.
+18: 
+19: ## Stage geometry and existing API status
+20: 
+21: The successful geometry read returned the following raw values; no coordinate conversion or semantic meaning for style 0 is assumed:
+22: 
+23: | Value | Frame `(x,y,width,height)` | Safe/visible frame | Style/scale |
+24: | --- | --- | --- | --- |
+25: | `WMStage`, numeric key 1 | `(0,0,0,0)` | safe area `(0,0,0,0)` | style 0 |
+26: | `WMStage`, numeric key 4 | `(0,0,0,0)` | safe area `(0,0,0,0)` | style 0 |
+27: | `NSScreen`, display 2 | `(0,0,2560,1440)` | visible frame `(0,0,2560,1440)` | scale 2 |
+28: | `NSScreen`, display 3 | `(2560,1440,1920,1080)` | visible frame `(2560,1440,1920,1080)` | scale 1 |
+29: 
+30: `WMClientWindowManager.stages`, `stageFrames` and `WMStage.frame`, `safeArea`, `style` already exist in [26B5101f declarations](../../../../../snapshots/27.2-26B5101f-arm64e/ObjC/WindowManagement.txt), lines 35–36 and 54–70. This is **existing supporting access**, not an API added by 26B5112a. It may help investigate native-stage coexistence if its producers/consumers and active-state values are established. No Stage Manager setting or native tiling state was toggled in this test, and the zero values do not establish behavior in other states.
+31: 
+32: In the final helper run, its first stage read took 35.143 ms and a subsequent `stageFrames` read took 0.296 ms. Those are two observed metadata-query durations in one process, including connection setup for the first call; they are not resize latency, presentation latency, or a general benchmark.
+33: 
+34: ## Constraint metadata scope
+35: 
+36: The deeper current-build AppKit trace identifies the producer as `NSWindow(NSFullScreen)._setTileMinSize:tileMaxSize:tilePreferredSize:`. Its caller uses `_actualMinFullScreenContentSize`, `maxFullScreenContentSize`, and `_tilePreferredSize`. Consequently the new object carries **native full-screen tiling constraints** on that observed producer path. It has not been established as an ordinary-window `contentMinSize` or missing AX-minimum replacement. Even successful foreign snapshot access would require checking that relevance. See the [AppKit producer callsite scan](../ghidra/AppKit-constraints-callsite-scan.json).
+37: 
+38: The current static/runtime ownership trace shows `_WMWindow` construction registering a process-local strong-to-weak model map; it does not retrieve a foreign model. Client stage reads use the traced `retrieveStagesWithReply:` operation. No established read-only foreign-constraint RPC appeared in the inspected server protocol; the other inspected operations concern transactions, key/main proposals, or bridged management operations. Those were not invoked. See [resolved WindowManagement call edges](../ghidra/windowmanagement-resolved-calls.json).
+39: 
+40: ## Reproducible artifacts and corrected probe failures
+
+SOURCE /Users/barut/Desktop/macOS-API-Research/research/updates/26B5112a/live-investigation/resize/README.md lines 1-27
+1: # Controlled native resizing on 26B5112a
+2: 
+3: Tested 2026-10-14: macOS 27.2 build **26B5112a**, SIP **enabled**. The target and controller are separate newly compiled arm64 processes. The retained system-cache evidence is arm64e. Ordinary AX trust returned true. No protections, settings, user windows, or OmniWM source were changed.
+4: 
+5: **Result:** normal foreign AX size requests clamp to the target's real minimum/maximum. The new tiling-constraint metadata can be changed independently without changing that ordinary AX enforcement. Existing in-process native setters can resize this controlled NSWindow below its declared minimum and execute drawing at the smaller content bounds.
+6: 
+7: ## Results
+8: 
+9: | Operation | Request / setup | Actual accepted state |
+10: | --- | --- | --- |
+11: | Foreign `AXSize` setter | Frame 400×300; content minimum 600×400 | Setter returns success; AX and target both report frame 600×432, content/draw bounds 600×400. |
+12: | Foreign `AXSize` above maximum | Frame 1200×900 | Frame 1000×832, content 1000×800. This first run uses the transparent ProbeWindow wrapper. |
+13: | Local `setFrame:display:` | Frame 400×300 | Genuine NSWindow frame 400×300, content and draw bounds 400×268; declared minimum unchanged. |
+14: | Local `setContentSize:` | Content 400×300 | Genuine NSWindow content/draw bounds 400×300, frame 400×332; declared minimum unchanged. |
+15: | Local `accessibilitySetSizeAttribute:` | Frame 400×300 | Frame 600×432, same clamp as foreign AX. |
+16: | Custom app enforcement | ProbeWindow subclass explicitly clamps its own `setFrame:display:` | Local request 400×300 remains 600×432. Application policy can still impose a limit. |
+17: | New model values before intervention | Ordinary nonfullscreen NSWindow | `_WMWindow.windowConstraints` reports min 600×432, max 1000×832, preferred 800×600. |
+18: | Direct own tiling publication | `_setTileMinSize:tileMaxSize:tilePreferredSize:` with 100×100 / 200×200 / 150×150 | New constraint object reports those exact values. Native content minimum, frame, and draw bounds stay unchanged. |
+19: | Foreign AX after that publication | Frame 400×300 | Still 600×432, even though the new metadata says max 200×200. Full-screen state remains false. |
+20: 
+21: The new values are observed model state, not synthetic values merely constructed in a detached object. The fixture obtains its actual `NSWindow._aux` receiver, checks the object-typed `_wmWindow` ivar, and calls the actual constraints getters. Runtime type encodings are checked for this publication/readout path. Ghidra independently traced the producer and its own-window SLS publication. See [the deeper Ghidra evidence](../ghidra/).
+22: 
+23: The AppKit producer starts from full-screen tiling size helpers. Their defaults can mirror ordinary frame limits, which explains the metadata on this nonfullscreen window. It is inaccurate to claim the object exists only in full screen. These values nevertheless have separate authority from ordinary AX minimum enforcement, demonstrated by the deliberately contradictory limits above.
+24: 
+25: `AXMinSize` and `AXMaxSize` returned `kAXErrorAttributeUnsupported` (−25205) on this target despite its real limits. This is a concrete missing-metadata scenario; the WindowManagement client investigation did not establish an external read route to these new values. [Client access results](../windowmanagement/README.md).
+26: 
+27: The local `setContentSize:` observation is narrower than the general minimum-enforcement wording in Apple's documentation. The genuine NSWindow control repeats the result, so it is retained as build-specific empirical behavior. It does not establish behavior for Auto Layout-heavy apps, Chromium, other toolkits, or custom resize overrides. No injection or app-specific product integration was attempted.
+
+SOURCE /Users/barut/Desktop/macOS-API-Research/research/updates/26B5112a/window-tiling/foreign-probes/README.md lines 1-26
+1: # Native tiling tests on foreign windows
+2: 
+3: **The tested native calls are not a demonstrated replacement for OmniWM's AX geometry writes.** On macOS 27.2 build 26B5112a, ordinary external native tiling requests returned without error but did not change the tested windows. The owning application's native Fill action worked without invoking its AX setters. External AX controls moved and resized both test applications successfully.
+4: 
+5: Tested on 2026-10-16, arm64 host and arm64e system frameworks, with SIP enabled. The targets were a disposable AppKit fixture in a separate process and a new TextEdit instance containing only a disposable text document. Both were closed after testing; TextEdit's original geometry was restored first. OmniWM was not launched, replaced, or modified.
+6: 
+7: ## Live results
+8: 
+9: | Mechanism | Target | Observed result |
+10: | --- | --- | --- |
+11: | `WindowManager.synchronouslyTileWindow`, explicit `.window(CGWindowID)` | AppKit fixture | Left returned without throwing. No native resize callback and no geometry change. The caller stayed alive with its shared object retained and its main runloop running. |
+12: | Same API, guarded `.frontmostWindow` | AppKit fixture | Left, Top Left, Center, Fill, and Untile returned without throwing. No new native callback and no geometry change. Target foreground PID was checked before selecting this target form. |
+13: | Same API, explicit window and frontmost forms | TextEdit | Explicit Left, frontmost Left, and frontmost Fill returned without throwing. Repeated independent WindowServer queries observed no geometry change during each bounded observation. |
+14: | External `_WMRequestTilingPositionActionInfo` in `WMWindowTransaction` | AppKit fixture | An ordinary `WMClientWindowManager` submitted Right using the target's actual `_wmWindow.windowIdentifier`. The client remained alive. No new target native callback and no geometry change. Submission has no acceptance return value. |
+15: | Owning fixture's `-[NSWindow _zoomFill:]` | AppKit fixture | Native callback ran and the frame changed from `[140, 180, 820, 560]` to `[0, 0, 2560, 1440]` in AppKit coordinates. AX position and size setter counters stayed zero. |
+16: | External AX position and size setters | AppKit fixture | Applied a `901 × 613` frame at WindowServer origin `(303, 211)`. The fixture recorded exactly one AX position setter and one AX size setter. |
+17: | External AX position and size setters | TextEdit | Applied exactly `{X:303, Y:211, Width:901, Height:613}`. Both setters returned 0. Original `{X:309, Y:75, Width:656, Height:422}` was restored and independently verified. |
+18: | `SLSTransactionMoveWindowWithGroup` and commit | TextEdit | The ordinary controller reported AX trust, submitted a 6-point offset, and exited normally. Independent geometry queries still observed the original frame; the movement was not demonstrated. |
+19: 
+20: Primary observations are [fixture results](results.json), [fixture event stream](target-events.json), [fixture stdout summary](run.stdout.jsonl), [TextEdit results](textedit-results.json), and [TextEdit stdout summary](textedit-run.stdout.jsonl). AppKit frames use a bottom-left origin; WindowServer and AX coordinates here use a top-left origin. The fixture's `[303, 616, 901, 613]` AppKit frame is therefore consistent with the server/AX rectangle at `(303, 211)` on the 1440-point display.
+21: 
+22: Each native request was judged by target callbacks and actual geometry, not by successful submission or return. The fixture observation deadline was three seconds waiting for a real native-completion event. TextEdit was sampled through independent `CGWindowListCopyWindowInfo` queries for at most three seconds per request. A deadline expiry was recorded as no observed application, never as success. These bounded negative observations do not establish a universal prohibition or identify the daemon's precise filtering rule.
+23: 
+24: ## Binding and lifecycle checks
+25: 
+26: The native Swift caller uses the current framework's real request initializer. Disassembly of the initializer, synchronous method, and XPC wrapper agrees on window ID at byte 0, target tag at byte 4, and position tag at byte 5. Runtime exported enum constants establish the case tags. Clang's `swiftcall`, `swift_context`, `swift_indirect_result`, and `swift_error_result` contracts supply the required ABI registers. A synthetic Swift NSError propagated through the same bridge, and the following success call cleared the error channel.
+
+SOURCE /Users/barut/OmniWM/OmniWM/Sources/OmniWM/Core/Launcher/LauncherIconStore.swift lines 37-60
+37: 
+38:     func applicationIcon(for item: LauncherApplicationResult, points: CGFloat, scale: CGFloat) -> NSImage? {
+39:         applicationBox(for: Key(path: item.id, sequence: item.recordSequence, pixels: Int(points * scale))).image
+40:     }
+41: 
+42:     func fileThumbnail(for item: LauncherFileResult, points: CGFloat, scale: CGFloat) -> NSImage? {
+43:         fileBox(for: Key(path: item.id, sequence: 0, pixels: Int(points * scale))).image
+44:     }
+45: 
+46:     func loadApplicationIcon(for item: LauncherApplicationResult, points: CGFloat, scale: CGFloat) {
+47:         let key = Key(path: item.id, sequence: item.recordSequence, pixels: Int(points * scale))
+48:         guard applicationBox(for: key).image == nil, pendingApplicationIcons.insert(key).inserted else { return }
+49:         let generation = cacheGeneration
+50:         renderQueue.async { [weak self] in
+51:             let image = omniwm_launcher_create_icon(URL(fileURLWithPath: key.path) as CFURL, points, scale)
+52:             Task { @MainActor [weak self] in
+53:                 guard let self, self.cacheGeneration == generation else { return }
+54:                 self.pendingApplicationIcons.remove(key)
+55:                 if let image {
+56:                     self.applicationBoxes[key]?.image = NSImage(
+57:                         cgImage: image,
+58:                         size: NSSize(width: points, height: points)
+59:                     )
+60:                 }
+
+SOURCE /Users/barut/OmniWM/OmniWM/Sources/OmniWMLauncherSPI/OmniWMLauncherSPI.m lines 426-461
+426: CGImageRef _Nullable omniwm_launcher_create_icon(CFURLRef url, CGFloat points, CGFloat scale) {
+427:     @autoreleasepool {
+428:         @try {
+429:             if (!url || points <= 0 || scale <= 0) {
+430:                 return NULL;
+431:             }
+432:             NSURL *fileURL = [(__bridge NSURL *)url URLByResolvingSymlinksInPath];
+433:             if (OmniWMEnsureIcons()) {
+434:                 Class factoryClass = NSClassFromString(@"ISIconFactory");
+435:                 Class descriptorClass = NSClassFromString(@"ISImageDescriptor");
+436:                 if ([factoryClass instancesRespondToSelector:@selector(initWithURL:)] &&
+437:                     [descriptorClass instancesRespondToSelector:@selector(initWithSize:scale:)]) {
+438:                     ISIconFactory *icon = [[(id)factoryClass alloc] initWithURL:fileURL];
+439:                     ISImageDescriptor *descriptor = [[(id)descriptorClass alloc]
+440:                         initWithSize:CGSizeMake(points, points) scale:scale];
+441:                     if (icon && descriptor &&
+442:                         [icon respondsToSelector:@selector(prepareImagesForImageDescriptors:)] &&
+443:                         [icon respondsToSelector:@selector(CGImageForImageDescriptor:)]) {
+444:                         [icon prepareImagesForImageDescriptors:@[ descriptor ]];
+445:                         CGImageRef image = [icon CGImageForImageDescriptor:descriptor];
+446:                         if (image) {
+447:                             return CGImageRetain(image);
+448:                         }
+449:                     }
+450:                 }
+451:             }
+452:             NSImage *icon = [NSWorkspace.sharedWorkspace iconForFile:fileURL.path];
+453:             if (!icon) {
+454:                 return NULL;
+455:             }
+456:             CGRect rect = CGRectMake(0, 0, points, points);
+457:             CGImageRef image = [icon CGImageForProposedRect:&rect context:nil hints:nil];
+458:             return image ? CGImageRetain(image) : NULL;
+459:         } @catch (NSException *exception) {
+460:             return NULL;
+461:         }
+
+SOURCE /Users/barut/OmniWM/OmniWM/Sources/OmniWM/Core/Border/BorderLayerPanel.swift lines 44-58
+44:         isMovableByWindowBackground = false
+45:         isReleasedWhenClosed = false
+46:         animationBehavior = .none
+47:         isRestorable = false
+48: 
+49:         let view = NSView(frame: CGRect(origin: .zero, size: frame.integral.size))
+50:         view.wantsLayer = true
+51:         borderLayer.cornerCurve = .continuous
+52:         borderLayer.rimOpacity = 1
+53:         borderLayer.actions = [
+54:             "rimWidth": NSNull(), "rimColor": NSNull(), "rimOpacity": NSNull(), "cornerRadii": NSNull(),
+55:             "bounds": NSNull(), "position": NSNull(), "contentsScale": NSNull()
+56:         ]
+57:         containerLayer.actions = ["hidden": NSNull()]
+58:         containerLayer.addSublayer(effects.root)
+
+SOURCE /Users/barut/OmniWM/OmniWM/Sources/OmniWM/Core/Border/BorderLayerPanel.swift lines 96-121
+96:     func updateBorder(
+97:         geometry: BorderConfig.ResolvedGeometry,
+98:         cornerRadii: WindowCornerRadii,
+99:         color: CGColor,
+100:         scale: CGFloat
+101:     ) {
+102:         let radii = cornerRadii.normalized(to: geometry.targetFrame.size)
+103:         let nativeRadii = CACornerRadii(
+104:             topLeft: CGSize(width: radii.topLeft, height: radii.topLeft),
+105:             topRight: CGSize(width: radii.topRight, height: radii.topRight),
+106:             bottomRight: CGSize(width: radii.bottomRight, height: radii.bottomRight),
+107:             bottomLeft: CGSize(width: radii.bottomLeft, height: radii.bottomLeft)
+108:         )
+109:         CATransaction.begin()
+110:         CATransaction.setDisableActions(true)
+111:         if containerLayer.contentsScale != scale { containerLayer.contentsScale = scale }
+112:         if borderLayer.contentsScale != scale { borderLayer.contentsScale = scale }
+113:         if borderLayer.rimWidth != geometry.width { borderLayer.rimWidth = geometry.width }
+114:         if borderLayer.rimColor != color { borderLayer.rimColor = color }
+115:         let currentRadii = borderLayer.cornerRadii
+116:         if currentRadii.topLeft != nativeRadii.topLeft || currentRadii.topRight != nativeRadii.topRight
+117:             || currentRadii.bottomRight != nativeRadii.bottomRight || currentRadii.bottomLeft != nativeRadii.bottomLeft
+118:         {
+119:             borderLayer.cornerRadii = nativeRadii
+120:         }
+121:         CATransaction.commit()
+
+SOURCE /Users/barut/OmniWM/OmniWM/Sources/OmniWM/Core/SkyLight/SkyLightQueryFunctions.swift lines 32-57
+32:     let windowIteratorGetPID: WindowIteratorGetPIDFunc
+33:     let windowIteratorGetLevel: WindowIteratorGetLevelFunc
+34:     let windowIteratorGetTags: WindowIteratorGetTagsFunc
+35:     let windowIteratorGetAttributes: WindowIteratorGetAttributesFunc
+36:     let windowIteratorGetParentID: WindowIteratorGetParentIDFunc
+37: 
+38:     init(resolver: inout SkyLightSymbolResolver) {
+39:         windowQueryWindows = resolver.resolve("SLSWindowQueryWindows", as: WindowQueryWindowsFunc.self)
+40:         windowQueryResultCopyWindows = resolver.resolve(
+41:             "SLSWindowQueryResultCopyWindows",
+42:             as: WindowQueryResultCopyWindowsFunc.self
+43:         )
+44:         windowIteratorGetCount = resolver.resolve("SLSWindowIteratorGetCount", as: WindowIteratorGetCountFunc.self)
+45:         windowIteratorAdvance = resolver.resolve("SLSWindowIteratorAdvance", as: WindowIteratorAdvanceFunc.self)
+46:         windowIteratorGetCornerRadii = resolver.resolve(
+47:             "SLSWindowIteratorGetCornerRadii",
+48:             as: WindowIteratorGetCornerRadiiFunc.self
+49:         )
+50:         windowIteratorGetResolvedCornerRadii = resolver.resolveOptional(
+51:             "SLSWindowIteratorGetResolvedCornerRadii",
+52:             as: WindowIteratorGetCornerRadiiFunc.self
+53:         )
+54:         windowIteratorGetBounds = resolver.resolve("SLSWindowIteratorGetBounds", as: WindowIteratorGetBoundsFunc.self)
+55:         windowIteratorGetWindowID = resolver.resolve(
+56:             "SLSWindowIteratorGetWindowID",
+57:             as: WindowIteratorGetWindowIDFunc.self
+
+SOURCE /Users/barut/OmniWM/OmniWM/Sources/OmniWM/Core/Monitor/DisplayConfigurationObserver.swift lines 24-35
+24: 
+25:     init(monitorSampler: @escaping @MainActor () -> [Monitor] = { Monitor.current() }) {
+26:         self.monitorSampler = monitorSampler
+27:         super.init()
+28:         updatePreviousMonitors(monitorSampler())
+29: 
+30:         for name in [NSApplication.didChangeScreenParametersNotification, .screenSafeApertureDidChange] {
+31:             NotificationCenter.default.addObserver(
+32:                 self,
+33:                 selector: #selector(screensDidChange),
+34:                 name: name,
+35:                 object: nil
+
+SOURCE /Users/barut/OmniWM/OmniWM/Sources/OmniWM/Core/Monitor/DisplayConfigurationObserver.swift lines 109-114
+109:     }
+110: }
+111: 
+112: extension Notification.Name {
+113:     static let screenSafeApertureDidChange = Notification.Name("_NSScreenDidChangeSafeApertureNotification")
+114: }

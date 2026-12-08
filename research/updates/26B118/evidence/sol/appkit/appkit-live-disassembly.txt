@@ -1,0 +1,1814 @@
+-[NSCoreDragManager _beginDraggingSessionWithItems:fromWindow:windowLocation:clipRect:source:isDirectTouch:isResume:resumeLocation:modifierFlags:dragType:]:
+0x18A90B4A8   pacibsp                       
+0x18A90B4AC   stp      d15, d14, [sp, #-0xa0]! 
+0x18A90B4B0   stp      d13, d12, [sp, #0x10] 
+0x18A90B4B4   stp      d11, d10, [sp, #0x20] 
+0x18A90B4B8   stp      d9, d8, [sp, #0x30]  
+0x18A90B4BC   stp      x28, x27, [sp, #0x40] 
+0x18A90B4C0   stp      x26, x25, [sp, #0x50] 
+0x18A90B4C4   stp      x24, x23, [sp, #0x60] 
+0x18A90B4C8   stp      x22, x21, [sp, #0x70] 
+0x18A90B4CC   stp      x20, x19, [sp, #0x80] 
+0x18A90B4D0   stp      x29, x30, [sp, #0x90] 
+0x18A90B4D4   add      x29, sp, #0x90       
+0x18A90B4D8   sub      sp, sp, #0x210       
+0x18A90B4DC   str      x7, [sp, #0x28]      
+0x18A90B4E0   stp      d6, d7, [sp, #0x18]  
+0x18A90B4E4   mov      x20, x6              
+0x18A90B4E8   str      w5, [sp, #0x4c]      
+0x18A90B4EC   str      x4, [sp, #0x40]      
+0x18A90B4F0   mov.16b  v10, v5              
+0x18A90B4F4   mov.16b  v11, v4              
+0x18A90B4F8   mov.16b  v14, v3              
+0x18A90B4FC   mov.16b  v15, v2              
+0x18A90B500   mov.16b  v12, v1              
+0x18A90B504   mov.16b  v13, v0              
+0x18A90B508   mov      x27, x3              
+0x18A90B50C   mov      x25, x2              
+0x18A90B510   str      x0, [sp, #0x8]       
+0x18A90B514   adrp     x8, 350393           ; 0x1e01c4000
+0x18A90B518   ldr      x8, [x8, #0x920]     
+0x18A90B51C   ldr      x8, [x8]             
+0x18A90B520   stur     x8, [x29, #-0xa8]    
+0x18A90B524   bl       ___AppKitLogDragAndDrop 
+0x18A90B528   mov      x19, x0              
+0x18A90B52C   mov      w1, #0x2             
+0x18A90B530   bl       0x1900fa0c0          
+0x18A90B534   cbz      w0, 0x18a90b598      
+0x18A90B538   add      x8, sp, #0xd0        
+0x18A90B53C   ldr      x9, [x29, #0x10]     
+0x18A90B540   adrp     x10, 3817            ; 0x18b7f4000
+0x18A90B544   add      x10, x10, #0xb80     
+0x18A90B548   adrp     x11, 3873            ; 0x18b82c000
+0x18A90B54C   add      x11, x11, #0xa23     
+0x18A90B550   cmp      w20, #0x0            
+0x18A90B554   csel     x10, x11, x10, ne    
+0x18A90B558   adrp     x11, 3810            ; 0x18b7ed000
+0x18A90B55C   ldr      d0, [x11, #0x7a8]    
+0x18A90B560   str      s0, [sp, #0xd0]      
+0x18A90B564   stur     x9, [x8, #0x4]       
+0x18A90B568   mov      w9, #0x822           
+0x18A90B56C   strh     w9, [sp, #0xdc]      
+0x18A90B570   stur     x10, [x8, #0xe]      
+0x18A90B574   adrp     x0, -1353            ; 0x18a3c2000
+0x18A90B578   add      x0, x0, #0x0         
+0x18A90B57C   adrp     x3, 4120             ; 0x18b923000
+0x18A90B580   add      x3, x3, #0xbe1       
+0x18A90B584   add      x4, sp, #0xd0        
+0x18A90B588   mov      x1, x19              
+0x18A90B58C   mov      w2, #0x2             
+0x18A90B590   mov      w5, #0x16            
+0x18A90B594   bl       0x1900f9b70          
+0x18A90B598   str      w20, [sp, #0x14]     
+0x18A90B59C   adrp     x19, 350288          ; 0x1e015b000
+0x18A90B5A0   ldr      x0, [x19, #0xa10]    
+0x18A90B5A4   bl       0x19010ce90          
+0x18A90B5A8   mov      x24, x0              
+0x18A90B5AC   mov      x0, x27              
+0x18A90B5B0   mov.16b  v0, v15              
+0x18A90B5B4   mov.16b  v1, v14              
+0x18A90B5B8   bl       0x19004aa20          
+0x18A90B5BC   mov.16b  v14, v0              
+0x18A90B5C0   mov.16b  v15, v1              
+0x18A90B5C4   mov      x0, x27              
+0x18A90B5C8   mov.16b  v0, v13              
+0x18A90B5CC   mov.16b  v1, v12              
+0x18A90B5D0   bl       0x19004aa20          
+0x18A90B5D4   frinta   d12, d0              
+0x18A90B5D8   frinta   d13, d1              
+0x18A90B5DC   ldr      x19, [x19, #0xa10]   
+0x18A90B5E0   mov      x0, x25              
+0x18A90B5E4   bl       0x19004b470          
+0x18A90B5E8   mov      x2, x0               
+0x18A90B5EC   mov      x0, x19              
+0x18A90B5F0   bl       0x1900434b0          
+0x18A90B5F4   mov      x26, x0              
+0x18A90B5F8   movi.2d  v0, #0000000000000000 
+0x18A90B5FC   stp      q0, q0, [sp, #0x90]  
+0x18A90B600   stp      q0, q0, [sp, #0xb0]  
+0x18A90B604   add      x2, sp, #0x90        
+0x18A90B608   add      x3, sp, #0x178       
+0x18A90B60C   mov      x0, x25              
+0x18A90B610   mov      w4, #0x10            
+0x18A90B614   bl       0x19004b480          
+0x18A90B618   cbz      x0, 0x18a90b6f8      
+0x18A90B61C   mov      x19, x0              
+0x18A90B620   mov      w23, #0x0            
+0x18A90B624   adrp     x28, 350288          ; 0x1e015b000
+0x18A90B628   ldr      x8, [sp, #0xa0]      
+0x18A90B62C   ldr      x21, [x8]            
+0x18A90B630   mov      x22, #0x0            
+0x18A90B634   ldr      x8, [sp, #0xa0]      
+0x18A90B638   ldr      x8, [x8]             
+0x18A90B63C   cmp      x8, x21              
+0x18A90B640   b.eq     0x18a90b64c          
+0x18A90B644   mov      x0, x25              
+0x18A90B648   bl       0x19010cd80          
+0x18A90B64C   ldr      x8, [sp, #0x98]      
+0x18A90B650   ldr      x20, [x8, x22, lsl #3] 
+0x18A90B654   mov      x0, x20              
+0x18A90B658   bl       0x19004fd50          
+0x18A90B65C   mov.16b  v8, v2               
+0x18A90B660   mov.16b  v9, v3               
+0x18A90B664   mov      x0, x27              
+0x18A90B668   bl       0x19004aa20          
+0x18A90B66C   fsub     d0, d0, d12          
+0x18A90B670   fsub     d1, d1, d13          
+0x18A90B674   mov      x0, x20              
+0x18A90B678   mov.16b  v2, v8               
+0x18A90B67C   mov.16b  v3, v9               
+0x18A90B680   bl       0x190076ad0          
+0x18A90B684   mov      x0, x20              
+0x18A90B688   bl       0x190060450          
+0x18A90B68C   mov      x2, x0               
+0x18A90B690   mov      x0, x26              
+0x18A90B694   bl       0x1900408f0          
+0x18A90B698   mov      x0, x20              
+0x18A90B69C   bl       0x190062420          
+0x18A90B6A0   cbz      x0, 0x18a90b6b8      
+0x18A90B6A4   mov      x0, x20              
+0x18A90B6A8   bl       0x190062420          
+0x18A90B6AC   mov      x2, x0               
+0x18A90B6B0   mov      w23, #0x1            
+0x18A90B6B4   b        0x18a90b6c4          
+0x18A90B6B8   ldr      x0, [x28, #0xa60]    
+0x18A90B6BC   bl       0x1900660a0          
+0x18A90B6C0   mov      x2, x0               
+0x18A90B6C4   mov      x0, x24              
+0x18A90B6C8   bl       0x1900408f0          
+0x18A90B6CC   add      x22, x22, #0x1       
+0x18A90B6D0   subs     x19, x19, #0x1       
+0x18A90B6D4   b.ne     0x18a90b634          
+0x18A90B6D8   add      x2, sp, #0x90        
+0x18A90B6DC   add      x3, sp, #0x178       
+0x18A90B6E0   mov      x0, x25              
+0x18A90B6E4   mov      w4, #0x10            
+0x18A90B6E8   bl       0x19004b480          
+0x18A90B6EC   mov      x19, x0              
+0x18A90B6F0   cbnz     x0, 0x18a90b630      
+0x18A90B6F4   b        0x18a90b6fc          
+0x18A90B6F8   mov      w23, #0x0            
+0x18A90B6FC   str      x25, [sp, #0x38]     
+0x18A90B700   bl       _coreDragRegisterIfNeeded 
+0x18A90B704   adrp     x8, 351840           ; 0x1e076b000
+0x18A90B708   ldr      x0, [x8, #0x100]     ; _OBJC_CLASS_$_NSPasteboard@got
+0x18A90B70C   adrp     x8, 396071           ; 0x1eb432000
+0x18A90B710   add      x8, x8, #0xf80       ; _NSDragPboard
+0x18A90B714   ldr      x2, [x8]             
+0x18A90B718   bl       0x1900683b0          
+0x18A90B71C   mov      x19, x0              
+0x18A90B720   bl       0x190047860          
+0x18A90B724   mov      x0, x19              
+0x18A90B728   bl       0x190029000          
+0x18A90B72C   str      x19, [sp, #0x30]     
+0x18A90B730   mov      x0, x19              
+0x18A90B734   mov      x2, x26              
+0x18A90B738   bl       0x19008f020          
+0x18A90B73C   adrp     x20, 350288          ; 0x1e015b000
+0x18A90B740   ldr      x0, [x20, #0xa10]    
+0x18A90B744   bl       0x190043430          
+0x18A90B748   mov      x19, x0              
+0x18A90B74C   ldr      x0, [x20, #0xa10]    
+0x18A90B750   bl       0x190043430          
+0x18A90B754   mov      x28, x0              
+0x18A90B758   movi.2d  v0, #0000000000000000 
+0x18A90B75C   stp      q0, q0, [sp, #0x50]  
+0x18A90B760   stp      q0, q0, [sp, #0x70]  
+0x18A90B764   add      x2, sp, #0x50        
+0x18A90B768   add      x3, sp, #0xf8        
+0x18A90B76C   mov      x0, x26              
+0x18A90B770   mov      w4, #0x10            
+0x18A90B774   bl       0x19004b480          
+0x18A90B778   cbz      x0, 0x18a90b810      
+0x18A90B77C   mov      x20, x0              
+0x18A90B780   ldr      x8, [sp, #0x60]      
+0x18A90B784   ldr      x21, [x8]            
+0x18A90B788   adrp     x27, 351839          ; 0x1e076a000
+0x18A90B78C   mov      x25, #0x0            
+0x18A90B790   ldr      x8, [sp, #0x60]      
+0x18A90B794   ldr      x8, [x8]             
+0x18A90B798   cmp      x8, x21              
+0x18A90B79C   b.eq     0x18a90b7a8          
+0x18A90B7A0   mov      x0, x26              
+0x18A90B7A4   bl       0x19010cd80          
+0x18A90B7A8   ldr      x8, [sp, #0x58]      
+0x18A90B7AC   ldr      x22, [x8, x25, lsl #3] 
+0x18A90B7B0   ldr      x0, [x27, #0xc10]    
+0x18A90B7B4   bl       0x19010ce70          
+0x18A90B7B8   mov      x1, x0               
+0x18A90B7BC   mov      x0, x22              
+0x18A90B7C0   bl       0x19010ce80          
+0x18A90B7C4   tbz      w0, #0x0, 0x18a90b7e8 
+0x18A90B7C8   mov      x0, x28              
+0x18A90B7CC   mov      x2, x22              
+0x18A90B7D0   bl       0x1900408f0          
+0x18A90B7D4   mov      x0, x22              
+0x18A90B7D8   bl       0x190052d90          
+0x18A90B7DC   mov      x2, x0               
+0x18A90B7E0   mov      x0, x19              
+0x18A90B7E4   bl       0x1900408f0          
+0x18A90B7E8   add      x25, x25, #0x1       
+0x18A90B7EC   subs     x20, x20, #0x1       
+0x18A90B7F0   b.ne     0x18a90b790          
+0x18A90B7F4   add      x2, sp, #0x50        
+0x18A90B7F8   add      x3, sp, #0xf8        
+0x18A90B7FC   mov      x0, x26              
+0x18A90B800   mov      w4, #0x10            
+0x18A90B804   bl       0x19004b480          
+0x18A90B808   mov      x20, x0              
+0x18A90B80C   cbnz     x0, 0x18a90b78c      
+0x18A90B810   ldr      x21, [sp, #0x30]     
+0x18A90B814   cbz      x19, 0x18a90b8a8     
+0x18A90B818   mov      x0, x19              
+0x18A90B81C   bl       0x19004b470          
+0x18A90B820   cbz      x0, 0x18a90b8a8      
+0x18A90B824   adrp     x8, 410195           ; 0x1eeb5e000
+0x18A90B828   add      x0, x8, #0x2c8       ; _OBJC_CLASS_$_NSLegacyFilePromiseProvider
+0x18A90B82C   bl       0x19010cc80          
+0x18A90B830   mov      x2, x21              
+0x18A90B834   bl       0x19005ae40          
+0x18A90B838   mov      x20, x0              
+0x18A90B83C   mov      x2, x28              
+0x18A90B840   bl       0x190077600          
+0x18A90B844   adrp     x8, 396066           ; 0x1eb42d000
+0x18A90B848   add      x8, x8, #0xea0       ; _NSFilesPromisePboardType
+0x18A90B84C   ldr      x3, [x8]             
+0x18A90B850   mov      x0, x21              
+0x18A90B854   mov      x2, x19              
+0x18A90B858   bl       0x19007c850          
+0x18A90B85C   adrp     x8, 396066           ; 0x1eb42d000
+0x18A90B860   ldr      x8, [x8, #0xed8]     ; __NSPromiseContentsPboardType
+0x18A90B864   adrp     x9, 360309           ; 0x1e2880000
+0x18A90B868   add      x9, x9, #0x420       
+0x18A90B86C   stp      x8, x9, [sp, #0xe8]  
+0x18A90B870   adrp     x8, 350288           ; 0x1e015b000
+0x18A90B874   ldr      x0, [x8, #0x958]     
+0x18A90B878   add      x2, sp, #0xe8        
+0x18A90B87C   mov      w3, #0x2             
+0x18A90B880   bl       0x190043510          
+0x18A90B884   mov      x2, x0               
+0x18A90B888   mov      x0, x21              
+0x18A90B88C   mov      x3, x20              
+0x18A90B890   bl       0x1900410d0          
+0x18A90B894   mov      x0, x28              
+0x18A90B898   mov      x2, x20              
+0x18A90B89C   bl       0x1900408f0          
+0x18A90B8A0   mov      x0, x20              
+0x18A90B8A4   bl       0x19010ced0          
+0x18A90B8A8   adrp     x8, 351839           ; 0x1e076a000
+0x18A90B8AC   ldr      x0, [x8, #0xb98]     ; _OBJC_CLASS_$_NSDraggingSession@got
+0x18A90B8B0   bl       0x19010cc80          
+0x18A90B8B4   mov      x2, x21              
+0x18A90B8B8   ldp      x3, x4, [sp, #0x38]  
+0x18A90B8BC   mov.16b  v0, v14              
+0x18A90B8C0   mov.16b  v1, v15              
+0x18A90B8C4   mov.16b  v2, v11              
+0x18A90B8C8   mov.16b  v3, v10              
+0x18A90B8CC   ldr      w5, [sp, #0x4c]      
+0x18A90B8D0   bl       0x190019360          
+0x18A90B8D4   mov      x19, x0              
+0x18A90B8D8   cbz      x0, 0x18a90b944      
+0x18A90B8DC   mov      x0, x19              
+0x18A90B8E0   mov      w2, #0x1             
+0x18A90B8E4   bl       0x190073880          
+0x18A90B8E8   mov      x0, x19              
+0x18A90B8EC   mov.16b  v0, v12              
+0x18A90B8F0   mov.16b  v1, v13              
+0x18A90B8F4   bl       0x19007eef0          
+0x18A90B8F8   tbz      w23, #0x0, 0x18a90b908 
+0x18A90B8FC   mov      x0, x19              
+0x18A90B900   mov      x2, x24              
+0x18A90B904   bl       0x19007a3b0          
+0x18A90B908   ldr      x20, [sp, #0x8]      
+0x18A90B90C   mov      x0, x20              
+0x18A90B910   mov      x2, x28              
+0x18A90B914   mov      x3, x21              
+0x18A90B918   bl       0x1900268a0          
+0x18A90B91C   mov      x0, x19              
+0x18A90B920   ldr      w2, [sp, #0x14]      
+0x18A90B924   bl       0x19007ee70          
+0x18A90B928   mov      x0, x19              
+0x18A90B92C   ldp      d0, d1, [sp, #0x18]  
+0x18A90B930   bl       0x19007d240          
+0x18A90B934   mov      x0, x20              
+0x18A90B938   mov      x2, x19              
+0x18A90B93C   ldr      x3, [sp, #0x28]      
+0x18A90B940   bl       0x1900062b0          
+0x18A90B944   mov      x0, x24              
+0x18A90B948   bl       0x19010ced0          
+0x18A90B94C   ldur     x8, [x29, #-0xa8]    
+0x18A90B950   adrp     x9, 350393           ; 0x1e01c4000
+0x18A90B954   ldr      x9, [x9, #0x920]     
+0x18A90B958   ldr      x9, [x9]             
+0x18A90B95C   cmp      x9, x8               
+0x18A90B960   b.ne     0x18a90b998          
+0x18A90B964   mov      x0, x19              
+0x18A90B968   add      sp, sp, #0x210       
+0x18A90B96C   ldp      x29, x30, [sp, #0x90] 
+0x18A90B970   ldp      x20, x19, [sp, #0x80] 
+0x18A90B974   ldp      x22, x21, [sp, #0x70] 
+0x18A90B978   ldp      x24, x23, [sp, #0x60] 
+0x18A90B97C   ldp      x26, x25, [sp, #0x50] 
+0x18A90B980   ldp      x28, x27, [sp, #0x40] 
+0x18A90B984   ldp      d9, d8, [sp, #0x30]  
+0x18A90B988   ldp      d11, d10, [sp, #0x20] 
+0x18A90B98C   ldp      d13, d12, [sp, #0x10] 
+0x18A90B990   ldp      d15, d14, [sp], #0xa0 
+0x18A90B994   retab                         
+0x18A90B998   bl       0x1900f9ac0          
+-[NSToolbarFullScreenContentView gestureRecognizerShouldBegin:]:
+0x18AE98C3C   pacibsp                       
+0x18AE98C40   stp      x20, x19, [sp, #-0x20]! 
+0x18AE98C44   stp      x29, x30, [sp, #0x10] 
+0x18AE98C48   add      x29, sp, #0x10       
+0x18AE98C4C   mov      x20, x2              
+0x18AE98C50   mov      x19, x0              
+0x18AE98C54   adrp     x8, 404025           ; 0x1ed8d1000
+0x18AE98C58   ldrsw    x8, [x8, #0xe8]      
+0x18AE98C5C   add      x0, x0, x8           
+0x18AE98C60   bl       0x19010ce00          
+0x18AE98C64   cmp      x20, x0              
+0x18AE98C68   b.eq     0x18ae98c74          
+0x18AE98C6C   mov      w0, #0x1             
+0x18AE98C70   b        0x18ae98c8c          
+0x18AE98C74   adrp     x8, 404025           ; 0x1ed8d1000
+0x18AE98C78   ldrsw    x8, [x8, #0xfc]      
+0x18AE98C7C   add      x8, x19, x8          
+0x18AE98C80   ldr      d0, [x8]             
+0x18AE98C84   fcmp     d0, #0.0             
+0x18AE98C88   cset     w0, gt               
+0x18AE98C8C   ldp      x29, x30, [sp, #0x10] 
+0x18AE98C90   ldp      x20, x19, [sp], #0x20 
+0x18AE98C94   retab                         
+-[NSToolbarFullScreenContentView _gestureRecognizer:acceptsFirstTouch:event:]:
+0x18AE98CF8   pacibsp                       
+0x18AE98CFC   stp      x22, x21, [sp, #-0x30]! 
+0x18AE98D00   stp      x20, x19, [sp, #0x10] 
+0x18AE98D04   stp      x29, x30, [sp, #0x20] 
+0x18AE98D08   add      x29, sp, #0x20       
+0x18AE98D0C   mov      x20, x4              
+0x18AE98D10   mov      x21, x3              
+0x18AE98D14   mov      x22, x2              
+0x18AE98D18   mov      x19, x0              
+0x18AE98D1C   adrp     x8, 404025           ; 0x1ed8d1000
+0x18AE98D20   ldrsw    x8, [x8, #0xec]      
+0x18AE98D24   add      x0, x0, x8           
+0x18AE98D28   bl       0x19010ce00          
+0x18AE98D2C   cmp      x22, x0              
+0x18AE98D30   b.eq     0x18ae98d68          
+0x18AE98D34   mov      x0, x21              
+0x18AE98D38   mov      x1, x20              
+0x18AE98D3C   bl       "-[NSTouch _synthesizedLeftMouseDownEventFromTouchEvent:]" 
+0x18AE98D40   mov      x2, x0               
+0x18AE98D44   mov      x0, x19              
+0x18AE98D48   ldp      x29, x30, [sp, #0x20] 
+0x18AE98D4C   ldp      x20, x19, [sp, #0x10] 
+0x18AE98D50   ldp      x22, x21, [sp], #0x30 
+0x18AE98D54   autibsp                       
+0x18AE98D58   eor      x16, x30, x30, lsl #1 
+0x18AE98D5C   tbz      x16, #0x3e, 0x18ae98d64 
+0x18AE98D60   brk      #0xc471              
+0x18AE98D64   b        0x19003e770          
+0x18AE98D68   mov      w0, #0x1             
+0x18AE98D6C   ldp      x29, x30, [sp, #0x20] 
+0x18AE98D70   ldp      x20, x19, [sp, #0x10] 
+0x18AE98D74   ldp      x22, x21, [sp], #0x30 
+0x18AE98D78   retab                         
+-[NSToolbarFullScreenContentView gestureRecognizer:shouldRequireFailureOfGestureRecognizer:]:
+0x18AE98D7C   pacibsp                       
+0x18AE98D80   stp      x22, x21, [sp, #-0x30]! 
+0x18AE98D84   stp      x20, x19, [sp, #0x10] 
+0x18AE98D88   stp      x29, x30, [sp, #0x20] 
+0x18AE98D8C   add      x29, sp, #0x20       
+0x18AE98D90   mov      x21, x2              
+0x18AE98D94   mov      x19, x0              
+0x18AE98D98   mov      x0, x3               
+0x18AE98D9C   bl       0x19008d340          
+0x18AE98DA0   mov      x20, x0              
+0x18AE98DA4   adrp     x8, 404025           ; 0x1ed8d1000
+0x18AE98DA8   ldrsw    x8, [x8, #0xec]      
+0x18AE98DAC   add      x0, x19, x8          
+0x18AE98DB0   bl       0x19010ce00          
+0x18AE98DB4   cmp      x21, x0              
+0x18AE98DB8   ccmp     x20, x19, #0x4, eq   
+0x18AE98DBC   b.ne     0x18ae98dd4          
+0x18AE98DC0   mov      w0, #0x0             
+0x18AE98DC4   ldp      x29, x30, [sp, #0x20] 
+0x18AE98DC8   ldp      x20, x19, [sp, #0x10] 
+0x18AE98DCC   ldp      x22, x21, [sp], #0x30 
+0x18AE98DD0   retab                         
+0x18AE98DD4   mov      x0, x20              
+0x18AE98DD8   mov      x2, x19              
+0x18AE98DDC   ldp      x29, x30, [sp, #0x20] 
+0x18AE98DE0   ldp      x20, x19, [sp, #0x10] 
+0x18AE98DE4   ldp      x22, x21, [sp], #0x30 
+0x18AE98DE8   autibsp                       
+0x18AE98DEC   eor      x16, x30, x30, lsl #1 
+0x18AE98DF0   tbz      x16, #0x3e, 0x18ae98df8 
+0x18AE98DF4   brk      #0xc471              
+0x18AE98DF8   b        0x19005e550          
+-[NSToolbarFullScreenContentView _handleTileDragGestureRecognizer:]:
+0x18AE98DFC   pacibsp                       
+0x18AE98E00   stp      d9, d8, [sp, #-0x30]! 
+0x18AE98E04   stp      x20, x19, [sp, #0x10] 
+0x18AE98E08   stp      x29, x30, [sp, #0x20] 
+0x18AE98E0C   add      x29, sp, #0x20       
+0x18AE98E10   mov      x19, x2              
+0x18AE98E14   mov      x20, x0              
+0x18AE98E18   mov      x0, x2               
+0x18AE98E1C   bl       0x190085730          
+0x18AE98E20   cmp      x0, #0x1             
+0x18AE98E24   b.ne     0x18ae98e44          
+0x18AE98E28   mov      x0, x20              
+0x18AE98E2C   bl       0x190048d60          
+0x18AE98E30   bl       0x190049e60          
+0x18AE98E34   bl       0x190084a80          
+0x18AE98E38   bl       0x190064560          
+0x18AE98E3C   bl       0x19005f7b0          
+0x18AE98E40   tbz      w0, #0x0, 0x18ae98e54 
+0x18AE98E44   ldp      x29, x30, [sp, #0x20] 
+0x18AE98E48   ldp      x20, x19, [sp, #0x10] 
+0x18AE98E4C   ldp      d9, d8, [sp], #0x30  
+0x18AE98E50   retab                         
+0x18AE98E54   mov      x0, x20              
+0x18AE98E58   bl       0x19008e700          
+0x18AE98E5C   mov      x20, x0              
+0x18AE98E60   mov      x0, x19              
+0x18AE98E64   mov      x2, #0x0             
+0x18AE98E68   bl       0x1900627c0          
+0x18AE98E6C   mov.16b  v8, v0               
+0x18AE98E70   mov.16b  v9, v1               
+0x18AE98E74   mov      x0, x19              
+0x18AE98E78   bl       0x190064610          
+0x18AE98E7C   mov      x2, x0               
+0x18AE98E80   mov      x0, x20              
+0x18AE98E84   mov.16b  v0, v8               
+0x18AE98E88   mov.16b  v1, v9               
+0x18AE98E8C   ldp      x29, x30, [sp, #0x20] 
+0x18AE98E90   ldp      x20, x19, [sp, #0x10] 
+0x18AE98E94   ldp      d9, d8, [sp], #0x30  
+0x18AE98E98   autibsp                       
+0x18AE98E9C   eor      x16, x30, x30, lsl #1 
+0x18AE98EA0   tbz      x16, #0x3e, 0x18ae98ea8 
+0x18AE98EA4   brk      #0xc471              
+0x18AE98EA8   b        0x1900055a0          
+-[_NSPopoverDismissalGestureRecognizer _trackTouchOfRecognizer:]:
+0x18AFE68C0   pacibsp                       
+0x18AFE68C4   stp      d9, d8, [sp, #-0x40]! 
+0x18AFE68C8   stp      x22, x21, [sp, #0x10] 
+0x18AFE68CC   stp      x20, x19, [sp, #0x20] 
+0x18AFE68D0   stp      x29, x30, [sp, #0x30] 
+0x18AFE68D4   add      x29, sp, #0x30       
+0x18AFE68D8   mov      x20, x2              
+0x18AFE68DC   mov      x19, x0              
+0x18AFE68E0   mov      x0, x2               
+0x18AFE68E4   bl       0x190085730          
+0x18AFE68E8   adrp     x8, 403691           ; 0x1ed8d1000
+0x18AFE68EC   ldrsw    x21, [x8, #0xde0]    
+0x18AFE68F0   cmp      x0, #0x1             
+0x18AFE68F4   b.ne     0x18afe6900          
+0x18AFE68F8   strb     wzr, [x19, x21]      
+0x18AFE68FC   b        0x18afe6908          
+0x18AFE6900   ldrb     w8, [x19, x21]       
+0x18AFE6904   tbnz     w8, #0x0, 0x18afe6940 
+0x18AFE6908   mov      x0, x20              
+0x18AFE690C   mov      x2, #0x0             
+0x18AFE6910   bl       0x190033950          
+0x18AFE6914   mov.16b  v8, v0               
+0x18AFE6918   mov.16b  v9, v1               
+0x18AFE691C   mov      x0, x20              
+0x18AFE6920   mov      x2, #0x0             
+0x18AFE6924   bl       0x1900627c0          
+0x18AFE6928   adrp     x8, 350085           ; 0x1e076b000
+0x18AFE692C   ldr      x0, [x8, #0xf0]      ; _OBJC_CLASS_$_NSPanGestureRecognizer@got
+0x18AFE6930   fsub     d0, d0, d8           
+0x18AFE6934   fsub     d1, d1, d9           
+0x18AFE6938   bl       0x190037050          
+0x18AFE693C   strb     w0, [x19, x21]       
+0x18AFE6940   mov      x0, x20              
+0x18AFE6944   bl       0x190085730          
+0x18AFE6948   cmp      x0, #0x3             
+0x18AFE694C   b.ne     0x18afe6998          
+0x18AFE6950   ldrb     w8, [x19, x21]       
+0x18AFE6954   tbnz     w8, #0x0, 0x18afe6998 
+0x18AFE6958   adrp     x8, 403691           ; 0x1ed8d1000
+0x18AFE695C   ldrsw    x8, [x8, #0xddc]     
+0x18AFE6960   add      x8, x19, x8          
+0x18AFE6964   ldr      x0, [x8]             
+0x18AFE6968   cbz      x0, 0x18afe6998      
+0x18AFE696C   mov      x1, x0               
+0x18AFE6970   ldr      x2, [x1, #0x10]!     
+0x18AFE6974   ldp      x29, x30, [sp, #0x30] 
+0x18AFE6978   ldp      x20, x19, [sp, #0x20] 
+0x18AFE697C   ldp      x22, x21, [sp, #0x10] 
+0x18AFE6980   ldp      d9, d8, [sp], #0x40  
+0x18AFE6984   autibsp                       
+0x18AFE6988   eor      x16, x30, x30, lsl #1 
+0x18AFE698C   tbz      x16, #0x3e, 0x18afe6994 
+0x18AFE6990   brk      #0xc471              
+0x18AFE6994   braa     x2, x1               
+0x18AFE6998   ldp      x29, x30, [sp, #0x30] 
+0x18AFE699C   ldp      x20, x19, [sp, #0x20] 
+0x18AFE69A0   ldp      x22, x21, [sp, #0x10] 
+0x18AFE69A4   ldp      d9, d8, [sp], #0x40  
+0x18AFE69A8   retab                         
+-[_NSPopoverDismissalGestureRecognizer canPreventGestureRecognizer:]:
+0x18AFE69AC   mov      w0, #0x0             
+0x18AFE69B0   ret                           
+-[_NSPopoverDismissalGestureRecognizer canBePreventedByGestureRecognizer:]:
+0x18AFE69B4   mov      w0, #0x0             
+0x18AFE69B8   ret                           
+-[NSPopover _updateDismissalGestureRecognizers]:
+0x18AFE83D0   pacibsp                       
+0x18AFE83D4   sub      sp, sp, #0x130       
+0x18AFE83D8   stp      x24, x23, [sp, #0xf0] 
+0x18AFE83DC   stp      x22, x21, [sp, #0x100] 
+0x18AFE83E0   stp      x20, x19, [sp, #0x110] 
+0x18AFE83E4   stp      x29, x30, [sp, #0x120] 
+0x18AFE83E8   add      x29, sp, #0x120      
+0x18AFE83EC   mov      x19, x0              
+0x18AFE83F0   adrp     x8, 348636           ; 0x1e01c4000
+0x18AFE83F4   ldr      x8, [x8, #0x920]     
+0x18AFE83F8   ldr      x8, [x8]             
+0x18AFE83FC   stur     x8, [x29, #-0x38]    
+0x18AFE8400   bl       0x19005e570          
+0x18AFE8404   cbz      w0, 0x18afe844c      
+0x18AFE8408   ldur     x8, [x29, #-0x38]    
+0x18AFE840C   adrp     x9, 348636           ; 0x1e01c4000
+0x18AFE8410   ldr      x9, [x9, #0x920]     
+0x18AFE8414   ldr      x9, [x9]             
+0x18AFE8418   cmp      x9, x8               
+0x18AFE841C   b.ne     0x18afe85e8          
+0x18AFE8420   mov      x0, x19              
+0x18AFE8424   ldp      x29, x30, [sp, #0x120] 
+0x18AFE8428   ldp      x20, x19, [sp, #0x110] 
+0x18AFE842C   ldp      x22, x21, [sp, #0x100] 
+0x18AFE8430   ldp      x24, x23, [sp, #0xf0] 
+0x18AFE8434   add      sp, sp, #0x130       
+0x18AFE8438   autibsp                       
+0x18AFE843C   eor      x16, x30, x30, lsl #1 
+0x18AFE8440   tbz      x16, #0x3e, 0x18afe8448 
+0x18AFE8444   brk      #0xc471              
+0x18AFE8448   b        0x1900272f0          
+0x18AFE844C   adrp     x8, 403689           ; 0x1ed8d1000
+0x18AFE8450   ldrsw    x8, [x8, #0xe04]     
+0x18AFE8454   add      x21, x19, x8         
+0x18AFE8458   ldr      x20, [x21]           
+0x18AFE845C   adrp     x8, 394304           ; 0x1eb428000
+0x18AFE8460   ldrsw    x8, [x8, #0xbd8]     
+0x18AFE8464   add      x8, x19, x8          
+0x18AFE8468   ldr      x0, [x8]             
+0x18AFE846C   bl       0x19008e700          
+0x18AFE8470   mov      x1, x0               
+0x18AFE8474   add      x8, sp, #0x40        
+0x18AFE8478   adrp     x16, 348636          ; 0x1e01c4000
+0x18AFE847C   ldr      x16, [x16, #0x900]   
+0x18AFE8480   mov      x17, x8              
+0x18AFE8484   movk     x17, #0x6ae1, lsl #48 
+0x18AFE8488   pacda    x16, x17             
+0x18AFE848C   str      x16, [sp, #0x40]     
+0x18AFE8490   adrp     x9, 2053             ; 0x18b7ed000
+0x18AFE8494   ldr      d0, [x9, #0x570]     
+0x18AFE8498   str      d0, [sp, #0x48]      
+0x18AFE849C   add      x8, x8, #0x10        
+0x18AFE84A0   adrp     x16, 0               ; 0x18afe8000
+0x18AFE84A4   add      x16, x16, #0x5ec     ; ___47-[NSPopover _updateDismissalGestureRecognizers]_block_invoke
+0x18AFE84A8   pacia    x16, x8              
+0x18AFE84AC   adrp     x8, 358464           ; 0x1e2828000
+0x18AFE84B0   add      x8, x8, #0x6d8       ; ___block_descriptor_40_e8_32o_e43_"_NSPopoverDismissalGestureRecognizer"8?0l
+0x18AFE84B4   stp      x16, x8, [sp, #0x50] 
+0x18AFE84B8   str      x19, [sp, #0x60]     
+0x18AFE84BC   add      x2, sp, #0x40        
+0x18AFE84C0   mov      x0, x20              
+0x18AFE84C4   bl       __NSPopoverUpdateDismissalRecognizers 
+0x18AFE84C8   mov      x20, x0              
+0x18AFE84CC   ldr      x0, [x21]            
+0x18AFE84D0   bl       0x19010ced0          
+0x18AFE84D4   mov      x0, x20              
+0x18AFE84D8   bl       0x19010cee0          
+0x18AFE84DC   str      x0, [x21]            
+0x18AFE84E0   mov      x0, x19              
+0x18AFE84E4   bl       0x1900276f0          
+0x18AFE84E8   mov      x0, x19              
+0x18AFE84EC   bl       0x190044db0          
+0x18AFE84F0   cmp      x0, #0x1             
+0x18AFE84F4   b.ne     0x18afe85b8          
+0x18AFE84F8   movi.2d  v0, #0000000000000000 
+0x18AFE84FC   stp      q0, q0, [sp, #0x20]  
+0x18AFE8500   stp      q0, q0, [sp]         
+0x18AFE8504   adrp     x8, 403705           ; 0x1ed8e1000
+0x18AFE8508   add      x8, x8, #0xbb8       ; _NSApp
+0x18AFE850C   ldr      x0, [x8]             
+0x18AFE8510   bl       0x19008ee40          
+0x18AFE8514   mov      x20, x0              
+0x18AFE8518   mov      x2, sp               
+0x18AFE851C   add      x3, sp, #0x68        
+0x18AFE8520   mov      w4, #0x10            
+0x18AFE8524   bl       0x19004b480          
+0x18AFE8528   cbz      x0, 0x18afe858c      
+0x18AFE852C   mov      x21, x0              
+0x18AFE8530   ldr      x8, [sp, #0x10]      
+0x18AFE8534   ldr      x22, [x8]            
+0x18AFE8538   mov      x23, #0x0            
+0x18AFE853C   ldr      x8, [sp, #0x10]      
+0x18AFE8540   ldr      x8, [x8]             
+0x18AFE8544   cmp      x8, x22              
+0x18AFE8548   b.eq     0x18afe8554          
+0x18AFE854C   mov      x0, x20              
+0x18AFE8550   bl       0x19010cd80          
+0x18AFE8554   ldr      x8, [sp, #0x8]       
+0x18AFE8558   ldr      x2, [x8, x23, lsl #3] 
+0x18AFE855C   mov      x0, x19              
+0x18AFE8560   bl       0x190003160          
+0x18AFE8564   add      x23, x23, #0x1       
+0x18AFE8568   subs     x21, x21, #0x1       
+0x18AFE856C   b.ne     0x18afe853c          
+0x18AFE8570   mov      x2, sp               
+0x18AFE8574   add      x3, sp, #0x68        
+0x18AFE8578   mov      x0, x20              
+0x18AFE857C   mov      w4, #0x10            
+0x18AFE8580   bl       0x19004b480          
+0x18AFE8584   mov      x21, x0              
+0x18AFE8588   cbnz     x0, 0x18afe8538      
+0x18AFE858C   adrp     x8, 348545           ; 0x1e0169000
+0x18AFE8590   ldr      x0, [x8, #0xd28]     
+0x18AFE8594   bl       0x19004cd90          
+0x18AFE8598   adrp     x8, 436456           ; 0x1f58d0000
+0x18AFE859C   add      x3, x8, #0x700       
+0x18AFE85A0   adrp     x8, 394317           ; 0x1eb435000
+0x18AFE85A4   add      x8, x8, #0xc28       ; _NSWindowDidOrderOnScreenNotification
+0x18AFE85A8   ldr      x4, [x8]             
+0x18AFE85AC   mov      x2, x19              
+0x18AFE85B0   mov      x5, #0x0             
+0x18AFE85B4   bl       0x190040980          
+0x18AFE85B8   ldur     x8, [x29, #-0x38]    
+0x18AFE85BC   adrp     x9, 348636           ; 0x1e01c4000
+0x18AFE85C0   ldr      x9, [x9, #0x920]     
+0x18AFE85C4   ldr      x9, [x9]             
+0x18AFE85C8   cmp      x9, x8               
+0x18AFE85CC   b.ne     0x18afe85e8          
+0x18AFE85D0   ldp      x29, x30, [sp, #0x120] 
+0x18AFE85D4   ldp      x20, x19, [sp, #0x110] 
+0x18AFE85D8   ldp      x22, x21, [sp, #0x100] 
+0x18AFE85DC   ldp      x24, x23, [sp, #0xf0] 
+0x18AFE85E0   add      sp, sp, #0x130       
+0x18AFE85E4   retab                         
+0x18AFE85E8   bl       0x1900f9ac0          
+___47-[NSPopover _updateDismissalGestureRecognizers]_block_invoke:
+0x18AFE85EC   pacibsp                       
+0x18AFE85F0   stp      x29, x30, [sp, #-0x10]! 
+0x18AFE85F4   mov      x29, sp              
+0x18AFE85F8   ldr      x0, [x0, #0x20]      
+0x18AFE85FC   bl       0x190020e60          
+0x18AFE8600   ldp      x29, x30, [sp], #0x10 
+0x18AFE8604   autibsp                       
+0x18AFE8608   eor      x16, x30, x30, lsl #1 
+0x18AFE860C   tbz      x16, #0x3e, 0x18afe8614 
+0x18AFE8610   brk      #0xc471              
+0x18AFE8614   b        0x19010ccc0          
+-[NSPopover _addOtherWindowDismissalRecognizerIfNeeded:]:
+0x18AFE8618   pacibsp                       
+0x18AFE861C   sub      sp, sp, #0x1e0       
+0x18AFE8620   stp      x28, x27, [sp, #0x190] 
+0x18AFE8624   stp      x24, x23, [sp, #0x1a0] 
+0x18AFE8628   stp      x22, x21, [sp, #0x1b0] 
+0x18AFE862C   stp      x20, x19, [sp, #0x1c0] 
+0x18AFE8630   stp      x29, x30, [sp, #0x1d0] 
+0x18AFE8634   add      x29, sp, #0x1d0      
+0x18AFE8638   mov      x20, x2              
+0x18AFE863C   mov      x19, x0              
+0x18AFE8640   adrp     x8, 348636           ; 0x1e01c4000
+0x18AFE8644   ldr      x8, [x8, #0x920]     
+0x18AFE8648   ldr      x8, [x8]             
+0x18AFE864C   stur     x8, [x29, #-0x48]    
+0x18AFE8650   adrp     x8, 350083           ; 0x1e076b000
+0x18AFE8654   ldr      x0, [x8, #0xfd8]     ; (null)@got
+0x18AFE8658   bl       0x19010ce70          
+0x18AFE865C   mov      x1, x0               
+0x18AFE8660   mov      x0, x20              
+0x18AFE8664   bl       0x19010ce80          
+0x18AFE8668   tbnz     w0, #0x0, 0x18afe881c 
+0x18AFE866C   mov      x0, x20              
+0x18AFE8670   bl       0x1900602c0          
+0x18AFE8674   cbz      w0, 0x18afe881c      
+0x18AFE8678   mov      x0, x20              
+0x18AFE867C   bl       0x190057720          
+0x18AFE8680   tbnz     w0, #0x0, 0x18afe881c 
+0x18AFE8684   mov      x0, x20              
+0x18AFE8688   bl       __NSPopoverEventInWindowClosesOtherPopovers 
+0x18AFE868C   cbz      w0, 0x18afe881c      
+0x18AFE8690   movi.2d  v0, #0000000000000000 
+0x18AFE8694   stp      q0, q0, [sp, #0x60]  
+0x18AFE8698   stp      q0, q0, [sp, #0x40]  
+0x18AFE869C   adrp     x8, 403689           ; 0x1ed8d1000
+0x18AFE86A0   ldrsw    x8, [x8, #0xe04]     
+0x18AFE86A4   add      x8, x19, x8          
+0x18AFE86A8   ldr      x21, [x8]            
+0x18AFE86AC   add      x2, sp, #0x40        
+0x18AFE86B0   sub      x3, x29, #0xc8       
+0x18AFE86B4   mov      x0, x21              
+0x18AFE86B8   mov      w4, #0x10            
+0x18AFE86BC   bl       0x19004b480          
+0x18AFE86C0   cbz      x0, 0x18afe872c      
+0x18AFE86C4   mov      x22, x0              
+0x18AFE86C8   ldr      x8, [sp, #0x50]      
+0x18AFE86CC   ldr      x23, [x8]            
+0x18AFE86D0   mov      x24, #0x0            
+0x18AFE86D4   ldr      x8, [sp, #0x50]      
+0x18AFE86D8   ldr      x8, [x8]             
+0x18AFE86DC   cmp      x8, x23              
+0x18AFE86E0   b.eq     0x18afe86ec          
+0x18AFE86E4   mov      x0, x21              
+0x18AFE86E8   bl       0x19010cd80          
+0x18AFE86EC   ldr      x8, [sp, #0x48]      
+0x18AFE86F0   ldr      x0, [x8, x24, lsl #3] 
+0x18AFE86F4   bl       0x19008d340          
+0x18AFE86F8   bl       0x19008e700          
+0x18AFE86FC   cmp      x0, x20              
+0x18AFE8700   b.eq     0x18afe881c          
+0x18AFE8704   add      x24, x24, #0x1       
+0x18AFE8708   subs     x22, x22, #0x1       
+0x18AFE870C   b.ne     0x18afe86d4          
+0x18AFE8710   add      x2, sp, #0x40        
+0x18AFE8714   sub      x3, x29, #0xc8       
+0x18AFE8718   mov      x0, x21              
+0x18AFE871C   mov      w4, #0x10            
+0x18AFE8720   bl       0x19004b480          
+0x18AFE8724   mov      x22, x0              
+0x18AFE8728   cbnz     x0, 0x18afe86d0      
+0x18AFE872C   mov      x0, x19              
+0x18AFE8730   bl       0x190022440          
+0x18AFE8734   mov      x21, x0              
+0x18AFE8738   movi.2d  v0, #0000000000000000 
+0x18AFE873C   stp      q0, q0, [sp]         
+0x18AFE8740   stp      q0, q0, [sp, #0x20]  
+0x18AFE8744   mov      x2, sp               
+0x18AFE8748   add      x3, sp, #0x88        
+0x18AFE874C   mov      w4, #0x10            
+0x18AFE8750   bl       0x19004b480          
+0x18AFE8754   cbz      x0, 0x18afe87c0      
+0x18AFE8758   mov      x22, x0              
+0x18AFE875C   ldr      x8, [sp, #0x10]      
+0x18AFE8760   ldr      x23, [x8]            
+0x18AFE8764   mov      x24, #0x0            
+0x18AFE8768   ldr      x8, [sp, #0x10]      
+0x18AFE876C   ldr      x8, [x8]             
+0x18AFE8770   cmp      x8, x23              
+0x18AFE8774   b.eq     0x18afe8780          
+0x18AFE8778   mov      x0, x21              
+0x18AFE877C   bl       0x19010cd80          
+0x18AFE8780   ldr      x8, [sp, #0x8]       
+0x18AFE8784   ldr      x0, [x8, x24, lsl #3] 
+0x18AFE8788   bl       0x19008d340          
+0x18AFE878C   bl       0x19008e700          
+0x18AFE8790   cmp      x0, x20              
+0x18AFE8794   b.eq     0x18afe881c          
+0x18AFE8798   add      x24, x24, #0x1       
+0x18AFE879C   subs     x22, x22, #0x1       
+0x18AFE87A0   b.ne     0x18afe8768          
+0x18AFE87A4   mov      x2, sp               
+0x18AFE87A8   add      x3, sp, #0x88        
+0x18AFE87AC   mov      x0, x21              
+0x18AFE87B0   mov      w4, #0x10            
+0x18AFE87B4   bl       0x19004b480          
+0x18AFE87B8   mov      x22, x0              
+0x18AFE87BC   cbnz     x0, 0x18afe8764      
+0x18AFE87C0   mov      x0, x19              
+0x18AFE87C4   bl       0x190020e60          
+0x18AFE87C8   mov      x22, x0              
+0x18AFE87CC   mov      x0, x20              
+0x18AFE87D0   bl       0x190006b10          
+0x18AFE87D4   mov      x2, x22              
+0x18AFE87D8   bl       0x190040500          
+0x18AFE87DC   cbz      x21, 0x18afe87f0     
+0x18AFE87E0   mov      x0, x21              
+0x18AFE87E4   mov      x2, x22              
+0x18AFE87E8   bl       0x190043440          
+0x18AFE87EC   b        0x18afe8808          
+0x18AFE87F0   str      x22, [sp, #0x80]     
+0x18AFE87F4   adrp     x8, 348531           ; 0x1e015b000
+0x18AFE87F8   ldr      x0, [x8, #0x958]     
+0x18AFE87FC   add      x2, sp, #0x80        
+0x18AFE8800   mov      w3, #0x1             
+0x18AFE8804   bl       0x190043510          
+0x18AFE8808   mov      x2, x0               
+0x18AFE880C   mov      x0, x19              
+0x18AFE8810   bl       0x19002e940          
+0x18AFE8814   mov      x0, x22              
+0x18AFE8818   bl       0x19010ced0          
+0x18AFE881C   ldur     x8, [x29, #-0x48]    
+0x18AFE8820   adrp     x9, 348636           ; 0x1e01c4000
+0x18AFE8824   ldr      x9, [x9, #0x920]     
+0x18AFE8828   ldr      x9, [x9]             
+0x18AFE882C   cmp      x9, x8               
+0x18AFE8830   b.ne     0x18afe8850          
+0x18AFE8834   ldp      x29, x30, [sp, #0x1d0] 
+0x18AFE8838   ldp      x20, x19, [sp, #0x1c0] 
+0x18AFE883C   ldp      x22, x21, [sp, #0x1b0] 
+0x18AFE8840   ldp      x24, x23, [sp, #0x1a0] 
+0x18AFE8844   ldp      x28, x27, [sp, #0x190] 
+0x18AFE8848   add      sp, sp, #0x1e0       
+0x18AFE884C   retab                         
+0x18AFE8850   bl       0x1900f9ac0          
+-[NSPopover _removeOtherWindowDismissalRecognizers]:
+0x18AFE8894   pacibsp                       
+0x18AFE8898   stp      x20, x19, [sp, #-0x20]! 
+0x18AFE889C   stp      x29, x30, [sp, #0x10] 
+0x18AFE88A0   add      x29, sp, #0x10       
+0x18AFE88A4   mov      x19, x0              
+0x18AFE88A8   adrp     x8, 348545           ; 0x1e0169000
+0x18AFE88AC   ldr      x0, [x8, #0xd28]     
+0x18AFE88B0   bl       0x19004cd90          
+0x18AFE88B4   adrp     x8, 394317           ; 0x1eb435000
+0x18AFE88B8   add      x8, x8, #0xc28       ; _NSWindowDidOrderOnScreenNotification
+0x18AFE88BC   ldr      x3, [x8]             
+0x18AFE88C0   mov      x2, x19              
+0x18AFE88C4   mov      x4, #0x0             
+0x18AFE88C8   bl       0x19006d970          
+0x18AFE88CC   mov      x0, x19              
+0x18AFE88D0   bl       0x190022440          
+0x18AFE88D4   bl       __NSGestureRecognizersRemove 
+0x18AFE88D8   mov      x0, x19              
+0x18AFE88DC   mov      x2, #0x0             
+0x18AFE88E0   ldp      x29, x30, [sp, #0x10] 
+0x18AFE88E4   ldp      x20, x19, [sp], #0x20 
+0x18AFE88E8   autibsp                       
+0x18AFE88EC   eor      x16, x30, x30, lsl #1 
+0x18AFE88F0   tbz      x16, #0x3e, 0x18afe88f8 
+0x18AFE88F4   brk      #0xc471              
+0x18AFE88F8   b        0x19002e940          
+-[NSDraggingSession startAtSignificantMovement]:
+0x18B0247F0   ldrb     w8, [x0, #0x59]      
+0x18B0247F4   and      w0, w8, #0x1         
+0x18B0247F8   ret                           
+-[NSDraggingSession resumeLocation]:
+0x18B024804   pacibsp                       
+0x18B024808   sub      sp, sp, #0x20        
+0x18B02480C   stp      x29, x30, [sp, #0x10] 
+0x18B024810   add      x29, sp, #0x10       
+0x18B024814   mov      x8, x0               
+0x18B024818   mov      x0, sp               
+0x18B02481C   add      x1, x8, #0x90        
+0x18B024820   mov      w2, #0x10            
+0x18B024824   mov      w3, #0x1             
+0x18B024828   mov      w4, #0x0             
+0x18B02482C   bl       0x19010cd30          
+0x18B024830   ldp      d0, d1, [sp]         
+0x18B024834   ldp      x29, x30, [sp, #0x10] 
+0x18B024838   add      sp, sp, #0x20        
+0x18B02483C   retab                         
+-[NSDragContextMenuController _dismissMenuAndContinueDragging]:
+0x18B070BB4   pacibsp                       
+0x18B070BB8   stp      x20, x19, [sp, #-0x20]! 
+0x18B070BBC   stp      x29, x30, [sp, #0x10] 
+0x18B070BC0   add      x29, sp, #0x10       
+0x18B070BC4   mov      x19, x0              
+0x18B070BC8   mov      w20, #0x1            
+0x18B070BCC   strb     w20, [x0, #0x70]     
+0x18B070BD0   ldr      x0, [x0, #0x50]      
+0x18B070BD4   bl       0x19005d700          
+0x18B070BD8   ldr      x0, [x19, #0x18]     
+0x18B070BDC   mov      x2, #0x0             
+0x18B070BE0   bl       0x1900300f0          
+0x18B070BE4   str      x20, [x19, #0x10]    
+0x18B070BE8   ldr      x0, [x19, #0x80]     
+0x18B070BEC   cbz      x0, 0x18b070c08      
+0x18B070BF0   mov      x8, x0               
+0x18B070BF4   ldr      x9, [x8, #0x10]!     
+0x18B070BF8   blraa    x9, x8               
+0x18B070BFC   ldr      x0, [x19, #0x80]     
+0x18B070C00   str      xzr, [x19, #0x80]    
+0x18B070C04   bl       0x19010ced0          
+0x18B070C08   ldr      x0, [x19, #0x60]     
+0x18B070C0C   mov      w2, #0x1             
+0x18B070C10   bl       0x19004ec10          
+0x18B070C14   ldr      x0, [x19, #0x60]     
+0x18B070C18   str      xzr, [x19, #0x60]    
+0x18B070C1C   bl       0x19010ced0          
+0x18B070C20   ldr      x0, [x19, #0x68]     
+0x18B070C24   str      xzr, [x19, #0x68]    
+0x18B070C28   ldp      x29, x30, [sp, #0x10] 
+0x18B070C2C   ldp      x20, x19, [sp], #0x20 
+0x18B070C30   autibsp                       
+0x18B070C34   eor      x16, x30, x30, lsl #1 
+0x18B070C38   tbz      x16, #0x3e, 0x18b070c40 
+0x18B070C3C   brk      #0xc471              
+0x18B070C40   b        0x19010ced0          
+-[NSDragContextMenuController menuTrackingSession:willDismissMenuToYield:]:
+0x18B070E18   pacibsp                       
+0x18B070E1C   stp      x24, x23, [sp, #-0x40]! 
+0x18B070E20   stp      x22, x21, [sp, #0x10] 
+0x18B070E24   stp      x20, x19, [sp, #0x20] 
+0x18B070E28   stp      x29, x30, [sp, #0x30] 
+0x18B070E2C   add      x29, sp, #0x30       
+0x18B070E30   mov      x21, x3              
+0x18B070E34   mov      x20, x0              
+0x18B070E38   ldrb     w23, [x0, #0x70]     
+0x18B070E3C   bl       0x19004d4e0          
+0x18B070E40   bl       0x19010cd10          
+0x18B070E44   mov      x19, x0              
+0x18B070E48   adrp     x8, 436353           ; 0x1f58f1000
+0x18B070E4C   add      x1, x8, #0x100       
+0x18B070E50   bl       0x19010cea0          
+0x18B070E54   mov      x22, x0              
+0x18B070E58   mov      x0, x19              
+0x18B070E5C   bl       0x19010ced0          
+0x18B070E60   tbz      w22, #0x0, 0x18b070eac 
+0x18B070E64   orr      w21, w21, w23        
+0x18B070E68   mov      x0, x20              
+0x18B070E6C   bl       0x19004d4e0          
+0x18B070E70   bl       0x19010cd10          
+0x18B070E74   mov      x19, x0              
+0x18B070E78   and      w3, w21, #0x1        
+0x18B070E7C   mov      x2, x20              
+0x18B070E80   bl       0x19004f910          
+0x18B070E84   mov      x0, x19              
+0x18B070E88   ldp      x29, x30, [sp, #0x30] 
+0x18B070E8C   ldp      x20, x19, [sp, #0x20] 
+0x18B070E90   ldp      x22, x21, [sp, #0x10] 
+0x18B070E94   ldp      x24, x23, [sp], #0x40 
+0x18B070E98   autibsp                       
+0x18B070E9C   eor      x16, x30, x30, lsl #1 
+0x18B070EA0   tbz      x16, #0x3e, 0x18b070ea8 
+0x18B070EA4   brk      #0xc471              
+0x18B070EA8   b        0x19010ced0          
+0x18B070EAC   ldp      x29, x30, [sp, #0x30] 
+0x18B070EB0   ldp      x20, x19, [sp, #0x20] 
+0x18B070EB4   ldp      x22, x21, [sp, #0x10] 
+0x18B070EB8   ldp      x24, x23, [sp], #0x40 
+0x18B070EBC   retab                         
+0x18B070EC0   b        0x18b070ec4          
+0x18B070EC4   mov      x20, x0              
+0x18B070EC8   mov      x0, x19              
+0x18B070ECC   bl       0x19010ced0          
+0x18B070ED0   mov      x0, x20              
+0x18B070ED4   bl       0x1900f84e0          
+_$s6AppKit19NSCoreViewResponderC38platformGlobalWindowDragPreventionPath13underTitlebar7SwiftUI0K0VSgSb_tF:
+0x18B2BC5D0   pacibsp                       
+0x18B2BC5D4   sub      sp, sp, #0x50        
+0x18B2BC5D8   stp      x20, x19, [sp, #0x30] 
+0x18B2BC5DC   stp      x29, x30, [sp, #0x40] 
+0x18B2BC5E0   add      x29, sp, #0x40       
+0x18B2BC5E4   mov      x19, x8              
+0x18B2BC5E8   add      x8, sp, #0x8         
+0x18B2BC5EC   bl       0x18b2bc614          
+0x18B2BC5F0   ldur     q0, [sp, #0x8]       
+0x18B2BC5F4   ldur     q1, [sp, #0x18]      
+0x18B2BC5F8   stp      q0, q1, [x19]        
+0x18B2BC5FC   ldrb     w8, [sp, #0x28]      
+0x18B2BC600   strb     w8, [x19, #0x20]     
+0x18B2BC604   ldp      x29, x30, [sp, #0x40] 
+0x18B2BC608   ldp      x20, x19, [sp, #0x30] 
+0x18B2BC60C   add      sp, sp, #0x50        
+0x18B2BC610   retab                         
+0x18B2BC614   pacibsp                       
+0x18B2BC618   stp      d11, d10, [sp, #-0x80]! 
+0x18B2BC61C   stp      d9, d8, [sp, #0x10]  
+0x18B2BC620   stp      x28, x27, [sp, #0x20] 
+0x18B2BC624   stp      x26, x25, [sp, #0x30] 
+0x18B2BC628   stp      x24, x23, [sp, #0x40] 
+0x18B2BC62C   stp      x22, x21, [sp, #0x50] 
+0x18B2BC630   stp      x20, x19, [sp, #0x60] 
+0x18B2BC634   stp      x29, x30, [sp, #0x70] 
+0x18B2BC638   add      x29, sp, #0x70       
+0x18B2BC63C   sub      sp, sp, #0x140       
+0x18B2BC640   sub      x9, x29, #0x60       
+0x18B2BC644   stur     w0, [x9, #-0x100]    
+0x18B2BC648   mov      x19, x8              
+0x18B2BC64C   adrp     x0, 393601           ; 0x1eb43d000
+0x18B2BC650   add      x0, x0, #0x1c8       
+0x18B2BC654   adrp     x1, 1313             ; 0x18b7dd000
+0x18B2BC658   add      x1, x1, #0xcb0       
+0x18B2BC65C   bl       ___swift_instantiateConcreteTypeFromMangledNameV2 
+0x18B2BC660   mov      x21, x0              
+0x18B2BC664   mov      x9, x0               
+0x18B2BC668   ldr      x8, [x9, #-0x8]!     
+0x18B2BC66C   mov      x16, x8              
+0x18B2BC670   mov      x17, x9              
+0x18B2BC674   movk     x17, #0x2e3f, lsl #48 
+0x18B2BC678   autda    x16, x17             
+0x18B2BC67C   mov      x17, x16             
+0x18B2BC680   xpacd    x17                  
+0x18B2BC684   cmp      x16, x17             
+0x18B2BC688   b.eq     0x18b2bc690          
+0x18B2BC68C   brk      #0xc472              
+0x18B2BC690   sub      x10, x29, #0x68      
+0x18B2BC694   stur     x16, [x10, #-0x100]  
+0x18B2BC698   mov      x16, x8              
+0x18B2BC69C   mov      x17, x9              
+0x18B2BC6A0   movk     x17, #0x2e3f, lsl #48 
+0x18B2BC6A4   autda    x16, x17             
+0x18B2BC6A8   ldr      x9, [x16, #0x40]     
+0x18B2BC6AC   add      x8, x9, #0xf         
+0x18B2BC6B0   and      x8, x8, #0xfffffffffffffff0 
+0x18B2BC6B4   adrp     x17, 355932          ; 0x1e2118000
+0x18B2BC6B8   add      x17, x17, #0xbb0     
+0x18B2BC6BC   ldr      x16, [x17]           
+0x18B2BC6C0   blraa    x16, x17             
+0x18B2BC6C4   mov      x9, sp               
+0x18B2BC6C8   sub      x23, x9, x8          
+0x18B2BC6CC   mov      sp, x23              
+0x18B2BC6D0   adrp     x0, 393609           ; 0x1eb445000
+0x18B2BC6D4   add      x0, x0, #0x2c0       
+0x18B2BC6D8   adrp     x1, 1294             ; 0x18b7ca000
+0x18B2BC6DC   add      x1, x1, #0x250       
+0x18B2BC6E0   bl       ___swift_instantiateConcreteTypeFromMangledNameV2 
+0x18B2BC6E4   mov      x24, x0              
+0x18B2BC6E8   mov      x9, x0               
+0x18B2BC6EC   ldr      x8, [x9, #-0x8]!     
+0x18B2BC6F0   mov      x16, x8              
+0x18B2BC6F4   mov      x17, x9              
+0x18B2BC6F8   movk     x17, #0x2e3f, lsl #48 
+0x18B2BC6FC   autda    x16, x17             
+0x18B2BC700   mov      x17, x16             
+0x18B2BC704   xpacd    x17                  
+0x18B2BC708   cmp      x16, x17             
+0x18B2BC70C   b.eq     0x18b2bc714          
+0x18B2BC710   brk      #0xc472              
+0x18B2BC714   sub      x10, x29, #0x48      
+0x18B2BC718   stur     x16, [x10, #-0x100]  
+0x18B2BC71C   mov      x16, x8              
+0x18B2BC720   mov      x17, x9              
+0x18B2BC724   movk     x17, #0x2e3f, lsl #48 
+0x18B2BC728   autda    x16, x17             
+0x18B2BC72C   ldr      x8, [x16, #0x40]     
+0x18B2BC730   mov      x9, x8               
+0x18B2BC734   adrp     x17, 355932          ; 0x1e2118000
+0x18B2BC738   add      x17, x17, #0xbb0     
+0x18B2BC73C   ldr      x16, [x17]           
+0x18B2BC740   blraa    x16, x17             
+0x18B2BC744   mov      x9, sp               
+0x18B2BC748   add      x10, x8, #0xf        
+0x18B2BC74C   and      x12, x10, #0xfffffffffffffff0 
+0x18B2BC750   sub      x26, x9, x12         
+0x18B2BC754   mov      sp, x26              
+0x18B2BC758   mov      x9, x8               
+0x18B2BC75C   adrp     x17, 355932          ; 0x1e2118000
+0x18B2BC760   add      x17, x17, #0xbb0     
+0x18B2BC764   ldr      x16, [x17]           
+0x18B2BC768   blraa    x16, x17             
+0x18B2BC76C   mov      x8, sp               
+0x18B2BC770   sub      x27, x8, x12         
+0x18B2BC774   mov      sp, x27              
+0x18B2BC778   mov      x0, #0x0             
+0x18B2BC77C   bl       0x1900fb680          
+0x18B2BC780   sub      x8, x29, #0x50       
+0x18B2BC784   stur     x0, [x8, #-0x100]    
+0x18B2BC788   mov      x9, x0               
+0x18B2BC78C   ldr      x8, [x9, #-0x8]!     
+0x18B2BC790   mov      x16, x8              
+0x18B2BC794   mov      x17, x9              
+0x18B2BC798   movk     x17, #0x2e3f, lsl #48 
+0x18B2BC79C   autda    x16, x17             
+0x18B2BC7A0   mov      x17, x16             
+0x18B2BC7A4   xpacd    x17                  
+0x18B2BC7A8   cmp      x16, x17             
+0x18B2BC7AC   b.eq     0x18b2bc7b4          
+0x18B2BC7B0   brk      #0xc472              
+0x18B2BC7B4   sub      x10, x29, #0x58      
+0x18B2BC7B8   stur     x16, [x10, #-0x100]  
+0x18B2BC7BC   mov      x16, x8              
+0x18B2BC7C0   mov      x17, x9              
+0x18B2BC7C4   movk     x17, #0x2e3f, lsl #48 
+0x18B2BC7C8   autda    x16, x17             
+0x18B2BC7CC   ldr      x8, [x16, #0x40]     
+0x18B2BC7D0   mov      x9, x8               
+0x18B2BC7D4   adrp     x17, 355932          ; 0x1e2118000
+0x18B2BC7D8   add      x17, x17, #0xbb0     
+0x18B2BC7DC   ldr      x16, [x17]           
+0x18B2BC7E0   blraa    x16, x17             
+0x18B2BC7E4   mov      x9, sp               
+0x18B2BC7E8   add      x10, x8, #0xf        
+0x18B2BC7EC   and      x12, x10, #0xfffffffffffffff0 
+0x18B2BC7F0   sub      x22, x9, x12         
+0x18B2BC7F4   mov      sp, x22              
+0x18B2BC7F8   mov      x9, x8               
+0x18B2BC7FC   adrp     x17, 355932          ; 0x1e2118000
+0x18B2BC800   add      x17, x17, #0xbb0     
+0x18B2BC804   ldr      x16, [x17]           
+0x18B2BC808   blraa    x16, x17             
+0x18B2BC80C   mov      x8, sp               
+0x18B2BC810   sub      x25, x8, x12         
+0x18B2BC814   mov      sp, x25              
+0x18B2BC818   bl       0x1900fecd0          
+0x18B2BC81C   movi.2d  v1, #0000000000000000 
+0x18B2BC820   cbz      x0, 0x18b2bc968      
+0x18B2BC824   mov      x28, x0              
+0x18B2BC828   bl       0x19008e700          
+0x18B2BC82C   mov      x29, x29             
+0x18B2BC830   bl       0x19010cf10          
+0x18B2BC834   cbz      x0, 0x18b2bc974      
+0x18B2BC838   mov      x20, x0              
+0x18B2BC83C   mov      x0, x28              
+0x18B2BC840   bl       0x1900455b0          
+0x18B2BC844   mov      x0, x28              
+0x18B2BC848   mov      x2, #0x0             
+0x18B2BC84C   bl       0x19004ad40          
+0x18B2BC850   mov.16b  v8, v0               
+0x18B2BC854   mov.16b  v9, v1               
+0x18B2BC858   mov.16b  v10, v2              
+0x18B2BC85C   mov.16b  v11, v3              
+0x18B2BC860   mov      x0, x28              
+0x18B2BC864   bl       0x19010cef0          
+0x18B2BC868   sub      x8, x29, #0x60       
+0x18B2BC86C   ldur     w8, [x8, #-0x100]    
+0x18B2BC870   and      w3, w8, #0x1         
+0x18B2BC874   mov.16b  v0, v8               
+0x18B2BC878   mov.16b  v1, v9               
+0x18B2BC87C   mov.16b  v2, v10              
+0x18B2BC880   mov.16b  v3, v11              
+0x18B2BC884   mov      w2, #0x1             
+0x18B2BC888   bl       0x190026790          
+0x18B2BC88C   cbz      x0, 0x18b2bcba0      
+0x18B2BC890   bl       0x19010cee0          
+0x18B2BC894   mov      x8, x25              
+0x18B2BC898   sub      x9, x29, #0x60       
+0x18B2BC89C   stur     x0, [x9, #-0x100]    
+0x18B2BC8A0   bl       0x1900fb4b0          
+0x18B2BC8A4   bl       0x1900ffaf0          
+0x18B2BC8A8   bl       0x1900fe550          
+0x18B2BC8AC   sub      x8, x29, #0x70       
+0x18B2BC8B0   stur     x19, [x8, #-0x100]   
+0x18B2BC8B4   sub      x8, x29, #0x78       
+0x18B2BC8B8   stur     x20, [x8, #-0x100]   
+0x18B2BC8BC   tbz      w0, #0x0, 0x18b2bc98c 
+0x18B2BC8C0   mov      x0, x20              
+0x18B2BC8C4   bl       0x190054450          
+0x18B2BC8C8   bl       0x190105b90          
+0x18B2BC8CC   fneg     d1, d0               
+0x18B2BC8D0   sub      x8, x29, #0xb0       
+0x18B2BC8D4   movi.2d  v0, #0000000000000000 
+0x18B2BC8D8   bl       0x190103cb0          
+0x18B2BC8DC   ldp      q4, q0, [x29, #-0xb0] 
+0x18B2BC8E0   sub      x8, x29, #0x90       
+0x18B2BC8E4   stur     q4, [x8, #-0x100]    
+0x18B2BC8E8   sub      x8, x29, #0xa0       
+0x18B2BC8EC   stur     q0, [x8, #-0x100]    
+0x18B2BC8F0   ldur     q0, [x29, #-0x90]    
+0x18B2BC8F4   sub      x8, x29, #0xb0       
+0x18B2BC8F8   stur     q0, [x8, #-0x100]    
+0x18B2BC8FC   fmov     d0, #1.00000000      
+0x18B2BC900   fmov     d1, #-1.00000000     
+0x18B2BC904   bl       0x190103ca0          
+0x18B2BC908   ldp      q0, q1, [x29, #-0xb0] 
+0x18B2BC90C   ldur     q2, [x29, #-0x90]    
+0x18B2BC910   sub      x8, x29, #0xb0       
+0x18B2BC914   ldur     q4, [x8, #-0x100]    
+0x18B2BC918   sub      x8, x29, #0xa0       
+0x18B2BC91C   ldur     q3, [x8, #-0x100]    
+0x18B2BC920   stp      q3, q4, [x29, #-0xa0] 
+0x18B2BC924   sub      x8, x29, #0x90       
+0x18B2BC928   ldur     q3, [x8, #-0x100]    
+0x18B2BC92C   stur     q3, [x29, #-0xb0]    
+0x18B2BC930   sub      x8, x29, #0x10       
+0x18B2BC934   stur     q0, [x8, #-0x100]    
+0x18B2BC938   stp      q1, q2, [x29, #-0x100] 
+0x18B2BC93C   sub      x8, x29, #0x140      
+0x18B2BC940   sub      x0, x29, #0xb0       
+0x18B2BC944   sub      x1, x29, #0x110      
+0x18B2BC948   bl       0x190103c10          
+0x18B2BC94C   sub      x8, x29, #0x40       
+0x18B2BC950   ldur     q2, [x8, #-0x100]    
+0x18B2BC954   sub      x8, x29, #0x30       
+0x18B2BC958   ldur     q0, [x8, #-0x100]    
+0x18B2BC95C   sub      x8, x29, #0x20       
+0x18B2BC960   ldur     q1, [x8, #-0x100]    
+0x18B2BC964   b        0x18b2bc9a0          
+0x18B2BC968   mov      w8, #0xff            
+0x18B2BC96C   movi.2d  v0, #0000000000000000 
+0x18B2BC970   b        0x18b2bcb70          
+0x18B2BC974   mov      x0, x28              
+0x18B2BC978   bl       0x19010ced0          
+0x18B2BC97C   mov      w8, #0xff            
+0x18B2BC980   movi.2d  v0, #0000000000000000 
+0x18B2BC984   movi.2d  v1, #0000000000000000 
+0x18B2BC988   b        0x18b2bcb70          
+0x18B2BC98C   adrp     x8, 1329             ; 0x18b7ed000
+0x18B2BC990   ldr      q0, [x8, #0xac0]     
+0x18B2BC994   adrp     x8, 1329             ; 0x18b7ed000
+0x18B2BC998   ldr      q2, [x8, #0xab0]     
+0x18B2BC99C   movi.2d  v1, #0000000000000000 
+0x18B2BC9A0   stp      q2, q0, [x29, #-0xb0] 
+0x18B2BC9A4   sub      x8, x29, #0x58       
+0x18B2BC9A8   ldur     x8, [x8, #-0x100]    
+0x18B2BC9AC   stur     q1, [x29, #-0x90]    
+0x18B2BC9B0   ldr      x9, [x8, #0x10]!     
+0x18B2BC9B4   mov      x0, x22              
+0x18B2BC9B8   mov      x1, x25              
+0x18B2BC9BC   sub      x10, x29, #0x50      
+0x18B2BC9C0   ldur     x2, [x10, #-0x100]   
+0x18B2BC9C4   mov      x17, x8              
+0x18B2BC9C8   movk     x17, #0xe3ba, lsl #48 
+0x18B2BC9CC   blraa    x9, x17              
+0x18B2BC9D0   sub      x0, x29, #0xb0       
+0x18B2BC9D4   mov      x20, x22             
+0x18B2BC9D8   bl       0x1900fb580          
+0x18B2BC9DC   mov      x8, x27              
+0x18B2BC9E0   bl       0x1900fb5b0          
+0x18B2BC9E4   sub      x8, x29, #0x140      
+0x18B2BC9E8   bl       0x1900ff220          
+0x18B2BC9EC   sub      x8, x29, #0x48       
+0x18B2BC9F0   ldur     x8, [x8, #-0x100]    
+0x18B2BC9F4   ldr      x9, [x8, #0x10]!     
+0x18B2BC9F8   mov      x0, x26              
+0x18B2BC9FC   mov      x1, x27              
+0x18B2BCA00   mov      x2, x24              
+0x18B2BCA04   mov      x17, x8              
+0x18B2BCA08   movk     x17, #0xe3ba, lsl #48 
+0x18B2BCA0C   blraa    x9, x17              
+0x18B2BCA10   adrp     x16, 347808          ; 0x1e015c000
+0x18B2BCA14   ldr      x16, [x16, #0xbe0]   
+0x18B2BCA18   mov      x17, #0xbdd1         
+0x18B2BCA1C   pacda    x16, x17             
+0x18B2BCA20   mov      x1, x16              
+0x18B2BCA24   mov      w2, #0x1             
+0x18B2BCA28   bl       0x19010d950          
+0x18B2BCA2C   ldr      x8, [x0, #0x8]       
+0x18B2BCA30   ldr      x19, [x8, #0x8]      
+0x18B2BCA34   mov      x8, x23              
+0x18B2BCA38   mov      x20, x26             
+0x18B2BCA3C   mov      x0, x24              
+0x18B2BCA40   mov      x1, x19              
+0x18B2BCA44   bl       0x1901007e0          
+0x18B2BCA48   adrp     x3, 347909           ; 0x1e01c1000
+0x18B2BCA4C   ldr      x3, [x3, #0x490]     
+0x18B2BCA50   adrp     x4, 347909           ; 0x1e01c1000
+0x18B2BCA54   ldr      x4, [x4, #0x480]     
+0x18B2BCA58   mov      x0, x19              
+0x18B2BCA5C   mov      x1, x24              
+0x18B2BCA60   mov      x2, x21              
+0x18B2BCA64   bl       0x19010d820          
+0x18B2BCA68   mov      x26, x0              
+0x18B2BCA6C   sub      x8, x29, #0xd8       
+0x18B2BCA70   mov      x20, x23             
+0x18B2BCA74   mov      x0, x21              
+0x18B2BCA78   mov      x1, x26              
+0x18B2BCA7C   bl       0x190101400          
+0x18B2BCA80   ldurb    w8, [x29, #-0xb8]    
+0x18B2BCA84   cmp      w8, #0x1             
+0x18B2BCA88   b.eq     0x18b2bcab4          
+0x18B2BCA8C   ldp      d2, d3, [x29, #-0xc8] 
+0x18B2BCA90   ldp      d0, d1, [x29, #-0xd8] 
+0x18B2BCA94   sub      x8, x29, #0x110      
+0x18B2BCA98   bl       0x1900ff230          
+0x18B2BCA9C   sub      x0, x29, #0x110      
+0x18B2BCAA0   sub      x20, x29, #0x140     
+0x18B2BCAA4   bl       0x1900ff1c0          
+0x18B2BCAA8   sub      x0, x29, #0x110      
+0x18B2BCAAC   bl       0x18b2b3664          
+0x18B2BCAB0   b        0x18b2bca6c          
+0x18B2BCAB4   mov      x0, x28              
+0x18B2BCAB8   bl       0x19010ced0          
+0x18B2BCABC   sub      x8, x29, #0x60       
+0x18B2BCAC0   ldur     x0, [x8, #-0x100]    
+0x18B2BCAC4   bl       0x19010ced0          
+0x18B2BCAC8   sub      x8, x29, #0x78       
+0x18B2BCACC   ldur     x0, [x8, #-0x100]    
+0x18B2BCAD0   bl       0x19010ced0          
+0x18B2BCAD4   sub      x8, x29, #0x68       
+0x18B2BCAD8   ldur     x9, [x8, #-0x100]    
+0x18B2BCADC   ldr      x8, [x9, #0x8]!      
+0x18B2BCAE0   mov      x0, x23              
+0x18B2BCAE4   mov      x1, x21              
+0x18B2BCAE8   mov      x17, x9              
+0x18B2BCAEC   movk     x17, #0x4f8, lsl #48 
+0x18B2BCAF0   blraa    x8, x17              
+0x18B2BCAF4   sub      x8, x29, #0x48       
+0x18B2BCAF8   ldur     x9, [x8, #-0x100]    
+0x18B2BCAFC   ldr      x8, [x9, #0x8]!      
+0x18B2BCB00   mov      x0, x27              
+0x18B2BCB04   mov      x1, x24              
+0x18B2BCB08   mov      x17, x9              
+0x18B2BCB0C   movk     x17, #0x4f8, lsl #48 
+0x18B2BCB10   blraa    x8, x17              
+0x18B2BCB14   sub      x8, x29, #0x58       
+0x18B2BCB18   ldur     x21, [x8, #-0x100]   
+0x18B2BCB1C   ldr      x19, [x21, #0x8]!    
+0x18B2BCB20   mov      x0, x22              
+0x18B2BCB24   sub      x8, x29, #0x50       
+0x18B2BCB28   ldur     x20, [x8, #-0x100]   
+0x18B2BCB2C   mov      x1, x20              
+0x18B2BCB30   mov      x17, x21             
+0x18B2BCB34   movk     x17, #0x4f8, lsl #48 
+0x18B2BCB38   blraa    x19, x17             
+0x18B2BCB3C   mov      x0, x25              
+0x18B2BCB40   mov      x1, x20              
+0x18B2BCB44   mov      x17, x21             
+0x18B2BCB48   movk     x17, #0x4f8, lsl #48 
+0x18B2BCB4C   blraa    x19, x17             
+0x18B2BCB50   sub      x8, x29, #0x40       
+0x18B2BCB54   ldur     q1, [x8, #-0x100]    
+0x18B2BCB58   sub      x8, x29, #0x30       
+0x18B2BCB5C   ldur     q0, [x8, #-0x100]    
+0x18B2BCB60   sub      x8, x29, #0x20       
+0x18B2BCB64   ldurb    w8, [x8, #-0x100]    
+0x18B2BCB68   sub      x9, x29, #0x70       
+0x18B2BCB6C   ldur     x19, [x9, #-0x100]   
+0x18B2BCB70   stp      q1, q0, [x19]        
+0x18B2BCB74   strb     w8, [x19, #0x20]     
+0x18B2BCB78   sub      sp, x29, #0x70       
+0x18B2BCB7C   ldp      x29, x30, [sp, #0x70] 
+0x18B2BCB80   ldp      x20, x19, [sp, #0x60] 
+0x18B2BCB84   ldp      x22, x21, [sp, #0x50] 
+0x18B2BCB88   ldp      x24, x23, [sp, #0x40] 
+0x18B2BCB8C   ldp      x26, x25, [sp, #0x30] 
+0x18B2BCB90   ldp      x28, x27, [sp, #0x20] 
+0x18B2BCB94   ldp      d9, d8, [sp, #0x10]  
+0x18B2BCB98   ldp      d11, d10, [sp], #0x80 
+0x18B2BCB9C   retab                         
+0x18B2BCBA0   brk      #0x1                 
+_$sSo17NSGlassEffectViewC6AppKitE17gestureRecognizer_13shouldReceiveSbSo09NSGestureG0C_So7NSTouchCtF:
+0x18B317774   pacibsp                       
+0x18B317778   sub      sp, sp, #0x70        
+0x18B31777C   stp      x24, x23, [sp, #0x30] 
+0x18B317780   stp      x22, x21, [sp, #0x40] 
+0x18B317784   stp      x20, x19, [sp, #0x50] 
+0x18B317788   stp      x29, x30, [sp, #0x60] 
+0x18B31778C   add      x29, sp, #0x60       
+0x18B317790   mov      x21, x20             
+0x18B317794   adrp     x8, 393510           ; 0x1eb43d000
+0x18B317798   ldr      x8, [x8, #0xe40]     
+0x18B31779C   ldr      x22, [x20, x8]       
+0x18B3177A0   cbz      x22, 0x18b317864     
+0x18B3177A4   mov      x19, x1              
+0x18B3177A8   mov      x20, x0              
+0x18B3177AC   adrp     x1, 393521           ; 0x1eb448000
+0x18B3177B0   add      x1, x1, #0x3a0       
+0x18B3177B4   adrp     x2, 349267           ; 0x1e076a000
+0x18B3177B8   add      x2, x2, #0xcd8       ; _OBJC_CLASS_$_NSGestureRecognizer@got
+0x18B3177BC   mov      x0, #0x0             
+0x18B3177C0   bl       0x18b21554c          
+0x18B3177C4   mov      x23, x0              
+0x18B3177C8   mov      x0, x22              
+0x18B3177CC   bl       0x19010cee0          
+0x18B3177D0   mov      x22, x0              
+0x18B3177D4   mov      x0, x20              
+0x18B3177D8   mov      x1, x22              
+0x18B3177DC   mov      x20, x23             
+0x18B3177E0   bl       0x190101330          
+0x18B3177E4   mov      x20, x0              
+0x18B3177E8   mov      x0, x22              
+0x18B3177EC   bl       0x19010ced0          
+0x18B3177F0   tbz      w20, #0x0, 0x18b317864 
+0x18B3177F4   mov      x0, x19              
+0x18B3177F8   bl       0x19003c320          
+0x18B3177FC   mov      x29, x29             
+0x18B317800   bl       0x19010cf10          
+0x18B317804   adrp     x22, 393510          ; 0x1eb43d000
+0x18B317808   cbz      x0, 0x18b317874      
+0x18B31780C   mov      x20, x0              
+0x18B317810   ldr      x8, [x22, #0xd28]    
+0x18B317814   ldr      x2, [x21, x8]        
+0x18B317818   bl       0x19005e550          
+0x18B31781C   cbz      w0, 0x18b31786c      
+0x18B317820   adrp     x8, 349267           ; 0x1e076a000
+0x18B317824   ldr      x0, [x8, #0xa38]     ; _OBJC_CLASS_$_NSControl@got
+0x18B317828   bl       0x19010ceb0          
+0x18B31782C   mov      x1, x0               
+0x18B317830   mov      x0, x20              
+0x18B317834   bl       0x19010d770          
+0x18B317838   cbz      x0, 0x18b31786c      
+0x18B31783C   mov      x21, x0              
+0x18B317840   bl       0x19005e870          
+0x18B317844   cbz      w0, 0x18b3178d8      
+0x18B317848   mov      x0, x21              
+0x18B31784C   mov      x2, x19              
+0x18B317850   bl       0x1900320f0          
+0x18B317854   mov      x19, x0              
+0x18B317858   mov      x0, x20              
+0x18B31785C   bl       0x19010ced0          
+0x18B317860   b        0x18b3178bc          
+0x18B317864   mov      w19, #0x1            
+0x18B317868   b        0x18b3178bc          
+0x18B31786C   mov      x0, x20              
+0x18B317870   bl       0x19010ced0          
+0x18B317874   ldr      x23, [x22, #0xd28]   
+0x18B317878   ldr      x0, [x21, x23]       
+0x18B31787C   bl       0x19010cee0          
+0x18B317880   mov      x22, x0              
+0x18B317884   add      x8, sp, #0x8         
+0x18B317888   mov      x20, x21             
+0x18B31788C   bl       0x18b313c58          
+0x18B317890   mov      x0, x22              
+0x18B317894   bl       0x19010ced0          
+0x18B317898   ldr      x2, [x21, x23]       
+0x18B31789C   mov      x0, x19              
+0x18B3178A0   bl       0x1900627c0          
+0x18B3178A4   add      x20, sp, #0x8        
+0x18B3178A8   mov      w0, #0x0             
+0x18B3178AC   bl       0x1900ff210          
+0x18B3178B0   mov      x19, x0              
+0x18B3178B4   add      x0, sp, #0x8         
+0x18B3178B8   bl       0x18b2b3664          
+0x18B3178BC   and      w0, w19, #0x1        
+0x18B3178C0   ldp      x29, x30, [sp, #0x60] 
+0x18B3178C4   ldp      x20, x19, [sp, #0x50] 
+0x18B3178C8   ldp      x22, x21, [sp, #0x40] 
+0x18B3178CC   ldp      x24, x23, [sp, #0x30] 
+0x18B3178D0   add      sp, sp, #0x70        
+0x18B3178D4   retab                         
+0x18B3178D8   mov      x0, x20              
+0x18B3178DC   bl       0x19010ced0          
+0x18B3178E0   mov      w19, #0x0            
+0x18B3178E4   b        0x18b3178bc          
+0x18B3178E8   pacibsp                       
+0x18B3178EC   stp      x22, x21, [sp, #-0x30]! 
+0x18B3178F0   stp      x20, x19, [sp, #0x10] 
+0x18B3178F4   stp      x29, x30, [sp, #0x20] 
+0x18B3178F8   add      x29, sp, #0x20       
+0x18B3178FC   mov      x19, x3              
+0x18B317900   mov      x20, x0              
+0x18B317904   mov      x0, x2               
+0x18B317908   bl       0x19010cee0          
+0x18B31790C   mov      x21, x0              
+0x18B317910   mov      x0, x19              
+0x18B317914   bl       0x19010cee0          
+0x18B317918   mov      x19, x0              
+0x18B31791C   mov      x0, x20              
+0x18B317920   bl       0x19010cee0          
+0x18B317924   mov      x20, x0              
+0x18B317928   mov      x0, x21              
+0x18B31792C   mov      x1, x19              
+0x18B317930   bl       _$sSo17NSGlassEffectViewC6AppKitE17gestureRecognizer_13shouldReceiveSbSo09NSGestureG0C_So7NSTouchCtF 
+0x18B317934   mov      x22, x0              
+0x18B317938   mov      x0, x21              
+0x18B31793C   bl       0x19010ced0          
+0x18B317940   mov      x0, x19              
+0x18B317944   bl       0x19010ced0          
+0x18B317948   mov      x0, x20              
+0x18B31794C   bl       0x19010ced0          
+0x18B317950   and      w0, w22, #0x1        
+0x18B317954   ldp      x29, x30, [sp, #0x20] 
+0x18B317958   ldp      x20, x19, [sp, #0x10] 
+0x18B31795C   ldp      x22, x21, [sp], #0x30 
+0x18B317960   retab                         
+0x18B317964   pacibsp                       
+0x18B317968   sub      sp, sp, #0xe0        
+0x18B31796C   stp      d9, d8, [sp, #0x70]  
+0x18B317970   stp      x28, x27, [sp, #0x80] 
+0x18B317974   stp      x26, x25, [sp, #0x90] 
+0x18B317978   stp      x24, x23, [sp, #0xa0] 
+0x18B31797C   stp      x22, x21, [sp, #0xb0] 
+0x18B317980   stp      x20, x19, [sp, #0xc0] 
+0x18B317984   stp      x29, x30, [sp, #0xd0] 
+0x18B317988   add      x29, sp, #0xd0       
+0x18B31798C   mov      x21, x0              
+0x18B317990   mov      x0, #0x0             
+0x18B317994   bl       0x18b329ff8          
+0x18B317998   adrp     x8, 431334           ; 0x1f47fd000
+0x18B31799C   add      x1, x8, #0x8a0       
+0x18B3179A0   stp      x20, x0, [sp, #0x38] 
+0x18B3179A4   add      x0, sp, #0x38        
+0x18B3179A8   mov      x2, x21              
+0x18B3179AC   bl       0x19010ce60          
+0x18B3179B0   adrp     x8, 393510           ; 0x1eb43d000
+0x18B3179B4   ldr      x8, [x8, #0xe50]     
+0x18B3179B8   add      x0, x20, x8          
+0x18B3179BC   bl       0x19010dca0          
+0x18B3179C0   cbz      x0, 0x18b317c5c      
+0x18B3179C4   mov      x19, x0              
+0x18B3179C8   bl       0x19008e700          
+0x18B3179CC   mov      x29, x29             
+0x18B3179D0   bl       0x19010cf10          
+0x18B3179D4   cbz      x0, 0x18b317c54      
+0x18B3179D8   mov      x20, x0              
+0x18B3179DC   bl       0x190010750          
+0x18B3179E0   mov      x22, x0              
+0x18B3179E4   mov      x0, x20              
+0x18B3179E8   bl       0x19010ced0          
+0x18B3179EC   tbz      w22, #0x0, 0x18b317c54 
+0x18B3179F0   adrp     x8, 393510           ; 0x1eb43d000
+0x18B3179F4   ldr      x8, [x8, #0xe28]     
+0x18B3179F8   add      x20, x19, x8         
+0x18B3179FC   add      x1, sp, #0x20        
+0x18B317A00   mov      x0, x20              
+0x18B317A04   mov      x2, #0x0             
+0x18B317A08   mov      x3, #0x0             
+0x18B317A0C   bl       0x19010d5a0          
+0x18B317A10   ldr      x22, [x20]           
+0x18B317A14   tst      x22, #0xc000000000000001 
+0x18B317A18   b.eq     0x18b317a9c          
+0x18B317A1C   and      x8, x22, #0xffffffffffffff8 
+0x18B317A20   cmn      x22, #0x1            
+0x18B317A24   csel     x20, x8, x22, gt     
+0x18B317A28   mov      x0, x22              
+0x18B317A2C   bl       0x19010d5d0          
+0x18B317A30   mov      x0, x20              
+0x18B317A34   bl       0x190101640          
+0x18B317A38   mov      x20, x0              
+0x18B317A3C   bl       _$sSo17NSGlassEffectViewCMa 
+0x18B317A40   mov      x22, x0              
+0x18B317A44   adrp     x0, 393494           ; 0x1eb42d000
+0x18B317A48   add      x0, x0, #0x140       
+0x18B317A4C   adrp     x16, 18              ; 0x18b329000
+0x18B317A50   add      x16, x16, #0xfe4     ; _$sSo17NSGlassEffectViewCMa
+0x18B317A54   mov      x17, #0x7753         
+0x18B317A58   pacia    x16, x17             
+0x18B317A5C   mov      x2, x16              
+0x18B317A60   adrp     x16, 347820          ; 0x1e01c3000
+0x18B317A64   ldr      x16, [x16, #0x308]   
+0x18B317A68   mov      x17, #0xc6eb         
+0x18B317A6C   pacda    x16, x17             
+0x18B317A70   mov      x3, x16              
+0x18B317A74   bl       0x18b329e2c          
+0x18B317A78   mov      x2, x0               
+0x18B317A7C   add      x8, sp, #0x48        
+0x18B317A80   mov      x0, x20              
+0x18B317A84   mov      x1, x22              
+0x18B317A88   bl       0x190100d60          
+0x18B317A8C   ldp      x22, x24, [sp, #0x48] 
+0x18B317A90   ldp      x20, x28, [sp, #0x58] 
+0x18B317A94   ldr      x25, [sp, #0x68]     
+0x18B317A98   b        0x18b317ad4          
+0x18B317A9C   ldrb     w8, [x22, #0x20]     
+0x18B317AA0   mov      x9, #-0x1            
+0x18B317AA4   lsl      x8, x9, x8           
+0x18B317AA8   mvn      x20, x8              
+0x18B317AAC   mov      x24, x22             
+0x18B317AB0   ldr      x10, [x24, #0x38]!   
+0x18B317AB4   neg      x8, x8               
+0x18B317AB8   lsl      x11, x9, x8          
+0x18B317ABC   cmp      x8, #0x40            
+0x18B317AC0   csinv    x8, x9, x11, hs      
+0x18B317AC4   and      x25, x8, x10         
+0x18B317AC8   mov      x0, x22              
+0x18B317ACC   bl       0x19010d5d0          
+0x18B317AD0   mov      x28, #0x0            
+0x18B317AD4   str      x20, [sp, #0x8]      
+0x18B317AD8   add      x8, x20, #0x40       
+0x18B317ADC   lsr      x27, x8, #6          
+0x18B317AE0   b        0x18b317af4          
+0x18B317AE4   mov      x0, x20              
+0x18B317AE8   bl       0x19010ced0          
+0x18B317AEC   mov      x28, x26             
+0x18B317AF0   mov      x25, x23             
+0x18B317AF4   tbnz     x22, #0x3f, 0x18b317b38 
+0x18B317AF8   mov      x8, x25              
+0x18B317AFC   mov      x26, x28             
+0x18B317B00   cbz      x25, 0x18b317c10     
+0x18B317B04   rbit     x9, x8               
+0x18B317B08   clz      x9, x9               
+0x18B317B0C   sub      x10, x8, #0x1        
+0x18B317B10   and      x23, x10, x8         
+0x18B317B14   ldr      x8, [x22, #0x30]     
+0x18B317B18   lsl      x10, x26, #9         
+0x18B317B1C   orr      x9, x10, x9, lsl #3  
+0x18B317B20   ldr      x20, [x8, x9]        
+0x18B317B24   str      x20, [sp, #0x18]     
+0x18B317B28   mov      x0, x20              
+0x18B317B2C   bl       0x19010cee0          
+0x18B317B30   cbnz     x20, 0x18b317b7c     
+0x18B317B34   b        0x18b317c3c          
+0x18B317B38   and      x20, x22, #0x7fffffffffffffff 
+0x18B317B3C   bl       0x1901016e0          
+0x18B317B40   cbz      x0, 0x18b317c38      
+0x18B317B44   str      x0, [sp, #0x10]      
+0x18B317B48   bl       _$sSo17NSGlassEffectViewCMa 
+0x18B317B4C   mov      x3, x0               
+0x18B317B50   add      x0, sp, #0x18        
+0x18B317B54   add      x1, sp, #0x10        
+0x18B317B58   adrp     x8, 347819           ; 0x1e01c2000
+0x18B317B5C   ldr      x8, [x8, #0xed0]     
+0x18B317B60   add      x2, x8, #0x8         
+0x18B317B64   mov      w4, #0x7             
+0x18B317B68   bl       0x19010d730          
+0x18B317B6C   ldr      x20, [sp, #0x18]     
+0x18B317B70   mov      x26, x28             
+0x18B317B74   mov      x23, x25             
+0x18B317B78   cbz      x20, 0x18b317c3c     
+0x18B317B7C   mov      x0, x20              
+0x18B317B80   bl       0x1900236b0          
+0x18B317B84   tbnz     w0, #0x0, 0x18b317ae4 
+0x18B317B88   adrp     x8, 393510           ; 0x1eb43d000
+0x18B317B8C   ldr      x8, [x8, #0xd28]     
+0x18B317B90   ldr      x0, [x20, x8]        
+0x18B317B94   bl       0x190061530          
+0x18B317B98   mov      x29, x29             
+0x18B317B9C   bl       0x19010cf10          
+0x18B317BA0   cbz      x0, 0x18b317ae4      
+0x18B317BA4   mov      x25, x0              
+0x18B317BA8   mov      x0, x20              
+0x18B317BAC   bl       0x19010cee0          
+0x18B317BB0   mov      x20, x0              
+0x18B317BB4   bl       0x1900455b0          
+0x18B317BB8   mov      x0, x19              
+0x18B317BBC   mov      x2, x20              
+0x18B317BC0   bl       0x19004acb0          
+0x18B317BC4   mov.16b  v8, v0               
+0x18B317BC8   mov.16b  v9, v1               
+0x18B317BCC   mov      x0, x20              
+0x18B317BD0   bl       0x19010ced0          
+0x18B317BD4   mov      x0, x21              
+0x18B317BD8   bl       0x190104830          
+0x18B317BDC   mov      x0, x21              
+0x18B317BE0   mov.16b  v0, v8               
+0x18B317BE4   mov.16b  v1, v9               
+0x18B317BE8   bl       0x190104af0          
+0x18B317BEC   mov      x0, x25              
+0x18B317BF0   mov      x2, x21              
+0x18B317BF4   bl       0x19006df40          
+0x18B317BF8   mov      x0, x21              
+0x18B317BFC   bl       0x190104800          
+0x18B317C00   mov      x0, x20              
+0x18B317C04   bl       0x19010ced0          
+0x18B317C08   mov      x20, x25             
+0x18B317C0C   b        0x18b317ae4          
+0x18B317C10   adds     x26, x28, #0x1       
+0x18B317C14   b.vs     0x18b317c30          
+0x18B317C18   cmp      x26, x27             
+0x18B317C1C   b.ge     0x18b317c34          
+0x18B317C20   ldr      x8, [x24, x26, lsl #3] 
+0x18B317C24   cbnz     x8, 0x18b317b04      
+0x18B317C28   adds     x26, x26, #0x1       
+0x18B317C2C   b.vc     0x18b317c18          
+0x18B317C30   brk      #0x1                 
+0x18B317C34   mov      x25, #0x0            
+0x18B317C38   str      xzr, [sp, #0x18]     
+0x18B317C3C   mov      x0, x22              
+0x18B317C40   mov      x1, x24              
+0x18B317C44   ldr      x2, [sp, #0x8]       
+0x18B317C48   mov      x3, x28              
+0x18B317C4C   mov      x4, x25              
+0x18B317C50   bl       0x18a734544          
+0x18B317C54   mov      x0, x19              
+0x18B317C58   bl       0x19010ced0          
+0x18B317C5C   ldp      x29, x30, [sp, #0xd0] 
+0x18B317C60   ldp      x20, x19, [sp, #0xc0] 
+0x18B317C64   ldp      x22, x21, [sp, #0xb0] 
+0x18B317C68   ldp      x24, x23, [sp, #0xa0] 
+0x18B317C6C   ldp      x26, x25, [sp, #0x90] 
+0x18B317C70   ldp      x28, x27, [sp, #0x80] 
+0x18B317C74   ldp      d9, d8, [sp, #0x70]  
+0x18B317C78   add      sp, sp, #0xe0        
+0x18B317C7C   retab                         
+0x18B317C80   pacibsp                       
+0x18B317C84   stp      x22, x21, [sp, #-0x30]! 
+0x18B317C88   stp      x20, x19, [sp, #0x10] 
+0x18B317C8C   stp      x29, x30, [sp, #0x20] 
+0x18B317C90   add      x29, sp, #0x20       
+0x18B317C94   mov      x19, x0              
+0x18B317C98   mov      x0, x2               
+0x18B317C9C   bl       0x19010cee0          
+0x18B317CA0   mov      x21, x0              
+0x18B317CA4   mov      x0, x19              
+0x18B317CA8   bl       0x19010cee0          
+0x18B317CAC   mov      x20, x0              
+0x18B317CB0   mov      x0, x21              
+0x18B317CB4   bl       0x18b317964          
+0x18B317CB8   mov      x0, x21              
+0x18B317CBC   bl       0x19010ced0          
+0x18B317CC0   mov      x0, x20              
+0x18B317CC4   ldp      x29, x30, [sp, #0x20] 
+0x18B317CC8   ldp      x20, x19, [sp, #0x10] 
+0x18B317CCC   ldp      x22, x21, [sp], #0x30 
+0x18B317CD0   autibsp                       
+0x18B317CD4   eor      x16, x30, x30, lsl #1 
+0x18B317CD8   tbz      x16, #0x3e, 0x18b317ce0 
+0x18B317CDC   brk      #0xc471              
+0x18B317CE0   b        0x19010ced0          
+0x18B317CE4   adrp     x2, 393510           ; 0x1eb43d000
+0x18B317CE8   add      x2, x2, #0xe50       
+0x18B317CEC   adrp     x16, 18              ; 0x18b329000
+0x18B317CF0   add      x16, x16, #0xff8     
+0x18B317CF4   mov      x17, #0xfca3         
+0x18B317CF8   pacia    x16, x17             
+0x18B317CFC   mov      x3, x16              
+0x18B317D00   b        0x18b317d04          
+0x18B317D04   pacibsp                       
+0x18B317D08   sub      sp, sp, #0x30        
+0x18B317D0C   stp      x20, x19, [sp, #0x10] 
+0x18B317D10   stp      x29, x30, [sp, #0x20] 
+0x18B317D14   add      x29, sp, #0x20       
+0x18B317D18   mov      x19, x3              
+0x18B317D1C   mov      x20, x0              
+0x18B317D20   ldr      x8, [x2]             
+0x18B317D24   add      x0, x20, x8          
+0x18B317D28   mov      x1, #0x0             
+0x18B317D2C   bl       0x19010dc90          
+0x18B317D30   mov      x0, #0x0             
+0x18B317D34   mov      x17, #0xfca3         
+0x18B317D38   blraa    x19, x17             
+0x18B317D3C   adrp     x8, 349218           ; 0x1e0739000
+0x18B317D40   ldr      x1, [x8, #0x378]     
+0x18B317D44   stp      x20, x0, [sp]        
+0x18B317D48   mov      x0, sp               
+0x18B317D4C   bl       0x19010ce60          
+0x18B317D50   ldp      x29, x30, [sp, #0x20] 
+0x18B317D54   ldp      x20, x19, [sp, #0x10] 
+0x18B317D58   add      sp, sp, #0x30        
+0x18B317D5C   retab                         
+0x18B317D60   adrp     x3, 393510           ; 0x1eb43d000
+0x18B317D64   add      x3, x3, #0xe50       
+0x18B317D68   adrp     x16, 18              ; 0x18b329000
+0x18B317D6C   add      x16, x16, #0xff8     
+0x18B317D70   mov      x17, #0xfca3         
+0x18B317D74   pacia    x16, x17             
+0x18B317D78   mov      x4, x16              
+0x18B317D7C   b        0x18b317d80          
+0x18B317D80   pacibsp                       
+0x18B317D84   sub      sp, sp, #0x60        
+0x18B317D88   stp      x22, x21, [sp, #0x30] 
+0x18B317D8C   stp      x20, x19, [sp, #0x40] 
+0x18B317D90   stp      x29, x30, [sp, #0x50] 
+0x18B317D94   add      x29, sp, #0x50       
+0x18B317D98   mov      x19, x4              
+0x18B317D9C   mov      x20, x3              
+0x18B317DA0   mov      x21, x2              
+0x18B317DA4   mov      x22, x0              
+0x18B317DA8   mov      x0, x2               
+0x18B317DAC   bl       0x19010dc00          
+0x18B317DB0   add      x8, sp, #0x10        
+0x18B317DB4   mov      x0, x21              
+0x18B317DB8   bl       0x1901014f0          
+0x18B317DBC   mov      x0, x21              
+0x18B317DC0   bl       0x19010dbe0          
+0x18B317DC4   ldr      x8, [x20]            
+0x18B317DC8   add      x0, x22, x8          
+0x18B317DCC   mov      x1, #0x0             
+0x18B317DD0   bl       0x19010dc90          
+0x18B317DD4   ldr      x20, [sp, #0x28]     
+0x18B317DD8   add      x0, sp, #0x10        
+0x18B317DDC   mov      x1, x20              
+0x18B317DE0   bl       ___swift_project_boxed_opaque_existential_0 
+0x18B317DE4   mov      x1, x20              
+0x18B317DE8   bl       0x190101f20          
+0x18B317DEC   mov      x20, x0              
+0x18B317DF0   mov      x0, #0x0             
+0x18B317DF4   mov      x17, #0xfca3         
+0x18B317DF8   blraa    x19, x17             
+0x18B317DFC   adrp     x8, 431757           ; 0x1f49a4000
+0x18B317E00   add      x1, x8, #0x820       
+0x18B317E04   stp      x22, x0, [sp]        
+0x18B317E08   mov      x0, sp               
+0x18B317E0C   mov      x2, x20              
+0x18B317E10   bl       0x19010ce60          
+0x18B317E14   mov      x19, x0              
+0x18B317E18   mov      x0, x20              
+0x18B317E1C   bl       0x19010dbe0          
+0x18B317E20   add      x0, sp, #0x10        
+0x18B317E24   bl       ___swift_destroy_boxed_opaque_existential_1 
+0x18B317E28   mov      x0, x19              
+0x18B317E2C   ldp      x29, x30, [sp, #0x50] 
+0x18B317E30   ldp      x20, x19, [sp, #0x40] 
+0x18B317E34   ldp      x22, x21, [sp, #0x30] 
+0x18B317E38   add      sp, sp, #0x60        
+0x18B317E3C   retab                         
+0x18B317E40   adrp     x3, 393510           ; 0x1eb43d000
+0x18B317E44   add      x3, x3, #0xe50       
+0x18B317E48   adrp     x16, 18              ; 0x18b329000
+0x18B317E4C   add      x16, x16, #0xff8     
+0x18B317E50   mov      x17, #0xfca3         
+0x18B317E54   pacia    x16, x17             
+0x18B317E58   mov      x4, x16              
+0x18B317E5C   b        0x18b317e60          
+0x18B317E60   pacibsp                       
+0x18B317E64   sub      sp, sp, #0x40        
+0x18B317E68   stp      x22, x21, [sp, #0x10] 
+0x18B317E6C   stp      x20, x19, [sp, #0x20] 
+0x18B317E70   stp      x29, x30, [sp, #0x30] 
+0x18B317E74   add      x29, sp, #0x30       
+0x18B317E78   mov      x19, x4              
+0x18B317E7C   mov      x20, x2              
+0x18B317E80   mov      x21, x0              
+0x18B317E84   ldr      x8, [x3]             
+0x18B317E88   add      x0, x21, x8          
+0x18B317E8C   mov      x1, #0x0             
+0x18B317E90   bl       0x19010dc90          
+0x18B317E94   mov      x0, #0x0             
+0x18B317E98   mov      x17, #0xfca3         
+0x18B317E9C   blraa    x19, x17             
+0x18B317EA0   adrp     x8, 349218           ; 0x1e0739000
+0x18B317EA4   ldr      x19, [x8, #0x8f0]    
+0x18B317EA8   stp      x21, x0, [sp]        
+0x18B317EAC   mov      x0, x20              
+0x18B317EB0   bl       0x19010cee0          
+0x18B317EB4   mov      x20, x0              
+0x18B317EB8   mov      x0, sp               
+0x18B317EBC   mov      x1, x19              
+0x18B317EC0   mov      x2, x20              
+0x18B317EC4   bl       0x19010ce60          
+0x18B317EC8   mov      x29, x29             
+0x18B317ECC   bl       0x19010cf10          
+0x18B317ED0   mov      x19, x0              
+0x18B317ED4   mov      x0, x20              
+0x18B317ED8   bl       0x19010ced0          
+0x18B317EDC   cbz      x19, 0x18b317ee8     
+0x18B317EE0   mov      x0, x19              
+0x18B317EE4   bl       0x19010ced0          
+0x18B317EE8   mov      x0, x19              
+0x18B317EEC   ldp      x29, x30, [sp, #0x30] 
+0x18B317EF0   ldp      x20, x19, [sp, #0x20] 
+0x18B317EF4   ldp      x22, x21, [sp, #0x10] 
+0x18B317EF8   add      sp, sp, #0x40        
+0x18B317EFC   retab                         
+0x18B317F00   adrp     x16, 18              ; 0x18b329000
+0x18B317F04   add      x16, x16, #0xff8     
+0x18B317F08   mov      x17, #0xdb55         
+0x18B317F0C   pacia    x16, x17             
+0x18B317F10   mov      x0, x16              
+0x18B317F14   b        0x18b3181e0          
+0x18B317F18   adrp     x8, 393510           ; 0x1eb43d000
+0x18B317F1C   ldr      x9, [x8, #0xe50]     
+0x18B317F20   add      x8, x0, x9           
+0x18B317F24   mov      x0, x8               
+0x18B317F28   b        0x19010dc80          

@@ -1,0 +1,35 @@
+18a674e0c	pacibsp
+18a674e10	stp x22,x21,[sp, #-0x30]!
+18a674e14	stp x20,x19,[sp, #0x10]
+18a674e18	stp x29,x30,[sp, #0x20]
+18a674e1c	add x29,sp,#0x20
+18a674e20	mov x19,x2
+18a674e24	adrp x8,0x1eb41c000
+18a674e28	ldrsw x8,[x8, #0xbc4]
+18a674e2c	add x8,x0,x8
+18a674e30	ldr x20,[x8]
+18a674e34	cbz x20,0x18a674e60
+18a674e38	mov x0,x20
+18a674e3c	mov x2,x19
+18a674e40	ldp x29,x30,[sp, #0x20]
+18a674e44	ldp x20,x19,[sp, #0x10]
+18a674e48	ldp x22,x21,[sp], #0x30
+18a674e4c	autibsp
+18a674e50	eor x16,x30,x30, LSL #0x1
+18a674e54	tbz x16,#0x3e,0x18a674e5c
+18a674e58	brk #0xc471
+18a674e5c	b 0x1900732f0
+18a674e60	mov x22,x1
+18a674e64	mov x21,x0
+18a674e68	adrp x8,0x1e0171000
+18a674e6c	ldr x0,[x8, #0x9b8]
+18a674e70	bl 0x19004bb20
+18a674e74	adrp x4,0x1e28f1000
+18a674e78	add x4,x4,#0x160
+18a674e7c	adrp x6,0x1e28f1000
+18a674e80	add x6,x6,#0x180
+18a674e84	mov x2,x22
+18a674e88	mov x3,x21
+18a674e8c	mov w5,#0x2dc
+18a674e90	bl 0x190055b90
+18a674e94	b 0x18a674e38

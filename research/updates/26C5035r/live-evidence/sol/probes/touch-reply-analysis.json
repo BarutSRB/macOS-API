@@ -1,0 +1,37 @@
+{
+  "context": {
+    "os": "macOS27.3",
+    "build": "26C5035r",
+    "architecture": "arm64 helper, arm64e system framework",
+    "sip": "enabled"
+  },
+  "observation_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/live/runs/touch-03/observations.json",
+  "observation_sha256": "ea893db3ed5aaaa93aaf2657766a3f2f083c2a745e5b705d4b9c5fb703f837e6",
+  "generic_mig_ndr_validation": false,
+  "receiver_specific_interpretation": "entitlement denial: native 32bit status1002 atreplyoffset0x20; not generic NDR decoding",
+  "facts": {
+    "simple_reply": true,
+    "reply_size": 36,
+    "reply_id_matches_request_plus100": true,
+    "receiver_native_status": 1002,
+    "entitlement_absent_no_query_error": true,
+    "non_native_ndr_preserved": true
+  },
+  "receiver_assembly": {
+    "path": "research/updates/26C5035r/remaining-evidence/sol/expanded/open-ends/26C5035r-SkyLight/__XSetSidecarTouchEnabled-182b84908.asm",
+    "sha256": "81ff88a493650bde271e8c72d5598ef780e6e9c3fa87284a3df94d8597d257b4",
+    "valid_success_lines": [
+      41,
+      47
+    ],
+    "valid_entitlement_denial_lines": [
+      55,
+      63
+    ],
+    "malformed_request_ndr_write_lines": [
+      48,
+      54
+    ]
+  },
+  "explanation": "The current receiver writes native RetCode on valid success/denial paths but leaves NDR untouched. Only malformed-message path writes NDR. Thus zero NDR must remain a generic decoder failure while a separate architecture/build-specific interpretation of the native word is supported by source. No state enablement or SIP-disable requirement is inferred."
+}

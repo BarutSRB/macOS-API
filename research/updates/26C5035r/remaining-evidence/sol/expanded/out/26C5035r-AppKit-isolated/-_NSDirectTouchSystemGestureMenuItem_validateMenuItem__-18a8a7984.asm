@@ -1,0 +1,42 @@
+18a8a7984	pacibsp
+18a8a7988	stp x22,x21,[sp, #-0x30]!
+18a8a798c	stp x20,x19,[sp, #0x10]
+18a8a7990	stp x29,x30,[sp, #0x20]
+18a8a7994	add x29,sp,#0x20
+18a8a7998	mov x0,x2
+18a8a799c	bl 0x190108f20
+18a8a79a0	mov x19,x0
+18a8a79a4	adrp x8,0x1ed99d000
+18a8a79a8	add x8,x8,#0x1e0
+18a8a79ac	ldr x0,[x8]
+18a8a79b0	bl 0x190062ec0
+18a8a79b4	bl 0x190108d50
+18a8a79b8	mov x20,x0
+18a8a79bc	cbz x0,0x18a8a79d0
+18a8a79c0	mov x0,x20
+18a8a79c4	bl 0x19004ec30
+18a8a79c8	mov w2,w0
+18a8a79cc	b 0x18a8a79d4
+18a8a79d0	mov x2,#0x0
+18a8a79d4	mov x0,x19
+18a8a79d8	bl 0x19007f330
+18a8a79dc	cmp x20,#0x0
+18a8a79e0	cset w21,ne
+18a8a79e4	mov x0,x20
+18a8a79e8	bl 0x190108f10
+18a8a79ec	mov x0,x19
+18a8a79f0	bl 0x190108f10
+18a8a79f4	mov x0,x21
+18a8a79f8	ldp x29,x30,[sp, #0x20]
+18a8a79fc	ldp x20,x19,[sp, #0x10]
+18a8a7a00	ldp x22,x21,[sp], #0x30
+18a8a7a04	retab
+18a8a7a08	mov x21,x0
+18a8a7a0c	b 0x18a8a7a1c
+18a8a7a10	mov x21,x0
+18a8a7a14	mov x0,x20
+18a8a7a18	bl 0x190108f10
+18a8a7a1c	mov x0,x19
+18a8a7a20	bl 0x190108f10
+18a8a7a24	mov x0,x21
+18a8a7a28	bl 0x1900f44e0

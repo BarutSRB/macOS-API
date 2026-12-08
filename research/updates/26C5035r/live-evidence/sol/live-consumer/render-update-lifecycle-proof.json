@@ -1,0 +1,54 @@
+{
+  "context": "macOS27.3 26C5035r arm64e, retained QuartzCore binary, static only",
+  "method": "existing Image.functions LC_FUNCTION_STARTS intervals and otool -arch arm64e -tvV",
+  "reads": [
+    {
+      "source": "render-update-begin.asm",
+      "interval": [
+        "0x18e01f3e8",
+        "0x18e01f3fc"
+      ],
+      "instructions": 5,
+      "read_scope": "whole_bounded_body",
+      "sha256": "b27cedf82b62ad8fa9c7840fe9ccc4b6c4b5e10d48fb6a96178371a8ce2bea1b"
+    },
+    {
+      "source": "render-update-begin2.asm",
+      "interval": [
+        "0x18e01f3fc",
+        "0x18e01f594"
+      ],
+      "instructions": 102,
+      "read_scope": "whole_bounded_body",
+      "sha256": "fc19e1bd4d8eff73129b4d42fb16993d8875cf4a14c647016f0f1afdb52f7779"
+    },
+    {
+      "source": "render-update-finish.asm",
+      "interval": [
+        "0x18e0238b8",
+        "0x18e023924"
+      ],
+      "instructions": 27,
+      "read_scope": "whole_bounded_body",
+      "sha256": "1eef6b8f85941ac655d239d2b907c3281de758e6dbdb924b30348b887815dec1"
+    }
+  ],
+  "Begin2_operand_contract": {
+    "original_x0": "forwarded to private constructor opaque void* argument; caller contract not established",
+    "original_x1": "forwarded to constructor unsigned long argument",
+    "original_d0": "preserved and forwarded to constructor double argument",
+    "original_x2": "forwarded as constructor const CVTimeStamp* argument; null validity not established",
+    "original_x3": "forwarded as constructor first unsigned32 option",
+    "original_w4": "if0 loads process-global default; forwarded twice as constructor unsigned32 arguments",
+    "original_x5": "unconditionally reads16bytes at+0x10 and16bytes at+0, normalizes/clamps/rounds double geometry into local four-int32 Bounds; no original source typedef asserted",
+    "original_w6": "forwarded as final unsigned32 constructor argument on stack"
+  },
+  "constructor_symbol": "__ZN2CA6Render6UpdateC2EPvmdPK11CVTimeStampjjjRKNS_6BoundsEj",
+  "cleanup": "Finish, not End: null-safe; may call added_all_contexts(false); invokes UpdateD2 then deallocation stub. Constructor and destructor bodies not inspected.",
+  "verdict": "Concrete allocator and cleanup exports exist, but their private context/argument/side-effect contract is not established by these bounded entry bodies. No safe meaningful ordinary-process producer is demonstrated here.",
+  "limits": [
+    "No fake Update structure, null/dummy context trial, direct constructor/destructor invocation, server/renderer launch or API runtime call.",
+    "This evidence does not prove the producer is server-only; it establishes the unresolved private construction contract.",
+    "Presence in SDK TBD establishes linking symbol availability, not public/documented API classification."
+  ]
+}

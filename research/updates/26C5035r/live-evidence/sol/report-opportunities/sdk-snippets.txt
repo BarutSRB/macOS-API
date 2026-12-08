@@ -1,0 +1,213 @@
+Exact SDK declaration excerpts for report-opportunities/REPORT.md
+Read-only extraction. Original absolute source paths and original line numbers retained.
+SDK identity:
+{
+  "xcode_version_plist": "/Applications/Xcode.app/Contents/version.plist",
+  "xcode_CFBundleShortVersionString": "27.0",
+  "xcode_ProductBuildVersion": "27A5209h",
+  "sdk_path": "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk",
+  "sdk_resolved_path": "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk",
+  "sdk_settings_path": "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/SDKSettings.json",
+  "sdk_CanonicalName": "macosx27.0",
+  "sdk_Version": "27.0",
+  "sdk_settings_sha256": "855868bc51c250cee55cccff0a6e5f6e7ef17856e921b44837dfec8c003f0693",
+  "sdk_system_version": {
+    "BuildID": "1EAC862C-6AF7-11F1-AD94-FA58BB3EE86A",
+    "ProductBuildVersion": "26A5368f",
+    "ProductCopyright": "1983-2026 Apple Inc.",
+    "ProductName": "macOS",
+    "ProductUserVisibleVersion": "27.0",
+    "ProductVersion": "27.0",
+    "iOSSupportVersion": "27.0"
+  }
+}
+
+AppIntent and AppShortcutsProvider: macOS13
+Source: /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppIntents.framework/Modules/AppIntents.swiftmodule/arm64e-apple-macos.swiftinterface
+Resolved: /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppIntents.framework/Versions/A/Modules/AppIntents.swiftmodule/arm64e-apple-macos.swiftinterface
+SHA-256: cf20fa65f5e987bb60ef6b5c2b334ebfe3a6ce3d51aaf7bce58299bbafe0f227
+Lines 454–462:
+454: @available(macOS 13.0, iOS 16.0, watchOS 9.0, tvOS 16.0, *)
+455: public protocol AppShortcutsProvider : Swift::Sendable {
+456:   @AppIntents::AppShortcutsBuilder static var appShortcuts: [AppIntents::AppShortcut] { get }
+457:   static var shortcutTileColor: AppIntents::ShortcutTileColor { get }
+458: }
+459: @available(macOS 13.0, iOS 16.0, watchOS 9.0, tvOS 16.0, *)
+460: extension AppIntents::AppShortcutsProvider {
+461:   public static var shortcutTileColor: AppIntents::ShortcutTileColor {
+462:     get
+Lines 2209–2218:
+2209: @available(macOS 13.0, iOS 16.0, watchOS 9.0, tvOS 16.0, *)
+2210: @_alwaysEmitConformanceMetadata public protocol AppIntent : AppIntents::PersistentlyIdentifiable, AppIntents::_SupportsAppDependencies, Swift::Sendable {
+2211:   associatedtype PerformResult : AppIntents::IntentResult
+2212:   static var title: Foundation::LocalizedStringResource { get }
+2213:   @available(macOS, deprecated: 26.0, message: "Please provide 'supportedModes' instead")
+2214:   @available(iOS, deprecated: 26.0, message: "Please provide 'supportedModes' instead")
+2215:   @available(watchOS, deprecated: 26.0, message: "Please provide 'supportedModes' instead")
+2216:   @available(tvOS, deprecated: 26.0, message: "Please provide 'supportedModes' instead")
+2217:   @available(visionOS, deprecated: 26.0, message: "Please provide 'supportedModes' instead")
+2218:   static var openAppWhenRun: Swift::Bool { get }
+
+AppIntentsTesting: macOS27
+Source: /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks/AppIntentsTesting.framework/Versions/A/Modules/AppIntentsTesting.swiftmodule/arm64e-apple-macos.swiftinterface
+Resolved: /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks/AppIntentsTesting.framework/Versions/A/Modules/AppIntentsTesting.swiftmodule/arm64e-apple-macos.swiftinterface
+SHA-256: 4fa6db8fe402e6a06f5038fcc0b1da56ad809a62a99ce86dd5834963ef9aa8c4
+Lines 156–169:
+156: @available(macOS 27.0, iOS 27.0, watchOS 27.0, tvOS 27.0, visionOS 27.0, *)
+157: public struct IntentDefinitions : Swift::Sendable {
+158:   public let bundleIdentifier: Swift::String
+159:   public init(bundleIdentifier: Swift::String)
+160:   public struct DefinitionCollection<Definition> : Swift::Sendable {
+161:     public subscript(typeIdentifier: Swift::String) -> Definition {
+162:       get
+163:     }
+164:   }
+165:   public var intents: AppIntentsTesting::IntentDefinitions.AppIntentsTesting::DefinitionCollection<AppIntentsTesting::AppIntentDefinition> {
+166:     get
+167:   }
+168:   public var enums: AppIntentsTesting::IntentDefinitions.AppIntentsTesting::DefinitionCollection<AppIntentsTesting::AppEnumDefinition> {
+169:     get
+
+NSView corner APIs: macOS27
+Source: /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSView.h
+Resolved: /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Versions/C/Headers/NSView.h
+SHA-256: af91fb647759eccbc205c2db73a20f7d73cd3850b90ae13d4a211745abeb372c
+Lines 611–625:
+611: @interface NSView (NSViewCornerConfigurations)
+612: 
+613: /// Defines the corner styles (e.g., square, capsule, concentric, etc) for the view’s corners.
+614: @property (readonly, nullable, copy) NSViewCornerConfiguration *cornerConfiguration API_AVAILABLE(macos(27.0));
+615: 
+616: /// The effective radius of each corner in the view, calculated based on the corner configuration (`cornerConfiguration`). This value is `nil` when the corner configuration is `nil`.
+617: @property (readonly, nullable, copy) NSViewCornerRadii *effectiveCornerRadii API_AVAILABLE(macos(27.0));
+618: 
+619: /// Informs the view that its effective corner radii changed. This method should be overridden to apply the corner radii to the view as required.
+620: - (void)viewDidChangeEffectiveCornerRadii API_AVAILABLE(macos(27.0));
+621: 
+622: /// Invalidates the corner configuration, causing both the configuration and its dependencies to be recomputed.
+623: - (void)invalidateCornerConfiguration API_AVAILABLE(macos(27.0));
+624: 
+625: @end
+
+NSViewCornerRadius
+Source: /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSViewCornerRadius.h
+Resolved: /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Versions/C/Headers/NSViewCornerRadius.h
+SHA-256: 5b373406cd52caa373861a4806f9d96ecc341f5fcf9ea7bc3c794722addc5e13
+Lines 14–30:
+14: /// Represents a radius used to round a corner. It supports fixed and adaptive configurations.
+15: API_AVAILABLE(macos(27.0))
+16: @interface NSViewCornerRadius : NSObject <NSCopying>
+17: 
+18: /// Shorthand initializer for a configuration where all four corners are using a fixed corner radius in points.
+19: /// - Parameter radius: Radius for all the corners.
+20: + (NSViewCornerRadius *)fixedRadius:(CGFloat)radius NS_SWIFT_NAME(fixed(_:));
+21: 
+22: /// A dynamic corner radius calculated based on the view’s container shape and limited to the provided minimum radius.
+23: /// - Parameter minimumRadius: Corner radius that’s applied when a corner of the view’s container is smaller than the specified radius.
+24: + (NSViewCornerRadius *)containerConcentricRadiusWithMinimum:(CGFloat)minimumRadius NS_SWIFT_NAME(containerConcentric(_:));
+25: 
+26: /// A dynamic corner radius calculated based on the view’s container shape.
+27: @property (class, copy, readonly) NSViewCornerRadius *containerConcentricRadius NS_SWIFT_NAME(containerConcentric);
+28: 
+29: - (instancetype)init NS_UNAVAILABLE;
+30: + (instancetype)new NS_UNAVAILABLE;
+
+VZMacGuestProvisioningOptions
+Source: /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Virtualization.framework/Headers/VZMacGuestProvisioningOptions.h
+Resolved: /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Virtualization.framework/Versions/A/Headers/VZMacGuestProvisioningOptions.h
+SHA-256: eddbf6645b36c4b076d56ded982dde6d41406d125d620c2e6b7bd539f83c5cb7
+Lines 15–30:
+15: /// The configuration for guest setup during macOS virtual machine startup.
+16: ///
+17: /// > Note: This configuration requires guest macOS 27 or later to function properly. Earlier versions
+18: ///    of macOS don't support the automated guest configuration protocol and ignore these settings.
+19: ///
+20: /// This configuration class provides automated setup capabilities for macOS virtual machines
+21: /// that allow hosts to configure a user account and initial setup workflows without
+22: /// manual intervention during the guest boot process.
+23: ///
+24: /// The configuration enables automated macOS installation and setup workflows by providing user
+25: /// credentials and setup preferences to the guest system during startup.
+26: ///
+27: /// macOS only evaluates these options on the first boot after restore. The Virtualization framework can't use them
+28: /// to reconfigure macOS once the framework has already provisioned it.
+29: ///
+30: /// Changes to the properties after starting the virtual machine have no effect.
+Lines 37–67:
+37: VZ_EXPORT API_AVAILABLE(macos(27.0))
+38: NS_REQUIRES_PROPERTY_DEFINITIONS
+39: NS_SWIFT_SENDABLE
+40: @interface VZMacGuestProvisioningOptions : VZGuestProvisioningOptions <NSCopying>
+41: 
+42: - (instancetype)init;
+43: 
+44: ///
+45: /// A person's full name to configure for the macOS virtual machine.
+46: ///
+47: @property (readwrite, copy) NSString *fullName;
+48: 
+49: ///
+50: /// The username for logging into the macOS virtual machine.
+51: ///
+52: @property (readwrite, copy) NSString *username;
+53: 
+54: ///
+55: /// The password to configure for the macOS virtual machine.
+56: ///
+57: @property (readwrite, copy) NSString *password;
+58: 
+59: ///
+60: /// A Boolean value that indicates whether to automatically log in the person at startup.
+61: ///
+62: @property (readwrite) BOOL logsInAutomatically;
+63: 
+64: /// A Boolean value that indicates whether to enable Remote Login (using SSH) for the macOS virtual machine.
+65: ///
+66: /// Defaults to `NO`.
+67: @property (readwrite) BOOL enablesRemoteLogin;
+
+VZMacOSVirtualMachineStartOptions provisioning
+Source: /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Virtualization.framework/Headers/VZMacOSVirtualMachineStartOptions.h
+Resolved: /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Virtualization.framework/Versions/A/Headers/VZMacOSVirtualMachineStartOptions.h
+SHA-256: 4b4e5415ccc3b18c71fcf4cd0672dc4b3aa9c01d8f1fc2a1dd8065fd22fe9da9
+Lines 28–47:
+28: /// A value that controls provisioning a macOS guest.
+29: ///
+30: /// This property allows someone to provision a macOS guest by setting ``VZMacGuestProvisioningOptions``.
+31: ///
+32: @property (readonly, nullable, copy) VZMacGuestProvisioningOptions *guestProvisioningOptions API_AVAILABLE(macos(27.0));
+33: 
+34: /// Sets guest provisioning options with validation.
+35: ///
+36: /// This method validates the provisioning options before setting them. If validation fails, the current options remain unchanged.
+37: ///
+38: /// - Parameters:
+39: ///    - guestProvisioningOptions: The guest provisioning options to set, or `nil` to remove.
+40: ///    - error: On input, a pointer to an error object. If an error occurs, the framework sets this pointer to an actual error object containing the error.
+41: /// - Returns: `YES` if the options were set successfully (or `nil` was passed), `NO` if validation failed.
+42: ///
+43: /// ## See Also
+44: /// 
+45: ///   - ``VZMacGuestProvisioningOptions``
+46: ///
+47: - (BOOL)setGuestProvisioningOptions:(VZMacGuestProvisioningOptions * _Nullable)guestProvisioningOptions error:(NSError **)error API_AVAILABLE(macos(27.0));
+
+DiskImageKit ASIF layers
+Source: /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/DiskImageKit.framework/Modules/DiskImageKit.swiftmodule/arm64e-apple-macos.swiftinterface
+Resolved: /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/DiskImageKit.framework/Versions/A/Modules/DiskImageKit.swiftmodule/arm64e-apple-macos.swiftinterface
+SHA-256: c45a2132a7216cfd5b35ded14d10cf47bed51cd83d1d3715333a0110e33111ee
+Lines 11–24:
+11: @available(macOS 27.0, *)
+12: @available(iOS, unavailable)
+13: @available(visionOS, unavailable)
+14: @available(tvOS, unavailable)
+15: @available(watchOS, unavailable)
+16: public struct ASIFCreationConfiguration : DiskImageKit::DiskImage.DiskImageKit::CreationConfiguration {
+17:   public static func layer(url: Foundation::URL, type: DiskImageKit::DiskImage.DiskImageKit::LayerType) -> DiskImageKit::ASIFLayerCreationConfiguration
+18: }
+19: @available(macOS 27.0, *)
+20: @available(iOS, unavailable)
+21: @available(visionOS, unavailable)
+22: @available(tvOS, unavailable)
+23: @available(watchOS, unavailable)
+24: public struct ASIFLayerCreationConfiguration : DiskImageKit::DiskImage.DiskImageKit::CreationConfiguration, DiskImageKit::DiskImage.DiskImageKit::StackableLayer {

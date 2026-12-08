@@ -1,0 +1,372 @@
+image: AppKit
+old: _$s6AppKit23UpdateWindowFrameActionV4fromACs7Decoder_p_tKcfC @ 0x18b620dc4 size 648
+new: _$s6AppKit23UpdateWindowFrameActionV4fromACs7Decoder_p_tKcfC @ 0x18b55cca8 size 648
+kind: code token_delta: 6
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -12,5 +12,5 @@
+ aa0003f3
+ aa0803f6
+-["ADDR", 2432696320, ["DATA", "__DATA", "__data", "__OBJC_PROTOCOL_$_NSCandidateListTouchBarItemDelegate", 2624]]
++["ADDR", 2432696320, ["DATA", "__DATA", "__data", "__OBJC_PROTOCOL_$_NSTrustedUIClientProtocol", 1536]]
+ ["ADDR", 2432696321, ["DATA", "__TEXT", "__const", "_type_layout_string So8NSWindowC6AppKitE33DidChangeBackingPropertiesMessageV", 1000]]
+ ["BL", ["FN", "___swift_instantiateConcreteTypeFromMangledNameV2", 0]]
+@@ -48,5 +48,5 @@
+ ["BL", ["FN", "_$s6AppKit21PerformMenuItemActionVMa#anon6", 0]]
+ aa0003e2
+-["ADDR", 2432696320, ["DATA", "__AUTH_CONST", "__const", "_block_descriptor.46", 10272]]
++["ADDR", 2432696320, ["DATA", "__AUTH_CONST", "__const", "_block_descriptor.35", 10592]]
+ aa1a03e8
+ aa0003e1
+@@ -58,9 +58,9 @@
+ b5000855
+ d2800000
+-["BL", ["FN", "<unpaired>___swift_memcpy32_4#anon4", 0]]
++["BL", ["FN", "___swift_memcpy8_8#anon11", 0]]
+ aa0003f4
+ 381bf3bf
+-["ADDR", 2432696320, ["DATA", "__DATA", "__data", "__OBJC_PROTOCOL_$_NSGestureRecognizerDelegate", 1776]]
+-["ADDR", 2432696336, ["FN", "<unpaired>___swift_memcpy32_4#anon4", 0]]
++["ADDR", 2432696320, ["DATA", "__DATA", "__data", "__OBJC_PROTOCOL_$_NSStackViewDelegate", 1256]]
++["ADDR", 2432696336, ["FN", "___swift_memcpy8_8#anon11", 0]]
+ d28abd31
+ dac10230
+@@ -89,5 +89,5 @@
+ 52800028
+ 381bf3a8
+-["ADDR", 2432696320, ["DATA", "__DATA", "__data", "__OBJC_PROTOCOL_$_NSGestureRecognizerDelegate", 1824]]
++["ADDR", 2432696320, ["DATA", "__DATA", "__data", "__OBJC_PROTOCOL_$_NSStackViewDelegate", 1304]]
+ ["ADDR", 2432696336, ["FN", "___swift_memcpy16_8#anon4", 0]]
+ d28abd31
+
+== 26B5112a disassembly (extracted Binaries/AppKit) ==
+000000018b61b2f8 <___swift_closure_destructor>:
+18b620dc4:     	pacibsp
+18b620dc8:     	stp	d9, d8, [sp, #-0x70]!
+18b620dcc:     	str	x28, [sp, #0x10]
+18b620dd0:     	stp	x27, x26, [sp, #0x20]
+18b620dd4:     	stp	x25, x24, [sp, #0x30]
+18b620dd8:     	stp	x23, x22, [sp, #0x40]
+18b620ddc:     	stp	x20, x19, [sp, #0x50]
+18b620de0:     	stp	x29, x30, [sp, #0x60]
+18b620de4:     	add	x29, sp, #0x60
+18b620de8:     	sub	sp, sp, #0x40
+18b620dec:     	mov	x25, x21
+18b620df0:     	mov	x19, x0
+18b620df4:     	mov	x22, x8
+18b620df8:     	adrp	x0, 0x1eb444000 <__OBJC_PROTOCOL_$_NSCandidateListTouchBarItemDelegate+0x9a0>
+18b620dfc:     	add	x0, x0, #0xa0
+18b620e00:     	adrp	x1, 0x18b7e1000 <_type_layout_string So8NSWindowC6AppKitE33DidChangeBackingPropertiesMessageV+0xd8>
+18b620e04:     	add	x1, x1, #0x310
+18b620e08:     	bl	0x18b2097a4 <___swift_instantiateConcreteTypeFromMangledNameV2>
+18b620e0c:     	mov	x23, x0
+18b620e10:     	mov	x9, x0
+18b620e14:     	ldr	x8, [x9, #-0x8]!
+18b620e18:     	mov	x16, x8
+18b620e1c:     	mov	x17, x9
+18b620e20:     	movk	x17, #0x2e3f, lsl #48
+18b620e24:     	autda	x16, x17
+18b620e28:     	mov	x17, x16
+18b620e2c:     	xpacd	x17
+18b620e30:     	cmp	x16, x17
+18b620e34:     	b.eq	0x18b620e3c <___swift_closure_destructor+0x5b44>
+18b620e38:     	brk	#0xc472
+18b620e3c:     	mov	x24, x16
+18b620e40:     	mov	x16, x8
+18b620e44:     	mov	x17, x9
+18b620e48:     	movk	x17, #0x2e3f, lsl #48
+18b620e4c:     	autda	x16, x17
+18b620e50:     	ldr	x9, [x16, #0x40]
+18b620e54:     	add	x8, x9, #0xf
+18b620e58:     	and	x8, x8, #0xfffffffffffffff0
+18b620e5c:     	adrp	x17, 0x1e2121000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ad428a39>
+18b620e60:     	add	x17, x17, #0xe0
+18b620e64:     	ldr	x16, [x17]
+18b620e68:     	blraa	x16, x17
+18b620e6c:     	mov	x9, sp
+18b620e70:     	sub	x26, x9, x8
+18b620e74:     	mov	sp, x26
+18b620e78:     	ldp	x27, x28, [x19, #0x18]
+18b620e7c:     	mov	x0, x19
+18b620e80:     	mov	x1, x27
+18b620e84:     	bl	0x18b21ee3c <___swift_project_boxed_opaque_existential_2Tm>
+18b620e88:     	mov	x20, x0
+18b620e8c:     	bl	0x18b626d3c <___swift_closure_destructor+0xba44>
+18b620e90:     	mov	x2, x0
+18b620e94:     	adrp	x0, 0x1e2857000 <_block_descriptor.46+0x1e20>
+18b620e98:     	add	x0, x0, #0xa00
+18b620e9c:     	mov	x8, x26
+18b620ea0:     	mov	x1, x0
+18b620ea4:     	mov	x21, x25
+18b620ea8:     	mov	x3, x27
+18b620eac:     	mov	x4, x28
+18b620eb0:     	bl	0x1901021e0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x45643e0>
+18b620eb4:     	mov	x25, x21
+18b620eb8:     	cbnz	x21, 0x18b620fc0 <___swift_closure_destructor+0x5cc8>
+18b620ebc:     	mov	x0, #0x0                ; =0
+18b620ec0:     	bl	0x18b20b2e8 <___swift_memcpy32_4+0x60>
+18b620ec4:     	mov	x20, x0
+18b620ec8:     	sturb	wzr, [x29, #-0x41]
+18b620ecc:     	adrp	x0, 0x1eb43c000 <__OBJC_PROTOCOL_$_FBSceneClientProcess+0x40>
+18b620ed0:     	add	x0, x0, #0xa00
+18b620ed4:     	adrp	x16, 0x18b20b000 <___swift_memcpy128_8+0x3d4>
+18b620ed8:     	add	x16, x16, #0x2e8
+18b620edc:     	mov	x17, #0x55e9            ; =21993
+18b620ee0:     	pacia	x16, x17
+18b620ee4:     	mov	x1, x16
+18b620ee8:     	adrp	x16, 0x1e0160000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545c2200>
+18b620eec:     	ldr	x16, [x16, #0xcb0]
+18b620ef0:     	mov	x17, #0xc6eb            ; =50923
+18b620ef4:     	pacda	x16, x17
+18b620ef8:     	mov	x2, x16
+18b620efc:     	bl	0x18b626778 <___swift_closure_destructor+0xb480>
+18b620f00:     	mov	x4, x0
+18b620f04:     	sub	x8, x29, #0x80
+18b620f08:     	sub	x1, x29, #0x41
+18b620f0c:     	mov	x0, x20
+18b620f10:     	mov	x2, x23
+18b620f14:     	mov	x3, x20
+18b620f18:     	mov	x20, x26
+18b620f1c:     	mov	x21, x25
+18b620f20:     	bl	0x190101cf0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4563ef0>
+18b620f24:     	mov	x25, x21
+18b620f28:     	cbnz	x21, 0x18b620fa8 <___swift_closure_destructor+0x5cb0>
+18b620f2c:     	ldp	q0, q1, [x29, #-0x80]
+18b620f30:     	stp	q0, q1, [x29, #-0xa0]
+18b620f34:     	mov	x0, #0x0                ; =0
+18b620f38:     	bl	0x18b20b358 <___swift_memcpy16_8+0x48>
+18b620f3c:     	mov	x20, x0
+18b620f40:     	mov	w8, #0x1                ; =1
+18b620f44:     	sturb	w8, [x29, #-0x41]
+18b620f48:     	adrp	x0, 0x1eb43c000 <__OBJC_PROTOCOL_$_FBSceneClientProcess+0x40>
+18b620f4c:     	add	x0, x0, #0xa30
+18b620f50:     	adrp	x16, 0x18b20b000 <___swift_memcpy128_8+0x3d4>
+18b620f54:     	add	x16, x16, #0x358
+18b620f58:     	mov	x17, #0x55e9            ; =21993
+18b620f5c:     	pacia	x16, x17
+18b620f60:     	mov	x1, x16
+18b620f64:     	adrp	x16, 0x1e0160000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545c2200>
+18b620f68:     	ldr	x16, [x16, #0xcf8]
+18b620f6c:     	mov	x17, #0xc6eb            ; =50923
+18b620f70:     	pacda	x16, x17
+18b620f74:     	mov	x2, x16
+18b620f78:     	bl	0x18b626778 <___swift_closure_destructor+0xb480>
+18b620f7c:     	mov	x4, x0
+18b620f80:     	sub	x8, x29, #0x80
+18b620f84:     	sub	x1, x29, #0x41
+18b620f88:     	mov	x0, x20
+18b620f8c:     	mov	x2, x23
+18b620f90:     	mov	x3, x20
+18b620f94:     	mov	x20, x26
+18b620f98:     	mov	x21, x25
+18b620f9c:     	bl	0x190101cf0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4563ef0>
+18b620fa0:     	mov	x25, x21
+18b620fa4:     	cbz	x21, 0x18b620ff0 <___swift_closure_destructor+0x5cf8>
+18b620fa8:     	ldr	x8, [x24, #0x8]!
+18b620fac:     	mov	x0, x26
+18b620fb0:     	mov	x1, x23
+18b620fb4:     	mov	x17, x24
+18b620fb8:     	movk	x17, #0x4f8, lsl #48
+18b620fbc:     	blraa	x8, x17
+18b620fc0:     	mov	x0, x19
+18b620fc4:     	bl	0x18b21ee80 <___swift_destroy_boxed_opaque_existential_1Tm>
+18b620fc8:     	mov	x21, x25
+18b620fcc:     	sub	sp, x29, #0x60
+18b620fd0:     	ldp	x29, x30, [sp, #0x60]
+18b620fd4:     	ldp	x20, x19, [sp, #0x50]
+18b620fd8:     	ldp	x23, x22, [sp, #0x40]
+18b620fdc:     	ldp	x25, x24, [sp, #0x30]
+18b620fe0:     	ldp	x27, x26, [sp, #0x20]
+18b620fe4:     	ldr	x28, [sp, #0x10]
+18b620fe8:     	ldp	d9, d8, [sp], #0x70
+18b620fec:     	retab
+18b620ff0:     	ldp	d8, d9, [x29, #-0x80]
+18b620ff4:     	mov	w8, #0x2                ; =2
+18b620ff8:     	sturb	w8, [x29, #-0x80]
+18b620ffc:     	sub	x0, x29, #0x80
+18b621000:     	mov	x1, x23
+18b621004:     	mov	x20, x26
+18b621008:     	mov	x21, x25
+18b62100c:     	bl	0x190101cd0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4563ed0>
+18b621010:     	mov	x20, x0
+18b621014:     	mov	x25, x21
+18b621018:     	ldr	x8, [x24, #0x8]!
+18b62101c:     	mov	x0, x26
+18b621020:     	mov	x1, x23
+18b621024:     	mov	x17, x24
+18b621028:     	movk	x17, #0x4f8, lsl #48
+18b62102c:     	blraa	x8, x17
+18b621030:     	cbnz	x25, 0x18b620fc0 <___swift_closure_destructor+0x5cc8>
+18b621034:     	and	w8, w20, #0x1
+18b621038:     	ldp	q1, q0, [x29, #-0xa0]
+18b62103c:     	stp	q1, q0, [x22]
+18b621040:     	stp	d8, d9, [x22, #0x20]
+18b621044:     	strb	w8, [x22, #0x30]
+18b621048:     	b	0x18b620fc0 <___swift_closure_destructor+0x5cc8>
+
+== 26B118 disassembly (extracted Binaries/AppKit) ==
+000000018b5571dc <___swift_closure_destructor>:
+18b55cca8:     	pacibsp
+18b55ccac:     	stp	d9, d8, [sp, #-0x70]!
+18b55ccb0:     	str	x28, [sp, #0x10]
+18b55ccb4:     	stp	x27, x26, [sp, #0x20]
+18b55ccb8:     	stp	x25, x24, [sp, #0x30]
+18b55ccbc:     	stp	x23, x22, [sp, #0x40]
+18b55ccc0:     	stp	x20, x19, [sp, #0x50]
+18b55ccc4:     	stp	x29, x30, [sp, #0x60]
+18b55ccc8:     	add	x29, sp, #0x60
+18b55cccc:     	sub	sp, sp, #0x40
+18b55ccd0:     	mov	x25, x21
+18b55ccd4:     	mov	x19, x0
+18b55ccd8:     	mov	x22, x8
+18b55ccdc:     	adrp	x0, 0x1eb445000 <__OBJC_PROTOCOL_$_NSPrototypeAnimation+0x730>
+18b55cce0:     	add	x0, x0, #0x610
+18b55cce4:     	adrp	x1, 0x18b7de000 <___unnamed_1+0x308>
+18b55cce8:     	add	x1, x1, #0xe30
+18b55ccec:     	bl	0x18b20b1ac <___swift_instantiateConcreteTypeFromMangledNameV2>
+18b55ccf0:     	mov	x23, x0
+18b55ccf4:     	mov	x9, x0
+18b55ccf8:     	ldr	x8, [x9, #-0x8]!
+18b55ccfc:     	mov	x16, x8
+18b55cd00:     	mov	x17, x9
+18b55cd04:     	movk	x17, #0x2e3f, lsl #48
+18b55cd08:     	autda	x16, x17
+18b55cd0c:     	mov	x17, x16
+18b55cd10:     	xpacd	x17
+18b55cd14:     	cmp	x16, x17
+18b55cd18:     	b.eq	0x18b55cd20 <___swift_closure_destructor+0x5b44>
+18b55cd1c:     	brk	#0xc472
+18b55cd20:     	mov	x24, x16
+18b55cd24:     	mov	x16, x8
+18b55cd28:     	mov	x17, x9
+18b55cd2c:     	movk	x17, #0x2e3f, lsl #48
+18b55cd30:     	autda	x16, x17
+18b55cd34:     	ldr	x9, [x16, #0x40]
+18b55cd38:     	add	x8, x9, #0xf
+18b55cd3c:     	and	x8, x8, #0xfffffffffffffff0
+18b55cd40:     	adrp	x17, 0x1e2118000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ad2ca9d4>
+18b55cd44:     	add	x17, x17, #0xbb0
+18b55cd48:     	ldr	x16, [x17]
+18b55cd4c:     	blraa	x16, x17
+18b55cd50:     	mov	x9, sp
+18b55cd54:     	sub	x26, x9, x8
+18b55cd58:     	mov	sp, x26
+18b55cd5c:     	ldp	x27, x28, [x19, #0x18]
+18b55cd60:     	mov	x0, x19
+18b55cd64:     	mov	x1, x27
+18b55cd68:     	bl	0x18b2184ac <___swift_project_boxed_opaque_existential_2Tm>
+18b55cd6c:     	mov	x20, x0
+18b55cd70:     	bl	0x18b562c20 <___swift_closure_destructor+0xba44>
+18b55cd74:     	mov	x2, x0
+18b55cd78:     	adrp	x0, 0x1e2848000 <_block_descriptor.35+0x2058>
+18b55cd7c:     	add	x0, x0, #0x908
+18b55cd80:     	mov	x8, x26
+18b55cd84:     	mov	x1, x0
+18b55cd88:     	mov	x21, x25
+18b55cd8c:     	mov	x3, x27
+18b55cd90:     	mov	x4, x28
+18b55cd94:     	bl	0x1901021f0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x455eef0>
+18b55cd98:     	mov	x25, x21
+18b55cd9c:     	cbnz	x21, 0x18b55cea4 <___swift_closure_destructor+0x5cc8>
+18b55cda0:     	mov	x0, #0x0                ; =0
+18b55cda4:     	bl	0x18b20d518 <___swift_memcpy8_8+0x144>
+18b55cda8:     	mov	x20, x0
+18b55cdac:     	sturb	wzr, [x29, #-0x41]
+18b55cdb0:     	adrp	x0, 0x1eb43f000 <__OBJC_PROTOCOL_$_NSControlTextEditingDelegate+0x2a0>
+18b55cdb4:     	add	x0, x0, #0xf00
+18b55cdb8:     	adrp	x16, 0x18b20d000 <___swift_memcpy128_8+0xa8>
+18b55cdbc:     	add	x16, x16, #0x518
+18b55cdc0:     	mov	x17, #0x55e9            ; =21993
+18b55cdc4:     	pacia	x16, x17
+18b55cdc8:     	mov	x1, x16
+18b55cdcc:     	adrp	x16, 0x1e015c000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545b8d00>
+18b55cdd0:     	ldr	x16, [x16, #0xcc8]
+18b55cdd4:     	mov	x17, #0xc6eb            ; =50923
+18b55cdd8:     	pacda	x16, x17
+18b55cddc:     	mov	x2, x16
+18b55cde0:     	bl	0x18b56265c <___swift_closure_destructor+0xb480>
+18b55cde4:     	mov	x4, x0
+18b55cde8:     	sub	x8, x29, #0x80
+18b55cdec:     	sub	x1, x29, #0x41
+18b55cdf0:     	mov	x0, x20
+18b55cdf4:     	mov	x2, x23
+18b55cdf8:     	mov	x3, x20
+18b55cdfc:     	mov	x20, x26
+18b55ce00:     	mov	x21, x25
+18b55ce04:     	bl	0x190101d00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x455ea00>
+18b55ce08:     	mov	x25, x21
+18b55ce0c:     	cbnz	x21, 0x18b55ce8c <___swift_closure_destructor+0x5cb0>
+18b55ce10:     	ldp	q0, q1, [x29, #-0x80]
+18b55ce14:     	stp	q0, q1, [x29, #-0xa0]
+18b55ce18:     	mov	x0, #0x0                ; =0
+18b55ce1c:     	bl	0x18b20d5bc <___swift_memcpy16_8+0x48>
+18b55ce20:     	mov	x20, x0
+18b55ce24:     	mov	w8, #0x1                ; =1
+18b55ce28:     	sturb	w8, [x29, #-0x41]
+18b55ce2c:     	adrp	x0, 0x1eb43f000 <__OBJC_PROTOCOL_$_NSControlTextEditingDelegate+0x2a0>
+18b55ce30:     	add	x0, x0, #0xf30
+18b55ce34:     	adrp	x16, 0x18b20d000 <___swift_memcpy128_8+0xa8>
+18b55ce38:     	add	x16, x16, #0x5bc
+18b55ce3c:     	mov	x17, #0x55e9            ; =21993
+18b55ce40:     	pacia	x16, x17
+18b55ce44:     	mov	x1, x16
+18b55ce48:     	adrp	x16, 0x1e015c000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545b8d00>
+18b55ce4c:     	ldr	x16, [x16, #0xd10]
+18b55ce50:     	mov	x17, #0xc6eb            ; =50923
+18b55ce54:     	pacda	x16, x17
+18b55ce58:     	mov	x2, x16
+18b55ce5c:     	bl	0x18b56265c <___swift_closure_destructor+0xb480>
+18b55ce60:     	mov	x4, x0
+18b55ce64:     	sub	x8, x29, #0x80
+18b55ce68:     	sub	x1, x29, #0x41
+18b55ce6c:     	mov	x0, x20
+18b55ce70:     	mov	x2, x23
+18b55ce74:     	mov	x3, x20
+18b55ce78:     	mov	x20, x26
+18b55ce7c:     	mov	x21, x25
+18b55ce80:     	bl	0x190101d00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x455ea00>
+18b55ce84:     	mov	x25, x21
+18b55ce88:     	cbz	x21, 0x18b55ced4 <___swift_closure_destructor+0x5cf8>
+18b55ce8c:     	ldr	x8, [x24, #0x8]!
+18b55ce90:     	mov	x0, x26
+18b55ce94:     	mov	x1, x23
+18b55ce98:     	mov	x17, x24
+18b55ce9c:     	movk	x17, #0x4f8, lsl #48
+18b55cea0:     	blraa	x8, x17
+18b55cea4:     	mov	x0, x19
+18b55cea8:     	bl	0x18b2162d8 <___swift_destroy_boxed_opaque_existential_1Tm>
+18b55ceac:     	mov	x21, x25
+18b55ceb0:     	sub	sp, x29, #0x60
+18b55ceb4:     	ldp	x29, x30, [sp, #0x60]
+18b55ceb8:     	ldp	x20, x19, [sp, #0x50]
+18b55cebc:     	ldp	x23, x22, [sp, #0x40]
+18b55cec0:     	ldp	x25, x24, [sp, #0x30]
+18b55cec4:     	ldp	x27, x26, [sp, #0x20]
+18b55cec8:     	ldr	x28, [sp, #0x10]
+18b55cecc:     	ldp	d9, d8, [sp], #0x70
+18b55ced0:     	retab
+18b55ced4:     	ldp	d8, d9, [x29, #-0x80]
+18b55ced8:     	mov	w8, #0x2                ; =2
+18b55cedc:     	sturb	w8, [x29, #-0x80]
+18b55cee0:     	sub	x0, x29, #0x80
+18b55cee4:     	mov	x1, x23
+18b55cee8:     	mov	x20, x26
+18b55ceec:     	mov	x21, x25
+18b55cef0:     	bl	0x190101ce0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x455e9e0>
+18b55cef4:     	mov	x20, x0
+18b55cef8:     	mov	x25, x21
+18b55cefc:     	ldr	x8, [x24, #0x8]!
+18b55cf00:     	mov	x0, x26
+18b55cf04:     	mov	x1, x23
+18b55cf08:     	mov	x17, x24
+18b55cf0c:     	movk	x17, #0x4f8, lsl #48
+18b55cf10:     	blraa	x8, x17
+18b55cf14:     	cbnz	x25, 0x18b55cea4 <___swift_closure_destructor+0x5cc8>
+18b55cf18:     	and	w8, w20, #0x1
+18b55cf1c:     	ldp	q1, q0, [x29, #-0xa0]
+18b55cf20:     	stp	q1, q0, [x22]
+18b55cf24:     	stp	d8, d9, [x22, #0x20]
+18b55cf28:     	strb	w8, [x22, #0x30]
+18b55cf2c:     	b	0x18b55cea4 <___swift_closure_destructor+0x5cc8>

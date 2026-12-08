@@ -1,0 +1,159 @@
+image: CoreGraphics
+old: __ZN10PageLayout20createFineCTLDConfigEv @ 0x18237ff98 size 276
+new: __ZN10PageLayout20createFineCTLDConfigEv @ 0x1823800d8 size 276
+kind: data-layout token_delta: 1
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -4,5 +4,5 @@
+ 910043fd
+ ["BL", ["SECT", "__delay_helper", null]]
+-f9456d00
++f945b900
+ ["BL", ["UNRESOLVED"]]
+ aa0003f3
+
+== 26B5112a disassembly (extracted Binaries/CoreGraphics) ==
+000000018237ff98 <__ZN10PageLayout20createFineCTLDConfigEv>:
+18237ff98:     	pacibsp
+18237ff9c:     	stp	x20, x19, [sp, #-0x20]!
+18237ffa0:     	stp	x29, x30, [sp, #0x10]
+18237ffa4:     	add	x29, sp, #0x10
+18237ffa8:     	bl	0x182439ec4 <_OBJC_CLASS_$_CRCTLDConfig$loadHelper_x8>
+18237ffac:     	ldr	x0, [x8, #0xad8]
+18237ffb0:     	bl	0x18806e950 <_cglsTexImagePBuffer+0x1535b445e>
+18237ffb4:     	mov	x19, x0
+18237ffb8:     	movi.2d	v0, #0000000000000000
+18237ffbc:     	bl	0x182690ca0 <_objc_msgSend$setAngleThresholdForRotationCorrection:>
+18237ffc0:     	mov	x0, x19
+18237ffc4:     	mov	w2, #0x1                ; =1
+18237ffc8:     	bl	0x182690fe0 <_objc_msgSend$setFlatMergeJumps:>
+18237ffcc:     	mov	x0, x19
+18237ffd0:     	mov	w2, #0xa9               ; =169
+18237ffd4:     	bl	0x1826913a0 <_objc_msgSend$setMaxRegions:>
+18237ffd8:     	mov	x0, x19
+18237ffdc:     	mov	w2, #-0x1               ; =-1
+18237ffe0:     	bl	0x182691380 <_objc_msgSend$setMaxQueueCapacity:>
+18237ffe4:     	mov	x0, x19
+18237ffe8:     	mov	w2, #0x39               ; =57
+18237ffec:     	bl	0x182691580 <_objc_msgSend$setNumLookupElements:>
+18237fff0:     	mov	x0, x19
+18237fff4:     	mov	w2, #0x4                ; =4
+18237fff8:     	bl	0x1826915a0 <_objc_msgSend$setNumPointsForSegmentsIntersection:>
+18237fffc:     	fmov	s0, #8.00000000
+182380000:     	mov	x0, x19
+182380004:     	bl	0x182691440 <_objc_msgSend$setMinSubRectangleSize:>
+182380008:     	adrp	x8, 0x18261f000 <_type_layout_string 12CoreGraphics15CodingOverridesV+0x1160>
+18238000c:     	ldr	s0, [x8, #0x5a8]
+182380010:     	mov	x0, x19
+182380014:     	bl	0x182691420 <_objc_msgSend$setMinQuadrilateralRotation:>
+182380018:     	adrp	x8, 0x18261f000 <_type_layout_string 12CoreGraphics15CodingOverridesV+0x1160>
+18238001c:     	ldr	s0, [x8, #0x5c4]
+182380020:     	mov	x0, x19
+182380024:     	bl	0x182691480 <_objc_msgSend$setMinWhitespaceHeightForReadingOrder:>
+182380028:     	adrp	x8, 0x18261f000 <_type_layout_string 12CoreGraphics15CodingOverridesV+0x1160>
+18238002c:     	ldr	s0, [x8, #0x5c8]
+182380030:     	mov	x0, x19
+182380034:     	bl	0x182690c40 <_objc_msgSend$setAllowedOverlap:>
+182380038:     	adrp	x8, 0x18261f000 <_type_layout_string 12CoreGraphics15CodingOverridesV+0x1160>
+18238003c:     	ldr	s0, [x8, #0x5cc]
+182380040:     	mov	x0, x19
+182380044:     	bl	0x1826914a0 <_objc_msgSend$setMinWhitespaceWidth:>
+182380048:     	adrp	x8, 0x18261f000 <_type_layout_string 12CoreGraphics15CodingOverridesV+0x1160>
+18238004c:     	ldr	s0, [x8, #0x5d0]
+182380050:     	mov	x0, x19
+182380054:     	bl	0x182691460 <_objc_msgSend$setMinWhitespaceHeight:>
+182380058:     	adrp	x8, 0x18261f000 <_type_layout_string 12CoreGraphics15CodingOverridesV+0x1160>
+18238005c:     	ldr	s0, [x8, #0x5d4]
+182380060:     	mov	x0, x19
+182380064:     	bl	0x182691840 <_objc_msgSend$setQualityHeightFactor:>
+182380068:     	adrp	x8, 0x18261f000 <_type_layout_string 12CoreGraphics15CodingOverridesV+0x1160>
+18238006c:     	ldr	s0, [x8, #0x5d8]
+182380070:     	mov	x0, x19
+182380074:     	bl	0x182691860 <_objc_msgSend$setQualityWidthFactor:>
+182380078:     	mov	x0, x19
+18238007c:     	ldp	x29, x30, [sp, #0x10]
+182380080:     	ldp	x20, x19, [sp], #0x20
+182380084:     	autibsp
+182380088:     	eor	x16, x30, x30, lsl #1
+18238008c:     	tbz	x16, #0x3e, 0x182380094 <__ZN10PageLayout20createFineCTLDConfigEv+0xfc>
+182380090:     	brk	#0xc471
+182380094:     	b	0x18806e970 <_cglsTexImagePBuffer+0x1535b447e>
+182380098:     	mov	x20, x0
+18238009c:     	mov	x0, x19
+1823800a0:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x1535b45de>
+1823800a4:     	mov	x0, x20
+1823800a8:     	bl	0x18806c090 <_cglsTexImagePBuffer+0x1535b1b9e>
+
+== 26B118 disassembly (extracted Binaries/CoreGraphics) ==
+00000001823800d8 <__ZN10PageLayout20createFineCTLDConfigEv>:
+1823800d8:     	pacibsp
+1823800dc:     	stp	x20, x19, [sp, #-0x20]!
+1823800e0:     	stp	x29, x30, [sp, #0x10]
+1823800e4:     	add	x29, sp, #0x10
+1823800e8:     	bl	0x18243a02c <_OBJC_CLASS_$_CRCTLDConfig$loadHelper_x8>
+1823800ec:     	ldr	x0, [x8, #0xb70]
+1823800f0:     	bl	0x18806e950 <_cglsTexImagePBuffer+0x15345f3f9>
+1823800f4:     	mov	x19, x0
+1823800f8:     	movi.2d	v0, #0000000000000000
+1823800fc:     	bl	0x182690e40 <_objc_msgSend$setAngleThresholdForRotationCorrection:>
+182380100:     	mov	x0, x19
+182380104:     	mov	w2, #0x1                ; =1
+182380108:     	bl	0x182691180 <_objc_msgSend$setFlatMergeJumps:>
+18238010c:     	mov	x0, x19
+182380110:     	mov	w2, #0xa9               ; =169
+182380114:     	bl	0x182691540 <_objc_msgSend$setMaxRegions:>
+182380118:     	mov	x0, x19
+18238011c:     	mov	w2, #-0x1               ; =-1
+182380120:     	bl	0x182691520 <_objc_msgSend$setMaxQueueCapacity:>
+182380124:     	mov	x0, x19
+182380128:     	mov	w2, #0x39               ; =57
+18238012c:     	bl	0x182691720 <_objc_msgSend$setNumLookupElements:>
+182380130:     	mov	x0, x19
+182380134:     	mov	w2, #0x4                ; =4
+182380138:     	bl	0x182691740 <_objc_msgSend$setNumPointsForSegmentsIntersection:>
+18238013c:     	fmov	s0, #8.00000000
+182380140:     	mov	x0, x19
+182380144:     	bl	0x1826915e0 <_objc_msgSend$setMinSubRectangleSize:>
+182380148:     	adrp	x8, 0x18261f000 <_type_layout_string 12CoreGraphics15CodingOverridesV+0xfe0>
+18238014c:     	ldr	s0, [x8, #0x728]
+182380150:     	mov	x0, x19
+182380154:     	bl	0x1826915c0 <_objc_msgSend$setMinQuadrilateralRotation:>
+182380158:     	adrp	x8, 0x18261f000 <_type_layout_string 12CoreGraphics15CodingOverridesV+0xfe0>
+18238015c:     	ldr	s0, [x8, #0x744]
+182380160:     	mov	x0, x19
+182380164:     	bl	0x182691620 <_objc_msgSend$setMinWhitespaceHeightForReadingOrder:>
+182380168:     	adrp	x8, 0x18261f000 <_type_layout_string 12CoreGraphics15CodingOverridesV+0xfe0>
+18238016c:     	ldr	s0, [x8, #0x748]
+182380170:     	mov	x0, x19
+182380174:     	bl	0x182690de0 <_objc_msgSend$setAllowedOverlap:>
+182380178:     	adrp	x8, 0x18261f000 <_type_layout_string 12CoreGraphics15CodingOverridesV+0xfe0>
+18238017c:     	ldr	s0, [x8, #0x74c]
+182380180:     	mov	x0, x19
+182380184:     	bl	0x182691640 <_objc_msgSend$setMinWhitespaceWidth:>
+182380188:     	adrp	x8, 0x18261f000 <_type_layout_string 12CoreGraphics15CodingOverridesV+0xfe0>
+18238018c:     	ldr	s0, [x8, #0x750]
+182380190:     	mov	x0, x19
+182380194:     	bl	0x182691600 <_objc_msgSend$setMinWhitespaceHeight:>
+182380198:     	adrp	x8, 0x18261f000 <_type_layout_string 12CoreGraphics15CodingOverridesV+0xfe0>
+18238019c:     	ldr	s0, [x8, #0x754]
+1823801a0:     	mov	x0, x19
+1823801a4:     	bl	0x1826919e0 <_objc_msgSend$setQualityHeightFactor:>
+1823801a8:     	adrp	x8, 0x18261f000 <_type_layout_string 12CoreGraphics15CodingOverridesV+0xfe0>
+1823801ac:     	ldr	s0, [x8, #0x758]
+1823801b0:     	mov	x0, x19
+1823801b4:     	bl	0x182691a00 <_objc_msgSend$setQualityWidthFactor:>
+1823801b8:     	mov	x0, x19
+1823801bc:     	ldp	x29, x30, [sp, #0x10]
+1823801c0:     	ldp	x20, x19, [sp], #0x20
+1823801c4:     	autibsp
+1823801c8:     	eor	x16, x30, x30, lsl #1
+1823801cc:     	tbz	x16, #0x3e, 0x1823801d4 <__ZN10PageLayout20createFineCTLDConfigEv+0xfc>
+1823801d0:     	brk	#0xc471
+1823801d4:     	b	0x18806e970 <_cglsTexImagePBuffer+0x15345f419>
+1823801d8:     	mov	x20, x0
+1823801dc:     	mov	x0, x19
+1823801e0:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x15345f579>
+1823801e4:     	mov	x0, x20
+1823801e8:     	bl	0x18806c090 <_cglsTexImagePBuffer+0x15345cb39>

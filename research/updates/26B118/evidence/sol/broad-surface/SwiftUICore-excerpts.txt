@@ -1,0 +1,82 @@
+Static xcrun dyld_info -disassemble output from current 26B118 arm64e cache; original line numbers retained.
+
+Original SwiftUICore.disassembly.txt:1422025-1422031
+1422025: _$s7SwiftUI17ContentShapeKindsV20windowDragPrevention13underTitlebarACSb_tFZ:
+1422026: 0x190958B7C   tst      w0, #0x1             
+1422027: 0x190958B80   mov      w9, #0x80            
+1422028: 0x190958B84   mov      w10, #0x100          
+1422029: 0x190958B88   csel     x9, x10, x9, ne      
+1422030: 0x190958B8C   str      x9, [x8]             
+1422031: 0x190958B90   ret                           
+
+Original SwiftUICore.disassembly.txt:1422094-1422111
+1422094: _$s7SwiftUI17ContentShapeKindsV20windowDragPrevention_WZ:
+1422095: 0x190958C54   mov      w8, #0x80            
+1422096: 0x190958C58   adrp     x9, 372164           ; 0x1eb71c000
+1422097: 0x190958C5C   str      x8, [x9, #0x4d0]     
+1422098: 0x190958C60   ret                           
+1422099: _$s7SwiftUI17ContentShapeKindsV20windowDragPreventionACvgZ:
+1422100: 0x190958C64   mov      w9, #0x80            
+1422101: 0x190958C68   str      x9, [x8]             
+1422102: 0x190958C6C   ret                           
+1422103: _$s7SwiftUI17ContentShapeKindsV33windowDragPreventionUnderTitlebar_WZ:
+1422104: 0x190958C70   mov      w8, #0x100           
+1422105: 0x190958C74   adrp     x9, 372164           ; 0x1eb71c000
+1422106: 0x190958C78   str      x8, [x9, #0x4c8]     
+1422107: 0x190958C7C   ret                           
+1422108: _$s7SwiftUI17ContentShapeKindsV33windowDragPreventionUnderTitlebarACvgZ:
+1422109: 0x190958C80   mov      w9, #0x100           
+1422110: 0x190958C84   str      x9, [x8]             
+1422111: 0x190958C88   ret                           
+
+Original SwiftUICore.disassembly.txt:2747539-2747576
+2747539: _$s7SwiftUI19AnyGestureResponderPAAE20requiresScrollToFailSbvg:
+2747540: 0x190E495D8   pacibsp                       
+2747541: 0x190E495DC   stp      x22, x21, [sp, #-0x30]! 
+2747542: 0x190E495E0   stp      x20, x19, [sp, #0x10] 
+2747543: 0x190E495E4   stp      x29, x30, [sp, #0x20] 
+2747544: 0x190E495E8   add      x29, sp, #0x20       
+2747545: 0x190E495EC   mov      x8, x1               
+2747546: 0x190E495F0   ldr      x9, [x8, #0x60]!     
+2747547: 0x190E495F4   mov      x17, x8              
+2747548: 0x190E495F8   movk     x17, #0xfb7, lsl #48 
+2747549: 0x190E495FC   blraa    x9, x17              
+2747550: 0x190E49600   mov      x19, x0              
+2747551: 0x190E49604   ldr      x20, [x0, #0x10]     
+2747552: 0x190E49608   bl       _$s7SwiftUI11UpdateGroupC5beginyyF 
+2747553: 0x190E4960C   mov      x20, x19             
+2747554: 0x190E49610   bl       _$s7SwiftUI9GraphHostC19instantiateIfNeededyyF 
+2747555: 0x190E49614   ldr      w0, [x19, #0x104]    
+2747556: 0x190E49618   adrp     x8, 324412           ; 0x1e0185000
+2747557: 0x190E4961C   ldr      x8, [x8, #0x5e0]     
+2747558: 0x190E49620   ldr      w8, [x8]             
+2747559: 0x190E49624   cmp      w0, w8               
+2747560: 0x190E49628   b.ne     0x190e49634          
+2747561: 0x190E4962C   mov      w21, #0x0            
+2747562: 0x190E49630   b        0x190e49648          
+2747563: 0x190E49634   adrp     x2, 324472           ; 0x1e01c1000
+2747564: 0x190E49638   ldr      x2, [x2, #0x620]     
+2747565: 0x190E4963C   mov      w1, #0x0             
+2747566: 0x190E49640   bl       0x198102450          
+2747567: 0x190E49644   ldrb     w21, [x0]            
+2747568: 0x190E49648   ldr      x20, [x19, #0x10]    
+2747569: 0x190E4964C   bl       _$s7SwiftUI11UpdateGroupC3endyyF 
+2747570: 0x190E49650   mov      x0, x19              
+2747571: 0x190E49654   bl       0x198105020          
+2747572: 0x190E49658   mov      x0, x21              
+2747573: 0x190E4965C   ldp      x29, x30, [sp, #0x20] 
+2747574: 0x190E49660   ldp      x20, x19, [sp, #0x10] 
+2747575: 0x190E49664   ldp      x22, x21, [sp], #0x30 
+2747576: 0x190E49668   retab                         
+
+Original SwiftUICore.disassembly.txt:3839039-3839048
+3839039: _$s7SwiftUI7GesturePAAE20requiresScrollToFailQryF:
+3839040: 0x19125ED2C   mov      x3, x1               
+3839041: 0x19125ED30   mov      x1, x0               
+3839042: 0x19125ED34   adrp     x0, 335378           ; 0x1e3070000
+3839043: 0x19125ED38   add      x0, x0, #0xff0       ; _$s7SwiftUI30RequiresScrollToFailGestureKeyVN
+3839044: 0x19125ED3C   adrp     x4, 383408           ; 0x1eec0e000
+3839045: 0x19125ED40   add      x4, x4, #0xb30       ; _$s7SwiftUI30RequiresScrollToFailGestureKeyVAA010PreferenceH0AAWP
+3839046: 0x19125ED44   mov      x2, x0               
+3839047: 0x19125ED48   b        _$s7SwiftUI7GesturePAAE14truePreferenceyQrqd__mAA0E3KeyRd__Sb5ValueRtd__lF 
+3839048: _get_witness_table 7SwiftUI7GestureRzlAA08ModifierC0VyAA021TruePreferenceWritingcD033_62AFEFEED1A7034F09E120B80AB01BF9LLVyAA013IsCancellableC3KeyV5ValueQzGxGAaBHPyHCTm:

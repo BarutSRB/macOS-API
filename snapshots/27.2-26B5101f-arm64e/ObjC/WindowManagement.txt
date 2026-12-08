@@ -1,0 +1,1184 @@
+NSCoder -WM_xpcDecodeRectValueForKey: {CGRect={CGPoint=dd}{CGSize=dd}}24@0:8@16
+NSCoder -WM_xpcEncodeRect:forKey: v56@0:8{CGRect={CGPoint=dd}{CGSize=dd}}16@48
+WMClientWindowManager +convertStagesToStageFrames: @24@0:8@16
+WMClientWindowManager -.cxx_destruct v16@0:8
+WMClientWindowManager -_connection @16@0:8
+WMClientWindowManager -_createBSConnection @16@0:8
+WMClientWindowManager -_handleInterruptionFromConnection: v24@0:8@16
+WMClientWindowManager -_handleInvalidationFromConnection: v24@0:8@16
+WMClientWindowManager -_performXPCTransaction: v24@0:8@16
+WMClientWindowManager -_reconnect v16@0:8
+WMClientWindowManager -_registerForLaunchNotification v16@0:8
+WMClientWindowManager -_serverProxy @16@0:8
+WMClientWindowManager -applyAgentPropertySnapshots: Vv24@0:8@16
+WMClientWindowManager -delegate @16@0:8
+WMClientWindowManager -handleRestoreTilingStateActionResponse: Vv24@0:8@16
+WMClientWindowManager -hideApplicationResponse: Vv24@0:8@16
+WMClientWindowManager -init @16@0:8
+WMClientWindowManager -invalidate v16@0:8
+WMClientWindowManager -makeKeyWindowWithWindowIdentifier: Vv24@0:8@16
+WMClientWindowManager -notifyClickDidEndOnDesktopBackgroundWindow: v24@0:8@16
+WMClientWindowManager -performAsynchronousBridgedWindowManagementOperation: v24@0:8@16
+WMClientWindowManager -performFullscreenExitRequest:reply: Vv32@0:8@16@?24
+WMClientWindowManager -performFullscreenTileRequest:reply: Vv32@0:8@16@?24
+WMClientWindowManager -performResizeWindowRequest: Vv24@0:8@16
+WMClientWindowManager -performSynchronousBridgedWindowManagementOperation: @24@0:8@16
+WMClientWindowManager -performWindowTransaction: v24@0:8@16
+WMClientWindowManager -prepareWindowTransaction: @24@0:8@16
+WMClientWindowManager -proposeKeyAndMainApplicationResponse:mainWindow: Vv32@0:8@16@24
+WMClientWindowManager -proposeKeyWindowWithInfo: @24@0:8@16
+WMClientWindowManager -proposeMainWindowWithInfo: @24@0:8@16
+WMClientWindowManager -refreshTilingConstraintsWithWindowIdentifier:reply: Vv32@0:8@16@?24
+WMClientWindowManager -resignKeyWindowWithWindowIdentifier: Vv24@0:8@16
+WMClientWindowManager -sendWindowTransaction: v24@0:8@16
+WMClientWindowManager -setDelegate: v24@0:8@16
+WMClientWindowManager -stageFrames @16@0:8
+WMClientWindowManager -stages @16@0:8
+WMClientWindowManager -unhideApplicationResponse: Vv24@0:8@16
+WMClientWindowManager -updateStages:displayChangeSeed: Vv32@0:8@16@24
+WMClientWindowManager -windowDeminiaturizationResponse: Vv24@0:8@16
+WMClientWindowManager -windowMiniaturizationResponse: Vv24@0:8@16
+WMClientWindowManager : NSObject <WMXPCClientInterface>
+WMClientWindowManager ivar _activeWindows @"NSMutableDictionary"
+WMClientWindowManager ivar _cachedWindowIdentifierToWindowSnapshot @"NSMutableDictionary"
+WMClientWindowManager ivar _connection @"BSServiceConnection"
+WMClientWindowManager ivar _delegate @"<WMClientWindowManagerDelegate>"
+WMClientWindowManager ivar _queue @"NSObject<OS_dispatch_queue>"
+WMClientWindowManager ivar _serverLaunchNotificationToken i
+WMClientWindowManager ivar _waitingForReconnect B
+WMClientWindowManager property debugDescription T@"NSString",?,R,C
+WMClientWindowManager property delegate T@"<WMClientWindowManagerDelegate>",W,N,V_delegate
+WMClientWindowManager property description T@"NSString",R,C
+WMClientWindowManager property hash TQ,R
+WMClientWindowManager property superclass T#,R
+WMStage +supportsSecureCoding B16@0:8
+WMStage -copyWithZone: @24@0:8^{_NSZone=}16
+WMStage -encodeWithCoder: v24@0:8@16
+WMStage -frame {CGRect={CGPoint=dd}{CGSize=dd}}16@0:8
+WMStage -initWithCoder: @24@0:8@16
+WMStage -initWithFrame:safeArea:style: @88@0:8{CGRect={CGPoint=dd}{CGSize=dd}}16{CGRect={CGPoint=dd}{CGSize=dd}}48Q80
+WMStage -initWithFrame:style: @56@0:8{CGRect={CGPoint=dd}{CGSize=dd}}16Q48
+WMStage -safeArea {CGRect={CGPoint=dd}{CGSize=dd}}16@0:8
+WMStage -style Q16@0:8
+WMStage : NSObject <NSCopying, NSSecureCoding>
+WMStage class-property supportsSecureCoding TB,R
+WMStage ivar _frame {CGRect="origin"{CGPoint="x"d"y"d}"size"{CGSize="width"d"height"d}}
+WMStage ivar _safeArea {CGRect="origin"{CGPoint="x"d"y"d}"size"{CGSize="width"d"height"d}}
+WMStage ivar _style Q
+WMStage property frame T{CGRect={CGPoint=dd}{CGSize=dd}},R,N,V_frame
+WMStage property safeArea T{CGRect={CGPoint=dd}{CGSize=dd}},R,N,V_safeArea
+WMStage property style TQ,R,N,V_style
+WMWindowAgentPropertySnapshot +supportsSecureCoding B16@0:8
+WMWindowAgentPropertySnapshot -.cxx_destruct v16@0:8
+WMWindowAgentPropertySnapshot -copyWithZone: @24@0:8^{_NSZone=}16
+WMWindowAgentPropertySnapshot -disableSnapshotRestoration B16@0:8
+WMWindowAgentPropertySnapshot -encodeWithCoder: v24@0:8@16
+WMWindowAgentPropertySnapshot -initWithCoder: @24@0:8@16
+WMWindowAgentPropertySnapshot -initWithWindowIdentifier: @24@0:8@16
+WMWindowAgentPropertySnapshot -isInAgentLiveResize B16@0:8
+WMWindowAgentPropertySnapshot -isInUserWindowSet B16@0:8
+WMWindowAgentPropertySnapshot -isMostlyOccluded B16@0:8
+WMWindowAgentPropertySnapshot -propertiesByMergingProperties: @24@0:8@16
+WMWindowAgentPropertySnapshot -setDisableSnapshotRestoration: v20@0:8B16
+WMWindowAgentPropertySnapshot -setInAgentLiveResize: v20@0:8B16
+WMWindowAgentPropertySnapshot -setInUserWindowSet: v20@0:8B16
+WMWindowAgentPropertySnapshot -setMostlyOccluded: v20@0:8B16
+WMWindowAgentPropertySnapshot -setTilingState: v24@0:8@16
+WMWindowAgentPropertySnapshot -setValidProperties: v24@0:8Q16
+WMWindowAgentPropertySnapshot -setWindowIdentifier: v24@0:8@16
+WMWindowAgentPropertySnapshot -tilingState @16@0:8
+WMWindowAgentPropertySnapshot -validProperties Q16@0:8
+WMWindowAgentPropertySnapshot -windowIdentifier @16@0:8
+WMWindowAgentPropertySnapshot : NSObject <NSCopying, NSSecureCoding>
+WMWindowAgentPropertySnapshot class-property supportsSecureCoding TB,R
+WMWindowAgentPropertySnapshot ivar _disableSnapshotRestoration B
+WMWindowAgentPropertySnapshot ivar _inAgentLiveResize B
+WMWindowAgentPropertySnapshot ivar _inUserWindowSet B
+WMWindowAgentPropertySnapshot ivar _mostlyOccluded B
+WMWindowAgentPropertySnapshot ivar _tilingState @"_WMWindowTilingState"
+WMWindowAgentPropertySnapshot ivar _validProperties Q
+WMWindowAgentPropertySnapshot ivar _windowIdentifier @"NSString"
+WMWindowAgentPropertySnapshot property disableSnapshotRestoration TB,N,V_disableSnapshotRestoration
+WMWindowAgentPropertySnapshot property inAgentLiveResize TB,N,GisInAgentLiveResize,V_inAgentLiveResize
+WMWindowAgentPropertySnapshot property inUserWindowSet TB,N,GisInUserWindowSet,V_inUserWindowSet
+WMWindowAgentPropertySnapshot property mostlyOccluded TB,N,GisMostlyOccluded,V_mostlyOccluded
+WMWindowAgentPropertySnapshot property tilingState T@"_WMWindowTilingState",C,N,V_tilingState
+WMWindowAgentPropertySnapshot property validProperties TQ,N,V_validProperties
+WMWindowAgentPropertySnapshot property windowIdentifier T@"NSString",C,N,V_windowIdentifier
+WMWindowOrderingInfo : _WMWindowOrderingInfo <>
+WMWindowPropertySnapshot +supportsSecureCoding B16@0:8
+WMWindowPropertySnapshot -.cxx_destruct v16@0:8
+WMWindowPropertySnapshot -bottomMargin d16@0:8
+WMWindowPropertySnapshot -cgWindowID I16@0:8
+WMWindowPropertySnapshot -childWindowInfos @16@0:8
+WMWindowPropertySnapshot -copyWithZone: @24@0:8^{_NSZone=}16
+WMWindowPropertySnapshot -cornerRadii @16@0:8
+WMWindowPropertySnapshot -cornerRadius d16@0:8
+WMWindowPropertySnapshot -desktopIconRects @16@0:8
+WMWindowPropertySnapshot -displayChangeSeed Q16@0:8
+WMWindowPropertySnapshot -encodeWithCoder: v24@0:8@16
+WMWindowPropertySnapshot -explicitCollectionBehavior Q16@0:8
+WMWindowPropertySnapshot -frame {CGRect={CGPoint=dd}{CGSize=dd}}16@0:8
+WMWindowPropertySnapshot -frameEventTime Q16@0:8
+WMWindowPropertySnapshot -hasTag: B24@0:8Q16
+WMWindowPropertySnapshot -implicitCollectionBehavior Q16@0:8
+WMWindowPropertySnapshot -initWithCoder: @24@0:8@16
+WMWindowPropertySnapshot -initWithWindowIdentifier: @24@0:8@16
+WMWindowPropertySnapshot -persistentIdentifier @16@0:8
+WMWindowPropertySnapshot -presentationMode Q16@0:8
+WMWindowPropertySnapshot -propertiesByMergingProperties: @24@0:8@16
+WMWindowPropertySnapshot -setBottomMargin: v24@0:8d16
+WMWindowPropertySnapshot -setCGWindowID: v20@0:8I16
+WMWindowPropertySnapshot -setChildWindowInfos: v24@0:8@16
+WMWindowPropertySnapshot -setCornerRadii: v24@0:8@16
+WMWindowPropertySnapshot -setCornerRadius: v24@0:8d16
+WMWindowPropertySnapshot -setDesktopIconRects: v24@0:8@16
+WMWindowPropertySnapshot -setDisplayChangeSeed: v24@0:8Q16
+WMWindowPropertySnapshot -setExplicitCollectionBehavior: v24@0:8Q16
+WMWindowPropertySnapshot -setFrame: v48@0:8{CGRect={CGPoint=dd}{CGSize=dd}}16
+WMWindowPropertySnapshot -setFrameEventTime: v24@0:8Q16
+WMWindowPropertySnapshot -setImplicitCollectionBehavior: v24@0:8Q16
+WMWindowPropertySnapshot -setPersistentIdentifier: v24@0:8@16
+WMWindowPropertySnapshot -setPresentationMode: v24@0:8Q16
+WMWindowPropertySnapshot -setShadowProperties: v24@0:8@16
+WMWindowPropertySnapshot -setStubProcessSerialNumber: v24@0:8{CPSProcessSerNum=II}16
+WMWindowPropertySnapshot -setStyleMask: v24@0:8Q16
+WMWindowPropertySnapshot -setTags: v24@0:8@16
+WMWindowPropertySnapshot -setTitle: v24@0:8@16
+WMWindowPropertySnapshot -setType: v24@0:8Q16
+WMWindowPropertySnapshot -setTypeIdentifier: v24@0:8@16
+WMWindowPropertySnapshot -setUnmanagedFrame: v48@0:8{CGRect={CGPoint=dd}{CGSize=dd}}16
+WMWindowPropertySnapshot -setValidProperties: v24@0:8Q16
+WMWindowPropertySnapshot -setWindowIdentifier: v24@0:8@16
+WMWindowPropertySnapshot -setWindowLevel: v20@0:8i16
+WMWindowPropertySnapshot -shadowProperties @16@0:8
+WMWindowPropertySnapshot -stubProcessSerialNumber {CPSProcessSerNum=II}16@0:8
+WMWindowPropertySnapshot -styleMask Q16@0:8
+WMWindowPropertySnapshot -tags @16@0:8
+WMWindowPropertySnapshot -title @16@0:8
+WMWindowPropertySnapshot -type Q16@0:8
+WMWindowPropertySnapshot -typeIdentifier @16@0:8
+WMWindowPropertySnapshot -unmanagedFrame {CGRect={CGPoint=dd}{CGSize=dd}}16@0:8
+WMWindowPropertySnapshot -validProperties Q16@0:8
+WMWindowPropertySnapshot -windowIdentifier @16@0:8
+WMWindowPropertySnapshot -windowLevel i16@0:8
+WMWindowPropertySnapshot : NSObject <NSCopying, NSSecureCoding>
+WMWindowPropertySnapshot class-property supportsSecureCoding TB,R
+WMWindowPropertySnapshot ivar _bottomMargin d
+WMWindowPropertySnapshot ivar _cgWindowID I
+WMWindowPropertySnapshot ivar _childWindowInfos @"NSArray"
+WMWindowPropertySnapshot ivar _cornerRadii @"_WMCornerRadii"
+WMWindowPropertySnapshot ivar _cornerRadius d
+WMWindowPropertySnapshot ivar _desktopIconRects @"NSArray"
+WMWindowPropertySnapshot ivar _displayChangeSeed Q
+WMWindowPropertySnapshot ivar _explicitCollectionBehavior Q
+WMWindowPropertySnapshot ivar _frame {CGRect="origin"{CGPoint="x"d"y"d}"size"{CGSize="width"d"height"d}}
+WMWindowPropertySnapshot ivar _frameEventTime Q
+WMWindowPropertySnapshot ivar _implicitCollectionBehavior Q
+WMWindowPropertySnapshot ivar _persistentIdentifier @"NSString"
+WMWindowPropertySnapshot ivar _presentationMode Q
+WMWindowPropertySnapshot ivar _shadowProperties @"_WMWindowShadowProperties"
+WMWindowPropertySnapshot ivar _stubProcessSerialNumber {CPSProcessSerNum="hi"I"lo"I}
+WMWindowPropertySnapshot ivar _styleMask Q
+WMWindowPropertySnapshot ivar _tags @"NSSet"
+WMWindowPropertySnapshot ivar _title @"NSString"
+WMWindowPropertySnapshot ivar _type Q
+WMWindowPropertySnapshot ivar _typeIdentifier @"NSString"
+WMWindowPropertySnapshot ivar _unmanagedFrame {CGRect="origin"{CGPoint="x"d"y"d}"size"{CGSize="width"d"height"d}}
+WMWindowPropertySnapshot ivar _validProperties Q
+WMWindowPropertySnapshot ivar _windowIdentifier @"NSString"
+WMWindowPropertySnapshot ivar _windowLevel i
+WMWindowPropertySnapshot property bottomMargin Td,N,V_bottomMargin
+WMWindowPropertySnapshot property cgWindowID TI,N,SsetCGWindowID:,V_cgWindowID
+WMWindowPropertySnapshot property childWindowInfos T@"NSArray",C,N,V_childWindowInfos
+WMWindowPropertySnapshot property cornerRadii T@"_WMCornerRadii",C,N,V_cornerRadii
+WMWindowPropertySnapshot property cornerRadius Td,N,V_cornerRadius
+WMWindowPropertySnapshot property desktopIconRects T@"NSArray",C,N,V_desktopIconRects
+WMWindowPropertySnapshot property displayChangeSeed TQ,N,V_displayChangeSeed
+WMWindowPropertySnapshot property explicitCollectionBehavior TQ,N,V_explicitCollectionBehavior
+WMWindowPropertySnapshot property frame T{CGRect={CGPoint=dd}{CGSize=dd}},N,V_frame
+WMWindowPropertySnapshot property frameEventTime TQ,N,V_frameEventTime
+WMWindowPropertySnapshot property implicitCollectionBehavior TQ,N,V_implicitCollectionBehavior
+WMWindowPropertySnapshot property persistentIdentifier T@"NSString",C,N,V_persistentIdentifier
+WMWindowPropertySnapshot property presentationMode TQ,N,V_presentationMode
+WMWindowPropertySnapshot property shadowProperties T@"_WMWindowShadowProperties",C,N,V_shadowProperties
+WMWindowPropertySnapshot property stubProcessSerialNumber T{CPSProcessSerNum=II},N,V_stubProcessSerialNumber
+WMWindowPropertySnapshot property styleMask TQ,N,V_styleMask
+WMWindowPropertySnapshot property tags T@"NSSet",&,N,V_tags
+WMWindowPropertySnapshot property title T@"NSString",C,N,V_title
+WMWindowPropertySnapshot property type TQ,N,V_type
+WMWindowPropertySnapshot property typeIdentifier T@"NSString",C,N,V_typeIdentifier
+WMWindowPropertySnapshot property unmanagedFrame T{CGRect={CGPoint=dd}{CGSize=dd}},N,V_unmanagedFrame
+WMWindowPropertySnapshot property validProperties TQ,N,V_validProperties
+WMWindowPropertySnapshot property windowIdentifier T@"NSString",C,N,V_windowIdentifier
+WMWindowPropertySnapshot property windowLevel Ti,N,V_windowLevel
+WMWindowPropertySnapshotChildWindowInfo +supportsSecureCoding B16@0:8
+WMWindowPropertySnapshotChildWindowInfo -.cxx_destruct v16@0:8
+WMWindowPropertySnapshotChildWindowInfo -copyWithZone: @24@0:8^{_NSZone=}16
+WMWindowPropertySnapshotChildWindowInfo -encodeWithCoder: v24@0:8@16
+WMWindowPropertySnapshotChildWindowInfo -initWithCoder: @24@0:8@16
+WMWindowPropertySnapshotChildWindowInfo -positionAboutParent Q16@0:8
+WMWindowPropertySnapshotChildWindowInfo -setPositionAboutParent: v24@0:8Q16
+WMWindowPropertySnapshotChildWindowInfo -setWindowIdentifier: v24@0:8@16
+WMWindowPropertySnapshotChildWindowInfo -windowIdentifier @16@0:8
+WMWindowPropertySnapshotChildWindowInfo : NSObject <NSCopying, NSSecureCoding>
+WMWindowPropertySnapshotChildWindowInfo class-property supportsSecureCoding TB,R
+WMWindowPropertySnapshotChildWindowInfo ivar _positionAboutParent Q
+WMWindowPropertySnapshotChildWindowInfo ivar _windowIdentifier @"NSString"
+WMWindowPropertySnapshotChildWindowInfo property positionAboutParent TQ,V_positionAboutParent
+WMWindowPropertySnapshotChildWindowInfo property windowIdentifier T@"NSString",C,V_windowIdentifier
+WMWindowPropertySnapshotDesktopIconRectInfo +supportsSecureCoding B16@0:8
+WMWindowPropertySnapshotDesktopIconRectInfo -copyWithZone: @24@0:8^{_NSZone=}16
+WMWindowPropertySnapshotDesktopIconRectInfo -description @16@0:8
+WMWindowPropertySnapshotDesktopIconRectInfo -encodeWithCoder: v24@0:8@16
+WMWindowPropertySnapshotDesktopIconRectInfo -iconRect {CGRect={CGPoint=dd}{CGSize=dd}}16@0:8
+WMWindowPropertySnapshotDesktopIconRectInfo -initWithCoder: @24@0:8@16
+WMWindowPropertySnapshotDesktopIconRectInfo -labelRect {CGRect={CGPoint=dd}{CGSize=dd}}16@0:8
+WMWindowPropertySnapshotDesktopIconRectInfo -setIconRect: v48@0:8{CGRect={CGPoint=dd}{CGSize=dd}}16
+WMWindowPropertySnapshotDesktopIconRectInfo -setLabelRect: v48@0:8{CGRect={CGPoint=dd}{CGSize=dd}}16
+WMWindowPropertySnapshotDesktopIconRectInfo : NSObject <NSCopying, NSSecureCoding>
+WMWindowPropertySnapshotDesktopIconRectInfo class-property supportsSecureCoding TB,R
+WMWindowPropertySnapshotDesktopIconRectInfo ivar _iconRect {CGRect="origin"{CGPoint="x"d"y"d}"size"{CGSize="width"d"height"d}}
+WMWindowPropertySnapshotDesktopIconRectInfo ivar _labelRect {CGRect="origin"{CGPoint="x"d"y"d}"size"{CGSize="width"d"height"d}}
+WMWindowPropertySnapshotDesktopIconRectInfo property iconRect T{CGRect={CGPoint=dd}{CGSize=dd}},V_iconRect
+WMWindowPropertySnapshotDesktopIconRectInfo property labelRect T{CGRect={CGPoint=dd}{CGSize=dd}},V_labelRect
+WMWindowTransaction -.cxx_destruct v16@0:8
+WMWindowTransaction -actions @16@0:8
+WMWindowTransaction -addAction: v24@0:8@16
+WMWindowTransaction -init @16@0:8
+WMWindowTransaction : NSObject <>
+WMWindowTransaction ivar _actions @"NSMutableArray"
+WMWindowTransaction property actions T@"NSArray",R,N
+WMWindowTransactionAction +_createWindowPropertySnapshotForWindow:properties: @32@0:8@16Q24
+WMWindowTransactionAction +actionForAssignToSpacesActionInfo:fences: @32@0:8@16@24
+WMWindowTransactionAction +actionForBeginningTerminationWithFences: @24@0:8@16
+WMWindowTransactionAction +actionForCancellingTerminationWithFences: @24@0:8@16
+WMWindowTransactionAction +actionForClearDisplayAffinityForWindows:fences: @32@0:8@16@24
+WMWindowTransactionAction +actionForClientResizeWindowResponseActionInfo:fences: @32@0:8@16@24
+WMWindowTransactionAction +actionForCreatingWindow:fences: @32@0:8@16@24
+WMWindowTransactionAction +actionForCyclingWindowsBackwardWithFences: @24@0:8@16
+WMWindowTransactionAction +actionForCyclingWindowsForwardWithFences: @24@0:8@16
+WMWindowTransactionAction +actionForDeminiaturizingWindows:fences: @32@0:8@16@24
+WMWindowTransactionAction +actionForDestroyingWindow:fences: @32@0:8@16@24
+WMWindowTransactionAction +actionForDidEnterFullscreen:fences: @32@0:8@16@24
+WMWindowTransactionAction +actionForDidExitFullscreen:toSpace:fences: @40@0:8@16Q24@32
+WMWindowTransactionAction +actionForFinishingLoginTransitionWithFences: @24@0:8@16
+WMWindowTransactionAction +actionForFinishingRestorationWithFences: @24@0:8@16
+WMWindowTransactionAction +actionForHidingApplicationWithFences: @24@0:8@16
+WMWindowTransactionAction +actionForMiniaturizingWindows:fences: @32@0:8@16@24
+WMWindowTransactionAction +actionForOrderingAllWindowsFrontWithFences: @24@0:8@16
+WMWindowTransactionAction +actionForOrderingAllWindowsFrontWithInfo:fences: @32@0:8@16@24
+WMWindowTransactionAction +actionForOrderingWindowWithInfo:fences: @32@0:8@16@24
+WMWindowTransactionAction +actionForProposingKeyWindowWithInfo:fences: @32@0:8@16@24
+WMWindowTransactionAction +actionForProposingMainWindowWithInfo:fences: @32@0:8@16@24
+WMWindowTransactionAction +actionForRemoveWindowFromUserSetActionInfo:fences: @32@0:8@16@24
+WMWindowTransactionAction +actionForReplacingWindowSetWindowWithInfo:fences: @32@0:8@16@24
+WMWindowTransactionAction +actionForRequestTilingPositionActionInfo:fences: @32@0:8@16@24
+WMWindowTransactionAction +actionForResetSpacesForWindows:fences: @32@0:8@16@24
+WMWindowTransactionAction +actionForRestoreTilingStateActionInfo:fences: @32@0:8@16@24
+WMWindowTransactionAction +actionForStartingLoginTransitionWithFences: @24@0:8@16
+WMWindowTransactionAction +actionForUnhidingApplicationWithFences: @24@0:8@16
+WMWindowTransactionAction +actionForUpdatingWindow:updatedProperties:fences: @40@0:8@16Q24@32
+WMWindowTransactionAction +actionForWillEnterFullscreen:fences: @32@0:8@16@24
+WMWindowTransactionAction +actionForWillExitFullscreen:toSpace:fences: @40@0:8@16Q24@32
+WMWindowTransactionAction +actionForWindowProcessedDisplayReconfigActionInfo:fences: @32@0:8@16@24
+WMWindowTransactionAction -.cxx_destruct v16@0:8
+WMWindowTransactionAction -actionType q16@0:8
+WMWindowTransactionAction -assignToSpacesInfo @16@0:8
+WMWindowTransactionAction -clientResizeWindowResponseActionInfo @16@0:8
+WMWindowTransactionAction -copyWithZone: @24@0:8^{_NSZone=}16
+WMWindowTransactionAction -fences @16@0:8
+WMWindowTransactionAction -initWithActionType:fences: @32@0:8q16@24
+WMWindowTransactionAction -initWithApplicationLifecycleType:fences: @32@0:8q16@24
+WMWindowTransactionAction -initWithAssignToSpacesActionInfo:fences: @32@0:8@16@24
+WMWindowTransactionAction -initWithClearDisplayAffinityForWindows:fences: @32@0:8@16@24
+WMWindowTransactionAction -initWithClientResizeWindowResponseActionInfo:fences: @32@0:8@16@24
+WMWindowTransactionAction -initWithCyclingType:fences: @32@0:8q16@24
+WMWindowTransactionAction -initWithFullscreenTransitionType:windowIDs:spaceID:fences: @48@0:8q16@24Q32@40
+WMWindowTransactionAction -initWithHidingType:fences: @32@0:8q16@24
+WMWindowTransactionAction -initWithLifecycleActionType:window:updatedProperties:fences: @48@0:8q16@24Q32@40
+WMWindowTransactionAction -initWithLoginTransitionType:fences: @32@0:8q16@24
+WMWindowTransactionAction -initWithMiniaturizationType:windows:fences: @40@0:8q16@24@32
+WMWindowTransactionAction -initWithOrderAllWindowsFrontActionInfo:fences: @32@0:8@16@24
+WMWindowTransactionAction -initWithOrderingInfo:fences: @32@0:8@16@24
+WMWindowTransactionAction -initWithProposeKeyAndMainWindowRequestType:windowInfo:fences: @40@0:8q16@24@32
+WMWindowTransactionAction -initWithRemoveWindowFromUserSetActionInfo:fences: @32@0:8@16@24
+WMWindowTransactionAction -initWithReplaceWindowSetWindowInfo:fences: @32@0:8@16@24
+WMWindowTransactionAction -initWithRequestTilingPositionActionInfo:fences: @32@0:8@16@24
+WMWindowTransactionAction -initWithResetSpacesForWindows:fences: @32@0:8@16@24
+WMWindowTransactionAction -initWithRestoreTilingStateActionInfo:fences: @32@0:8@16@24
+WMWindowTransactionAction -initWithWindowProcessedDisplayReconfigActionInfo:fences: @32@0:8@16@24
+WMWindowTransactionAction -orderAllWindowsFrontInfo @16@0:8
+WMWindowTransactionAction -orderingInfo @16@0:8
+WMWindowTransactionAction -proposeKeyWindowInfo @16@0:8
+WMWindowTransactionAction -removeWindowFromUserSetInfo @16@0:8
+WMWindowTransactionAction -replaceWindowSetWindowInfo @16@0:8
+WMWindowTransactionAction -requestTilingPositionActionInfo @16@0:8
+WMWindowTransactionAction -restoreTilingStateActionInfo @16@0:8
+WMWindowTransactionAction -snapshot @16@0:8
+WMWindowTransactionAction -spaceID Q16@0:8
+WMWindowTransactionAction -updatedProperties Q16@0:8
+WMWindowTransactionAction -window @16@0:8
+WMWindowTransactionAction -windowIDs @16@0:8
+WMWindowTransactionAction -windowProcessedDisplayReconfigActionInfo @16@0:8
+WMWindowTransactionAction : NSObject <NSCopying>
+WMWindowTransactionAction ivar _actionType q
+WMWindowTransactionAction ivar _assignToSpacesInfo @"_WMAssignToSpacesActionInfo"
+WMWindowTransactionAction ivar _clientResizeWindowResponseActionInfo @"_WMClientResizeWindowResponseActionInfo"
+WMWindowTransactionAction ivar _fences @"NSSet"
+WMWindowTransactionAction ivar _orderAllWindowsFrontInfo @"_WMOrderAllWindowsFrontActionInfo"
+WMWindowTransactionAction ivar _orderingInfo @"_WMWindowOrderingInfo"
+WMWindowTransactionAction ivar _proposeKeyWindowInfo @"_WMProposeKeyWindowActionInfo"
+WMWindowTransactionAction ivar _removeWindowFromUserSetInfo @"_WMRemoveWindowFromUserSetActionInfo"
+WMWindowTransactionAction ivar _replaceWindowSetWindowInfo @"_WMReplaceWindowSetWindowActionInfo"
+WMWindowTransactionAction ivar _requestTilingPositionActionInfo @"_WMRequestTilingPositionActionInfo"
+WMWindowTransactionAction ivar _restoreTilingStateActionInfo @"_WMRestoreTilingStateActionInfo"
+WMWindowTransactionAction ivar _snapshot @"WMWindowPropertySnapshot"
+WMWindowTransactionAction ivar _spaceID Q
+WMWindowTransactionAction ivar _updatedProperties Q
+WMWindowTransactionAction ivar _window @"_WMWindow"
+WMWindowTransactionAction ivar _windowIDs @"NSArray"
+WMWindowTransactionAction ivar _windowProcessedDisplayReconfigActionInfo @"_WMWindowProcessedDisplayReconfigActionInfo"
+WMWindowTransactionAction property actionType Tq,R,N,V_actionType
+WMWindowTransactionAction property assignToSpacesInfo T@"_WMAssignToSpacesActionInfo",R,C,N,V_assignToSpacesInfo
+WMWindowTransactionAction property clientResizeWindowResponseActionInfo T@"_WMClientResizeWindowResponseActionInfo",R,C,N,V_clientResizeWindowResponseActionInfo
+WMWindowTransactionAction property fences T@"NSSet",R,C,N,V_fences
+WMWindowTransactionAction property orderAllWindowsFrontInfo T@"_WMOrderAllWindowsFrontActionInfo",R,C,N,V_orderAllWindowsFrontInfo
+WMWindowTransactionAction property orderingInfo T@"_WMWindowOrderingInfo",R,C,N,V_orderingInfo
+WMWindowTransactionAction property proposeKeyWindowInfo T@"_WMProposeKeyWindowActionInfo",R,C,N,V_proposeKeyWindowInfo
+WMWindowTransactionAction property removeWindowFromUserSetInfo T@"_WMRemoveWindowFromUserSetActionInfo",R,C,N,V_removeWindowFromUserSetInfo
+WMWindowTransactionAction property replaceWindowSetWindowInfo T@"_WMReplaceWindowSetWindowActionInfo",R,C,N,V_replaceWindowSetWindowInfo
+WMWindowTransactionAction property requestTilingPositionActionInfo T@"_WMRequestTilingPositionActionInfo",R,C,N,V_requestTilingPositionActionInfo
+WMWindowTransactionAction property restoreTilingStateActionInfo T@"_WMRestoreTilingStateActionInfo",R,C,N,V_restoreTilingStateActionInfo
+WMWindowTransactionAction property snapshot T@"WMWindowPropertySnapshot",R,N,V_snapshot
+WMWindowTransactionAction property spaceID TQ,R,N,V_spaceID
+WMWindowTransactionAction property updatedProperties TQ,R,N,V_updatedProperties
+WMWindowTransactionAction property window T@"_WMWindow",R,N,V_window
+WMWindowTransactionAction property windowIDs T@"NSArray",R,C,N,V_windowIDs
+WMWindowTransactionAction property windowProcessedDisplayReconfigActionInfo T@"_WMWindowProcessedDisplayReconfigActionInfo",R,C,N,V_windowProcessedDisplayReconfigActionInfo
+WMXPCInterface +_targetUserIdentifier I16@0:8
+WMXPCInterface +appServiceEndpoint @16@0:8
+WMXPCInterface +bsAppServiceIdentifier @16@0:8
+WMXPCInterface +bsServiceDomain @16@0:8
+WMXPCInterface +machServiceLaunchNotificationName @16@0:8
+WMXPCInterface +machServiceName @16@0:8
+WMXPCInterface +serviceInterface @16@0:8
+WMXPCInterface : NSObject <>
+WMXPCInterface class-property appServiceEndpoint T@"BSServiceConnectionEndpoint",R,C
+WMXPCInterface class-property bsAppServiceIdentifier T@"NSString",R,C
+WMXPCInterface class-property bsServiceDomain T@"NSString",R,C
+WMXPCInterface class-property machServiceLaunchNotificationName T@"NSString",R,C
+WMXPCInterface class-property serviceInterface T@"BSServiceInterface",R,C
+WMXPCWindowTransaction +supportsSecureCoding B16@0:8
+WMXPCWindowTransaction -.cxx_destruct v16@0:8
+WMXPCWindowTransaction -actions @16@0:8
+WMXPCWindowTransaction -encodeWithCoder: v24@0:8@16
+WMXPCWindowTransaction -initWithCoder: @24@0:8@16
+WMXPCWindowTransaction -setActions: v24@0:8@16
+WMXPCWindowTransaction : NSObject <NSSecureCoding, WMWindowTransactionSnapshot>
+WMXPCWindowTransaction class-property supportsSecureCoding TB,R
+WMXPCWindowTransaction ivar _actions @"NSArray"
+WMXPCWindowTransaction property actions T@"NSArray",C,N,V_actions
+WMXPCWindowTransaction property debugDescription T@"NSString",?,R,C
+WMXPCWindowTransaction property description T@"NSString",R,C
+WMXPCWindowTransaction property hash TQ,R
+WMXPCWindowTransaction property superclass T#,R
+WMXPCWindowTransactionAction +supportsSecureCoding B16@0:8
+WMXPCWindowTransactionAction -.cxx_destruct v16@0:8
+WMXPCWindowTransactionAction -actionType q16@0:8
+WMXPCWindowTransactionAction -assignToSpacesInfo @16@0:8
+WMXPCWindowTransactionAction -clientResizeWindowResponseActionInfo @16@0:8
+WMXPCWindowTransactionAction -copyWithZone: @24@0:8^{_NSZone=}16
+WMXPCWindowTransactionAction -encodeWithCoder: v24@0:8@16
+WMXPCWindowTransactionAction -fences @16@0:8
+WMXPCWindowTransactionAction -initActionWithType:fences: @32@0:8q16@24
+WMXPCWindowTransactionAction -initApplicationLifecycleActionWithType:fences: @32@0:8q16@24
+WMXPCWindowTransactionAction -initCycleActionWithType:fences: @32@0:8q16@24
+WMXPCWindowTransactionAction -initHideActionWithType:fences: @32@0:8q16@24
+WMXPCWindowTransactionAction -initLifecycleActionWithType:properties:fences: @40@0:8q16@24@32
+WMXPCWindowTransactionAction -initLoginTransitionActionWithType:fences: @32@0:8q16@24
+WMXPCWindowTransactionAction -initMiniaturizationActionWithType:properties:fences: @40@0:8q16@24@32
+WMXPCWindowTransactionAction -initMiniaturizationActionWithType:windowIDs:fences: @40@0:8q16@24@32
+WMXPCWindowTransactionAction -initOrderActionWithInfo:fences: @32@0:8@16@24
+WMXPCWindowTransactionAction -initWithAssignToSpacesActionInfo:fences: @32@0:8@16@24
+WMXPCWindowTransactionAction -initWithClearDisplayAffinityForWindows:fences: @32@0:8@16@24
+WMXPCWindowTransactionAction -initWithClientResizeWindowResponseActionInfo:fences: @32@0:8@16@24
+WMXPCWindowTransactionAction -initWithCoder: @24@0:8@16
+WMXPCWindowTransactionAction -initWithFullscreenTransitionType:windowIDs:spaceID:fences: @48@0:8q16@24Q32@40
+WMXPCWindowTransactionAction -initWithOrderAllWindowsFrontActionInfo:fences: @32@0:8@16@24
+WMXPCWindowTransactionAction -initWithProposeKeyAndMainWindowRequestType:windowInfo:fences: @40@0:8q16@24@32
+WMXPCWindowTransactionAction -initWithRemoveWindowFromUserSetActionInfo:fences: @32@0:8@16@24
+WMXPCWindowTransactionAction -initWithReplaceWindowSetWindowInfo:fences: @32@0:8@16@24
+WMXPCWindowTransactionAction -initWithRequestTilingPositionActionInfo:fences: @32@0:8@16@24
+WMXPCWindowTransactionAction -initWithResetSpacesForWindows:fences: @32@0:8@16@24
+WMXPCWindowTransactionAction -initWithRestoreTilingStateActionInfo:fences: @32@0:8@16@24
+WMXPCWindowTransactionAction -initWithWindowProcessedDisplayReconfigActionInfo:fences: @32@0:8@16@24
+WMXPCWindowTransactionAction -orderAllWindowsFrontInfo @16@0:8
+WMXPCWindowTransactionAction -orderingInfo @16@0:8
+WMXPCWindowTransactionAction -properties @16@0:8
+WMXPCWindowTransactionAction -proposeKeyWindowInfo @16@0:8
+WMXPCWindowTransactionAction -removeWindowFromUserSetInfo @16@0:8
+WMXPCWindowTransactionAction -replaceWindowSetWindowInfo @16@0:8
+WMXPCWindowTransactionAction -requestingTilingPositionActionInfo @16@0:8
+WMXPCWindowTransactionAction -restoreTilingStateActionInfo @16@0:8
+WMXPCWindowTransactionAction -spaceID Q16@0:8
+WMXPCWindowTransactionAction -windowIDs @16@0:8
+WMXPCWindowTransactionAction -windowProcessedDisplayReconfigActionInfo @16@0:8
+WMXPCWindowTransactionAction : NSObject <NSCopying, NSSecureCoding>
+WMXPCWindowTransactionAction class-property supportsSecureCoding TB,R
+WMXPCWindowTransactionAction ivar _actionType q
+WMXPCWindowTransactionAction ivar _assignToSpacesInfo @"_WMAssignToSpacesActionInfo"
+WMXPCWindowTransactionAction ivar _clientResizeWindowResponseActionInfo @"_WMClientResizeWindowResponseActionInfo"
+WMXPCWindowTransactionAction ivar _fences @"NSSet"
+WMXPCWindowTransactionAction ivar _orderAllWindowsFrontInfo @"_WMOrderAllWindowsFrontActionInfo"
+WMXPCWindowTransactionAction ivar _orderingInfo @"_WMWindowOrderingInfo"
+WMXPCWindowTransactionAction ivar _properties @"WMWindowPropertySnapshot"
+WMXPCWindowTransactionAction ivar _proposeKeyWindowInfo @"_WMProposeKeyWindowActionInfo"
+WMXPCWindowTransactionAction ivar _removeWindowFromUserSetInfo @"_WMRemoveWindowFromUserSetActionInfo"
+WMXPCWindowTransactionAction ivar _replaceWindowSetWindowInfo @"_WMReplaceWindowSetWindowActionInfo"
+WMXPCWindowTransactionAction ivar _requestingTilingPositionActionInfo @"_WMRequestTilingPositionActionInfo"
+WMXPCWindowTransactionAction ivar _restoreTilingStateActionInfo @"_WMRestoreTilingStateActionInfo"
+WMXPCWindowTransactionAction ivar _spaceID Q
+WMXPCWindowTransactionAction ivar _windowIDs @"NSArray"
+WMXPCWindowTransactionAction ivar _windowProcessedDisplayReconfigActionInfo @"_WMWindowProcessedDisplayReconfigActionInfo"
+WMXPCWindowTransactionAction property actionType Tq,R,N,V_actionType
+WMXPCWindowTransactionAction property assignToSpacesInfo T@"_WMAssignToSpacesActionInfo",R,C,N,V_assignToSpacesInfo
+WMXPCWindowTransactionAction property clientResizeWindowResponseActionInfo T@"_WMClientResizeWindowResponseActionInfo",R,C,N,V_clientResizeWindowResponseActionInfo
+WMXPCWindowTransactionAction property fences T@"NSSet",R,C,N,V_fences
+WMXPCWindowTransactionAction property orderAllWindowsFrontInfo T@"_WMOrderAllWindowsFrontActionInfo",R,C,N,V_orderAllWindowsFrontInfo
+WMXPCWindowTransactionAction property orderingInfo T@"_WMWindowOrderingInfo",R,C,N,V_orderingInfo
+WMXPCWindowTransactionAction property properties T@"WMWindowPropertySnapshot",R,C,N,V_properties
+WMXPCWindowTransactionAction property proposeKeyWindowInfo T@"_WMProposeKeyWindowActionInfo",R,C,N,V_proposeKeyWindowInfo
+WMXPCWindowTransactionAction property removeWindowFromUserSetInfo T@"_WMRemoveWindowFromUserSetActionInfo",R,C,N,V_removeWindowFromUserSetInfo
+WMXPCWindowTransactionAction property replaceWindowSetWindowInfo T@"_WMReplaceWindowSetWindowActionInfo",R,C,N,V_replaceWindowSetWindowInfo
+WMXPCWindowTransactionAction property requestingTilingPositionActionInfo T@"_WMRequestTilingPositionActionInfo",R,C,N,V_requestingTilingPositionActionInfo
+WMXPCWindowTransactionAction property restoreTilingStateActionInfo T@"_WMRestoreTilingStateActionInfo",R,C,N,V_restoreTilingStateActionInfo
+WMXPCWindowTransactionAction property spaceID TQ,R,N,V_spaceID
+WMXPCWindowTransactionAction property windowIDs T@"NSArray",R,C,N,V_windowIDs
+WMXPCWindowTransactionAction property windowProcessedDisplayReconfigActionInfo T@"_WMWindowProcessedDisplayReconfigActionInfo",R,C,N,V_windowProcessedDisplayReconfigActionInfo
+_WMAssignToSpacesActionInfo +supportsSecureCoding B16@0:8
+_WMAssignToSpacesActionInfo -.cxx_destruct v16@0:8
+_WMAssignToSpacesActionInfo -copyWithZone: @24@0:8^{_NSZone=}16
+_WMAssignToSpacesActionInfo -encodeWithCoder: v24@0:8@16
+_WMAssignToSpacesActionInfo -initWithCoder: @24@0:8@16
+_WMAssignToSpacesActionInfo -initWithWindowID:spaces:removingFromSpacesMatching: @36@0:8@16@24I32
+_WMAssignToSpacesActionInfo -removingFromSpacesMatching I16@0:8
+_WMAssignToSpacesActionInfo -spaceIDs @16@0:8
+_WMAssignToSpacesActionInfo -windowID @16@0:8
+_WMAssignToSpacesActionInfo : NSObject <NSCopying, NSSecureCoding>
+_WMAssignToSpacesActionInfo class-property supportsSecureCoding TB,R
+_WMAssignToSpacesActionInfo ivar _removingFromSpacesMatching I
+_WMAssignToSpacesActionInfo ivar _spaceIDs @"NSSet"
+_WMAssignToSpacesActionInfo ivar _windowID @"NSString"
+_WMAssignToSpacesActionInfo property removingFromSpacesMatching TI,R,N,V_removingFromSpacesMatching
+_WMAssignToSpacesActionInfo property spaceIDs T@"NSSet",R,C,N,V_spaceIDs
+_WMAssignToSpacesActionInfo property windowID T@"NSString",R,C,N,V_windowID
+_WMClientFullscreenExitRequest +supportsSecureCoding B16@0:8
+_WMClientFullscreenExitRequest -.cxx_destruct v16@0:8
+_WMClientFullscreenExitRequest -animated B16@0:8
+_WMClientFullscreenExitRequest -copyWithZone: @24@0:8^{_NSZone=}16
+_WMClientFullscreenExitRequest -description @16@0:8
+_WMClientFullscreenExitRequest -duration d16@0:8
+_WMClientFullscreenExitRequest -encodeWithCoder: v24@0:8@16
+_WMClientFullscreenExitRequest -fullscreenTile @16@0:8
+_WMClientFullscreenExitRequest -fullscreenTiles @16@0:8
+_WMClientFullscreenExitRequest -initWithCoder: @24@0:8@16
+_WMClientFullscreenExitRequest -initWithRequestID:fullscreenTiles:parentSpaceID:duration:animated: @52@0:8@16@24Q32d40B48
+_WMClientFullscreenExitRequest -isSingleTileRequest B16@0:8
+_WMClientFullscreenExitRequest -parentSpaceID Q16@0:8
+_WMClientFullscreenExitRequest -requestID @16@0:8
+_WMClientFullscreenExitRequest -responseWithTiledWindowIDs: @24@0:8@16
+_WMClientFullscreenExitRequest -responseWithWindowIDs: @24@0:8@16
+_WMClientFullscreenExitRequest : NSObject <NSCopying, NSSecureCoding>
+_WMClientFullscreenExitRequest class-property supportsSecureCoding TB,R
+_WMClientFullscreenExitRequest ivar _animated B
+_WMClientFullscreenExitRequest ivar _duration d
+_WMClientFullscreenExitRequest ivar _fullscreenTiles @"NSArray"
+_WMClientFullscreenExitRequest ivar _parentSpaceID Q
+_WMClientFullscreenExitRequest ivar _requestID @"NSString"
+_WMClientFullscreenExitRequest property animated TB,R,N,V_animated
+_WMClientFullscreenExitRequest property duration Td,R,N,V_duration
+_WMClientFullscreenExitRequest property fullscreenTile T@"_WMClientFullscreenExitTileOperation",R,C,N
+_WMClientFullscreenExitRequest property fullscreenTiles T@"NSArray",R,C,N,V_fullscreenTiles
+_WMClientFullscreenExitRequest property parentSpaceID TQ,R,N,V_parentSpaceID
+_WMClientFullscreenExitRequest property requestID T@"NSString",R,C,N,V_requestID
+_WMClientFullscreenExitRequest property singleTileRequest TB,R,N,GisSingleTileRequest
+_WMClientFullscreenExitResponse +supportsSecureCoding B16@0:8
+_WMClientFullscreenExitResponse -.cxx_destruct v16@0:8
+_WMClientFullscreenExitResponse -copyWithZone: @24@0:8^{_NSZone=}16
+_WMClientFullscreenExitResponse -description @16@0:8
+_WMClientFullscreenExitResponse -encodeWithCoder: v24@0:8@16
+_WMClientFullscreenExitResponse -initWithCoder: @24@0:8@16
+_WMClientFullscreenExitResponse -initWithRequestID:responses: @32@0:8@16@24
+_WMClientFullscreenExitResponse -isSingleTileRequest B16@0:8
+_WMClientFullscreenExitResponse -requestID @16@0:8
+_WMClientFullscreenExitResponse -response @16@0:8
+_WMClientFullscreenExitResponse -responses @16@0:8
+_WMClientFullscreenExitResponse : NSObject <NSSecureCoding>
+_WMClientFullscreenExitResponse class-property supportsSecureCoding TB,R
+_WMClientFullscreenExitResponse ivar _requestID @"NSString"
+_WMClientFullscreenExitResponse ivar _responses @"NSArray"
+_WMClientFullscreenExitResponse property requestID T@"NSString",R,C,N,V_requestID
+_WMClientFullscreenExitResponse property response T@"_WMClientFullscreenExitTileResponseInfo",R,C,N
+_WMClientFullscreenExitResponse property responses T@"NSArray",R,C,N,V_responses
+_WMClientFullscreenExitResponse property singleTileRequest TB,R,N,GisSingleTileRequest
+_WMClientFullscreenExitTileOperation +supportsSecureCoding B16@0:8
+_WMClientFullscreenExitTileOperation -.cxx_destruct v16@0:8
+_WMClientFullscreenExitTileOperation -copyWithZone: @24@0:8^{_NSZone=}16
+_WMClientFullscreenExitTileOperation -description @16@0:8
+_WMClientFullscreenExitTileOperation -encodeWithCoder: v24@0:8@16
+_WMClientFullscreenExitTileOperation -initWithCoder: @24@0:8@16
+_WMClientFullscreenExitTileOperation -initWithWindowID:tileSpaceID:toSpaceID: @40@0:8@16Q24Q32
+_WMClientFullscreenExitTileOperation -tileSpaceID Q16@0:8
+_WMClientFullscreenExitTileOperation -toSpaceID Q16@0:8
+_WMClientFullscreenExitTileOperation -windowID @16@0:8
+_WMClientFullscreenExitTileOperation : NSObject <NSCopying, NSSecureCoding>
+_WMClientFullscreenExitTileOperation class-property supportsSecureCoding TB,R
+_WMClientFullscreenExitTileOperation ivar _tileSpaceID Q
+_WMClientFullscreenExitTileOperation ivar _toSpaceID Q
+_WMClientFullscreenExitTileOperation ivar _windowID @"NSString"
+_WMClientFullscreenExitTileOperation property tileSpaceID TQ,R,N,V_tileSpaceID
+_WMClientFullscreenExitTileOperation property toSpaceID TQ,R,N,V_toSpaceID
+_WMClientFullscreenExitTileOperation property windowID T@"NSString",R,C,N,V_windowID
+_WMClientFullscreenExitTileResponseInfo +supportsSecureCoding B16@0:8
+_WMClientFullscreenExitTileResponseInfo -.cxx_destruct v16@0:8
+_WMClientFullscreenExitTileResponseInfo -copyWithZone: @24@0:8^{_NSZone=}16
+_WMClientFullscreenExitTileResponseInfo -description @16@0:8
+_WMClientFullscreenExitTileResponseInfo -encodeWithCoder: v24@0:8@16
+_WMClientFullscreenExitTileResponseInfo -initWithCoder: @24@0:8@16
+_WMClientFullscreenExitTileResponseInfo -initWithWindowIDs: @24@0:8@16
+_WMClientFullscreenExitTileResponseInfo -windowIDs @16@0:8
+_WMClientFullscreenExitTileResponseInfo : NSObject <NSSecureCoding>
+_WMClientFullscreenExitTileResponseInfo class-property supportsSecureCoding TB,R
+_WMClientFullscreenExitTileResponseInfo ivar _windowIDs @"NSArray"
+_WMClientFullscreenExitTileResponseInfo property windowIDs T@"NSArray",R,C,N,V_windowIDs
+_WMClientFullscreenTileRequest +supportsSecureCoding B16@0:8
+_WMClientFullscreenTileRequest -.cxx_destruct v16@0:8
+_WMClientFullscreenTileRequest -activeOverride B16@0:8
+_WMClientFullscreenTileRequest -copyWithZone: @24@0:8^{_NSZone=}16
+_WMClientFullscreenTileRequest -description @16@0:8
+_WMClientFullscreenTileRequest -duration d16@0:8
+_WMClientFullscreenTileRequest -encodeWithCoder: v24@0:8@16
+_WMClientFullscreenTileRequest -initWithCoder: @24@0:8@16
+_WMClientFullscreenTileRequest -initWithRequestID:windowID:tileSpaceID:parentSpaceID:duration:activeOverride: @60@0:8@16@24Q32Q40d48B56
+_WMClientFullscreenTileRequest -parentSpaceID Q16@0:8
+_WMClientFullscreenTileRequest -requestID @16@0:8
+_WMClientFullscreenTileRequest -responseWithWindowIDs: @24@0:8@16
+_WMClientFullscreenTileRequest -tileSpaceID Q16@0:8
+_WMClientFullscreenTileRequest -windowID @16@0:8
+_WMClientFullscreenTileRequest : NSObject <NSCopying, NSSecureCoding>
+_WMClientFullscreenTileRequest class-property supportsSecureCoding TB,R
+_WMClientFullscreenTileRequest ivar _activeOverride B
+_WMClientFullscreenTileRequest ivar _duration d
+_WMClientFullscreenTileRequest ivar _parentSpaceID Q
+_WMClientFullscreenTileRequest ivar _requestID @"NSString"
+_WMClientFullscreenTileRequest ivar _tileSpaceID Q
+_WMClientFullscreenTileRequest ivar _windowID @"NSString"
+_WMClientFullscreenTileRequest property activeOverride TB,R,N,V_activeOverride
+_WMClientFullscreenTileRequest property duration Td,R,N,V_duration
+_WMClientFullscreenTileRequest property parentSpaceID TQ,R,N,V_parentSpaceID
+_WMClientFullscreenTileRequest property requestID T@"NSString",R,C,N,V_requestID
+_WMClientFullscreenTileRequest property tileSpaceID TQ,R,N,V_tileSpaceID
+_WMClientFullscreenTileRequest property windowID T@"NSString",R,C,N,V_windowID
+_WMClientFullscreenTileResponse +supportsSecureCoding B16@0:8
+_WMClientFullscreenTileResponse -.cxx_destruct v16@0:8
+_WMClientFullscreenTileResponse -copyWithZone: @24@0:8^{_NSZone=}16
+_WMClientFullscreenTileResponse -description @16@0:8
+_WMClientFullscreenTileResponse -encodeWithCoder: v24@0:8@16
+_WMClientFullscreenTileResponse -initWithCoder: @24@0:8@16
+_WMClientFullscreenTileResponse -initWithRequestID:windowIDs: @32@0:8@16@24
+_WMClientFullscreenTileResponse -requestID @16@0:8
+_WMClientFullscreenTileResponse -windowIDs @16@0:8
+_WMClientFullscreenTileResponse : NSObject <NSCopying, NSSecureCoding>
+_WMClientFullscreenTileResponse class-property supportsSecureCoding TB,R
+_WMClientFullscreenTileResponse ivar _requestID @"NSString"
+_WMClientFullscreenTileResponse ivar _windowIDs @"NSArray"
+_WMClientFullscreenTileResponse property requestID T@"NSString",R,C,N,V_requestID
+_WMClientFullscreenTileResponse property windowIDs T@"NSArray",R,C,N,V_windowIDs
+_WMClientResizeWindowRequest +supportsSecureCoding B16@0:8
+_WMClientResizeWindowRequest -.cxx_destruct v16@0:8
+_WMClientResizeWindowRequest -copyWithZone: @24@0:8^{_NSZone=}16
+_WMClientResizeWindowRequest -description @16@0:8
+_WMClientResizeWindowRequest -encodeWithCoder: v24@0:8@16
+_WMClientResizeWindowRequest -initWithCoder: @24@0:8@16
+_WMClientResizeWindowRequest -initWithRequestID:windowID:targetGeometry:springSettings:requiresResponse: @52@0:8@16@24@32@40B48
+_WMClientResizeWindowRequest -requestID @16@0:8
+_WMClientResizeWindowRequest -requiresResponse B16@0:8
+_WMClientResizeWindowRequest -springSettings @16@0:8
+_WMClientResizeWindowRequest -targetGeometry @16@0:8
+_WMClientResizeWindowRequest -windowID @16@0:8
+_WMClientResizeWindowRequest : NSObject <NSCopying, NSSecureCoding>
+_WMClientResizeWindowRequest class-property supportsSecureCoding TB,R
+_WMClientResizeWindowRequest ivar _requestID @"NSString"
+_WMClientResizeWindowRequest ivar _requiresResponse B
+_WMClientResizeWindowRequest ivar _springSettings @"_WMSpringAnimationSettings"
+_WMClientResizeWindowRequest ivar _targetGeometry @"_WMResizeTargetGeometry"
+_WMClientResizeWindowRequest ivar _windowID @"NSString"
+_WMClientResizeWindowRequest property requestID T@"NSString",R,C,N,V_requestID
+_WMClientResizeWindowRequest property requiresResponse TB,R,N,V_requiresResponse
+_WMClientResizeWindowRequest property springSettings T@"_WMSpringAnimationSettings",R,C,N,V_springSettings
+_WMClientResizeWindowRequest property targetGeometry T@"_WMResizeTargetGeometry",R,C,N,V_targetGeometry
+_WMClientResizeWindowRequest property windowID T@"NSString",R,C,N,V_windowID
+_WMClientResizeWindowResponseActionInfo +supportsSecureCoding B16@0:8
+_WMClientResizeWindowResponseActionInfo -.cxx_destruct v16@0:8
+_WMClientResizeWindowResponseActionInfo -copyWithZone: @24@0:8^{_NSZone=}16
+_WMClientResizeWindowResponseActionInfo -encodeWithCoder: v24@0:8@16
+_WMClientResizeWindowResponseActionInfo -initWithCoder: @24@0:8@16
+_WMClientResizeWindowResponseActionInfo -initWithRequestID: @24@0:8@16
+_WMClientResizeWindowResponseActionInfo -requestID @16@0:8
+_WMClientResizeWindowResponseActionInfo : NSObject <NSCopying, NSSecureCoding>
+_WMClientResizeWindowResponseActionInfo class-property supportsSecureCoding TB,R
+_WMClientResizeWindowResponseActionInfo ivar _requestID @"NSString"
+_WMClientResizeWindowResponseActionInfo property requestID T@"NSString",R,C,N,V_requestID
+_WMCornerRadii +supportsSecureCoding B16@0:8
+_WMCornerRadii -copyWithZone: @24@0:8^{_NSZone=}16
+_WMCornerRadii -encodeWithCoder: v24@0:8@16
+_WMCornerRadii -hash Q16@0:8
+_WMCornerRadii -initWithCoder: @24@0:8@16
+_WMCornerRadii -initWithMinXMinY:maxXMinY:minXMaxY:maxXMaxY: @48@0:8d16d24d32d40
+_WMCornerRadii -initWithUniformRadius: @24@0:8d16
+_WMCornerRadii -isEqual: B24@0:8@16
+_WMCornerRadii -maxXMaxY d16@0:8
+_WMCornerRadii -maxXMinY d16@0:8
+_WMCornerRadii -minXMaxY d16@0:8
+_WMCornerRadii -minXMinY d16@0:8
+_WMCornerRadii : NSObject <NSCopying, NSSecureCoding>
+_WMCornerRadii class-property supportsSecureCoding TB,R
+_WMCornerRadii ivar _maxXMaxY d
+_WMCornerRadii ivar _maxXMinY d
+_WMCornerRadii ivar _minXMaxY d
+_WMCornerRadii ivar _minXMinY d
+_WMCornerRadii property maxXMaxY Td,R,N,V_maxXMaxY
+_WMCornerRadii property maxXMinY Td,R,N,V_maxXMinY
+_WMCornerRadii property minXMaxY Td,R,N,V_minXMaxY
+_WMCornerRadii property minXMinY Td,R,N,V_minXMinY
+_WMMutableSpringAnimationSettings -copyWithZone: @24@0:8^{_NSZone=}16
+_WMMutableSpringAnimationSettings -mutableCopyWithZone: @24@0:8^{_NSZone=}16
+_WMMutableSpringAnimationSettings -setDamping: v24@0:8d16
+_WMMutableSpringAnimationSettings -setEpsilon: v24@0:8d16
+_WMMutableSpringAnimationSettings -setInitialVelocity: v24@0:8d16
+_WMMutableSpringAnimationSettings -setMass: v24@0:8d16
+_WMMutableSpringAnimationSettings -setStiffness: v24@0:8d16
+_WMMutableSpringAnimationSettings : _WMSpringAnimationSettings <>
+_WMMutableSpringAnimationSettings property damping Td,D,N
+_WMMutableSpringAnimationSettings property epsilon Td,D,N
+_WMMutableSpringAnimationSettings property initialVelocity Td,D,N
+_WMMutableSpringAnimationSettings property mass Td,D,N
+_WMMutableSpringAnimationSettings property stiffness Td,D,N
+_WMOrderAllWindowsFrontActionInfo +supportsSecureCoding B16@0:8
+_WMOrderAllWindowsFrontActionInfo -copyWithZone: @24@0:8^{_NSZone=}16
+_WMOrderAllWindowsFrontActionInfo -encodeWithCoder: v24@0:8@16
+_WMOrderAllWindowsFrontActionInfo -initWithCoder: @24@0:8@16
+_WMOrderAllWindowsFrontActionInfo -initWithTimestamp: @24@0:8Q16
+_WMOrderAllWindowsFrontActionInfo -timestamp Q16@0:8
+_WMOrderAllWindowsFrontActionInfo : NSObject <NSCopying, NSSecureCoding>
+_WMOrderAllWindowsFrontActionInfo class-property supportsSecureCoding TB,R
+_WMOrderAllWindowsFrontActionInfo ivar _timestamp Q
+_WMOrderAllWindowsFrontActionInfo property timestamp TQ,R,N,V_timestamp
+_WMProposeKeyWindowActionInfo +supportsSecureCoding B16@0:8
+_WMProposeKeyWindowActionInfo -.cxx_destruct v16@0:8
+_WMProposeKeyWindowActionInfo -copyWithZone: @24@0:8^{_NSZone=}16
+_WMProposeKeyWindowActionInfo -encodeWithCoder: v24@0:8@16
+_WMProposeKeyWindowActionInfo -fromWindowIdentifier @16@0:8
+_WMProposeKeyWindowActionInfo -initWithCoder: @24@0:8@16
+_WMProposeKeyWindowActionInfo -initWithFromWindowIdentifier:toWindowIdentifier: @32@0:8@16@24
+_WMProposeKeyWindowActionInfo -toWindowIdentifier @16@0:8
+_WMProposeKeyWindowActionInfo : NSObject <NSCopying, NSSecureCoding>
+_WMProposeKeyWindowActionInfo class-property supportsSecureCoding TB,R
+_WMProposeKeyWindowActionInfo ivar _fromWindowIdentifier @"NSString"
+_WMProposeKeyWindowActionInfo ivar _toWindowIdentifier @"NSString"
+_WMProposeKeyWindowActionInfo property fromWindowIdentifier T@"NSString",R,C,N,V_fromWindowIdentifier
+_WMProposeKeyWindowActionInfo property toWindowIdentifier T@"NSString",R,C,N,V_toWindowIdentifier
+_WMRemoveWindowFromUserSetActionInfo +supportsSecureCoding B16@0:8
+_WMRemoveWindowFromUserSetActionInfo -.cxx_destruct v16@0:8
+_WMRemoveWindowFromUserSetActionInfo -copyWithZone: @24@0:8^{_NSZone=}16
+_WMRemoveWindowFromUserSetActionInfo -encodeWithCoder: v24@0:8@16
+_WMRemoveWindowFromUserSetActionInfo -initWithCoder: @24@0:8@16
+_WMRemoveWindowFromUserSetActionInfo -initWithWindowIdentifierToRemove: @24@0:8@16
+_WMRemoveWindowFromUserSetActionInfo -windowIdentifier @16@0:8
+_WMRemoveWindowFromUserSetActionInfo : NSObject <NSCopying, NSSecureCoding>
+_WMRemoveWindowFromUserSetActionInfo class-property supportsSecureCoding TB,R
+_WMRemoveWindowFromUserSetActionInfo ivar _windowIdentifier @"NSString"
+_WMRemoveWindowFromUserSetActionInfo property windowIdentifier T@"NSString",R,C,N,V_windowIdentifier
+_WMReplaceWindowSetWindowActionInfo +supportsSecureCoding B16@0:8
+_WMReplaceWindowSetWindowActionInfo -.cxx_destruct v16@0:8
+_WMReplaceWindowSetWindowActionInfo -copyWithZone: @24@0:8^{_NSZone=}16
+_WMReplaceWindowSetWindowActionInfo -encodeWithCoder: v24@0:8@16
+_WMReplaceWindowSetWindowActionInfo -fromWindowIdentifier @16@0:8
+_WMReplaceWindowSetWindowActionInfo -initWithCoder: @24@0:8@16
+_WMReplaceWindowSetWindowActionInfo -initWithFromWindowIdentifier:toWindowIdentifier: @32@0:8@16@24
+_WMReplaceWindowSetWindowActionInfo -toWindowIdentifier @16@0:8
+_WMReplaceWindowSetWindowActionInfo : NSObject <NSCopying, NSSecureCoding>
+_WMReplaceWindowSetWindowActionInfo class-property supportsSecureCoding TB,R
+_WMReplaceWindowSetWindowActionInfo ivar _fromWindowIdentifier @"NSString"
+_WMReplaceWindowSetWindowActionInfo ivar _toWindowIdentifier @"NSString"
+_WMReplaceWindowSetWindowActionInfo property fromWindowIdentifier T@"NSString",R,C,N,V_fromWindowIdentifier
+_WMReplaceWindowSetWindowActionInfo property toWindowIdentifier T@"NSString",R,C,N,V_toWindowIdentifier
+_WMRequestTilingPositionActionInfo +supportsSecureCoding B16@0:8
+_WMRequestTilingPositionActionInfo -.cxx_destruct v16@0:8
+_WMRequestTilingPositionActionInfo -copyWithZone: @24@0:8^{_NSZone=}16
+_WMRequestTilingPositionActionInfo -encodeWithCoder: v24@0:8@16
+_WMRequestTilingPositionActionInfo -initWithCoder: @24@0:8@16
+_WMRequestTilingPositionActionInfo -initWithWindowID:tilingPosition: @32@0:8@16Q24
+_WMRequestTilingPositionActionInfo -tilingPosition Q16@0:8
+_WMRequestTilingPositionActionInfo -windowID @16@0:8
+_WMRequestTilingPositionActionInfo : NSObject <NSCopying, NSSecureCoding>
+_WMRequestTilingPositionActionInfo class-property supportsSecureCoding TB,R
+_WMRequestTilingPositionActionInfo ivar _tilingPosition Q
+_WMRequestTilingPositionActionInfo ivar _windowID @"NSString"
+_WMRequestTilingPositionActionInfo property tilingPosition TQ,R,N,V_tilingPosition
+_WMRequestTilingPositionActionInfo property windowID T@"NSString",R,C,N,V_windowID
+_WMResizeTargetGeometry +supportsSecureCoding B16@0:8
+_WMResizeTargetGeometry +targetGeometryWithFrame:contentsGravity: @56@0:8{CGRect={CGPoint=dd}{CGSize=dd}}16q48
+_WMResizeTargetGeometry +targetGeometryWithFrame:contentsGravity:disableScreenConstraining: @60@0:8{CGRect={CGPoint=dd}{CGSize=dd}}16q48B56
+_WMResizeTargetGeometry +targetGeometryWithSize: @32@0:8{CGSize=dd}16
+_WMResizeTargetGeometry -_init @16@0:8
+_WMResizeTargetGeometry -contentsGravity q16@0:8
+_WMResizeTargetGeometry -copyWithZone: @24@0:8^{_NSZone=}16
+_WMResizeTargetGeometry -description @16@0:8
+_WMResizeTargetGeometry -disableScreenConstraining B16@0:8
+_WMResizeTargetGeometry -encodeWithCoder: v24@0:8@16
+_WMResizeTargetGeometry -frame {CGRect={CGPoint=dd}{CGSize=dd}}16@0:8
+_WMResizeTargetGeometry -geometryType q16@0:8
+_WMResizeTargetGeometry -initWithCoder: @24@0:8@16
+_WMResizeTargetGeometry -size {CGSize=dd}16@0:8
+_WMResizeTargetGeometry : NSObject <NSCopying, NSSecureCoding>
+_WMResizeTargetGeometry class-property supportsSecureCoding TB,R
+_WMResizeTargetGeometry ivar _contentsGravity q
+_WMResizeTargetGeometry ivar _disableScreenConstraining B
+_WMResizeTargetGeometry ivar _frame {CGRect="origin"{CGPoint="x"d"y"d}"size"{CGSize="width"d"height"d}}
+_WMResizeTargetGeometry ivar _geometryType q
+_WMResizeTargetGeometry ivar _size {CGSize="width"d"height"d}
+_WMResizeTargetGeometry property contentsGravity Tq,R,N,V_contentsGravity
+_WMResizeTargetGeometry property disableScreenConstraining TB,R,N,V_disableScreenConstraining
+_WMResizeTargetGeometry property frame T{CGRect={CGPoint=dd}{CGSize=dd}},R,N,V_frame
+_WMResizeTargetGeometry property geometryType Tq,R,N,V_geometryType
+_WMResizeTargetGeometry property size T{CGSize=dd},R,N,V_size
+_WMRestoreTilingStateActionInfo +supportsSecureCoding B16@0:8
+_WMRestoreTilingStateActionInfo -.cxx_destruct v16@0:8
+_WMRestoreTilingStateActionInfo -copyWithZone: @24@0:8^{_NSZone=}16
+_WMRestoreTilingStateActionInfo -encodeWithCoder: v24@0:8@16
+_WMRestoreTilingStateActionInfo -initWithCoder: @24@0:8@16
+_WMRestoreTilingStateActionInfo -initWithRequestID:windowID:tilingState:useVisibilityBasedFencing: @44@0:8@16@24@32B40
+_WMRestoreTilingStateActionInfo -initWithWindowID:tilingState:useVisibilityBasedFencing: @36@0:8@16@24B32
+_WMRestoreTilingStateActionInfo -requestID @16@0:8
+_WMRestoreTilingStateActionInfo -tilingState @16@0:8
+_WMRestoreTilingStateActionInfo -useVisibilityBasedFencing B16@0:8
+_WMRestoreTilingStateActionInfo -windowID @16@0:8
+_WMRestoreTilingStateActionInfo : NSObject <NSCopying, NSSecureCoding>
+_WMRestoreTilingStateActionInfo class-property supportsSecureCoding TB,R
+_WMRestoreTilingStateActionInfo ivar _requestID @"NSString"
+_WMRestoreTilingStateActionInfo ivar _tilingState @"_WMWindowTilingState"
+_WMRestoreTilingStateActionInfo ivar _useVisibilityBasedFencing B
+_WMRestoreTilingStateActionInfo ivar _windowID @"NSString"
+_WMRestoreTilingStateActionInfo property requestID T@"NSString",R,C,N,V_requestID
+_WMRestoreTilingStateActionInfo property tilingState T@"_WMWindowTilingState",R,C,N,V_tilingState
+_WMRestoreTilingStateActionInfo property useVisibilityBasedFencing TB,R,N,V_useVisibilityBasedFencing
+_WMRestoreTilingStateActionInfo property windowID T@"NSString",R,C,N,V_windowID
+_WMRestoreTilingStateActionResponse +supportsSecureCoding B16@0:8
+_WMRestoreTilingStateActionResponse -.cxx_destruct v16@0:8
+_WMRestoreTilingStateActionResponse -copyWithZone: @24@0:8^{_NSZone=}16
+_WMRestoreTilingStateActionResponse -encodeWithCoder: v24@0:8@16
+_WMRestoreTilingStateActionResponse -initWithCoder: @24@0:8@16
+_WMRestoreTilingStateActionResponse -initWithRequestID:windowID: @32@0:8@16@24
+_WMRestoreTilingStateActionResponse -requestID @16@0:8
+_WMRestoreTilingStateActionResponse -windowID @16@0:8
+_WMRestoreTilingStateActionResponse : NSObject <NSCopying, NSSecureCoding>
+_WMRestoreTilingStateActionResponse class-property supportsSecureCoding TB,R
+_WMRestoreTilingStateActionResponse ivar _requestID @"NSString"
+_WMRestoreTilingStateActionResponse ivar _windowID @"NSString"
+_WMRestoreTilingStateActionResponse property requestID T@"NSString",R,C,N,V_requestID
+_WMRestoreTilingStateActionResponse property windowID T@"NSString",R,C,N,V_windowID
+_WMSpringAnimationSettings +supportsSecureCoding B16@0:8
+_WMSpringAnimationSettings -_copyWithClass: @24@0:8#16
+_WMSpringAnimationSettings -_setDamping: v24@0:8d16
+_WMSpringAnimationSettings -_setEpsilon: v24@0:8d16
+_WMSpringAnimationSettings -_setInitialVelocity: v24@0:8d16
+_WMSpringAnimationSettings -_setMass: v24@0:8d16
+_WMSpringAnimationSettings -_setStiffness: v24@0:8d16
+_WMSpringAnimationSettings -copyWithZone: @24@0:8^{_NSZone=}16
+_WMSpringAnimationSettings -damping d16@0:8
+_WMSpringAnimationSettings -encodeWithCoder: v24@0:8@16
+_WMSpringAnimationSettings -epsilon d16@0:8
+_WMSpringAnimationSettings -initWithCoder: @24@0:8@16
+_WMSpringAnimationSettings -initWithMass:stiffness:damping:epsilon: @48@0:8d16d24d32d40
+_WMSpringAnimationSettings -initWithMass:stiffness:damping:epsilon:initialVelocity: @56@0:8d16d24d32d40d48
+_WMSpringAnimationSettings -initialVelocity d16@0:8
+_WMSpringAnimationSettings -mass d16@0:8
+_WMSpringAnimationSettings -mutableCopyWithZone: @24@0:8^{_NSZone=}16
+_WMSpringAnimationSettings -stiffness d16@0:8
+_WMSpringAnimationSettings : NSObject <NSCopying, NSMutableCopying, NSSecureCoding>
+_WMSpringAnimationSettings class-property supportsSecureCoding TB,R
+_WMSpringAnimationSettings ivar _damping d
+_WMSpringAnimationSettings ivar _epsilon d
+_WMSpringAnimationSettings ivar _initialVelocity d
+_WMSpringAnimationSettings ivar _mass d
+_WMSpringAnimationSettings ivar _stiffness d
+_WMSpringAnimationSettings property damping Td,R,N,V_damping
+_WMSpringAnimationSettings property epsilon Td,R,N,V_epsilon
+_WMSpringAnimationSettings property initialVelocity Td,R,N,V_initialVelocity
+_WMSpringAnimationSettings property mass Td,R,N,V_mass
+_WMSpringAnimationSettings property stiffness Td,R,N,V_stiffness
+_WMWindow -.cxx_destruct v16@0:8
+_WMWindow -_markPropertiesDirty: v24@0:8Q16
+_WMWindow -_markServerPropertiesDirty: v24@0:8Q16
+_WMWindow -applyAgentPropertySnapshot: v24@0:8@16
+_WMWindow -applyTags:mask: B32@0:8@16@24
+_WMWindow -bottomMargin d16@0:8
+_WMWindow -canBecomeFront B16@0:8
+_WMWindow -canHide B16@0:8
+_WMWindow -cgWindowID I16@0:8
+_WMWindow -childWindowInfos @16@0:8
+_WMWindow -childWindows @16@0:8
+_WMWindow -cornerRadii @16@0:8
+_WMWindow -cornerRadius d16@0:8
+_WMWindow -dealloc v16@0:8
+_WMWindow -debugDescription @16@0:8
+_WMWindow -delegate @16@0:8
+_WMWindow -desktopIconRects @16@0:8
+_WMWindow -disableSnapshotRestoration B16@0:8
+_WMWindow -displayChangeSeed Q16@0:8
+_WMWindow -explicitCollectionBehavior Q16@0:8
+_WMWindow -frame {CGRect={CGPoint=dd}{CGSize=dd}}16@0:8
+_WMWindow -frameEventTime Q16@0:8
+_WMWindow -frameTimestamp d16@0:8
+_WMWindow -ignoresCycle B16@0:8
+_WMWindow -implicitCollectionBehavior Q16@0:8
+_WMWindow -inDisplayReconfiguration B16@0:8
+_WMWindow -inLiveResize B16@0:8
+_WMWindow -initWithWindowIdentifier: @24@0:8@16
+_WMWindow -isInAgentLiveResize B16@0:8
+_WMWindow -isInUserWindowSet B16@0:8
+_WMWindow -isKeyWindow B16@0:8
+_WMWindow -isManagedFrameUserDefined B16@0:8
+_WMWindow -isMostlyOccluded B16@0:8
+_WMWindow -isVisible B16@0:8
+_WMWindow -parentWindowIdentifier @16@0:8
+_WMWindow -performUpdatesUsingBlock: v24@0:8@?16
+_WMWindow -persistentIdentifier @16@0:8
+_WMWindow -presentationMode Q16@0:8
+_WMWindow -resetAllServerProperties v16@0:8
+_WMWindow -setBottomMargin: v24@0:8d16
+_WMWindow -setCGWindowID: v20@0:8I16
+_WMWindow -setCanBecomeFront: v20@0:8B16
+_WMWindow -setCanHide: v20@0:8B16
+_WMWindow -setChildWindowInfos: v24@0:8@16
+_WMWindow -setChildWindows: v24@0:8@16
+_WMWindow -setCornerRadii: v24@0:8@16
+_WMWindow -setCornerRadius: v24@0:8d16
+_WMWindow -setDelegate: v24@0:8@16
+_WMWindow -setDesktopIconRects: v24@0:8@16
+_WMWindow -setDisableSnapshotRestoration: v20@0:8B16
+_WMWindow -setDisplayChangeSeed: v24@0:8Q16
+_WMWindow -setExplicitCollectionBehavior: v24@0:8Q16
+_WMWindow -setFrame: v48@0:8{CGRect={CGPoint=dd}{CGSize=dd}}16
+_WMWindow -setFrame:eventTime:displayChangeSeed: v64@0:8{CGRect={CGPoint=dd}{CGSize=dd}}16Q48Q56
+_WMWindow -setFrameEventTime: v24@0:8Q16
+_WMWindow -setFrameTimestamp: v24@0:8d16
+_WMWindow -setIgnoresCycle: v20@0:8B16
+_WMWindow -setImplicitCollectionBehavior: v24@0:8Q16
+_WMWindow -setInAgentLiveResize: v20@0:8B16
+_WMWindow -setInDisplayReconfiguration: v20@0:8B16
+_WMWindow -setInLiveResize: v20@0:8B16
+_WMWindow -setInUserWindowSet: v20@0:8B16
+_WMWindow -setIsKeyWindow: v20@0:8B16
+_WMWindow -setManagedFrameIsUserDefined: v20@0:8B16
+_WMWindow -setMostlyOccluded: v20@0:8B16
+_WMWindow -setParentWindowIdentifier: v24@0:8@16
+_WMWindow -setPersistentIdentifier: v24@0:8@16
+_WMWindow -setPresentationMode: v24@0:8Q16
+_WMWindow -setShadowProperties: v24@0:8@16
+_WMWindow -setStubProcessSerialNumber: v24@0:8{CPSProcessSerNum=II}16
+_WMWindow -setStyleMask: v24@0:8Q16
+_WMWindow -setTilingState: v24@0:8@16
+_WMWindow -setTitle: v24@0:8@16
+_WMWindow -setType: v24@0:8Q16
+_WMWindow -setTypeIdentifier: v24@0:8@16
+_WMWindow -setUnmanagedFrame: v48@0:8{CGRect={CGPoint=dd}{CGSize=dd}}16
+_WMWindow -setUsesActiveShadow: v20@0:8B16
+_WMWindow -setVisible: v20@0:8B16
+_WMWindow -setWantsFourFingerGestures: v20@0:8B16
+_WMWindow -setWantsMoreThanFourFingerGestures: v20@0:8B16
+_WMWindow -setWantsThreeFingerGestures: v20@0:8B16
+_WMWindow -setWindowLevel: v20@0:8i16
+_WMWindow -shadowProperties @16@0:8
+_WMWindow -shouldManageFrame B16@0:8
+_WMWindow -stubProcessSerialNumber {CPSProcessSerNum=II}16@0:8
+_WMWindow -styleMask Q16@0:8
+_WMWindow -tags @16@0:8
+_WMWindow -tilingState @16@0:8
+_WMWindow -title @16@0:8
+_WMWindow -type Q16@0:8
+_WMWindow -typeIdentifier @16@0:8
+_WMWindow -unmanagedFrame {CGRect={CGPoint=dd}{CGSize=dd}}16@0:8
+_WMWindow -usesActiveShadow B16@0:8
+_WMWindow -wantsFourFingerGestures B16@0:8
+_WMWindow -wantsMoreThanFourFingerGestures B16@0:8
+_WMWindow -wantsThreeFingerGestures B16@0:8
+_WMWindow -windowIdentifier @16@0:8
+_WMWindow -windowLevel i16@0:8
+_WMWindow : NSObject <>
+_WMWindow ivar _bottomMargin d
+_WMWindow ivar _cgWindowID I
+_WMWindow ivar _childWindowInfos @"NSArray"
+_WMWindow ivar _childWindows @"NSArray"
+_WMWindow ivar _cornerRadii @"_WMCornerRadii"
+_WMWindow ivar _cornerRadius d
+_WMWindow ivar _delegate @"<WMWindowDelegate>"
+_WMWindow ivar _desktopIconRects @"NSArray"
+_WMWindow ivar _disableSnapshotRestoration B
+_WMWindow ivar _displayChangeSeed Q
+_WMWindow ivar _explicitCollectionBehavior Q
+_WMWindow ivar _frame {CGRect="origin"{CGPoint="x"d"y"d}"size"{CGSize="width"d"height"d}}
+_WMWindow ivar _frameEventTime Q
+_WMWindow ivar _implicitCollectionBehavior Q
+_WMWindow ivar _inAgentLiveResize B
+_WMWindow ivar _inUserWindowSet B
+_WMWindow ivar _isInUpdateTransaction B
+_WMWindow ivar _mostlyOccluded B
+_WMWindow ivar _parentWindowIdentifier @"NSString"
+_WMWindow ivar _persistentIdentifier @"NSString"
+_WMWindow ivar _presentationMode Q
+_WMWindow ivar _shadowProperties @"_WMWindowShadowProperties"
+_WMWindow ivar _stubProcessSerialNumber {CPSProcessSerNum="hi"I"lo"I}
+_WMWindow ivar _styleMask Q
+_WMWindow ivar _tags @"NSSet"
+_WMWindow ivar _tilingState @"_WMWindowTilingState"
+_WMWindow ivar _title @"NSString"
+_WMWindow ivar _transactionModifiedProperties Q
+_WMWindow ivar _transactionModifiedServerProperties Q
+_WMWindow ivar _type Q
+_WMWindow ivar _typeIdentifier @"NSString"
+_WMWindow ivar _unmanagedFrame {CGRect="origin"{CGPoint="x"d"y"d}"size"{CGSize="width"d"height"d}}
+_WMWindow ivar _windowIdentifier @"NSString"
+_WMWindow ivar _windowLevel i
+_WMWindow property bottomMargin Td,N,V_bottomMargin
+_WMWindow property canBecomeFront TB,N
+_WMWindow property canHide TB,N
+_WMWindow property cgWindowID TI,N,SsetCGWindowID:,V_cgWindowID
+_WMWindow property childWindowInfos T@"NSArray",C,N,V_childWindowInfos
+_WMWindow property childWindows T@"NSArray",C,N,V_childWindows
+_WMWindow property cornerRadii T@"_WMCornerRadii",C,N,V_cornerRadii
+_WMWindow property cornerRadius Td,N,V_cornerRadius
+_WMWindow property delegate T@"<WMWindowDelegate>",W,N,V_delegate
+_WMWindow property desktopIconRects T@"NSArray",C,N,V_desktopIconRects
+_WMWindow property disableSnapshotRestoration TB,N,V_disableSnapshotRestoration
+_WMWindow property displayChangeSeed TQ,N,V_displayChangeSeed
+_WMWindow property explicitCollectionBehavior TQ,N,V_explicitCollectionBehavior
+_WMWindow property frame T{CGRect={CGPoint=dd}{CGSize=dd}},N,V_frame
+_WMWindow property frameEventTime TQ,N,V_frameEventTime
+_WMWindow property frameTimestamp Td,N
+_WMWindow property ignoresCycle TB,N
+_WMWindow property implicitCollectionBehavior TQ,N,V_implicitCollectionBehavior
+_WMWindow property inAgentLiveResize TB,N,GisInAgentLiveResize,V_inAgentLiveResize
+_WMWindow property inDisplayReconfiguration TB,N
+_WMWindow property inLiveResize TB,N
+_WMWindow property inUserWindowSet TB,N,GisInUserWindowSet,V_inUserWindowSet
+_WMWindow property isKeyWindow TB,N
+_WMWindow property managedFrameIsUserDefined TB,N,GisManagedFrameUserDefined
+_WMWindow property mostlyOccluded TB,N,GisMostlyOccluded,V_mostlyOccluded
+_WMWindow property parentWindowIdentifier T@"NSString",R,C,N,V_parentWindowIdentifier
+_WMWindow property persistentIdentifier T@"NSString",C,N,V_persistentIdentifier
+_WMWindow property presentationMode TQ,N,V_presentationMode
+_WMWindow property shadowProperties T@"_WMWindowShadowProperties",C,N,V_shadowProperties
+_WMWindow property stubProcessSerialNumber T{CPSProcessSerNum=II},N,V_stubProcessSerialNumber
+_WMWindow property styleMask TQ,N,V_styleMask
+_WMWindow property tags T@"NSSet",R,C,N,V_tags
+_WMWindow property tilingState T@"_WMWindowTilingState",C,N,V_tilingState
+_WMWindow property title T@"NSString",C,N,V_title
+_WMWindow property type TQ,N,V_type
+_WMWindow property typeIdentifier T@"NSString",C,N,V_typeIdentifier
+_WMWindow property unmanagedFrame T{CGRect={CGPoint=dd}{CGSize=dd}},N,V_unmanagedFrame
+_WMWindow property usesActiveShadow TB,N
+_WMWindow property visible TB,N,GisVisible
+_WMWindow property wantsFourFingerGestures TB,N
+_WMWindow property wantsMoreThanFourFingerGestures TB,N
+_WMWindow property wantsThreeFingerGestures TB,N
+_WMWindow property windowIdentifier T@"NSString",R,C,N,V_windowIdentifier
+_WMWindow property windowLevel Ti,N,V_windowLevel
+_WMWindowChildInfo -.cxx_destruct v16@0:8
+_WMWindowChildInfo -childWindow @16@0:8
+_WMWindowChildInfo -initWithWindow:positionedAboutParent: @32@0:8@16Q24
+_WMWindowChildInfo -positionAboutParent Q16@0:8
+_WMWindowChildInfo -setChildWindow: v24@0:8@16
+_WMWindowChildInfo -setPositionAboutParent: v24@0:8Q16
+_WMWindowChildInfo : NSObject <>
+_WMWindowChildInfo ivar _childWindow @"_WMWindow"
+_WMWindowChildInfo ivar _positionAboutParent Q
+_WMWindowChildInfo property childWindow T@"_WMWindow",&,V_childWindow
+_WMWindowChildInfo property positionAboutParent TQ,V_positionAboutParent
+_WMWindowDesktopIconRectInfo +desktopRectInfoWithIconRect:labelRect: @80@0:8{CGRect={CGPoint=dd}{CGSize=dd}}16{CGRect={CGPoint=dd}{CGSize=dd}}48
+_WMWindowDesktopIconRectInfo +supportsSecureCoding B16@0:8
+_WMWindowDesktopIconRectInfo -copyWithZone: @24@0:8^{_NSZone=}16
+_WMWindowDesktopIconRectInfo -encodeWithCoder: v24@0:8@16
+_WMWindowDesktopIconRectInfo -iconRect {CGRect={CGPoint=dd}{CGSize=dd}}16@0:8
+_WMWindowDesktopIconRectInfo -initWithCoder: @24@0:8@16
+_WMWindowDesktopIconRectInfo -isEqual: B24@0:8@16
+_WMWindowDesktopIconRectInfo -labelRect {CGRect={CGPoint=dd}{CGSize=dd}}16@0:8
+_WMWindowDesktopIconRectInfo -setIconRect: v48@0:8{CGRect={CGPoint=dd}{CGSize=dd}}16
+_WMWindowDesktopIconRectInfo -setLabelRect: v48@0:8{CGRect={CGPoint=dd}{CGSize=dd}}16
+_WMWindowDesktopIconRectInfo : NSObject <NSCopying, NSSecureCoding>
+_WMWindowDesktopIconRectInfo class-property supportsSecureCoding TB,R
+_WMWindowDesktopIconRectInfo ivar _iconRect {CGRect="origin"{CGPoint="x"d"y"d}"size"{CGSize="width"d"height"d}}
+_WMWindowDesktopIconRectInfo ivar _labelRect {CGRect="origin"{CGPoint="x"d"y"d}"size"{CGSize="width"d"height"d}}
+_WMWindowDesktopIconRectInfo property iconRect T{CGRect={CGPoint=dd}{CGSize=dd}},V_iconRect
+_WMWindowDesktopIconRectInfo property labelRect T{CGRect={CGPoint=dd}{CGSize=dd}},V_labelRect
+_WMWindowOrderingInfo +infoWithWindow:positioned:relativeTo: @40@0:8@16Q24@32
+_WMWindowOrderingInfo +supportsSecureCoding B16@0:8
+_WMWindowOrderingInfo -.cxx_destruct v16@0:8
+_WMWindowOrderingInfo -cgOtherWindowID I16@0:8
+_WMWindowOrderingInfo -conditionalEventTime Q16@0:8
+_WMWindowOrderingInfo -copyWithZone: @24@0:8^{_NSZone=}16
+_WMWindowOrderingInfo -debugDescription @16@0:8
+_WMWindowOrderingInfo -encodeWithCoder: v24@0:8@16
+_WMWindowOrderingInfo -initWithCoder: @24@0:8@16
+_WMWindowOrderingInfo -otherWindowID @16@0:8
+_WMWindowOrderingInfo -preferredPresentationStyle Q16@0:8
+_WMWindowOrderingInfo -relativePosition Q16@0:8
+_WMWindowOrderingInfo -requestingWindowID @16@0:8
+_WMWindowOrderingInfo -setCGOtherWindowID: v20@0:8I16
+_WMWindowOrderingInfo -setConditionalEventTime: v24@0:8Q16
+_WMWindowOrderingInfo -setOtherWindowID: v24@0:8@16
+_WMWindowOrderingInfo -setPreferredPresentationStyle: v24@0:8Q16
+_WMWindowOrderingInfo -setRelativePosition: v24@0:8Q16
+_WMWindowOrderingInfo -setRequestingWindowID: v24@0:8@16
+_WMWindowOrderingInfo -setWindowID: v24@0:8@16
+_WMWindowOrderingInfo -windowID @16@0:8
+_WMWindowOrderingInfo : NSObject <NSCopying, NSSecureCoding>
+_WMWindowOrderingInfo class-property supportsSecureCoding TB,R
+_WMWindowOrderingInfo ivar _cgOtherWindowID I
+_WMWindowOrderingInfo ivar _conditionalEventTime Q
+_WMWindowOrderingInfo ivar _otherWindowID @"NSString"
+_WMWindowOrderingInfo ivar _preferredPresentationStyle Q
+_WMWindowOrderingInfo ivar _relativePosition Q
+_WMWindowOrderingInfo ivar _requestingWindowID @"NSString"
+_WMWindowOrderingInfo ivar _windowID @"NSString"
+_WMWindowOrderingInfo property cgOtherWindowID TI,N,SsetCGOtherWindowID:,V_cgOtherWindowID
+_WMWindowOrderingInfo property conditionalEventTime TQ,N,V_conditionalEventTime
+_WMWindowOrderingInfo property otherWindowID T@"NSString",C,N,V_otherWindowID
+_WMWindowOrderingInfo property preferredPresentationStyle TQ,N,V_preferredPresentationStyle
+_WMWindowOrderingInfo property relativePosition TQ,N,V_relativePosition
+_WMWindowOrderingInfo property requestingWindowID T@"NSString",C,N,V_requestingWindowID
+_WMWindowOrderingInfo property windowID T@"NSString",C,N,V_windowID
+_WMWindowProcessedDisplayReconfigActionInfo +supportsSecureCoding B16@0:8
+_WMWindowProcessedDisplayReconfigActionInfo -.cxx_destruct v16@0:8
+_WMWindowProcessedDisplayReconfigActionInfo -copyWithZone: @24@0:8^{_NSZone=}16
+_WMWindowProcessedDisplayReconfigActionInfo -displayChangeSeed Q16@0:8
+_WMWindowProcessedDisplayReconfigActionInfo -encodeWithCoder: v24@0:8@16
+_WMWindowProcessedDisplayReconfigActionInfo -initWithCoder: @24@0:8@16
+_WMWindowProcessedDisplayReconfigActionInfo -initWithWindowID:displayChangeSeed: @32@0:8@16Q24
+_WMWindowProcessedDisplayReconfigActionInfo -windowID @16@0:8
+_WMWindowProcessedDisplayReconfigActionInfo : NSObject <NSCopying, NSSecureCoding>
+_WMWindowProcessedDisplayReconfigActionInfo class-property supportsSecureCoding TB,R
+_WMWindowProcessedDisplayReconfigActionInfo ivar _displayChangeSeed Q
+_WMWindowProcessedDisplayReconfigActionInfo ivar _windowID @"NSString"
+_WMWindowProcessedDisplayReconfigActionInfo property displayChangeSeed TQ,R,N,V_displayChangeSeed
+_WMWindowProcessedDisplayReconfigActionInfo property windowID T@"NSString",R,C,N,V_windowID
+_WMWindowShadowProperties +supportsSecureCoding B16@0:8
+_WMWindowShadowProperties -activeDensity f16@0:8
+_WMWindowShadowProperties -activeInnerRimDensity f16@0:8
+_WMWindowShadowProperties -activeInnerRimRadius f16@0:8
+_WMWindowShadowProperties -activeRadius f16@0:8
+_WMWindowShadowProperties -activeRimDensity f16@0:8
+_WMWindowShadowProperties -activeRimRadius f16@0:8
+_WMWindowShadowProperties -activeVerticalOffset f16@0:8
+_WMWindowShadowProperties -copyWithZone: @24@0:8^{_NSZone=}16
+_WMWindowShadowProperties -encodeWithCoder: v24@0:8@16
+_WMWindowShadowProperties -hasActiveHardRimStyle B16@0:8
+_WMWindowShadowProperties -hasInactiveHardRimStyle B16@0:8
+_WMWindowShadowProperties -inactiveDensity f16@0:8
+_WMWindowShadowProperties -inactiveInnerRimDensity f16@0:8
+_WMWindowShadowProperties -inactiveInnerRimRadius f16@0:8
+_WMWindowShadowProperties -inactiveRadius f16@0:8
+_WMWindowShadowProperties -inactiveRimDensity f16@0:8
+_WMWindowShadowProperties -inactiveRimRadius f16@0:8
+_WMWindowShadowProperties -inactiveVerticalOffset f16@0:8
+_WMWindowShadowProperties -initWithCoder: @24@0:8@16
+_WMWindowShadowProperties -initWithDictionaryRepresentation: @24@0:8@16
+_WMWindowShadowProperties -isActiveInnerRimWhite B16@0:8
+_WMWindowShadowProperties -isActiveRimWhite B16@0:8
+_WMWindowShadowProperties -isInactiveInnerRimWhite B16@0:8
+_WMWindowShadowProperties -isInactiveRimWhite B16@0:8
+_WMWindowShadowProperties -setActiveDensity: v20@0:8f16
+_WMWindowShadowProperties -setActiveHardRimStyle: v20@0:8B16
+_WMWindowShadowProperties -setActiveInnerRimDensity: v20@0:8f16
+_WMWindowShadowProperties -setActiveInnerRimRadius: v20@0:8f16
+_WMWindowShadowProperties -setActiveInnerRimWhite: v20@0:8B16
+_WMWindowShadowProperties -setActiveRadius: v20@0:8f16
+_WMWindowShadowProperties -setActiveRimDensity: v20@0:8f16
+_WMWindowShadowProperties -setActiveRimRadius: v20@0:8f16
+_WMWindowShadowProperties -setActiveRimWhite: v20@0:8B16
+_WMWindowShadowProperties -setActiveVerticalOffset: v20@0:8f16
+_WMWindowShadowProperties -setInactiveDensity: v20@0:8f16
+_WMWindowShadowProperties -setInactiveHardRimStyle: v20@0:8B16
+_WMWindowShadowProperties -setInactiveInnerRimDensity: v20@0:8f16
+_WMWindowShadowProperties -setInactiveInnerRimRadius: v20@0:8f16
+_WMWindowShadowProperties -setInactiveInnerRimWhite: v20@0:8B16
+_WMWindowShadowProperties -setInactiveRadius: v20@0:8f16
+_WMWindowShadowProperties -setInactiveRimDensity: v20@0:8f16
+_WMWindowShadowProperties -setInactiveRimRadius: v20@0:8f16
+_WMWindowShadowProperties -setInactiveRimWhite: v20@0:8B16
+_WMWindowShadowProperties -setInactiveVerticalOffset: v20@0:8f16
+_WMWindowShadowProperties : NSObject <NSCopying, NSSecureCoding>
+_WMWindowShadowProperties class-property supportsSecureCoding TB,R
+_WMWindowShadowProperties ivar _activeDensity f
+_WMWindowShadowProperties ivar _activeHardRimStyle B
+_WMWindowShadowProperties ivar _activeInnerRimDensity f
+_WMWindowShadowProperties ivar _activeInnerRimRadius f
+_WMWindowShadowProperties ivar _activeInnerRimWhite B
+_WMWindowShadowProperties ivar _activeRadius f
+_WMWindowShadowProperties ivar _activeRimDensity f
+_WMWindowShadowProperties ivar _activeRimRadius f
+_WMWindowShadowProperties ivar _activeRimWhite B
+_WMWindowShadowProperties ivar _activeVerticalOffset f
+_WMWindowShadowProperties ivar _inactiveDensity f
+_WMWindowShadowProperties ivar _inactiveHardRimStyle B
+_WMWindowShadowProperties ivar _inactiveInnerRimDensity f
+_WMWindowShadowProperties ivar _inactiveInnerRimRadius f
+_WMWindowShadowProperties ivar _inactiveInnerRimWhite B
+_WMWindowShadowProperties ivar _inactiveRadius f
+_WMWindowShadowProperties ivar _inactiveRimDensity f
+_WMWindowShadowProperties ivar _inactiveRimRadius f
+_WMWindowShadowProperties ivar _inactiveRimWhite B
+_WMWindowShadowProperties ivar _inactiveVerticalOffset f
+_WMWindowShadowProperties property activeDensity Tf,V_activeDensity
+_WMWindowShadowProperties property activeHardRimStyle TB,GhasActiveHardRimStyle,V_activeHardRimStyle
+_WMWindowShadowProperties property activeInnerRimDensity Tf,V_activeInnerRimDensity
+_WMWindowShadowProperties property activeInnerRimRadius Tf,V_activeInnerRimRadius
+_WMWindowShadowProperties property activeInnerRimWhite TB,GisActiveInnerRimWhite,V_activeInnerRimWhite
+_WMWindowShadowProperties property activeRadius Tf,V_activeRadius
+_WMWindowShadowProperties property activeRimDensity Tf,V_activeRimDensity
+_WMWindowShadowProperties property activeRimRadius Tf,V_activeRimRadius
+_WMWindowShadowProperties property activeRimWhite TB,GisActiveRimWhite,V_activeRimWhite
+_WMWindowShadowProperties property activeVerticalOffset Tf,V_activeVerticalOffset
+_WMWindowShadowProperties property inactiveDensity Tf,V_inactiveDensity
+_WMWindowShadowProperties property inactiveHardRimStyle TB,GhasInactiveHardRimStyle,V_inactiveHardRimStyle
+_WMWindowShadowProperties property inactiveInnerRimDensity Tf,V_inactiveInnerRimDensity
+_WMWindowShadowProperties property inactiveInnerRimRadius Tf,V_inactiveInnerRimRadius
+_WMWindowShadowProperties property inactiveInnerRimWhite TB,GisInactiveInnerRimWhite,V_inactiveInnerRimWhite
+_WMWindowShadowProperties property inactiveRadius Tf,V_inactiveRadius
+_WMWindowShadowProperties property inactiveRimDensity Tf,V_inactiveRimDensity
+_WMWindowShadowProperties property inactiveRimRadius Tf,V_inactiveRimRadius
+_WMWindowShadowProperties property inactiveRimWhite TB,GisInactiveRimWhite,V_inactiveRimWhite
+_WMWindowShadowProperties property inactiveVerticalOffset Tf,V_inactiveVerticalOffset
+_WMWindowTilingState +supportsSecureCoding B16@0:8
+_WMWindowTilingState -copyWithZone: @24@0:8^{_NSZone=}16
+_WMWindowTilingState -description @16@0:8
+_WMWindowTilingState -encodeWithCoder: v24@0:8@16
+_WMWindowTilingState -hash Q16@0:8
+_WMWindowTilingState -initWithCoder: @24@0:8@16
+_WMWindowTilingState -initWithPropertyListValue: @24@0:8@16
+_WMWindowTilingState -initWithTilingPosition:untiledFrame:normalizedSize: @64@0:8q16{CGRect={CGPoint=dd}{CGSize=dd}}24d56
+_WMWindowTilingState -isEqual: B24@0:8@16
+_WMWindowTilingState -normalizedSize d16@0:8
+_WMWindowTilingState -propertyListValue @16@0:8
+_WMWindowTilingState -tilingPosition q16@0:8
+_WMWindowTilingState -untiledFrame {CGRect={CGPoint=dd}{CGSize=dd}}16@0:8
+_WMWindowTilingState : NSObject <NSCopying, NSSecureCoding>
+_WMWindowTilingState class-property supportsSecureCoding TB,R
+_WMWindowTilingState ivar _normalizedSize d
+_WMWindowTilingState ivar _tilingPosition q
+_WMWindowTilingState ivar _untiledFrame {CGRect="origin"{CGPoint="x"d"y"d}"size"{CGSize="width"d"height"d}}
+_WMWindowTilingState property normalizedSize Td,R,N,V_normalizedSize
+_WMWindowTilingState property tilingPosition Tq,R,N,V_tilingPosition
+_WMWindowTilingState property untiledFrame T{CGRect={CGPoint=dd}{CGSize=dd}},R,N,V_untiledFrame

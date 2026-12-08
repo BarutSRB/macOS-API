@@ -1,0 +1,123 @@
+image: HIToolbox
+old: ___InitLayerBackedDragWindow @ 0x18f036394 size 88
+new: ___InitLayerBackedDragWindow @ 0x18f03b454 size 148
+kind: code token_delta: 29
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -1,22 +1,36 @@
+ d503237f
+-6dbd23e9
+-a9014ff4
+-a9027bfd
+-910083fd
++6dbc23e9
++a90157f6
++a9024ff4
++a9037bfd
++9100c3fd
+ 4ea11c28
+ 4ea01c09
++aa0003f4
++["BL", ["FN", "__Z27CreateLayerBackedDragWindowP14OpaqueCoreDrag7CGPoint", 0]]
+ aa0003f3
+-["BL", ["FN", "__Z27CreateLayerBackedDragWindowP14OpaqueCoreDrag7CGPoint", 0]]
+-aa0003f4
+-350000e0
+-aa1303e0
++35000280
++aa1403e0
+ 4ea91d20
+ 4ea81d01
+ ["BL", ["FN", "___CoreDragSetupDragImageLayers", 0]]
+ 52800028
+-79026268
+-aa1403e0
+-a9427bfd
+-a9414ff4
+-6cc323e9
++79026288
++39401a88
++36280188
++["LOAD", 4181721088, ["UNRESOLVED"]]
++["BL", ["UNRESOLVED"]]
++["LOAD", 4181721088, ["UNRESOLVED"]]
++52800022
++["BL", ["UNRESOLVED"]]
++f9407280
++6f00e400
++["BL", ["UNRESOLVED"]]
++["LOAD", 4181721088, ["UNRESOLVED"]]
++["BL", ["UNRESOLVED"]]
++aa1303e0
++a9437bfd
++a9424ff4
++a94157f6
++6cc423e9
+ d65f0fff
+
+== 26B5112a disassembly (extracted Binaries/HIToolbox) ==
+000000018f036394 <___InitLayerBackedDragWindow>:
+18f036394:     	pacibsp
+18f036398:     	stp	d9, d8, [sp, #-0x30]!
+18f03639c:     	stp	x20, x19, [sp, #0x10]
+18f0363a0:     	stp	x29, x30, [sp, #0x20]
+18f0363a4:     	add	x29, sp, #0x20
+18f0363a8:     	mov.16b	v8, v1
+18f0363ac:     	mov.16b	v9, v0
+18f0363b0:     	mov	x19, x0
+18f0363b4:     	bl	0x18f035f78 <__Z27CreateLayerBackedDragWindowP14OpaqueCoreDrag7CGPoint>
+18f0363b8:     	mov	x20, x0
+18f0363bc:     	cbnz	w0, 0x18f0363d8 <___InitLayerBackedDragWindow+0x44>
+18f0363c0:     	mov	x0, x19
+18f0363c4:     	mov.16b	v0, v9
+18f0363c8:     	mov.16b	v1, v8
+18f0363cc:     	bl	0x18f0363ec <___CoreDragSetupDragImageLayers>
+18f0363d0:     	mov	w8, #0x1                ; =1
+18f0363d4:     	strh	w8, [x19, #0x130]
+18f0363d8:     	mov	x0, x20
+18f0363dc:     	ldp	x29, x30, [sp, #0x20]
+18f0363e0:     	ldp	x20, x19, [sp, #0x10]
+18f0363e4:     	ldp	d9, d8, [sp], #0x30
+18f0363e8:     	retab
+
+== 26B118 disassembly (extracted Binaries/HIToolbox) ==
+000000018f03b454 <___InitLayerBackedDragWindow>:
+18f03b454:     	pacibsp
+18f03b458:     	stp	d9, d8, [sp, #-0x40]!
+18f03b45c:     	stp	x22, x21, [sp, #0x10]
+18f03b460:     	stp	x20, x19, [sp, #0x20]
+18f03b464:     	stp	x29, x30, [sp, #0x30]
+18f03b468:     	add	x29, sp, #0x30
+18f03b46c:     	mov.16b	v8, v1
+18f03b470:     	mov.16b	v9, v0
+18f03b474:     	mov	x20, x0
+18f03b478:     	bl	0x18f03b038 <__Z27CreateLayerBackedDragWindowP14OpaqueCoreDrag7CGPoint>
+18f03b47c:     	mov	x19, x0
+18f03b480:     	cbnz	w0, 0x18f03b4d0 <___InitLayerBackedDragWindow+0x7c>
+18f03b484:     	mov	x0, x20
+18f03b488:     	mov.16b	v0, v9
+18f03b48c:     	mov.16b	v1, v8
+18f03b490:     	bl	0x18f03b4e8 <___CoreDragSetupDragImageLayers>
+18f03b494:     	mov	w8, #0x1                ; =1
+18f03b498:     	strh	w8, [x20, #0x130]
+18f03b49c:     	ldrb	w8, [x20, #0x6]
+18f03b4a0:     	tbz	w8, #0x5, 0x18f03b4d0 <___InitLayerBackedDragWindow+0x7c>
+18f03b4a4:     	adrp	x21, 0x1e0171000 <_objc_msgSend$zone+0x510343e0>
+18f03b4a8:     	ldr	x0, [x21, #0xf50]
+18f03b4ac:     	bl	0x190044830 <_objc_msgSend$zone+0xf07c10>
+18f03b4b0:     	ldr	x0, [x21, #0xf50]
+18f03b4b4:     	mov	w2, #0x1                ; =1
+18f03b4b8:     	bl	0x190076510 <_objc_msgSend$zone+0xf398f0>
+18f03b4bc:     	ldr	x0, [x20, #0xe0]
+18f03b4c0:     	movi.2d	v0, #0000000000000000
+18f03b4c4:     	bl	0x19007b620 <_objc_msgSend$zone+0xf3ea00>
+18f03b4c8:     	ldr	x0, [x21, #0xf50]
+18f03b4cc:     	bl	0x190048c80 <_objc_msgSend$zone+0xf0c060>
+18f03b4d0:     	mov	x0, x19
+18f03b4d4:     	ldp	x29, x30, [sp, #0x30]
+18f03b4d8:     	ldp	x20, x19, [sp, #0x20]
+18f03b4dc:     	ldp	x22, x21, [sp, #0x10]
+18f03b4e0:     	ldp	d9, d8, [sp], #0x40
+18f03b4e4:     	retab

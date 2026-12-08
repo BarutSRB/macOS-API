@@ -1,0 +1,91 @@
+image: CoreGraphics
+old: _CGColorSpaceCreateWithState @ 0x181edcb30 size 140
+new: _CGColorSpaceCreateWithState @ 0x181edcb30 size 140
+kind: constant token_delta: 1
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -9,5 +9,5 @@
+ 54000281
+ ["LOAD", 4181721088, ["DATA", "__DATA_DIRTY", "__bss", "_CGColorSpaceGetTypeID.type_id", 0]]
+-52800a01
++52800b01
+ ["BL", ["FN", "_CGTypeCreateInstance", 0]]
+ aa0003f4
+
+== 26B5112a disassembly (extracted Binaries/CoreGraphics) ==
+0000000181edcb30 <_CGColorSpaceCreateWithState>:
+181edcb30:     	pacibsp
+181edcb34:     	stp	x20, x19, [sp, #-0x20]!
+181edcb38:     	stp	x29, x30, [sp, #0x10]
+181edcb3c:     	add	x29, sp, #0x10
+181edcb40:     	cbz	x0, 0x181edcb90 <_CGColorSpaceCreateWithState+0x60>
+181edcb44:     	mov	x19, x0
+181edcb48:     	adrp	x8, 0x1ed883000 <_matrix_get_output_range.f>
+181edcb4c:     	ldr	x8, [x8, #0x698]
+181edcb50:     	cmn	x8, #0x1
+181edcb54:     	b.ne	0x181edcba4 <_CGColorSpaceCreateWithState+0x74>
+181edcb58:     	adrp	x8, 0x1ed883000 <_matrix_get_output_range.f>
+181edcb5c:     	ldr	x0, [x8, #0x770]
+181edcb60:     	mov	w1, #0x50               ; =80
+181edcb64:     	bl	0x181edccc0 <_CGTypeCreateInstance>
+181edcb68:     	mov	x20, x0
+181edcb6c:     	cbz	x0, 0x181edcb94 <_CGColorSpaceCreateWithState+0x64>
+181edcb70:     	add	x0, x20, #0x20
+181edcb74:     	mov	x1, #0x0                ; =0
+181edcb78:     	bl	0x1880773b0 <_cglsTexImagePBuffer+0x1535bcebe>
+181edcb7c:     	mov	w8, #0x1                ; =1
+181edcb80:     	ldadd	w8, w9, [x19]
+181edcb84:     	str	x19, [x20, #0x18]
+181edcb88:     	str	w8, [x20, #0x10]
+181edcb8c:     	b	0x181edcb94 <_CGColorSpaceCreateWithState+0x64>
+181edcb90:     	mov	x20, #0x0               ; =0
+181edcb94:     	mov	x0, x20
+181edcb98:     	ldp	x29, x30, [sp, #0x10]
+181edcb9c:     	ldp	x20, x19, [sp], #0x20
+181edcba0:     	retab
+181edcba4:     	adrp	x0, 0x1ed883000 <_matrix_get_output_range.f>
+181edcba8:     	add	x0, x0, #0x698
+181edcbac:     	adrp	x1, 0x1e2214000 <__ZTVNSt3__120__shared_ptr_pointerIPN2CG30DisplayListResourceDisplayListENS_10shared_ptrIS2_E27__shared_ptr_default_deleteIS2_S2_EENS_9allocatorIS2_EEEE+0x10>
+181edcbb0:     	add	x1, x1, #0xa00
+181edcbb4:     	bl	0x188076550 <_cglsTexImagePBuffer+0x1535bc05e>
+181edcbb8:     	b	0x181edcb58 <_CGColorSpaceCreateWithState+0x28>
+
+== 26B118 disassembly (extracted Binaries/CoreGraphics) ==
+0000000181edcb30 <_CGColorSpaceCreateWithState>:
+181edcb30:     	pacibsp
+181edcb34:     	stp	x20, x19, [sp, #-0x20]!
+181edcb38:     	stp	x29, x30, [sp, #0x10]
+181edcb3c:     	add	x29, sp, #0x10
+181edcb40:     	cbz	x0, 0x181edcb90 <_CGColorSpaceCreateWithState+0x60>
+181edcb44:     	mov	x19, x0
+181edcb48:     	adrp	x8, 0x1ed88b000 <_matrix_get_output_range.f>
+181edcb4c:     	ldr	x8, [x8, #0x698]
+181edcb50:     	cmn	x8, #0x1
+181edcb54:     	b.ne	0x181edcba4 <_CGColorSpaceCreateWithState+0x74>
+181edcb58:     	adrp	x8, 0x1ed88b000 <_matrix_get_output_range.f>
+181edcb5c:     	ldr	x0, [x8, #0x770]
+181edcb60:     	mov	w1, #0x58               ; =88
+181edcb64:     	bl	0x181edccc0 <_CGTypeCreateInstance>
+181edcb68:     	mov	x20, x0
+181edcb6c:     	cbz	x0, 0x181edcb94 <_CGColorSpaceCreateWithState+0x64>
+181edcb70:     	add	x0, x20, #0x20
+181edcb74:     	mov	x1, #0x0                ; =0
+181edcb78:     	bl	0x1880773b0 <_cglsTexImagePBuffer+0x153467e59>
+181edcb7c:     	mov	w8, #0x1                ; =1
+181edcb80:     	ldadd	w8, w9, [x19]
+181edcb84:     	str	x19, [x20, #0x18]
+181edcb88:     	str	w8, [x20, #0x10]
+181edcb8c:     	b	0x181edcb94 <_CGColorSpaceCreateWithState+0x64>
+181edcb90:     	mov	x20, #0x0               ; =0
+181edcb94:     	mov	x0, x20
+181edcb98:     	ldp	x29, x30, [sp, #0x10]
+181edcb9c:     	ldp	x20, x19, [sp], #0x20
+181edcba0:     	retab
+181edcba4:     	adrp	x0, 0x1ed88b000 <_matrix_get_output_range.f>
+181edcba8:     	add	x0, x0, #0x698
+181edcbac:     	adrp	x1, 0x1e220c000 <_CGPDFStreamGetTypeID.class+0x48>
+181edcbb0:     	add	x1, x1, #0x4d0
+181edcbb4:     	bl	0x188076550 <_cglsTexImagePBuffer+0x153466ff9>
+181edcbb8:     	b	0x181edcb58 <_CGColorSpaceCreateWithState+0x28>

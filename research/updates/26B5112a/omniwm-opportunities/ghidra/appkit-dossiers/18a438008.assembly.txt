@@ -1,0 +1,39 @@
+18a438008: pacibsp
+18a43800c: stp d9,d8,[sp, #-0x30]!
+18a438010: stp x20,x19,[sp, #0x10]
+18a438014: stp x29,x30,[sp, #0x20]
+18a438018: add x29,sp,#0x20
+18a43801c: mov v8.16B,v1.16B
+18a438020: mov v9.16B,v0.16B
+18a438024: mov x19,x0
+18a438028: adrp x8,0x1eb426000
+18a43802c: ldrsw x20,[x8, #0x890]
+18a438030: add x8,x0,x20
+18a438034: ldr x0,[x8]
+18a438038: cbnz x0,0x18a438060
+18a43803c: mov x0,x19
+18a438040: bl 0x19008f450
+18a438044: mov w1,#0x20
+18a438048: bl 0x1901092c0
+18a43804c: orr x8,xzr,#0xffffe0000000
+18a438050: movk x8,#0x47ef, LSL #48
+18a438054: str x0,[x19, x20#0x0]
+18a438058: dup v0.2D,x8
+18a43805c: str q0,[x0, #0x10]
+18a438060: stp d9,d8,[x0]
+18a438064: adrp x8,0x1eb422000
+18a438068: ldrsw x8,[x8, #0xe08]
+18a43806c: add x8,x19,x8
+18a438070: ldr x8,[x8]
+18a438074: ldr x9,[x8, #0xe8]
+18a438078: and x9,x9,#-0x80000000001
+18a43807c: str x9,[x8, #0xe8]
+18a438080: mov x0,x19
+18a438084: ldp x29,x30,[sp, #0x20]
+18a438088: ldp x20,x19,[sp, #0x10]
+18a43808c: ldp d9,d8,[sp], #0x30
+18a438090: autibsp
+18a438094: eor x16,x30,x30, LSL #0x1
+18a438098: tbz x16,#0x3e,0x18a4380a0
+18a43809c: brk #0xc471
+18a4380a0: b 0x19000a450

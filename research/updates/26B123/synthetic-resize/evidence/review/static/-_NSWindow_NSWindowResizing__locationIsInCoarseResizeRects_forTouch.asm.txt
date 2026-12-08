@@ -1,0 +1,66 @@
+
+/Users/barut/macOS-API-Research/snapshots/27.2-26B123-arm64e/Binaries/AppKit:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+000000018b02f9e4 <-[NSWindow(NSWindowResizing) _locationIsInCoarseResizeRects:forTouch:]>:
+18b02f9e4: d503237f    	pacibsp
+18b02f9e8: d10603ff    	sub	sp, sp, #0x180
+18b02f9ec: 6d1133ed    	stp	d13, d12, [sp, #0x110]
+18b02f9f0: 6d122beb    	stp	d11, d10, [sp, #0x120]
+18b02f9f4: 6d1323e9    	stp	d9, d8, [sp, #0x130]
+18b02f9f8: a9146ffc    	stp	x28, x27, [sp, #0x140]
+18b02f9fc: a91557f6    	stp	x22, x21, [sp, #0x150]
+18b02fa00: a9164ff4    	stp	x20, x19, [sp, #0x160]
+18b02fa04: a9177bfd    	stp	x29, x30, [sp, #0x170]
+18b02fa08: 9105c3fd    	add	x29, sp, #0x170
+18b02fa0c: aa0203e4    	mov	x4, x2
+18b02fa10: 4ea11c28    	mov.16b	v8, v1
+18b02fa14: 4ea01c09    	mov.16b	v9, v0
+18b02fa18: aa0003f3    	mov	x19, x0
+18b02fa1c: b02a8ce8    	adrp	x8, 0x1e01cc000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x54628d00>
+18b02fa20: f943f908    	ldr	x8, [x8, #0x7f0]
+18b02fa24: f9400108    	ldr	x8, [x8]
+18b02fa28: f81983a8    	stur	x8, [x29, #-0x68]
+18b02fa2c: 910023f5    	add	x21, sp, #0x8
+18b02fa30: 910023e2    	add	x2, sp, #0x8
+18b02fa34: 528001e3    	mov	w3, #0xf                ; =15
+18b02fa38: 953f98da    	bl	0x190015da0 [_getEdgeResizingRects:allowedEdges:forTouch:] <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4472aa0>
+18b02fa3c: d2800014    	mov	x20, #0x0               ; =0
+18b02fa40: f0301f48    	adrp	x8, 0x1eb41a000 <_OBJC_IVAR_$_NSTableOverlappingColumnClipHelper._isClipping>
+18b02fa44: 91357108    	add	x8, x8, #0xd5c
+18b02fa48: b9800116    	ldrsw	x22, [x8]
+18b02fa4c: 8b1416a8    	add	x8, x21, x20, lsl #5
+18b02fa50: 6d402d0a    	ldp	d10, d11, [x8]
+18b02fa54: 6d41350c    	ldp	d12, d13, [x8, #0x10]
+18b02fa58: f8766a60    	ldr	x0, [x19, x22]
+18b02fa5c: 9540bc75    	bl	0x19005ec30 [isFlipped] <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44bb930>
+18b02fa60: 4ea91d20    	mov.16b	v0, v9
+18b02fa64: 4ea81d01    	mov.16b	v1, v8
+18b02fa68: 4eaa1d42    	mov.16b	v2, v10
+18b02fa6c: 4eab1d63    	mov.16b	v3, v11
+18b02fa70: 4eac1d84    	mov.16b	v4, v12
+18b02fa74: 4ead1da5    	mov.16b	v5, v13
+18b02fa78: 9543656e    	bl	0x190109030 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4565d30>
+18b02fa7c: 350000a0    	cbnz	w0, 0x18b02fa90 <-[NSWindow(NSWindowResizing) _locationIsInCoarseResizeRects:forTouch:]+0xac>
+18b02fa80: 91000694    	add	x20, x20, #0x1
+18b02fa84: f100229f    	cmp	x20, #0x8
+18b02fa88: 54fffe21    	b.ne	0x18b02fa4c <-[NSWindow(NSWindowResizing) _locationIsInCoarseResizeRects:forTouch:]+0x68>
+18b02fa8c: 92800014    	mov	x20, #-0x1              ; =-1
+18b02fa90: f85983a8    	ldur	x8, [x29, #-0x68]
+18b02fa94: b02a8ce9    	adrp	x9, 0x1e01cc000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x54628d00>
+18b02fa98: f943f929    	ldr	x9, [x9, #0x7f0]
+18b02fa9c: f9400129    	ldr	x9, [x9]
+18b02faa0: eb08013f    	cmp	x9, x8
+18b02faa4: 54000161    	b.ne	0x18b02fad0 <-[NSWindow(NSWindowResizing) _locationIsInCoarseResizeRects:forTouch:]+0xec>
+18b02faa8: aa1403e0    	mov	x0, x20
+18b02faac: a9577bfd    	ldp	x29, x30, [sp, #0x170]
+18b02fab0: a9564ff4    	ldp	x20, x19, [sp, #0x160]
+18b02fab4: a95557f6    	ldp	x22, x21, [sp, #0x150]
+18b02fab8: a9546ffc    	ldp	x28, x27, [sp, #0x140]
+18b02fabc: 6d5323e9    	ldp	d9, d8, [sp, #0x130]
+18b02fac0: 6d522beb    	ldp	d11, d10, [sp, #0x120]
+18b02fac4: 6d5133ed    	ldp	d13, d12, [sp, #0x110]
+18b02fac8: 910603ff    	add	sp, sp, #0x180
+18b02facc: d65f0fff    	retab
+18b02fad0: 954327fc    	bl	0x1900f9ac0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x45567c0>

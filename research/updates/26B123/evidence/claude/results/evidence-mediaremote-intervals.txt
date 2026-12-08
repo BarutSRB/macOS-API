@@ -1,0 +1,21 @@
+segments old/new/delta: {'__AUTH': (23840, 23840, 0), '__AUTH_CONST': (482872, 482776, -96), '__DATA': (21952, 21952, 0), '__DATA_CONST': (96520, 96520, 0), '__DATA_DIRTY': (23176, 23176, 0), '__LINKEDIT': (1700823040, 1700495360, -327680), '__TEXT': (3777320, 3776100, -1220)}
+exports old/new/common: 5212 5212 5212
+distinct delta runs (old offset, first export, delta): 8
+   ('0x1b48', '_MRMediaRemoteRegisterForNowPlayingNotifications', 0)
+   ('0x1630c8', '_MRAudioDataBlockCreate', -720)
+   ('0x321f68', '_MRAVReconnaissanceSessionCreate', -1052)
+   ('0x34edb8', '_MRColorNull', -1056)
+   ('0x335ccf00', '_kMRPlaybackQueueUserInfoKey', 32448)
+   ('0x3e27c258', '_OBJC_IVAR_$__MRPlaybackQueueRequestProtobuf._has', -49152)
+   ('0x40243938', '_OBJC_METACLASS_$__MRVolumeDidChangeMessageProtobuf', -65536)
+   ('0x40f60c38', '_OBJC_METACLASS_$__MRSendCommandResultMessageProtobuf', -98304)
+text exports 2004; intervals with size change: 3
+  CHANGED ('__MRGetVoiceInputDevicesResponseMessageProtobufReadFrom', '0x160e1c', 8876, 8156, '_MRAudioDataBlockCreate')
+  CHANGED ('__MRPlaybackSessionRequestMessageProtobufReadFrom', '0x2f6f9c', 176076, 175744, '_MRAVReconnaissanceSessionCreate')
+  CHANGED ('_MRAVReconnaissanceSessionSetExpectedLogicalDevices', '0x3220c0', 183544, 183540, '_MRColorNull')
+  target _MRMediaRemoteRegisterForNowPlayingNotifications 0x1b48 -> 0x1b48 interval 6080 -> 6080 next _MRCreateXPCMessage
+  target _MRMediaRemoteGetNowPlayingInfo 0x13e124 -> 0x13e124 interval 16 -> 16 next _MRMediaRemoteGetNowPlayingInfoWithOptionalArtwork
+  target _MRMediaRemoteGetNowPlayingApplicationIsPlaying 0x13dbf8 -> 0x13dbf8 interval 16 -> 16 next _MRMediaRemoteGetAnyApplicationIsPlayingForOrigin
+  target _MRMediaRemoteGetNowPlayingApplicationPID 0x13d9b4 -> 0x13d9b4 interval 300 -> 300 next _MRMediaRemoteGetNowPlayingApplicationDisplayName
+  target _MRMediaRemoteSendCommand 0x141018 -> 0x141018 interval 48 -> 48 next _MRMediaRemoteSendCommandToApp
+  target _MRMediaRemoteSetElapsedTime 0x14317c -> 0x14317c interval 200 -> 200 next _MRMediaRemoteSetPlaybackSpeed

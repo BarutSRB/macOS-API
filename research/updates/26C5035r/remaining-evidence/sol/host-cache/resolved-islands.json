@@ -1,0 +1,1340 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-11-04T18:03:55.483921+00:00",
+  "host": {
+    "version": "27.3",
+    "build": "26C5035r",
+    "reported_machine": "arm64"
+  },
+  "captured_context": {
+    "id": "27.3-26C5035r-arm64e",
+    "os_version": "27.3",
+    "build": "26C5035r",
+    "architecture": "arm64e"
+  },
+  "installed_map": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.map",
+  "retained_map": "/Users/barut/macOS-API-Research/snapshots/27.3-26C5035r-arm64e/Cache/dyld_shared_cache_arm64e.map",
+  "map_sha256": "dd82ebb7156cd555fbc7bd5d4b90ae6b3e7cfdf4067707d50be7097712cb2b01",
+  "installed_map_sha256": "dd82ebb7156cd555fbc7bd5d4b90ae6b3e7cfdf4067707d50be7097712cb2b01",
+  "retained_map_sha256_matches_inventory": true,
+  "raw_export_evidence": "/Users/barut/macOS-API-Research/snapshots/27.3-26C5035r-arm64e/.capture/raw-cache-exports.txt.gz",
+  "raw_exports_sha256": "b2091932a5565acfca004655131fd2b0b57c5997cf1ca1ed6c1a08777058ee81",
+  "format_references": [
+    {
+      "url": "https://raw.githubusercontent.com/apple-oss-distributions/dyld/fd8d0c4d52320ebf64db34f3cb280310d905c5ae/include/mach-o/dyld_cache_format.h",
+      "sha256": "dd6f7d9ffc5cb318988c16dbecf958d04b0c65cd9ee1892a838e374f76fd182c",
+      "use": "cache header/mapping records and slide-info v5; source lines 28-143 and 470-525"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/apple-oss-distributions/dyld/fd8d0c4d52320ebf64db34f3cb280310d905c5ae/include/mach-o/fixup-chains.h",
+      "sha256": "90bd2b316ada7fc5fe47c2872ea679f0c6cc6d249ed5965dbbdc5bea5afdd21a",
+      "use": "shared-cache authenticated rebase fields, source lines 250-267"
+    },
+    {
+      "url": "https://github.com/apple-oss-distributions/dyld/blob/fd8d0c4d52320ebf64db34f3cb280310d905c5ae/common/DyldSharedCache.cpp#L2775-L2805",
+      "use": "Apple v5 implementation confirms initial chain start is byte-based, next stride is eight bytes, and unslid target is value_add plus runtimeOffset"
+    },
+    {
+      "url": "https://github.com/apple-oss-distributions/ld64/blob/main/src/ld/passes/objc_stubs.cpp",
+      "use": "Apple source identifies opcode templates ADRP X17, ADD X17/X17, LDR X16/[X17], BRAA X16/X17"
+    }
+  ],
+  "resolutions": [
+    {
+      "stub_address": 6577154928,
+      "stub_source": {
+        "source_file": {
+          "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.02",
+          "cache_uuid": "8307e0d2-fec8-314a-8f20-21284f9c8bff",
+          "header_sha256": "456c3d710380f035704b38cca9fa055752cbf7807abeb9c5f360d3efcd94991d",
+          "file_size": 229376,
+          "mapping_offset": 568,
+          "mapping_count": 1,
+          "mapping_with_slide_offset": 624,
+          "mapping_with_slide_count": 1
+        },
+        "mapping": {
+          "address": 6577094656,
+          "size": 212992,
+          "file_offset": 0,
+          "slide_info_file_offset": 0,
+          "slide_info_file_size": 0,
+          "flags": 8,
+          "max_protection": 5,
+          "initial_protection": 5,
+          "index": 0
+        },
+        "vm_address": 6577154928,
+        "file_offset": 60272,
+        "size": 16
+      },
+      "stub_bytes_hex": "f1032db031621e91300240f9110a1fd7",
+      "instructions": [
+        "ADRP X17, slot@PAGE",
+        "ADD X17, X17, slot@PAGEOFF",
+        "LDR X16, [X17]",
+        "BRAA X16, X17"
+      ],
+      "slot_address": 8087615384,
+      "slot_source": {
+        "source_file": {
+          "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.25.dylddata",
+          "cache_uuid": "c191e072-a699-3796-8f02-d65cf6be4e1a",
+          "header_sha256": "906d6633c73691bcdad073ebec868cd775a46686f89f849f26ddea953fca0cb1",
+          "file_size": 220381184,
+          "mapping_offset": 568,
+          "mapping_count": 7,
+          "mapping_with_slide_offset": 960,
+          "mapping_with_slide_count": 7
+        },
+        "mapping": {
+          "address": 8086913024,
+          "size": 118112256,
+          "file_offset": 32440320,
+          "slide_info_file_offset": 219918568,
+          "slide_info_file_size": 14442,
+          "flags": 5,
+          "max_protection": 3,
+          "initial_protection": 1,
+          "index": 2
+        },
+        "vm_address": 8087615384,
+        "file_offset": 33142680,
+        "size": 8
+      },
+      "slot_bytes_hex": "948f540000001480",
+      "slot_raw_u64": 9229001536394530708,
+      "slide": {
+        "version": 5,
+        "page_size": 16384,
+        "page_starts_count": 7209,
+        "value_add": 6442450944,
+        "slide_info_file_offset": 219918568,
+        "page_index": 42,
+        "page_start_entry_file_offset": 219918676,
+        "page_start": 0,
+        "page_file_offset": 33128448,
+        "slot_page_offset": 14232,
+        "chain_node_count": 2048,
+        "slot_is_chain_member": true
+      },
+      "auth_metadata": {
+        "runtime_offset_34": 5541780,
+        "diversity": 0,
+        "address_diversity": 1,
+        "key_is_data": 0,
+        "next_stride_8": 1,
+        "authenticated": 1
+      },
+      "unslid_target": 6447992724,
+      "runtime_pac_authenticated": false,
+      "target_image": {
+        "image": {
+          "path": "/usr/lib/system/libsystem_kernel.dylib",
+          "path_line": 176,
+          "text_line": 177,
+          "base": 6447988736,
+          "end": 6448245508
+        },
+        "mach_o_uuid": "780a6c1f-be02-34cc-84dd-00e05f61c89b",
+        "header_source": {
+          "source_file": {
+            "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.01",
+            "cache_uuid": "7c9b5fa1-846d-3cde-85d2-750588409133",
+            "header_sha256": "218178867d0cdd33725d27f05e6401bf17693c7ebcf01a6b26c44fb9b6883c3b",
+            "file_size": 130711552,
+            "mapping_offset": 568,
+            "mapping_count": 1,
+            "mapping_with_slide_offset": 624,
+            "mapping_with_slide_count": 1
+          },
+          "mapping": {
+            "address": 6446645248,
+            "size": 130449408,
+            "file_offset": 0,
+            "slide_info_file_offset": 0,
+            "slide_info_file_size": 0,
+            "flags": 0,
+            "max_protection": 5,
+            "initial_protection": 5,
+            "index": 0
+          },
+          "vm_address": 6447988736,
+          "file_offset": 1343488,
+          "size": 32
+        },
+        "export_trie_source": {
+          "source_file": {
+            "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.81.dyldlinkedit",
+            "cache_uuid": "bd16d42a-7581-3082-bb8d-d85f62dba117",
+            "header_sha256": "23dc8db3850e41dc22f288173f551a133bd437c8d126eb147fd694ce577e6aa9",
+            "file_size": 1704968192,
+            "mapping_offset": 568,
+            "mapping_count": 2,
+            "mapping_with_slide_offset": 680,
+            "mapping_with_slide_count": 2
+          },
+          "mapping": {
+            "address": 12459802624,
+            "size": 1701625856,
+            "file_offset": 16384,
+            "slide_info_file_offset": 0,
+            "slide_info_file_size": 0,
+            "flags": 0,
+            "max_protection": 1,
+            "initial_protection": 1,
+            "index": 1
+          },
+          "vm_address": 12717338400,
+          "file_offset": 257552160,
+          "size": 33704
+        },
+        "export_trie_sha256": "0145e211df07f1ccd0bac0293a567d911c78a0a4965d7f643fde3bd498c50def",
+        "export_command_file_offset": 257552160,
+        "export_command_size": 33704,
+        "captured_image_uuid_lines": [
+          4115
+        ]
+      },
+      "actual_exports": [
+        {
+          "name": "_mach_msg",
+          "flags": 0,
+          "offset": 3988,
+          "target": 6447992724,
+          "terminal_offset_in_trie": 14071
+        }
+      ],
+      "retained_raw_export_candidates": [
+        {
+          "line": 4657,
+          "raw_text": "        0x00000F94  _mach_msg",
+          "block": {
+            "header": "/usr/lib/system/libsystem_kernel.dylib [arm64e]:",
+            "header_line": 3946,
+            "global_block_number": 9,
+            "occurrence_of_path": 3,
+            "sha256": "d61d37c644b131596b9a3bf24327cd68f6771e5dcd0e66559e32e7bb3005d8de"
+          },
+          "name": "_mach_msg",
+          "offset": 3988,
+          "matches_actual_cached_image_trie": true
+        }
+      ]
+    },
+    {
+      "stub_address": 6577163872,
+      "stub_source": {
+        "source_file": {
+          "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.02",
+          "cache_uuid": "8307e0d2-fec8-314a-8f20-21284f9c8bff",
+          "header_sha256": "456c3d710380f035704b38cca9fa055752cbf7807abeb9c5f360d3efcd94991d",
+          "file_size": 229376,
+          "mapping_offset": 568,
+          "mapping_count": 1,
+          "mapping_with_slide_offset": 624,
+          "mapping_with_slide_count": 1
+        },
+        "mapping": {
+          "address": 6577094656,
+          "size": 212992,
+          "file_offset": 0,
+          "slide_info_file_offset": 0,
+          "slide_info_file_size": 0,
+          "flags": 8,
+          "max_protection": 5,
+          "initial_protection": 5,
+          "index": 0
+        },
+        "vm_address": 6577163872,
+        "file_offset": 69216,
+        "size": 16
+      },
+      "stub_bytes_hex": "f1032d9031c21291300240f9110a1fd7",
+      "instructions": [
+        "ADRP X17, slot@PAGE",
+        "ADD X17, X17, slot@PAGEOFF",
+        "LDR X16, [X17]",
+        "BRAA X16, X17"
+      ],
+      "slot_address": 8087618736,
+      "slot_source": {
+        "source_file": {
+          "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.25.dylddata",
+          "cache_uuid": "c191e072-a699-3796-8f02-d65cf6be4e1a",
+          "header_sha256": "906d6633c73691bcdad073ebec868cd775a46686f89f849f26ddea953fca0cb1",
+          "file_size": 220381184,
+          "mapping_offset": 568,
+          "mapping_count": 7,
+          "mapping_with_slide_offset": 960,
+          "mapping_with_slide_count": 7
+        },
+        "mapping": {
+          "address": 8086913024,
+          "size": 118112256,
+          "file_offset": 32440320,
+          "slide_info_file_offset": 219918568,
+          "slide_info_file_size": 14442,
+          "flags": 5,
+          "max_protection": 3,
+          "initial_protection": 1,
+          "index": 2
+        },
+        "vm_address": 8087618736,
+        "file_offset": 33146032,
+        "size": 8
+      },
+      "slot_bytes_hex": "349a540000001480",
+      "slot_raw_u64": 9229001536394533428,
+      "slide": {
+        "version": 5,
+        "page_size": 16384,
+        "page_starts_count": 7209,
+        "value_add": 6442450944,
+        "slide_info_file_offset": 219918568,
+        "page_index": 43,
+        "page_start_entry_file_offset": 219918678,
+        "page_start": 0,
+        "page_file_offset": 33144832,
+        "slot_page_offset": 1200,
+        "chain_node_count": 2048,
+        "slot_is_chain_member": true
+      },
+      "auth_metadata": {
+        "runtime_offset_34": 5544500,
+        "diversity": 0,
+        "address_diversity": 1,
+        "key_is_data": 0,
+        "next_stride_8": 1,
+        "authenticated": 1
+      },
+      "unslid_target": 6447995444,
+      "runtime_pac_authenticated": false,
+      "target_image": {
+        "image": {
+          "path": "/usr/lib/system/libsystem_kernel.dylib",
+          "path_line": 176,
+          "text_line": 177,
+          "base": 6447988736,
+          "end": 6448245508
+        },
+        "mach_o_uuid": "780a6c1f-be02-34cc-84dd-00e05f61c89b",
+        "header_source": {
+          "source_file": {
+            "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.01",
+            "cache_uuid": "7c9b5fa1-846d-3cde-85d2-750588409133",
+            "header_sha256": "218178867d0cdd33725d27f05e6401bf17693c7ebcf01a6b26c44fb9b6883c3b",
+            "file_size": 130711552,
+            "mapping_offset": 568,
+            "mapping_count": 1,
+            "mapping_with_slide_offset": 624,
+            "mapping_with_slide_count": 1
+          },
+          "mapping": {
+            "address": 6446645248,
+            "size": 130449408,
+            "file_offset": 0,
+            "slide_info_file_offset": 0,
+            "slide_info_file_size": 0,
+            "flags": 0,
+            "max_protection": 5,
+            "initial_protection": 5,
+            "index": 0
+          },
+          "vm_address": 6447988736,
+          "file_offset": 1343488,
+          "size": 32
+        },
+        "export_trie_source": {
+          "source_file": {
+            "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.81.dyldlinkedit",
+            "cache_uuid": "bd16d42a-7581-3082-bb8d-d85f62dba117",
+            "header_sha256": "23dc8db3850e41dc22f288173f551a133bd437c8d126eb147fd694ce577e6aa9",
+            "file_size": 1704968192,
+            "mapping_offset": 568,
+            "mapping_count": 2,
+            "mapping_with_slide_offset": 680,
+            "mapping_with_slide_count": 2
+          },
+          "mapping": {
+            "address": 12459802624,
+            "size": 1701625856,
+            "file_offset": 16384,
+            "slide_info_file_offset": 0,
+            "slide_info_file_size": 0,
+            "flags": 0,
+            "max_protection": 1,
+            "initial_protection": 1,
+            "index": 1
+          },
+          "vm_address": 12717338400,
+          "file_offset": 257552160,
+          "size": 33704
+        },
+        "export_trie_sha256": "0145e211df07f1ccd0bac0293a567d911c78a0a4965d7f643fde3bd498c50def",
+        "export_command_file_offset": 257552160,
+        "export_command_size": 33704,
+        "captured_image_uuid_lines": [
+          4115
+        ]
+      },
+      "actual_exports": [
+        {
+          "name": "_voucher_mach_msg_set",
+          "flags": 0,
+          "offset": 6708,
+          "target": 6447995444,
+          "terminal_offset_in_trie": 32842
+        }
+      ],
+      "retained_raw_export_candidates": [
+        {
+          "line": 5532,
+          "raw_text": "        0x00001A34  _voucher_mach_msg_set",
+          "block": {
+            "header": "/usr/lib/system/libsystem_kernel.dylib [arm64e]:",
+            "header_line": 3946,
+            "global_block_number": 9,
+            "occurrence_of_path": 3,
+            "sha256": "d61d37c644b131596b9a3bf24327cd68f6771e5dcd0e66559e32e7bb3005d8de"
+          },
+          "name": "_voucher_mach_msg_set",
+          "offset": 6708,
+          "matches_actual_cached_image_trie": true
+        },
+        {
+          "line": 6165,
+          "raw_text": "        0x00001A34  _host_get_special_port",
+          "block": {
+            "header": "/usr/lib/system/libsystem_kernel.dylib [arm64e]:",
+            "header_line": 5566,
+            "global_block_number": 10,
+            "occurrence_of_path": 4,
+            "sha256": "1dddc8df391392bd1940c8fc883b0cff52f361f2269c4d787d0e918d3a572921"
+          },
+          "name": "_host_get_special_port",
+          "offset": 6708,
+          "matches_actual_cached_image_trie": false
+        }
+      ]
+    },
+    {
+      "stub_address": 6577195392,
+      "stub_source": {
+        "source_file": {
+          "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.02",
+          "cache_uuid": "8307e0d2-fec8-314a-8f20-21284f9c8bff",
+          "header_sha256": "456c3d710380f035704b38cca9fa055752cbf7807abeb9c5f360d3efcd94991d",
+          "file_size": 229376,
+          "mapping_offset": 568,
+          "mapping_count": 1,
+          "mapping_with_slide_offset": 624,
+          "mapping_with_slide_count": 1
+        },
+        "mapping": {
+          "address": 6577094656,
+          "size": 212992,
+          "file_offset": 0,
+          "slide_info_file_offset": 0,
+          "slide_info_file_size": 0,
+          "flags": 8,
+          "max_protection": 5,
+          "initial_protection": 5,
+          "index": 0
+        },
+        "vm_address": 6577195392,
+        "file_offset": 100736,
+        "size": 16
+      },
+      "stub_bytes_hex": "b1032d9031e23b91300240f9110a1fd7",
+      "instructions": [
+        "ADRP X17, slot@PAGE",
+        "ADD X17, X17, slot@PAGEOFF",
+        "LDR X16, [X17]",
+        "BRAA X16, X17"
+      ],
+      "slot_address": 8087621368,
+      "slot_source": {
+        "source_file": {
+          "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.25.dylddata",
+          "cache_uuid": "c191e072-a699-3796-8f02-d65cf6be4e1a",
+          "header_sha256": "906d6633c73691bcdad073ebec868cd775a46686f89f849f26ddea953fca0cb1",
+          "file_size": 220381184,
+          "mapping_offset": 568,
+          "mapping_count": 7,
+          "mapping_with_slide_offset": 960,
+          "mapping_with_slide_count": 7
+        },
+        "mapping": {
+          "address": 8086913024,
+          "size": 118112256,
+          "file_offset": 32440320,
+          "slide_info_file_offset": 219918568,
+          "slide_info_file_size": 14442,
+          "flags": 5,
+          "max_protection": 3,
+          "initial_protection": 1,
+          "index": 2
+        },
+        "vm_address": 8087621368,
+        "file_offset": 33148664,
+        "size": 8
+      },
+      "slot_bytes_hex": "c8d05d0500001480",
+      "slot_raw_u64": 9229001536479023304,
+      "slide": {
+        "version": 5,
+        "page_size": 16384,
+        "page_starts_count": 7209,
+        "value_add": 6442450944,
+        "slide_info_file_offset": 219918568,
+        "page_index": 43,
+        "page_start_entry_file_offset": 219918678,
+        "page_start": 0,
+        "page_file_offset": 33144832,
+        "slot_page_offset": 3832,
+        "chain_node_count": 2048,
+        "slot_is_chain_member": true
+      },
+      "auth_metadata": {
+        "runtime_offset_34": 90034376,
+        "diversity": 0,
+        "address_diversity": 1,
+        "key_is_data": 0,
+        "next_stride_8": 1,
+        "authenticated": 1
+      },
+      "unslid_target": 6532485320,
+      "runtime_pac_authenticated": false,
+      "target_image": {
+        "image": {
+          "path": "/usr/lib/system/libsystem_platform.dylib",
+          "path_line": 422,
+          "text_line": 423,
+          "base": 6532476928,
+          "end": 6532515060
+        },
+        "mach_o_uuid": "0c79731c-7ec2-340a-8fc3-e2b46bd8b1e1",
+        "header_source": {
+          "source_file": {
+            "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.01",
+            "cache_uuid": "7c9b5fa1-846d-3cde-85d2-750588409133",
+            "header_sha256": "218178867d0cdd33725d27f05e6401bf17693c7ebcf01a6b26c44fb9b6883c3b",
+            "file_size": 130711552,
+            "mapping_offset": 568,
+            "mapping_count": 1,
+            "mapping_with_slide_offset": 624,
+            "mapping_with_slide_count": 1
+          },
+          "mapping": {
+            "address": 6446645248,
+            "size": 130449408,
+            "file_offset": 0,
+            "slide_info_file_offset": 0,
+            "slide_info_file_size": 0,
+            "flags": 0,
+            "max_protection": 5,
+            "initial_protection": 5,
+            "index": 0
+          },
+          "vm_address": 6532476928,
+          "file_offset": 85831680,
+          "size": 32
+        },
+        "export_trie_source": {
+          "source_file": {
+            "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.81.dyldlinkedit",
+            "cache_uuid": "bd16d42a-7581-3082-bb8d-d85f62dba117",
+            "header_sha256": "23dc8db3850e41dc22f288173f551a133bd437c8d126eb147fd694ce577e6aa9",
+            "file_size": 1704968192,
+            "mapping_offset": 568,
+            "mapping_count": 2,
+            "mapping_with_slide_offset": 680,
+            "mapping_with_slide_count": 2
+          },
+          "mapping": {
+            "address": 12459802624,
+            "size": 1701625856,
+            "file_offset": 16384,
+            "slide_info_file_offset": 0,
+            "slide_info_file_size": 0,
+            "flags": 0,
+            "max_protection": 1,
+            "initial_protection": 1,
+            "index": 1
+          },
+          "vm_address": 12719757944,
+          "file_offset": 259971704,
+          "size": 3448
+        },
+        "export_trie_sha256": "687ec945d76cd85a6fc2982c8b20216de7f4a912adf441762059d803b9b128cd",
+        "export_command_file_offset": 259971704,
+        "export_command_size": 3448,
+        "captured_image_uuid_lines": [
+          4122
+        ]
+      },
+      "actual_exports": [
+        {
+          "name": "__os_nospin_lock_lock",
+          "flags": 0,
+          "offset": 8392,
+          "target": 6532485320,
+          "terminal_offset_in_trie": 1280
+        }
+      ],
+      "retained_raw_export_candidates": [
+        {
+          "line": 88753,
+          "raw_text": "        0x000020C8  __os_nospin_lock_lock",
+          "block": {
+            "header": "/usr/lib/system/libsystem_platform.dylib [arm64e]:",
+            "header_line": 88675,
+            "global_block_number": 43,
+            "occurrence_of_path": 3,
+            "sha256": "acbaa1b5718de1c0035af4028bacd2a1b259469cd2881d9d68793eb9262d0a15"
+          },
+          "name": "__os_nospin_lock_lock",
+          "offset": 8392,
+          "matches_actual_cached_image_trie": true
+        }
+      ]
+    },
+    {
+      "stub_address": 6577195424,
+      "stub_source": {
+        "source_file": {
+          "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.02",
+          "cache_uuid": "8307e0d2-fec8-314a-8f20-21284f9c8bff",
+          "header_sha256": "456c3d710380f035704b38cca9fa055752cbf7807abeb9c5f360d3efcd94991d",
+          "file_size": 229376,
+          "mapping_offset": 568,
+          "mapping_count": 1,
+          "mapping_with_slide_offset": 624,
+          "mapping_with_slide_count": 1
+        },
+        "mapping": {
+          "address": 6577094656,
+          "size": 212992,
+          "file_offset": 0,
+          "slide_info_file_offset": 0,
+          "slide_info_file_size": 0,
+          "flags": 8,
+          "max_protection": 5,
+          "initial_protection": 5,
+          "index": 0
+        },
+        "vm_address": 6577195424,
+        "file_offset": 100768,
+        "size": 16
+      },
+      "stub_bytes_hex": "b1032d9031223c91300240f9110a1fd7",
+      "instructions": [
+        "ADRP X17, slot@PAGE",
+        "ADD X17, X17, slot@PAGEOFF",
+        "LDR X16, [X17]",
+        "BRAA X16, X17"
+      ],
+      "slot_address": 8087621384,
+      "slot_source": {
+        "source_file": {
+          "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.25.dylddata",
+          "cache_uuid": "c191e072-a699-3796-8f02-d65cf6be4e1a",
+          "header_sha256": "906d6633c73691bcdad073ebec868cd775a46686f89f849f26ddea953fca0cb1",
+          "file_size": 220381184,
+          "mapping_offset": 568,
+          "mapping_count": 7,
+          "mapping_with_slide_offset": 960,
+          "mapping_with_slide_count": 7
+        },
+        "mapping": {
+          "address": 8086913024,
+          "size": 118112256,
+          "file_offset": 32440320,
+          "slide_info_file_offset": 219918568,
+          "slide_info_file_size": 14442,
+          "flags": 5,
+          "max_protection": 3,
+          "initial_protection": 1,
+          "index": 2
+        },
+        "vm_address": 8087621384,
+        "file_offset": 33148680,
+        "size": 8
+      },
+      "slot_bytes_hex": "e8d05d0500001480",
+      "slot_raw_u64": 9229001536479023336,
+      "slide": {
+        "version": 5,
+        "page_size": 16384,
+        "page_starts_count": 7209,
+        "value_add": 6442450944,
+        "slide_info_file_offset": 219918568,
+        "page_index": 43,
+        "page_start_entry_file_offset": 219918678,
+        "page_start": 0,
+        "page_file_offset": 33144832,
+        "slot_page_offset": 3848,
+        "chain_node_count": 2048,
+        "slot_is_chain_member": true
+      },
+      "auth_metadata": {
+        "runtime_offset_34": 90034408,
+        "diversity": 0,
+        "address_diversity": 1,
+        "key_is_data": 0,
+        "next_stride_8": 1,
+        "authenticated": 1
+      },
+      "unslid_target": 6532485352,
+      "runtime_pac_authenticated": false,
+      "target_image": {
+        "image": {
+          "path": "/usr/lib/system/libsystem_platform.dylib",
+          "path_line": 422,
+          "text_line": 423,
+          "base": 6532476928,
+          "end": 6532515060
+        },
+        "mach_o_uuid": "0c79731c-7ec2-340a-8fc3-e2b46bd8b1e1",
+        "header_source": {
+          "source_file": {
+            "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.01",
+            "cache_uuid": "7c9b5fa1-846d-3cde-85d2-750588409133",
+            "header_sha256": "218178867d0cdd33725d27f05e6401bf17693c7ebcf01a6b26c44fb9b6883c3b",
+            "file_size": 130711552,
+            "mapping_offset": 568,
+            "mapping_count": 1,
+            "mapping_with_slide_offset": 624,
+            "mapping_with_slide_count": 1
+          },
+          "mapping": {
+            "address": 6446645248,
+            "size": 130449408,
+            "file_offset": 0,
+            "slide_info_file_offset": 0,
+            "slide_info_file_size": 0,
+            "flags": 0,
+            "max_protection": 5,
+            "initial_protection": 5,
+            "index": 0
+          },
+          "vm_address": 6532476928,
+          "file_offset": 85831680,
+          "size": 32
+        },
+        "export_trie_source": {
+          "source_file": {
+            "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.81.dyldlinkedit",
+            "cache_uuid": "bd16d42a-7581-3082-bb8d-d85f62dba117",
+            "header_sha256": "23dc8db3850e41dc22f288173f551a133bd437c8d126eb147fd694ce577e6aa9",
+            "file_size": 1704968192,
+            "mapping_offset": 568,
+            "mapping_count": 2,
+            "mapping_with_slide_offset": 680,
+            "mapping_with_slide_count": 2
+          },
+          "mapping": {
+            "address": 12459802624,
+            "size": 1701625856,
+            "file_offset": 16384,
+            "slide_info_file_offset": 0,
+            "slide_info_file_size": 0,
+            "flags": 0,
+            "max_protection": 1,
+            "initial_protection": 1,
+            "index": 1
+          },
+          "vm_address": 12719757944,
+          "file_offset": 259971704,
+          "size": 3448
+        },
+        "export_trie_sha256": "687ec945d76cd85a6fc2982c8b20216de7f4a912adf441762059d803b9b128cd",
+        "export_command_file_offset": 259971704,
+        "export_command_size": 3448,
+        "captured_image_uuid_lines": [
+          4122
+        ]
+      },
+      "actual_exports": [
+        {
+          "name": "__os_nospin_lock_unlock",
+          "flags": 0,
+          "offset": 8424,
+          "target": 6532485352,
+          "terminal_offset_in_trie": 1290
+        }
+      ],
+      "retained_raw_export_candidates": [
+        {
+          "line": 88755,
+          "raw_text": "        0x000020E8  __os_nospin_lock_unlock",
+          "block": {
+            "header": "/usr/lib/system/libsystem_platform.dylib [arm64e]:",
+            "header_line": 88675,
+            "global_block_number": 43,
+            "occurrence_of_path": 3,
+            "sha256": "acbaa1b5718de1c0035af4028bacd2a1b259469cd2881d9d68793eb9262d0a15"
+          },
+          "name": "__os_nospin_lock_unlock",
+          "offset": 8424,
+          "matches_actual_cached_image_trie": true
+        }
+      ]
+    },
+    {
+      "stub_address": 6577196000,
+      "stub_source": {
+        "source_file": {
+          "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.02",
+          "cache_uuid": "8307e0d2-fec8-314a-8f20-21284f9c8bff",
+          "header_sha256": "456c3d710380f035704b38cca9fa055752cbf7807abeb9c5f360d3efcd94991d",
+          "file_size": 229376,
+          "mapping_offset": 568,
+          "mapping_count": 1,
+          "mapping_with_slide_offset": 624,
+          "mapping_with_slide_count": 1
+        },
+        "mapping": {
+          "address": 6577094656,
+          "size": 212992,
+          "file_offset": 0,
+          "slide_info_file_offset": 0,
+          "slide_info_file_size": 0,
+          "flags": 8,
+          "max_protection": 5,
+          "initial_protection": 5,
+          "index": 0
+        },
+        "vm_address": 6577196000,
+        "file_offset": 101344,
+        "size": 16
+      },
+      "stub_bytes_hex": "91032db031821191300240f9110a1fd7",
+      "instructions": [
+        "ADRP X17, slot@PAGE",
+        "ADD X17, X17, slot@PAGEOFF",
+        "LDR X16, [X17]",
+        "BRAA X16, X17"
+      ],
+      "slot_address": 8087606368,
+      "slot_source": {
+        "source_file": {
+          "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.25.dylddata",
+          "cache_uuid": "c191e072-a699-3796-8f02-d65cf6be4e1a",
+          "header_sha256": "906d6633c73691bcdad073ebec868cd775a46686f89f849f26ddea953fca0cb1",
+          "file_size": 220381184,
+          "mapping_offset": 568,
+          "mapping_count": 7,
+          "mapping_with_slide_offset": 960,
+          "mapping_with_slide_count": 7
+        },
+        "mapping": {
+          "address": 8086913024,
+          "size": 118112256,
+          "file_offset": 32440320,
+          "slide_info_file_offset": 219918568,
+          "slide_info_file_size": 14442,
+          "flags": 5,
+          "max_protection": 3,
+          "initial_protection": 1,
+          "index": 2
+        },
+        "vm_address": 8087606368,
+        "file_offset": 33133664,
+        "size": 8
+      },
+      "slot_bytes_hex": "3cc9e34f01001480",
+      "slot_raw_u64": 9229001542024284476,
+      "slide": {
+        "version": 5,
+        "page_size": 16384,
+        "page_starts_count": 7209,
+        "value_add": 6442450944,
+        "slide_info_file_offset": 219918568,
+        "page_index": 42,
+        "page_start_entry_file_offset": 219918676,
+        "page_start": 0,
+        "page_file_offset": 33128448,
+        "slot_page_offset": 5216,
+        "chain_node_count": 2048,
+        "slot_is_chain_member": true
+      },
+      "auth_metadata": {
+        "runtime_offset_34": 5635295548,
+        "diversity": 0,
+        "address_diversity": 1,
+        "key_is_data": 0,
+        "next_stride_8": 1,
+        "authenticated": 1
+      },
+      "unslid_target": 12077746492,
+      "runtime_pac_authenticated": false,
+      "target_image": {
+        "image": {
+          "path": "/usr/lib/system/libmacho.dylib",
+          "path_line": 33306,
+          "text_line": 33307,
+          "base": 12077744128,
+          "end": 12077757688
+        },
+        "mach_o_uuid": "1597ce08-1cbe-3e8b-8e03-58b55042115e",
+        "header_source": {
+          "source_file": {
+            "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.75",
+            "cache_uuid": "3cda476a-feee-3e6a-ae9b-33d9ab28696d",
+            "header_sha256": "4423158915e0f0e501a0b9a113b44297e6e08729b7575c4df6e93b6690e3347a",
+            "file_size": 130875392,
+            "mapping_offset": 568,
+            "mapping_count": 1,
+            "mapping_with_slide_offset": 624,
+            "mapping_with_slide_count": 1
+          },
+          "mapping": {
+            "address": 11949572096,
+            "size": 130613248,
+            "file_offset": 0,
+            "slide_info_file_offset": 0,
+            "slide_info_file_size": 0,
+            "flags": 0,
+            "max_protection": 5,
+            "initial_protection": 5,
+            "index": 0
+          },
+          "vm_address": 12077744128,
+          "file_offset": 128172032,
+          "size": 32
+        },
+        "export_trie_source": {
+          "source_file": {
+            "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.81.dyldlinkedit",
+            "cache_uuid": "bd16d42a-7581-3082-bb8d-d85f62dba117",
+            "header_sha256": "23dc8db3850e41dc22f288173f551a133bd437c8d126eb147fd694ce577e6aa9",
+            "file_size": 1704968192,
+            "mapping_offset": 568,
+            "mapping_count": 2,
+            "mapping_with_slide_offset": 680,
+            "mapping_with_slide_count": 2
+          },
+          "mapping": {
+            "address": 12459802624,
+            "size": 1701625856,
+            "file_offset": 16384,
+            "slide_info_file_offset": 0,
+            "slide_info_file_size": 0,
+            "flags": 0,
+            "max_protection": 1,
+            "initial_protection": 1,
+            "index": 1
+          },
+          "vm_address": 12861831400,
+          "file_offset": 402045160,
+          "size": 1848
+        },
+        "export_trie_sha256": "62c3157e7109f4cba448354a1afe2b10b8c6c0c7ad07ff4c33849481fb434f68",
+        "export_command_file_offset": 402045160,
+        "export_command_size": 1848,
+        "captured_image_uuid_lines": [
+          4099
+        ]
+      },
+      "actual_exports": [
+        {
+          "name": "_getsectbyname",
+          "flags": 0,
+          "offset": 2364,
+          "target": 12077746492,
+          "terminal_offset_in_trie": 260
+        }
+      ],
+      "retained_raw_export_candidates": [
+        {
+          "line": 4638436,
+          "raw_text": "        0x0000093C  _getsectbyname",
+          "block": {
+            "header": "/usr/lib/system/libmacho.dylib [arm64e]:",
+            "header_line": 4638422,
+            "global_block_number": 4058,
+            "occurrence_of_path": 1,
+            "sha256": "cf619bb885e5d6a839a3af39526dcda7702dd78d9ee680cf9315cc8719a1f25a"
+          },
+          "name": "_getsectbyname",
+          "offset": 2364,
+          "matches_actual_cached_image_trie": true
+        }
+      ]
+    },
+    {
+      "stub_address": 6577120352,
+      "stub_source": {
+        "source_file": {
+          "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.02",
+          "cache_uuid": "8307e0d2-fec8-314a-8f20-21284f9c8bff",
+          "header_sha256": "456c3d710380f035704b38cca9fa055752cbf7807abeb9c5f360d3efcd94991d",
+          "file_size": 229376,
+          "mapping_offset": 568,
+          "mapping_count": 1,
+          "mapping_with_slide_offset": 624,
+          "mapping_with_slide_count": 1
+        },
+        "mapping": {
+          "address": 6577094656,
+          "size": 212992,
+          "file_offset": 0,
+          "slide_info_file_offset": 0,
+          "slide_info_file_size": 0,
+          "flags": 8,
+          "max_protection": 5,
+          "initial_protection": 5,
+          "index": 0
+        },
+        "vm_address": 6577120352,
+        "file_offset": 25696,
+        "size": 16
+      },
+      "stub_bytes_hex": "11042df031c21e91300240f9110a1fd7",
+      "instructions": [
+        "ADRP X17, slot@PAGE",
+        "ADD X17, X17, slot@PAGEOFF",
+        "LDR X16, [X17]",
+        "BRAA X16, X17"
+      ],
+      "slot_address": 8087607216,
+      "slot_source": {
+        "source_file": {
+          "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.25.dylddata",
+          "cache_uuid": "c191e072-a699-3796-8f02-d65cf6be4e1a",
+          "header_sha256": "906d6633c73691bcdad073ebec868cd775a46686f89f849f26ddea953fca0cb1",
+          "file_size": 220381184,
+          "mapping_offset": 568,
+          "mapping_count": 7,
+          "mapping_with_slide_offset": 960,
+          "mapping_with_slide_count": 7
+        },
+        "mapping": {
+          "address": 8086913024,
+          "size": 118112256,
+          "file_offset": 32440320,
+          "slide_info_file_offset": 219918568,
+          "slide_info_file_size": 14442,
+          "flags": 5,
+          "max_protection": 3,
+          "initial_protection": 1,
+          "index": 2
+        },
+        "vm_address": 8087607216,
+        "file_offset": 33134512,
+        "size": 8
+      },
+      "slot_bytes_hex": "d805620000001480",
+      "slot_raw_u64": 9229001536395412952,
+      "slide": {
+        "version": 5,
+        "page_size": 16384,
+        "page_starts_count": 7209,
+        "value_add": 6442450944,
+        "slide_info_file_offset": 219918568,
+        "page_index": 42,
+        "page_start_entry_file_offset": 219918676,
+        "page_start": 0,
+        "page_file_offset": 33128448,
+        "slot_page_offset": 6064,
+        "chain_node_count": 2048,
+        "slot_is_chain_member": true
+      },
+      "auth_metadata": {
+        "runtime_offset_34": 6424024,
+        "diversity": 0,
+        "address_diversity": 1,
+        "key_is_data": 0,
+        "next_stride_8": 1,
+        "authenticated": 1
+      },
+      "unslid_target": 6448874968,
+      "runtime_pac_authenticated": false,
+      "target_image": {
+        "image": {
+          "path": "/usr/lib/system/libsystem_c.dylib",
+          "path_line": 200,
+          "text_line": 201,
+          "base": 6448373760,
+          "end": 6448909572
+        },
+        "mach_o_uuid": "251fff3d-e78e-3a76-8b5c-c6c7cdd1593f",
+        "header_source": {
+          "source_file": {
+            "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.01",
+            "cache_uuid": "7c9b5fa1-846d-3cde-85d2-750588409133",
+            "header_sha256": "218178867d0cdd33725d27f05e6401bf17693c7ebcf01a6b26c44fb9b6883c3b",
+            "file_size": 130711552,
+            "mapping_offset": 568,
+            "mapping_count": 1,
+            "mapping_with_slide_offset": 624,
+            "mapping_with_slide_count": 1
+          },
+          "mapping": {
+            "address": 6446645248,
+            "size": 130449408,
+            "file_offset": 0,
+            "slide_info_file_offset": 0,
+            "slide_info_file_size": 0,
+            "flags": 0,
+            "max_protection": 5,
+            "initial_protection": 5,
+            "index": 0
+          },
+          "vm_address": 6448373760,
+          "file_offset": 1728512,
+          "size": 32
+        },
+        "export_trie_source": {
+          "source_file": {
+            "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.81.dyldlinkedit",
+            "cache_uuid": "bd16d42a-7581-3082-bb8d-d85f62dba117",
+            "header_sha256": "23dc8db3850e41dc22f288173f551a133bd437c8d126eb147fd694ce577e6aa9",
+            "file_size": 1704968192,
+            "mapping_offset": 568,
+            "mapping_count": 2,
+            "mapping_with_slide_offset": 680,
+            "mapping_with_slide_count": 2
+          },
+          "mapping": {
+            "address": 12459802624,
+            "size": 1701625856,
+            "file_offset": 16384,
+            "slide_info_file_offset": 0,
+            "slide_info_file_size": 0,
+            "flags": 0,
+            "max_protection": 1,
+            "initial_protection": 1,
+            "index": 1
+          },
+          "vm_address": 12717377160,
+          "file_offset": 257590920,
+          "size": 21552
+        },
+        "export_trie_sha256": "e7da4a6cf08f9be77a27b06bcda2c3d8278050de6206153afee0184ba678da53",
+        "export_command_file_offset": 257590920,
+        "export_command_size": 21552,
+        "captured_image_uuid_lines": [
+          4104
+        ]
+      },
+      "actual_exports": [
+        {
+          "name": "___assert_rtn",
+          "flags": 0,
+          "offset": 501208,
+          "target": 6448874968,
+          "terminal_offset_in_trie": 316
+        }
+      ],
+      "retained_raw_export_candidates": [
+        {
+          "line": 8086,
+          "raw_text": "        0x0007A5D8  ___assert_rtn",
+          "block": {
+            "header": "/usr/lib/system/libsystem_c.dylib [arm64e]:",
+            "header_line": 8060,
+            "global_block_number": 16,
+            "occurrence_of_path": 1,
+            "sha256": "79910259b7274a25300199cd1c6e63d77867594bb3ffb9764ddee36dfe8ce259"
+          },
+          "name": "___assert_rtn",
+          "offset": 501208,
+          "matches_actual_cached_image_trie": true
+        }
+      ]
+    },
+    {
+      "stub_address": 6712043584,
+      "stub_source": {
+        "source_file": {
+          "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.04",
+          "cache_uuid": "a6006830-f9e7-3750-952c-48b83e9ef648",
+          "header_sha256": "dab5fcf22f91db5e1954ad730f99e99ecbf2d7b56fdf8203aa7c19608210672c",
+          "file_size": 245760,
+          "mapping_offset": 568,
+          "mapping_count": 1,
+          "mapping_with_slide_offset": 624,
+          "mapping_with_slide_count": 1
+        },
+        "mapping": {
+          "address": 6711869440,
+          "size": 229376,
+          "file_offset": 0,
+          "slide_info_file_offset": 0,
+          "slide_info_file_size": 0,
+          "flags": 8,
+          "max_protection": 5,
+          "initial_protection": 5,
+          "index": 0
+        },
+        "vm_address": 6712043584,
+        "file_offset": 174144,
+        "size": 16
+      },
+      "stub_bytes_hex": "916029b031823a91300240f9110a1fd7",
+      "instructions": [
+        "ADRP X17, slot@PAGE",
+        "ADD X17, X17, slot@PAGEOFF",
+        "LDR X16, [X17]",
+        "BRAA X16, X17"
+      ],
+      "slot_address": 8100429472,
+      "slot_source": {
+        "source_file": {
+          "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.25.dylddata",
+          "cache_uuid": "c191e072-a699-3796-8f02-d65cf6be4e1a",
+          "header_sha256": "906d6633c73691bcdad073ebec868cd775a46686f89f849f26ddea953fca0cb1",
+          "file_size": 220381184,
+          "mapping_offset": 568,
+          "mapping_count": 7,
+          "mapping_with_slide_offset": 960,
+          "mapping_with_slide_count": 7
+        },
+        "mapping": {
+          "address": 8086913024,
+          "size": 118112256,
+          "file_offset": 32440320,
+          "slide_info_file_offset": 219918568,
+          "slide_info_file_size": 14442,
+          "flags": 5,
+          "max_protection": 3,
+          "initial_protection": 1,
+          "index": 2
+        },
+        "vm_address": 8100429472,
+        "file_offset": 45956768,
+        "size": 8
+      },
+      "slot_bytes_hex": "440fd00400001480",
+      "slot_raw_u64": 9229001536469733188,
+      "slide": {
+        "version": 5,
+        "page_size": 16384,
+        "page_starts_count": 7209,
+        "value_add": 6442450944,
+        "slide_info_file_offset": 219918568,
+        "page_index": 824,
+        "page_start_entry_file_offset": 219920240,
+        "page_start": 16,
+        "page_file_offset": 45940736,
+        "slot_page_offset": 16032,
+        "chain_node_count": 1604,
+        "slot_is_chain_member": true
+      },
+      "auth_metadata": {
+        "runtime_offset_34": 80744260,
+        "diversity": 0,
+        "address_diversity": 1,
+        "key_is_data": 0,
+        "next_stride_8": 1,
+        "authenticated": 1
+      },
+      "unslid_target": 6523195204,
+      "runtime_pac_authenticated": false,
+      "target_image": {
+        "image": {
+          "path": "/usr/lib/libc++abi.dylib",
+          "path_line": 343,
+          "text_line": 344,
+          "base": 6523109376,
+          "end": 6523215616
+        },
+        "mach_o_uuid": "fdc380ee-7fea-37ce-ac99-e16c0c4664ca",
+        "header_source": {
+          "source_file": {
+            "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.01",
+            "cache_uuid": "7c9b5fa1-846d-3cde-85d2-750588409133",
+            "header_sha256": "218178867d0cdd33725d27f05e6401bf17693c7ebcf01a6b26c44fb9b6883c3b",
+            "file_size": 130711552,
+            "mapping_offset": 568,
+            "mapping_count": 1,
+            "mapping_with_slide_offset": 624,
+            "mapping_with_slide_count": 1
+          },
+          "mapping": {
+            "address": 6446645248,
+            "size": 130449408,
+            "file_offset": 0,
+            "slide_info_file_offset": 0,
+            "slide_info_file_size": 0,
+            "flags": 0,
+            "max_protection": 5,
+            "initial_protection": 5,
+            "index": 0
+          },
+          "vm_address": 6523109376,
+          "file_offset": 76464128,
+          "size": 32
+        },
+        "export_trie_source": {
+          "source_file": {
+            "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.81.dyldlinkedit",
+            "cache_uuid": "bd16d42a-7581-3082-bb8d-d85f62dba117",
+            "header_sha256": "23dc8db3850e41dc22f288173f551a133bd437c8d126eb147fd694ce577e6aa9",
+            "file_size": 1704968192,
+            "mapping_offset": 568,
+            "mapping_count": 2,
+            "mapping_with_slide_offset": 680,
+            "mapping_with_slide_count": 2
+          },
+          "mapping": {
+            "address": 12459802624,
+            "size": 1701625856,
+            "file_offset": 16384,
+            "slide_info_file_offset": 0,
+            "slide_info_file_size": 0,
+            "flags": 0,
+            "max_protection": 1,
+            "initial_protection": 1,
+            "index": 1
+          },
+          "vm_address": 12719409184,
+          "file_offset": 259622944,
+          "size": 7520
+        },
+        "export_trie_sha256": "e224936c28e230c12f594a5e3041ef9bd12d7f402de5c2d0ac4d9e853cd90fd8",
+        "export_command_file_offset": 259622944,
+        "export_command_size": 7520,
+        "captured_image_uuid_lines": [
+          3817
+        ]
+      },
+      "actual_exports": [
+        {
+          "name": "__ZnwmSt19__type_descriptor_t",
+          "flags": 4,
+          "offset": 85828,
+          "target": 6523195204,
+          "terminal_offset_in_trie": 6364
+        }
+      ],
+      "retained_raw_export_candidates": [
+        {
+          "line": 75309,
+          "raw_text": "        0x00014F44  __ZnwmSt19__type_descriptor_t [weak-def]",
+          "block": {
+            "header": "/usr/lib/libc++abi.dylib [arm64e]:",
+            "header_line": 74967,
+            "global_block_number": 32,
+            "occurrence_of_path": 1,
+            "sha256": "902a6a96838a1bb3baf48f4ae7198a287448934b88b804803c90e01d4822486b"
+          },
+          "name": "__ZnwmSt19__type_descriptor_t",
+          "offset": 85828,
+          "matches_actual_cached_image_trie": true
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "New build only; old branch-island bytes are unavailable.",
+    "Observed encoded unslid targets and actual cached export identities; no execution observed.",
+    "PAC metadata is decoded, but no runtime PAC signing/authentication was performed.",
+    "A same-path duplicate raw export block is disambiguated by actual cached Mach-O UUID and export trie.",
+    "No complete installed-cache hash or extraction was performed."
+  ],
+  "recipe_sha256": "cd12860d51b32eca31994be31678dfef759ed6398346191ca874025a1a0fff06"
+}

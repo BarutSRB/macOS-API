@@ -1,0 +1,160 @@
+##### -[CPXEventDeferringManager_updatePolicy:reason:]: changed
+--- 26B5112a -[CPXEventDeferringManager_updatePolicy:reason:]
++++ 26B118 -[CPXEventDeferringManager_updatePolicy:reason:]
+@@ -422,7 +422,7 @@
+       uStack_158 = (undefined2)((ulong)uVar4 >> 0x20);
+       uStack_156 = (undefined2)((ulong)uVar4 >> 0x30);
+       local_154 = 0x842;
+-      local_152 = 0xe2265230;
++      local_152 = 0xe225cd00;
+       uStack_14e = 1;
+       uStack_14c = 0;
+       local_14a = 0x400;
+@@ -770,7 +770,7 @@
+     uStack_158 = (undefined2)((ulong)uVar4 >> 0x20);
+     uStack_156 = (undefined2)((ulong)uVar4 >> 0x30);
+     local_154 = 0x842;
+-    local_152 = 0xe2265230;
++    local_152 = 0xe225cd00;
+     uStack_14e = 1;
+     uStack_14c = 0;
+     local_14a = 0x400;
+
+##### __ZL21should_emit_tailspinsv: changed
+--- 26B5112a __ZL21should_emit_tailspinsv
++++ 26B118 __ZL21should_emit_tailspinsv
+@@ -3,24 +3,31 @@
+ ushort __ZL21should_emit_tailspinsv(int param_1)
+ 
+ {
+-  ushort uVar1;
+-  uint uVar2;
++  uint uVar1;
++  ushort uVar2;
+   
+   func_0x00018806c3b0();
+   if (param_1 != 0) {
+-    uVar2 = 100;
++    uVar1 = 100;
+     func_0x00018806c2a0();
+-    if (uVar2 < 0x55) {
+-      return 0;
++    if (uVar1 < 0x55) {
++      uVar2 = 0;
++      goto LAB_<addr>;
+     }
+   }
+   if (__ZZL27are_tailspins_force_enabledvE20once_tailspin_enable != -1) {
+     func_0x000188076550(&__ZZL27are_tailspins_force_enabledvE20once_tailspin_enable,
+                         &___block_literal_global_31027);
+   }
+-  uVar1 = 1;
+-  if ((__ZZL27are_tailspins_force_enabledvE27are_tailspins_force_enabled & 1) != 0) {
+-    uVar1 = __ZZL27are_tailspins_force_enabledvE27are_tailspins_force_enabled >> 8 & 1;
++  if ((__ZZL27are_tailspins_force_enabledvE27are_tailspins_force_enabled & 1) == 0) {
++    if (_SLSSystemIsInternalBuild_once != -1) {
++      func_0x000188076550(&_SLSSystemIsInternalBuild_once,&___block_literal_global_20592);
++    }
++    uVar2 = (ushort)_SLSSystemIsInternalBuild_internal;
+   }
+-  return uVar1;
++  else {
++    uVar2 = __ZZL27are_tailspins_force_enabledvE27are_tailspins_force_enabled >> 8 & 1;
++  }
++LAB_<addr>:
++  return uVar2 & 1;
+ }
+
+##### ___swift_allocate_value_buffer#anon7: changed
+--- 26B5112a ___swift_allocate_value_buffer#anon7
++++ 26B118 ___swift_allocate_value_buffer#anon7
+@@ -1,6 +1,6 @@
+ // key: ___swift_allocate_value_buffer#anon7
+ 
+-/* WARNING: Removing unreachable block (ram,0x000182b83a24) */
++/* WARNING: Removing unreachable block (ram,0x000182b83a50) */
+ /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+ 
+ void FUN_<addr>(long param_1,undefined8 param_2,uint param_3)
+@@ -19,15 +19,12 @@
+   undefined1 *puVar8;
+   long lVar9;
+   undefined1 auStack_110 [8];
+-  undefined1 *local_108;
++  undefined8 local_108;
+   undefined1 local_100 [144];
+   undefined1 local_70;
+   
+   uVar2 = (ulong)*(uint *)(param_1 + 0x3c);
+   _CGXWindowByID();
+-  if (uVar2 == 0) {
+-    return;
+-  }
+   if (*(int *)(param_1 + 8) == 1) {
+     lVar5 = param_1;
+     FUN_<addr>();
+@@ -63,7 +60,7 @@
+       _WSGetCurrentSessionPackageData();
+       if (uVar2 == 0) {
+ LAB_<addr>:
+-        func_0x000188071340("Fatal error",0xb,2,0xd00000000000001d,0x8000000182c4d400,
++        func_0x000188071340("Fatal error",0xb,2,0xd00000000000001d,0x8000000182c4d420,
+                             "Cxx/arm64e-apple-macos.private.swiftinterface",0x2d,2,0x330,0);
+                     /* WARNING: Does not return */
+         pcVar1 = (code *)SoftwareBreakpoint(1,<addr>);
+@@ -95,9 +92,9 @@
+     return;
+   }
+   lVar6 = 0;
++  local_108 = param_2;
+   func_0x00018807cc90();
+   lVar4 = *(long *)(lVar6 + -8);
+-  local_108 = auStack_110;
+   (*_DAT_<addr>)(*(undefined8 *)(lVar4 + 0x40));
+   puVar8 = auStack_110 + -(extraout_x8 + 0xfU & 0xfffffffffffffff0);
+   puVar3 = &DAT_<addr>;
+@@ -112,7 +109,7 @@
+   }
+   else {
+     (**(code **)(lVar4 + 0x20))(puVar8,lVar9,lVar6);
+-    FUN_<addr>(puVar8,uVar2,param_2,param_3 & 1);
++    FUN_<addr>(puVar8,uVar2,local_108,param_3 & 1);
+     (**(code **)(lVar4 + 8))(puVar8,lVar6);
+   }
+   return;
+
+##### ___swift_allocate_value_buffer#anon8: changed
+--- 26B5112a ___swift_allocate_value_buffer#anon8
++++ 26B118 ___swift_allocate_value_buffer#anon8
+@@ -1,9 +1,9 @@
+ // key: ___swift_allocate_value_buffer#anon8
+ 
+-/* WARNING: Removing unreachable block (ram,0x000182b84084) */
+-/* WARNING: Removing unreachable block (ram,0x000182b83f24) */
+-/* WARNING: Removing unreachable block (ram,0x000182b84378) */
+-/* WARNING: Removing unreachable block (ram,0x000182b83d04) */
++/* WARNING: Removing unreachable block (ram,0x000182b840b0) */
++/* WARNING: Removing unreachable block (ram,0x000182b83f50) */
++/* WARNING: Removing unreachable block (ram,0x000182b843a4) */
++/* WARNING: Removing unreachable block (ram,0x000182b83d2c) */
+ /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+ 
+ void FUN_<addr>(long param_1,long param_2,undefined8 param_3,uint param_4)
+@@ -68,7 +68,7 @@
+   pcVar25 = *(code **)(lVar16 + 8);
+   (*pcVar25)(lVar21,lVar3);
+   (*pcVar25)(puVar22,lVar3);
+-  if ((((ulong)puVar6 & 1) != 0) &&
++  if (((((ulong)puVar6 & 1) != 0) && (param_2 != 0)) &&
+      (lVar27 = param_1, FUN_<addr>(param_1,param_2,param_3,local_104 & 1), lVar27 != 0)) {
+     uVar23 = *(ulong *)(lVar27 + 0x10);
+     if (uVar23 != 0) {
+@@ -131,7 +131,7 @@
+   uVar26 = (ulong)*(byte *)(lVar16 + 0x50);
+   func_0x000188077820();
+   uVar9 = _DAT_<addr>;
+-  *(undefined8 *)(puVar10 + 0x18) = _UNK_182c2cd78;
++  *(undefined8 *)(puVar10 + 0x18) = _UNK_182c2cd98;
+   *(undefined8 *)(puVar10 + 0x10) = uVar9;
+   (**(code **)(lVar16 + 0x10))
+             (puVar10 + (uVar26 + 0x20 & (uVar26 ^ 0xffffffffffffffff)),param_1,lVar4);

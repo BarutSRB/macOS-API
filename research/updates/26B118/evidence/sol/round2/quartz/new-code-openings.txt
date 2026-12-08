@@ -1,0 +1,182 @@
+new __XContextRecorderAddContext @ 0x18e0f022c, 2984bytes
+18e0f022c: pacibsp 
+18e0f0230: stp x28, x27, [sp, #-0x60]!
+18e0f0234: stp x26, x25, [sp, #0x10]
+18e0f0238: stp x24, x23, [sp, #0x20]
+18e0f023c: stp x22, x21, [sp, #0x30]
+18e0f0240: stp x20, x19, [sp, #0x40]
+18e0f0244: stp x29, x30, [sp, #0x50]
+18e0f0248: add x29, sp, #0x50
+18e0f024c: sub sp, sp, #0x690
+18e0f0250: mov x20, x1
+18e0f0254: adrp x8, 336084 ; 0x1e01c4000
+18e0f0258: ldr x8, [x8, #0x920]
+18e0f025c: ldr x8, [x8]
+18e0f0260: stur x8, [x29, #-0x60]
+18e0f0264: ldr w8, [x0]
+18e0f0268: tbnz w8, #0x1f, 0x18e0f0298
+18e0f026c: ldr w8, [x0, #0x4]
+18e0f0270: cmp w8, #0x28
+18e0f0274: b.ne 0x18e0f0298
+18e0f0278: mov x8, x0
+18e0f027c: ldr w9, [x8, #0x28]!
+18e0f0280: cbnz w9, 0x18e0f0290
+18e0f0284: ldr w9, [x8, #0x4]
+18e0f0288: cmp w9, #0x1f
+18e0f028c: b.hi 0x18e0f02e8
+18e0f0290: mov w8, #-0x135
+18e0f0294: b 0x18e0f029c
+18e0f0298: mov w8, #-0x130
+18e0f029c: str w8, [x20, #0x20]
+18e0f02a0: adrp x8, 336084 ; 0x1e01c4000
+18e0f02a4: ldr x8, [x8, #0xb28]
+18e0f02a8: ldr x8, [x8]
+18e0f02ac: str x8, [x20, #0x18]
+18e0f02b0: ldur x8, [x29, #-0x60]
+18e0f02b4: adrp x9, 336084 ; 0x1e01c4000
+18e0f02b8: ldr x9, [x9, #0x920]
+18e0f02bc: ldr x9, [x9]
+18e0f02c0: cmp x9, x8
+18e0f02c4: b.ne 0x18e0f0cc0
+18e0f02c8: add sp, sp, #0x690
+18e0f02cc: ldp x29, x30, [sp, #0x50]
+18e0f02d0: ldp x20, x19, [sp, #0x40]
+18e0f02d4: ldp x22, x21, [sp, #0x30]
+18e0f02d8: ldp x24, x23, [sp, #0x20]
+18e0f02dc: ldp x26, x25, [sp, #0x10]
+18e0f02e0: ldp x28, x27, [sp], #0x60
+18e0f02e4: retab 
+18e0f02e8: ldr w23, [x0, #0x20]
+18e0f02ec: ldur q0, [x8, #0x14]
+18e0f02f0: ldur q1, [x8, #0x24]
+18e0f02f4: stp q0, q1, [sp, #0x60]
+18e0f02f8: add x0, sp, #0x60
+18e0f02fc: bl __ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t
+18e0f0300: tbnz w0, #0x8, 0x18e0f0310
+18e0f0304: mov w8, #0x4001
+18e0f0308: movk w8, #0xfb29, lsl #16
+18e0f030c: b 0x18e0f029c
+18e0f0310: adrp x8, 382225 ; 0x1eb601000
+18e0f0314: ldr x8, [x8, #0x358]
+18e0f0318: cmn x8, #0x1
+18e0f031c: b.ne 0x18e0f0ca8
+18e0f0320: adrp x8, 382225 ; 0x1eb601000
+18e0f0324: ldr x21, [x8, #0x350]
+18e0f0328: mov x0, x23
+18e0f032c: bl __ZN2CA6Render7Context13context_by_idEj
+18e0f0330: cbz x0, 0x18e0f0384
+18e0f0334: mov x19, x0
+18e0f0338: mov x0, x21
+18e0f033c: bl 0x19010d0b0
+18e0f0340: add x0, x21, #0x8
+18e0f0344: mov x1, x23
+18e0f0348: bl __ZNSt3__112__hash_tableINS_17__hash_value_typeIjjEENS_22__unordered_map_hasherIjNS_4pairIKjjEENS_4hashIjEENS_8equal_toIjEEEENS_21__unordered_map_equalIjS6_SA_S8_EENS_9allocatorIS6_EEE4findIjEENS_15__hash_iteratorIPNS_11__hash_nodeIS2_PvEEEERKT_
+18e0f034c: cbz x0, 0x18e0f038c
+18e0f0350: ldr x22, [x0, #0x18]
+18e0f0354: mov x0, x21
+18e0f0358: bl 0x19010d0d0
+18e0f035c: cbnz x22, 0x18e0f0bb0
+18e0f0360: adrp x0, 56 ; 0x18e128000
+18e0f0364: add x0, x0, #0xee8 ; literal pool for: "add_context"
+18e0f0368: adrp x1, 55 ; 0x18e127000
+18e0f036c: add x1, x1, #0xe2d ; literal pool for: "render-context-recorder.mm"
+18e0f0370: adrp x3, 55 ; 0x18e127000
+18e0f0374: add x3, x3, #0xe48 ; literal pool for: "recorder"
+18e0f0378: mov w2, #0xf3
+18e0f037c: bl 0x19010bcf0
+18e0f0380: brk #0x1
+18e0f0384: mov w8, #0x5
+18e0f0388: b 0x18e0f029c
+18e0f038c: mov x1, #0xb1c5
+18e0f0390: movk x1, #0x3b19, lsl #16
+new __XContextRecorderRemoveContext @ 0x18e0f0dd4, 644bytes
+18e0f0dd4: pacibsp 
+18e0f0dd8: sub sp, sp, #0x60
+18e0f0ddc: stp x22, x21, [sp, #0x30]
+18e0f0de0: stp x20, x19, [sp, #0x40]
+18e0f0de4: stp x29, x30, [sp, #0x50]
+18e0f0de8: add x29, sp, #0x50
+18e0f0dec: mov x19, x1
+18e0f0df0: adrp x8, 336084 ; 0x1e01c4000
+18e0f0df4: ldr x8, [x8, #0x920]
+18e0f0df8: ldr x8, [x8]
+18e0f0dfc: str x8, [sp, #0x28]
+18e0f0e00: ldr w8, [x0]
+18e0f0e04: tbnz w8, #0x1f, 0x18e0f0e34
+18e0f0e08: ldr w8, [x0, #0x4]
+18e0f0e0c: cmp w8, #0x24
+18e0f0e10: b.ne 0x18e0f0e34
+18e0f0e14: mov x8, x0
+18e0f0e18: ldr w9, [x8, #0x24]!
+18e0f0e1c: cbnz w9, 0x18e0f0e2c
+18e0f0e20: ldr w9, [x8, #0x4]
+18e0f0e24: cmp w9, #0x20
+18e0f0e28: b.hs 0x18e0f0e78
+18e0f0e2c: mov w8, #-0x135
+18e0f0e30: b 0x18e0f0e38
+18e0f0e34: mov w8, #-0x130
+18e0f0e38: str w8, [x19, #0x20]
+18e0f0e3c: adrp x8, 336084 ; 0x1e01c4000
+18e0f0e40: ldr x8, [x8, #0xb28]
+18e0f0e44: ldr x8, [x8]
+18e0f0e48: str x8, [x19, #0x18]
+18e0f0e4c: ldr x8, [sp, #0x28]
+18e0f0e50: adrp x9, 336084 ; 0x1e01c4000
+18e0f0e54: ldr x9, [x9, #0x920]
+18e0f0e58: ldr x9, [x9]
+18e0f0e5c: cmp x9, x8
+18e0f0e60: b.ne 0x18e0f1054
+18e0f0e64: ldp x29, x30, [sp, #0x50]
+18e0f0e68: ldp x20, x19, [sp, #0x40]
+18e0f0e6c: ldp x22, x21, [sp, #0x30]
+18e0f0e70: add sp, sp, #0x60
+18e0f0e74: retab 
+18e0f0e78: ldr w21, [x0, #0x20]
+18e0f0e7c: ldur q0, [x8, #0x14]
+18e0f0e80: ldur q1, [x8, #0x24]
+18e0f0e84: stp q0, q1, [sp]
+18e0f0e88: mov x0, sp
+18e0f0e8c: bl __ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t
+18e0f0e90: tbnz w0, #0x8, 0x18e0f0ea0
+18e0f0e94: mov w8, #0x4001
+18e0f0e98: movk w8, #0xfb29, lsl #16
+18e0f0e9c: b 0x18e0f0e38
+18e0f0ea0: adrp x8, 382225 ; 0x1eb601000
+18e0f0ea4: ldr x8, [x8, #0x358]
+18e0f0ea8: cmn x8, #0x1
+18e0f0eac: b.ne 0x18e0f103c
+18e0f0eb0: adrp x8, 382225 ; 0x1eb601000
+18e0f0eb4: ldr x20, [x8, #0x350]
+18e0f0eb8: mov x0, x20
+18e0f0ebc: bl 0x19010d0b0
+18e0f0ec0: mov x0, x21
+18e0f0ec4: bl __ZN2CA6Render7Context13context_by_idEj
+18e0f0ec8: cbz x0, 0x18e0f0f0c
+18e0f0ecc: mov x22, x0
+18e0f0ed0: mov x1, #0x0
+18e0f0ed4: bl __ZN2CA6Render7Context14set_serializerEPNS0_10SerializerE
+18e0f0ed8: add x8, x22, #0x8
+18e0f0edc: mov w9, #-0x1
+18e0f0ee0: ldaddal w9, w8, [x8]
+18e0f0ee4: cmp w8, #0x1
+18e0f0ee8: b.ne 0x18e0f0f0c
+18e0f0eec: ldr x16, [x22]
+18e0f0ef0: mov x17, x22
+18e0f0ef4: movk x17, #0x660e, lsl #48
+18e0f0ef8: autda x16, x17
+18e0f0efc: ldr x8, [x16, #0x10]!
+18e0f0f00: mov x0, x22
+18e0f0f04: movk x16, #0xb986, lsl #48
+18e0f0f08: blraa x8, x16
+18e0f0f0c: add x0, x20, #0x8
+18e0f0f10: mov x1, x21
+18e0f0f14: bl __ZNSt3__112__hash_tableINS_17__hash_value_typeIjjEENS_22__unordered_map_hasherIjNS_4pairIKjjEENS_4hashIjEENS_8equal_toIjEEEENS_21__unordered_map_equalIjS6_SA_S8_EENS_9allocatorIS6_EEE4findIjEENS_15__hash_iteratorIPNS_11__hash_nodeIS2_PvEEEERKT_
+18e0f0f18: cbz x0, 0x18e0f102c
+18e0f0f1c: mov x1, x0
+18e0f0f20: ldr x9, [x20, #0x10]
+18e0f0f24: ldr x8, [x0, #0x8]
+18e0f0f28: sub x12, x9, #0x1
+18e0f0f2c: tst x9, x12
+18e0f0f30: b.eq 0x18e0f0f48
+18e0f0f34: udiv x10, x8, x9
+18e0f0f38: msub x10, x10, x9, x8

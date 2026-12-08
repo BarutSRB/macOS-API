@@ -1,0 +1,99 @@
+Read-only SDK control excerpts; analyzed 2026-10-27.
+SDK identity: macOS 27.0; host macOS27.2 build26B118.
+These public control declarations do not classify the requested different names.
+
+Source: /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/HIServices.framework/Versions/A/Headers/AXUIElement.h
+SHA256: 10f58138ceb51d24d5855b961592af8c077aa2d563f68753016e0bbaacdd3bad
+Original lines 111-161:
+111:  @result Returns a CFTypeID representing the AXUIElementRef type.
+112:  */
+113: extern CFTypeID	AXUIElementGetTypeID (void);
+114: 
+115: /*!
+116:  @function AXUIElementCopyAttributeNames
+117:  @abstract Returns a list of all the attributes supported by the specified accessibility object.
+118:  
+119:  @param element The AXUIElementRef representing the accessibility object.
+120:  @param names On return, an array containing the accessibility object's attribute names.
+121:  
+122:  @result If unsuccessful, <code>AXUIElementCopyAttributeNames</code> may return one of the following error codes, among others:
+123:  <dl><dt><code>kAXErrorAttributeUnsupported</code></dt><dd>The specified AXUIElementRef does not support the specified attribute.</dd>
+124:  <dt><code>kAXErrorIllegalArgument</code></dt><dd>One or both of the arguments is an illegal value.</dd>
+125:  <dt><code>kAXErrorInvalidUIElement</code></dt><dd>The AXUIElementRef is invalid.</dd>
+126:  <dt><code>kAXErrorFailure</code></dt><dd>There was a system memory failure.</dd>
+127:  <dt><code>kAXErrorCannotComplete</code></dt><dd>The function cannot complete because messaging has failed in some way.</dd>
+128:  <dt><code>kAXErrorNotImplemented</code></dt><dd>The process does not fully support the accessibility API.</dd></dl>
+129:  */
+130: extern AXError 	AXUIElementCopyAttributeNames (AXUIElementRef element, CFArrayRef __nullable * __nonnull CF_RETURNS_RETAINED names);
+131: 
+132: /*!
+133:  @function AXUIElementCopyAttributeValue
+134:  @abstract Returns the value of an accessibility object's attribute.
+135:  
+136:  @param element The AXUIElementRef representing the accessibility object.
+137:  @param attribute The attribute name.
+138:  @param value On return, the value associated with the specified attribute.
+139:  
+140:  @result If unsuccessful, <code>AXUIElementCopyAttributeValue</code> may return one of the following error codes, among others:
+141:  <dl><dt><code>kAXErrorAttributeUnsupported</code></dt><dd>The specified AXUIElementRef does not support the specified attribute.</dd>
+142:  <dt><code>kAXErrorNoValue</code></dt><dd>The specified attribute does not have a value.</dd>
+143:  <dt><code>kAXErrorIllegalArgument</code></dt><dd>One or more of the arguments is an illegal value.</dd>
+144:  <dt><code>kAXErrorInvalidUIElement</code></dt><dd>The AXUIElementRef is invalid.</dd>
+145:  <dt><code>kAXErrorCannotComplete</code></dt><dd>The function cannot complete because messaging has failed in some way.</dd>
+146:  <dt><code>kAXErrorNotImplemented</code></dt><dd>The process does not fully support the accessibility API.</dd></dl>
+147:  */
+148: extern AXError	AXUIElementCopyAttributeValue (AXUIElementRef element, CFStringRef attribute, CFTypeRef __nullable * __nonnull CF_RETURNS_RETAINED value);
+149: 
+150: /*!
+151:  @function AXUIElementGetAttributeValueCount
+152:  @abstract Returns the count of the array of an accessibility object's attribute value.
+153:  
+154:  @param element The AXUIElementRef representing the accessibility object.
+155:  @param attribute The attribute name.
+156:  @param count On return, the size of the array that is the attribute's value.
+157:  
+158:  @result If unsuccessful, <code>AXUIElementGetAttributeValueCount</code> may return one of the following error codes, among others:
+159:  <dl><dt><code>kAXErrorIllegalArgument</code></dt><dd>The attribute's value is not an array or one of the other arguments is an illegal value.</dd>
+160:  <dt><code>kAXErrorAttributeUnsupported</code></dt><dd>The specified AXUIElementRef does not support the specified attribute.</dd>
+161:  <dt><code>kAXErrorInvalidUIElement</code></dt><dd>The AXUIElementRef is invalid.</dd>
+
+Original lines 608-627:
+608: /*!
+609:  @function AXObserverAddNotification
+610:  @abstract Registers the specified observer to receive notifications from the specified accessibility object.
+611:  
+612:  @param observer The observer object created from a call to @link AXObserverCreate AXObserverCreate@/link.
+613:  @param element The accessibility object for which to observe notifications.
+614:  @param notification The name of the notification to observe.
+615:  @param refcon Application-defined data passed to the callback when it is called.
+616:  
+617:  @result If unsuccessful, <code>AXObserverAddNotification</code> may return one of the following error codes, among others:
+618:  <dl><dt><code>kAXErrorInvalidUIElementObserver</code></dt><dd>The observer is not a valid AXObserverRef type.</dd>
+619:  <dt><code>kAXErrorIllegalArgument</code></dt><dd>One or more of the arguments is an illegal value or the length of the notification name is greater than 1024.</dd>
+620:  <dt><code>kAXErrorNotificationUnsupported</code></dt><dd>The accessibility object does not support notifications (note that the system-wide accessibility object does not support notifications).</dd>
+621:  <dt><code>kAXErrorNotificationAlreadyRegistered</code></dt><dd>The notification has already been registered.</dd>
+622:  <dt><code>kAXErrorCannotComplete</code></dt><dd>The function cannot complete because messaging has failed in some way.</dd>
+623:  <dt><code>kAXErrorFailure</code></dt><dd>There is some sort of system memory failure.</dd></dl>
+624:  */
+625: extern AXError AXObserverAddNotification (AXObserverRef observer, AXUIElementRef element, CFStringRef notification, void * __nullable refcon);
+626: 
+627: /*!
+
+Source: /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/HIServices.framework/Versions/A/Headers/AXAttributeConstants.h
+SHA256: 5734d01bc751983b0f82d2b16b85ab5ddd04d074c70398a4a9458ee0835123cd
+Original lines 629-642:
+629: 	@define kAXSizeAttribute
+630: 	
+631: 	The vertical and horizontal dimensions of the element.
+632: 	
+633: 	Value: An AXValueRef with type kAXValueCGSizeType. Units are points.
+634: 	
+635: 	Writable? Generally no. However, some elements that can be resized by the user
+636: 	through direct manipulation (like windows) should offer a writable size attribute.
+637: 	
+638: 	Required for all elements that are visible on the screen, which is virtually
+639: 	all elements.
+640: */
+641: #define kAXSizeAttribute				CFSTR("AXSize")
+642: 
+

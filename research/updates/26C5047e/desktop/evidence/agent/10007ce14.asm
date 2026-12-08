@@ -1,0 +1,5 @@
+10007ce14	mov x2,#0x0
+10007ce18	mov x3,#0x0
+10007ce1c	mov w4,#0x1
+10007ce20	mov w5,#0x0
+10007ce24	b 0x10007ce28

@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "host": {
+    "macOS_version": "27.2",
+    "build": "26B5112a",
+    "machine": "arm64",
+    "SDK": "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk",
+    "SDK_version": "27.0",
+    "Xcode": "Xcode 27.0\nBuild version 27A5209h",
+    "compiler": "Apple Swift version 6.4 (swiftlang-6.4.0.23.5 clang-2100.3.23.3)\nTarget: arm64-apple-macosx27.2.0"
+  },
+  "scope": "Safe own hidden/unwindowed AppKit objects and private symbol lookup only. No global gestures/settings, no input injection or real user-window mutation.",
+  "matrix": [
+    {
+      "candidate": "NSWindow resize-anchor content view",
+      "test_status": "invoked on own hidden NSWindow",
+      "tested_result": "ABI matches captured @ getter / void(object) setter; supplied child NSView round-tripped by identity and previous value restored. Window stayed invisible, windowNumber -1.",
+      "source": "OwnAppKitProbe.m",
+      "results": "runtime-results.json",
+      "possible_use": "Receiver-owned UI rendering-anchor state is accessible. A future owned-panel rendering investigation has a concrete callable starting point.",
+      "unverified": "No visible rendering, anchor behavior, layout quality, or timing was tested; no foreign-window control demonstrated."
+    },
+    {
+      "candidate": "NSWindowAuxiliary size-only animation flag",
+      "test_status": "invoked on actual own-window auxiliary object",
+      "tested_result": "BOOL getter / void(BOOL) setter ABI matches; flag toggled and original value restored.",
+      "source": "OwnAppKitProbe.m",
+      "results": "runtime-results.json",
+      "possible_use": "Own-window animation state can be configured/read in this build.",
+      "unverified": "No animation path was triggered; speed or usefulness over existing animation controls not established."
+    },
+    {
+      "candidate": "SwiftUI.View.windowResizeAnchorContent()",
+      "test_status": "public import typecheck and runtime lookup tested",
+      "tested_result": "Symbol resolves from live SwiftUI framework; ordinary SwiftUI import in installed Xcode27 SDK fails with no member windowResizeAnchorContent.",
+      "source": "SwiftUIAvailabilityProbe.swift",
+      "results": "swiftui-typecheck.stderr.txt",
+      "comparison_records": [
+        161
+      ],
+      "possible_use": "A live implementation exists; AppKit receiver-owned anchors are directly callable via their checked Objective-C entry points.",
+      "unverified": "Opaque SwiftUI modifier ABI/private binding and actual hosted rendering behavior remain untested. Missing normal SDK declaration is not proof it cannot be bound by another correctly established interface."
+    },
+    {
+      "candidate": "AppKit touch drag selectors and new recognizers",
+      "test_status": "selector ABI plus construction/attachment tested",
+      "tested_result": "Both touch-dragging selector signatures match. All three new recognizer subclasses construct through checked public initWithTarget:action:, attach to own unwindowed NSView, and detach; state remains possible.",
+      "source": "OwnRecognizerProbe.m",
+      "results": "recognizer-results.json",
+      "possible_use": "These new own-app interaction objects are constructible; availability is stronger than an export-only observation.",
+      "unverified": "No real/synthetic input or drag session delivered, no interaction semantics, superiority over public recognizers, global hook, or window-manager benefit demonstrated."
+    },
+    {
+      "candidate": "Gestures options / multiple-region configurations",
+      "test_status": "selected option symbols resolved; invocation and gesture semantics untested",
+      "tested_result": "ignoreFailedPoints, disableBackProjection, preferNonAcceleratedScrollingDelta, and requiresCommonEvents getters resolve at runtime. Prior static evidence proves StageManagerStrip array storage/equality, not live recognizer behavior.",
+      "source": "OwnAppKitProbe.m",
+      "results": "runtime-results.json",
+      "comparison_records": [
+        2114,
+        2153,
+        2175,
+        2225
+      ],
+      "possible_use": "Exact live symbols are potential typed-bridge starting points for a separately justified gesture investigation.",
+      "unverified": "No importable private Swift module/layout contract established here; no invented Swift ABI, global gesture activation, options invocation or recognition test performed."
+    },
+    {
+      "candidate": "AnimationKit advancing callbacks",
+      "test_status": "new initializer symbol resolved; construction/callback execution untested",
+      "tested_result": "InProcessAnimationManager initializer with didStartAdvancing/didFinishAdvancing resolves on host.",
+      "source": "OwnAppKitProbe.m",
+      "results": "runtime-results.json",
+      "comparison_records": [
+        489
+      ],
+      "possible_use": "Potential in-process animation lifecycle instrumentation.",
+      "unverified": "Swift constructor/closure ABI, ownership and callback behavior not established; no frame-scheduling or resize speed claim."
+    },
+    {
+      "candidate": "Menu-bar / hosted obstruction fence, spring and sizing metadata",
+      "test_status": "three representative Swift symbols resolved; service use untested",
+      "tested_result": "fence-bearing assertion update, region(frame:resizeAnimation:) and elementWidthSizing modifier all resolve.",
+      "source": "OwnAppKitProbe.m",
+      "results": "runtime-results.json",
+      "comparison_records": [
+        8774,
+        8794,
+        1402
+      ],
+      "possible_use": "Potential system-hosted UI geometry/synchronization research if an actual shell integration need and allowed client role are established.",
+      "unverified": "No Swift construction, center-HUD takeover, fence creation, privileged service call, visible shell change or timing test. These are not arbitrary-window resize commands."
+    },
+    {
+      "candidate": "Assistant screenshot-population helper",
+      "test_status": "symbol resolved; instance and invocation untested",
+      "tested_result": "OnScreenWindow.populateSnapshotImageDataFromScreenshot symbol resolves.",
+      "source": "OwnAppKitProbe.m",
+      "results": "runtime-results.json",
+      "comparison_records": [
+        8705
+      ],
+      "possible_use": "A concrete implementation exists for follow-up on assistant screenshot/model data flow.",
+      "unverified": "Instance construction, existing screenshot input, capture access and behavior unknown; no new or faster capture capability established."
+    },
+    {
+      "candidate": "Remote-device corner-radii metadata",
+      "test_status": "two representative Swift initializers resolved; construction/invocation untested",
+      "tested_result": "Four-corner CornerRadii initializer and DeviceScreenInfo(size:scale:cornerRadii:) initializer resolve.",
+      "source": "OwnAppKitProbe.m",
+      "results": "runtime-results.json",
+      "comparison_records": [
+        10030,
+        10052
+      ],
+      "possible_use": "Potential remote-screen clipping metadata if the app obtains valid remote-device descriptors.",
+      "unverified": "No device descriptor obtained or rendering behavior tested; screen corners cannot be treated as per-application-window border radii."
+    }
+  ],
+  "runtime_symbols_looked_up": 12,
+  "runtime_symbols_available": 12,
+  "positive_own_object_behavior_tests": [
+    "anchor NSView identity round-trip and restore",
+    "size-only animation flag toggle/read/restore",
+    "three recognizer public-initializer/own-view attach-detach round-trips"
+  ],
+  "benefit_limit": "These tests establish local accessibility and state behavior, not visual improvement, lower latency, new foreign-window control or useful superiority over existing public APIs."
+}

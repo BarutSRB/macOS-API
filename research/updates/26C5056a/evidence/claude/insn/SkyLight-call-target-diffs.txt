@@ -1,0 +1,138 @@
+== __ZL28post_filtered_event_tap_dataj17CGSPostEventStylejjjPhj (348 insns, 2568->2500)
+   + calls {'__ZL22classify_tap_path_post17CGSPostEventStylej29WSInterprocessPermissionLevel': 2, '_WSEventQuarantineDecideAdmission': 1, '__ZL20event_is_tracked_forPK14SLSEventRecord19SLSEventTrackingUse': 1, '__WSFeatureAvailabilityComputeBool': 1}
+   - calls {'_WSAuditTokenGetPostEventsPermissionLevel': 1, 'stub/other': 2, '_WSIsBackCountryAvailable': 1}
+== -[WSGestureEventProcessor annotate_internal:annotationParams:windowConn:eventRegionID:isCaptured:def (114 insns, 2692->2768)
+   + calls {'__ZL20event_is_tracked_forPK14SLSEventRecord19SLSEventTrackingUse': 1, '__WSFeatureAvailabilityComputeBool': 1}
+   - calls {'_WSIsTrackpadSystemGesturesAvailable': 1, '_WSEventIsQuarantined': 1}
+== -[WSHIDToSLSEventDispatcher postHIDEvent:forTargetIdentifier:toConnectionID:] (81 insns, 2540->2576)
+   + calls {'_WSDirectTouchEventType': 1, '__WSFeatureAvailabilityComputeBool': 1}
+   - calls {'_WSIsDirectTouchEventTypeAvailable': 2}
+== _WSAuditTokenGetMonitorEventsPermissionLevel (79 insns, 304->248)
+   + calls {'_audit_token_is_unlimited': 1}
+   - calls {'_WSIsPerTargetTCCSupportAvailable': 1, 'stub/other': 1}
+== _WSEventQuarantineDecideDelivery (60 insns, 804->896)
+   + calls {'__ZL20event_is_tracked_forPK14SLSEventRecord19SLSEventTrackingUse': 3, '_WSEventIsPerTargetPostableInteraction': 1, 'stub/other': 1, '__ZL31live_activity_notify_of_routingP14SLSEventRecordP13CGXConnectionb': 1}
+   - calls {'_WSEventIsQuarantined': 1, '_CGXConnectionForConnectionID': 1}
+== __ZL38hid_translation_state_append_hid_eventP23hid_translation_state_tP12__IOHIDEventP14__IOHIDServi (60 insns, 5596->5572)
+   + calls {'_WSDirectTouchEventType': 1, '_WSIsCGEventAttachHIDEvent': 1}
+   - calls {'_WSIsDirectTouchEventTypeAvailable': 2}
+== -[WSGestureEventProcessor event_find_window:annotationParams:] (57 insns, 680->740)
+   + calls {'__WSFeatureAvailabilityComputeBool': 1}
+   - calls {'_WSIsTrackpadSystemGesturesAvailable': 1}
+== _CGXRunOneEventPass (48 insns, 1712->1716)
+== _WSAuditTokenGetPostEventsPermissionLevel (47 insns, 260->204)
+   + calls {'_audit_token_is_unlimited': 1}
+   - calls {'_WSIsPerTargetTCCSupportAvailable': 1, 'stub/other': 1}
+== _CGXMarkUpSyntheticEvent (47 insns, 588->532)
+   - calls {'stub/other': 1}
+== __XPlaceTap (43 insns, 1068->1076)
+== -[WSSidecarQFAEventProcessor can_handle:] (36 insns, 112->244)
+   + calls {'__WSFeatureAvailabilityComputeBool': 2}
+   - calls {'_WSIsSidecarQFAAvailable': 1, '_WSIsModernSidecarProcessorAvailable': 1}
+== _WSAuditTokenCanPostEventsToTargetToken (35 insns, 244->228)
+   + calls {'_SLAccessControlAuditTokenNotifyForTarget': 1}
+   - calls {'stub/other': 1}
+== _WSMainThreadBlockHoistCreate (33 insns, 340->400)
+   + calls {'__WSFeatureAvailabilityComputeBool': 1}
+   - calls {'_WSIsMachHoistedBackBoardServicesAvailable': 1}
+== -[WSUberEventProcessor initWithDeliveryManager:dispatcher:] (32 insns, 764->824)
+   + calls {'__WSFeatureAvailabilityComputeBool': 1}
+   - calls {'_WSIsModernSidecarProcessorAvailable': 1}
+== _WSEventIsPerTargetPostableInteraction (31 insns, 88->176)
+   + calls {'__WSFeatureAvailabilityComputeBool': 1}
+   - calls {'_WSIsBackCountryAvailable': 1}
+== _WSAuditTokenCanMonitorEventsForTargetToken (30 insns, 232->180)
+   - calls {'stub/other': 1}
+== __XSidecarGestureEventsSupported (30 insns, 124->192)
+   + calls {'__WSFeatureAvailabilityComputeBool': 1}
+   - calls {'_WSIsSidecarQFAAvailable': 1}
+== _WSEventQuarantineDecideAdmission (29 insns, 132->184)
+   + calls {'__ZL20event_is_tracked_forPK14SLSEventRecord19SLSEventTrackingUse': 2, '__ZL31live_activity_notify_of_routingP14SLSEventRecordP13CGXConnectionb': 1}
+   - calls {'_WSEventIsQuarantined': 1}
+== _displayConfigFinalizedProc#anon234 (27 insns, 140->140)
+== _WSInitialize (24 insns, 12208->12272)
+   + calls {'__WSFeatureAvailabilityComputeBool': 1}
+   - calls {'_WSIsBackCountryAvailable': 1}
+== __ZL20fix_up_event_inplaceP14SLSEventRecord (23 insns, 404->472)
+   + calls {'__WSFeatureAvailabilityComputeBool': 1}
+   - calls {'_WSIsDirectTouchEventTypeAvailable': 1}
+== -[CPXRemoteViewEventServer listener:didReceiveConnection:withContext:] (23 insns, 548->608)
+   + calls {'__WSFeatureAvailabilityComputeBool': 1}
+   - calls {'_WSIsBackCountryAvailable': 1}
+== -[CPXSpecialKeyEventProcessor _postHotKeyEvent:specialKeyID:dispatcher:toConnectionID:context:] (20 insns, 492->492)
+== _WSSessionGetDeliveryManager (19 insns, 240->304)
+   + calls {'__WSFeatureAvailabilityComputeBool': 1}
+   - calls {'_WSIsBackCountryAvailable': 1}
+== _WSSessionGetModernSidecarEventProcessor (19 insns, 268->332)
+   + calls {'__WSFeatureAvailabilityComputeBool': 1}
+   - calls {'_WSIsModernSidecarProcessorAvailable': 1}
+== __ZN12_GLOBAL__N_144GetRemoteViewEventManagerForAuditTokenFGOnlyE13audit_token_t (19 insns, 320->384)
+   + calls {'__WSFeatureAvailabilityComputeBool': 1}
+   - calls {'_WSIsBackCountryAvailable': 1}
+== __ZL27processDidCreateSessionProc19CGSNotificationTypePvjS0_ (17 insns, 816->876)
+   + calls {'__WSFeatureAvailabilityComputeBool': 1}
+   - calls {'_WSIsBackCountryAvailable': 1}
+== ___50+[WSHIDEventDeliveryObserverServer sharedInstance]_block_invoke (17 insns, 84->144)
+   + calls {'__WSFeatureAvailabilityComputeBool': 1}
+   - calls {'_WSIsBackCountryAvailable': 1}
+== ___55+[WSHIDIncomingServiceConnectionManager sharedInstance]_block_invoke (17 insns, 528->588)
+   + calls {'__WSFeatureAvailabilityComputeBool': 1}
+   - calls {'_WSIsMachHoistedBackBoardServicesAvailable': 1}
+== ___37+[WSTouchStreamServer sharedInstance]_block_invoke (17 insns, 92->152)
+   + calls {'__WSFeatureAvailabilityComputeBool': 1}
+   - calls {'_WSIsModernSidecarProcessorAvailable': 1}
+== ___49+[WSHIDEventDeliveryManagerServer sharedInstance]_block_invoke (17 insns, 84->144)
+   + calls {'__WSFeatureAvailabilityComputeBool': 1}
+   - calls {'_WSIsBackCountryAvailable': 1}
+== __ZL26eventWillCreateSessionProc19CGSNotificationTypePvjS0_ (17 insns, 540->600)
+   + calls {'__WSFeatureAvailabilityComputeBool': 1}
+   - calls {'_WSIsBackCountryAvailable': 1}
+== _WSEventIsQuarantined (16 insns, 64->8)
+   + calls {'__ZL20event_is_tracked_forPK14SLSEventRecord19SLSEventTrackingUse': 1}
+== ____ZN3SLS15TokenizedCoding7Encoder28EncodeUsingVersionAndManagerIZL24_SLEventRecordCreateDataPK14SL (15 insns, 4572->4632)
+   + calls {'__WSFeatureAvailabilityComputeBool': 1}
+   - calls {'_WSIsDirectTouchEventTypeAvailable': 1}
+== ____ZN3SLS15TokenizedCoding7Encoder28EncodeUsingVersionAndManagerIZL24_SLEventRecordCreateDataPK14SL (15 insns, 4544->4604)
+   + calls {'__WSFeatureAvailabilityComputeBool': 1}
+   - calls {'_WSIsDirectTouchEventTypeAvailable': 1}
+== __ZL26hot_key_may_fire_for_eventPK8WSHotKeyPK14SLSEventRecordb (15 insns, 160->172)
+   + calls {'__ZL20event_is_tracked_forPK14SLSEventRecord19SLSEventTrackingUse': 1}
+   - calls {'_WSEventIsQuarantined': 1}
+== __ZL21update_tap_revocationP11CGXEventTap (15 insns, 420->412)
+== _CGXSendDeferredAct (14 insns, 324->320)
+== _SLSClearEventOfLength (12 insns, 120->116)
+== __ZL11createEventP12__IOHIDEvent (12 insns, 220->216)
+== -[WSDisplayRenderSpace targetIDAtScreenLocation:displayUUID:options:securityAnalysis:results:hitTest (12 insns, 1868->1856)
+   + calls {'_WSDirectTouchEventType': 1}
+   - calls {'_WSIsDirectTouchEventTypeAvailable': 1}
+== __ZL23add_event_vector_to_tapP11CGXEventTapRNSt3__16vectorIP14SLSEventRecordNS1_9allocatorIS4_EEEE (12 insns, 2704->2704)
+== _SLSClearEvent (11 insns, 68->64)
+== __ZL20remove_event_captureP20CGXEventCaptureState (10 insns, 952->944)
+== __ZL21fetch_tap_owner_flagsv (10 insns, 336->348)
+== __ZL31sticky_connection_handled_eventP19CGXSessionEventDataPK14SLSEventRecord (9 insns, 452->476)
+   + calls {'__ZL20event_is_tracked_forPK14SLSEventRecord19SLSEventTrackingUse': 2}
+   - calls {'_WSEventIsQuarantined': 1}
+== _CGXBroadcastEvent (9 insns, 344->368)
+   + calls {'__ZL20event_is_tracked_forPK14SLSEventRecord19SLSEventTrackingUse': 2}
+   - calls {'_WSEventIsQuarantined': 1}
+== ____ZL19setup_event_sourcesj_block_invoke_2 (9 insns, 2212->2212)
+== __ZL46hot_key_handle_pressed_event_with_session_dataP8WSHotKeyPK14SLSEventRecordP19CGXSessionEventDa (8 insns, 384->400)
+   + calls {'__ZL20event_is_tracked_forPK14SLSEventRecord19SLSEventTrackingUse': 1}
+== _PKGEventsProposeWindowDragMovement (8 insns, 3656->3656)
+== -[CPXSpecialKeyEventProcessor processEvent:context:dispatcher:] (8 insns, 2376->2404)
+   + calls {'__ZL20event_is_tracked_forPK14SLSEventRecord19SLSEventTrackingUse': 3}
+   - calls {'_WSEventIsQuarantined': 2}
+== _SLSPostKeyboardEvent (8 insns, 572->568)
+== __WSFeatureAvailabilityComputeBool (7 insns, 324->308)
+== _SLSCreateKeyboardEventWithFlagsAndStateOfLength (7 insns, 568->564)
+== _SLPostScrollWheelEvent (7 insns, 492->488)
+== _SLSPostMouseEventsVButtons (7 insns, 992->988)
+== __XSetBackgroundEventMaskAndShape (7 insns, 476->480)
+== __ZL21PostCGSEventToProcessP13CPSProcessRec12CGSEventTypettji16CPSProcessSerNumy (6 insns, 512->508)
+== _PostEventNotificationToConnectionID (6 insns, 336->332)
+== _SendNotificationToEveryConnectionOfPSN (6 insns, 496->492)
+== _CGSMouseStatePostMouseButtonsChangedEvents (6 insns, 972->968)
+== -[WSKeyEventProcessor clearEventState] (6 insns, 672->668)
+== _SLEventCreate (6 insns, 320->316)
+== __ZL35_SLEventRecordCreateWithBytesModernPKvmj (6 insns, 992->988)
+== __ZL23systemHotKeyChangedProc19CGSNotificationTypePvjS0_ (6 insns, 588->584)

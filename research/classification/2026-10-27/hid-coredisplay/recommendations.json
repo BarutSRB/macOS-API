@@ -1,0 +1,559 @@
+[
+  {
+    "name": "IOHIDEventSystemClientActivate",
+    "framework": "IOKit",
+    "kind": "function",
+    "category": "private",
+    "sip_requirement": "unknown",
+    "reason": "Exact Apple source caller uses the hid/IOHIDEventSystemClient private interface. Apple positively assigns that header to IOKit.private.modulemap and PrivateHeaders/hid installation; the separate installed public hidsystem header exposes a narrower property/service interface. Classification combines exact usage with positive private-header build metadata, not SDK absence alone.",
+    "evidence": [
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/apple-IOKit.private.modulemap",
+        "line_start": 43,
+        "line_end": 57,
+        "role": "static_interface"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/IOKitUser.xcodeproj--project.pbxproj",
+        "line_start": 2540,
+        "line_end": 2578,
+        "role": "static_interface"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/sdk-public-IOHIDEventSystemClient.h",
+        "line_start": 33,
+        "line_end": 115,
+        "role": "sdk_public_interface_scope"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/apple-HIDEventSystemClient.m",
+        "line_start": 263,
+        "line_end": 272,
+        "role": "static_interface"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/apple-HIDEventSystemClient.m",
+        "line_start": 8,
+        "line_end": 14,
+        "role": "private_header_import"
+      },
+      {
+        "path": "snapshots/27.2-26B118-arm64e/Cache/exports.tsv.gz",
+        "line_start": 227280,
+        "line_end": 227280,
+        "role": "archived_runtime_export_presence"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/apple-IOKit.private.modulemap",
+        "line_start": 1,
+        "line_end": 3,
+        "role": "explicit_private_module_identity"
+      }
+    ],
+    "source_urls": [
+      "https://raw.githubusercontent.com/apple-oss-distributions/IOKitUser/323ead896d04424f87184d8f6ff0cce811aab106/Modules/IOKit.private.modulemap",
+      "https://raw.githubusercontent.com/apple-oss-distributions/IOKitUser/323ead896d04424f87184d8f6ff0cce811aab106/IOKitUser.xcodeproj/project.pbxproj",
+      "https://raw.githubusercontent.com/apple-oss-distributions/IOHIDFamily/777ccd9698845aadf711e32d843c8c9b777431d9/HID/HIDEventSystemClient.m"
+    ],
+    "analyzed_contexts": [
+      {
+        "build": null,
+        "version": null,
+        "architecture": null,
+        "scope": "Static review of pinned Apple source distributions downloaded 2026-10-27; not a macOS runtime probe."
+      },
+      {
+        "build": null,
+        "version": "27.0",
+        "architecture": null,
+        "scope": "Installed macOS SDK header/TBD reads only; SDK identity retained in sdk-SDKSettings.json."
+      }
+    ],
+    "limitations": [
+      "No live probe was run; source release/commit context is not a tested macOS build.",
+      "SIP-disable requirement is unknown. Neither a private interface nor a runtime failure establishes that SIP must be disabled."
+    ]
+  },
+  {
+    "name": "IOHIDEventSystemClientCancel",
+    "framework": "IOKit",
+    "kind": "function",
+    "category": "private",
+    "sip_requirement": "unknown",
+    "reason": "Exact Apple source caller uses the hid/IOHIDEventSystemClient private interface. Apple positively assigns that header to IOKit.private.modulemap and PrivateHeaders/hid installation; the separate installed public hidsystem header exposes a narrower property/service interface. Classification combines exact usage with positive private-header build metadata, not SDK absence alone.",
+    "evidence": [
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/apple-IOKit.private.modulemap",
+        "line_start": 43,
+        "line_end": 57,
+        "role": "static_interface"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/IOKitUser.xcodeproj--project.pbxproj",
+        "line_start": 2540,
+        "line_end": 2578,
+        "role": "static_interface"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/sdk-public-IOHIDEventSystemClient.h",
+        "line_start": 33,
+        "line_end": 115,
+        "role": "sdk_public_interface_scope"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/apple-HIDEventSystemClient.m",
+        "line_start": 274,
+        "line_end": 277,
+        "role": "static_interface"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/apple-HIDEventSystemClient.m",
+        "line_start": 8,
+        "line_end": 14,
+        "role": "private_header_import"
+      },
+      {
+        "path": "snapshots/27.2-26B118-arm64e/Cache/exports.tsv.gz",
+        "line_start": 227281,
+        "line_end": 227281,
+        "role": "archived_runtime_export_presence"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/apple-IOKit.private.modulemap",
+        "line_start": 1,
+        "line_end": 3,
+        "role": "explicit_private_module_identity"
+      }
+    ],
+    "source_urls": [
+      "https://raw.githubusercontent.com/apple-oss-distributions/IOKitUser/323ead896d04424f87184d8f6ff0cce811aab106/Modules/IOKit.private.modulemap",
+      "https://raw.githubusercontent.com/apple-oss-distributions/IOKitUser/323ead896d04424f87184d8f6ff0cce811aab106/IOKitUser.xcodeproj/project.pbxproj",
+      "https://raw.githubusercontent.com/apple-oss-distributions/IOHIDFamily/777ccd9698845aadf711e32d843c8c9b777431d9/HID/HIDEventSystemClient.m"
+    ],
+    "analyzed_contexts": [
+      {
+        "build": null,
+        "version": null,
+        "architecture": null,
+        "scope": "Static review of pinned Apple source distributions downloaded 2026-10-27; not a macOS runtime probe."
+      },
+      {
+        "build": null,
+        "version": "27.0",
+        "architecture": null,
+        "scope": "Installed macOS SDK header/TBD reads only; SDK identity retained in sdk-SDKSettings.json."
+      }
+    ],
+    "limitations": [
+      "No live probe was run; source release/commit context is not a tested macOS build.",
+      "SIP-disable requirement is unknown. Neither a private interface nor a runtime failure establishes that SIP must be disabled."
+    ]
+  },
+  {
+    "name": "IOHIDEventSystemClientRegisterEventBlock",
+    "framework": "IOKit",
+    "kind": "function",
+    "category": "private",
+    "sip_requirement": "unknown",
+    "reason": "Exact Apple source caller uses the hid/IOHIDEventSystemClient private interface. Apple positively assigns that header to IOKit.private.modulemap and PrivateHeaders/hid installation; the separate installed public hidsystem header exposes a narrower property/service interface. Classification combines exact usage with positive private-header build metadata, not SDK absence alone.",
+    "evidence": [
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/apple-IOKit.private.modulemap",
+        "line_start": 43,
+        "line_end": 57,
+        "role": "static_interface"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/IOKitUser.xcodeproj--project.pbxproj",
+        "line_start": 2540,
+        "line_end": 2578,
+        "role": "static_interface"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/sdk-public-IOHIDEventSystemClient.h",
+        "line_start": 33,
+        "line_end": 115,
+        "role": "sdk_public_interface_scope"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/apple-IOHIDEventSystemMonitor.c",
+        "line_start": 757,
+        "line_end": 766,
+        "role": "static_interface"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/apple-IOHIDEventSystemMonitor.c",
+        "line_start": 8,
+        "line_end": 14,
+        "role": "private_header_import"
+      },
+      {
+        "path": "research/private-apis/privateapi.md",
+        "line_start": 1031,
+        "line_end": 1035,
+        "role": "historical_signature_claim"
+      },
+      {
+        "path": "snapshots/27.2-26B118-arm64e/Cache/exports.tsv.gz",
+        "line_start": 227293,
+        "line_end": 227293,
+        "role": "archived_runtime_export_presence"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/apple-IOKit.private.modulemap",
+        "line_start": 1,
+        "line_end": 3,
+        "role": "explicit_private_module_identity"
+      }
+    ],
+    "source_urls": [
+      "https://raw.githubusercontent.com/apple-oss-distributions/IOKitUser/323ead896d04424f87184d8f6ff0cce811aab106/Modules/IOKit.private.modulemap",
+      "https://raw.githubusercontent.com/apple-oss-distributions/IOKitUser/323ead896d04424f87184d8f6ff0cce811aab106/IOKitUser.xcodeproj/project.pbxproj",
+      "https://raw.githubusercontent.com/apple-oss-distributions/IOHIDFamily/777ccd9698845aadf711e32d843c8c9b777431d9/tools/IOHIDEventSystemMonitor.c"
+    ],
+    "analyzed_contexts": [
+      {
+        "build": null,
+        "version": null,
+        "architecture": null,
+        "scope": "Static review of pinned Apple source distributions downloaded 2026-10-27; not a macOS runtime probe."
+      },
+      {
+        "build": null,
+        "version": "27.0",
+        "architecture": null,
+        "scope": "Installed macOS SDK header/TBD reads only; SDK identity retained in sdk-SDKSettings.json."
+      }
+    ],
+    "limitations": [
+      "No live probe was run; source release/commit context is not a tested macOS build.",
+      "SIP-disable requirement is unknown. Neither a private interface nor a runtime failure establishes that SIP must be disabled.",
+      "Apple monitor call supplies four arguments (client, block, target, refcon), whereas preserved catalog privateapi.md:1032 supplies two. This static call-site discrepancy is not a complete replacement ABI declaration. Preserve the historical signature as a claim requiring correction/review."
+    ]
+  },
+  {
+    "name": "IOHIDEventSystemClientScheduleWithDispatchQueue",
+    "framework": "IOKit",
+    "kind": "function",
+    "category": "private",
+    "sip_requirement": "unknown",
+    "reason": "Exact Apple source caller uses the hid/IOHIDEventSystemClient private interface. Apple positively assigns that header to IOKit.private.modulemap and PrivateHeaders/hid installation; the separate installed public hidsystem header exposes a narrower property/service interface. Classification combines exact usage with positive private-header build metadata, not SDK absence alone.",
+    "evidence": [
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/apple-IOKit.private.modulemap",
+        "line_start": 43,
+        "line_end": 57,
+        "role": "static_interface"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/IOKitUser.xcodeproj--project.pbxproj",
+        "line_start": 2540,
+        "line_end": 2578,
+        "role": "static_interface"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/sdk-public-IOHIDEventSystemClient.h",
+        "line_start": 33,
+        "line_end": 115,
+        "role": "sdk_public_interface_scope"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/apple-1446.40.16-TestIOHIDSystemIdleTime.m",
+        "line_start": 60,
+        "line_end": 70,
+        "role": "static_interface"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/apple-1446.40.16-TestIOHIDSystemIdleTime.m",
+        "line_start": 8,
+        "line_end": 14,
+        "role": "private_header_import"
+      },
+      {
+        "path": "snapshots/27.2-26B118-arm64e/Cache/exports.tsv.gz",
+        "line_start": 227302,
+        "line_end": 227302,
+        "role": "archived_runtime_export_presence"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/apple-IOKit.private.modulemap",
+        "line_start": 1,
+        "line_end": 3,
+        "role": "explicit_private_module_identity"
+      }
+    ],
+    "source_urls": [
+      "https://raw.githubusercontent.com/apple-oss-distributions/IOKitUser/323ead896d04424f87184d8f6ff0cce811aab106/Modules/IOKit.private.modulemap",
+      "https://raw.githubusercontent.com/apple-oss-distributions/IOKitUser/323ead896d04424f87184d8f6ff0cce811aab106/IOKitUser.xcodeproj/project.pbxproj",
+      "https://raw.githubusercontent.com/apple-oss-distributions/IOHIDFamily/9bffb7cdc7a8fa18fd6c2d84b35455b67d40a7f0/IOHIDFamilyUnitTests/TestIOHIDSystemIdleTime.m"
+    ],
+    "analyzed_contexts": [
+      {
+        "build": null,
+        "version": null,
+        "architecture": null,
+        "scope": "Static review of pinned Apple source distributions downloaded 2026-10-27; not a macOS runtime probe."
+      },
+      {
+        "build": null,
+        "version": "27.0",
+        "architecture": null,
+        "scope": "Installed macOS SDK header/TBD reads only; SDK identity retained in sdk-SDKSettings.json."
+      }
+    ],
+    "limitations": [
+      "No live probe was run; source release/commit context is not a tested macOS build.",
+      "SIP-disable requirement is unknown. Neither a private interface nor a runtime failure establishes that SIP must be disabled.",
+      "The exact caller is pinned historical IOHIDFamily-1446.40.16 source; current 26B118 archive presence is separate evidence and does not revalidate its scheduling behavior."
+    ]
+  },
+  {
+    "name": "IOHIDEventSystemClientCreate",
+    "framework": "IOKit",
+    "kind": "function",
+    "category": "unknown",
+    "sip_requirement": "unknown",
+    "reason": "The archive proves this export exists and records creation in the 26A428 working catalog, but the bounded Apple sources inspected do not contain its exact positive SPI declaration/caller. Apple exports empty hid client header files in the inspected IOKitUser revisions. The private header family and public-SDK absence alone are not promoted to an exact classification.",
+    "evidence": [
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/apple-IOKit.private.modulemap",
+        "line_start": 43,
+        "line_end": 57,
+        "role": "static_interface"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/IOKitUser.xcodeproj--project.pbxproj",
+        "line_start": 2540,
+        "line_end": 2578,
+        "role": "static_interface"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/sdk-public-IOHIDEventSystemClient.h",
+        "line_start": 33,
+        "line_end": 115,
+        "role": "sdk_public_interface_scope"
+      },
+      {
+        "path": "research/private-apis/privateapi.md",
+        "line_start": 1027,
+        "line_end": 1037,
+        "role": "historical_declaration_claim"
+      },
+      {
+        "path": "research/private-apis/workingapi.md",
+        "line_start": 269,
+        "line_end": 271,
+        "role": "historical_probe_report"
+      },
+      {
+        "path": "snapshots/27.2-26B118-arm64e/Cache/exports.tsv.gz",
+        "line_start": 227285,
+        "line_end": 227285,
+        "role": "archived_runtime_export_presence"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/apple-IOKit.private.modulemap",
+        "line_start": 1,
+        "line_end": 3,
+        "role": "explicit_private_module_identity"
+      }
+    ],
+    "source_urls": [
+      "https://raw.githubusercontent.com/apple-oss-distributions/IOKitUser/323ead896d04424f87184d8f6ff0cce811aab106/Modules/IOKit.private.modulemap",
+      "https://raw.githubusercontent.com/apple-oss-distributions/IOKitUser/323ead896d04424f87184d8f6ff0cce811aab106/IOKitUser.xcodeproj/project.pbxproj"
+    ],
+    "analyzed_contexts": [
+      {
+        "build": null,
+        "version": null,
+        "architecture": null,
+        "scope": "Static review of pinned Apple source distributions downloaded 2026-10-27; not a macOS runtime probe."
+      },
+      {
+        "build": null,
+        "version": "27.0",
+        "architecture": null,
+        "scope": "Installed macOS SDK header/TBD reads only; SDK identity retained in sdk-SDKSettings.json."
+      }
+    ],
+    "limitations": [
+      "No live probe was run; source release/commit context is not a tested macOS build.",
+      "SIP-disable requirement is unknown. Neither a private interface nor a runtime failure establishes that SIP must be disabled.",
+      "Existing recorded 26A428 creation result remains historical context. It neither verifies event delivery nor establishes public API status."
+    ]
+  },
+  {
+    "name": "CGXDisplayDeviceGetHDRScalingFactor",
+    "framework": "CoreDisplay",
+    "kind": "function",
+    "category": "unknown",
+    "sip_requirement": "unknown",
+    "reason": "Exact export exists in the installed macOS 27.0 SDK stub and 26B118 runtime capture. No API-specific public declaration, positive SPI header, or authoritative public/private classification was established within the bounded primary-source review. Historical server-internal/crash findings constrain usage for two functions but do not by themselves establish documentation visibility or a SIP-disable requirement.",
+    "evidence": [
+      {
+        "path": "research/private-apis/privateapi.md",
+        "line_start": 824,
+        "line_end": 831,
+        "role": "historical_declaration_claim"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/sdk-CoreDisplay.tbd",
+        "line_start": 1,
+        "line_end": 7,
+        "role": "sdk_export_library_identity"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/sdk-CoreDisplay.tbd",
+        "line_start": 31,
+        "line_end": 34,
+        "role": "sdk_export_presence"
+      },
+      {
+        "path": "research/private-apis/workingapi.md",
+        "line_start": 243,
+        "line_end": 248,
+        "role": "historical_server_internal_probe_report"
+      },
+      {
+        "path": "snapshots/27.2-26B118-arm64e/Cache/exports.tsv.gz",
+        "line_start": 86330,
+        "line_end": 86330,
+        "role": "archived_runtime_export_presence"
+      }
+    ],
+    "source_urls": [],
+    "analyzed_contexts": [
+      {
+        "build": null,
+        "version": null,
+        "architecture": null,
+        "scope": "Static review of pinned Apple source distributions downloaded 2026-10-27; not a macOS runtime probe."
+      },
+      {
+        "build": null,
+        "version": "27.0",
+        "architecture": null,
+        "scope": "Installed macOS SDK header/TBD reads only; SDK identity retained in sdk-SDKSettings.json."
+      }
+    ],
+    "limitations": [
+      "No live probe was run; source release/commit context is not a tested macOS build.",
+      "SIP-disable requirement is unknown. Neither a private interface nor a runtime failure establishes that SIP must be disabled.",
+      "The existing 26A428 working-catalog report says external calls crash because server tables are uninitialized; this is retained without rerunning it."
+    ]
+  },
+  {
+    "name": "CGXDisplayGetVBLTiming",
+    "framework": "CoreDisplay",
+    "kind": "function",
+    "category": "unknown",
+    "sip_requirement": "unknown",
+    "reason": "Exact export exists in the installed macOS 27.0 SDK stub and 26B118 runtime capture. No API-specific public declaration, positive SPI header, or authoritative public/private classification was established within the bounded primary-source review. Historical server-internal/crash findings constrain usage for two functions but do not by themselves establish documentation visibility or a SIP-disable requirement.",
+    "evidence": [
+      {
+        "path": "research/private-apis/privateapi.md",
+        "line_start": 814,
+        "line_end": 822,
+        "role": "historical_declaration_claim"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/sdk-CoreDisplay.tbd",
+        "line_start": 1,
+        "line_end": 7,
+        "role": "sdk_export_library_identity"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/sdk-CoreDisplay.tbd",
+        "line_start": 52,
+        "line_end": 55,
+        "role": "sdk_export_presence"
+      },
+      {
+        "path": "research/private-apis/workingapi.md",
+        "line_start": 243,
+        "line_end": 248,
+        "role": "historical_server_internal_probe_report"
+      },
+      {
+        "path": "snapshots/27.2-26B118-arm64e/Cache/exports.tsv.gz",
+        "line_start": 86372,
+        "line_end": 86372,
+        "role": "archived_runtime_export_presence"
+      }
+    ],
+    "source_urls": [],
+    "analyzed_contexts": [
+      {
+        "build": null,
+        "version": null,
+        "architecture": null,
+        "scope": "Static review of pinned Apple source distributions downloaded 2026-10-27; not a macOS runtime probe."
+      },
+      {
+        "build": null,
+        "version": "27.0",
+        "architecture": null,
+        "scope": "Installed macOS SDK header/TBD reads only; SDK identity retained in sdk-SDKSettings.json."
+      }
+    ],
+    "limitations": [
+      "No live probe was run; source release/commit context is not a tested macOS build.",
+      "SIP-disable requirement is unknown. Neither a private interface nor a runtime failure establishes that SIP must be disabled.",
+      "The existing 26A428 working-catalog report says external calls crash because server tables are uninitialized; this is retained without rerunning it."
+    ]
+  },
+  {
+    "name": "CGXIsHDREnabled",
+    "framework": "CoreDisplay",
+    "kind": "function",
+    "category": "unknown",
+    "sip_requirement": "unknown",
+    "reason": "Exact export exists in the installed macOS 27.0 SDK stub and 26B118 runtime capture. No API-specific public declaration, positive SPI header, or authoritative public/private classification was established within the bounded primary-source review. Historical server-internal/crash findings constrain usage for two functions but do not by themselves establish documentation visibility or a SIP-disable requirement.",
+    "evidence": [
+      {
+        "path": "research/private-apis/privateapi.md",
+        "line_start": 824,
+        "line_end": 831,
+        "role": "historical_declaration_claim"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/sdk-CoreDisplay.tbd",
+        "line_start": 1,
+        "line_end": 7,
+        "role": "sdk_export_library_identity"
+      },
+      {
+        "path": "research/classification/2026-10-27/hid-coredisplay/sdk-CoreDisplay.tbd",
+        "line_start": 65,
+        "line_end": 68,
+        "role": "sdk_export_presence"
+      },
+      {
+        "path": "snapshots/27.2-26B118-arm64e/Cache/exports.tsv.gz",
+        "line_start": 86410,
+        "line_end": 86410,
+        "role": "archived_runtime_export_presence"
+      }
+    ],
+    "source_urls": [],
+    "analyzed_contexts": [
+      {
+        "build": null,
+        "version": null,
+        "architecture": null,
+        "scope": "Static review of pinned Apple source distributions downloaded 2026-10-27; not a macOS runtime probe."
+      },
+      {
+        "build": null,
+        "version": "27.0",
+        "architecture": null,
+        "scope": "Installed macOS SDK header/TBD reads only; SDK identity retained in sdk-SDKSettings.json."
+      }
+    ],
+    "limitations": [
+      "No live probe was run; source release/commit context is not a tested macOS build.",
+      "SIP-disable requirement is unknown. Neither a private interface nor a runtime failure establishes that SIP must be disabled.",
+      "The historical paired HDR section contains a declaration claim, but the working-catalog crash sentence does not name CGXIsHDREnabled; do not extend the other functions' crash result to this API."
+    ]
+  }
+]

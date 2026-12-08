@@ -1,0 +1,157 @@
+
+/Users/barut/macOS-API-Research/snapshots/27.2-26B123-arm64e/Binaries/AppKit:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+000000018a59636c <+[NSTouchDevice touchDeviceFromDeviceID:]>:
+18a59636c: d503237f    	pacibsp
+18a596370: a9ba6ffc    	stp	x28, x27, [sp, #-0x60]!
+18a596374: a90167fa    	stp	x26, x25, [sp, #0x10]
+18a596378: a9025ff8    	stp	x24, x23, [sp, #0x20]
+18a59637c: a90357f6    	stp	x22, x21, [sp, #0x30]
+18a596380: a9044ff4    	stp	x20, x19, [sp, #0x40]
+18a596384: a9057bfd    	stp	x29, x30, [sp, #0x50]
+18a596388: 910143fd    	add	x29, sp, #0x50
+18a59638c: d10683ff    	sub	sp, sp, #0x1a0
+18a596390: aa0203f7    	mov	x23, x2
+18a596394: aa0103fa    	mov	x26, x1
+18a596398: aa0003f3    	mov	x19, x0
+18a59639c: d02ae1a8    	adrp	x8, 0x1e01cc000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x54628d00>
+18a5963a0: f943f908    	ldr	x8, [x8, #0x7f0]
+18a5963a4: f9400108    	ldr	x8, [x8]
+18a5963a8: f81a03a8    	stur	x8, [x29, #-0x60]
+18a5963ac: 956bce1d    	bl	0x190089c20 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44e6920>
+18a5963b0: aa0003f5    	mov	x21, x0
+18a5963b4: 6f00e400    	movi.2d	v0, #0000000000000000
+18a5963b8: ad0283e0    	stp	q0, q0, [sp, #0x50]
+18a5963bc: ad0383e0    	stp	q0, q0, [sp, #0x70]
+18a5963c0: 910143e2    	add	x2, sp, #0x50
+18a5963c4: d10383a3    	sub	x3, x29, #0xe0
+18a5963c8: 52800204    	mov	w4, #0x10               ; =16
+18a5963cc: 956ad42d    	bl	0x19004b480 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a8180>
+18a5963d0: b4000360    	cbz	x0, 0x18a59643c <+[NSTouchDevice touchDeviceFromDeviceID:]+0xd0>
+18a5963d4: aa0003f6    	mov	x22, x0
+18a5963d8: f94033e8    	ldr	x8, [sp, #0x60]
+18a5963dc: f9400119    	ldr	x25, [x8]
+18a5963e0: d2800014    	mov	x20, #0x0               ; =0
+18a5963e4: f94033e8    	ldr	x8, [sp, #0x60]
+18a5963e8: f9400108    	ldr	x8, [x8]
+18a5963ec: eb19011f    	cmp	x8, x25
+18a5963f0: 54000060    	b.eq	0x18a5963fc <+[NSTouchDevice touchDeviceFromDeviceID:]+0x90>
+18a5963f4: aa1503e0    	mov	x0, x21
+18a5963f8: 956dda62    	bl	0x19010cd80 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569a80>
+18a5963fc: f9402fe8    	ldr	x8, [sp, #0x58]
+18a596400: f8747918    	ldr	x24, [x8, x20, lsl #3]
+18a596404: aa1803e0    	mov	x0, x24
+18a596408: 956ade5e    	bl	0x19004dd80 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44aaa80>
+18a59640c: eb17001f    	cmp	x0, x23
+18a596410: 54000180    	b.eq	0x18a596440 <+[NSTouchDevice touchDeviceFromDeviceID:]+0xd4>
+18a596414: 91000694    	add	x20, x20, #0x1
+18a596418: f10006d6    	subs	x22, x22, #0x1
+18a59641c: 54fffe41    	b.ne	0x18a5963e4 <+[NSTouchDevice touchDeviceFromDeviceID:]+0x78>
+18a596420: 910143e2    	add	x2, sp, #0x50
+18a596424: d10383a3    	sub	x3, x29, #0xe0
+18a596428: aa1503e0    	mov	x0, x21
+18a59642c: 52800204    	mov	w4, #0x10               ; =16
+18a596430: 956ad414    	bl	0x19004b480 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a8180>
+18a596434: aa0003f6    	mov	x22, x0
+18a596438: b5fffd40    	cbnz	x0, 0x18a5963e0 <+[NSTouchDevice touchDeviceFromDeviceID:]+0x74>
+18a59643c: d2800018    	mov	x24, #0x0               ; =0
+18a596440: d28dce96    	mov	x22, #0x6e74            ; =28276
+18a596444: f2acecb6    	movk	x22, #0x6765, lsl #16
+18a596448: f2ca4836    	movk	x22, #0x5241, lsl #32
+18a59644c: f2e888d6    	movk	x22, #0x4446, lsl #48
+18a596450: eb1602ff    	cmp	x23, x22
+18a596454: 540007c1    	b.ne	0x18a59654c <+[NSTouchDevice touchDeviceFromDeviceID:]+0x1e0>
+18a596458: f90007fa    	str	x26, [sp, #0x8]
+18a59645c: b5000798    	cbnz	x24, 0x18a59654c <+[NSTouchDevice touchDeviceFromDeviceID:]+0x1e0>
+18a596460: b02ade68    	adrp	x8, 0x1e0163000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545bfd00>
+18a596464: f9450100    	ldr	x0, [x8, #0xa00]
+18a596468: f02c24a2    	adrp	x2, 0x1e2a2d000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1adc1c251>
+18a59646c: 913d6042    	add	x2, x2, #0xf58
+18a596470: 956ab420    	bl	0x1900434f0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a01f0>
+18a596474: aa0003f7    	mov	x23, x0
+18a596478: 6f00e400    	movi.2d	v0, #0000000000000000
+18a59647c: ad0083e0    	stp	q0, q0, [sp, #0x10]
+18a596480: ad0183e0    	stp	q0, q0, [sp, #0x30]
+18a596484: 910043e2    	add	x2, sp, #0x10
+18a596488: 910243e3    	add	x3, sp, #0x90
+18a59648c: aa1503e0    	mov	x0, x21
+18a596490: 52800204    	mov	w4, #0x10               ; =16
+18a596494: 956ad3fb    	bl	0x19004b480 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a8180>
+18a596498: b40004a0    	cbz	x0, 0x18a59652c <+[NSTouchDevice touchDeviceFromDeviceID:]+0x1c0>
+18a59649c: aa0003f8    	mov	x24, x0
+18a5964a0: f94013e8    	ldr	x8, [sp, #0x20]
+18a5964a4: f940011b    	ldr	x27, [x8]
+18a5964a8: f02adedc    	adrp	x28, 0x1e0171000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545cdd00>
+18a5964ac: d2800014    	mov	x20, #0x0               ; =0
+18a5964b0: f94013e8    	ldr	x8, [sp, #0x20]
+18a5964b4: f9400108    	ldr	x8, [x8]
+18a5964b8: eb1b011f    	cmp	x8, x27
+18a5964bc: 54000060    	b.eq	0x18a5964c8 <+[NSTouchDevice touchDeviceFromDeviceID:]+0x15c>
+18a5964c0: aa1503e0    	mov	x0, x21
+18a5964c4: 956dda2f    	bl	0x19010cd80 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569a80>
+18a5964c8: f9400fe8    	ldr	x8, [sp, #0x18]
+18a5964cc: f8747919    	ldr	x25, [x8, x20, lsl #3]
+18a5964d0: aa1903e0    	mov	x0, x25
+18a5964d4: 956ade3b    	bl	0x19004ddc0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44aaac0>
+18a5964d8: f1000c1f    	cmp	x0, #0x3
+18a5964dc: 54000141    	b.ne	0x18a596504 <+[NSTouchDevice touchDeviceFromDeviceID:]+0x198>
+18a5964e0: f946879a    	ldr	x26, [x28, #0xd08]
+18a5964e4: aa1903e0    	mov	x0, x25
+18a5964e8: 956ade26    	bl	0x19004dd80 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44aaa80>
+18a5964ec: aa0003e2    	mov	x2, x0
+18a5964f0: aa1a03e0    	mov	x0, x26
+18a5964f4: 956b3ff7    	bl	0x1900664d0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c31d0>
+18a5964f8: aa0003e2    	mov	x2, x0
+18a5964fc: aa1703e0    	mov	x0, x23
+18a596500: 956aa8fc    	bl	0x1900408f0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x449d5f0>
+18a596504: 91000694    	add	x20, x20, #0x1
+18a596508: f1000718    	subs	x24, x24, #0x1
+18a59650c: 54fffd21    	b.ne	0x18a5964b0 <+[NSTouchDevice touchDeviceFromDeviceID:]+0x144>
+18a596510: 910043e2    	add	x2, sp, #0x10
+18a596514: 910243e3    	add	x3, sp, #0x90
+18a596518: aa1503e0    	mov	x0, x21
+18a59651c: 52800204    	mov	w4, #0x10               ; =16
+18a596520: 956ad3d8    	bl	0x19004b480 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a8180>
+18a596524: aa0003f8    	mov	x24, x0
+18a596528: b5fffc20    	cbnz	x0, 0x18a5964ac <+[NSTouchDevice touchDeviceFromDeviceID:]+0x140>
+18a59652c: aa1703e0    	mov	x0, x23
+18a596530: aa1703e1    	mov	x1, x23
+18a596534: 94114c1c    	bl	0x18a9e95a4 <__updateTouchBarDevicesWithNewIDs>
+18a596538: aa1303e0    	mov	x0, x19
+18a59653c: aa1603e2    	mov	x2, x22
+18a596540: 956bcdb4    	bl	0x190089c10 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44e6910>
+18a596544: aa0003f8    	mov	x24, x0
+18a596548: b4000240    	cbz	x0, 0x18a596590 <+[NSTouchDevice touchDeviceFromDeviceID:]+0x224>
+18a59654c: aa1803e0    	mov	x0, x24
+18a596550: 956dda64    	bl	0x19010cee0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569be0>
+18a596554: 956dd9db    	bl	0x19010ccc0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x45699c0>
+18a596558: d02ae1a8    	adrp	x8, 0x1e01cc000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x54628d00>
+18a59655c: f943f908    	ldr	x8, [x8, #0x7f0]
+18a596560: f9400108    	ldr	x8, [x8]
+18a596564: f85a03a9    	ldur	x9, [x29, #-0x60]
+18a596568: eb09011f    	cmp	x8, x9
+18a59656c: 540002c1    	b.ne	0x18a5965c4 <+[NSTouchDevice touchDeviceFromDeviceID:]+0x258>
+18a596570: 910683ff    	add	sp, sp, #0x1a0
+18a596574: a9457bfd    	ldp	x29, x30, [sp, #0x50]
+18a596578: a9444ff4    	ldp	x20, x19, [sp, #0x40]
+18a59657c: a94357f6    	ldp	x22, x21, [sp, #0x30]
+18a596580: a9425ff8    	ldp	x24, x23, [sp, #0x20]
+18a596584: a94167fa    	ldp	x26, x25, [sp, #0x10]
+18a596588: a8c66ffc    	ldp	x28, x27, [sp], #0x60
+18a59658c: d65f0fff    	retab
+18a596590: f02adec8    	adrp	x8, 0x1e0171000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545cdd00>
+18a596594: f944dd00    	ldr	x0, [x8, #0x9b8]
+18a596598: 956ad562    	bl	0x19004bb20 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a8820>
+18a59659c: f90003f6    	str	x22, [sp]
+18a5965a0: f02c1844    	adrp	x4, 0x1e28a1000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ada90251>
+18a5965a4: 91130084    	add	x4, x4, #0x4c0
+18a5965a8: f02c1846    	adrp	x6, 0x1e28a1000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ada90251>
+18a5965ac: 911800c6    	add	x6, x6, #0x600
+18a5965b0: f94007e2    	ldr	x2, [sp, #0x8]
+18a5965b4: aa1303e3    	mov	x3, x19
+18a5965b8: 52803485    	mov	w5, #0x1a4              ; =420
+18a5965bc: 956afd75    	bl	0x190055b90 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44b2890>
+18a5965c0: 17ffffe3    	b	0x18a59654c <+[NSTouchDevice touchDeviceFromDeviceID:]+0x1e0>
+18a5965c4: 956d8d3f    	bl	0x1900f9ac0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x45567c0>

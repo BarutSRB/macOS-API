@@ -1,0 +1,191 @@
+{
+  "platform": "macOS27.3 26C5035r arm64e",
+  "binary": "/Users/barut/macOS-API-Research/snapshots/27.3-26C5035r-arm64e/Binaries/QuartzCore",
+  "binary_sha256": "510fc614793acd6d33ef7b3a48bc38bc37513a3fa0a3dcf9240d6860907714c3",
+  "method": "Static selected assembly with retained Image function intervals; once block invoke identified by local nm symbol and block pointer; existing slide-v5 resolver for island, cache export/map for callee. No live calls.",
+  "initializer": {
+    "name": "___CADeviceSupportsHWGainMap_block_invoke",
+    "interval": [
+      "0x18e12b7c8",
+      "0x18e12b8ac"
+    ],
+    "instructions": 57,
+    "assembly": "hw-gainmap-once-18e12b7c8.asm",
+    "assembly_sha256": "861b0a29fc7ce9541020a26284b7f749d67e39db4e069009cd065745736d96ae",
+    "whole_body_read": true,
+    "archive_text_matches_selected_installed_cache_bytes": true,
+    "installed_code_location": {
+      "source_file": {
+        "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.03",
+        "cache_uuid": "12c09024-bd03-321f-989a-28512b5971dd",
+        "header_sha256": "aa3aaf3f0b362325622d2c9a388ca149a81d26e7d8aa7efcbfd22e133f2d303b",
+        "file_size": 131268608,
+        "mapping_offset": 568,
+        "mapping_count": 1,
+        "mapping_with_slide_offset": 624,
+        "mapping_with_slide_count": 1
+      },
+      "mapping": {
+        "address": 6580862976,
+        "size": 131006464,
+        "file_offset": 0,
+        "slide_info_file_offset": 0,
+        "slide_info_file_size": 0,
+        "flags": 0,
+        "max_protection": 5,
+        "initial_protection": 5,
+        "index": 0
+      },
+      "vm_address": 6678558664,
+      "file_offset": 97695688,
+      "size": 228
+    }
+  },
+  "block": {
+    "address": "0x1e2cf71e8",
+    "invoke_field": "0x1e2cf71f8",
+    "raw_invoke": "0x801400000e12b7c8",
+    "identified_invoke": "0x18e12b7c8",
+    "qualification": "Static pointer representation and matching nm local symbol, no runtime PAC call/authentication."
+  },
+  "resolver_path": "/Users/barut/SharedMemory/tasks/20261104-macos-update-api-changes/evidence/sol/host-cache/resolve-islands.py",
+  "resolver_sha256": "cd12860d51b32eca31994be31678dfef759ed6398346191ca874025a1a0fff06",
+  "resolved_call": {
+    "stub_address": 6711954432,
+    "stub_source": {
+      "source_file": {
+        "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.04",
+        "cache_uuid": "a6006830-f9e7-3750-952c-48b83e9ef648",
+        "header_sha256": "dab5fcf22f91db5e1954ad730f99e99ecbf2d7b56fdf8203aa7c19608210672c",
+        "file_size": 245760,
+        "mapping_offset": 568,
+        "mapping_count": 1,
+        "mapping_with_slide_offset": 624,
+        "mapping_with_slide_count": 1
+      },
+      "mapping": {
+        "address": 6711869440,
+        "size": 229376,
+        "file_offset": 0,
+        "slide_info_file_offset": 0,
+        "slide_info_file_size": 0,
+        "flags": 8,
+        "max_protection": 5,
+        "initial_protection": 5,
+        "index": 0
+      },
+      "vm_address": 6711954432,
+      "file_offset": 84992,
+      "size": 16
+    },
+    "stub_bytes_hex": "f1fe28f031c20091300240f9110a1fd7",
+    "instructions": [
+      "ADRP X17, slot@PAGE",
+      "ADD X17, X17, slot@PAGEOFF",
+      "LDR X16, [X17]",
+      "BRAA X16, X17"
+    ],
+    "slot_address": 8087547952,
+    "slot_source": {
+      "source_file": {
+        "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.25.dylddata",
+        "cache_uuid": "c191e072-a699-3796-8f02-d65cf6be4e1a",
+        "header_sha256": "906d6633c73691bcdad073ebec868cd775a46686f89f849f26ddea953fca0cb1",
+        "file_size": 220381184,
+        "mapping_offset": 568,
+        "mapping_count": 7,
+        "mapping_with_slide_offset": 960,
+        "mapping_with_slide_count": 7
+      },
+      "mapping": {
+        "address": 8086913024,
+        "size": 118112256,
+        "file_offset": 32440320,
+        "slide_info_file_offset": 219918568,
+        "slide_info_file_size": 14442,
+        "flags": 5,
+        "max_protection": 3,
+        "initial_protection": 1,
+        "index": 2
+      },
+      "vm_address": 8087547952,
+      "file_offset": 33075248,
+      "size": 8
+    },
+    "slot_bytes_hex": "a86ee90600001480",
+    "slot_raw_u64": 9229001536504950440,
+    "slide": {
+      "version": 5,
+      "page_size": 16384,
+      "page_starts_count": 7209,
+      "value_add": 6442450944,
+      "slide_info_file_offset": 219918568,
+      "page_index": 38,
+      "page_start_entry_file_offset": 219918668,
+      "page_start": 0,
+      "page_file_offset": 33062912,
+      "slot_page_offset": 12336,
+      "chain_node_count": 2048,
+      "slot_is_chain_member": true
+    },
+    "auth_metadata": {
+      "runtime_offset_34": 115961512,
+      "diversity": 0,
+      "address_diversity": 1,
+      "key_is_data": 0,
+      "next_stride_8": 1,
+      "authenticated": 1
+    },
+    "unslid_target": 6558412456,
+    "runtime_pac_authenticated": false
+  },
+  "resolved_export": "_MGIsDeviceOneOfType",
+  "raw_export_evidence": {
+    "source": "/Users/barut/macOS-API-Research/snapshots/27.3-26C5035r-arm64e/.capture/raw-cache-exports.txt.gz",
+    "LF_record_ordinal": 110455,
+    "line": "        0x00023EA8  _MGIsDeviceOneOfType"
+  },
+  "cache_map": {
+    "path": "/Users/barut/macOS-API-Research/snapshots/27.3-26C5035r-arm64e/Cache/dyld_shared_cache_arm64e.map",
+    "owner_path_line": 570,
+    "owner_text_line": 571,
+    "owner": "/usr/lib/libMobileGestalt.dylib",
+    "text_base": "0x186e73000"
+  },
+  "device_type_constants_in_call_order": [
+    {
+      "address": "0x18e261be0",
+      "size": 20,
+      "bytes_hex": "aa93a2136e9467cd7cedc0d944116e632f9051d9"
+    },
+    {
+      "address": "0x18e261bcc",
+      "size": 20,
+      "bytes_hex": "d7d8c529da92e037b5c4ef4d7b51765b657f1de5"
+    },
+    {
+      "address": "0x18e261c08",
+      "size": 20,
+      "bytes_hex": "77a8a2a67c00ce4d359bee582fc817313a38df30"
+    },
+    {
+      "address": "0x18e261bf4",
+      "size": 20,
+      "bytes_hex": "b6ed04ee1404eb94c7727c5def2aa66168349f02"
+    }
+  ],
+  "terminator": "null pointer after three variadic device-type pointers",
+  "cached_result": "0x1eb6909c0",
+  "once_token": "0x1eb6909b8",
+  "read_coverage": {
+    "initializer": "all57instructions",
+    "bounds_are_visible": "whole37instructions",
+    "swap_gain_map": "only retained entry lines1\u201390 in this follow-up; prior large-body coverage remains separately recorded"
+  },
+  "unknowns": [
+    "Actual live cached backend result on this Mac was not read or invoked.",
+    "Opaque device-type identifiers were not mapped to model names.",
+    "Matching SLS/display capability flag does not establish this independent host-device membership result.",
+    "No inference that this gate alone explains unchanged captured pixels; map activation/output can depend on additional conditions and capture observability."
+  ]
+}

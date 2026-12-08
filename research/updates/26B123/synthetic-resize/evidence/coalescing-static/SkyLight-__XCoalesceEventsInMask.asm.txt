@@ -1,0 +1,45 @@
+
+/Users/barut/macOS-API-Research/snapshots/27.2-26B123-arm64e/Binaries/SkyLight:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+0000000182b3ea00 <__XCoalesceEventsInMask>:
+182b3ea00: d503237f    	pacibsp
+182b3ea04: a9be4ff4    	stp	x20, x19, [sp, #-0x20]!
+182b3ea08: a9017bfd    	stp	x29, x30, [sp, #0x10]
+182b3ea0c: 910043fd    	add	x29, sp, #0x10
+182b3ea10: aa0103f3    	mov	x19, x1
+182b3ea14: b9400008    	ldr	w8, [x0]
+182b3ea18: 37f80308    	tbnz	w8, #0x1f, 0x182b3ea78 <__XCoalesceEventsInMask+0x78>
+182b3ea1c: b9400408    	ldr	w8, [x0, #0x4]
+182b3ea20: 7100911f    	cmp	w8, #0x24
+182b3ea24: 540002a1    	b.ne	0x182b3ea78 <__XCoalesceEventsInMask+0x78>
+182b3ea28: b9400c08    	ldr	w8, [x0, #0xc]
+182b3ea2c: b9402014    	ldr	w20, [x0, #0x20]
+182b3ea30: aa0803e0    	mov	x0, x8
+182b3ea34: 97f647e8    	bl	0x1828d09d4 <_CGXConnectionForPort>
+182b3ea38: b0342f48    	adrp	x8, 0x1eb127000 <__ZZN12_GLOBAL__N_126WithBGSafeEventDataMappingEU13block_pointerFvPNS_22BGSafeEventDataMappingEEE7mapping+0x68>
+182b3ea3c: f9422d08    	ldr	x8, [x8, #0x458]
+182b3ea40: b9012014    	str	w20, [x0, #0x120]
+182b3ea44: f9401108    	ldr	x8, [x8, #0x20]
+182b3ea48: f9405908    	ldr	x8, [x8, #0xb0]
+182b3ea4c: b9402d08    	ldr	w8, [x8, #0x2c]
+182b3ea50: b9405009    	ldr	w9, [x0, #0x50]
+182b3ea54: 6b09011f    	cmp	w8, w9
+182b3ea58: 540000c1    	b.ne	0x182b3ea70 <__XCoalesceEventsInMask+0x70>
+182b3ea5c: 52801c08    	mov	w8, #0xe0               ; =224
+182b3ea60: 72a13008    	movk	w8, #0x980, lsl #16
+182b3ea64: 6a08029f    	tst	w20, w8
+182b3ea68: 1a9f07e0    	cset	w0, ne
+182b3ea6c: 97f56584    	bl	0x18289807c <_CGXCoalesceHIDEvents>
+182b3ea70: 52800008    	mov	w8, #0x0                ; =0
+182b3ea74: 14000002    	b	0x182b3ea7c <__XCoalesceEventsInMask+0x7c>
+182b3ea78: 128025e8    	mov	w8, #-0x130             ; =-304
+182b3ea7c: b9002268    	str	w8, [x19, #0x20]
+182b3ea80: d02eb468    	adrp	x8, 0x1e01cc000 <_objc_msgSend$zeroingContainer+0x5d4cd760>
+182b3ea84: f944fd08    	ldr	x8, [x8, #0x9f8]
+182b3ea88: f9400108    	ldr	x8, [x8]
+182b3ea8c: f9000e68    	str	x8, [x19, #0x18]
+182b3ea90: a9417bfd    	ldp	x29, x30, [sp, #0x10]
+182b3ea94: a8c24ff4    	ldp	x20, x19, [sp], #0x20
+182b3ea98: d65f0fff    	retab

@@ -1,0 +1,1771 @@
+
+== ingest: 26B5112a 0x182b83904 size 916 ==
+COMMAND /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/llvm-objdump --disassemble --start-address=0x182b83904 --stop-address=0x182b83c98 /Users/barut/Desktop/macOS-API-Research/snapshots/27.2-26B5112a-arm64e/Binaries/SkyLight
+
+/Users/barut/Desktop/macOS-API-Research/snapshots/27.2-26B5112a-arm64e/Binaries/SkyLight:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+0000000182b80084 <___swift_allocate_value_buffer>:
+182b83904: d503237f    	pacibsp
+182b83908: a9ba6ffc    	stp	x28, x27, [sp, #-0x60]!
+182b8390c: a90167fa    	stp	x26, x25, [sp, #0x10]
+182b83910: a9025ff8    	stp	x24, x23, [sp, #0x20]
+182b83914: a90357f6    	stp	x22, x21, [sp, #0x30]
+182b83918: a9044ff4    	stp	x20, x19, [sp, #0x40]
+182b8391c: a9057bfd    	stp	x29, x30, [sp, #0x50]
+182b83920: 910143fd    	add	x29, sp, #0x50
+182b83924: d102c3ff    	sub	sp, sp, #0xb0
+182b83928: aa0203f5    	mov	x21, x2
+182b8392c: aa0103f3    	mov	x19, x1
+182b83930: aa0003f8    	mov	x24, x0
+182b83934: b9403c00    	ldr	w0, [x0, #0x3c]
+182b83938: 97f9cbfd    	bl	0x1829f692c <_CGXWindowByID>
+182b8393c: aa0003f6    	mov	x22, x0
+182b83940: b4001160    	cbz	x0, 0x182b83b6c <___swift_allocate_value_buffer+0x3ae8>
+182b83944: b9400b08    	ldr	w8, [x24, #0x8]
+182b83948: 7100051f    	cmp	w8, #0x1
+182b8394c: 54000480    	b.eq	0x182b839dc <___swift_allocate_value_buffer+0x3958>
+182b83950: 7100391f    	cmp	w8, #0xe
+182b83954: 540004a1    	b.ne	0x182b839e8 <___swift_allocate_value_buffer+0x3964>
+182b83958: 79411708    	ldrh	w8, [x24, #0x8a]
+182b8395c: 71004d1f    	cmp	w8, #0x13
+182b83960: 54001160    	b.eq	0x182b83b8c <___swift_allocate_value_buffer+0x3b08>
+182b83964: 7100491f    	cmp	w8, #0x12
+182b83968: 54001021    	b.ne	0x182b83b6c <___swift_allocate_value_buffer+0x3ae8>
+182b8396c: 97f4d207    	bl	0x1828b8188 <_WSGetCurrentSessionPackageData>
+182b83970: b4001640    	cbz	x0, 0x182b83c38 <___swift_allocate_value_buffer+0x3bb4>
+182b83974: f9424013    	ldr	x19, [x0, #0x480]
+182b83978: b40015d3    	cbz	x19, 0x182b83c30 <___swift_allocate_value_buffer+0x3bac>
+182b8397c: aa1303e0    	mov	x0, x19
+182b83980: 9553d134    	bl	0x188077e50 <_objc_msgSend$zeroingContainer+0x53795d0>
+182b83984: 9035fb08    	adrp	x8, 0x1eeae3000 <_OBJC_CLASS_$__TtCC8SkyLight39PKGSystemStatusIndicatorsLayerGenerator10MediaLayer+0x18>
+182b83988: 91120100    	add	x0, x8, #0x480
+182b8398c: 9553ac49    	bl	0x18806eab0 <_objc_msgSend$zeroingContainer+0x5370230>
+182b83990: aa0003e1    	mov	x1, x0
+182b83994: aa1303e0    	mov	x0, x19
+182b83998: d2800002    	mov	x2, #0x0                ; =0
+182b8399c: 52800003    	mov	w3, #0x0                ; =0
+182b839a0: 52800004    	mov	w4, #0x0                ; =0
+182b839a4: 9553d027    	bl	0x188077a40 <_objc_msgSend$zeroingContainer+0x53791c0>
+182b839a8: aa0003f4    	mov	x20, x0
+182b839ac: d0342d08    	adrp	x8, 0x1eb125000 <__OBJC_PROTOCOL_$_NSObject+0x3b0>
+182b839b0: f946f508    	ldr	x8, [x8, #0xde8]
+182b839b4: f8686813    	ldr	x19, [x0, x8]
+182b839b8: aa1303e0    	mov	x0, x19
+182b839bc: 9553d0d5    	bl	0x188077d10 <_objc_msgSend$zeroingContainer+0x5379490>
+182b839c0: aa1403e0    	mov	x0, x20
+182b839c4: 9553ac43    	bl	0x18806ead0 <_objc_msgSend$zeroingContainer+0x5370250>
+182b839c8: b4000d33    	cbz	x19, 0x182b83b6c <___swift_allocate_value_buffer+0x3ae8>
+182b839cc: f9400e74    	ldr	x20, [x19, #0x18]
+182b839d0: 52800028    	mov	w8, #0x1                ; =1
+182b839d4: 381103a8    	sturb	w8, [x29, #-0xf0]
+182b839d8: 14000087    	b	0x182b83bf4 <___swift_allocate_value_buffer+0x3b70>
+182b839dc: aa1803e0    	mov	x0, x24
+182b839e0: 940106e5    	bl	0x182bc5574 <___swift_closure_destructor.42+0xcc>
+182b839e4: 7900b280    	strh	w0, [x20, #0x58]
+182b839e8: d2800000    	mov	x0, #0x0                ; =0
+182b839ec: 9553e4a9    	bl	0x18807cc90 <_objc_msgSend$zeroingContainer+0x537e410>
+182b839f0: aa0003f7    	mov	x23, x0
+182b839f4: 910003e8    	mov	x8, sp
+182b839f8: f81083a8    	stur	x8, [x29, #-0xf8]
+182b839fc: aa0003e9    	mov	x9, x0
+182b83a00: f85f8d28    	ldr	x8, [x9, #-0x8]!
+182b83a04: aa0803f0    	mov	x16, x8
+182b83a08: aa0903f1    	mov	x17, x9
+182b83a0c: f2e5c7f1    	movk	x17, #0x2e3f, lsl #48
+182b83a10: dac11a30    	autda	x16, x17
+182b83a14: aa1003f1    	mov	x17, x16
+182b83a18: dac147f1    	xpacd	x17
+182b83a1c: eb11021f    	cmp	x16, x17
+182b83a20: 54000040    	b.eq	0x182b83a28 <___swift_allocate_value_buffer+0x39a4>
+182b83a24: d4388e40    	brk	#0xc472
+182b83a28: aa1003f9    	mov	x25, x16
+182b83a2c: aa0803f0    	mov	x16, x8
+182b83a30: aa0903f1    	mov	x17, x9
+182b83a34: f2e5c7f1    	movk	x17, #0x2e3f, lsl #48
+182b83a38: dac11a30    	autda	x16, x17
+182b83a3c: f9402208    	ldr	x8, [x16, #0x40]
+182b83a40: aa0803e9    	mov	x9, x8
+182b83a44: d02facf1    	adrp	x17, 0x1e2121000 <_xpc_uint64_get_value+0x1e2121000>
+182b83a48: 91038231    	add	x17, x17, #0xe0
+182b83a4c: f9400230    	ldr	x16, [x17]
+182b83a50: d73f0a11    	blraa	x16, x17
+182b83a54: 910003e9    	mov	x9, sp
+182b83a58: 91003d08    	add	x8, x8, #0xf
+182b83a5c: 927ced08    	and	x8, x8, #0xfffffffffffffff0
+182b83a60: cb08013a    	sub	x26, x9, x8
+182b83a64: 9100035f    	mov	sp, x26
+182b83a68: d0342d00    	adrp	x0, 0x1eb125000 <__OBJC_PROTOCOL_$_NSObject+0x3b0>
+182b83a6c: 91176000    	add	x0, x0, #0x5d8
+182b83a70: f0000501    	adrp	x1, 0x182c26000 <_type_layout_string 8SkyLight22SLSMenuBarAgentManagerC04MenuD7MetricsV0gD0V19ProcessSerialNumber33_3BBBC4E85988A730A1C165FAC3D4F81BLLV+0xa98>
+182b83a74: 912e0021    	add	x1, x1, #0xb80
+182b83a78: 97ff76cd    	bl	0x182b615ac <___swift_instantiateConcreteTypeFromMangledNameV2>
+182b83a7c: 910003fc    	mov	x28, sp
+182b83a80: f85f8c10    	ldr	x16, [x0, #-0x8]!
+182b83a84: aa0003f1    	mov	x17, x0
+182b83a88: f2e5c7f1    	movk	x17, #0x2e3f, lsl #48
+182b83a8c: dac11a30    	autda	x16, x17
+182b83a90: f9402209    	ldr	x9, [x16, #0x40]
+182b83a94: 91003d28    	add	x8, x9, #0xf
+182b83a98: 927ced08    	and	x8, x8, #0xfffffffffffffff0
+182b83a9c: d02facf1    	adrp	x17, 0x1e2121000 <_xpc_uint64_get_value+0x1e2121000>
+182b83aa0: 91038231    	add	x17, x17, #0xe0
+182b83aa4: f9400230    	ldr	x16, [x17]
+182b83aa8: d73f0a11    	blraa	x16, x17
+182b83aac: 910003e9    	mov	x9, sp
+182b83ab0: cb08013b    	sub	x27, x9, x8
+182b83ab4: 9100037f    	mov	sp, x27
+182b83ab8: 7940b281    	ldrh	w1, [x20, #0x58]
+182b83abc: 91004280    	add	x0, x20, #0x10
+182b83ac0: aa1b03e8    	mov	x8, x27
+182b83ac4: aa1803e2    	mov	x2, x24
+182b83ac8: 940106cd    	bl	0x182bc55fc <___swift_closure_destructor.42+0x154>
+182b83acc: aa1903e8    	mov	x8, x25
+182b83ad0: f8430d09    	ldr	x9, [x8, #0x30]!
+182b83ad4: aa1b03e0    	mov	x0, x27
+182b83ad8: 52800021    	mov	w1, #0x1                ; =1
+182b83adc: aa1703e2    	mov	x2, x23
+182b83ae0: aa0803f1    	mov	x17, x8
+182b83ae4: f2ec1e11    	movk	x17, #0x60f0, lsl #48
+182b83ae8: d73f0931    	blraa	x9, x17
+182b83aec: 7100041f    	cmp	w0, #0x1
+182b83af0: 54000121    	b.ne	0x182b83b14 <___swift_allocate_value_buffer+0x3a90>
+182b83af4: d0342d01    	adrp	x1, 0x1eb125000 <__OBJC_PROTOCOL_$_NSObject+0x3b0>
+182b83af8: 91176021    	add	x1, x1, #0x5d8
+182b83afc: f0000502    	adrp	x2, 0x182c26000 <_type_layout_string 8SkyLight22SLSMenuBarAgentManagerC04MenuD7MetricsV0gD0V19ProcessSerialNumber33_3BBBC4E85988A730A1C165FAC3D4F81BLLV+0xa98>
+182b83b00: 912e0042    	add	x2, x2, #0xb80
+182b83b04: aa1b03e0    	mov	x0, x27
+182b83b08: 97ff76f2    	bl	0x182b616d0 <___swift_instantiateConcreteTypeFromMangledNameV2+0x124>
+182b83b0c: 9100039f    	mov	sp, x28
+182b83b10: 14000015    	b	0x182b83b64 <___swift_allocate_value_buffer+0x3ae0>
+182b83b14: aa1903e8    	mov	x8, x25
+182b83b18: f8420d09    	ldr	x9, [x8, #0x20]!
+182b83b1c: aa1a03e0    	mov	x0, x26
+182b83b20: aa1b03e1    	mov	x1, x27
+182b83b24: aa1703e2    	mov	x2, x23
+182b83b28: aa0803f1    	mov	x17, x8
+182b83b2c: f2e91b11    	movk	x17, #0x48d8, lsl #48
+182b83b30: d73f0931    	blraa	x9, x17
+182b83b34: 9100039f    	mov	sp, x28
+182b83b38: 120002a3    	and	w3, w21, #0x1
+182b83b3c: aa1a03e0    	mov	x0, x26
+182b83b40: aa1603e1    	mov	x1, x22
+182b83b44: aa1303e2    	mov	x2, x19
+182b83b48: 94000054    	bl	0x182b83c98 <___swift_allocate_value_buffer+0x3c14>
+182b83b4c: f8408f28    	ldr	x8, [x25, #0x8]!
+182b83b50: aa1a03e0    	mov	x0, x26
+182b83b54: aa1703e1    	mov	x1, x23
+182b83b58: aa1903f1    	mov	x17, x25
+182b83b5c: f2e09f11    	movk	x17, #0x4f8, lsl #48
+182b83b60: d73f0911    	blraa	x8, x17
+182b83b64: f85083a8    	ldur	x8, [x29, #-0xf8]
+182b83b68: 9100011f    	mov	sp, x8
+182b83b6c: d10143bf    	sub	sp, x29, #0x50
+182b83b70: a9457bfd    	ldp	x29, x30, [sp, #0x50]
+182b83b74: a9444ff4    	ldp	x20, x19, [sp, #0x40]
+182b83b78: a94357f6    	ldp	x22, x21, [sp, #0x30]
+182b83b7c: a9425ff8    	ldp	x24, x23, [sp, #0x20]
+182b83b80: a94167fa    	ldp	x26, x25, [sp, #0x10]
+182b83b84: a8c66ffc    	ldp	x28, x27, [sp], #0x60
+182b83b88: d65f0fff    	retab
+182b83b8c: 97f4d17f    	bl	0x1828b8188 <_WSGetCurrentSessionPackageData>
+182b83b90: b4000540    	cbz	x0, 0x182b83c38 <___swift_allocate_value_buffer+0x3bb4>
+182b83b94: f9424013    	ldr	x19, [x0, #0x480]
+182b83b98: b40004f3    	cbz	x19, 0x182b83c34 <___swift_allocate_value_buffer+0x3bb0>
+182b83b9c: aa1303e0    	mov	x0, x19
+182b83ba0: 9553d0ac    	bl	0x188077e50 <_objc_msgSend$zeroingContainer+0x53795d0>
+182b83ba4: 9035fb08    	adrp	x8, 0x1eeae3000 <_OBJC_CLASS_$__TtCC8SkyLight39PKGSystemStatusIndicatorsLayerGenerator10MediaLayer+0x18>
+182b83ba8: 91120100    	add	x0, x8, #0x480
+182b83bac: 9553abc1    	bl	0x18806eab0 <_objc_msgSend$zeroingContainer+0x5370230>
+182b83bb0: aa0003e1    	mov	x1, x0
+182b83bb4: aa1303e0    	mov	x0, x19
+182b83bb8: d2800002    	mov	x2, #0x0                ; =0
+182b83bbc: 52800003    	mov	w3, #0x0                ; =0
+182b83bc0: 52800004    	mov	w4, #0x0                ; =0
+182b83bc4: 9553cf9f    	bl	0x188077a40 <_objc_msgSend$zeroingContainer+0x53791c0>
+182b83bc8: aa0003f4    	mov	x20, x0
+182b83bcc: d0342d08    	adrp	x8, 0x1eb125000 <__OBJC_PROTOCOL_$_NSObject+0x3b0>
+182b83bd0: f946f508    	ldr	x8, [x8, #0xde8]
+182b83bd4: f8686813    	ldr	x19, [x0, x8]
+182b83bd8: aa1303e0    	mov	x0, x19
+182b83bdc: 9553d04d    	bl	0x188077d10 <_objc_msgSend$zeroingContainer+0x5379490>
+182b83be0: aa1403e0    	mov	x0, x20
+182b83be4: 9553abbb    	bl	0x18806ead0 <_objc_msgSend$zeroingContainer+0x5370250>
+182b83be8: b4fffc33    	cbz	x19, 0x182b83b6c <___swift_allocate_value_buffer+0x3ae8>
+182b83bec: f9400e74    	ldr	x20, [x19, #0x18]
+182b83bf0: 381103bf    	sturb	wzr, [x29, #-0xf0]
+182b83bf4: 52800128    	mov	w8, #0x9                ; =9
+182b83bf8: 381a03a8    	sturb	w8, [x29, #-0x60]
+182b83bfc: f9400290    	ldr	x16, [x20]
+182b83c00: aa1403f1    	mov	x17, x20
+182b83c04: f2ed5c31    	movk	x17, #0x6ae1, lsl #48
+182b83c08: dac11a30    	autda	x16, x17
+182b83c0c: f8498e08    	ldr	x8, [x16, #0x98]!
+182b83c10: d103c3a0    	sub	x0, x29, #0xf0
+182b83c14: f2ec0db0    	movk	x16, #0x606d, lsl #48
+182b83c18: d73f0910    	blraa	x8, x16
+182b83c1c: d103c3a0    	sub	x0, x29, #0xf0
+182b83c20: 94003b39    	bl	0x182b92904 <___swift_closure_destructor+0x38c>
+182b83c24: aa1303e0    	mov	x0, x19
+182b83c28: 9553d032    	bl	0x188077cf0 <_objc_msgSend$zeroingContainer+0x5379470>
+182b83c2c: 17ffffd0    	b	0x182b83b6c <___swift_allocate_value_buffer+0x3ae8>
+182b83c30: d4200020    	brk	#0x1
+182b83c34: d4200020    	brk	#0x1
+182b83c38: d0000648    	adrp	x8, 0x182c4d000 <__ZL22audit_stringQuartzCore.30660+0x16>
+182b83c3c: 91108108    	add	x8, x8, #0x420
+182b83c40: d1008108    	sub	x8, x8, #0x20
+182b83c44: d10043ff    	sub	sp, sp, #0x10
+182b83c48: b9000bff    	str	wzr, [sp, #0x8]
+182b83c4c: 52806609    	mov	w9, #0x330              ; =816
+182b83c50: f90003e9    	str	x9, [sp]
+182b83c54: d0000640    	adrp	x0, 0x182c4d000 <__ZL22audit_stringQuartzCore.30660+0x16>
+182b83c58: 910db000    	add	x0, x0, #0x36c
+182b83c5c: d0000645    	adrp	x5, 0x182c4d000 <__ZL22audit_stringQuartzCore.30660+0x16>
+182b83c60: 910fc0a5    	add	x5, x5, #0x3f0
+182b83c64: b2410104    	orr	x4, x8, #0x8000000000000000
+182b83c68: 52800161    	mov	w1, #0xb                ; =11
+182b83c6c: 52800042    	mov	w2, #0x2                ; =2
+182b83c70: d28003a3    	mov	x3, #0x1d               ; =29
+182b83c74: f2fa0003    	movk	x3, #0xd000, lsl #48
+182b83c78: 528005a6    	mov	w6, #0x2d               ; =45
+182b83c7c: 52800047    	mov	w7, #0x2                ; =2
+182b83c80: 9553b5b0    	bl	0x188071340 <_objc_msgSend$zeroingContainer+0x5372ac0>
+182b83c84: 910043ff    	add	sp, sp, #0x10
+182b83c88: d4200020    	brk	#0x1
+182b83c8c: d4200020    	brk	#0x1
+182b83c90: d4200020    	brk	#0x1
+182b83c94: d4200020    	brk	#0x1
+
+== ingest: 26B118 0x182b83934 size 908 ==
+COMMAND /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/llvm-objdump --disassemble --start-address=0x182b83934 --stop-address=0x182b83cc0 /Users/barut/Desktop/macOS-API-Research/snapshots/27.2-26B118-arm64e/Binaries/SkyLight
+
+/Users/barut/Desktop/macOS-API-Research/snapshots/27.2-26B118-arm64e/Binaries/SkyLight:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+0000000182b800b4 <___swift_allocate_value_buffer>:
+182b83934: d503237f    	pacibsp
+182b83938: a9ba6ffc    	stp	x28, x27, [sp, #-0x60]!
+182b8393c: a90167fa    	stp	x26, x25, [sp, #0x10]
+182b83940: a9025ff8    	stp	x24, x23, [sp, #0x20]
+182b83944: a90357f6    	stp	x22, x21, [sp, #0x30]
+182b83948: a9044ff4    	stp	x20, x19, [sp, #0x40]
+182b8394c: a9057bfd    	stp	x29, x30, [sp, #0x50]
+182b83950: 910143fd    	add	x29, sp, #0x50
+182b83954: d102c3ff    	sub	sp, sp, #0xb0
+182b83958: aa0203f5    	mov	x21, x2
+182b8395c: aa0103f3    	mov	x19, x1
+182b83960: aa0003f9    	mov	x25, x0
+182b83964: b9403c00    	ldr	w0, [x0, #0x3c]
+182b83968: 97f9cbf1    	bl	0x1829f692c <_CGXWindowByID>
+182b8396c: aa0003f6    	mov	x22, x0
+182b83970: b9400b28    	ldr	w8, [x25, #0x8]
+182b83974: 7100051f    	cmp	w8, #0x1
+182b83978: 54000480    	b.eq	0x182b83a08 <___swift_allocate_value_buffer+0x3954>
+182b8397c: 7100391f    	cmp	w8, #0xe
+182b83980: 540004a1    	b.ne	0x182b83a14 <___swift_allocate_value_buffer+0x3960>
+182b83984: 79411728    	ldrh	w8, [x25, #0x8a]
+182b83988: 71004d1f    	cmp	w8, #0x13
+182b8398c: 54001140    	b.eq	0x182b83bb4 <___swift_allocate_value_buffer+0x3b00>
+182b83990: 7100491f    	cmp	w8, #0x12
+182b83994: 54001001    	b.ne	0x182b83b94 <___swift_allocate_value_buffer+0x3ae0>
+182b83998: 97f4d1fc    	bl	0x1828b8188 <_WSGetCurrentSessionPackageData>
+182b8399c: b4001620    	cbz	x0, 0x182b83c60 <___swift_allocate_value_buffer+0x3bac>
+182b839a0: f9424013    	ldr	x19, [x0, #0x480]
+182b839a4: b40015b3    	cbz	x19, 0x182b83c58 <___swift_allocate_value_buffer+0x3ba4>
+182b839a8: aa1303e0    	mov	x0, x19
+182b839ac: 9553d129    	bl	0x188077e50 <_objc_msgSend$zeroingContainer+0x53795b0>
+182b839b0: 9035fb88    	adrp	x8, 0x1eeaf3000 <_OBJC_CLASS_$__TtCC8SkyLight39PKGSystemStatusIndicatorsLayerGenerator10MediaLayer+0x18>
+182b839b4: 91120100    	add	x0, x8, #0x480
+182b839b8: 9553ac3e    	bl	0x18806eab0 <_objc_msgSend$zeroingContainer+0x5370210>
+182b839bc: aa0003e1    	mov	x1, x0
+182b839c0: aa1303e0    	mov	x0, x19
+182b839c4: d2800002    	mov	x2, #0x0                ; =0
+182b839c8: 52800003    	mov	w3, #0x0                ; =0
+182b839cc: 52800004    	mov	w4, #0x0                ; =0
+182b839d0: 9553d01c    	bl	0x188077a40 <_objc_msgSend$zeroingContainer+0x53791a0>
+182b839d4: aa0003f4    	mov	x20, x0
+182b839d8: d0342d28    	adrp	x8, 0x1eb129000 <__OBJC_PROTOCOL_$_NSObject+0x3b0>
+182b839dc: f946f508    	ldr	x8, [x8, #0xde8]
+182b839e0: f8686813    	ldr	x19, [x0, x8]
+182b839e4: aa1303e0    	mov	x0, x19
+182b839e8: 9553d0ca    	bl	0x188077d10 <_objc_msgSend$zeroingContainer+0x5379470>
+182b839ec: aa1403e0    	mov	x0, x20
+182b839f0: 9553ac38    	bl	0x18806ead0 <_objc_msgSend$zeroingContainer+0x5370230>
+182b839f4: b4000d13    	cbz	x19, 0x182b83b94 <___swift_allocate_value_buffer+0x3ae0>
+182b839f8: f9400e74    	ldr	x20, [x19, #0x18]
+182b839fc: 52800028    	mov	w8, #0x1                ; =1
+182b83a00: 381103a8    	sturb	w8, [x29, #-0xf0]
+182b83a04: 14000086    	b	0x182b83c1c <___swift_allocate_value_buffer+0x3b68>
+182b83a08: aa1903e0    	mov	x0, x25
+182b83a0c: 940106e5    	bl	0x182bc55a0 <___swift_closure_destructor.42+0xcc>
+182b83a10: 7900b280    	strh	w0, [x20, #0x58]
+182b83a14: f81083b3    	stur	x19, [x29, #-0xf8]
+182b83a18: d2800000    	mov	x0, #0x0                ; =0
+182b83a1c: 9553e49d    	bl	0x18807cc90 <_objc_msgSend$zeroingContainer+0x537e3f0>
+182b83a20: aa0003f7    	mov	x23, x0
+182b83a24: 910003fc    	mov	x28, sp
+182b83a28: aa0003e9    	mov	x9, x0
+182b83a2c: f85f8d28    	ldr	x8, [x9, #-0x8]!
+182b83a30: aa0803f0    	mov	x16, x8
+182b83a34: aa0903f1    	mov	x17, x9
+182b83a38: f2e5c7f1    	movk	x17, #0x2e3f, lsl #48
+182b83a3c: dac11a30    	autda	x16, x17
+182b83a40: aa1003f1    	mov	x17, x16
+182b83a44: dac147f1    	xpacd	x17
+182b83a48: eb11021f    	cmp	x16, x17
+182b83a4c: 54000040    	b.eq	0x182b83a54 <___swift_allocate_value_buffer+0x39a0>
+182b83a50: d4388e40    	brk	#0xc472
+182b83a54: aa1003f8    	mov	x24, x16
+182b83a58: aa0803f0    	mov	x16, x8
+182b83a5c: aa0903f1    	mov	x17, x9
+182b83a60: f2e5c7f1    	movk	x17, #0x2e3f, lsl #48
+182b83a64: dac11a30    	autda	x16, x17
+182b83a68: f9402208    	ldr	x8, [x16, #0x40]
+182b83a6c: aa0803e9    	mov	x9, x8
+182b83a70: b02facb1    	adrp	x17, 0x1e2118000 <_xpc_uint64_get_value+0x1e2118000>
+182b83a74: 912ec231    	add	x17, x17, #0xbb0
+182b83a78: f9400230    	ldr	x16, [x17]
+182b83a7c: d73f0a11    	blraa	x16, x17
+182b83a80: 910003e9    	mov	x9, sp
+182b83a84: 91003d08    	add	x8, x8, #0xf
+182b83a88: 927ced08    	and	x8, x8, #0xfffffffffffffff0
+182b83a8c: cb08013a    	sub	x26, x9, x8
+182b83a90: 9100035f    	mov	sp, x26
+182b83a94: d0342d20    	adrp	x0, 0x1eb129000 <__OBJC_PROTOCOL_$_NSObject+0x3b0>
+182b83a98: 91176000    	add	x0, x0, #0x5d8
+182b83a9c: f0000501    	adrp	x1, 0x182c26000 <_type_layout_string 8SkyLight22SLSMenuBarAgentManagerC04MenuD7MetricsV0gD0V19ProcessSerialNumber33_3BBBC4E85988A730A1C165FAC3D4F81BLLV+0xa78>
+182b83aa0: 912e8021    	add	x1, x1, #0xba0
+182b83aa4: 97ff76ce    	bl	0x182b615dc <___swift_instantiateConcreteTypeFromMangledNameV2>
+182b83aa8: 910003f3    	mov	x19, sp
+182b83aac: f85f8c10    	ldr	x16, [x0, #-0x8]!
+182b83ab0: aa0003f1    	mov	x17, x0
+182b83ab4: f2e5c7f1    	movk	x17, #0x2e3f, lsl #48
+182b83ab8: dac11a30    	autda	x16, x17
+182b83abc: f9402209    	ldr	x9, [x16, #0x40]
+182b83ac0: 91003d28    	add	x8, x9, #0xf
+182b83ac4: 927ced08    	and	x8, x8, #0xfffffffffffffff0
+182b83ac8: b02facb1    	adrp	x17, 0x1e2118000 <_xpc_uint64_get_value+0x1e2118000>
+182b83acc: 912ec231    	add	x17, x17, #0xbb0
+182b83ad0: f9400230    	ldr	x16, [x17]
+182b83ad4: d73f0a11    	blraa	x16, x17
+182b83ad8: 910003e9    	mov	x9, sp
+182b83adc: cb08013b    	sub	x27, x9, x8
+182b83ae0: 9100037f    	mov	sp, x27
+182b83ae4: 7940b281    	ldrh	w1, [x20, #0x58]
+182b83ae8: 91004280    	add	x0, x20, #0x10
+182b83aec: aa1b03e8    	mov	x8, x27
+182b83af0: aa1903e2    	mov	x2, x25
+182b83af4: 940106cd    	bl	0x182bc5628 <___swift_closure_destructor.42+0x154>
+182b83af8: aa1803e8    	mov	x8, x24
+182b83afc: f8430d09    	ldr	x9, [x8, #0x30]!
+182b83b00: aa1b03e0    	mov	x0, x27
+182b83b04: 52800021    	mov	w1, #0x1                ; =1
+182b83b08: aa1703e2    	mov	x2, x23
+182b83b0c: aa0803f1    	mov	x17, x8
+182b83b10: f2ec1e11    	movk	x17, #0x60f0, lsl #48
+182b83b14: d73f0931    	blraa	x9, x17
+182b83b18: 7100041f    	cmp	w0, #0x1
+182b83b1c: 54000121    	b.ne	0x182b83b40 <___swift_allocate_value_buffer+0x3a8c>
+182b83b20: d0342d21    	adrp	x1, 0x1eb129000 <__OBJC_PROTOCOL_$_NSObject+0x3b0>
+182b83b24: 91176021    	add	x1, x1, #0x5d8
+182b83b28: f0000502    	adrp	x2, 0x182c26000 <_type_layout_string 8SkyLight22SLSMenuBarAgentManagerC04MenuD7MetricsV0gD0V19ProcessSerialNumber33_3BBBC4E85988A730A1C165FAC3D4F81BLLV+0xa78>
+182b83b2c: 912e8042    	add	x2, x2, #0xba0
+182b83b30: aa1b03e0    	mov	x0, x27
+182b83b34: 97ff76f3    	bl	0x182b61700 <___swift_instantiateConcreteTypeFromMangledNameV2+0x124>
+182b83b38: 9100027f    	mov	sp, x19
+182b83b3c: 14000015    	b	0x182b83b90 <___swift_allocate_value_buffer+0x3adc>
+182b83b40: aa1803e8    	mov	x8, x24
+182b83b44: f8420d09    	ldr	x9, [x8, #0x20]!
+182b83b48: aa1a03e0    	mov	x0, x26
+182b83b4c: aa1b03e1    	mov	x1, x27
+182b83b50: aa1703e2    	mov	x2, x23
+182b83b54: aa0803f1    	mov	x17, x8
+182b83b58: f2e91b11    	movk	x17, #0x48d8, lsl #48
+182b83b5c: d73f0931    	blraa	x9, x17
+182b83b60: 9100027f    	mov	sp, x19
+182b83b64: 120002a3    	and	w3, w21, #0x1
+182b83b68: aa1a03e0    	mov	x0, x26
+182b83b6c: aa1603e1    	mov	x1, x22
+182b83b70: f85083a2    	ldur	x2, [x29, #-0xf8]
+182b83b74: 94000053    	bl	0x182b83cc0 <___swift_allocate_value_buffer+0x3c0c>
+182b83b78: f8408f08    	ldr	x8, [x24, #0x8]!
+182b83b7c: aa1a03e0    	mov	x0, x26
+182b83b80: aa1703e1    	mov	x1, x23
+182b83b84: aa1803f1    	mov	x17, x24
+182b83b88: f2e09f11    	movk	x17, #0x4f8, lsl #48
+182b83b8c: d73f0911    	blraa	x8, x17
+182b83b90: 9100039f    	mov	sp, x28
+182b83b94: d10143bf    	sub	sp, x29, #0x50
+182b83b98: a9457bfd    	ldp	x29, x30, [sp, #0x50]
+182b83b9c: a9444ff4    	ldp	x20, x19, [sp, #0x40]
+182b83ba0: a94357f6    	ldp	x22, x21, [sp, #0x30]
+182b83ba4: a9425ff8    	ldp	x24, x23, [sp, #0x20]
+182b83ba8: a94167fa    	ldp	x26, x25, [sp, #0x10]
+182b83bac: a8c66ffc    	ldp	x28, x27, [sp], #0x60
+182b83bb0: d65f0fff    	retab
+182b83bb4: 97f4d175    	bl	0x1828b8188 <_WSGetCurrentSessionPackageData>
+182b83bb8: b4000540    	cbz	x0, 0x182b83c60 <___swift_allocate_value_buffer+0x3bac>
+182b83bbc: f9424013    	ldr	x19, [x0, #0x480]
+182b83bc0: b40004f3    	cbz	x19, 0x182b83c5c <___swift_allocate_value_buffer+0x3ba8>
+182b83bc4: aa1303e0    	mov	x0, x19
+182b83bc8: 9553d0a2    	bl	0x188077e50 <_objc_msgSend$zeroingContainer+0x53795b0>
+182b83bcc: 9035fb88    	adrp	x8, 0x1eeaf3000 <_OBJC_CLASS_$__TtCC8SkyLight39PKGSystemStatusIndicatorsLayerGenerator10MediaLayer+0x18>
+182b83bd0: 91120100    	add	x0, x8, #0x480
+182b83bd4: 9553abb7    	bl	0x18806eab0 <_objc_msgSend$zeroingContainer+0x5370210>
+182b83bd8: aa0003e1    	mov	x1, x0
+182b83bdc: aa1303e0    	mov	x0, x19
+182b83be0: d2800002    	mov	x2, #0x0                ; =0
+182b83be4: 52800003    	mov	w3, #0x0                ; =0
+182b83be8: 52800004    	mov	w4, #0x0                ; =0
+182b83bec: 9553cf95    	bl	0x188077a40 <_objc_msgSend$zeroingContainer+0x53791a0>
+182b83bf0: aa0003f4    	mov	x20, x0
+182b83bf4: d0342d28    	adrp	x8, 0x1eb129000 <__OBJC_PROTOCOL_$_NSObject+0x3b0>
+182b83bf8: f946f508    	ldr	x8, [x8, #0xde8]
+182b83bfc: f8686813    	ldr	x19, [x0, x8]
+182b83c00: aa1303e0    	mov	x0, x19
+182b83c04: 9553d043    	bl	0x188077d10 <_objc_msgSend$zeroingContainer+0x5379470>
+182b83c08: aa1403e0    	mov	x0, x20
+182b83c0c: 9553abb1    	bl	0x18806ead0 <_objc_msgSend$zeroingContainer+0x5370230>
+182b83c10: b4fffc33    	cbz	x19, 0x182b83b94 <___swift_allocate_value_buffer+0x3ae0>
+182b83c14: f9400e74    	ldr	x20, [x19, #0x18]
+182b83c18: 381103bf    	sturb	wzr, [x29, #-0xf0]
+182b83c1c: 52800128    	mov	w8, #0x9                ; =9
+182b83c20: 381a03a8    	sturb	w8, [x29, #-0x60]
+182b83c24: f9400290    	ldr	x16, [x20]
+182b83c28: aa1403f1    	mov	x17, x20
+182b83c2c: f2ed5c31    	movk	x17, #0x6ae1, lsl #48
+182b83c30: dac11a30    	autda	x16, x17
+182b83c34: f8498e08    	ldr	x8, [x16, #0x98]!
+182b83c38: d103c3a0    	sub	x0, x29, #0xf0
+182b83c3c: f2ec0db0    	movk	x16, #0x606d, lsl #48
+182b83c40: d73f0910    	blraa	x8, x16
+182b83c44: d103c3a0    	sub	x0, x29, #0xf0
+182b83c48: 94003b3a    	bl	0x182b92930 <___swift_closure_destructor+0x38c>
+182b83c4c: aa1303e0    	mov	x0, x19
+182b83c50: 9553d028    	bl	0x188077cf0 <_objc_msgSend$zeroingContainer+0x5379450>
+182b83c54: 17ffffd0    	b	0x182b83b94 <___swift_allocate_value_buffer+0x3ae0>
+182b83c58: d4200020    	brk	#0x1
+182b83c5c: d4200020    	brk	#0x1
+182b83c60: d0000648    	adrp	x8, 0x182c4d000 <__ZL24audit_stringSensorAccess.30184+0x4c>
+182b83c64: 91110108    	add	x8, x8, #0x440
+182b83c68: d1008108    	sub	x8, x8, #0x20
+182b83c6c: d10043ff    	sub	sp, sp, #0x10
+182b83c70: b9000bff    	str	wzr, [sp, #0x8]
+182b83c74: 52806609    	mov	w9, #0x330              ; =816
+182b83c78: f90003e9    	str	x9, [sp]
+182b83c7c: d0000640    	adrp	x0, 0x182c4d000 <__ZL24audit_stringSensorAccess.30184+0x4c>
+182b83c80: 910e3000    	add	x0, x0, #0x38c
+182b83c84: d0000645    	adrp	x5, 0x182c4d000 <__ZL24audit_stringSensorAccess.30184+0x4c>
+182b83c88: 911040a5    	add	x5, x5, #0x410
+182b83c8c: b2410104    	orr	x4, x8, #0x8000000000000000
+182b83c90: 52800161    	mov	w1, #0xb                ; =11
+182b83c94: 52800042    	mov	w2, #0x2                ; =2
+182b83c98: d28003a3    	mov	x3, #0x1d               ; =29
+182b83c9c: f2fa0003    	movk	x3, #0xd000, lsl #48
+182b83ca0: 528005a6    	mov	w6, #0x2d               ; =45
+182b83ca4: 52800047    	mov	w7, #0x2                ; =2
+182b83ca8: 9553b5a6    	bl	0x188071340 <_objc_msgSend$zeroingContainer+0x5372aa0>
+182b83cac: 910043ff    	add	sp, sp, #0x10
+182b83cb0: d4200020    	brk	#0x1
+182b83cb4: d4200020    	brk	#0x1
+182b83cb8: d4200020    	brk	#0x1
+182b83cbc: d4200020    	brk	#0x1
+
+== dispatch: 26B5112a 0x182b83c98 size 2380 ==
+COMMAND /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/llvm-objdump --disassemble --start-address=0x182b83c98 --stop-address=0x182b845e4 /Users/barut/Desktop/macOS-API-Research/snapshots/27.2-26B5112a-arm64e/Binaries/SkyLight
+
+/Users/barut/Desktop/macOS-API-Research/snapshots/27.2-26B5112a-arm64e/Binaries/SkyLight:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+0000000182b80084 <___swift_allocate_value_buffer>:
+182b83c98: d503237f    	pacibsp
+182b83c9c: a9ba6ffc    	stp	x28, x27, [sp, #-0x60]!
+182b83ca0: a90167fa    	stp	x26, x25, [sp, #0x10]
+182b83ca4: a9025ff8    	stp	x24, x23, [sp, #0x20]
+182b83ca8: a90357f6    	stp	x22, x21, [sp, #0x30]
+182b83cac: a9044ff4    	stp	x20, x19, [sp, #0x40]
+182b83cb0: a9057bfd    	stp	x29, x30, [sp, #0x50]
+182b83cb4: 910143fd    	add	x29, sp, #0x50
+182b83cb8: d102c3ff    	sub	sp, sp, #0xb0
+182b83cbc: aa1403fb    	mov	x27, x20
+182b83cc0: b810c3a3    	stur	w3, [x29, #-0xf4]
+182b83cc4: f81103a2    	stur	x2, [x29, #-0xf0]
+182b83cc8: aa0103f5    	mov	x21, x1
+182b83ccc: aa0003f7    	mov	x23, x0
+182b83cd0: d2800000    	mov	x0, #0x0                ; =0
+182b83cd4: 9553e3d7    	bl	0x18807cc30 <_objc_msgSend$zeroingContainer+0x537e3b0>
+182b83cd8: aa0003fa    	mov	x26, x0
+182b83cdc: aa0003e9    	mov	x9, x0
+182b83ce0: f85f8d28    	ldr	x8, [x9, #-0x8]!
+182b83ce4: aa0803f0    	mov	x16, x8
+182b83ce8: aa0903f1    	mov	x17, x9
+182b83cec: f2e5c7f1    	movk	x17, #0x2e3f, lsl #48
+182b83cf0: dac11a30    	autda	x16, x17
+182b83cf4: aa1003f1    	mov	x17, x16
+182b83cf8: dac147f1    	xpacd	x17
+182b83cfc: eb11021f    	cmp	x16, x17
+182b83d00: 54000040    	b.eq	0x182b83d08 <___swift_allocate_value_buffer+0x3c84>
+182b83d04: d4388e40    	brk	#0xc472
+182b83d08: aa1003fc    	mov	x28, x16
+182b83d0c: aa0803f0    	mov	x16, x8
+182b83d10: aa0903f1    	mov	x17, x9
+182b83d14: f2e5c7f1    	movk	x17, #0x2e3f, lsl #48
+182b83d18: dac11a30    	autda	x16, x17
+182b83d1c: f9402213    	ldr	x19, [x16, #0x40]
+182b83d20: aa1303e9    	mov	x9, x19
+182b83d24: d02facf1    	adrp	x17, 0x1e2121000 <_xpc_uint64_get_value+0x1e2121000>
+182b83d28: 91038231    	add	x17, x17, #0xe0
+182b83d2c: f9400230    	ldr	x16, [x17]
+182b83d30: d73f0a11    	blraa	x16, x17
+182b83d34: 910003e8    	mov	x8, sp
+182b83d38: 91003e69    	add	x9, x19, #0xf
+182b83d3c: 927ced38    	and	x24, x9, #0xfffffffffffffff0
+182b83d40: cb180116    	sub	x22, x8, x24
+182b83d44: 910002df    	mov	sp, x22
+182b83d48: d2800000    	mov	x0, #0x0                ; =0
+182b83d4c: 9553e3d1    	bl	0x18807cc90 <_objc_msgSend$zeroingContainer+0x537e410>
+182b83d50: aa0003f9    	mov	x25, x0
+182b83d54: d0342d00    	adrp	x0, 0x1eb125000 <__OBJC_PROTOCOL_$_NSObject+0x3b0>
+182b83d58: 91178000    	add	x0, x0, #0x5e0
+182b83d5c: f02fac81    	adrp	x1, 0x1e2116000 <_xpc_uint64_get_value+0x1e2116000>
+182b83d60: f9448821    	ldr	x1, [x1, #0x910]
+182b83d64: f02fac82    	adrp	x2, 0x1e2116000 <_xpc_uint64_get_value+0x1e2116000>
+182b83d68: f9448442    	ldr	x2, [x2, #0x908]
+182b83d6c: 94003b5c    	bl	0x182b92adc <___swift__destructor.106+0x40>
+182b83d70: aa0003e1    	mov	x1, x0
+182b83d74: aa1603e8    	mov	x8, x22
+182b83d78: aa1703f4    	mov	x20, x23
+182b83d7c: aa1903e0    	mov	x0, x25
+182b83d80: f81403a1    	stur	x1, [x29, #-0xc0]
+182b83d84: 9553e613    	bl	0x18807d5d0 <_objc_msgSend$zeroingContainer+0x537ed50>
+182b83d88: f81303b3    	stur	x19, [x29, #-0xd0]
+182b83d8c: aa1303e9    	mov	x9, x19
+182b83d90: d02facf1    	adrp	x17, 0x1e2121000 <_xpc_uint64_get_value+0x1e2121000>
+182b83d94: 91038231    	add	x17, x17, #0xe0
+182b83d98: f9400230    	ldr	x16, [x17]
+182b83d9c: d73f0a11    	blraa	x16, x17
+182b83da0: 910003e8    	mov	x8, sp
+182b83da4: f81183b8    	stur	x24, [x29, #-0xe8]
+182b83da8: cb180114    	sub	x20, x8, x24
+182b83dac: 9100029f    	mov	sp, x20
+182b83db0: f02eb0a8    	adrp	x8, 0x1e019a000 <_objc_msgSend$zeroingContainer+0x5d49b780>
+182b83db4: f940c108    	ldr	x8, [x8, #0x180]
+182b83db8: b9400101    	ldr	w1, [x8]
+182b83dbc: aa1c03e8    	mov	x8, x28
+182b83dc0: f8468d09    	ldr	x9, [x8, #0x68]!
+182b83dc4: aa1403e0    	mov	x0, x20
+182b83dc8: aa1a03e2    	mov	x2, x26
+182b83dcc: f81603a8    	stur	x8, [x29, #-0xa0]
+182b83dd0: f81203a9    	stur	x9, [x29, #-0xe0]
+182b83dd4: aa0803f1    	mov	x17, x8
+182b83dd8: f2f65c91    	movk	x17, #0xb2e4, lsl #48
+182b83ddc: d73f0931    	blraa	x9, x17
+182b83de0: aa1603e0    	mov	x0, x22
+182b83de4: aa1403e1    	mov	x1, x20
+182b83de8: 9553e38e    	bl	0x18807cc20 <_objc_msgSend$zeroingContainer+0x537e3a0>
+182b83dec: aa0003f3    	mov	x19, x0
+182b83df0: f8408f98    	ldr	x24, [x28, #0x8]!
+182b83df4: aa1403e0    	mov	x0, x20
+182b83df8: aa1a03e1    	mov	x1, x26
+182b83dfc: aa1c03f1    	mov	x17, x28
+182b83e00: f2e09f11    	movk	x17, #0x4f8, lsl #48
+182b83e04: d73f0b11    	blraa	x24, x17
+182b83e08: aa1603e0    	mov	x0, x22
+182b83e0c: f81583ba    	stur	x26, [x29, #-0xa8]
+182b83e10: aa1a03e1    	mov	x1, x26
+182b83e14: f81383bc    	stur	x28, [x29, #-0xc8]
+182b83e18: f81283b8    	stur	x24, [x29, #-0xd8]
+182b83e1c: aa1c03f1    	mov	x17, x28
+182b83e20: f2e09f11    	movk	x17, #0x4f8, lsl #48
+182b83e24: d73f0b11    	blraa	x24, x17
+182b83e28: a934dfb9    	stp	x25, x23, [x29, #-0xb8]
+182b83e2c: 36000e53    	tbz	w19, #0x0, 0x182b83ff4 <___swift_allocate_value_buffer+0x3f70>
+182b83e30: b850c3a8    	ldur	w8, [x29, #-0xf4]
+182b83e34: 12000103    	and	w3, w8, #0x1
+182b83e38: aa1703e0    	mov	x0, x23
+182b83e3c: aa1503e1    	mov	x1, x21
+182b83e40: f85103a2    	ldur	x2, [x29, #-0xf0]
+182b83e44: aa1b03e4    	mov	x4, x27
+182b83e48: 94002e47    	bl	0x182b8f764 <___swift_allocate_value_buffer+0xf6e0>
+182b83e4c: b4000d40    	cbz	x0, 0x182b83ff4 <___swift_allocate_value_buffer+0x3f70>
+182b83e50: aa0003fc    	mov	x28, x0
+182b83e54: f9400817    	ldr	x23, [x0, #0x10]
+182b83e58: b40004b7    	cbz	x23, 0x182b83eec <___swift_allocate_value_buffer+0x3e68>
+182b83e5c: d2800019    	mov	x25, #0x0               ; =0
+182b83e60: 9100839a    	add	x26, x28, #0x20
+182b83e64: f9400b88    	ldr	x8, [x28, #0x10]
+182b83e68: eb08033f    	cmp	x25, x8
+182b83e6c: 54003b62    	b.hs	0x182b845d8 <___swift_allocate_value_buffer+0x4554>
+182b83e70: 8b191348    	add	x8, x26, x25, lsl #4
+182b83e74: a9405918    	ldp	x24, x22, [x8]
+182b83e78: aa1803e0    	mov	x0, x24
+182b83e7c: 9553cff5    	bl	0x188077e50 <_objc_msgSend$zeroingContainer+0x53795d0>
+182b83e80: aa1503e0    	mov	x0, x21
+182b83e84: 97fa0de1    	bl	0x182a07608 <_CGXWindowGetGestureContainer>
+182b83e88: b4003aa0    	cbz	x0, 0x182b845dc <___swift_allocate_value_buffer+0x4558>
+182b83e8c: 91000739    	add	x25, x25, #0x1
+182b83e90: 9553ab14    	bl	0x18806eae0 <_objc_msgSend$zeroingContainer+0x5370260>
+182b83e94: aa0003f3    	mov	x19, x0
+182b83e98: aa1803e0    	mov	x0, x24
+182b83e9c: 9553cf41    	bl	0x188077ba0 <_objc_msgSend$zeroingContainer+0x5379320>
+182b83ea0: aa1603e8    	mov	x8, x22
+182b83ea4: f8408d09    	ldr	x9, [x8, #0x8]!
+182b83ea8: aa1803f4    	mov	x20, x24
+182b83eac: aa1603e1    	mov	x1, x22
+182b83eb0: aa0803f1    	mov	x17, x8
+182b83eb4: f2f66511    	movk	x17, #0xb328, lsl #48
+182b83eb8: d73f0931    	blraa	x9, x17
+182b83ebc: aa0003f6    	mov	x22, x0
+182b83ec0: 52800021    	mov	w1, #0x1                ; =1
+182b83ec4: aa1303f4    	mov	x20, x19
+182b83ec8: 940150bd    	bl	0x182bd81bc <_WSTouchCursorStateActionForMouseEvent+0x10>
+182b83ecc: aa1803e0    	mov	x0, x24
+182b83ed0: 9553cfd8    	bl	0x188077e30 <_objc_msgSend$zeroingContainer+0x53795b0>
+182b83ed4: aa1303e0    	mov	x0, x19
+182b83ed8: 9553aafe    	bl	0x18806ead0 <_objc_msgSend$zeroingContainer+0x5370250>
+182b83edc: aa1603e0    	mov	x0, x22
+182b83ee0: 9553cf84    	bl	0x188077cf0 <_objc_msgSend$zeroingContainer+0x5379470>
+182b83ee4: eb1902ff    	cmp	x23, x25
+182b83ee8: 54fffbe1    	b.ne	0x182b83e64 <___swift_allocate_value_buffer+0x3de0>
+182b83eec: d2800000    	mov	x0, #0x0                ; =0
+182b83ef0: 9553e5c8    	bl	0x18807d610 <_objc_msgSend$zeroingContainer+0x537ed90>
+182b83ef4: aa0003f5    	mov	x21, x0
+182b83ef8: 910003f6    	mov	x22, sp
+182b83efc: aa0003e9    	mov	x9, x0
+182b83f00: f85f8d28    	ldr	x8, [x9, #-0x8]!
+182b83f04: aa0803f0    	mov	x16, x8
+182b83f08: aa0903f1    	mov	x17, x9
+182b83f0c: f2e5c7f1    	movk	x17, #0x2e3f, lsl #48
+182b83f10: dac11a30    	autda	x16, x17
+182b83f14: aa1003f1    	mov	x17, x16
+182b83f18: dac147f1    	xpacd	x17
+182b83f1c: eb11021f    	cmp	x16, x17
+182b83f20: 54000040    	b.eq	0x182b83f28 <___swift_allocate_value_buffer+0x3ea4>
+182b83f24: d4388e40    	brk	#0xc472
+182b83f28: aa1003f8    	mov	x24, x16
+182b83f2c: aa0803f0    	mov	x16, x8
+182b83f30: aa0903f1    	mov	x17, x9
+182b83f34: f2e5c7f1    	movk	x17, #0x2e3f, lsl #48
+182b83f38: dac11a30    	autda	x16, x17
+182b83f3c: f9402208    	ldr	x8, [x16, #0x40]
+182b83f40: aa0803e9    	mov	x9, x8
+182b83f44: d02facf1    	adrp	x17, 0x1e2121000 <_xpc_uint64_get_value+0x1e2121000>
+182b83f48: 91038231    	add	x17, x17, #0xe0
+182b83f4c: f9400230    	ldr	x16, [x17]
+182b83f50: d73f0a11    	blraa	x16, x17
+182b83f54: 910003e9    	mov	x9, sp
+182b83f58: 91003d08    	add	x8, x8, #0xf
+182b83f5c: 927ced08    	and	x8, x8, #0xfffffffffffffff0
+182b83f60: cb080133    	sub	x19, x9, x8
+182b83f64: 9100027f    	mov	sp, x19
+182b83f68: aa1303e8    	mov	x8, x19
+182b83f6c: a974dfb9    	ldp	x25, x23, [x29, #-0xb8]
+182b83f70: aa1703f4    	mov	x20, x23
+182b83f74: aa1903e0    	mov	x0, x25
+182b83f78: f85403a1    	ldur	x1, [x29, #-0xc0]
+182b83f7c: 9553e591    	bl	0x18807d5c0 <_objc_msgSend$zeroingContainer+0x537ed40>
+182b83f80: 91014360    	add	x0, x27, #0x50
+182b83f84: d101c3a1    	sub	x1, x29, #0x70
+182b83f88: 52800422    	mov	w2, #0x21               ; =33
+182b83f8c: d2800003    	mov	x3, #0x0                ; =0
+182b83f90: 9553dea0    	bl	0x18807ba10 <_objc_msgSend$zeroingContainer+0x537d190>
+182b83f94: aa1c03e0    	mov	x0, x28
+182b83f98: 9553ce42    	bl	0x1880778a0 <_objc_msgSend$zeroingContainer+0x5379020>
+182b83f9c: f9402b60    	ldr	x0, [x27, #0x50]
+182b83fa0: 9553cf44    	bl	0x188077cb0 <_objc_msgSend$zeroingContainer+0x5379430>
+182b83fa4: aa0003e2    	mov	x2, x0
+182b83fa8: f9402b68    	ldr	x8, [x27, #0x50]
+182b83fac: f81683a8    	stur	x8, [x29, #-0x98]
+182b83fb0: d10263b4    	sub	x20, x29, #0x98
+182b83fb4: aa1c03e0    	mov	x0, x28
+182b83fb8: aa1303e1    	mov	x1, x19
+182b83fbc: 97ffba06    	bl	0x182b727d4 <___swift_project_boxed_opaque_existential_2+0x100cc>
+182b83fc0: aa1c03e0    	mov	x0, x28
+182b83fc4: 9553ce2f    	bl	0x188077880 <_objc_msgSend$zeroingContainer+0x5379000>
+182b83fc8: f8408f08    	ldr	x8, [x24, #0x8]!
+182b83fcc: aa1303e0    	mov	x0, x19
+182b83fd0: aa1503e1    	mov	x1, x21
+182b83fd4: aa1803f1    	mov	x17, x24
+182b83fd8: f2e09f11    	movk	x17, #0x4f8, lsl #48
+182b83fdc: d73f0911    	blraa	x8, x17
+182b83fe0: f85683a8    	ldur	x8, [x29, #-0x98]
+182b83fe4: f9002b68    	str	x8, [x27, #0x50]
+182b83fe8: d101c3a0    	sub	x0, x29, #0x70
+182b83fec: 9553de8d    	bl	0x18807ba20 <_objc_msgSend$zeroingContainer+0x537d1a0>
+182b83ff0: 910002df    	mov	sp, x22
+182b83ff4: f85603a8    	ldur	x8, [x29, #-0xa0]
+182b83ff8: f2f65c88    	movk	x8, #0xb2e4, lsl #48
+182b83ffc: f81603a8    	stur	x8, [x29, #-0xa0]
+182b84000: f85383bc    	ldur	x28, [x29, #-0xc8]
+182b84004: f2e09f1c    	movk	x28, #0x4f8, lsl #48
+182b84008: 91014360    	add	x0, x27, #0x50
+182b8400c: d101c3a1    	sub	x1, x29, #0x70
+182b84010: d2800002    	mov	x2, #0x0                ; =0
+182b84014: d2800003    	mov	x3, #0x0                ; =0
+182b84018: 9553de7e    	bl	0x18807ba10 <_objc_msgSend$zeroingContainer+0x537d190>
+182b8401c: f9402b73    	ldr	x19, [x27, #0x50]
+182b84020: aa1303e0    	mov	x0, x19
+182b84024: 9553ce1f    	bl	0x1880778a0 <_objc_msgSend$zeroingContainer+0x5379020>
+182b84028: d2800015    	mov	x21, #0x0               ; =0
+182b8402c: 94000d20    	bl	0x182b874ac <___swift_allocate_value_buffer+0x7428>
+182b84030: aa0003f5    	mov	x21, x0
+182b84034: f81383a0    	stur	x0, [x29, #-0xc8]
+182b84038: aa1303e0    	mov	x0, x19
+182b8403c: 9553ce11    	bl	0x188077880 <_objc_msgSend$zeroingContainer+0x5379000>
+182b84040: f81103bb    	stur	x27, [x29, #-0xf0]
+182b84044: f9403374    	ldr	x20, [x27, #0x60]
+182b84048: b0342d00    	adrp	x0, 0x1eb125000 <__OBJC_PROTOCOL_$_NSObject+0x3b0>
+182b8404c: 9117a000    	add	x0, x0, #0x5e8
+182b84050: d0000501    	adrp	x1, 0x182c26000 <_type_layout_string 8SkyLight22SLSMenuBarAgentManagerC04MenuD7MetricsV0gD0V19ProcessSerialNumber33_3BBBC4E85988A730A1C165FAC3D4F81BLLV+0xa98>
+182b84054: 912e2021    	add	x1, x1, #0xb88
+182b84058: 97ff7555    	bl	0x182b615ac <___swift_instantiateConcreteTypeFromMangledNameV2>
+182b8405c: aa1903e9    	mov	x9, x25
+182b84060: f85f8d28    	ldr	x8, [x9, #-0x8]!
+182b84064: aa0803f0    	mov	x16, x8
+182b84068: aa0903f1    	mov	x17, x9
+182b8406c: f2e5c7f1    	movk	x17, #0x2e3f, lsl #48
+182b84070: dac11a30    	autda	x16, x17
+182b84074: aa1003f1    	mov	x17, x16
+182b84078: dac147f1    	xpacd	x17
+182b8407c: eb11021f    	cmp	x16, x17
+182b84080: 54000040    	b.eq	0x182b84088 <___swift_allocate_value_buffer+0x4004>
+182b84084: d4388e40    	brk	#0xc472
+182b84088: aa1003f3    	mov	x19, x16
+182b8408c: aa0803f0    	mov	x16, x8
+182b84090: aa0903f1    	mov	x17, x9
+182b84094: f2e5c7f1    	movk	x17, #0x2e3f, lsl #48
+182b84098: dac11a30    	autda	x16, x17
+182b8409c: f9402608    	ldr	x8, [x16, #0x48]
+182b840a0: 39414269    	ldrb	w9, [x19, #0x50]
+182b840a4: 9100812a    	add	x10, x9, #0x20
+182b840a8: 8a290156    	bic	x22, x10, x9
+182b840ac: 8b0802c1    	add	x1, x22, x8
+182b840b0: b2400922    	orr	x2, x9, #0x7
+182b840b4: 9553cddb    	bl	0x188077820 <_objc_msgSend$zeroingContainer+0x5378fa0>
+182b840b8: aa0003f8    	mov	x24, x0
+182b840bc: 90000548    	adrp	x8, 0x182c2c000 <_type_layout_string 7PKGCore24WindowInteractionSessionC11OutputEventO24BeginTiledSpaceDragStateV+0xfa8>
+182b840c0: 3dc35d00    	ldr	q0, [x8, #0xd70]
+182b840c4: 3d800400    	str	q0, [x0, #0x10]
+182b840c8: 8b160300    	add	x0, x24, x22
+182b840cc: f8410e68    	ldr	x8, [x19, #0x10]!
+182b840d0: aa1703e1    	mov	x1, x23
+182b840d4: aa1903e2    	mov	x2, x25
+182b840d8: aa1303f1    	mov	x17, x19
+182b840dc: f2fc7751    	movk	x17, #0xe3ba, lsl #48
+182b840e0: d73f0911    	blraa	x8, x17
+182b840e4: f81683b8    	stur	x24, [x29, #-0x98]
+182b840e8: f81803b5    	stur	x21, [x29, #-0x80]
+182b840ec: b0342d13    	adrp	x19, 0x1eb125000 <__OBJC_PROTOCOL_$_NSObject+0x3b0>
+182b840f0: 9117c273    	add	x19, x19, #0x5f0
+182b840f4: d0000516    	adrp	x22, 0x182c26000 <_type_layout_string 8SkyLight22SLSMenuBarAgentManagerC04MenuD7MetricsV0gD0V19ProcessSerialNumber33_3BBBC4E85988A730A1C165FAC3D4F81BLLV+0xa98>
+182b840f8: 912e42d6    	add	x22, x22, #0xb90
+182b840fc: aa1303e0    	mov	x0, x19
+182b84100: aa1603e1    	mov	x1, x22
+182b84104: 97ff752a    	bl	0x182b615ac <___swift_instantiateConcreteTypeFromMangledNameV2>
+182b84108: aa0003f5    	mov	x21, x0
+182b8410c: b0342d17    	adrp	x23, 0x1eb125000 <__OBJC_PROTOCOL_$_NSObject+0x3b0>
+182b84110: 9117e2f7    	add	x23, x23, #0x5f8
+182b84114: d000051b    	adrp	x27, 0x182c26000 <_type_layout_string 8SkyLight22SLSMenuBarAgentManagerC04MenuD7MetricsV0gD0V19ProcessSerialNumber33_3BBBC4E85988A730A1C165FAC3D4F81BLLV+0xa98>
+182b84118: 912e637b    	add	x27, x27, #0xb98
+182b8411c: aa1703e0    	mov	x0, x23
+182b84120: aa1b03e1    	mov	x1, x27
+182b84124: 97ff7522    	bl	0x182b615ac <___swift_instantiateConcreteTypeFromMangledNameV2>
+182b84128: aa0003f9    	mov	x25, x0
+182b8412c: b0342d00    	adrp	x0, 0x1eb125000 <__OBJC_PROTOCOL_$_NSObject+0x3b0>
+182b84130: 91180000    	add	x0, x0, #0x600
+182b84134: b02eb210    	adrp	x16, 0x1e01c5000 <_objc_msgSend$zeroingContainer+0x5d4c6780>
+182b84138: f942c610    	ldr	x16, [x16, #0x588]
+182b8413c: d298dd71    	mov	x17, #0xc6eb            ; =50923
+182b84140: dac10a30    	pacda	x16, x17
+182b84144: aa1003fa    	mov	x26, x16
+182b84148: aa1303e1    	mov	x1, x19
+182b8414c: aa1603e2    	mov	x2, x22
+182b84150: aa1003e3    	mov	x3, x16
+182b84154: 94003a18    	bl	0x182b929b4 <___swift_allocate_boxed_opaque_existential_1+0x64>
+182b84158: aa0003f3    	mov	x19, x0
+182b8415c: b0342d00    	adrp	x0, 0x1eb125000 <__OBJC_PROTOCOL_$_NSObject+0x3b0>
+182b84160: 91182000    	add	x0, x0, #0x608
+182b84164: aa1703e1    	mov	x1, x23
+182b84168: aa1b03e2    	mov	x2, x27
+182b8416c: aa1c03fb    	mov	x27, x28
+182b84170: aa1a03e3    	mov	x3, x26
+182b84174: f85483b7    	ldur	x23, [x29, #-0xb8]
+182b84178: 94003a0f    	bl	0x182b929b4 <___swift_allocate_boxed_opaque_existential_1+0x64>
+182b8417c: a9bf03f3    	stp	x19, x0, [sp, #-0x10]!
+182b84180: d28ecca2    	mov	x2, #0x7665             ; =30309
+182b84184: f2adcca2    	movk	x2, #0x6e65, lsl #16
+182b84188: f2ce6e82    	movk	x2, #0x7374, lsl #32
+182b8418c: d10263a0    	sub	x0, x29, #0x98
+182b84190: d10203a1    	sub	x1, x29, #0x80
+182b84194: d2fcc003    	mov	x3, #-0x1a00000000000000 ; =-1873497444986126336
+182b84198: aa1703e4    	mov	x4, x23
+182b8419c: aa1503e5    	mov	x5, x21
+182b841a0: aa1903e6    	mov	x6, x25
+182b841a4: f85403bc    	ldur	x28, [x29, #-0xc0]
+182b841a8: aa1c03e7    	mov	x7, x28
+182b841ac: 9553e499    	bl	0x18807d410 <_objc_msgSend$zeroingContainer+0x537eb90>
+182b841b0: 910043ff    	add	sp, sp, #0x10
+182b841b4: f85383a0    	ldur	x0, [x29, #-0xc8]
+182b841b8: 9553cdb2    	bl	0x188077880 <_objc_msgSend$zeroingContainer+0x5379000>
+182b841bc: aa1803e0    	mov	x0, x24
+182b841c0: 9553cecc    	bl	0x188077cf0 <_objc_msgSend$zeroingContainer+0x5379470>
+182b841c4: 910003f6    	mov	x22, sp
+182b841c8: f85303b9    	ldur	x25, [x29, #-0xd0]
+182b841cc: aa1903e9    	mov	x9, x25
+182b841d0: b02facf1    	adrp	x17, 0x1e2121000 <_xpc_uint64_get_value+0x1e2121000>
+182b841d4: 91038231    	add	x17, x17, #0xe0
+182b841d8: f9400230    	ldr	x16, [x17]
+182b841dc: d73f0a11    	blraa	x16, x17
+182b841e0: 910003e8    	mov	x8, sp
+182b841e4: f85183b5    	ldur	x21, [x29, #-0xe8]
+182b841e8: cb150113    	sub	x19, x8, x21
+182b841ec: 9100027f    	mov	sp, x19
+182b841f0: aa1303e8    	mov	x8, x19
+182b841f4: f85503b4    	ldur	x20, [x29, #-0xb0]
+182b841f8: aa1703e0    	mov	x0, x23
+182b841fc: aa1c03e1    	mov	x1, x28
+182b84200: 9553e4f4    	bl	0x18807d5d0 <_objc_msgSend$zeroingContainer+0x537ed50>
+182b84204: 910003f7    	mov	x23, sp
+182b84208: aa1903e9    	mov	x9, x25
+182b8420c: b02facf1    	adrp	x17, 0x1e2121000 <_xpc_uint64_get_value+0x1e2121000>
+182b84210: 91038231    	add	x17, x17, #0xe0
+182b84214: f9400230    	ldr	x16, [x17]
+182b84218: d73f0a11    	blraa	x16, x17
+182b8421c: 910003e8    	mov	x8, sp
+182b84220: cb150114    	sub	x20, x8, x21
+182b84224: 9100029f    	mov	sp, x20
+182b84228: d02eb0a8    	adrp	x8, 0x1e019a000 <_objc_msgSend$zeroingContainer+0x5d49b780>
+182b8422c: f940d908    	ldr	x8, [x8, #0x1b0]
+182b84230: b9400101    	ldr	w1, [x8]
+182b84234: aa1403e0    	mov	x0, x20
+182b84238: a975a3b8    	ldp	x24, x8, [x29, #-0xa8]
+182b8423c: aa1803e2    	mov	x2, x24
+182b84240: f85203ba    	ldur	x26, [x29, #-0xe0]
+182b84244: d73f0b48    	blraa	x26, x8
+182b84248: aa1303e0    	mov	x0, x19
+182b8424c: aa1403e1    	mov	x1, x20
+182b84250: 9553e274    	bl	0x18807cc20 <_objc_msgSend$zeroingContainer+0x537e3a0>
+182b84254: aa0003f5    	mov	x21, x0
+182b84258: aa1403e0    	mov	x0, x20
+182b8425c: aa1803e1    	mov	x1, x24
+182b84260: f85283b4    	ldur	x20, [x29, #-0xd8]
+182b84264: d73f0a9b    	blraa	x20, x27
+182b84268: aa1303e0    	mov	x0, x19
+182b8426c: aa1403f3    	mov	x19, x20
+182b84270: aa1803e1    	mov	x1, x24
+182b84274: d73f0a9b    	blraa	x20, x27
+182b84278: 910002ff    	mov	sp, x23
+182b8427c: 910002df    	mov	sp, x22
+182b84280: 37000615    	tbnz	w21, #0x0, 0x182b84340 <___swift_allocate_value_buffer+0x42bc>
+182b84284: 910003e8    	mov	x8, sp
+182b84288: f81383a8    	stur	x8, [x29, #-0xc8]
+182b8428c: aa1903e9    	mov	x9, x25
+182b84290: b02facf1    	adrp	x17, 0x1e2121000 <_xpc_uint64_get_value+0x1e2121000>
+182b84294: 91038231    	add	x17, x17, #0xe0
+182b84298: f9400230    	ldr	x16, [x17]
+182b8429c: d73f0a11    	blraa	x16, x17
+182b842a0: 910003e8    	mov	x8, sp
+182b842a4: 91003f29    	add	x9, x25, #0xf
+182b842a8: 927ced35    	and	x21, x9, #0xfffffffffffffff0
+182b842ac: aa1303f6    	mov	x22, x19
+182b842b0: cb150113    	sub	x19, x8, x21
+182b842b4: 9100027f    	mov	sp, x19
+182b842b8: aa1303e8    	mov	x8, x19
+182b842bc: a974d3a0    	ldp	x0, x20, [x29, #-0xb8]
+182b842c0: aa1c03e1    	mov	x1, x28
+182b842c4: 9553e4c3    	bl	0x18807d5d0 <_objc_msgSend$zeroingContainer+0x537ed50>
+182b842c8: 910003f7    	mov	x23, sp
+182b842cc: aa1903e9    	mov	x9, x25
+182b842d0: b02facf1    	adrp	x17, 0x1e2121000 <_xpc_uint64_get_value+0x1e2121000>
+182b842d4: 91038231    	add	x17, x17, #0xe0
+182b842d8: f9400230    	ldr	x16, [x17]
+182b842dc: d73f0a11    	blraa	x16, x17
+182b842e0: 910003e8    	mov	x8, sp
+182b842e4: cb150114    	sub	x20, x8, x21
+182b842e8: 9100029f    	mov	sp, x20
+182b842ec: d02eb0a8    	adrp	x8, 0x1e019a000 <_objc_msgSend$zeroingContainer+0x5d49b780>
+182b842f0: f940c908    	ldr	x8, [x8, #0x190]
+182b842f4: b9400101    	ldr	w1, [x8]
+182b842f8: aa1403e0    	mov	x0, x20
+182b842fc: aa1803e2    	mov	x2, x24
+182b84300: f85603a8    	ldur	x8, [x29, #-0xa0]
+182b84304: d73f0b48    	blraa	x26, x8
+182b84308: aa1303e0    	mov	x0, x19
+182b8430c: aa1403e1    	mov	x1, x20
+182b84310: 9553e244    	bl	0x18807cc20 <_objc_msgSend$zeroingContainer+0x537e3a0>
+182b84314: aa0003f5    	mov	x21, x0
+182b84318: aa1403e0    	mov	x0, x20
+182b8431c: aa1803e1    	mov	x1, x24
+182b84320: d73f0adb    	blraa	x22, x27
+182b84324: aa1303e0    	mov	x0, x19
+182b84328: aa1803e1    	mov	x1, x24
+182b8432c: d73f0adb    	blraa	x22, x27
+182b84330: 910002ff    	mov	sp, x23
+182b84334: f85383a8    	ldur	x8, [x29, #-0xc8]
+182b84338: 9100011f    	mov	sp, x8
+182b8433c: 360013f5    	tbz	w21, #0x0, 0x182b845b8 <___swift_allocate_value_buffer+0x4534>
+182b84340: d2800000    	mov	x0, #0x0                ; =0
+182b84344: 9553e4b3    	bl	0x18807d610 <_objc_msgSend$zeroingContainer+0x537ed90>
+182b84348: 910003f6    	mov	x22, sp
+182b8434c: f81383a0    	stur	x0, [x29, #-0xc8]
+182b84350: aa0003e9    	mov	x9, x0
+182b84354: f85f8d28    	ldr	x8, [x9, #-0x8]!
+182b84358: aa0803f0    	mov	x16, x8
+182b8435c: aa0903f1    	mov	x17, x9
+182b84360: f2e5c7f1    	movk	x17, #0x2e3f, lsl #48
+182b84364: dac11a30    	autda	x16, x17
+182b84368: aa1003f1    	mov	x17, x16
+182b8436c: dac147f1    	xpacd	x17
+182b84370: eb11021f    	cmp	x16, x17
+182b84374: 54000040    	b.eq	0x182b8437c <___swift_allocate_value_buffer+0x42f8>
+182b84378: d4388e40    	brk	#0xc472
+182b8437c: aa1003f8    	mov	x24, x16
+182b84380: aa0803f0    	mov	x16, x8
+182b84384: aa0903f1    	mov	x17, x9
+182b84388: f2e5c7f1    	movk	x17, #0x2e3f, lsl #48
+182b8438c: dac11a30    	autda	x16, x17
+182b84390: f9402213    	ldr	x19, [x16, #0x40]
+182b84394: aa1303e9    	mov	x9, x19
+182b84398: b02facf1    	adrp	x17, 0x1e2121000 <_xpc_uint64_get_value+0x1e2121000>
+182b8439c: 91038231    	add	x17, x17, #0xe0
+182b843a0: f9400230    	ldr	x16, [x17]
+182b843a4: d73f0a11    	blraa	x16, x17
+182b843a8: 910003e8    	mov	x8, sp
+182b843ac: 91003e69    	add	x9, x19, #0xf
+182b843b0: 927ced29    	and	x9, x9, #0xfffffffffffffff0
+182b843b4: cb09011b    	sub	x27, x8, x9
+182b843b8: 9100037f    	mov	sp, x27
+182b843bc: aa1b03e8    	mov	x8, x27
+182b843c0: a974d3a0    	ldp	x0, x20, [x29, #-0xb8]
+182b843c4: aa1c03e1    	mov	x1, x28
+182b843c8: 9553e47e    	bl	0x18807d5c0 <_objc_msgSend$zeroingContainer+0x537ed40>
+182b843cc: f85103a8    	ldur	x8, [x29, #-0xf0]
+182b843d0: f8450114    	ldur	x20, [x8, #0x50]
+182b843d4: f9400a88    	ldr	x8, [x20, #0x10]
+182b843d8: b4000988    	cbz	x8, 0x182b84508 <___swift_allocate_value_buffer+0x4484>
+182b843dc: aa1403e0    	mov	x0, x20
+182b843e0: 9553cd30    	bl	0x1880778a0 <_objc_msgSend$zeroingContainer+0x5379020>
+182b843e4: aa1b03e0    	mov	x0, x27
+182b843e8: 97ff93ca    	bl	0x182b69310 <___swift_project_boxed_opaque_existential_2+0x6c08>
+182b843ec: 360008a1    	tbz	w1, #0x0, 0x182b84500 <___swift_allocate_value_buffer+0x447c>
+182b843f0: f81283b3    	stur	x19, [x29, #-0xd8]
+182b843f4: f9401e88    	ldr	x8, [x20, #0x38]
+182b843f8: f8607915    	ldr	x21, [x8, x0, lsl #3]
+182b843fc: f8408f13    	ldr	x19, [x24, #0x8]!
+182b84400: aa1803e8    	mov	x8, x24
+182b84404: f2e09f08    	movk	x8, #0x4f8, lsl #48
+182b84408: f81183a8    	stur	x8, [x29, #-0xe8]
+182b8440c: aa1503e0    	mov	x0, x21
+182b84410: 9553cd24    	bl	0x1880778a0 <_objc_msgSend$zeroingContainer+0x5379020>
+182b84414: aa1b03e0    	mov	x0, x27
+182b84418: f85383a1    	ldur	x1, [x29, #-0xc8]
+182b8441c: f81203b3    	stur	x19, [x29, #-0xe0]
+182b84420: aa1803f1    	mov	x17, x24
+182b84424: f2e09f11    	movk	x17, #0x4f8, lsl #48
+182b84428: d73f0a71    	blraa	x19, x17
+182b8442c: aa1403e0    	mov	x0, x20
+182b84430: 9553cd14    	bl	0x188077880 <_objc_msgSend$zeroingContainer+0x5379000>
+182b84434: 910002df    	mov	sp, x22
+182b84438: f81303b5    	stur	x21, [x29, #-0xd0]
+182b8443c: f9400ab5    	ldr	x21, [x21, #0x10]
+182b84440: b4000735    	cbz	x21, 0x182b84524 <___swift_allocate_value_buffer+0x44a0>
+182b84444: d2800019    	mov	x25, #0x0               ; =0
+182b84448: f85303a8    	ldur	x8, [x29, #-0xd0]
+182b8444c: 91008108    	add	x8, x8, #0x20
+182b84450: f81583a8    	stur	x8, [x29, #-0xa8]
+182b84454: 14000004    	b	0x182b84464 <___swift_allocate_value_buffer+0x43e0>
+182b84458: 91000739    	add	x25, x25, #0x1
+182b8445c: f10006b5    	subs	x21, x21, #0x1
+182b84460: 54000620    	b.eq	0x182b84524 <___swift_allocate_value_buffer+0x44a0>
+182b84464: f85583a9    	ldur	x9, [x29, #-0xa8]
+182b84468: 8b191128    	add	x8, x9, x25, lsl #4
+182b8446c: a940611b    	ldp	x27, x24, [x8]
+182b84470: aa1b03e0    	mov	x0, x27
+182b84474: 9553cdcb    	bl	0x188077ba0 <_objc_msgSend$zeroingContainer+0x5379320>
+182b84478: aa0003fc    	mov	x28, x0
+182b8447c: aa1803f7    	mov	x23, x24
+182b84480: f8408efa    	ldr	x26, [x23, #0x8]!
+182b84484: aa1b03f4    	mov	x20, x27
+182b84488: aa1803e1    	mov	x1, x24
+182b8448c: aa1703f1    	mov	x17, x23
+182b84490: f2f66511    	movk	x17, #0xb328, lsl #48
+182b84494: d73f0b51    	blraa	x26, x17
+182b84498: aa0003f4    	mov	x20, x0
+182b8449c: 9553e389    	bl	0x18807d2c0 <_objc_msgSend$zeroingContainer+0x537ea40>
+182b844a0: aa0003f6    	mov	x22, x0
+182b844a4: aa0103f3    	mov	x19, x1
+182b844a8: aa1403e0    	mov	x0, x20
+182b844ac: 9553ce11    	bl	0x188077cf0 <_objc_msgSend$zeroingContainer+0x5379470>
+182b844b0: b4fffd56    	cbz	x22, 0x182b84458 <___swift_allocate_value_buffer+0x43d4>
+182b844b4: f2f66517    	movk	x23, #0xb328, lsl #48
+182b844b8: aa1603e0    	mov	x0, x22
+182b844bc: 9553cdb9    	bl	0x188077ba0 <_objc_msgSend$zeroingContainer+0x5379320>
+182b844c0: f81603b3    	stur	x19, [x29, #-0xa0]
+182b844c4: aa0003f3    	mov	x19, x0
+182b844c8: aa1b03f4    	mov	x20, x27
+182b844cc: aa1c03e0    	mov	x0, x28
+182b844d0: aa1803e1    	mov	x1, x24
+182b844d4: d73f0b57    	blraa	x26, x23
+182b844d8: aa0003f7    	mov	x23, x0
+182b844dc: aa1603f4    	mov	x20, x22
+182b844e0: aa1303e1    	mov	x1, x19
+182b844e4: f85603a2    	ldur	x2, [x29, #-0xa0]
+182b844e8: 9553e412    	bl	0x18807d530 <_objc_msgSend$zeroingContainer+0x537ecb0>
+182b844ec: aa1603e0    	mov	x0, x22
+182b844f0: 9553ce50    	bl	0x188077e30 <_objc_msgSend$zeroingContainer+0x53795b0>
+182b844f4: aa1703e0    	mov	x0, x23
+182b844f8: 9553cdfe    	bl	0x188077cf0 <_objc_msgSend$zeroingContainer+0x5379470>
+182b844fc: 17ffffd7    	b	0x182b84458 <___swift_allocate_value_buffer+0x43d4>
+182b84500: aa1403e0    	mov	x0, x20
+182b84504: 9553ccdf    	bl	0x188077880 <_objc_msgSend$zeroingContainer+0x5379000>
+182b84508: f8408f08    	ldr	x8, [x24, #0x8]!
+182b8450c: aa1b03e0    	mov	x0, x27
+182b84510: f85383a1    	ldur	x1, [x29, #-0xc8]
+182b84514: aa1803f1    	mov	x17, x24
+182b84518: f2e09f11    	movk	x17, #0x4f8, lsl #48
+182b8451c: d73f0911    	blraa	x8, x17
+182b84520: 14000025    	b	0x182b845b4 <___swift_allocate_value_buffer+0x4530>
+182b84524: f85303a0    	ldur	x0, [x29, #-0xd0]
+182b84528: 9553ccd6    	bl	0x188077880 <_objc_msgSend$zeroingContainer+0x5379000>
+182b8452c: 910003f6    	mov	x22, sp
+182b84530: f85283ac    	ldur	x12, [x29, #-0xd8]
+182b84534: aa0c03e9    	mov	x9, x12
+182b84538: b02facf1    	adrp	x17, 0x1e2121000 <_xpc_uint64_get_value+0x1e2121000>
+182b8453c: 91038231    	add	x17, x17, #0xe0
+182b84540: f9400230    	ldr	x16, [x17]
+182b84544: d73f0a11    	blraa	x16, x17
+182b84548: 910003e8    	mov	x8, sp
+182b8454c: 91003d89    	add	x9, x12, #0xf
+182b84550: 927ced29    	and	x9, x9, #0xfffffffffffffff0
+182b84554: cb090113    	sub	x19, x8, x9
+182b84558: 9100027f    	mov	sp, x19
+182b8455c: aa1303e8    	mov	x8, x19
+182b84560: a974d3a0    	ldp	x0, x20, [x29, #-0xb8]
+182b84564: f85403a1    	ldur	x1, [x29, #-0xc0]
+182b84568: 9553e416    	bl	0x18807d5c0 <_objc_msgSend$zeroingContainer+0x537ed40>
+182b8456c: f85103b4    	ldur	x20, [x29, #-0xf0]
+182b84570: 91014280    	add	x0, x20, #0x50
+182b84574: d10263a1    	sub	x1, x29, #0x98
+182b84578: 52800422    	mov	w2, #0x21               ; =33
+182b8457c: d2800003    	mov	x3, #0x0                ; =0
+182b84580: 9553dd24    	bl	0x18807ba10 <_objc_msgSend$zeroingContainer+0x537d190>
+182b84584: 91014294    	add	x20, x20, #0x50
+182b84588: aa1303e0    	mov	x0, x19
+182b8458c: 940170a2    	bl	0x182be0814 <___swift_closure_destructor.69+0x944>
+182b84590: aa0003f4    	mov	x20, x0
+182b84594: d10263a0    	sub	x0, x29, #0x98
+182b84598: 9553dd22    	bl	0x18807ba20 <_objc_msgSend$zeroingContainer+0x537d1a0>
+182b8459c: aa1403e0    	mov	x0, x20
+182b845a0: 9553ccb8    	bl	0x188077880 <_objc_msgSend$zeroingContainer+0x5379000>
+182b845a4: aa1303e0    	mov	x0, x19
+182b845a8: f85383a1    	ldur	x1, [x29, #-0xc8]
+182b845ac: a971a3a9    	ldp	x9, x8, [x29, #-0xe8]
+182b845b0: d73f0909    	blraa	x8, x9
+182b845b4: 910002df    	mov	sp, x22
+182b845b8: d10143bf    	sub	sp, x29, #0x50
+182b845bc: a9457bfd    	ldp	x29, x30, [sp, #0x50]
+182b845c0: a9444ff4    	ldp	x20, x19, [sp, #0x40]
+182b845c4: a94357f6    	ldp	x22, x21, [sp, #0x30]
+182b845c8: a9425ff8    	ldp	x24, x23, [sp, #0x20]
+182b845cc: a94167fa    	ldp	x26, x25, [sp, #0x10]
+182b845d0: a8c66ffc    	ldp	x28, x27, [sp], #0x60
+182b845d4: d65f0fff    	retab
+182b845d8: d4200020    	brk	#0x1
+182b845dc: d4200020    	brk	#0x1
+182b845e0: d4200020    	brk	#0x1
+
+== dispatch: 26B118 0x182b83cc0 size 2384 ==
+COMMAND /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/llvm-objdump --disassemble --start-address=0x182b83cc0 --stop-address=0x182b84610 /Users/barut/Desktop/macOS-API-Research/snapshots/27.2-26B118-arm64e/Binaries/SkyLight
+
+/Users/barut/Desktop/macOS-API-Research/snapshots/27.2-26B118-arm64e/Binaries/SkyLight:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+0000000182b800b4 <___swift_allocate_value_buffer>:
+182b83cc0: d503237f    	pacibsp
+182b83cc4: a9ba6ffc    	stp	x28, x27, [sp, #-0x60]!
+182b83cc8: a90167fa    	stp	x26, x25, [sp, #0x10]
+182b83ccc: a9025ff8    	stp	x24, x23, [sp, #0x20]
+182b83cd0: a90357f6    	stp	x22, x21, [sp, #0x30]
+182b83cd4: a9044ff4    	stp	x20, x19, [sp, #0x40]
+182b83cd8: a9057bfd    	stp	x29, x30, [sp, #0x50]
+182b83cdc: 910143fd    	add	x29, sp, #0x50
+182b83ce0: d102c3ff    	sub	sp, sp, #0xb0
+182b83ce4: aa1403fb    	mov	x27, x20
+182b83ce8: b810c3a3    	stur	w3, [x29, #-0xf4]
+182b83cec: f81103a2    	stur	x2, [x29, #-0xf0]
+182b83cf0: aa0103f5    	mov	x21, x1
+182b83cf4: aa0003f7    	mov	x23, x0
+182b83cf8: d2800000    	mov	x0, #0x0                ; =0
+182b83cfc: 9553e3cd    	bl	0x18807cc30 <_objc_msgSend$zeroingContainer+0x537e390>
+182b83d00: aa0003fa    	mov	x26, x0
+182b83d04: aa0003e9    	mov	x9, x0
+182b83d08: f85f8d28    	ldr	x8, [x9, #-0x8]!
+182b83d0c: aa0803f0    	mov	x16, x8
+182b83d10: aa0903f1    	mov	x17, x9
+182b83d14: f2e5c7f1    	movk	x17, #0x2e3f, lsl #48
+182b83d18: dac11a30    	autda	x16, x17
+182b83d1c: aa1003f1    	mov	x17, x16
+182b83d20: dac147f1    	xpacd	x17
+182b83d24: eb11021f    	cmp	x16, x17
+182b83d28: 54000040    	b.eq	0x182b83d30 <___swift_allocate_value_buffer+0x3c7c>
+182b83d2c: d4388e40    	brk	#0xc472
+182b83d30: aa1003fc    	mov	x28, x16
+182b83d34: aa0803f0    	mov	x16, x8
+182b83d38: aa0903f1    	mov	x17, x9
+182b83d3c: f2e5c7f1    	movk	x17, #0x2e3f, lsl #48
+182b83d40: dac11a30    	autda	x16, x17
+182b83d44: f9402213    	ldr	x19, [x16, #0x40]
+182b83d48: aa1303e9    	mov	x9, x19
+182b83d4c: b02facb1    	adrp	x17, 0x1e2118000 <_xpc_uint64_get_value+0x1e2118000>
+182b83d50: 912ec231    	add	x17, x17, #0xbb0
+182b83d54: f9400230    	ldr	x16, [x17]
+182b83d58: d73f0a11    	blraa	x16, x17
+182b83d5c: 910003e8    	mov	x8, sp
+182b83d60: 91003e69    	add	x9, x19, #0xf
+182b83d64: 927ced38    	and	x24, x9, #0xfffffffffffffff0
+182b83d68: cb180116    	sub	x22, x8, x24
+182b83d6c: 910002df    	mov	sp, x22
+182b83d70: d2800000    	mov	x0, #0x0                ; =0
+182b83d74: 9553e3c7    	bl	0x18807cc90 <_objc_msgSend$zeroingContainer+0x537e3f0>
+182b83d78: aa0003f9    	mov	x25, x0
+182b83d7c: d0342d20    	adrp	x0, 0x1eb129000 <__OBJC_PROTOCOL_$_NSObject+0x3b0>
+182b83d80: 91178000    	add	x0, x0, #0x5e0
+182b83d84: f02fac41    	adrp	x1, 0x1e210e000 <_xpc_uint64_get_value+0x1e210e000>
+182b83d88: f9422021    	ldr	x1, [x1, #0x440]
+182b83d8c: f02fac42    	adrp	x2, 0x1e210e000 <_xpc_uint64_get_value+0x1e210e000>
+182b83d90: f9421c42    	ldr	x2, [x2, #0x438]
+182b83d94: 94003b5d    	bl	0x182b92b08 <___swift__destructor.106+0x40>
+182b83d98: aa0003e1    	mov	x1, x0
+182b83d9c: aa1603e8    	mov	x8, x22
+182b83da0: aa1703f4    	mov	x20, x23
+182b83da4: aa1903e0    	mov	x0, x25
+182b83da8: f81403a1    	stur	x1, [x29, #-0xc0]
+182b83dac: 9553e609    	bl	0x18807d5d0 <_objc_msgSend$zeroingContainer+0x537ed30>
+182b83db0: f81303b3    	stur	x19, [x29, #-0xd0]
+182b83db4: aa1303e9    	mov	x9, x19
+182b83db8: b02facb1    	adrp	x17, 0x1e2118000 <_xpc_uint64_get_value+0x1e2118000>
+182b83dbc: 912ec231    	add	x17, x17, #0xbb0
+182b83dc0: f9400230    	ldr	x16, [x17]
+182b83dc4: d73f0a11    	blraa	x16, x17
+182b83dc8: 910003e8    	mov	x8, sp
+182b83dcc: f81183b8    	stur	x24, [x29, #-0xe8]
+182b83dd0: cb180114    	sub	x20, x8, x24
+182b83dd4: 9100029f    	mov	sp, x20
+182b83dd8: f02eb088    	adrp	x8, 0x1e0196000 <_objc_msgSend$zeroingContainer+0x5d497760>
+182b83ddc: f940f508    	ldr	x8, [x8, #0x1e8]
+182b83de0: b9400101    	ldr	w1, [x8]
+182b83de4: aa1c03e8    	mov	x8, x28
+182b83de8: f8468d09    	ldr	x9, [x8, #0x68]!
+182b83dec: aa1403e0    	mov	x0, x20
+182b83df0: aa1a03e2    	mov	x2, x26
+182b83df4: f81603a8    	stur	x8, [x29, #-0xa0]
+182b83df8: f81203a9    	stur	x9, [x29, #-0xe0]
+182b83dfc: aa0803f1    	mov	x17, x8
+182b83e00: f2f65c91    	movk	x17, #0xb2e4, lsl #48
+182b83e04: d73f0931    	blraa	x9, x17
+182b83e08: aa1603e0    	mov	x0, x22
+182b83e0c: aa1403e1    	mov	x1, x20
+182b83e10: 9553e384    	bl	0x18807cc20 <_objc_msgSend$zeroingContainer+0x537e380>
+182b83e14: aa0003f3    	mov	x19, x0
+182b83e18: f8408f98    	ldr	x24, [x28, #0x8]!
+182b83e1c: aa1403e0    	mov	x0, x20
+182b83e20: aa1a03e1    	mov	x1, x26
+182b83e24: aa1c03f1    	mov	x17, x28
+182b83e28: f2e09f11    	movk	x17, #0x4f8, lsl #48
+182b83e2c: d73f0b11    	blraa	x24, x17
+182b83e30: aa1603e0    	mov	x0, x22
+182b83e34: f81583ba    	stur	x26, [x29, #-0xa8]
+182b83e38: aa1a03e1    	mov	x1, x26
+182b83e3c: f81383bc    	stur	x28, [x29, #-0xc8]
+182b83e40: f81283b8    	stur	x24, [x29, #-0xd8]
+182b83e44: aa1c03f1    	mov	x17, x28
+182b83e48: f2e09f11    	movk	x17, #0x4f8, lsl #48
+182b83e4c: d73f0b11    	blraa	x24, x17
+182b83e50: a934dfb9    	stp	x25, x23, [x29, #-0xb8]
+182b83e54: 36000e73    	tbz	w19, #0x0, 0x182b84020 <___swift_allocate_value_buffer+0x3f6c>
+182b83e58: b4000e55    	cbz	x21, 0x182b84020 <___swift_allocate_value_buffer+0x3f6c>
+182b83e5c: b850c3a8    	ldur	w8, [x29, #-0xf4]
+182b83e60: 12000103    	and	w3, w8, #0x1
+182b83e64: aa1703e0    	mov	x0, x23
+182b83e68: aa1503e1    	mov	x1, x21
+182b83e6c: f85103a2    	ldur	x2, [x29, #-0xf0]
+182b83e70: aa1b03e4    	mov	x4, x27
+182b83e74: 94002e47    	bl	0x182b8f790 <___swift_allocate_value_buffer+0xf6dc>
+182b83e78: b4000d40    	cbz	x0, 0x182b84020 <___swift_allocate_value_buffer+0x3f6c>
+182b83e7c: aa0003fc    	mov	x28, x0
+182b83e80: f9400817    	ldr	x23, [x0, #0x10]
+182b83e84: b40004b7    	cbz	x23, 0x182b83f18 <___swift_allocate_value_buffer+0x3e64>
+182b83e88: d2800019    	mov	x25, #0x0               ; =0
+182b83e8c: 9100839a    	add	x26, x28, #0x20
+182b83e90: f9400b88    	ldr	x8, [x28, #0x10]
+182b83e94: eb08033f    	cmp	x25, x8
+182b83e98: 54003b62    	b.hs	0x182b84604 <___swift_allocate_value_buffer+0x4550>
+182b83e9c: 8b191348    	add	x8, x26, x25, lsl #4
+182b83ea0: a9405918    	ldp	x24, x22, [x8]
+182b83ea4: aa1803e0    	mov	x0, x24
+182b83ea8: 9553cfea    	bl	0x188077e50 <_objc_msgSend$zeroingContainer+0x53795b0>
+182b83eac: aa1503e0    	mov	x0, x21
+182b83eb0: 97fa0dd6    	bl	0x182a07608 <_CGXWindowGetGestureContainer>
+182b83eb4: b4003aa0    	cbz	x0, 0x182b84608 <___swift_allocate_value_buffer+0x4554>
+182b83eb8: 91000739    	add	x25, x25, #0x1
+182b83ebc: 9553ab09    	bl	0x18806eae0 <_objc_msgSend$zeroingContainer+0x5370240>
+182b83ec0: aa0003f3    	mov	x19, x0
+182b83ec4: aa1803e0    	mov	x0, x24
+182b83ec8: 9553cf36    	bl	0x188077ba0 <_objc_msgSend$zeroingContainer+0x5379300>
+182b83ecc: aa1603e8    	mov	x8, x22
+182b83ed0: f8408d09    	ldr	x9, [x8, #0x8]!
+182b83ed4: aa1803f4    	mov	x20, x24
+182b83ed8: aa1603e1    	mov	x1, x22
+182b83edc: aa0803f1    	mov	x17, x8
+182b83ee0: f2f66511    	movk	x17, #0xb328, lsl #48
+182b83ee4: d73f0931    	blraa	x9, x17
+182b83ee8: aa0003f6    	mov	x22, x0
+182b83eec: 52800021    	mov	w1, #0x1                ; =1
+182b83ef0: aa1303f4    	mov	x20, x19
+182b83ef4: 940150bd    	bl	0x182bd81e8 <_WSTouchCursorStateActionForMouseEvent+0x10>
+182b83ef8: aa1803e0    	mov	x0, x24
+182b83efc: 9553cfcd    	bl	0x188077e30 <_objc_msgSend$zeroingContainer+0x5379590>
+182b83f00: aa1303e0    	mov	x0, x19
+182b83f04: 9553aaf3    	bl	0x18806ead0 <_objc_msgSend$zeroingContainer+0x5370230>
+182b83f08: aa1603e0    	mov	x0, x22
+182b83f0c: 9553cf79    	bl	0x188077cf0 <_objc_msgSend$zeroingContainer+0x5379450>
+182b83f10: eb1902ff    	cmp	x23, x25
+182b83f14: 54fffbe1    	b.ne	0x182b83e90 <___swift_allocate_value_buffer+0x3ddc>
+182b83f18: d2800000    	mov	x0, #0x0                ; =0
+182b83f1c: 9553e5bd    	bl	0x18807d610 <_objc_msgSend$zeroingContainer+0x537ed70>
+182b83f20: aa0003f5    	mov	x21, x0
+182b83f24: 910003f6    	mov	x22, sp
+182b83f28: aa0003e9    	mov	x9, x0
+182b83f2c: f85f8d28    	ldr	x8, [x9, #-0x8]!
+182b83f30: aa0803f0    	mov	x16, x8
+182b83f34: aa0903f1    	mov	x17, x9
+182b83f38: f2e5c7f1    	movk	x17, #0x2e3f, lsl #48
+182b83f3c: dac11a30    	autda	x16, x17
+182b83f40: aa1003f1    	mov	x17, x16
+182b83f44: dac147f1    	xpacd	x17
+182b83f48: eb11021f    	cmp	x16, x17
+182b83f4c: 54000040    	b.eq	0x182b83f54 <___swift_allocate_value_buffer+0x3ea0>
+182b83f50: d4388e40    	brk	#0xc472
+182b83f54: aa1003f8    	mov	x24, x16
+182b83f58: aa0803f0    	mov	x16, x8
+182b83f5c: aa0903f1    	mov	x17, x9
+182b83f60: f2e5c7f1    	movk	x17, #0x2e3f, lsl #48
+182b83f64: dac11a30    	autda	x16, x17
+182b83f68: f9402208    	ldr	x8, [x16, #0x40]
+182b83f6c: aa0803e9    	mov	x9, x8
+182b83f70: b02facb1    	adrp	x17, 0x1e2118000 <_xpc_uint64_get_value+0x1e2118000>
+182b83f74: 912ec231    	add	x17, x17, #0xbb0
+182b83f78: f9400230    	ldr	x16, [x17]
+182b83f7c: d73f0a11    	blraa	x16, x17
+182b83f80: 910003e9    	mov	x9, sp
+182b83f84: 91003d08    	add	x8, x8, #0xf
+182b83f88: 927ced08    	and	x8, x8, #0xfffffffffffffff0
+182b83f8c: cb080133    	sub	x19, x9, x8
+182b83f90: 9100027f    	mov	sp, x19
+182b83f94: aa1303e8    	mov	x8, x19
+182b83f98: a974dfb9    	ldp	x25, x23, [x29, #-0xb8]
+182b83f9c: aa1703f4    	mov	x20, x23
+182b83fa0: aa1903e0    	mov	x0, x25
+182b83fa4: f85403a1    	ldur	x1, [x29, #-0xc0]
+182b83fa8: 9553e586    	bl	0x18807d5c0 <_objc_msgSend$zeroingContainer+0x537ed20>
+182b83fac: 91014360    	add	x0, x27, #0x50
+182b83fb0: d101c3a1    	sub	x1, x29, #0x70
+182b83fb4: 52800422    	mov	w2, #0x21               ; =33
+182b83fb8: d2800003    	mov	x3, #0x0                ; =0
+182b83fbc: 9553de95    	bl	0x18807ba10 <_objc_msgSend$zeroingContainer+0x537d170>
+182b83fc0: aa1c03e0    	mov	x0, x28
+182b83fc4: 9553ce37    	bl	0x1880778a0 <_objc_msgSend$zeroingContainer+0x5379000>
+182b83fc8: f9402b60    	ldr	x0, [x27, #0x50]
+182b83fcc: 9553cf39    	bl	0x188077cb0 <_objc_msgSend$zeroingContainer+0x5379410>
+182b83fd0: aa0003e2    	mov	x2, x0
+182b83fd4: f9402b68    	ldr	x8, [x27, #0x50]
+182b83fd8: f81683a8    	stur	x8, [x29, #-0x98]
+182b83fdc: d10263b4    	sub	x20, x29, #0x98
+182b83fe0: aa1c03e0    	mov	x0, x28
+182b83fe4: aa1303e1    	mov	x1, x19
+182b83fe8: 97ffba07    	bl	0x182b72804 <___swift_project_boxed_opaque_existential_2+0x100cc>
+182b83fec: aa1c03e0    	mov	x0, x28
+182b83ff0: 9553ce24    	bl	0x188077880 <_objc_msgSend$zeroingContainer+0x5378fe0>
+182b83ff4: f8408f08    	ldr	x8, [x24, #0x8]!
+182b83ff8: aa1303e0    	mov	x0, x19
+182b83ffc: aa1503e1    	mov	x1, x21
+182b84000: aa1803f1    	mov	x17, x24
+182b84004: f2e09f11    	movk	x17, #0x4f8, lsl #48
+182b84008: d73f0911    	blraa	x8, x17
+182b8400c: f85683a8    	ldur	x8, [x29, #-0x98]
+182b84010: f9002b68    	str	x8, [x27, #0x50]
+182b84014: d101c3a0    	sub	x0, x29, #0x70
+182b84018: 9553de82    	bl	0x18807ba20 <_objc_msgSend$zeroingContainer+0x537d180>
+182b8401c: 910002df    	mov	sp, x22
+182b84020: f85603a8    	ldur	x8, [x29, #-0xa0]
+182b84024: f2f65c88    	movk	x8, #0xb2e4, lsl #48
+182b84028: f81603a8    	stur	x8, [x29, #-0xa0]
+182b8402c: f85383bc    	ldur	x28, [x29, #-0xc8]
+182b84030: f2e09f1c    	movk	x28, #0x4f8, lsl #48
+182b84034: 91014360    	add	x0, x27, #0x50
+182b84038: d101c3a1    	sub	x1, x29, #0x70
+182b8403c: d2800002    	mov	x2, #0x0                ; =0
+182b84040: d2800003    	mov	x3, #0x0                ; =0
+182b84044: 9553de73    	bl	0x18807ba10 <_objc_msgSend$zeroingContainer+0x537d170>
+182b84048: f9402b73    	ldr	x19, [x27, #0x50]
+182b8404c: aa1303e0    	mov	x0, x19
+182b84050: 9553ce14    	bl	0x1880778a0 <_objc_msgSend$zeroingContainer+0x5379000>
+182b84054: d2800015    	mov	x21, #0x0               ; =0
+182b84058: 94000d20    	bl	0x182b874d8 <___swift_allocate_value_buffer+0x7424>
+182b8405c: aa0003f5    	mov	x21, x0
+182b84060: f81383a0    	stur	x0, [x29, #-0xc8]
+182b84064: aa1303e0    	mov	x0, x19
+182b84068: 9553ce06    	bl	0x188077880 <_objc_msgSend$zeroingContainer+0x5378fe0>
+182b8406c: f81103bb    	stur	x27, [x29, #-0xf0]
+182b84070: f9403374    	ldr	x20, [x27, #0x60]
+182b84074: b0342d20    	adrp	x0, 0x1eb129000 <__OBJC_PROTOCOL_$_NSObject+0x3b0>
+182b84078: 9117a000    	add	x0, x0, #0x5e8
+182b8407c: d0000501    	adrp	x1, 0x182c26000 <_type_layout_string 8SkyLight22SLSMenuBarAgentManagerC04MenuD7MetricsV0gD0V19ProcessSerialNumber33_3BBBC4E85988A730A1C165FAC3D4F81BLLV+0xa78>
+182b84080: 912ea021    	add	x1, x1, #0xba8
+182b84084: 97ff7556    	bl	0x182b615dc <___swift_instantiateConcreteTypeFromMangledNameV2>
+182b84088: aa1903e9    	mov	x9, x25
+182b8408c: f85f8d28    	ldr	x8, [x9, #-0x8]!
+182b84090: aa0803f0    	mov	x16, x8
+182b84094: aa0903f1    	mov	x17, x9
+182b84098: f2e5c7f1    	movk	x17, #0x2e3f, lsl #48
+182b8409c: dac11a30    	autda	x16, x17
+182b840a0: aa1003f1    	mov	x17, x16
+182b840a4: dac147f1    	xpacd	x17
+182b840a8: eb11021f    	cmp	x16, x17
+182b840ac: 54000040    	b.eq	0x182b840b4 <___swift_allocate_value_buffer+0x4000>
+182b840b0: d4388e40    	brk	#0xc472
+182b840b4: aa1003f3    	mov	x19, x16
+182b840b8: aa0803f0    	mov	x16, x8
+182b840bc: aa0903f1    	mov	x17, x9
+182b840c0: f2e5c7f1    	movk	x17, #0x2e3f, lsl #48
+182b840c4: dac11a30    	autda	x16, x17
+182b840c8: f9402608    	ldr	x8, [x16, #0x48]
+182b840cc: 39414269    	ldrb	w9, [x19, #0x50]
+182b840d0: 9100812a    	add	x10, x9, #0x20
+182b840d4: 8a290156    	bic	x22, x10, x9
+182b840d8: 8b0802c1    	add	x1, x22, x8
+182b840dc: b2400922    	orr	x2, x9, #0x7
+182b840e0: 9553cdd0    	bl	0x188077820 <_objc_msgSend$zeroingContainer+0x5378f80>
+182b840e4: aa0003f8    	mov	x24, x0
+182b840e8: 90000548    	adrp	x8, 0x182c2c000 <_type_layout_string 7PKGCore24WindowInteractionSessionC11OutputEventO24BeginTiledSpaceDragStateV+0xf88>
+182b840ec: 3dc36500    	ldr	q0, [x8, #0xd90]
+182b840f0: 3d800400    	str	q0, [x0, #0x10]
+182b840f4: 8b160300    	add	x0, x24, x22
+182b840f8: f8410e68    	ldr	x8, [x19, #0x10]!
+182b840fc: aa1703e1    	mov	x1, x23
+182b84100: aa1903e2    	mov	x2, x25
+182b84104: aa1303f1    	mov	x17, x19
+182b84108: f2fc7751    	movk	x17, #0xe3ba, lsl #48
+182b8410c: d73f0911    	blraa	x8, x17
+182b84110: f81683b8    	stur	x24, [x29, #-0x98]
+182b84114: f81803b5    	stur	x21, [x29, #-0x80]
+182b84118: b0342d33    	adrp	x19, 0x1eb129000 <__OBJC_PROTOCOL_$_NSObject+0x3b0>
+182b8411c: 9117c273    	add	x19, x19, #0x5f0
+182b84120: d0000516    	adrp	x22, 0x182c26000 <_type_layout_string 8SkyLight22SLSMenuBarAgentManagerC04MenuD7MetricsV0gD0V19ProcessSerialNumber33_3BBBC4E85988A730A1C165FAC3D4F81BLLV+0xa78>
+182b84124: 912ec2d6    	add	x22, x22, #0xbb0
+182b84128: aa1303e0    	mov	x0, x19
+182b8412c: aa1603e1    	mov	x1, x22
+182b84130: 97ff752b    	bl	0x182b615dc <___swift_instantiateConcreteTypeFromMangledNameV2>
+182b84134: aa0003f5    	mov	x21, x0
+182b84138: b0342d37    	adrp	x23, 0x1eb129000 <__OBJC_PROTOCOL_$_NSObject+0x3b0>
+182b8413c: 9117e2f7    	add	x23, x23, #0x5f8
+182b84140: d000051b    	adrp	x27, 0x182c26000 <_type_layout_string 8SkyLight22SLSMenuBarAgentManagerC04MenuD7MetricsV0gD0V19ProcessSerialNumber33_3BBBC4E85988A730A1C165FAC3D4F81BLLV+0xa78>
+182b84144: 912ee37b    	add	x27, x27, #0xbb8
+182b84148: aa1703e0    	mov	x0, x23
+182b8414c: aa1b03e1    	mov	x1, x27
+182b84150: 97ff7523    	bl	0x182b615dc <___swift_instantiateConcreteTypeFromMangledNameV2>
+182b84154: aa0003f9    	mov	x25, x0
+182b84158: b0342d20    	adrp	x0, 0x1eb129000 <__OBJC_PROTOCOL_$_NSObject+0x3b0>
+182b8415c: 91180000    	add	x0, x0, #0x600
+182b84160: b02eb1f0    	adrp	x16, 0x1e01c1000 <_objc_msgSend$zeroingContainer+0x5d4c2760>
+182b84164: f9430210    	ldr	x16, [x16, #0x600]
+182b84168: d298dd71    	mov	x17, #0xc6eb            ; =50923
+182b8416c: dac10a30    	pacda	x16, x17
+182b84170: aa1003fa    	mov	x26, x16
+182b84174: aa1303e1    	mov	x1, x19
+182b84178: aa1603e2    	mov	x2, x22
+182b8417c: aa1003e3    	mov	x3, x16
+182b84180: 94003a18    	bl	0x182b929e0 <___swift_allocate_boxed_opaque_existential_1+0x64>
+182b84184: aa0003f3    	mov	x19, x0
+182b84188: b0342d20    	adrp	x0, 0x1eb129000 <__OBJC_PROTOCOL_$_NSObject+0x3b0>
+182b8418c: 91182000    	add	x0, x0, #0x608
+182b84190: aa1703e1    	mov	x1, x23
+182b84194: aa1b03e2    	mov	x2, x27
+182b84198: aa1c03fb    	mov	x27, x28
+182b8419c: aa1a03e3    	mov	x3, x26
+182b841a0: f85483b7    	ldur	x23, [x29, #-0xb8]
+182b841a4: 94003a0f    	bl	0x182b929e0 <___swift_allocate_boxed_opaque_existential_1+0x64>
+182b841a8: a9bf03f3    	stp	x19, x0, [sp, #-0x10]!
+182b841ac: d28ecca2    	mov	x2, #0x7665             ; =30309
+182b841b0: f2adcca2    	movk	x2, #0x6e65, lsl #16
+182b841b4: f2ce6e82    	movk	x2, #0x7374, lsl #32
+182b841b8: d10263a0    	sub	x0, x29, #0x98
+182b841bc: d10203a1    	sub	x1, x29, #0x80
+182b841c0: d2fcc003    	mov	x3, #-0x1a00000000000000 ; =-1873497444986126336
+182b841c4: aa1703e4    	mov	x4, x23
+182b841c8: aa1503e5    	mov	x5, x21
+182b841cc: aa1903e6    	mov	x6, x25
+182b841d0: f85403bc    	ldur	x28, [x29, #-0xc0]
+182b841d4: aa1c03e7    	mov	x7, x28
+182b841d8: 9553e48e    	bl	0x18807d410 <_objc_msgSend$zeroingContainer+0x537eb70>
+182b841dc: 910043ff    	add	sp, sp, #0x10
+182b841e0: f85383a0    	ldur	x0, [x29, #-0xc8]
+182b841e4: 9553cda7    	bl	0x188077880 <_objc_msgSend$zeroingContainer+0x5378fe0>
+182b841e8: aa1803e0    	mov	x0, x24
+182b841ec: 9553cec1    	bl	0x188077cf0 <_objc_msgSend$zeroingContainer+0x5379450>
+182b841f0: 910003f6    	mov	x22, sp
+182b841f4: f85303b9    	ldur	x25, [x29, #-0xd0]
+182b841f8: aa1903e9    	mov	x9, x25
+182b841fc: 902facb1    	adrp	x17, 0x1e2118000 <_xpc_uint64_get_value+0x1e2118000>
+182b84200: 912ec231    	add	x17, x17, #0xbb0
+182b84204: f9400230    	ldr	x16, [x17]
+182b84208: d73f0a11    	blraa	x16, x17
+182b8420c: 910003e8    	mov	x8, sp
+182b84210: f85183b5    	ldur	x21, [x29, #-0xe8]
+182b84214: cb150113    	sub	x19, x8, x21
+182b84218: 9100027f    	mov	sp, x19
+182b8421c: aa1303e8    	mov	x8, x19
+182b84220: f85503b4    	ldur	x20, [x29, #-0xb0]
+182b84224: aa1703e0    	mov	x0, x23
+182b84228: aa1c03e1    	mov	x1, x28
+182b8422c: 9553e4e9    	bl	0x18807d5d0 <_objc_msgSend$zeroingContainer+0x537ed30>
+182b84230: 910003f7    	mov	x23, sp
+182b84234: aa1903e9    	mov	x9, x25
+182b84238: 902facb1    	adrp	x17, 0x1e2118000 <_xpc_uint64_get_value+0x1e2118000>
+182b8423c: 912ec231    	add	x17, x17, #0xbb0
+182b84240: f9400230    	ldr	x16, [x17]
+182b84244: d73f0a11    	blraa	x16, x17
+182b84248: 910003e8    	mov	x8, sp
+182b8424c: cb150114    	sub	x20, x8, x21
+182b84250: 9100029f    	mov	sp, x20
+182b84254: d02eb088    	adrp	x8, 0x1e0196000 <_objc_msgSend$zeroingContainer+0x5d497760>
+182b84258: f9410d08    	ldr	x8, [x8, #0x218]
+182b8425c: b9400101    	ldr	w1, [x8]
+182b84260: aa1403e0    	mov	x0, x20
+182b84264: a975a3b8    	ldp	x24, x8, [x29, #-0xa8]
+182b84268: aa1803e2    	mov	x2, x24
+182b8426c: f85203ba    	ldur	x26, [x29, #-0xe0]
+182b84270: d73f0b48    	blraa	x26, x8
+182b84274: aa1303e0    	mov	x0, x19
+182b84278: aa1403e1    	mov	x1, x20
+182b8427c: 9553e269    	bl	0x18807cc20 <_objc_msgSend$zeroingContainer+0x537e380>
+182b84280: aa0003f5    	mov	x21, x0
+182b84284: aa1403e0    	mov	x0, x20
+182b84288: aa1803e1    	mov	x1, x24
+182b8428c: f85283b4    	ldur	x20, [x29, #-0xd8]
+182b84290: d73f0a9b    	blraa	x20, x27
+182b84294: aa1303e0    	mov	x0, x19
+182b84298: aa1403f3    	mov	x19, x20
+182b8429c: aa1803e1    	mov	x1, x24
+182b842a0: d73f0a9b    	blraa	x20, x27
+182b842a4: 910002ff    	mov	sp, x23
+182b842a8: 910002df    	mov	sp, x22
+182b842ac: 37000615    	tbnz	w21, #0x0, 0x182b8436c <___swift_allocate_value_buffer+0x42b8>
+182b842b0: 910003e8    	mov	x8, sp
+182b842b4: f81383a8    	stur	x8, [x29, #-0xc8]
+182b842b8: aa1903e9    	mov	x9, x25
+182b842bc: 902facb1    	adrp	x17, 0x1e2118000 <_xpc_uint64_get_value+0x1e2118000>
+182b842c0: 912ec231    	add	x17, x17, #0xbb0
+182b842c4: f9400230    	ldr	x16, [x17]
+182b842c8: d73f0a11    	blraa	x16, x17
+182b842cc: 910003e8    	mov	x8, sp
+182b842d0: 91003f29    	add	x9, x25, #0xf
+182b842d4: 927ced35    	and	x21, x9, #0xfffffffffffffff0
+182b842d8: aa1303f6    	mov	x22, x19
+182b842dc: cb150113    	sub	x19, x8, x21
+182b842e0: 9100027f    	mov	sp, x19
+182b842e4: aa1303e8    	mov	x8, x19
+182b842e8: a974d3a0    	ldp	x0, x20, [x29, #-0xb8]
+182b842ec: aa1c03e1    	mov	x1, x28
+182b842f0: 9553e4b8    	bl	0x18807d5d0 <_objc_msgSend$zeroingContainer+0x537ed30>
+182b842f4: 910003f7    	mov	x23, sp
+182b842f8: aa1903e9    	mov	x9, x25
+182b842fc: 902facb1    	adrp	x17, 0x1e2118000 <_xpc_uint64_get_value+0x1e2118000>
+182b84300: 912ec231    	add	x17, x17, #0xbb0
+182b84304: f9400230    	ldr	x16, [x17]
+182b84308: d73f0a11    	blraa	x16, x17
+182b8430c: 910003e8    	mov	x8, sp
+182b84310: cb150114    	sub	x20, x8, x21
+182b84314: 9100029f    	mov	sp, x20
+182b84318: d02eb088    	adrp	x8, 0x1e0196000 <_objc_msgSend$zeroingContainer+0x5d497760>
+182b8431c: f940fd08    	ldr	x8, [x8, #0x1f8]
+182b84320: b9400101    	ldr	w1, [x8]
+182b84324: aa1403e0    	mov	x0, x20
+182b84328: aa1803e2    	mov	x2, x24
+182b8432c: f85603a8    	ldur	x8, [x29, #-0xa0]
+182b84330: d73f0b48    	blraa	x26, x8
+182b84334: aa1303e0    	mov	x0, x19
+182b84338: aa1403e1    	mov	x1, x20
+182b8433c: 9553e239    	bl	0x18807cc20 <_objc_msgSend$zeroingContainer+0x537e380>
+182b84340: aa0003f5    	mov	x21, x0
+182b84344: aa1403e0    	mov	x0, x20
+182b84348: aa1803e1    	mov	x1, x24
+182b8434c: d73f0adb    	blraa	x22, x27
+182b84350: aa1303e0    	mov	x0, x19
+182b84354: aa1803e1    	mov	x1, x24
+182b84358: d73f0adb    	blraa	x22, x27
+182b8435c: 910002ff    	mov	sp, x23
+182b84360: f85383a8    	ldur	x8, [x29, #-0xc8]
+182b84364: 9100011f    	mov	sp, x8
+182b84368: 360013f5    	tbz	w21, #0x0, 0x182b845e4 <___swift_allocate_value_buffer+0x4530>
+182b8436c: d2800000    	mov	x0, #0x0                ; =0
+182b84370: 9553e4a8    	bl	0x18807d610 <_objc_msgSend$zeroingContainer+0x537ed70>
+182b84374: 910003f6    	mov	x22, sp
+182b84378: f81383a0    	stur	x0, [x29, #-0xc8]
+182b8437c: aa0003e9    	mov	x9, x0
+182b84380: f85f8d28    	ldr	x8, [x9, #-0x8]!
+182b84384: aa0803f0    	mov	x16, x8
+182b84388: aa0903f1    	mov	x17, x9
+182b8438c: f2e5c7f1    	movk	x17, #0x2e3f, lsl #48
+182b84390: dac11a30    	autda	x16, x17
+182b84394: aa1003f1    	mov	x17, x16
+182b84398: dac147f1    	xpacd	x17
+182b8439c: eb11021f    	cmp	x16, x17
+182b843a0: 54000040    	b.eq	0x182b843a8 <___swift_allocate_value_buffer+0x42f4>
+182b843a4: d4388e40    	brk	#0xc472
+182b843a8: aa1003f8    	mov	x24, x16
+182b843ac: aa0803f0    	mov	x16, x8
+182b843b0: aa0903f1    	mov	x17, x9
+182b843b4: f2e5c7f1    	movk	x17, #0x2e3f, lsl #48
+182b843b8: dac11a30    	autda	x16, x17
+182b843bc: f9402213    	ldr	x19, [x16, #0x40]
+182b843c0: aa1303e9    	mov	x9, x19
+182b843c4: 902facb1    	adrp	x17, 0x1e2118000 <_xpc_uint64_get_value+0x1e2118000>
+182b843c8: 912ec231    	add	x17, x17, #0xbb0
+182b843cc: f9400230    	ldr	x16, [x17]
+182b843d0: d73f0a11    	blraa	x16, x17
+182b843d4: 910003e8    	mov	x8, sp
+182b843d8: 91003e69    	add	x9, x19, #0xf
+182b843dc: 927ced29    	and	x9, x9, #0xfffffffffffffff0
+182b843e0: cb09011b    	sub	x27, x8, x9
+182b843e4: 9100037f    	mov	sp, x27
+182b843e8: aa1b03e8    	mov	x8, x27
+182b843ec: a974d3a0    	ldp	x0, x20, [x29, #-0xb8]
+182b843f0: aa1c03e1    	mov	x1, x28
+182b843f4: 9553e473    	bl	0x18807d5c0 <_objc_msgSend$zeroingContainer+0x537ed20>
+182b843f8: f85103a8    	ldur	x8, [x29, #-0xf0]
+182b843fc: f8450114    	ldur	x20, [x8, #0x50]
+182b84400: f9400a88    	ldr	x8, [x20, #0x10]
+182b84404: b4000988    	cbz	x8, 0x182b84534 <___swift_allocate_value_buffer+0x4480>
+182b84408: aa1403e0    	mov	x0, x20
+182b8440c: 9553cd25    	bl	0x1880778a0 <_objc_msgSend$zeroingContainer+0x5379000>
+182b84410: aa1b03e0    	mov	x0, x27
+182b84414: 97ff93cb    	bl	0x182b69340 <___swift_project_boxed_opaque_existential_2+0x6c08>
+182b84418: 360008a1    	tbz	w1, #0x0, 0x182b8452c <___swift_allocate_value_buffer+0x4478>
+182b8441c: f81283b3    	stur	x19, [x29, #-0xd8]
+182b84420: f9401e88    	ldr	x8, [x20, #0x38]
+182b84424: f8607915    	ldr	x21, [x8, x0, lsl #3]
+182b84428: f8408f13    	ldr	x19, [x24, #0x8]!
+182b8442c: aa1803e8    	mov	x8, x24
+182b84430: f2e09f08    	movk	x8, #0x4f8, lsl #48
+182b84434: f81183a8    	stur	x8, [x29, #-0xe8]
+182b84438: aa1503e0    	mov	x0, x21
+182b8443c: 9553cd19    	bl	0x1880778a0 <_objc_msgSend$zeroingContainer+0x5379000>
+182b84440: aa1b03e0    	mov	x0, x27
+182b84444: f85383a1    	ldur	x1, [x29, #-0xc8]
+182b84448: f81203b3    	stur	x19, [x29, #-0xe0]
+182b8444c: aa1803f1    	mov	x17, x24
+182b84450: f2e09f11    	movk	x17, #0x4f8, lsl #48
+182b84454: d73f0a71    	blraa	x19, x17
+182b84458: aa1403e0    	mov	x0, x20
+182b8445c: 9553cd09    	bl	0x188077880 <_objc_msgSend$zeroingContainer+0x5378fe0>
+182b84460: 910002df    	mov	sp, x22
+182b84464: f81303b5    	stur	x21, [x29, #-0xd0]
+182b84468: f9400ab5    	ldr	x21, [x21, #0x10]
+182b8446c: b4000735    	cbz	x21, 0x182b84550 <___swift_allocate_value_buffer+0x449c>
+182b84470: d2800019    	mov	x25, #0x0               ; =0
+182b84474: f85303a8    	ldur	x8, [x29, #-0xd0]
+182b84478: 91008108    	add	x8, x8, #0x20
+182b8447c: f81583a8    	stur	x8, [x29, #-0xa8]
+182b84480: 14000004    	b	0x182b84490 <___swift_allocate_value_buffer+0x43dc>
+182b84484: 91000739    	add	x25, x25, #0x1
+182b84488: f10006b5    	subs	x21, x21, #0x1
+182b8448c: 54000620    	b.eq	0x182b84550 <___swift_allocate_value_buffer+0x449c>
+182b84490: f85583a9    	ldur	x9, [x29, #-0xa8]
+182b84494: 8b191128    	add	x8, x9, x25, lsl #4
+182b84498: a940611b    	ldp	x27, x24, [x8]
+182b8449c: aa1b03e0    	mov	x0, x27
+182b844a0: 9553cdc0    	bl	0x188077ba0 <_objc_msgSend$zeroingContainer+0x5379300>
+182b844a4: aa0003fc    	mov	x28, x0
+182b844a8: aa1803f7    	mov	x23, x24
+182b844ac: f8408efa    	ldr	x26, [x23, #0x8]!
+182b844b0: aa1b03f4    	mov	x20, x27
+182b844b4: aa1803e1    	mov	x1, x24
+182b844b8: aa1703f1    	mov	x17, x23
+182b844bc: f2f66511    	movk	x17, #0xb328, lsl #48
+182b844c0: d73f0b51    	blraa	x26, x17
+182b844c4: aa0003f4    	mov	x20, x0
+182b844c8: 9553e37e    	bl	0x18807d2c0 <_objc_msgSend$zeroingContainer+0x537ea20>
+182b844cc: aa0003f6    	mov	x22, x0
+182b844d0: aa0103f3    	mov	x19, x1
+182b844d4: aa1403e0    	mov	x0, x20
+182b844d8: 9553ce06    	bl	0x188077cf0 <_objc_msgSend$zeroingContainer+0x5379450>
+182b844dc: b4fffd56    	cbz	x22, 0x182b84484 <___swift_allocate_value_buffer+0x43d0>
+182b844e0: f2f66517    	movk	x23, #0xb328, lsl #48
+182b844e4: aa1603e0    	mov	x0, x22
+182b844e8: 9553cdae    	bl	0x188077ba0 <_objc_msgSend$zeroingContainer+0x5379300>
+182b844ec: f81603b3    	stur	x19, [x29, #-0xa0]
+182b844f0: aa0003f3    	mov	x19, x0
+182b844f4: aa1b03f4    	mov	x20, x27
+182b844f8: aa1c03e0    	mov	x0, x28
+182b844fc: aa1803e1    	mov	x1, x24
+182b84500: d73f0b57    	blraa	x26, x23
+182b84504: aa0003f7    	mov	x23, x0
+182b84508: aa1603f4    	mov	x20, x22
+182b8450c: aa1303e1    	mov	x1, x19
+182b84510: f85603a2    	ldur	x2, [x29, #-0xa0]
+182b84514: 9553e407    	bl	0x18807d530 <_objc_msgSend$zeroingContainer+0x537ec90>
+182b84518: aa1603e0    	mov	x0, x22
+182b8451c: 9553ce45    	bl	0x188077e30 <_objc_msgSend$zeroingContainer+0x5379590>
+182b84520: aa1703e0    	mov	x0, x23
+182b84524: 9553cdf3    	bl	0x188077cf0 <_objc_msgSend$zeroingContainer+0x5379450>
+182b84528: 17ffffd7    	b	0x182b84484 <___swift_allocate_value_buffer+0x43d0>
+182b8452c: aa1403e0    	mov	x0, x20
+182b84530: 9553ccd4    	bl	0x188077880 <_objc_msgSend$zeroingContainer+0x5378fe0>
+182b84534: f8408f08    	ldr	x8, [x24, #0x8]!
+182b84538: aa1b03e0    	mov	x0, x27
+182b8453c: f85383a1    	ldur	x1, [x29, #-0xc8]
+182b84540: aa1803f1    	mov	x17, x24
+182b84544: f2e09f11    	movk	x17, #0x4f8, lsl #48
+182b84548: d73f0911    	blraa	x8, x17
+182b8454c: 14000025    	b	0x182b845e0 <___swift_allocate_value_buffer+0x452c>
+182b84550: f85303a0    	ldur	x0, [x29, #-0xd0]
+182b84554: 9553cccb    	bl	0x188077880 <_objc_msgSend$zeroingContainer+0x5378fe0>
+182b84558: 910003f6    	mov	x22, sp
+182b8455c: f85283ac    	ldur	x12, [x29, #-0xd8]
+182b84560: aa0c03e9    	mov	x9, x12
+182b84564: 902facb1    	adrp	x17, 0x1e2118000 <_xpc_uint64_get_value+0x1e2118000>
+182b84568: 912ec231    	add	x17, x17, #0xbb0
+182b8456c: f9400230    	ldr	x16, [x17]
+182b84570: d73f0a11    	blraa	x16, x17
+182b84574: 910003e8    	mov	x8, sp
+182b84578: 91003d89    	add	x9, x12, #0xf
+182b8457c: 927ced29    	and	x9, x9, #0xfffffffffffffff0
+182b84580: cb090113    	sub	x19, x8, x9
+182b84584: 9100027f    	mov	sp, x19
+182b84588: aa1303e8    	mov	x8, x19
+182b8458c: a974d3a0    	ldp	x0, x20, [x29, #-0xb8]
+182b84590: f85403a1    	ldur	x1, [x29, #-0xc0]
+182b84594: 9553e40b    	bl	0x18807d5c0 <_objc_msgSend$zeroingContainer+0x537ed20>
+182b84598: f85103b4    	ldur	x20, [x29, #-0xf0]
+182b8459c: 91014280    	add	x0, x20, #0x50
+182b845a0: d10263a1    	sub	x1, x29, #0x98
+182b845a4: 52800422    	mov	w2, #0x21               ; =33
+182b845a8: d2800003    	mov	x3, #0x0                ; =0
+182b845ac: 9553dd19    	bl	0x18807ba10 <_objc_msgSend$zeroingContainer+0x537d170>
+182b845b0: 91014294    	add	x20, x20, #0x50
+182b845b4: aa1303e0    	mov	x0, x19
+182b845b8: 940170a2    	bl	0x182be0840 <___swift_closure_destructor.69+0x944>
+182b845bc: aa0003f4    	mov	x20, x0
+182b845c0: d10263a0    	sub	x0, x29, #0x98
+182b845c4: 9553dd17    	bl	0x18807ba20 <_objc_msgSend$zeroingContainer+0x537d180>
+182b845c8: aa1403e0    	mov	x0, x20
+182b845cc: 9553ccad    	bl	0x188077880 <_objc_msgSend$zeroingContainer+0x5378fe0>
+182b845d0: aa1303e0    	mov	x0, x19
+182b845d4: f85383a1    	ldur	x1, [x29, #-0xc8]
+182b845d8: a971a3a9    	ldp	x9, x8, [x29, #-0xe8]
+182b845dc: d73f0909    	blraa	x8, x9
+182b845e0: 910002df    	mov	sp, x22
+182b845e4: d10143bf    	sub	sp, x29, #0x50
+182b845e8: a9457bfd    	ldp	x29, x30, [sp, #0x50]
+182b845ec: a9444ff4    	ldp	x20, x19, [sp, #0x40]
+182b845f0: a94357f6    	ldp	x22, x21, [sp, #0x30]
+182b845f4: a9425ff8    	ldp	x24, x23, [sp, #0x20]
+182b845f8: a94167fa    	ldp	x26, x25, [sp, #0x10]
+182b845fc: a8c66ffc    	ldp	x28, x27, [sp], #0x60
+182b84600: d65f0fff    	retab
+182b84604: d4200020    	brk	#0x1
+182b84608: d4200020    	brk	#0x1
+182b8460c: d4200020    	brk	#0x1
+
+== tailspins: 26B5112a 0x182ae5f48 size 116 ==
+COMMAND /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/llvm-objdump --disassemble --start-address=0x182ae5f48 --stop-address=0x182ae5fbc /Users/barut/Desktop/macOS-API-Research/snapshots/27.2-26B5112a-arm64e/Binaries/SkyLight
+
+/Users/barut/Desktop/macOS-API-Research/snapshots/27.2-26B5112a-arm64e/Binaries/SkyLight:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+0000000182ae5f48 <__ZL21should_emit_tailspinsv>:
+182ae5f48: d503237f    	pacibsp
+182ae5f4c: a9bf7bfd    	stp	x29, x30, [sp, #-0x10]!
+182ae5f50: 910003fd    	mov	x29, sp
+182ae5f54: 95561917    	bl	0x18806c3b0 <_objc_msgSend$zeroingContainer+0x536db30>
+182ae5f58: 340000e0    	cbz	w0, 0x182ae5f74 <__ZL21should_emit_tailspinsv+0x2c>
+182ae5f5c: 52800c80    	mov	w0, #0x64               ; =100
+182ae5f60: 955618d0    	bl	0x18806c2a0 <_objc_msgSend$zeroingContainer+0x536da20>
+182ae5f64: 7101541f    	cmp	w0, #0x55
+182ae5f68: 54000062    	b.hs	0x182ae5f74 <__ZL21should_emit_tailspinsv+0x2c>
+182ae5f6c: 52800000    	mov	w0, #0x0                ; =0
+182ae5f70: 1400000b    	b	0x182ae5f9c <__ZL21should_emit_tailspinsv+0x54>
+182ae5f74: 90343268    	adrp	x8, 0x1eb131000 <__ZGVZN2WS8Displays20configuration_engine30aed_displays_reconfig_completeEvE21sel_reconfig_complete>
+182ae5f78: f9447908    	ldr	x8, [x8, #0x8f0]
+182ae5f7c: b100051f    	cmn	x8, #0x1
+182ae5f80: 54000121    	b.ne	0x182ae5fa4 <__ZL21should_emit_tailspinsv+0x5c>
+182ae5f84: 90343268    	adrp	x8, 0x1eb131000 <__ZGVZN2WS8Displays20configuration_engine30aed_displays_reconfig_completeEvE21sel_reconfig_complete>
+182ae5f88: 7951f108    	ldrh	w8, [x8, #0x8f8]
+182ae5f8c: 52800029    	mov	w9, #0x1                ; =1
+182ae5f90: 5308210a    	ubfx	w10, w8, #8, #1
+182ae5f94: 7200011f    	tst	w8, #0x1
+182ae5f98: 1a8a0120    	csel	w0, w9, w10, eq
+182ae5f9c: a8c17bfd    	ldp	x29, x30, [sp], #0x10
+182ae5fa0: d65f0fff    	retab
+182ae5fa4: 90343260    	adrp	x0, 0x1eb131000 <__ZGVZN2WS8Displays20configuration_engine30aed_displays_reconfig_completeEvE21sel_reconfig_complete>
+182ae5fa8: 9123c000    	add	x0, x0, #0x8f0
+182ae5fac: d02fbba1    	adrp	x1, 0x1e225b000 <___block_literal_global.17.27926>
+182ae5fb0: 910e0021    	add	x1, x1, #0x380
+182ae5fb4: 95564167    	bl	0x188076550 <_objc_msgSend$zeroingContainer+0x5377cd0>
+182ae5fb8: 17fffff3    	b	0x182ae5f84 <__ZL21should_emit_tailspinsv+0x3c>
+
+== tailspins: 26B118 0x182ae5f48 size 164 ==
+COMMAND /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/llvm-objdump --disassemble --start-address=0x182ae5f48 --stop-address=0x182ae5fec /Users/barut/Desktop/macOS-API-Research/snapshots/27.2-26B118-arm64e/Binaries/SkyLight
+
+/Users/barut/Desktop/macOS-API-Research/snapshots/27.2-26B118-arm64e/Binaries/SkyLight:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+0000000182ae5f48 <__ZL21should_emit_tailspinsv>:
+182ae5f48: d503237f    	pacibsp
+182ae5f4c: a9bf7bfd    	stp	x29, x30, [sp, #-0x10]!
+182ae5f50: 910003fd    	mov	x29, sp
+182ae5f54: 95561917    	bl	0x18806c3b0 <_objc_msgSend$zeroingContainer+0x536db10>
+182ae5f58: 340000e0    	cbz	w0, 0x182ae5f74 <__ZL21should_emit_tailspinsv+0x2c>
+182ae5f5c: 52800c80    	mov	w0, #0x64               ; =100
+182ae5f60: 955618d0    	bl	0x18806c2a0 <_objc_msgSend$zeroingContainer+0x536da00>
+182ae5f64: 7101541f    	cmp	w0, #0x55
+182ae5f68: 54000062    	b.hs	0x182ae5f74 <__ZL21should_emit_tailspinsv+0x2c>
+182ae5f6c: 52800008    	mov	w8, #0x0                ; =0
+182ae5f70: 14000010    	b	0x182ae5fb0 <__ZL21should_emit_tailspinsv+0x68>
+182ae5f74: 90343288    	adrp	x8, 0x1eb135000 <__ZGVZN2WS8Displays20configuration_engine30aed_displays_reconfig_completeEvE21sel_reconfig_complete>
+182ae5f78: f9447908    	ldr	x8, [x8, #0x8f0]
+182ae5f7c: b100051f    	cmn	x8, #0x1
+182ae5f80: 540001e1    	b.ne	0x182ae5fbc <__ZL21should_emit_tailspinsv+0x74>
+182ae5f84: 90343288    	adrp	x8, 0x1eb135000 <__ZGVZN2WS8Displays20configuration_engine30aed_displays_reconfig_completeEvE21sel_reconfig_complete>
+182ae5f88: 7951f108    	ldrh	w8, [x8, #0x8f8]
+182ae5f8c: 36000068    	tbz	w8, #0x0, 0x182ae5f98 <__ZL21should_emit_tailspinsv+0x50>
+182ae5f90: 53082108    	ubfx	w8, w8, #8, #1
+182ae5f94: 14000007    	b	0x182ae5fb0 <__ZL21should_emit_tailspinsv+0x68>
+182ae5f98: f0343268    	adrp	x8, 0x1eb134000 <__ZGVZL26pointer_service_lock_mutexvE12pointer_lock>
+182ae5f9c: f9430108    	ldr	x8, [x8, #0x600]
+182ae5fa0: b100051f    	cmn	x8, #0x1
+182ae5fa4: 54000181    	b.ne	0x182ae5fd4 <__ZL21should_emit_tailspinsv+0x8c>
+182ae5fa8: f0343268    	adrp	x8, 0x1eb134000 <__ZGVZL26pointer_service_lock_mutexvE12pointer_lock>
+182ae5fac: 39582108    	ldrb	w8, [x8, #0x608]
+182ae5fb0: 12000100    	and	w0, w8, #0x1
+182ae5fb4: a8c17bfd    	ldp	x29, x30, [sp], #0x10
+182ae5fb8: d65f0fff    	retab
+182ae5fbc: 90343280    	adrp	x0, 0x1eb135000 <__ZGVZN2WS8Displays20configuration_engine30aed_displays_reconfig_completeEvE21sel_reconfig_complete>
+182ae5fc0: 9123c000    	add	x0, x0, #0x8f0
+182ae5fc4: b02fbb61    	adrp	x1, 0x1e2252000 <___block_literal_global.27.19448>
+182ae5fc8: 91394021    	add	x1, x1, #0xe50
+182ae5fcc: 95564161    	bl	0x188076550 <_objc_msgSend$zeroingContainer+0x5377cb0>
+182ae5fd0: 17ffffed    	b	0x182ae5f84 <__ZL21should_emit_tailspinsv+0x3c>
+182ae5fd4: f0343260    	adrp	x0, 0x1eb134000 <__ZGVZL26pointer_service_lock_mutexvE12pointer_lock>
+182ae5fd8: 91180000    	add	x0, x0, #0x600
+182ae5fdc: b02fbb61    	adrp	x1, 0x1e2252000 <___block_literal_global.27.19448>
+182ae5fe0: 91054021    	add	x1, x1, #0x150
+182ae5fe4: 9556415b    	bl	0x188076550 <_objc_msgSend$zeroingContainer+0x5377cb0>
+182ae5fe8: 17fffff0    	b	0x182ae5fa8 <__ZL21should_emit_tailspinsv+0x60>

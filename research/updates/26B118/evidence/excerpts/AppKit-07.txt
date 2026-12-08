@@ -1,0 +1,209 @@
+image: AppKit
+old: -[NSClipView _shouldAutoscrollForDraggingInfo:] @ 0x18a67cde0 size 252
+new: -[NSClipView _shouldAutoscrollForDraggingInfo:] @ 0x18a67ce80 size 268
+kind: code token_delta: 21
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -1,21 +1,24 @@
+ d503237f
+-d10303ff
++d10343ff
+ 6d0923e9
+-a90a4ff4
+-a90b7bfd
+-9102c3fd
+-aa0003f3
++a90a57f6
++a90b4ff4
++a90c7bfd
++910303fd
++aa0203f3
++aa0003f4
+ ["LOAD", 4181721096, ["UNRESOLVED"]]
+ f9400108
+-f81d83a8
++f81c83a8
+ aa0203e0
+ ["BL", ["UNRESOLVED"]]
+ 4ea01c08
+ 4ea11c29
+-["LOAD", 960495618, ["DATA", "__DATA", "__bss", "__shouldAutoscrollForDraggingInfo:.sUseExtendedInput", 0]]
+-910023e1
+-aa1303e0
++["LOAD", 960495619, ["DATA", "__DATA", "__bss", "__shouldAutoscrollForDraggingInfo:.sUseExtendedInput", 0]]
++910023e2
++aa1403e0
++aa1303e1
+ ["BL", ["FN", "__getAutoscrollRects", 0]]
+-aa1303e0
++aa1403e0
+ 4ea81d00
+ 4ea91d21
+@@ -39,16 +42,17 @@
+ 4ea91d21
+ ["BL", ["UNRESOLVED"]]
+-360001c0
++360001e0
+ 52800020
+ ["STORE", 956301312, ["DATA", "__DATA", "__bss", "__shouldAutoscrollForDraggingInfo:.sUseExtendedInput", 0]]
+-f85d83a8
++f85c83a8
+ ["LOAD", 4181721097, ["UNRESOLVED"]]
+ f9400129
+ eb08013f
+-54000181
+-a94b7bfd
+-a94a4ff4
++540001a1
++a94c7bfd
++a94b4ff4
++a94a57f6
+ 6d4923e9
+-910303ff
++910343ff
+ d65f0fff
+ 6d468fe2
+@@ -57,4 +61,4 @@
+ 4ea91d21
+ ["BL", ["UNRESOLVED"]]
+-["B", ["SELF", 176]]
++["B", ["SELF", 188]]
+ ["BL", ["UNRESOLVED"]]
+
+== 26B5112a disassembly (extracted Binaries/AppKit) ==
+000000018a67cde0 <-[NSClipView _shouldAutoscrollForDraggingInfo:]>:
+18a67cde0:     	pacibsp
+18a67cde4:     	sub	sp, sp, #0xc0
+18a67cde8:     	stp	d9, d8, [sp, #0x90]
+18a67cdec:     	stp	x20, x19, [sp, #0xa0]
+18a67cdf0:     	stp	x29, x30, [sp, #0xb0]
+18a67cdf4:     	add	x29, sp, #0xb0
+18a67cdf8:     	mov	x19, x0
+18a67cdfc:     	adrp	x8, 0x1e01c8000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x5462a200>
+18a67ce00:     	ldr	x8, [x8, #0x8a8]
+18a67ce04:     	ldr	x8, [x8]
+18a67ce08:     	stur	x8, [x29, #-0x28]
+18a67ce0c:     	mov	x0, x2
+18a67ce10:     	bl	0x19004fdf0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44b1ff0>
+18a67ce14:     	mov.16b	v8, v0
+18a67ce18:     	mov.16b	v9, v1
+18a67ce1c:     	adrp	x20, 0x1eb44d000 <_SystemAdministrationLibrary.sLib+0x1b0>
+18a67ce20:     	ldrb	w2, [x20, #0xa13]
+18a67ce24:     	add	x1, sp, #0x8
+18a67ce28:     	mov	x0, x19
+18a67ce2c:     	bl	0x18a839c70 <__getAutoscrollRects>
+18a67ce30:     	mov	x0, x19
+18a67ce34:     	mov.16b	v0, v8
+18a67ce38:     	mov.16b	v1, v9
+18a67ce3c:     	mov	x2, #0x0                ; =0
+18a67ce40:     	bl	0x19004ab20 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44acd20>
+18a67ce44:     	mov.16b	v8, v0
+18a67ce48:     	mov.16b	v9, v1
+18a67ce4c:     	ldp	d2, d3, [sp, #0x8]
+18a67ce50:     	ldp	d4, d5, [sp, #0x18]
+18a67ce54:     	bl	0x1901090d0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456b2d0>
+18a67ce58:     	tbnz	w0, #0x0, 0x18a67ce8c <-[NSClipView _shouldAutoscrollForDraggingInfo:]+0xac>
+18a67ce5c:     	ldp	d2, d3, [sp, #0x28]
+18a67ce60:     	ldp	d4, d5, [sp, #0x38]
+18a67ce64:     	mov.16b	v0, v8
+18a67ce68:     	mov.16b	v1, v9
+18a67ce6c:     	bl	0x1901090d0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456b2d0>
+18a67ce70:     	tbnz	w0, #0x0, 0x18a67ce8c <-[NSClipView _shouldAutoscrollForDraggingInfo:]+0xac>
+18a67ce74:     	ldp	d2, d3, [sp, #0x48]
+18a67ce78:     	ldp	d4, d5, [sp, #0x58]
+18a67ce7c:     	mov.16b	v0, v8
+18a67ce80:     	mov.16b	v1, v9
+18a67ce84:     	bl	0x1901090d0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456b2d0>
+18a67ce88:     	tbz	w0, #0x0, 0x18a67cec0 <-[NSClipView _shouldAutoscrollForDraggingInfo:]+0xe0>
+18a67ce8c:     	mov	w0, #0x1                ; =1
+18a67ce90:     	strb	w0, [x20, #0xa13]
+18a67ce94:     	ldur	x8, [x29, #-0x28]
+18a67ce98:     	adrp	x9, 0x1e01c8000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x5462a200>
+18a67ce9c:     	ldr	x9, [x9, #0x8a8]
+18a67cea0:     	ldr	x9, [x9]
+18a67cea4:     	cmp	x9, x8
+18a67cea8:     	b.ne	0x18a67ced8 <-[NSClipView _shouldAutoscrollForDraggingInfo:]+0xf8>
+18a67ceac:     	ldp	x29, x30, [sp, #0xb0]
+18a67ceb0:     	ldp	x20, x19, [sp, #0xa0]
+18a67ceb4:     	ldp	d9, d8, [sp, #0x90]
+18a67ceb8:     	add	sp, sp, #0xc0
+18a67cebc:     	retab
+18a67cec0:     	ldp	d2, d3, [sp, #0x68]
+18a67cec4:     	ldp	d4, d5, [sp, #0x78]
+18a67cec8:     	mov.16b	v0, v8
+18a67cecc:     	mov.16b	v1, v9
+18a67ced0:     	bl	0x1901090d0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456b2d0>
+18a67ced4:     	b	0x18a67ce90 <-[NSClipView _shouldAutoscrollForDraggingInfo:]+0xb0>
+18a67ced8:     	bl	0x1900f9ac0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x455bcc0>
+
+== 26B118 disassembly (extracted Binaries/AppKit) ==
+000000018a67ce80 <-[NSClipView _shouldAutoscrollForDraggingInfo:]>:
+18a67ce80:     	pacibsp
+18a67ce84:     	sub	sp, sp, #0xd0
+18a67ce88:     	stp	d9, d8, [sp, #0x90]
+18a67ce8c:     	stp	x22, x21, [sp, #0xa0]
+18a67ce90:     	stp	x20, x19, [sp, #0xb0]
+18a67ce94:     	stp	x29, x30, [sp, #0xc0]
+18a67ce98:     	add	x29, sp, #0xc0
+18a67ce9c:     	mov	x19, x2
+18a67cea0:     	mov	x20, x0
+18a67cea4:     	adrp	x8, 0x1e01c4000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x54620d00>
+18a67cea8:     	ldr	x8, [x8, #0x920]
+18a67ceac:     	ldr	x8, [x8]
+18a67ceb0:     	stur	x8, [x29, #-0x38]
+18a67ceb4:     	mov	x0, x2
+18a67ceb8:     	bl	0x19004fe10 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44acb10>
+18a67cebc:     	mov.16b	v8, v0
+18a67cec0:     	mov.16b	v9, v1
+18a67cec4:     	adrp	x21, 0x1eb451000 <_TextInputUILibraryCore.frameworkLibrary>
+18a67cec8:     	ldrb	w3, [x21, #0xbd3]
+18a67cecc:     	add	x2, sp, #0x8
+18a67ced0:     	mov	x0, x20
+18a67ced4:     	mov	x1, x19
+18a67ced8:     	bl	0x18a829c14 <__getAutoscrollRects>
+18a67cedc:     	mov	x0, x20
+18a67cee0:     	mov.16b	v0, v8
+18a67cee4:     	mov.16b	v1, v9
+18a67cee8:     	mov	x2, #0x0                ; =0
+18a67ceec:     	bl	0x19004ab30 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a7830>
+18a67cef0:     	mov.16b	v8, v0
+18a67cef4:     	mov.16b	v9, v1
+18a67cef8:     	ldp	d2, d3, [sp, #0x8]
+18a67cefc:     	ldp	d4, d5, [sp, #0x18]
+18a67cf00:     	bl	0x1901090e0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4565de0>
+18a67cf04:     	tbnz	w0, #0x0, 0x18a67cf38 <-[NSClipView _shouldAutoscrollForDraggingInfo:]+0xb8>
+18a67cf08:     	ldp	d2, d3, [sp, #0x28]
+18a67cf0c:     	ldp	d4, d5, [sp, #0x38]
+18a67cf10:     	mov.16b	v0, v8
+18a67cf14:     	mov.16b	v1, v9
+18a67cf18:     	bl	0x1901090e0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4565de0>
+18a67cf1c:     	tbnz	w0, #0x0, 0x18a67cf38 <-[NSClipView _shouldAutoscrollForDraggingInfo:]+0xb8>
+18a67cf20:     	ldp	d2, d3, [sp, #0x48]
+18a67cf24:     	ldp	d4, d5, [sp, #0x58]
+18a67cf28:     	mov.16b	v0, v8
+18a67cf2c:     	mov.16b	v1, v9
+18a67cf30:     	bl	0x1901090e0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4565de0>
+18a67cf34:     	tbz	w0, #0x0, 0x18a67cf70 <-[NSClipView _shouldAutoscrollForDraggingInfo:]+0xf0>
+18a67cf38:     	mov	w0, #0x1                ; =1
+18a67cf3c:     	strb	w0, [x21, #0xbd3]
+18a67cf40:     	ldur	x8, [x29, #-0x38]
+18a67cf44:     	adrp	x9, 0x1e01c4000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x54620d00>
+18a67cf48:     	ldr	x9, [x9, #0x920]
+18a67cf4c:     	ldr	x9, [x9]
+18a67cf50:     	cmp	x9, x8
+18a67cf54:     	b.ne	0x18a67cf88 <-[NSClipView _shouldAutoscrollForDraggingInfo:]+0x108>
+18a67cf58:     	ldp	x29, x30, [sp, #0xc0]
+18a67cf5c:     	ldp	x20, x19, [sp, #0xb0]
+18a67cf60:     	ldp	x22, x21, [sp, #0xa0]
+18a67cf64:     	ldp	d9, d8, [sp, #0x90]
+18a67cf68:     	add	sp, sp, #0xd0
+18a67cf6c:     	retab
+18a67cf70:     	ldp	d2, d3, [sp, #0x68]
+18a67cf74:     	ldp	d4, d5, [sp, #0x78]
+18a67cf78:     	mov.16b	v0, v8
+18a67cf7c:     	mov.16b	v1, v9
+18a67cf80:     	bl	0x1901090e0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4565de0>
+18a67cf84:     	b	0x18a67cf3c <-[NSClipView _shouldAutoscrollForDraggingInfo:]+0xbc>
+18a67cf88:     	bl	0x1900f9ac0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x45567c0>

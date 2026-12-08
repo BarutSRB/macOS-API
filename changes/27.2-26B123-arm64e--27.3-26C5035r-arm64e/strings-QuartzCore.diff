@@ -1,0 +1,184 @@
+- [38;5;49m(ctx-%x pid-%x uid-%x)[0m\n   * [38;5;121mshapes [0m[bounds: %d %d %d %d] [opaque: %d %d %d %d] [dod: %d %d %d %d]\n   * [38;5;121mflags [0m[prot: %d] [handle: %d] [disable: %d]\n   * [38;5;121msurface [0m[%d x %d] [%dMB] [prot: %d] [options: %d] [format: %c%c%c%c] [opaque: %d]\n\n	
++ [38;5;49m(ctx-%x pid-%x uid-%x)[0m\n   * [38;5;121mshapes [0m[bounds: %d %d %d %d] [opaque: %d %d %d %d] [dod: %d %d %d %d]\n   * [38;5;121mflags [0m[prot: %d] [handle: 0x%s] [disable: %d]\n   * [38;5;121msurface [0m[%d x %d] [%dMB] [prot: %d] [options: %d] [format: %c%c%c%c] [opaque: %d]\n\n	
++   name 0x%lx = object %p 	
+-   name 0x%lx = object 0x%lx 	
++  -- affinity: released through another context	
++  -- already on the render-target stack	
++  -- belongs to another context	
++  -- collect already in progress on this context	
++  -- framebuffer surface belongs to another context	
++  -- image data already released by another walker	
++  -- not tracked	
++  -- over-release: no holder remains to drop a reference	
++  -- parked while still on the render-target stack	
++  -- popped while not recorded as pushed	
++  -- released while still on the render-target stack	
++  -- was not tracked in this context's list	
++ (%@ 	
++ (alphaThreshold %g)	
+- (animHandleFlags %llu)	
++ (animHandleFlags 0x%s)	
++ (colorMatchSkipPremultiply true)	
++ (disableResolutionTransition true)	
++ (exclusionBitmapSeed %u)	
++ (gain-map-exclusion-layer	
++ (gain-map-layer	
++ (intersectsContents true)	
++ (maskableByExclusionLayers true)	
++ (mode %s)	
++ (pinned true)	
++ (resolutionTransitionStrength %g)	
+- , maxBandwidth:%d	
++ , maxBandwidth:%llu	
+- /AppleInternal/Library/BuildRoots/4~CaMHugDZPhhsdIAZc9nIBFmycmgLcSUt0Dv9zwA/Library/Caches/com.apple.xbs/TemporaryDirectory.SQOucr/Sources/QuartzCore/LayerKit/render/render-animation.cpp	
+- /AppleInternal/Library/BuildRoots/4~CaMHugDZPhhsdIAZc9nIBFmycmgLcSUt0Dv9zwA/Library/Caches/com.apple.xbs/TemporaryDirectory.SQOucr/Sources/QuartzCore/LayerKit/render/render-array.cpp	
+- /AppleInternal/Library/BuildRoots/4~CaMHugDZPhhsdIAZc9nIBFmycmgLcSUt0Dv9zwA/Library/Caches/com.apple.xbs/TemporaryDirectory.SQOucr/Sources/QuartzCore/LayerKit/render/render-backdrop-layer.cpp	
+- /AppleInternal/Library/BuildRoots/4~CaMHugDZPhhsdIAZc9nIBFmycmgLcSUt0Dv9zwA/Library/Caches/com.apple.xbs/TemporaryDirectory.SQOucr/Sources/QuartzCore/LayerKit/render/render-coding.cpp	
+- /AppleInternal/Library/BuildRoots/4~CaMHugDZPhhsdIAZc9nIBFmycmgLcSUt0Dv9zwA/Library/Caches/com.apple.xbs/TemporaryDirectory.SQOucr/Sources/QuartzCore/LayerKit/render/render-distance-field-layer.cpp	
+- /AppleInternal/Library/BuildRoots/4~CaMHugDZPhhsdIAZc9nIBFmycmgLcSUt0Dv9zwA/Library/Caches/com.apple.xbs/TemporaryDirectory.SQOucr/Sources/QuartzCore/LayerKit/render/render-emitter-layer.cpp	
+- /AppleInternal/Library/BuildRoots/4~CaMHugDZPhhsdIAZc9nIBFmycmgLcSUt0Dv9zwA/Library/Caches/com.apple.xbs/TemporaryDirectory.SQOucr/Sources/QuartzCore/LayerKit/render/render-filter.cpp	
+- /AppleInternal/Library/BuildRoots/4~CaMHugDZPhhsdIAZc9nIBFmycmgLcSUt0Dv9zwA/Library/Caches/com.apple.xbs/TemporaryDirectory.SQOucr/Sources/QuartzCore/LayerKit/render/render-function.mm	
+- /AppleInternal/Library/BuildRoots/4~CaMHugDZPhhsdIAZc9nIBFmycmgLcSUt0Dv9zwA/Library/Caches/com.apple.xbs/TemporaryDirectory.SQOucr/Sources/QuartzCore/LayerKit/render/render-gradient-layer.cpp	
+- /AppleInternal/Library/BuildRoots/4~CaMHugDZPhhsdIAZc9nIBFmycmgLcSUt0Dv9zwA/Library/Caches/com.apple.xbs/TemporaryDirectory.SQOucr/Sources/QuartzCore/LayerKit/render/render-image-compressed.mm	
+- /AppleInternal/Library/BuildRoots/4~CaMHugDZPhhsdIAZc9nIBFmycmgLcSUt0Dv9zwA/Library/Caches/com.apple.xbs/TemporaryDirectory.SQOucr/Sources/QuartzCore/LayerKit/render/render-image-queue.cpp	
+- /AppleInternal/Library/BuildRoots/4~CaMHugDZPhhsdIAZc9nIBFmycmgLcSUt0Dv9zwA/Library/Caches/com.apple.xbs/TemporaryDirectory.SQOucr/Sources/QuartzCore/LayerKit/render/render-image.cpp	
+- /AppleInternal/Library/BuildRoots/4~CaMHugDZPhhsdIAZc9nIBFmycmgLcSUt0Dv9zwA/Library/Caches/com.apple.xbs/TemporaryDirectory.SQOucr/Sources/QuartzCore/LayerKit/render/render-key-value.cpp	
+- /AppleInternal/Library/BuildRoots/4~CaMHugDZPhhsdIAZc9nIBFmycmgLcSUt0Dv9zwA/Library/Caches/com.apple.xbs/TemporaryDirectory.SQOucr/Sources/QuartzCore/LayerKit/render/render-layer-host.cpp	
+- /AppleInternal/Library/BuildRoots/4~CaMHugDZPhhsdIAZc9nIBFmycmgLcSUt0Dv9zwA/Library/Caches/com.apple.xbs/TemporaryDirectory.SQOucr/Sources/QuartzCore/LayerKit/render/render-layer.cpp	
+- /AppleInternal/Library/BuildRoots/4~CaMHugDZPhhsdIAZc9nIBFmycmgLcSUt0Dv9zwA/Library/Caches/com.apple.xbs/TemporaryDirectory.SQOucr/Sources/QuartzCore/LayerKit/render/render-match-animation.cpp	
+- /AppleInternal/Library/BuildRoots/4~CaMHugDZPhhsdIAZc9nIBFmycmgLcSUt0Dv9zwA/Library/Caches/com.apple.xbs/TemporaryDirectory.SQOucr/Sources/QuartzCore/LayerKit/render/render-media-layer.cpp	
+- /AppleInternal/Library/BuildRoots/4~CaMHugDZPhhsdIAZc9nIBFmycmgLcSUt0Dv9zwA/Library/Caches/com.apple.xbs/TemporaryDirectory.SQOucr/Sources/QuartzCore/LayerKit/render/render-mesh-transform.cpp	
+- /AppleInternal/Library/BuildRoots/4~CaMHugDZPhhsdIAZc9nIBFmycmgLcSUt0Dv9zwA/Library/Caches/com.apple.xbs/TemporaryDirectory.SQOucr/Sources/QuartzCore/LayerKit/render/render-misc.cpp	
+- /AppleInternal/Library/BuildRoots/4~CaMHugDZPhhsdIAZc9nIBFmycmgLcSUt0Dv9zwA/Library/Caches/com.apple.xbs/TemporaryDirectory.SQOucr/Sources/QuartzCore/LayerKit/render/render-object.cpp	
+- /AppleInternal/Library/BuildRoots/4~CaMHugDZPhhsdIAZc9nIBFmycmgLcSUt0Dv9zwA/Library/Caches/com.apple.xbs/TemporaryDirectory.SQOucr/Sources/QuartzCore/LayerKit/render/render-path.cpp	
+- /AppleInternal/Library/BuildRoots/4~CaMHugDZPhhsdIAZc9nIBFmycmgLcSUt0Dv9zwA/Library/Caches/com.apple.xbs/TemporaryDirectory.SQOucr/Sources/QuartzCore/LayerKit/render/render-pattern.cpp	
+- /AppleInternal/Library/BuildRoots/4~CaMHugDZPhhsdIAZc9nIBFmycmgLcSUt0Dv9zwA/Library/Caches/com.apple.xbs/TemporaryDirectory.SQOucr/Sources/QuartzCore/LayerKit/render/render-pixel-buffer.cpp	
+- /AppleInternal/Library/BuildRoots/4~CaMHugDZPhhsdIAZc9nIBFmycmgLcSUt0Dv9zwA/Library/Caches/com.apple.xbs/TemporaryDirectory.SQOucr/Sources/QuartzCore/LayerKit/render/render-plugin-layer.cpp	
+- /AppleInternal/Library/BuildRoots/4~CaMHugDZPhhsdIAZc9nIBFmycmgLcSUt0Dv9zwA/Library/Caches/com.apple.xbs/TemporaryDirectory.SQOucr/Sources/QuartzCore/LayerKit/render/render-portal-layer.cpp	
+- /AppleInternal/Library/BuildRoots/4~CaMHugDZPhhsdIAZc9nIBFmycmgLcSUt0Dv9zwA/Library/Caches/com.apple.xbs/TemporaryDirectory.SQOucr/Sources/QuartzCore/LayerKit/render/render-proxy.cpp	
+- /AppleInternal/Library/BuildRoots/4~CaMHugDZPhhsdIAZc9nIBFmycmgLcSUt0Dv9zwA/Library/Caches/com.apple.xbs/TemporaryDirectory.SQOucr/Sources/QuartzCore/LayerKit/render/render-remote-effect.mm	
+- /AppleInternal/Library/BuildRoots/4~CaMHugDZPhhsdIAZc9nIBFmycmgLcSUt0Dv9zwA/Library/Caches/com.apple.xbs/TemporaryDirectory.SQOucr/Sources/QuartzCore/LayerKit/render/render-replicator-layer.cpp	
+- /AppleInternal/Library/BuildRoots/4~CaMHugDZPhhsdIAZc9nIBFmycmgLcSUt0Dv9zwA/Library/Caches/com.apple.xbs/TemporaryDirectory.SQOucr/Sources/QuartzCore/LayerKit/render/render-sdf-layer.cpp	
+- /AppleInternal/Library/BuildRoots/4~CaMHugDZPhhsdIAZc9nIBFmycmgLcSUt0Dv9zwA/Library/Caches/com.apple.xbs/TemporaryDirectory.SQOucr/Sources/QuartzCore/LayerKit/render/render-secure-indicator-layer.cpp	
+- /AppleInternal/Library/BuildRoots/4~CaMHugDZPhhsdIAZc9nIBFmycmgLcSUt0Dv9zwA/Library/Caches/com.apple.xbs/TemporaryDirectory.SQOucr/Sources/QuartzCore/LayerKit/render/render-shape-layer.cpp	
+- /AppleInternal/Library/BuildRoots/4~CaMHugDZPhhsdIAZc9nIBFmycmgLcSUt0Dv9zwA/Library/Caches/com.apple.xbs/TemporaryDirectory.SQOucr/Sources/QuartzCore/LayerKit/render/render-shmem.cpp	
+- /AppleInternal/Library/BuildRoots/4~CaMHugDZPhhsdIAZc9nIBFmycmgLcSUt0Dv9zwA/Library/Caches/com.apple.xbs/TemporaryDirectory.SQOucr/Sources/QuartzCore/LayerKit/render/render-string.cpp	
+- /AppleInternal/Library/BuildRoots/4~CaMHugDZPhhsdIAZc9nIBFmycmgLcSUt0Dv9zwA/Library/Caches/com.apple.xbs/TemporaryDirectory.SQOucr/Sources/QuartzCore/LayerKit/render/render-surface.cpp	
+- /AppleInternal/Library/BuildRoots/4~CaMHugDZPhhsdIAZc9nIBFmycmgLcSUt0Dv9zwA/Library/Caches/com.apple.xbs/TemporaryDirectory.SQOucr/Sources/QuartzCore/LayerKit/render/render-texture.cpp	
+- /AppleInternal/Library/BuildRoots/4~CaMHugDZPhhsdIAZc9nIBFmycmgLcSUt0Dv9zwA/Library/Caches/com.apple.xbs/TemporaryDirectory.SQOucr/Sources/QuartzCore/LayerKit/render/render-timing.cpp	
+- /AppleInternal/Library/BuildRoots/4~CaMHugDZPhhsdIAZc9nIBFmycmgLcSUt0Dv9zwA/Library/Caches/com.apple.xbs/TemporaryDirectory.SQOucr/Sources/QuartzCore/LayerKit/render/render-vector.cpp	
+- /AppleInternal/Library/BuildRoots/4~CaMHugDZPhhsdIAZc9nIBFmycmgLcSUt0Dv9zwA/Library/Caches/com.apple.xbs/TemporaryDirectory.SQOucr/Sources/QuartzCore/LayerKit/render/render-window-layer.cpp	
++ /AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-animation.cpp	
++ /AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-array.cpp	
++ /AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-backdrop-layer.cpp	
++ /AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-coding.cpp	
++ /AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-distance-field-layer.cpp	
++ /AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-emitter-layer.cpp	
++ /AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-filter.cpp	
++ /AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-function.mm	
++ /AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-gain-map-layer.cpp	
++ /AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-gradient-layer.cpp	
++ /AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-image-compressed.mm	
++ /AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-image-queue.cpp	
++ /AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-image.cpp	
++ /AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-key-value.cpp	
++ /AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-layer-host.cpp	
++ /AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-layer.cpp	
++ /AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-match-animation.cpp	
++ /AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-media-layer.cpp	
++ /AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-mesh-transform.cpp	
++ /AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-misc.cpp	
++ /AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-object.cpp	
++ /AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-path.cpp	
++ /AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-pattern.cpp	
++ /AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-pixel-buffer.cpp	
++ /AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-plugin-layer.cpp	
++ /AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-portal-layer.cpp	
++ /AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-proxy.cpp	
++ /AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-remote-effect.mm	
++ /AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-replicator-layer.cpp	
++ /AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-sdf-layer.cpp	
++ /AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-secure-indicator-layer.cpp	
++ /AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-shape-layer.cpp	
++ /AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-shmem.cpp	
++ /AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-string.cpp	
++ /AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-surface.cpp	
++ /AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-texture.cpp	
++ /AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-timing.cpp	
++ /AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-vector.cpp	
++ /AppleInternal/Library/BuildRoots/4~Cbz6ugDvnhG4v5d8xqcWzW7JMSuBxDnEu4P4iQg/Library/Caches/com.apple.xbs/TemporaryDirectory.qvpqec/Sources/QuartzCore/LayerKit/render/render-window-layer.cpp	
++ 0123456789abcdef	
+- 26B108	
++ 26C5035e	
++ <no name>	
++ CAGainMapGenerator.h	
++ CA_DUMP_SECURE_INDICATORS	
++ CA_SIL_RENDER	
++ Circular	
++ Continuous	
++ ID0	
++ ID1	
++ IOMFBSupportsVerificationOnlyKey	
++ IOMobileFramebufferSwapSetPostBlendLayer	
++ IOMobileFramebufferSwapSetPostBlendLayerEventSignal	
++ IOMobileFramebufferSwapSetPostBlendLayerEventWait	
++ RPRotateTouches	
++ SpringBoard	
++ \n  (truncated)	
+- _current_surface != surf	
++ acquire_scl_render_surface	
++ age	
++ bitmap-sample-blend	
++ bitmap-sample-exclude	
++ bitmapSampleAlphaThreshold	
++ bitmapSampleBlend	
++ bitmapSampleExclude	
++ collect	
++ colorMatchSkipPremultiply	
++ color_match_skip_premultiply	
++ corrupt	
++ cursor	
++ deferred	
++ dirty-new-soft	
++ dirty-old-soft	
++ disableResolutionTransition	
++ disable_all	
++ exclusionMode	
++ exclusion_bitmap_has_alpha	
++ fc_color_match_skip_premultiply%d	
++ finalize	
++ flattening-below	
+- found != slist->end ()	
++ gain-border	
++ gain-border-render-fill	
++ gain-fill	
++ gain-map-exclusion-layer	
++ gain-map-layer	
++ gainBorder	
++ gainBorderRenderFill	
++ gainFill	
++ intersectsContents	
++ maskable	
++ maskableByExclusionLayers	
++ new	
++ park	
++ parked	
++ pinned	
++ pixels != nullptr	
++ re-enter collect on	
++ read the ttl of	
++ region < SCL_REGION_COUNT	
++ release	
++ release the image data of	
++ resolutionTransitionStrength	
++ retain	
++ scl-surface	
++ sil-type%u-frame%u-cpu	
++ sil-type%u-frame%u-gpu	
++ sil-type%u-stage1-gpu	
++ swap_end	
++ track	
++ turn_off	
++ turn_on	
++ untrack	
++ use a foreign	

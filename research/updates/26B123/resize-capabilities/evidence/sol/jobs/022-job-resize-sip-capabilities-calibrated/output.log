@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/private/tmp/peer/20261028-macos-26b123-api-scan/sol/resize/run-probe.py", line 310, in <module>
+    run(args.output.resolve(), args.calibration, args.binaries.resolve() if args.binaries else None)
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/peer/20261028-macos-26b123-api-scan/sol/resize/run-probe.py", line 265, in run
+    before, _ = restore()
+                ~~~~~~~^^
+  File "/private/tmp/peer/20261028-macos-26b123-api-scan/sol/resize/run-probe.py", line 217, in restore
+    raise RuntimeError('Native/server baseline did not converge before restoration deadline')
+RuntimeError: Native/server baseline did not converge before restoration deadline

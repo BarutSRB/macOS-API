@@ -1,0 +1,63 @@
+CDVirtualDisplayConnect -connect I16@0:8
+CDVirtualDisplayConnect -dealloc v16@0:8
+CDVirtualDisplayConnect -init @16@0:8
+CDVirtualDisplayConnect : NSObject <>
+CDVirtualDisplayConnect ivar _connect I
+CDVirtualDisplayConnect property connect TI,R,N,V_connect
+VirtualDisplayClient -applySettings: B24@0:8@16
+VirtualDisplayClient -dealloc v16@0:8
+VirtualDisplayClient -displayID I16@0:8
+VirtualDisplayClient -initWithOptions:queue:terminationHandler:context: @48@0:8@16@24@?32^v40
+VirtualDisplayClient -initWithVendorID:productID:serialNum:name:sizeInMillimeters:maxPixelsWide:maxPixelsHigh:redPrimary:greenPrimary:bluePrimary:whitePoint:queue:terminationHandler:arg: @148@0:8I16I20I24@28{CGSize=dd}36I52I56{CGPoint=dd}60{CGPoint=dd}76{CGPoint=dd}92{CGPoint=dd}108@124@?132^v140
+VirtualDisplayClient -name @16@0:8
+VirtualDisplayClient -pluginWithOptions: B24@0:8@16
+VirtualDisplayClient -proxyGone i16@0:8
+VirtualDisplayClient -unplug v16@0:8
+VirtualDisplayClient : NSObject <>
+VirtualDisplayClient ivar _arg ^v
+VirtualDisplayClient ivar _clientHandler_port I
+VirtualDisplayClient ivar _displayID I
+VirtualDisplayClient ivar _internalQueue @"NSObject<OS_dispatch_queue>"
+VirtualDisplayClient ivar _name @"NSString"
+VirtualDisplayClient ivar _productID I
+VirtualDisplayClient ivar _proxyRPC_port I
+VirtualDisplayClient ivar _serverRPC_port I
+VirtualDisplayClient ivar _terminationHandler @?
+VirtualDisplayClient ivar _terminationHandlerQueue @"NSObject<OS_dispatch_queue>"
+VirtualDisplayClient ivar _vendorID I
+VirtualDisplayClient property displayID TI,R,N,V_displayID
+VirtualDisplayClient property name T@"NSString",R,N,V_name
+VirtualDisplayListener -dealloc v16@0:8
+VirtualDisplayListener -forgetPort: v20@0:8I16
+VirtualDisplayListener -initWithDemux:strong:name: @36@0:8^?16B24@28
+VirtualDisplayListener -objectForPort: @20@0:8I16
+VirtualDisplayListener -rememberPort:forObject: v28@0:8I16@20
+VirtualDisplayListener -rx v16@0:8
+VirtualDisplayListener : NSObject <>
+VirtualDisplayListener ivar _database @"NSMapTable"
+VirtualDisplayListener ivar _demux ^?
+VirtualDisplayListener ivar _lock @"NSLock"
+VirtualDisplayListener ivar _portSet I
+VirtualDisplayListener ivar _queue @"NSObject<OS_dispatch_queue>"
+VirtualDisplayListener ivar _running B
+VirtualDisplayProxy -applyProxySettings: i24@0:8@16
+VirtualDisplayProxy -dealloc v16@0:8
+VirtualDisplayProxy -displayID I16@0:8
+VirtualDisplayProxy -initWithListener:options:clientHandler_port:proxyRPC_port: @44@0:8@16@24I32^I36
+VirtualDisplayProxy -terminateProxy i16@0:8
+VirtualDisplayProxy : NSObject <>
+VirtualDisplayProxy ivar _clientHandler_port I
+VirtualDisplayProxy ivar _displayID I
+VirtualDisplayProxy ivar _listener @"VirtualDisplayListener"
+VirtualDisplayProxy ivar _maxPixelsHigh I
+VirtualDisplayProxy ivar _maxPixelsWide I
+VirtualDisplayProxy ivar _proxyRPC_port I
+VirtualDisplayProxy ivar _sizeInMillimeters {CGSize="width"d"height"d}
+VirtualDisplayProxy ivar _virtualDisplayConnect @"CDVirtualDisplayConnect"
+VirtualDisplayProxy property displayID TI,R,N,V_displayID
+VirtualDisplayServer -close v16@0:8
+VirtualDisplayServer -dealloc v16@0:8
+VirtualDisplayServer -init @16@0:8
+VirtualDisplayServer -spawnProxyWithOptions:clientHandler_port:proxyRPC_port:displayID: i44@0:8@16I24^I28^I36
+VirtualDisplayServer : NSObject <>
+VirtualDisplayServer ivar _serverRPC_port I

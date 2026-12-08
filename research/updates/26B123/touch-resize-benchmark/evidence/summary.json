@@ -1,0 +1,333 @@
+{
+  "build": "26B123",
+  "sip": "enabled",
+  "result": "Completed640 timed valid equivalent width-only changes; no foreign touch transport established",
+  "timing_limits": [
+    "AX invocation includes external AX request; native/touch invocation is owner-local, so differences are not an OmniWM replacement speedup.",
+    "Verified latency includes Python pipes, forced app drawing/geometry checks and CG publication polling, not input-to-display presentation.",
+    "AppKit genuine lightweight fixture only; fixedheight450 widths620/720, no browser/heavyapp benchmark or touchscreen hardware input."
+  ],
+  "counts": {
+    "preflight": 8,
+    "timed": 640,
+    "warmup": 64
+  },
+  "routes": {
+    "ax": {
+      "invoke": {
+        "n": 160,
+        "median_ms": 0.4463125,
+        "p95_ms": 0.6027916666666666,
+        "p99_ms": 0.8174583333333334,
+        "minimum_ms": 0.3785833333333333,
+        "maximum_ms": 0.907625
+      },
+      "instrumented_target_native_setter": {
+        "n": 160,
+        "median_ms": 0.3212499999999926,
+        "p95_ms": 0.443375,
+        "p99_ms": 0.610125,
+        "minimum_ms": 0.26354166666665674,
+        "maximum_ms": 0.6582916666666567
+      },
+      "harness_command_roundtrip": {
+        "n": 160,
+        "median_ms": 0.488417,
+        "p95_ms": 0.650833,
+        "p99_ms": 0.870416,
+        "minimum_ms": 0.418042,
+        "maximum_ms": 1.004
+      },
+      "harness_verified": {
+        "n": 160,
+        "median_ms": 6.8628125,
+        "p95_ms": 7.409125,
+        "p99_ms": 9.536625,
+        "minimum_ms": 5.441958,
+        "maximum_ms": 12.316209
+      },
+      "publication_query_count": {
+        "median": 14.0,
+        "maximum": 24
+      },
+      "rounds": {
+        "0": {
+          "n": 40,
+          "median_ms": 0.48175,
+          "p95_ms": 0.568,
+          "p99_ms": 0.642375,
+          "minimum_ms": 0.40429166666666666,
+          "maximum_ms": 0.642375
+        },
+        "1": {
+          "n": 40,
+          "median_ms": 0.4499791666666667,
+          "p95_ms": 0.6027916666666666,
+          "p99_ms": 0.74875,
+          "minimum_ms": 0.38658333333333333,
+          "maximum_ms": 0.74875
+        },
+        "2": {
+          "n": 40,
+          "median_ms": 0.4321666666666667,
+          "p95_ms": 0.4822916666666667,
+          "p99_ms": 0.5855416666666666,
+          "minimum_ms": 0.384,
+          "maximum_ms": 0.5855416666666666
+        },
+        "3": {
+          "n": 40,
+          "median_ms": 0.43545833333333334,
+          "p95_ms": 0.7586666666666666,
+          "p99_ms": 0.907625,
+          "minimum_ms": 0.3785833333333333,
+          "maximum_ms": 0.907625
+        }
+      }
+    },
+    "native": {
+      "invoke": {
+        "n": 160,
+        "median_ms": 0.32766666666666666,
+        "p95_ms": 0.4122083333333333,
+        "p99_ms": 0.4517916666666667,
+        "minimum_ms": 0.26,
+        "maximum_ms": 0.48841666666666667
+      },
+      "instrumented_target_native_setter": {
+        "n": 160,
+        "median_ms": 0.32725000000000004,
+        "p95_ms": 0.4117916666666716,
+        "p99_ms": 0.4512083333333321,
+        "minimum_ms": 0.259625,
+        "maximum_ms": 0.488
+      },
+      "harness_command_roundtrip": {
+        "n": 160,
+        "median_ms": 0.3684375,
+        "p95_ms": 0.454542,
+        "p99_ms": 0.502,
+        "minimum_ms": 0.291584,
+        "maximum_ms": 0.533875
+      },
+      "harness_verified": {
+        "n": 160,
+        "median_ms": 6.8701665,
+        "p95_ms": 7.406167,
+        "p99_ms": 7.806375,
+        "minimum_ms": 5.841417,
+        "maximum_ms": 7.9375
+      },
+      "publication_query_count": {
+        "median": 14.0,
+        "maximum": 20
+      },
+      "rounds": {
+        "0": {
+          "n": 40,
+          "median_ms": 0.3324583333333333,
+          "p95_ms": 0.37825,
+          "p99_ms": 0.4517916666666667,
+          "minimum_ms": 0.28379166666666666,
+          "maximum_ms": 0.4517916666666667
+        },
+        "1": {
+          "n": 40,
+          "median_ms": 0.3269375,
+          "p95_ms": 0.4122083333333333,
+          "p99_ms": 0.4514583333333333,
+          "minimum_ms": 0.26,
+          "maximum_ms": 0.4514583333333333
+        },
+        "2": {
+          "n": 40,
+          "median_ms": 0.31866666666666665,
+          "p95_ms": 0.4170833333333333,
+          "p99_ms": 0.4378333333333333,
+          "minimum_ms": 0.2804583333333333,
+          "maximum_ms": 0.4378333333333333
+        },
+        "3": {
+          "n": 40,
+          "median_ms": 0.3354375,
+          "p95_ms": 0.4060833333333333,
+          "p99_ms": 0.48841666666666667,
+          "minimum_ms": 0.27370833333333333,
+          "maximum_ms": 0.48841666666666667
+        }
+      }
+    },
+    "touch_step": {
+      "invoke": {
+        "n": 160,
+        "median_ms": 0.29633333333333334,
+        "p95_ms": 0.38554166666666667,
+        "p99_ms": 0.5887916666666666,
+        "minimum_ms": 0.23991666666666667,
+        "maximum_ms": 0.6153333333333334
+      },
+      "instrumented_target_native_setter": {
+        "n": 160,
+        "median_ms": 0.28287500000000376,
+        "p95_ms": 0.3703333333333433,
+        "p99_ms": 0.5507916666666717,
+        "minimum_ms": 0.22820833333334326,
+        "maximum_ms": 0.593625
+      },
+      "harness_command_roundtrip": {
+        "n": 160,
+        "median_ms": 0.3373755,
+        "p95_ms": 0.430208,
+        "p99_ms": 0.635791,
+        "minimum_ms": 0.277208,
+        "maximum_ms": 0.677333
+      },
+      "harness_verified": {
+        "n": 160,
+        "median_ms": 6.869458,
+        "p95_ms": 7.464834,
+        "p99_ms": 7.826667,
+        "minimum_ms": 5.3705,
+        "maximum_ms": 8.039625
+      },
+      "publication_query_count": {
+        "median": 15.0,
+        "maximum": 19
+      },
+      "rounds": {
+        "0": {
+          "n": 40,
+          "median_ms": 0.29870833333333335,
+          "p95_ms": 0.3384166666666667,
+          "p99_ms": 0.3834166666666667,
+          "minimum_ms": 0.273,
+          "maximum_ms": 0.3834166666666667
+        },
+        "1": {
+          "n": 40,
+          "median_ms": 0.2985833333333333,
+          "p95_ms": 0.561125,
+          "p99_ms": 0.6153333333333334,
+          "minimum_ms": 0.247625,
+          "maximum_ms": 0.6153333333333334
+        },
+        "2": {
+          "n": 40,
+          "median_ms": 0.28675,
+          "p95_ms": 0.3527083333333333,
+          "p99_ms": 0.5257083333333333,
+          "minimum_ms": 0.23991666666666667,
+          "maximum_ms": 0.5257083333333333
+        },
+        "3": {
+          "n": 40,
+          "median_ms": 0.30191666666666667,
+          "p95_ms": 0.38554166666666667,
+          "p99_ms": 0.4690416666666667,
+          "minimum_ms": 0.24404166666666666,
+          "maximum_ms": 0.4690416666666667
+        }
+      }
+    },
+    "touch_full": {
+      "invoke": {
+        "n": 160,
+        "median_ms": 0.51275,
+        "p95_ms": 0.653625,
+        "p99_ms": 0.7665833333333334,
+        "minimum_ms": 0.4322916666666667,
+        "maximum_ms": 0.8629166666666667
+      },
+      "instrumented_target_native_setter": {
+        "n": 160,
+        "median_ms": 0.26568750000000746,
+        "p95_ms": 0.35675,
+        "p99_ms": 0.42633333333333584,
+        "minimum_ms": 0.21145833333332836,
+        "maximum_ms": 0.4896666666666642
+      },
+      "harness_command_roundtrip": {
+        "n": 160,
+        "median_ms": 0.5557705,
+        "p95_ms": 0.707084,
+        "p99_ms": 0.834792,
+        "minimum_ms": 0.469667,
+        "maximum_ms": 0.918
+      },
+      "harness_verified": {
+        "n": 160,
+        "median_ms": 6.8623125,
+        "p95_ms": 7.349041,
+        "p99_ms": 8.141333,
+        "minimum_ms": 5.234875,
+        "maximum_ms": 8.565666
+      },
+      "publication_query_count": {
+        "median": 13.0,
+        "maximum": 19
+      },
+      "rounds": {
+        "0": {
+          "n": 40,
+          "median_ms": 0.5962916666666667,
+          "p95_ms": 0.675375,
+          "p99_ms": 0.8629166666666667,
+          "minimum_ms": 0.4484583333333333,
+          "maximum_ms": 0.8629166666666667
+        },
+        "1": {
+          "n": 40,
+          "median_ms": 0.4974791666666667,
+          "p95_ms": 0.6188333333333333,
+          "p99_ms": 0.6590416666666666,
+          "minimum_ms": 0.43575,
+          "maximum_ms": 0.6590416666666666
+        },
+        "2": {
+          "n": 40,
+          "median_ms": 0.49812500000000004,
+          "p95_ms": 0.559125,
+          "p99_ms": 0.598625,
+          "minimum_ms": 0.4322916666666667,
+          "maximum_ms": 0.598625
+        },
+        "3": {
+          "n": 40,
+          "median_ms": 0.5018333333333334,
+          "p95_ms": 0.6393333333333334,
+          "p99_ms": 0.6645,
+          "minimum_ms": 0.4407083333333333,
+          "maximum_ms": 0.6645
+        }
+      },
+      "changed_handler_only": {
+        "n": 160,
+        "median_ms": 0.3529791666666667,
+        "p95_ms": 0.4575416666666667,
+        "p99_ms": 0.5480833333333334,
+        "minimum_ms": 0.2937083333333333,
+        "maximum_ms": 0.6244583333333333
+      }
+    }
+  },
+  "foreign_ownership_observation": {
+    "operation": "foreign_lookup",
+    "sentinel_local_window_found": 0,
+    "foreign_local_window_found": 0,
+    "local_window_count": 0,
+    "request": 1,
+    "pid": 43314
+  },
+  "cleanup": [
+    {
+      "pid": 43314,
+      "requested_quit": true,
+      "exit_code": 0
+    },
+    {
+      "pid": 43313,
+      "requested_quit": true,
+      "exit_code": 0
+    }
+  ]
+}

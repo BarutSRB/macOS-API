@@ -1,0 +1,251 @@
+image: WindowManager
+old: _$s13WindowManager16SpaceChangeDeltaV6encode2toys7Encoder_p_tKF @ 0x1d2a047c8 size 460
+new: _$s13WindowManager16SpaceChangeDeltaV6encode2toys7Encoder_p_tKF @ 0x1d2ab2138 size 460
+kind: code token_delta: 1
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -26,5 +26,5 @@
+ dac11a30
+ f9402209
+-["BL", ["FN", "_OUTLINED_FUNCTION_10#dup5", 0]]
++["BL", ["FN", "_OUTLINED_FUNCTION_10#dup6", 0]]
+ ["ADDR", 2432696337, ["UNRESOLVED"]]
+ ["LOAD", 4181721104, ["UNRESOLVED"]]
+
+== 26B5112a disassembly (extracted Binaries/WindowManager) ==
+00000001d2a01ca0 <___swift_memcpy8_4>:
+1d2a047c8:     	pacibsp
+1d2a047cc:     	mov	x1, x30
+1d2a047d0:     	bl	0x1d2a0de58 <_OUTLINED_FUNCTION_82>
+1d2a047d4:     	mov	x30, x1
+1d2a047d8:     	stp	x29, x30, [sp, #0x50]
+1d2a047dc:     	add	x29, sp, #0x50
+1d2a047e0:     	sub	sp, sp, #0x20
+1d2a047e4:     	stur	x21, [x29, #-0x60]
+1d2a047e8:     	mov	x26, x0
+1d2a047ec:     	adrp	x0, 0x1ed18a000 <_swift_willThrow+0x1ed18a000>
+1d2a047f0:     	add	x0, x0, #0xdf8
+1d2a047f4:     	adrp	x1, 0x1d2ae4000 <_type_layout_string 13WindowManager016AppExposeRecentsA0V+0x58>
+1d2a047f8:     	add	x1, x1, #0x9d8
+1d2a047fc:     	bl	0x1d29ca79c <___swift_instantiateConcreteTypeFromMangledNameV2>
+1d2a04800:     	mov	x19, x0
+1d2a04804:     	bl	0x1d29cb554 <_OUTLINED_FUNCTION_9>
+1d2a04808:     	movk	x17, #0x2e3f, lsl #48
+1d2a0480c:     	autda	x16, x17
+1d2a04810:     	mov	x17, x16
+1d2a04814:     	xpacd	x17
+1d2a04818:     	cmp	x16, x17
+1d2a0481c:     	b.eq	0x1d2a04824 <___swift_memcpy8_4+0x2b84>
+1d2a04820:     	brk	#0xc472
+1d2a04824:     	mov	x22, x16
+1d2a04828:     	mov	x16, x8
+1d2a0482c:     	mov	x17, x9
+1d2a04830:     	movk	x17, #0x2e3f, lsl #48
+1d2a04834:     	autda	x16, x17
+1d2a04838:     	ldr	x9, [x16, #0x40]
+1d2a0483c:     	bl	0x1d29cfbec <_OUTLINED_FUNCTION_96>
+1d2a04840:     	adrp	x17, 0x1e2121000 <_swift_willThrow+0x1e2121000>
+1d2a04844:     	add	x17, x17, #0xe0
+1d2a04848:     	ldr	x16, [x17]
+1d2a0484c:     	blraa	x16, x17
+1d2a04850:     	bl	0x1d2a0dc5c <_OUTLINED_FUNCTION_7>
+1d2a04854:     	ldp	x27, x28, [x20]
+1d2a04858:     	ldr	x8, [x20, #0x10]
+1d2a0485c:     	stur	x8, [x29, #-0x68]
+1d2a04860:     	ldp	x24, x25, [x26, #0x18]
+1d2a04864:     	mov	x0, x26
+1d2a04868:     	mov	x1, x24
+1d2a0486c:     	bl	0x1d29caf80 <___swift_project_boxed_opaque_existential_1Tm>
+1d2a04870:     	mov	x20, x0
+1d2a04874:     	bl	0x1d2a0c360 <___swift_memcpy8_4+0xa6c0>
+1d2a04878:     	mov	x2, x0
+1d2a0487c:     	adrp	x0, 0x1e827f000 <_block_descriptor.13+0x190>
+1d2a04880:     	add	x0, x0, #0x8a0
+1d2a04884:     	mov	x8, x23
+1d2a04888:     	mov	x1, x0
+1d2a0488c:     	mov	x3, x24
+1d2a04890:     	mov	x4, x25
+1d2a04894:     	bl	0x1d8109910 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x55e6790>
+1d2a04898:     	sturb	wzr, [x29, #-0x41]
+1d2a0489c:     	sub	x2, x29, #0x41
+1d2a048a0:     	mov	x0, x27
+1d2a048a4:     	mov	x1, x28
+1d2a048a8:     	mov	x3, x19
+1d2a048ac:     	mov	x20, x23
+1d2a048b0:     	ldur	x21, [x29, #-0x60]
+1d2a048b4:     	bl	0x1d8109730 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x55e65b0>
+1d2a048b8:     	mov	x25, x21
+1d2a048bc:     	cbz	x21, 0x1d2a048dc <___swift_memcpy8_4+0x2c3c>
+1d2a048c0:     	ldr	x8, [x22, #0x8]!
+1d2a048c4:     	mov	x0, x23
+1d2a048c8:     	mov	x1, x19
+1d2a048cc:     	mov	x17, x22
+1d2a048d0:     	movk	x17, #0x4f8, lsl #48
+1d2a048d4:     	blraa	x8, x17
+1d2a048d8:     	b	0x1d2a04978 <___swift_memcpy8_4+0x2cd8>
+1d2a048dc:     	ldur	x24, [x29, #-0x68]
+1d2a048e0:     	stur	x24, [x29, #-0x58]
+1d2a048e4:     	mov	w8, #0x1                ; =1
+1d2a048e8:     	sturb	w8, [x29, #-0x42]
+1d2a048ec:     	mov	x0, x24
+1d2a048f0:     	bl	0x1d810a170 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x55e6ff0>
+1d2a048f4:     	bl	0x1d2a0da60 <_OUTLINED_FUNCTION_28>
+1d2a048f8:     	bl	0x1d29ca79c <___swift_instantiateConcreteTypeFromMangledNameV2>
+1d2a048fc:     	mov	x20, x0
+1d2a04900:     	adrp	x0, 0x1ed18a000 <_swift_willThrow+0x1ed18a000>
+1d2a04904:     	add	x0, x0, #0xe10
+1d2a04908:     	adrp	x16, 0x1d2a0c000 <___swift_memcpy8_4+0xa360>
+1d2a0490c:     	add	x16, x16, #0x3b4
+1d2a04910:     	mov	x17, #0xdff2            ; =57330
+1d2a04914:     	pacia	x16, x17
+1d2a04918:     	mov	x1, x16
+1d2a0491c:     	adrp	x16, 0x1e01c5000 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0xd6a1e80>
+1d2a04920:     	ldr	x16, [x16, #0x548]
+1d2a04924:     	mov	x17, #0xc6eb            ; =50923
+1d2a04928:     	pacda	x16, x17
+1d2a0492c:     	mov	x2, x16
+1d2a04930:     	bl	0x1d2a0c408 <___swift_memcpy8_4+0xa768>
+1d2a04934:     	mov	x4, x0
+1d2a04938:     	sub	x0, x29, #0x58
+1d2a0493c:     	sub	x1, x29, #0x42
+1d2a04940:     	mov	x2, x19
+1d2a04944:     	mov	x3, x20
+1d2a04948:     	mov	x20, x23
+1d2a0494c:     	mov	x21, x25
+1d2a04950:     	bl	0x1d8109770 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x55e65f0>
+1d2a04954:     	mov	x25, x21
+1d2a04958:     	ldr	x8, [x22, #0x8]!
+1d2a0495c:     	mov	x0, x23
+1d2a04960:     	mov	x1, x19
+1d2a04964:     	mov	x17, x22
+1d2a04968:     	movk	x17, #0x4f8, lsl #48
+1d2a0496c:     	blraa	x8, x17
+1d2a04970:     	mov	x0, x24
+1d2a04974:     	bl	0x1d810a150 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x55e6fd0>
+1d2a04978:     	mov	x21, x25
+1d2a0497c:     	sub	sp, x29, #0x50
+1d2a04980:     	ldp	x29, x30, [sp, #0x50]
+1d2a04984:     	mov	x0, x30
+1d2a04988:     	bl	0x1d2a0de70 <_OUTLINED_FUNCTION_83>
+1d2a0498c:     	mov	x30, x0
+1d2a04990:     	retab
+
+== 26B118 disassembly (extracted Binaries/WindowManager) ==
+00000001d2aaf610 <___swift_memcpy8_4>:
+1d2ab2138:     	pacibsp
+1d2ab213c:     	mov	x1, x30
+1d2ab2140:     	bl	0x1d2abb7c8 <_OUTLINED_FUNCTION_82>
+1d2ab2144:     	mov	x30, x1
+1d2ab2148:     	stp	x29, x30, [sp, #0x50]
+1d2ab214c:     	add	x29, sp, #0x50
+1d2ab2150:     	sub	sp, sp, #0x20
+1d2ab2154:     	stur	x21, [x29, #-0x60]
+1d2ab2158:     	mov	x26, x0
+1d2ab215c:     	adrp	x0, 0x1ed18f000 <_swift_willThrow+0x1ed18f000>
+1d2ab2160:     	add	x0, x0, #0xf8
+1d2ab2164:     	adrp	x1, 0x1d2b93000 <__MergedGlobals+0x88>
+1d2ab2168:     	add	x1, x1, #0x188
+1d2ab216c:     	bl	0x1d2a75904 <___swift_instantiateConcreteTypeFromMangledNameV2>
+1d2ab2170:     	mov	x19, x0
+1d2ab2174:     	bl	0x1d2a766bc <_OUTLINED_FUNCTION_9>
+1d2ab2178:     	movk	x17, #0x2e3f, lsl #48
+1d2ab217c:     	autda	x16, x17
+1d2ab2180:     	mov	x17, x16
+1d2ab2184:     	xpacd	x17
+1d2ab2188:     	cmp	x16, x17
+1d2ab218c:     	b.eq	0x1d2ab2194 <___swift_memcpy8_4+0x2b84>
+1d2ab2190:     	brk	#0xc472
+1d2ab2194:     	mov	x22, x16
+1d2ab2198:     	mov	x16, x8
+1d2ab219c:     	mov	x17, x9
+1d2ab21a0:     	movk	x17, #0x2e3f, lsl #48
+1d2ab21a4:     	autda	x16, x17
+1d2ab21a8:     	ldr	x9, [x16, #0x40]
+1d2ab21ac:     	bl	0x1d2a7de58 <_OUTLINED_FUNCTION_96>
+1d2ab21b0:     	adrp	x17, 0x1e2118000 <_swift_willThrow+0x1e2118000>
+1d2ab21b4:     	add	x17, x17, #0xbb0
+1d2ab21b8:     	ldr	x16, [x17]
+1d2ab21bc:     	blraa	x16, x17
+1d2ab21c0:     	bl	0x1d2abb5cc <_OUTLINED_FUNCTION_7>
+1d2ab21c4:     	ldp	x27, x28, [x20]
+1d2ab21c8:     	ldr	x8, [x20, #0x10]
+1d2ab21cc:     	stur	x8, [x29, #-0x68]
+1d2ab21d0:     	ldp	x24, x25, [x26, #0x18]
+1d2ab21d4:     	mov	x0, x26
+1d2ab21d8:     	mov	x1, x24
+1d2ab21dc:     	bl	0x1d2a760e8 <___swift_project_boxed_opaque_existential_1Tm>
+1d2ab21e0:     	mov	x20, x0
+1d2ab21e4:     	bl	0x1d2ab9cd0 <___swift_memcpy8_4+0xa6c0>
+1d2ab21e8:     	mov	x2, x0
+1d2ab21ec:     	adrp	x0, 0x1e8279000 <_block_descriptor.13+0x488>
+1d2ab21f0:     	add	x0, x0, #0x5a8
+1d2ab21f4:     	mov	x8, x23
+1d2ab21f8:     	mov	x1, x0
+1d2ab21fc:     	mov	x3, x24
+1d2ab2200:     	mov	x4, x25
+1d2ab2204:     	bl	0x1d810a9a0 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x5538c40>
+1d2ab2208:     	sturb	wzr, [x29, #-0x41]
+1d2ab220c:     	sub	x2, x29, #0x41
+1d2ab2210:     	mov	x0, x27
+1d2ab2214:     	mov	x1, x28
+1d2ab2218:     	mov	x3, x19
+1d2ab221c:     	mov	x20, x23
+1d2ab2220:     	ldur	x21, [x29, #-0x60]
+1d2ab2224:     	bl	0x1d810a860 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x5538b00>
+1d2ab2228:     	mov	x25, x21
+1d2ab222c:     	cbz	x21, 0x1d2ab224c <___swift_memcpy8_4+0x2c3c>
+1d2ab2230:     	ldr	x8, [x22, #0x8]!
+1d2ab2234:     	mov	x0, x23
+1d2ab2238:     	mov	x1, x19
+1d2ab223c:     	mov	x17, x22
+1d2ab2240:     	movk	x17, #0x4f8, lsl #48
+1d2ab2244:     	blraa	x8, x17
+1d2ab2248:     	b	0x1d2ab22e8 <___swift_memcpy8_4+0x2cd8>
+1d2ab224c:     	ldur	x24, [x29, #-0x68]
+1d2ab2250:     	stur	x24, [x29, #-0x58]
+1d2ab2254:     	mov	w8, #0x1                ; =1
+1d2ab2258:     	sturb	w8, [x29, #-0x42]
+1d2ab225c:     	mov	x0, x24
+1d2ab2260:     	bl	0x1d8108cb0 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x5536f50>
+1d2ab2264:     	bl	0x1d2abb3d0 <_OUTLINED_FUNCTION_28>
+1d2ab2268:     	bl	0x1d2a75904 <___swift_instantiateConcreteTypeFromMangledNameV2>
+1d2ab226c:     	mov	x20, x0
+1d2ab2270:     	adrp	x0, 0x1ed18f000 <_swift_willThrow+0x1ed18f000>
+1d2ab2274:     	add	x0, x0, #0x110
+1d2ab2278:     	adrp	x16, 0x1d2ab9000 <___swift_memcpy8_4+0x99f0>
+1d2ab227c:     	add	x16, x16, #0xd24
+1d2ab2280:     	mov	x17, #0xdff2            ; =57330
+1d2ab2284:     	pacia	x16, x17
+1d2ab2288:     	mov	x1, x16
+1d2ab228c:     	adrp	x16, 0x1e01c1000 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0xd5ef2a0>
+1d2ab2290:     	ldr	x16, [x16, #0x5c0]
+1d2ab2294:     	mov	x17, #0xc6eb            ; =50923
+1d2ab2298:     	pacda	x16, x17
+1d2ab229c:     	mov	x2, x16
+1d2ab22a0:     	bl	0x1d2ab9d78 <___swift_memcpy8_4+0xa768>
+1d2ab22a4:     	mov	x4, x0
+1d2ab22a8:     	sub	x0, x29, #0x58
+1d2ab22ac:     	sub	x1, x29, #0x42
+1d2ab22b0:     	mov	x2, x19
+1d2ab22b4:     	mov	x3, x20
+1d2ab22b8:     	mov	x20, x23
+1d2ab22bc:     	mov	x21, x25
+1d2ab22c0:     	bl	0x1d810a8a0 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x5538b40>
+1d2ab22c4:     	mov	x25, x21
+1d2ab22c8:     	ldr	x8, [x22, #0x8]!
+1d2ab22cc:     	mov	x0, x23
+1d2ab22d0:     	mov	x1, x19
+1d2ab22d4:     	mov	x17, x22
+1d2ab22d8:     	movk	x17, #0x4f8, lsl #48
+1d2ab22dc:     	blraa	x8, x17
+1d2ab22e0:     	mov	x0, x24
+1d2ab22e4:     	bl	0x1d8108c90 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x5536f30>
+1d2ab22e8:     	mov	x21, x25
+1d2ab22ec:     	sub	sp, x29, #0x50
+1d2ab22f0:     	ldp	x29, x30, [sp, #0x50]
+1d2ab22f4:     	mov	x0, x30
+1d2ab22f8:     	bl	0x1d2abb7e0 <_OUTLINED_FUNCTION_83>
+1d2ab22fc:     	mov	x30, x0
+1d2ab2300:     	retab

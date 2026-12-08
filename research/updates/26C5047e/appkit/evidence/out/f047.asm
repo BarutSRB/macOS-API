@@ -1,0 +1,9 @@
+18b274628	pacibsp
+18b27462c	stp x29,x30,[sp, #-0x10]!
+18b274630	mov x29,sp
+18b274634	adrp x0,0x1eebff000
+18b274638	add x0,x0,#0x480
+18b27463c	bl 0x190108f90
+18b274640	mov x1,#0x0
+18b274644	ldp x29,x30,[sp], #0x10
+18b274648	retab

@@ -1,0 +1,48 @@
+
+/Users/barut/macOS-API-Research/snapshots/27.2-26B123-arm64e/Binaries/HIToolbox:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+000000018ef00650 <_SetMouseCoalescingEnabled>:
+18ef00650: d503237f    	pacibsp
+18ef00654: d10143ff    	sub	sp, sp, #0x50
+18ef00658: a9015ff8    	stp	x24, x23, [sp, #0x10]
+18ef0065c: a90257f6    	stp	x22, x21, [sp, #0x20]
+18ef00660: a9034ff4    	stp	x20, x19, [sp, #0x30]
+18ef00664: a9047bfd    	stp	x29, x30, [sp, #0x40]
+18ef00668: 910103fd    	add	x29, sp, #0x40
+18ef0066c: aa0103f3    	mov	x19, x1
+18ef00670: aa0003f4    	mov	x20, x0
+18ef00674: b02f51f6    	adrp	x22, 0x1ed93d000 <__MergedGlobals+0xb8>
+18ef00678: 394e46d5    	ldrb	w21, [x22, #0x391]
+18ef0067c: b9000fff    	str	wzr, [sp, #0xc]
+18ef00680: 944817a8    	bl	0x190106520 <_objc_msgSend$zone+0xfc9900>
+18ef00684: 910033e1    	add	x1, sp, #0xc
+18ef00688: 94488a86    	bl	0x1901230a0 <_objc_msgSend$zone+0xfe6480>
+18ef0068c: b9400ff7    	ldr	w23, [sp, #0xc]
+18ef00690: 529fe3f8    	mov	w24, #0xff1f            ; =65311
+18ef00694: 72becff8    	movk	w24, #0xf67f, lsl #16
+18ef00698: 944817a2    	bl	0x190106520 <_objc_msgSend$zone+0xfc9900>
+18ef0069c: 0a1802e1    	and	w1, w23, w24
+18ef006a0: 94488a64    	bl	0x190123030 <_objc_msgSend$zone+0xfe6410>
+18ef006a4: 394e46c8    	ldrb	w8, [x22, #0x391]
+18ef006a8: 6b08029f    	cmp	w20, w8
+18ef006ac: 54000140    	b.eq	0x18ef006d4 <_SetMouseCoalescingEnabled+0x84>
+18ef006b0: 34000114    	cbz	w20, 0x18ef006d0 <_SetMouseCoalescingEnabled+0x80>
+18ef006b4: 940026aa    	bl	0x18ef0a15c <_GetMainEventQueue>
+18ef006b8: 940027a0    	bl	0x18ef0a538 <__GetEventQueueLimit>
+18ef006bc: 710f9c1f    	cmp	w0, #0x3e7
+18ef006c0: 54000088    	b.hi	0x18ef006d0 <_SetMouseCoalescingEnabled+0x80>
+18ef006c4: 940026a6    	bl	0x18ef0a15c <_GetMainEventQueue>
+18ef006c8: 52807d01    	mov	w1, #0x3e8              ; =1000
+18ef006cc: 94064249    	bl	0x18f090ff0 <__SetEventQueueLimit>
+18ef006d0: 390e46d4    	strb	w20, [x22, #0x391]
+18ef006d4: b4000053    	cbz	x19, 0x18ef006dc <_SetMouseCoalescingEnabled+0x8c>
+18ef006d8: 39000275    	strb	w21, [x19]
+18ef006dc: 52800000    	mov	w0, #0x0                ; =0
+18ef006e0: a9447bfd    	ldp	x29, x30, [sp, #0x40]
+18ef006e4: a9434ff4    	ldp	x20, x19, [sp, #0x30]
+18ef006e8: a94257f6    	ldp	x22, x21, [sp, #0x20]
+18ef006ec: a9415ff8    	ldp	x24, x23, [sp, #0x10]
+18ef006f0: 910143ff    	add	sp, sp, #0x50
+18ef006f4: d65f0fff    	retab

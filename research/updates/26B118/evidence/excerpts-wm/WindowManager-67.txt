@@ -1,0 +1,376 @@
+image: WindowManager
+old: _$s13WindowManager0aB21PreferencesControllerC011enableStageB8GloballySbvs @ 0x1d2a45144 size 640
+new: _$s13WindowManager0aB21PreferencesControllerC011enableStageB8GloballySbvs @ 0x1d2af31c4 size 640
+kind: code token_delta: 2
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -45,5 +45,5 @@
+ 360004f5
+ 54000060
+-["BL", ["FN", "_OUTLINED_FUNCTION_22#dup8", 0]]
++["BL", ["FN", "_OUTLINED_FUNCTION_22#dup9", 0]]
+ ["BL", ["UNRESOLVED"]]
+ ["BL", ["FN", "_OUTLINED_FUNCTION_110#dup2", 0]]
+@@ -67,5 +67,5 @@
+ aa0003fa
+ 7900001f
+-["BL", ["FN", "_OUTLINED_FUNCTION_20#dup2", 0]]
++["BL", ["FN", "_OUTLINED_FUNCTION_20#dup4", 0]]
+ ["ADDR", 2432696323, ["STR", "=== Enable Stage Manager ==="]]
+ 12001f22
+@@ -75,5 +75,5 @@
+ ["BL", ["UNRESOLVED"]]
+ aa1a03e0
+-["BL", ["FN", "_OUTLINED_FUNCTION_21#dup3", 0]]
++["BL", ["FN", "_OUTLINED_FUNCTION_107", 0]]
+ aa1403e0
+ ["BL", ["UNRESOLVED"]]
+@@ -82,5 +82,5 @@
+ ["B", ["SELF", 488]]
+ 54000060
+-["BL", ["FN", "_OUTLINED_FUNCTION_22#dup8", 0]]
++["BL", ["FN", "_OUTLINED_FUNCTION_22#dup9", 0]]
+ ["BL", ["UNRESOLVED"]]
+ ["BL", ["FN", "_OUTLINED_FUNCTION_110#dup2", 0]]
+@@ -103,5 +103,5 @@
+ aa0003fa
+ 7900001f
+-["BL", ["FN", "_OUTLINED_FUNCTION_20#dup2", 0]]
++["BL", ["FN", "_OUTLINED_FUNCTION_20#dup4", 0]]
+ ["ADDR", 2432696323, ["STR", "=== Disable Stage Manager ==="]]
+ 12001f22
+@@ -111,5 +111,5 @@
+ ["BL", ["UNRESOLVED"]]
+ aa1a03e0
+-["BL", ["FN", "_OUTLINED_FUNCTION_21#dup3", 0]]
++["BL", ["FN", "_OUTLINED_FUNCTION_107", 0]]
+ aa1803e0
+ ["BL", ["UNRESOLVED"]]
+
+== 26B5112a disassembly (extracted Binaries/WindowManager) ==
+00000001d2a37e4c <_OUTLINED_FUNCTION_26>:
+1d2a45144:     	pacibsp
+1d2a45148:     	stp	x26, x25, [sp, #-0x50]!
+1d2a4514c:     	stp	x24, x23, [sp, #0x10]
+1d2a45150:     	stp	x22, x21, [sp, #0x20]
+1d2a45154:     	stp	x20, x19, [sp, #0x30]
+1d2a45158:     	stp	x29, x30, [sp, #0x40]
+1d2a4515c:     	add	x29, sp, #0x40
+1d2a45160:     	mov	x19, x20
+1d2a45164:     	mov	x21, x0
+1d2a45168:     	mov	x0, #0x0                ; =0
+1d2a4516c:     	bl	0x1d8108e40 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x55e5cc0>
+1d2a45170:     	mov	x22, x0
+1d2a45174:     	bl	0x1d29cb554 <_OUTLINED_FUNCTION_9>
+1d2a45178:     	movk	x17, #0x2e3f, lsl #48
+1d2a4517c:     	autda	x16, x17
+1d2a45180:     	mov	x17, x16
+1d2a45184:     	xpacd	x17
+1d2a45188:     	cmp	x16, x17
+1d2a4518c:     	b.eq	0x1d2a45194 <_OUTLINED_FUNCTION_26+0xd348>
+1d2a45190:     	brk	#0xc472
+1d2a45194:     	mov	x23, x16
+1d2a45198:     	mov	x16, x8
+1d2a4519c:     	mov	x17, x9
+1d2a451a0:     	movk	x17, #0x2e3f, lsl #48
+1d2a451a4:     	autda	x16, x17
+1d2a451a8:     	ldr	x8, [x16, #0x40]
+1d2a451ac:     	mov	x9, x8
+1d2a451b0:     	adrp	x17, 0x1e2121000 <_swift_willThrow+0x1e2121000>
+1d2a451b4:     	add	x17, x17, #0xe0
+1d2a451b8:     	ldr	x16, [x17]
+1d2a451bc:     	blraa	x16, x17
+1d2a451c0:     	mov	x9, sp
+1d2a451c4:     	add	x10, x8, #0xf
+1d2a451c8:     	and	x12, x10, #0xfffffffffffffff0
+1d2a451cc:     	sub	x20, x9, x12
+1d2a451d0:     	mov	sp, x20
+1d2a451d4:     	mov	x9, x8
+1d2a451d8:     	adrp	x17, 0x1e2121000 <_swift_willThrow+0x1e2121000>
+1d2a451dc:     	add	x17, x17, #0xe0
+1d2a451e0:     	ldr	x16, [x17]
+1d2a451e4:     	blraa	x16, x17
+1d2a451e8:     	mov	x8, sp
+1d2a451ec:     	sub	x24, x8, x12
+1d2a451f0:     	mov	sp, x24
+1d2a451f4:     	adrp	x8, 0x1ee8c6000 <_OBJC_METACLASS_$_WindowManagerXPCDesktopPeekMonitorID+0x210>
+1d2a451f8:     	ldr	x8, [x8, #0x450]
+1d2a451fc:     	cmn	x8, #0x1
+1d2a45200:     	tbz	w21, #0x0, 0x1d2a4529c <_OUTLINED_FUNCTION_26+0xd450>
+1d2a45204:     	b.eq	0x1d2a45210 <_OUTLINED_FUNCTION_26+0xd3c4>
+1d2a45208:     	bl	0x1d2a69bac <_OUTLINED_FUNCTION_22>
+1d2a4520c:     	bl	0x1d810a470 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x55e72f0>
+1d2a45210:     	bl	0x1d2a6a130 <_OUTLINED_FUNCTION_110>
+1d2a45214:     	mov	x0, x24
+1d2a45218:     	mov	x2, x22
+1d2a4521c:     	mov	x17, x8
+1d2a45220:     	movk	x17, #0xe3ba, lsl #48
+1d2a45224:     	blraa	x9, x17
+1d2a45228:     	mov	x20, x24
+1d2a4522c:     	bl	0x1d8108e30 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x55e5cb0>
+1d2a45230:     	mov	x20, x0
+1d2a45234:     	bl	0x1d81091d0 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x55e6050>
+1d2a45238:     	mov	x25, x0
+1d2a4523c:     	and	w1, w0, #0xff
+1d2a45240:     	mov	x0, x20
+1d2a45244:     	bl	0x1d810a090 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x55e6f10>
+1d2a45248:     	cbz	w0, 0x1d2a45340 <_OUTLINED_FUNCTION_26+0xd4f4>
+1d2a4524c:     	mov	w0, #0x2                ; =2
+1d2a45250:     	mov	x1, #-0x1               ; =-1
+1d2a45254:     	bl	0x1d810a4d0 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x55e7350>
+1d2a45258:     	mov	x26, x0
+1d2a4525c:     	strh	wzr, [x0]
+1d2a45260:     	bl	0x1d29f22a0 <_OUTLINED_FUNCTION_82>
+1d2a45264:     	adrp	x3, 0x1d2b11000 <_swift_willThrow+0x1d2b11000>
+1d2a45268:     	add	x3, x3, #0xbe0
+1d2a4526c:     	and	w2, w25, #0xff
+1d2a45270:     	mov	x1, x20
+1d2a45274:     	mov	x4, x26
+1d2a45278:     	mov	w5, #0x2                ; =2
+1d2a4527c:     	bl	0x1d8109c20 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x55e6aa0>
+1d2a45280:     	mov	x0, x26
+1d2a45284:     	bl	0x1d29f248c <_OUTLINED_FUNCTION_98>
+1d2a45288:     	mov	x0, x20
+1d2a4528c:     	bl	0x1d8109f80 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x55e6e00>
+1d2a45290:     	ldr	x8, [x23, #0x8]!
+1d2a45294:     	mov	x0, x24
+1d2a45298:     	b	0x1d2a4532c <_OUTLINED_FUNCTION_26+0xd4e0>
+1d2a4529c:     	b.eq	0x1d2a452a8 <_OUTLINED_FUNCTION_26+0xd45c>
+1d2a452a0:     	bl	0x1d2a69bac <_OUTLINED_FUNCTION_22>
+1d2a452a4:     	bl	0x1d810a470 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x55e72f0>
+1d2a452a8:     	bl	0x1d2a6a130 <_OUTLINED_FUNCTION_110>
+1d2a452ac:     	mov	x0, x20
+1d2a452b0:     	mov	x2, x22
+1d2a452b4:     	mov	x17, x8
+1d2a452b8:     	movk	x17, #0xe3ba, lsl #48
+1d2a452bc:     	blraa	x9, x17
+1d2a452c0:     	bl	0x1d8108e30 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x55e5cb0>
+1d2a452c4:     	mov	x24, x0
+1d2a452c8:     	bl	0x1d81091d0 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x55e6050>
+1d2a452cc:     	mov	x25, x0
+1d2a452d0:     	and	w1, w0, #0xff
+1d2a452d4:     	mov	x0, x24
+1d2a452d8:     	bl	0x1d810a090 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x55e6f10>
+1d2a452dc:     	cbz	w0, 0x1d2a45360 <_OUTLINED_FUNCTION_26+0xd514>
+1d2a452e0:     	mov	w0, #0x2                ; =2
+1d2a452e4:     	mov	x1, #-0x1               ; =-1
+1d2a452e8:     	bl	0x1d810a4d0 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x55e7350>
+1d2a452ec:     	mov	x26, x0
+1d2a452f0:     	strh	wzr, [x0]
+1d2a452f4:     	bl	0x1d29f22a0 <_OUTLINED_FUNCTION_82>
+1d2a452f8:     	adrp	x3, 0x1d2b11000 <_swift_willThrow+0x1d2b11000>
+1d2a452fc:     	add	x3, x3, #0xbc0
+1d2a45300:     	and	w2, w25, #0xff
+1d2a45304:     	mov	x1, x24
+1d2a45308:     	mov	x4, x26
+1d2a4530c:     	mov	w5, #0x2                ; =2
+1d2a45310:     	bl	0x1d8109c20 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x55e6aa0>
+1d2a45314:     	mov	x0, x26
+1d2a45318:     	bl	0x1d29f248c <_OUTLINED_FUNCTION_98>
+1d2a4531c:     	mov	x0, x24
+1d2a45320:     	bl	0x1d8109f80 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x55e6e00>
+1d2a45324:     	ldr	x8, [x23, #0x8]!
+1d2a45328:     	mov	x0, x20
+1d2a4532c:     	mov	x1, x22
+1d2a45330:     	mov	x17, x23
+1d2a45334:     	movk	x17, #0x4f8, lsl #48
+1d2a45338:     	blraa	x8, x17
+1d2a4533c:     	b	0x1d2a4537c <_OUTLINED_FUNCTION_26+0xd530>
+1d2a45340:     	ldr	x8, [x23, #0x8]!
+1d2a45344:     	mov	x0, x24
+1d2a45348:     	mov	x1, x22
+1d2a4534c:     	mov	x17, x23
+1d2a45350:     	movk	x17, #0x4f8, lsl #48
+1d2a45354:     	blraa	x8, x17
+1d2a45358:     	mov	x0, x20
+1d2a4535c:     	b	0x1d2a45378 <_OUTLINED_FUNCTION_26+0xd52c>
+1d2a45360:     	ldr	x8, [x23, #0x8]!
+1d2a45364:     	bl	0x1d2a69d08 <_OUTLINED_FUNCTION_45>
+1d2a45368:     	mov	x17, x23
+1d2a4536c:     	movk	x17, #0x4f8, lsl #48
+1d2a45370:     	blraa	x8, x17
+1d2a45374:     	mov	x0, x24
+1d2a45378:     	bl	0x1d8109f80 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x55e6e00>
+1d2a4537c:     	mov	x1, #0x6c47             ; =27719
+1d2a45380:     	movk	x1, #0x626f, lsl #16
+1d2a45384:     	movk	x1, #0x6c61, lsl #32
+1d2a45388:     	movk	x1, #0x796c, lsl #48
+1d2a4538c:     	mov	x2, #0x6e45             ; =28229
+1d2a45390:     	movk	x2, #0x6261, lsl #16
+1d2a45394:     	movk	x2, #0x656c, lsl #32
+1d2a45398:     	movk	x2, #0xef64, lsl #48
+1d2a4539c:     	and	w0, w21, #0x1
+1d2a453a0:     	mov	x20, x19
+1d2a453a4:     	bl	0x1d2a4552c <_OUTLINED_FUNCTION_26+0xd6e0>
+1d2a453a8:     	sub	sp, x29, #0x40
+1d2a453ac:     	ldp	x29, x30, [sp, #0x40]
+1d2a453b0:     	ldp	x20, x19, [sp, #0x30]
+1d2a453b4:     	ldp	x22, x21, [sp, #0x20]
+1d2a453b8:     	ldp	x24, x23, [sp, #0x10]
+1d2a453bc:     	ldp	x26, x25, [sp], #0x50
+1d2a453c0:     	retab
+
+== 26B118 disassembly (extracted Binaries/WindowManager) ==
+00000001d2ae5ecc <_OUTLINED_FUNCTION_26>:
+1d2af31c4:     	pacibsp
+1d2af31c8:     	stp	x26, x25, [sp, #-0x50]!
+1d2af31cc:     	stp	x24, x23, [sp, #0x10]
+1d2af31d0:     	stp	x22, x21, [sp, #0x20]
+1d2af31d4:     	stp	x20, x19, [sp, #0x30]
+1d2af31d8:     	stp	x29, x30, [sp, #0x40]
+1d2af31dc:     	add	x29, sp, #0x40
+1d2af31e0:     	mov	x19, x20
+1d2af31e4:     	mov	x21, x0
+1d2af31e8:     	mov	x0, #0x0                ; =0
+1d2af31ec:     	bl	0x1d810a1f0 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x5538490>
+1d2af31f0:     	mov	x22, x0
+1d2af31f4:     	bl	0x1d2a766bc <_OUTLINED_FUNCTION_9>
+1d2af31f8:     	movk	x17, #0x2e3f, lsl #48
+1d2af31fc:     	autda	x16, x17
+1d2af3200:     	mov	x17, x16
+1d2af3204:     	xpacd	x17
+1d2af3208:     	cmp	x16, x17
+1d2af320c:     	b.eq	0x1d2af3214 <_OUTLINED_FUNCTION_26+0xd348>
+1d2af3210:     	brk	#0xc472
+1d2af3214:     	mov	x23, x16
+1d2af3218:     	mov	x16, x8
+1d2af321c:     	mov	x17, x9
+1d2af3220:     	movk	x17, #0x2e3f, lsl #48
+1d2af3224:     	autda	x16, x17
+1d2af3228:     	ldr	x8, [x16, #0x40]
+1d2af322c:     	mov	x9, x8
+1d2af3230:     	adrp	x17, 0x1e2118000 <_swift_willThrow+0x1e2118000>
+1d2af3234:     	add	x17, x17, #0xbb0
+1d2af3238:     	ldr	x16, [x17]
+1d2af323c:     	blraa	x16, x17
+1d2af3240:     	mov	x9, sp
+1d2af3244:     	add	x10, x8, #0xf
+1d2af3248:     	and	x12, x10, #0xfffffffffffffff0
+1d2af324c:     	sub	x20, x9, x12
+1d2af3250:     	mov	sp, x20
+1d2af3254:     	mov	x9, x8
+1d2af3258:     	adrp	x17, 0x1e2118000 <_swift_willThrow+0x1e2118000>
+1d2af325c:     	add	x17, x17, #0xbb0
+1d2af3260:     	ldr	x16, [x17]
+1d2af3264:     	blraa	x16, x17
+1d2af3268:     	mov	x8, sp
+1d2af326c:     	sub	x24, x8, x12
+1d2af3270:     	mov	sp, x24
+1d2af3274:     	adrp	x8, 0x1ee8d1000 <_OBJC_METACLASS_$_WindowManagerXPCDesktopPeekMonitorID+0x120>
+1d2af3278:     	ldr	x8, [x8, #0x540]
+1d2af327c:     	cmn	x8, #0x1
+1d2af3280:     	tbz	w21, #0x0, 0x1d2af331c <_OUTLINED_FUNCTION_26+0xd450>
+1d2af3284:     	b.eq	0x1d2af3290 <_OUTLINED_FUNCTION_26+0xd3c4>
+1d2af3288:     	bl	0x1d2b17c2c <_OUTLINED_FUNCTION_22>
+1d2af328c:     	bl	0x1d8108f60 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x5537200>
+1d2af3290:     	bl	0x1d2b181b0 <_OUTLINED_FUNCTION_110>
+1d2af3294:     	mov	x0, x24
+1d2af3298:     	mov	x2, x22
+1d2af329c:     	mov	x17, x8
+1d2af32a0:     	movk	x17, #0xe3ba, lsl #48
+1d2af32a4:     	blraa	x9, x17
+1d2af32a8:     	mov	x20, x24
+1d2af32ac:     	bl	0x1d810a1e0 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x5538480>
+1d2af32b0:     	mov	x20, x0
+1d2af32b4:     	bl	0x1d810a450 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x55386f0>
+1d2af32b8:     	mov	x25, x0
+1d2af32bc:     	and	w1, w0, #0xff
+1d2af32c0:     	mov	x0, x20
+1d2af32c4:     	bl	0x1d8109470 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x5537710>
+1d2af32c8:     	cbz	w0, 0x1d2af33c0 <_OUTLINED_FUNCTION_26+0xd4f4>
+1d2af32cc:     	mov	w0, #0x2                ; =2
+1d2af32d0:     	mov	x1, #-0x1               ; =-1
+1d2af32d4:     	bl	0x1d810aed0 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x5539170>
+1d2af32d8:     	mov	x26, x0
+1d2af32dc:     	strh	wzr, [x0]
+1d2af32e0:     	bl	0x1d2aab630 <_OUTLINED_FUNCTION_82>
+1d2af32e4:     	adrp	x3, 0x1d2bc0000 <_swift_willThrow+0x1d2bc0000>
+1d2af32e8:     	add	x3, x3, #0x700
+1d2af32ec:     	and	w2, w25, #0xff
+1d2af32f0:     	mov	x1, x20
+1d2af32f4:     	mov	x4, x26
+1d2af32f8:     	mov	w5, #0x2                ; =2
+1d2af32fc:     	bl	0x1d8109160 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x5537400>
+1d2af3300:     	mov	x0, x26
+1d2af3304:     	bl	0x1d2a9fd34 <_OUTLINED_FUNCTION_91>
+1d2af3308:     	mov	x0, x20
+1d2af330c:     	bl	0x1d8108ba0 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x5536e40>
+1d2af3310:     	ldr	x8, [x23, #0x8]!
+1d2af3314:     	mov	x0, x24
+1d2af3318:     	b	0x1d2af33ac <_OUTLINED_FUNCTION_26+0xd4e0>
+1d2af331c:     	b.eq	0x1d2af3328 <_OUTLINED_FUNCTION_26+0xd45c>
+1d2af3320:     	bl	0x1d2b17c2c <_OUTLINED_FUNCTION_22>
+1d2af3324:     	bl	0x1d8108f60 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x5537200>
+1d2af3328:     	bl	0x1d2b181b0 <_OUTLINED_FUNCTION_110>
+1d2af332c:     	mov	x0, x20
+1d2af3330:     	mov	x2, x22
+1d2af3334:     	mov	x17, x8
+1d2af3338:     	movk	x17, #0xe3ba, lsl #48
+1d2af333c:     	blraa	x9, x17
+1d2af3340:     	bl	0x1d810a1e0 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x5538480>
+1d2af3344:     	mov	x24, x0
+1d2af3348:     	bl	0x1d810a450 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x55386f0>
+1d2af334c:     	mov	x25, x0
+1d2af3350:     	and	w1, w0, #0xff
+1d2af3354:     	mov	x0, x24
+1d2af3358:     	bl	0x1d8109470 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x5537710>
+1d2af335c:     	cbz	w0, 0x1d2af33e0 <_OUTLINED_FUNCTION_26+0xd514>
+1d2af3360:     	mov	w0, #0x2                ; =2
+1d2af3364:     	mov	x1, #-0x1               ; =-1
+1d2af3368:     	bl	0x1d810aed0 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x5539170>
+1d2af336c:     	mov	x26, x0
+1d2af3370:     	strh	wzr, [x0]
+1d2af3374:     	bl	0x1d2aab630 <_OUTLINED_FUNCTION_82>
+1d2af3378:     	adrp	x3, 0x1d2bc0000 <_swift_willThrow+0x1d2bc0000>
+1d2af337c:     	add	x3, x3, #0x6e0
+1d2af3380:     	and	w2, w25, #0xff
+1d2af3384:     	mov	x1, x24
+1d2af3388:     	mov	x4, x26
+1d2af338c:     	mov	w5, #0x2                ; =2
+1d2af3390:     	bl	0x1d8109160 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x5537400>
+1d2af3394:     	mov	x0, x26
+1d2af3398:     	bl	0x1d2a9fd34 <_OUTLINED_FUNCTION_91>
+1d2af339c:     	mov	x0, x24
+1d2af33a0:     	bl	0x1d8108ba0 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x5536e40>
+1d2af33a4:     	ldr	x8, [x23, #0x8]!
+1d2af33a8:     	mov	x0, x20
+1d2af33ac:     	mov	x1, x22
+1d2af33b0:     	mov	x17, x23
+1d2af33b4:     	movk	x17, #0x4f8, lsl #48
+1d2af33b8:     	blraa	x8, x17
+1d2af33bc:     	b	0x1d2af33fc <_OUTLINED_FUNCTION_26+0xd530>
+1d2af33c0:     	ldr	x8, [x23, #0x8]!
+1d2af33c4:     	mov	x0, x24
+1d2af33c8:     	mov	x1, x22
+1d2af33cc:     	mov	x17, x23
+1d2af33d0:     	movk	x17, #0x4f8, lsl #48
+1d2af33d4:     	blraa	x8, x17
+1d2af33d8:     	mov	x0, x20
+1d2af33dc:     	b	0x1d2af33f8 <_OUTLINED_FUNCTION_26+0xd52c>
+1d2af33e0:     	ldr	x8, [x23, #0x8]!
+1d2af33e4:     	bl	0x1d2b17d88 <_OUTLINED_FUNCTION_45>
+1d2af33e8:     	mov	x17, x23
+1d2af33ec:     	movk	x17, #0x4f8, lsl #48
+1d2af33f0:     	blraa	x8, x17
+1d2af33f4:     	mov	x0, x24
+1d2af33f8:     	bl	0x1d8108ba0 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x5536e40>
+1d2af33fc:     	mov	x1, #0x6c47             ; =27719
+1d2af3400:     	movk	x1, #0x626f, lsl #16
+1d2af3404:     	movk	x1, #0x6c61, lsl #32
+1d2af3408:     	movk	x1, #0x796c, lsl #48
+1d2af340c:     	mov	x2, #0x6e45             ; =28229
+1d2af3410:     	movk	x2, #0x6261, lsl #16
+1d2af3414:     	movk	x2, #0x656c, lsl #32
+1d2af3418:     	movk	x2, #0xef64, lsl #48
+1d2af341c:     	and	w0, w21, #0x1
+1d2af3420:     	mov	x20, x19
+1d2af3424:     	bl	0x1d2af35ac <_OUTLINED_FUNCTION_26+0xd6e0>
+1d2af3428:     	sub	sp, x29, #0x40
+1d2af342c:     	ldp	x29, x30, [sp, #0x40]
+1d2af3430:     	ldp	x20, x19, [sp, #0x30]
+1d2af3434:     	ldp	x22, x21, [sp, #0x20]
+1d2af3438:     	ldp	x24, x23, [sp, #0x10]
+1d2af343c:     	ldp	x26, x25, [sp], #0x50
+1d2af3440:     	retab

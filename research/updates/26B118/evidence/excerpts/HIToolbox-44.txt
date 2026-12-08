@@ -1,0 +1,413 @@
+image: HIToolbox
+old: _KeyboardTranslateEventFromEvent @ 0x18f0bd154 size 700
+new: _KeyboardTranslateEventFromEvent @ 0x18f0c2f80 size 700
+kind: data-layout token_delta: 7
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -16,5 +16,5 @@
+ ["BL", ["FN", "_OUTLINED_FUNCTION_37#dup7", 0]]
+ 54000081
+-394e82e0
++3956c2e0
+ 350000a0
+ ["B", ["SELF", 112]]
+@@ -36,5 +36,5 @@
+ ["BL", ["FN", "_OUTLINED_FUNCTION_26#dup13", 0]]
+ 54000081
+-394e82e0
++3956c2e0
+ 350000a0
+ ["B", ["SELF", 224]]
+@@ -59,5 +59,5 @@
+ ["BL", ["FN", "_OUTLINED_FUNCTION_26#dup13", 0]]
+ 54000081
+-394e82e0
++3956c2e0
+ 350000a0
+ ["B", ["SELF", 324]]
+@@ -86,5 +86,5 @@
+ ["BL", ["FN", "_OUTLINED_FUNCTION_26#dup13", 0]]
+ 54000081
+-394e82e0
++3956c2e0
+ 350000a0
+ ["B", ["SELF", 440]]
+@@ -106,5 +106,5 @@
+ ["BL", ["FN", "_OUTLINED_FUNCTION_26#dup13", 0]]
+ 54000081
+-394e82e0
++3956c2e0
+ 350000a0
+ ["B", ["SELF", 576]]
+@@ -134,5 +134,5 @@
+ ["BL", ["FN", "_OUTLINED_FUNCTION_26#dup13", 0]]
+ 54000381
+-394e82e0
++3956c2e0
+ 340000c0
+ 2943a3e9
+@@ -144,5 +144,5 @@
+ ["BL", ["FN", "_OUTLINED_FUNCTION_26#dup13", 0]]
+ 54000081
+-394e82e0
++3956c2e0
+ 350000a0
+ ["B", ["SELF", 656]]
+
+== 26B5112a disassembly (extracted Binaries/HIToolbox) ==
+000000018f0bd154 <_KeyboardTranslateEventFromEvent>:
+18f0bd154:     	pacibsp
+18f0bd158:     	sub	sp, sp, #0x80
+18f0bd15c:     	stp	x26, x25, [sp, #0x30]
+18f0bd160:     	stp	x24, x23, [sp, #0x40]
+18f0bd164:     	stp	x22, x21, [sp, #0x50]
+18f0bd168:     	stp	x20, x19, [sp, #0x60]
+18f0bd16c:     	stp	x29, x30, [sp, #0x70]
+18f0bd170:     	add	x29, sp, #0x70
+18f0bd174:     	mov	x20, x1
+18f0bd178:     	mov	x19, x0
+18f0bd17c:     	stp	xzr, xzr, [sp, #0x20]
+18f0bd180:     	str	wzr, [sp, #0x1c]
+18f0bd184:     	add	x0, sp, #0x20
+18f0bd188:     	add	x1, sp, #0x1c
+18f0bd18c:     	bl	0x18f0b63c4 <_GetMultiDeadKeyState>
+18f0bd190:     	bl	0x18ef8016c <_OUTLINED_FUNCTION_37>
+18f0bd194:     	b.ne	0x18f0bd1a4 <_KeyboardTranslateEventFromEvent+0x50>
+18f0bd198:     	ldrb	w0, [x23, #0x3a0]
+18f0bd19c:     	cbnz	w0, 0x18f0bd1b0 <_KeyboardTranslateEventFromEvent+0x5c>
+18f0bd1a0:     	b	0x18f0bd1c4 <_KeyboardTranslateEventFromEvent+0x70>
+18f0bd1a4:     	bl	0x18ef7ff80 <_OUTLINED_FUNCTION_14>
+18f0bd1a8:     	bl	0x18ef7feb4 <_OUTLINED_FUNCTION_3>
+18f0bd1ac:     	cbz	w0, 0x18f0bd1c4 <_KeyboardTranslateEventFromEvent+0x70>
+18f0bd1b0:     	ldp	w9, w8, [sp, #0x1c]
+18f0bd1b4:     	stp	x8, x9, [sp]
+18f0bd1b8:     	adrp	x0, 0x18f110000 <_ShowHideProcess+0x15a2bef16>
+18f0bd1bc:     	add	x0, x0, #0xe0e
+18f0bd1c0:     	bl	0x18ef957b0 <_HILog>
+18f0bd1c4:     	mov	w25, #0x6473            ; =25715
+18f0bd1c8:     	movk	w25, #0x6b6b, lsl #16
+18f0bd1cc:     	add	x6, sp, #0x24
+18f0bd1d0:     	mov	x0, x19
+18f0bd1d4:     	mov	w1, #0x6473             ; =25715
+18f0bd1d8:     	movk	w1, #0x6b6b, lsl #16
+18f0bd1dc:     	bl	0x18ef7fe78 <_OUTLINED_FUNCTION_1>
+18f0bd1e0:     	mov	x21, x0
+18f0bd1e4:     	bl	0x18ef80098 <_OUTLINED_FUNCTION_26>
+18f0bd1e8:     	b.ne	0x18f0bd1f8 <_KeyboardTranslateEventFromEvent+0xa4>
+18f0bd1ec:     	ldrb	w0, [x23, #0x3a0]
+18f0bd1f0:     	cbnz	w0, 0x18f0bd204 <_KeyboardTranslateEventFromEvent+0xb0>
+18f0bd1f4:     	b	0x18f0bd234 <_KeyboardTranslateEventFromEvent+0xe0>
+18f0bd1f8:     	bl	0x18ef7ff80 <_OUTLINED_FUNCTION_14>
+18f0bd1fc:     	bl	0x18ef7feb4 <_OUTLINED_FUNCTION_3>
+18f0bd200:     	cbz	w0, 0x18f0bd234 <_KeyboardTranslateEventFromEvent+0xe0>
+18f0bd204:     	cbnz	w21, 0x18f0bd21c <_KeyboardTranslateEventFromEvent+0xc8>
+18f0bd208:     	ldr	w8, [sp, #0x24]
+18f0bd20c:     	str	x8, [sp]
+18f0bd210:     	adrp	x0, 0x18f110000 <_ShowHideProcess+0x15a2bef16>
+18f0bd214:     	add	x0, x0, #0xe52
+18f0bd218:     	b	0x18f0bd230 <_KeyboardTranslateEventFromEvent+0xdc>
+18f0bd21c:     	sxtw	x8, w21
+18f0bd220:     	ldr	w9, [sp, #0x24]
+18f0bd224:     	stp	x8, x9, [sp]
+18f0bd228:     	adrp	x0, 0x18f110000 <_ShowHideProcess+0x15a2bef16>
+18f0bd22c:     	add	x0, x0, #0xe76
+18f0bd230:     	bl	0x18ef957b0 <_HILog>
+18f0bd234:     	add	w1, w25, #0xa0, lsl #12 ; =0xa0000
+18f0bd238:     	add	x6, sp, #0x28
+18f0bd23c:     	mov	x0, x19
+18f0bd240:     	bl	0x18ef7fe78 <_OUTLINED_FUNCTION_1>
+18f0bd244:     	mov	x21, x0
+18f0bd248:     	bl	0x18ef80098 <_OUTLINED_FUNCTION_26>
+18f0bd24c:     	b.ne	0x18f0bd25c <_KeyboardTranslateEventFromEvent+0x108>
+18f0bd250:     	ldrb	w0, [x23, #0x3a0]
+18f0bd254:     	cbnz	w0, 0x18f0bd268 <_KeyboardTranslateEventFromEvent+0x114>
+18f0bd258:     	b	0x18f0bd298 <_KeyboardTranslateEventFromEvent+0x144>
+18f0bd25c:     	bl	0x18ef7ff80 <_OUTLINED_FUNCTION_14>
+18f0bd260:     	bl	0x18ef7feb4 <_OUTLINED_FUNCTION_3>
+18f0bd264:     	cbz	w0, 0x18f0bd298 <_KeyboardTranslateEventFromEvent+0x144>
+18f0bd268:     	cbnz	w21, 0x18f0bd280 <_KeyboardTranslateEventFromEvent+0x12c>
+18f0bd26c:     	ldr	w8, [sp, #0x28]
+18f0bd270:     	str	x8, [sp]
+18f0bd274:     	adrp	x0, 0x18f110000 <_ShowHideProcess+0x15a2bef16>
+18f0bd278:     	add	x0, x0, #0xecf
+18f0bd27c:     	b	0x18f0bd294 <_KeyboardTranslateEventFromEvent+0x140>
+18f0bd280:     	sxtw	x8, w21
+18f0bd284:     	ldr	w9, [sp, #0x28]
+18f0bd288:     	stp	x8, x9, [sp]
+18f0bd28c:     	adrp	x0, 0x18f110000 <_ShowHideProcess+0x15a2bef16>
+18f0bd290:     	add	x0, x0, #0xef5
+18f0bd294:     	bl	0x18ef957b0 <_HILog>
+18f0bd298:     	ldp	w1, w0, [sp, #0x24]
+18f0bd29c:     	bl	0x18f0b644c <_SaveMultiDeadKeyState>
+18f0bd2a0:     	add	x1, sp, #0x2c
+18f0bd2a4:     	mov	x0, x19
+18f0bd2a8:     	bl	0x18f084fb4 <_GetKeyboardEventDeadKeyState>
+18f0bd2ac:     	mov	x21, x0
+18f0bd2b0:     	cbnz	w0, 0x18f0bd2bc <_KeyboardTranslateEventFromEvent+0x168>
+18f0bd2b4:     	ldr	w0, [sp, #0x2c]
+18f0bd2b8:     	bl	0x18ef6e734 <_SaveDeadKeyState>
+18f0bd2bc:     	bl	0x18ef80098 <_OUTLINED_FUNCTION_26>
+18f0bd2c0:     	b.ne	0x18f0bd2d0 <_KeyboardTranslateEventFromEvent+0x17c>
+18f0bd2c4:     	ldrb	w0, [x23, #0x3a0]
+18f0bd2c8:     	cbnz	w0, 0x18f0bd2dc <_KeyboardTranslateEventFromEvent+0x188>
+18f0bd2cc:     	b	0x18f0bd30c <_KeyboardTranslateEventFromEvent+0x1b8>
+18f0bd2d0:     	bl	0x18ef7ff80 <_OUTLINED_FUNCTION_14>
+18f0bd2d4:     	bl	0x18ef7feb4 <_OUTLINED_FUNCTION_3>
+18f0bd2d8:     	cbz	w0, 0x18f0bd30c <_KeyboardTranslateEventFromEvent+0x1b8>
+18f0bd2dc:     	cbnz	w21, 0x18f0bd2f4 <_KeyboardTranslateEventFromEvent+0x1a0>
+18f0bd2e0:     	ldr	w8, [sp, #0x2c]
+18f0bd2e4:     	str	x8, [sp]
+18f0bd2e8:     	adrp	x0, 0x18f110000 <_ShowHideProcess+0x15a2bef16>
+18f0bd2ec:     	add	x0, x0, #0xf50
+18f0bd2f0:     	b	0x18f0bd308 <_KeyboardTranslateEventFromEvent+0x1b4>
+18f0bd2f4:     	sxtw	x8, w21
+18f0bd2f8:     	ldr	w9, [sp, #0x2c]
+18f0bd2fc:     	stp	x8, x9, [sp]
+18f0bd300:     	adrp	x0, 0x18f110000 <_ShowHideProcess+0x15a2bef16>
+18f0bd304:     	add	x0, x0, #0xf7c
+18f0bd308:     	bl	0x18ef957b0 <_HILog>
+18f0bd30c:     	mov	x0, x20
+18f0bd310:     	bl	0x18f0ba76c <_TSMProcessRawKeyCode>
+18f0bd314:     	bl	0x18ef80098 <_OUTLINED_FUNCTION_26>
+18f0bd318:     	b.ne	0x18f0bd328 <_KeyboardTranslateEventFromEvent+0x1d4>
+18f0bd31c:     	ldrb	w0, [x23, #0x3a0]
+18f0bd320:     	cbnz	w0, 0x18f0bd334 <_KeyboardTranslateEventFromEvent+0x1e0>
+18f0bd324:     	b	0x18f0bd394 <_KeyboardTranslateEventFromEvent+0x240>
+18f0bd328:     	bl	0x18ef7ff80 <_OUTLINED_FUNCTION_14>
+18f0bd32c:     	bl	0x18ef7feb4 <_OUTLINED_FUNCTION_3>
+18f0bd330:     	cbz	w0, 0x18f0bd394 <_KeyboardTranslateEventFromEvent+0x240>
+18f0bd334:     	add	x6, sp, #0x24
+18f0bd338:     	mov	x0, x19
+18f0bd33c:     	mov	w1, #0x6473             ; =25715
+18f0bd340:     	movk	w1, #0x6b6b, lsl #16
+18f0bd344:     	bl	0x18ef7fe78 <_OUTLINED_FUNCTION_1>
+18f0bd348:     	add	w1, w25, #0xa0, lsl #12 ; =0xa0000
+18f0bd34c:     	add	x6, sp, #0x28
+18f0bd350:     	mov	x0, x19
+18f0bd354:     	bl	0x18ef7fe78 <_OUTLINED_FUNCTION_1>
+18f0bd358:     	ldp	w9, w8, [sp, #0x24]
+18f0bd35c:     	stp	x8, x9, [sp]
+18f0bd360:     	adrp	x0, 0x18f110000 <_ShowHideProcess+0x15a2bef16>
+18f0bd364:     	add	x0, x0, #0xfdd
+18f0bd368:     	bl	0x18ef957b0 <_HILog>
+18f0bd36c:     	add	x1, sp, #0x2c
+18f0bd370:     	mov	x0, x19
+18f0bd374:     	bl	0x18f084fb4 <_GetKeyboardEventDeadKeyState>
+18f0bd378:     	ldr	w8, [sp, #0x2c]
+18f0bd37c:     	str	x8, [sp]
+18f0bd380:     	adrp	x0, 0x18f111000 <_ShowHideProcess+0x15a2bff16>
+18f0bd384:     	add	x0, x0, #0x23
+18f0bd388:     	bl	0x18ef957b0 <_HILog>
+18f0bd38c:     	bl	0x18ef80098 <_OUTLINED_FUNCTION_26>
+18f0bd390:     	b.ne	0x18f0bd400 <_KeyboardTranslateEventFromEvent+0x2ac>
+18f0bd394:     	ldrb	w0, [x23, #0x3a0]
+18f0bd398:     	cbz	w0, 0x18f0bd3b0 <_KeyboardTranslateEventFromEvent+0x25c>
+18f0bd39c:     	ldp	w9, w8, [sp, #0x1c]
+18f0bd3a0:     	stp	x8, x9, [sp]
+18f0bd3a4:     	adrp	x0, 0x18f111000 <_ShowHideProcess+0x15a2bff16>
+18f0bd3a8:     	add	x0, x0, #0x5e
+18f0bd3ac:     	bl	0x18ef957b0 <_HILog>
+18f0bd3b0:     	ldp	w1, w0, [sp, #0x1c]
+18f0bd3b4:     	bl	0x18f0b644c <_SaveMultiDeadKeyState>
+18f0bd3b8:     	bl	0x18ef80098 <_OUTLINED_FUNCTION_26>
+18f0bd3bc:     	b.ne	0x18f0bd3cc <_KeyboardTranslateEventFromEvent+0x278>
+18f0bd3c0:     	ldrb	w0, [x23, #0x3a0]
+18f0bd3c4:     	cbnz	w0, 0x18f0bd3d8 <_KeyboardTranslateEventFromEvent+0x284>
+18f0bd3c8:     	b	0x18f0bd3e4 <_KeyboardTranslateEventFromEvent+0x290>
+18f0bd3cc:     	bl	0x18ef7ff80 <_OUTLINED_FUNCTION_14>
+18f0bd3d0:     	bl	0x18ef7feb4 <_OUTLINED_FUNCTION_3>
+18f0bd3d4:     	cbz	w0, 0x18f0bd3e4 <_KeyboardTranslateEventFromEvent+0x290>
+18f0bd3d8:     	adrp	x0, 0x18f0f8000 <_ShowHideProcess+0x15a2a6f16>
+18f0bd3dc:     	add	x0, x0, #0x766
+18f0bd3e0:     	bl	0x18ef957b0 <_HILog>
+18f0bd3e4:     	ldp	x29, x30, [sp, #0x70]
+18f0bd3e8:     	ldp	x20, x19, [sp, #0x60]
+18f0bd3ec:     	ldp	x22, x21, [sp, #0x50]
+18f0bd3f0:     	ldp	x24, x23, [sp, #0x40]
+18f0bd3f4:     	ldp	x26, x25, [sp, #0x30]
+18f0bd3f8:     	add	sp, sp, #0x80
+18f0bd3fc:     	retab
+18f0bd400:     	bl	0x18ef7ff80 <_OUTLINED_FUNCTION_14>
+18f0bd404:     	bl	0x18ef7feb4 <_OUTLINED_FUNCTION_3>
+18f0bd408:     	cbnz	w0, 0x18f0bd39c <_KeyboardTranslateEventFromEvent+0x248>
+18f0bd40c:     	b	0x18f0bd3b0 <_KeyboardTranslateEventFromEvent+0x25c>
+
+== 26B118 disassembly (extracted Binaries/HIToolbox) ==
+000000018f0c2f80 <_KeyboardTranslateEventFromEvent>:
+18f0c2f80:     	pacibsp
+18f0c2f84:     	sub	sp, sp, #0x80
+18f0c2f88:     	stp	x26, x25, [sp, #0x30]
+18f0c2f8c:     	stp	x24, x23, [sp, #0x40]
+18f0c2f90:     	stp	x22, x21, [sp, #0x50]
+18f0c2f94:     	stp	x20, x19, [sp, #0x60]
+18f0c2f98:     	stp	x29, x30, [sp, #0x70]
+18f0c2f9c:     	add	x29, sp, #0x70
+18f0c2fa0:     	mov	x20, x1
+18f0c2fa4:     	mov	x19, x0
+18f0c2fa8:     	stp	xzr, xzr, [sp, #0x20]
+18f0c2fac:     	str	wzr, [sp, #0x1c]
+18f0c2fb0:     	add	x0, sp, #0x20
+18f0c2fb4:     	add	x1, sp, #0x1c
+18f0c2fb8:     	bl	0x18f0bc1f0 <_GetMultiDeadKeyState>
+18f0c2fbc:     	bl	0x18ef8516c <_OUTLINED_FUNCTION_37>
+18f0c2fc0:     	b.ne	0x18f0c2fd0 <_KeyboardTranslateEventFromEvent+0x50>
+18f0c2fc4:     	ldrb	w0, [x23, #0x5b0]
+18f0c2fc8:     	cbnz	w0, 0x18f0c2fdc <_KeyboardTranslateEventFromEvent+0x5c>
+18f0c2fcc:     	b	0x18f0c2ff0 <_KeyboardTranslateEventFromEvent+0x70>
+18f0c2fd0:     	bl	0x18ef84f80 <_OUTLINED_FUNCTION_14>
+18f0c2fd4:     	bl	0x18ef84eb4 <_OUTLINED_FUNCTION_3>
+18f0c2fd8:     	cbz	w0, 0x18f0c2ff0 <_KeyboardTranslateEventFromEvent+0x70>
+18f0c2fdc:     	ldp	w9, w8, [sp, #0x1c]
+18f0c2fe0:     	stp	x8, x9, [sp]
+18f0c2fe4:     	adrp	x0, 0x18f116000 <_ShowHideProcess+0x15a16fe65>
+18f0c2fe8:     	add	x0, x0, #0xcf6
+18f0c2fec:     	bl	0x18ef9a7b0 <_HILog>
+18f0c2ff0:     	mov	w25, #0x6473            ; =25715
+18f0c2ff4:     	movk	w25, #0x6b6b, lsl #16
+18f0c2ff8:     	add	x6, sp, #0x24
+18f0c2ffc:     	mov	x0, x19
+18f0c3000:     	mov	w1, #0x6473             ; =25715
+18f0c3004:     	movk	w1, #0x6b6b, lsl #16
+18f0c3008:     	bl	0x18ef84e78 <_OUTLINED_FUNCTION_1>
+18f0c300c:     	mov	x21, x0
+18f0c3010:     	bl	0x18ef85098 <_OUTLINED_FUNCTION_26>
+18f0c3014:     	b.ne	0x18f0c3024 <_KeyboardTranslateEventFromEvent+0xa4>
+18f0c3018:     	ldrb	w0, [x23, #0x5b0]
+18f0c301c:     	cbnz	w0, 0x18f0c3030 <_KeyboardTranslateEventFromEvent+0xb0>
+18f0c3020:     	b	0x18f0c3060 <_KeyboardTranslateEventFromEvent+0xe0>
+18f0c3024:     	bl	0x18ef84f80 <_OUTLINED_FUNCTION_14>
+18f0c3028:     	bl	0x18ef84eb4 <_OUTLINED_FUNCTION_3>
+18f0c302c:     	cbz	w0, 0x18f0c3060 <_KeyboardTranslateEventFromEvent+0xe0>
+18f0c3030:     	cbnz	w21, 0x18f0c3048 <_KeyboardTranslateEventFromEvent+0xc8>
+18f0c3034:     	ldr	w8, [sp, #0x24]
+18f0c3038:     	str	x8, [sp]
+18f0c303c:     	adrp	x0, 0x18f116000 <_ShowHideProcess+0x15a16fe65>
+18f0c3040:     	add	x0, x0, #0xd3a
+18f0c3044:     	b	0x18f0c305c <_KeyboardTranslateEventFromEvent+0xdc>
+18f0c3048:     	sxtw	x8, w21
+18f0c304c:     	ldr	w9, [sp, #0x24]
+18f0c3050:     	stp	x8, x9, [sp]
+18f0c3054:     	adrp	x0, 0x18f116000 <_ShowHideProcess+0x15a16fe65>
+18f0c3058:     	add	x0, x0, #0xd5e
+18f0c305c:     	bl	0x18ef9a7b0 <_HILog>
+18f0c3060:     	add	w1, w25, #0xa0, lsl #12 ; =0xa0000
+18f0c3064:     	add	x6, sp, #0x28
+18f0c3068:     	mov	x0, x19
+18f0c306c:     	bl	0x18ef84e78 <_OUTLINED_FUNCTION_1>
+18f0c3070:     	mov	x21, x0
+18f0c3074:     	bl	0x18ef85098 <_OUTLINED_FUNCTION_26>
+18f0c3078:     	b.ne	0x18f0c3088 <_KeyboardTranslateEventFromEvent+0x108>
+18f0c307c:     	ldrb	w0, [x23, #0x5b0]
+18f0c3080:     	cbnz	w0, 0x18f0c3094 <_KeyboardTranslateEventFromEvent+0x114>
+18f0c3084:     	b	0x18f0c30c4 <_KeyboardTranslateEventFromEvent+0x144>
+18f0c3088:     	bl	0x18ef84f80 <_OUTLINED_FUNCTION_14>
+18f0c308c:     	bl	0x18ef84eb4 <_OUTLINED_FUNCTION_3>
+18f0c3090:     	cbz	w0, 0x18f0c30c4 <_KeyboardTranslateEventFromEvent+0x144>
+18f0c3094:     	cbnz	w21, 0x18f0c30ac <_KeyboardTranslateEventFromEvent+0x12c>
+18f0c3098:     	ldr	w8, [sp, #0x28]
+18f0c309c:     	str	x8, [sp]
+18f0c30a0:     	adrp	x0, 0x18f116000 <_ShowHideProcess+0x15a16fe65>
+18f0c30a4:     	add	x0, x0, #0xdb7
+18f0c30a8:     	b	0x18f0c30c0 <_KeyboardTranslateEventFromEvent+0x140>
+18f0c30ac:     	sxtw	x8, w21
+18f0c30b0:     	ldr	w9, [sp, #0x28]
+18f0c30b4:     	stp	x8, x9, [sp]
+18f0c30b8:     	adrp	x0, 0x18f116000 <_ShowHideProcess+0x15a16fe65>
+18f0c30bc:     	add	x0, x0, #0xddd
+18f0c30c0:     	bl	0x18ef9a7b0 <_HILog>
+18f0c30c4:     	ldp	w1, w0, [sp, #0x24]
+18f0c30c8:     	bl	0x18f0bc278 <_SaveMultiDeadKeyState>
+18f0c30cc:     	add	x1, sp, #0x2c
+18f0c30d0:     	mov	x0, x19
+18f0c30d4:     	bl	0x18f08ade0 <_GetKeyboardEventDeadKeyState>
+18f0c30d8:     	mov	x21, x0
+18f0c30dc:     	cbnz	w0, 0x18f0c30e8 <_KeyboardTranslateEventFromEvent+0x168>
+18f0c30e0:     	ldr	w0, [sp, #0x2c]
+18f0c30e4:     	bl	0x18ef73734 <_SaveDeadKeyState>
+18f0c30e8:     	bl	0x18ef85098 <_OUTLINED_FUNCTION_26>
+18f0c30ec:     	b.ne	0x18f0c30fc <_KeyboardTranslateEventFromEvent+0x17c>
+18f0c30f0:     	ldrb	w0, [x23, #0x5b0]
+18f0c30f4:     	cbnz	w0, 0x18f0c3108 <_KeyboardTranslateEventFromEvent+0x188>
+18f0c30f8:     	b	0x18f0c3138 <_KeyboardTranslateEventFromEvent+0x1b8>
+18f0c30fc:     	bl	0x18ef84f80 <_OUTLINED_FUNCTION_14>
+18f0c3100:     	bl	0x18ef84eb4 <_OUTLINED_FUNCTION_3>
+18f0c3104:     	cbz	w0, 0x18f0c3138 <_KeyboardTranslateEventFromEvent+0x1b8>
+18f0c3108:     	cbnz	w21, 0x18f0c3120 <_KeyboardTranslateEventFromEvent+0x1a0>
+18f0c310c:     	ldr	w8, [sp, #0x2c]
+18f0c3110:     	str	x8, [sp]
+18f0c3114:     	adrp	x0, 0x18f116000 <_ShowHideProcess+0x15a16fe65>
+18f0c3118:     	add	x0, x0, #0xe38
+18f0c311c:     	b	0x18f0c3134 <_KeyboardTranslateEventFromEvent+0x1b4>
+18f0c3120:     	sxtw	x8, w21
+18f0c3124:     	ldr	w9, [sp, #0x2c]
+18f0c3128:     	stp	x8, x9, [sp]
+18f0c312c:     	adrp	x0, 0x18f116000 <_ShowHideProcess+0x15a16fe65>
+18f0c3130:     	add	x0, x0, #0xe64
+18f0c3134:     	bl	0x18ef9a7b0 <_HILog>
+18f0c3138:     	mov	x0, x20
+18f0c313c:     	bl	0x18f0c0598 <_TSMProcessRawKeyCode>
+18f0c3140:     	bl	0x18ef85098 <_OUTLINED_FUNCTION_26>
+18f0c3144:     	b.ne	0x18f0c3154 <_KeyboardTranslateEventFromEvent+0x1d4>
+18f0c3148:     	ldrb	w0, [x23, #0x5b0]
+18f0c314c:     	cbnz	w0, 0x18f0c3160 <_KeyboardTranslateEventFromEvent+0x1e0>
+18f0c3150:     	b	0x18f0c31c0 <_KeyboardTranslateEventFromEvent+0x240>
+18f0c3154:     	bl	0x18ef84f80 <_OUTLINED_FUNCTION_14>
+18f0c3158:     	bl	0x18ef84eb4 <_OUTLINED_FUNCTION_3>
+18f0c315c:     	cbz	w0, 0x18f0c31c0 <_KeyboardTranslateEventFromEvent+0x240>
+18f0c3160:     	add	x6, sp, #0x24
+18f0c3164:     	mov	x0, x19
+18f0c3168:     	mov	w1, #0x6473             ; =25715
+18f0c316c:     	movk	w1, #0x6b6b, lsl #16
+18f0c3170:     	bl	0x18ef84e78 <_OUTLINED_FUNCTION_1>
+18f0c3174:     	add	w1, w25, #0xa0, lsl #12 ; =0xa0000
+18f0c3178:     	add	x6, sp, #0x28
+18f0c317c:     	mov	x0, x19
+18f0c3180:     	bl	0x18ef84e78 <_OUTLINED_FUNCTION_1>
+18f0c3184:     	ldp	w9, w8, [sp, #0x24]
+18f0c3188:     	stp	x8, x9, [sp]
+18f0c318c:     	adrp	x0, 0x18f116000 <_ShowHideProcess+0x15a16fe65>
+18f0c3190:     	add	x0, x0, #0xec5
+18f0c3194:     	bl	0x18ef9a7b0 <_HILog>
+18f0c3198:     	add	x1, sp, #0x2c
+18f0c319c:     	mov	x0, x19
+18f0c31a0:     	bl	0x18f08ade0 <_GetKeyboardEventDeadKeyState>
+18f0c31a4:     	ldr	w8, [sp, #0x2c]
+18f0c31a8:     	str	x8, [sp]
+18f0c31ac:     	adrp	x0, 0x18f116000 <_ShowHideProcess+0x15a16fe65>
+18f0c31b0:     	add	x0, x0, #0xf0b
+18f0c31b4:     	bl	0x18ef9a7b0 <_HILog>
+18f0c31b8:     	bl	0x18ef85098 <_OUTLINED_FUNCTION_26>
+18f0c31bc:     	b.ne	0x18f0c322c <_KeyboardTranslateEventFromEvent+0x2ac>
+18f0c31c0:     	ldrb	w0, [x23, #0x5b0]
+18f0c31c4:     	cbz	w0, 0x18f0c31dc <_KeyboardTranslateEventFromEvent+0x25c>
+18f0c31c8:     	ldp	w9, w8, [sp, #0x1c]
+18f0c31cc:     	stp	x8, x9, [sp]
+18f0c31d0:     	adrp	x0, 0x18f116000 <_ShowHideProcess+0x15a16fe65>
+18f0c31d4:     	add	x0, x0, #0xf46
+18f0c31d8:     	bl	0x18ef9a7b0 <_HILog>
+18f0c31dc:     	ldp	w1, w0, [sp, #0x1c]
+18f0c31e0:     	bl	0x18f0bc278 <_SaveMultiDeadKeyState>
+18f0c31e4:     	bl	0x18ef85098 <_OUTLINED_FUNCTION_26>
+18f0c31e8:     	b.ne	0x18f0c31f8 <_KeyboardTranslateEventFromEvent+0x278>
+18f0c31ec:     	ldrb	w0, [x23, #0x5b0]
+18f0c31f0:     	cbnz	w0, 0x18f0c3204 <_KeyboardTranslateEventFromEvent+0x284>
+18f0c31f4:     	b	0x18f0c3210 <_KeyboardTranslateEventFromEvent+0x290>
+18f0c31f8:     	bl	0x18ef84f80 <_OUTLINED_FUNCTION_14>
+18f0c31fc:     	bl	0x18ef84eb4 <_OUTLINED_FUNCTION_3>
+18f0c3200:     	cbz	w0, 0x18f0c3210 <_KeyboardTranslateEventFromEvent+0x290>
+18f0c3204:     	adrp	x0, 0x18f0fe000 <_ShowHideProcess+0x15a157e65>
+18f0c3208:     	add	x0, x0, #0x64e
+18f0c320c:     	bl	0x18ef9a7b0 <_HILog>
+18f0c3210:     	ldp	x29, x30, [sp, #0x70]
+18f0c3214:     	ldp	x20, x19, [sp, #0x60]
+18f0c3218:     	ldp	x22, x21, [sp, #0x50]
+18f0c321c:     	ldp	x24, x23, [sp, #0x40]
+18f0c3220:     	ldp	x26, x25, [sp, #0x30]
+18f0c3224:     	add	sp, sp, #0x80
+18f0c3228:     	retab
+18f0c322c:     	bl	0x18ef84f80 <_OUTLINED_FUNCTION_14>
+18f0c3230:     	bl	0x18ef84eb4 <_OUTLINED_FUNCTION_3>
+18f0c3234:     	cbnz	w0, 0x18f0c31c8 <_KeyboardTranslateEventFromEvent+0x248>
+18f0c3238:     	b	0x18f0c31dc <_KeyboardTranslateEventFromEvent+0x25c>

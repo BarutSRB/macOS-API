@@ -1,0 +1,25 @@
+{
+  "argv": [
+    "xcrun",
+    "clang",
+    "-O2",
+    "-g",
+    "-fobjc-arc",
+    "-fblocks",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "/Users/barut/SharedMemory/tasks/20261104-macos-update-api-changes/evidence/sol/live-probe/NewAPIProbe.m",
+    "-framework",
+    "AppKit",
+    "-framework",
+    "ApplicationServices",
+    "-framework",
+    "QuartzCore",
+    "-o",
+    "/private/tmp/peer/20261104-macos-update-api-changes/sol/live/runs/pilot-01/NewAPIProbe"
+  ],
+  "exit_code": 1,
+  "stdout": "",
+  "stderr": "/Users/barut/SharedMemory/tasks/20261104-macos-update-api-changes/evidence/sol/live-probe/NewAPIProbe.m:18:17: error: redefinition of 'Rect' as different kind of symbol\n   18 | static NSArray *Rect(CGRect r) {\n      |                 ^\n/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/MacTypes.h:556:41: note: previous definition is here\n  556 | typedef struct Rect                     Rect;\n      |                                         ^\n/Users/barut/SharedMemory/tasks/20261104-macos-update-api-changes/evidence/sol/live-probe/NewAPIProbe.m:34:66: error: unexpected type name 'Rect': expected expression\n   34 |         if ([expected hasPrefix:@\"{CGRect=\"]) result[@\"value\"] = Rect(((CGRect (*)(id, SEL))objc_msgSend)(screen, NSSelectorFromString(name)));\n      |                                                                  ^\n/Users/barut/SharedMemory/tasks/20261104-macos-update-api-changes/evidence/sol/live-probe/NewAPIProbe.m:88:48: error: implicit conversion of a non-Objective-C pointer type 'void *' to 'NSString *__unsafe_unretained *' is disallowed with ARC\n   88 |         NSString * __unsafe_unretained *slot = dlsym(quartz, name.UTF8String);\n      |                                                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n/Users/barut/SharedMemory/tasks/20261104-macos-update-api-changes/evidence/sol/live-probe/NewAPIProbe.m:130:112: error: unexpected type name 'Rect': expected expression\n  130 |                 NSMutableDictionary *s = [@{@\"display_id\":@(displayID), @\"name\":screen.localizedName, @\"frame\":Rect(screen.frame),\n      |                                                                                                                ^\n/Users/barut/SharedMemory/tasks/20261104-macos-update-api-changes/evidence/sol/live-probe/NewAPIProbe.m:131:61: error: unexpected type name 'Rect': expected expression\n  131 |                                            @\"visible_frame\":Rect(screen.visibleFrame), @\"scale\":@(screen.backingScaleFactor),\n      |                                                             ^\n5 errors generated.\n"
+}

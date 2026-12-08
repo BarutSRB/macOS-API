@@ -1,0 +1,205 @@
+image: CoreGraphics
+old: ____ZN10PageLayout20createAtomicElementsEP6CGRect_block_invoke @ 0x1823808a4 size 368
+new: ____ZN10PageLayout20createAtomicElementsEP6CGRect_block_invoke @ 0x1823809e4 size 368
+kind: data-layout token_delta: 1
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -47,5 +47,5 @@
+ ["BL", ["FN", "_CGRectUnion", 0]]
+ ["BL", ["SECT", "__delay_helper", null]]
+-f945b100
++f945fd00
+ 6d0306a0
+ 6d040ea2
+
+== 26B5112a disassembly (extracted Binaries/CoreGraphics) ==
+00000001823808a4 <____ZN10PageLayout20createAtomicElementsEP6CGRect_block_invoke>:
+1823808a4:     	pacibsp
+1823808a8:     	sub	sp, sp, #0x60
+1823808ac:     	stp	d11, d10, [sp, #0x10]
+1823808b0:     	stp	d9, d8, [sp, #0x20]
+1823808b4:     	stp	x22, x21, [sp, #0x30]
+1823808b8:     	stp	x20, x19, [sp, #0x40]
+1823808bc:     	stp	x29, x30, [sp, #0x50]
+1823808c0:     	add	x29, sp, #0x50
+1823808c4:     	mov	x20, x1
+1823808c8:     	mov	x19, x0
+1823808cc:     	ldr	x21, [x1, #0x10]
+1823808d0:     	str	xzr, [sp, #0x8]
+1823808d4:     	adrp	x1, 0x182647000 <_yysyntax_error.yyor+0x268ca>
+1823808d8:     	add	x1, x1, #0xb77
+1823808dc:     	add	x2, sp, #0x8
+1823808e0:     	mov	x0, x21
+1823808e4:     	bl	0x181eec444 <_CGPDFDictionaryGetName>
+1823808e8:     	cbz	w0, 0x182380900 <____ZN10PageLayout20createAtomicElementsEP6CGRect_block_invoke+0x5c>
+1823808ec:     	ldr	x0, [sp, #0x8]
+1823808f0:     	adrp	x1, 0x182665000 <_yysyntax_error.yyor+0x448ca>
+1823808f4:     	add	x1, x1, #0xc4a
+1823808f8:     	bl	0x18806c760 <_cglsTexImagePBuffer+0x1535b226e>
+1823808fc:     	cbnz	w0, 0x1823809d4 <____ZN10PageLayout20createAtomicElementsEP6CGRect_block_invoke+0x130>
+182380900:     	strb	wzr, [sp, #0x7]
+182380904:     	adrp	x1, 0x182665000 <_yysyntax_error.yyor+0x448ca>
+182380908:     	add	x1, x1, #0xc51
+18238090c:     	add	x2, sp, #0x7
+182380910:     	mov	x0, x21
+182380914:     	bl	0x181f2e700 <_CGPDFDictionaryGetBoolean>
+182380918:     	cmp	w0, #0x0
+18238091c:     	ldrb	w8, [sp, #0x7]
+182380920:     	ccmp	w8, #0x0, #0x4, ne
+182380924:     	b.ne	0x1823809d4 <____ZN10PageLayout20createAtomicElementsEP6CGRect_block_invoke+0x130>
+182380928:     	mov	x0, x20
+18238092c:     	bl	0x181fdb388 <_CGPDFAnnotationGetRect>
+182380930:     	add	x0, x19, #0x30
+182380934:     	bl	0x181ee4a48 <_CGRectApplyAffineTransform>
+182380938:     	mov.16b	v8, v0
+18238093c:     	mov.16b	v9, v1
+182380940:     	mov.16b	v10, v2
+182380944:     	mov.16b	v11, v3
+182380948:     	ldr	x8, [x19, #0x28]
+18238094c:     	ldr	x21, [x8, #0x8]
+182380950:     	ldp	d0, d1, [x21, #0x30]
+182380954:     	ldp	d2, d3, [x21, #0x40]
+182380958:     	mov.16b	v4, v8
+18238095c:     	mov.16b	v5, v9
+182380960:     	mov.16b	v6, v10
+182380964:     	mov.16b	v7, v11
+182380968:     	bl	0x181f2b398 <_CGRectUnion>
+18238096c:     	bl	0x182439f6c <_OBJC_CLASS_$_CRNormalizedQuad$loadHelper_x8>
+182380970:     	ldr	x0, [x8, #0xb60]
+182380974:     	stp	d0, d1, [x21, #0x30]
+182380978:     	stp	d2, d3, [x21, #0x40]
+18238097c:     	bl	0x188076e20 <_cglsTexImagePBuffer+0x1535bc92e>
+182380980:     	ldp	d4, d5, [x19, #0x70]
+182380984:     	mov.16b	v0, v8
+182380988:     	mov.16b	v1, v9
+18238098c:     	mov.16b	v2, v10
+182380990:     	mov.16b	v3, v11
+182380994:     	bl	0x18268e420 <_objc_msgSend$initWithNormalizedBoundingBox:size:>
+182380998:     	mov	x21, x0
+18238099c:     	adrp	x8, 0x1eeadd000 <_OBJC_CLASS_$_CPSpacerFinder+0x10>
+1823809a0:     	add	x0, x8, #0x810
+1823809a4:     	bl	0x188076e20 <_cglsTexImagePBuffer+0x1535bc92e>
+1823809a8:     	mov	x2, x20
+1823809ac:     	mov	x3, x21
+1823809b0:     	bl	0x18268e0a0 <_objc_msgSend$initWithAnnotation:boundingBox:>
+1823809b4:     	mov	x20, x0
+1823809b8:     	ldr	x0, [x19, #0x20]
+1823809bc:     	mov	x2, x20
+1823809c0:     	bl	0x18268b9a0 <_objc_msgSend$addObject:>
+1823809c4:     	mov	x0, x20
+1823809c8:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x1535b45de>
+1823809cc:     	mov	x0, x21
+1823809d0:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x1535b45de>
+1823809d4:     	ldp	x29, x30, [sp, #0x50]
+1823809d8:     	ldp	x20, x19, [sp, #0x40]
+1823809dc:     	ldp	x22, x21, [sp, #0x30]
+1823809e0:     	ldp	d9, d8, [sp, #0x20]
+1823809e4:     	ldp	d11, d10, [sp, #0x10]
+1823809e8:     	add	sp, sp, #0x60
+1823809ec:     	retab
+1823809f0:     	mov	x19, x0
+1823809f4:     	mov	x0, x20
+1823809f8:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x1535b45de>
+1823809fc:     	b	0x182380a04 <____ZN10PageLayout20createAtomicElementsEP6CGRect_block_invoke+0x160>
+182380a00:     	mov	x19, x0
+182380a04:     	mov	x0, x21
+182380a08:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x1535b45de>
+182380a0c:     	mov	x0, x19
+182380a10:     	bl	0x18806c090 <_cglsTexImagePBuffer+0x1535b1b9e>
+
+== 26B118 disassembly (extracted Binaries/CoreGraphics) ==
+00000001823809e4 <____ZN10PageLayout20createAtomicElementsEP6CGRect_block_invoke>:
+1823809e4:     	pacibsp
+1823809e8:     	sub	sp, sp, #0x60
+1823809ec:     	stp	d11, d10, [sp, #0x10]
+1823809f0:     	stp	d9, d8, [sp, #0x20]
+1823809f4:     	stp	x22, x21, [sp, #0x30]
+1823809f8:     	stp	x20, x19, [sp, #0x40]
+1823809fc:     	stp	x29, x30, [sp, #0x50]
+182380a00:     	add	x29, sp, #0x50
+182380a04:     	mov	x20, x1
+182380a08:     	mov	x19, x0
+182380a0c:     	ldr	x21, [x1, #0x10]
+182380a10:     	str	xzr, [sp, #0x8]
+182380a14:     	adrp	x1, 0x182647000 <_yysyntax_error.yyor+0x2674a>
+182380a18:     	add	x1, x1, #0xcf7
+182380a1c:     	add	x2, sp, #0x8
+182380a20:     	mov	x0, x21
+182380a24:     	bl	0x181eec558 <_CGPDFDictionaryGetName>
+182380a28:     	cbz	w0, 0x182380a40 <____ZN10PageLayout20createAtomicElementsEP6CGRect_block_invoke+0x5c>
+182380a2c:     	ldr	x0, [sp, #0x8]
+182380a30:     	adrp	x1, 0x182665000 <_yysyntax_error.yyor+0x4474a>
+182380a34:     	add	x1, x1, #0xdca
+182380a38:     	bl	0x18806c760 <_cglsTexImagePBuffer+0x15345d209>
+182380a3c:     	cbnz	w0, 0x182380b14 <____ZN10PageLayout20createAtomicElementsEP6CGRect_block_invoke+0x130>
+182380a40:     	strb	wzr, [sp, #0x7]
+182380a44:     	adrp	x1, 0x182665000 <_yysyntax_error.yyor+0x4474a>
+182380a48:     	add	x1, x1, #0xdd1
+182380a4c:     	add	x2, sp, #0x7
+182380a50:     	mov	x0, x21
+182380a54:     	bl	0x181f2e834 <_CGPDFDictionaryGetBoolean>
+182380a58:     	cmp	w0, #0x0
+182380a5c:     	ldrb	w8, [sp, #0x7]
+182380a60:     	ccmp	w8, #0x0, #0x4, ne
+182380a64:     	b.ne	0x182380b14 <____ZN10PageLayout20createAtomicElementsEP6CGRect_block_invoke+0x130>
+182380a68:     	mov	x0, x20
+182380a6c:     	bl	0x181fdb4bc <_CGPDFAnnotationGetRect>
+182380a70:     	add	x0, x19, #0x30
+182380a74:     	bl	0x181ee4b5c <_CGRectApplyAffineTransform>
+182380a78:     	mov.16b	v8, v0
+182380a7c:     	mov.16b	v9, v1
+182380a80:     	mov.16b	v10, v2
+182380a84:     	mov.16b	v11, v3
+182380a88:     	ldr	x8, [x19, #0x28]
+182380a8c:     	ldr	x21, [x8, #0x8]
+182380a90:     	ldp	d0, d1, [x21, #0x30]
+182380a94:     	ldp	d2, d3, [x21, #0x40]
+182380a98:     	mov.16b	v4, v8
+182380a9c:     	mov.16b	v5, v9
+182380aa0:     	mov.16b	v6, v10
+182380aa4:     	mov.16b	v7, v11
+182380aa8:     	bl	0x181f2b4cc <_CGRectUnion>
+182380aac:     	bl	0x18243a0d4 <_OBJC_CLASS_$_CRNormalizedQuad$loadHelper_x8>
+182380ab0:     	ldr	x0, [x8, #0xbf8]
+182380ab4:     	stp	d0, d1, [x21, #0x30]
+182380ab8:     	stp	d2, d3, [x21, #0x40]
+182380abc:     	bl	0x188076e20 <_cglsTexImagePBuffer+0x1534678c9>
+182380ac0:     	ldp	d4, d5, [x19, #0x70]
+182380ac4:     	mov.16b	v0, v8
+182380ac8:     	mov.16b	v1, v9
+182380acc:     	mov.16b	v2, v10
+182380ad0:     	mov.16b	v3, v11
+182380ad4:     	bl	0x18268e5c0 <_objc_msgSend$initWithNormalizedBoundingBox:size:>
+182380ad8:     	mov	x21, x0
+182380adc:     	adrp	x8, 0x1eeaed000 <_OBJC_CLASS_$_CPSpacerFinder+0x10>
+182380ae0:     	add	x0, x8, #0x810
+182380ae4:     	bl	0x188076e20 <_cglsTexImagePBuffer+0x1534678c9>
+182380ae8:     	mov	x2, x20
+182380aec:     	mov	x3, x21
+182380af0:     	bl	0x18268e240 <_objc_msgSend$initWithAnnotation:boundingBox:>
+182380af4:     	mov	x20, x0
+182380af8:     	ldr	x0, [x19, #0x20]
+182380afc:     	mov	x2, x20
+182380b00:     	bl	0x18268bb40 <_objc_msgSend$addObject:>
+182380b04:     	mov	x0, x20
+182380b08:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x15345f579>
+182380b0c:     	mov	x0, x21
+182380b10:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x15345f579>
+182380b14:     	ldp	x29, x30, [sp, #0x50]
+182380b18:     	ldp	x20, x19, [sp, #0x40]
+182380b1c:     	ldp	x22, x21, [sp, #0x30]
+182380b20:     	ldp	d9, d8, [sp, #0x20]
+182380b24:     	ldp	d11, d10, [sp, #0x10]
+182380b28:     	add	sp, sp, #0x60
+182380b2c:     	retab
+182380b30:     	mov	x19, x0
+182380b34:     	mov	x0, x20
+182380b38:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x15345f579>
+182380b3c:     	b	0x182380b44 <____ZN10PageLayout20createAtomicElementsEP6CGRect_block_invoke+0x160>
+182380b40:     	mov	x19, x0
+182380b44:     	mov	x0, x21
+182380b48:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x15345f579>
+182380b4c:     	mov	x0, x19
+182380b50:     	bl	0x18806c090 <_cglsTexImagePBuffer+0x15345cb39>

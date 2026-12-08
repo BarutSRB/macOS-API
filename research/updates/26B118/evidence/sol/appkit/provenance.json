@@ -1,0 +1,85 @@
+{
+  "commands": [
+    {
+      "command": [
+        "sw_vers"
+      ],
+      "exit_code": 0,
+      "stdout": "ProductName:\t\tmacOS\nProductVersion:\t\t27.2\nBuildVersion:\t\t26B118\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "uname",
+        "-m"
+      ],
+      "exit_code": 0,
+      "stdout": "arm64\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "dyld_info",
+        "-uuid",
+        "/Users/barut/Desktop/macOS-API-Research/snapshots/27.2-26B118-arm64e/Binaries/AppKit"
+      ],
+      "exit_code": 1,
+      "stdout": "/Users/barut/Desktop/macOS-API-Research/snapshots/27.2-26B118-arm64e/Binaries/AppKit [arm64e]:\n   section '__TEXT/__objc_stubs' align field (1 << 5) does not match address (0x18BA866F0)\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "dyld_info",
+        "-uuid",
+        "/Users/barut/Desktop/macOS-API-Research/snapshots/27.2-26B5112a-arm64e/Binaries/AppKit"
+      ],
+      "exit_code": 1,
+      "stdout": "/Users/barut/Desktop/macOS-API-Research/snapshots/27.2-26B5112a-arm64e/Binaries/AppKit [arm64e]:\n   section '__TEXT/__objc_stubs' align field (1 << 5) does not match address (0x18BA812EC)\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "dyld_info",
+        "-uuid",
+        "/System/Library/Frameworks/AppKit.framework/Versions/C/AppKit"
+      ],
+      "exit_code": 0,
+      "stdout": "/System/Library/Frameworks/AppKit.framework/Versions/C/AppKit [arm64e]:\n    -uuid:\n        77E3ADB8-E4E8-3912-8599-D43182877C10\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "-C",
+        "/Users/barut/OmniWM/OmniWM",
+        "status",
+        "--short",
+        "--branch"
+      ],
+      "exit_code": 0,
+      "stdout": "## main...origin/main\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "-C",
+        "/Users/barut/OmniWM/OmniWM",
+        "rev-parse",
+        "HEAD"
+      ],
+      "exit_code": 0,
+      "stdout": "00ef6a69878da391fa3c86536419e9781c30ddfb\n",
+      "stderr": ""
+    }
+  ],
+  "binaries": {
+    "/Users/barut/Desktop/macOS-API-Research/snapshots/27.2-26B5112a-arm64e/Binaries/AppKit": "30e9f1439992185225c46d7c335786087ff3ec66d592cbff33fc7f8417a8ef92",
+    "/Users/barut/Desktop/macOS-API-Research/snapshots/27.2-26B118-arm64e/Binaries/AppKit": "c180263de00f5e6cf3b7980384b99e5f2b1afd8988351b1bc9d64605def37878"
+  },
+  "analysis": "Static only: dyld_info/llvm-objdump and a Python ctypes framework-memory selector-stub reader. No NSApplication/NSWindow object construction, window commands, builds, tests or timings.",
+  "macho_UUIDs": {
+    "/Users/barut/Desktop/macOS-API-Research/snapshots/27.2-26B5112a-arm64e/Binaries/AppKit": "3206139E-A0E3-3E2A-AD3F-C432C0554FD5",
+    "/Users/barut/Desktop/macOS-API-Research/snapshots/27.2-26B118-arm64e/Binaries/AppKit": "77E3ADB8-E4E8-3912-8599-D43182877C10"
+  }
+}

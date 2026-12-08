@@ -1,0 +1,31 @@
+[
+  {
+    "probe": "objc-build",
+    "command": [
+      "xcrun",
+      "clang",
+      "-fobjc-arc",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-framework",
+      "AppKit",
+      "-framework",
+      "Foundation",
+      "-o",
+      "/Users/barut/Desktop/macOS-API-Research/research/updates/26B5112a/live-investigation/other-candidates/OwnAppKitProbe",
+      "/Users/barut/Desktop/macOS-API-Research/research/updates/26B5112a/live-investigation/other-candidates/OwnAppKitProbe.m"
+    ],
+    "exit_code": 0
+  },
+  {
+    "probe": "swiftui-typecheck",
+    "command": [
+      "xcrun",
+      "swiftc",
+      "-typecheck",
+      "/Users/barut/Desktop/macOS-API-Research/research/updates/26B5112a/live-investigation/other-candidates/SwiftUIAvailabilityProbe.swift"
+    ],
+    "exit_code": 1
+  }
+]

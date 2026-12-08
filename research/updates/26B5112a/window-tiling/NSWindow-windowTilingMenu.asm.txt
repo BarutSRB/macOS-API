@@ -1,0 +1,33 @@
+-[NSWindow _windowTilingMenu]:
+000000018ad72f28	pacibsp
+000000018ad72f2c	stp	x20, x19, [sp, #-0x20]!
+000000018ad72f30	stp	x29, x30, [sp, #0x10]
+000000018ad72f34	add	x29, sp, #0x10
+000000018ad72f38	mov	x19, x0
+000000018ad72f3c	bl	__NSWindowMenuCreatePopupSidecarMenu
+000000018ad72f40	mov	x20, x0
+000000018ad72f44	adrp	x3, 359094 ; 0x1e2828000
+000000018ad72f48	add	x3, x3, #0x278
+000000018ad72f4c	mov	x2, #0x0
+000000018ad72f50	bl	0x190018ce0
+000000018ad72f54	mov	x1, x0
+000000018ad72f58	tbz	x0, #0x3f, 0x18ad72f68
+000000018ad72f5c	mov	x0, x20
+000000018ad72f60	bl	0x1900661b0
+000000018ad72f64	mov	x1, x0
+000000018ad72f68	mov	x0, x20
+000000018ad72f6c	mov	w2, #0x0
+000000018ad72f70	mov	x3, x19
+000000018ad72f74	mov	w4, #0x1
+000000018ad72f78	bl	__NSWindowMenuAddDefaultSidecarItems
+000000018ad72f7c	mov	x0, x20
+000000018ad72f80	mov	x1, x19
+000000018ad72f84	mov	w2, #0x1
+000000018ad72f88	bl	__NSWindowMenuUpdateSidecarItems
+000000018ad72f8c	mov	x0, x20
+000000018ad72f90	mov	x1, x19
+000000018ad72f94	bl	__NSWindowMenuFixSidecarItemTargets
+000000018ad72f98	mov	x0, x20
+000000018ad72f9c	ldp	x29, x30, [sp, #0x10]
+000000018ad72fa0	ldp	x20, x19, [sp], #0x20
+000000018ad72fa4	retab

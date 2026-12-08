@@ -1,0 +1,2569 @@
+{
+  "schema_version": 1,
+  "snapshot_id": "27.2-26B5112a-arm64e",
+  "observed_at": "2026-10-14T12:56:37Z",
+  "classification": "FileProvider publication metadata normalization; source content identity unchanged.",
+  "stored_inventory_sha256": "edd3e5215b9d63dd0c7d4e98af14b05118335e592d579966e5776817abbcd322",
+  "stored_manifest_sha256": "d1529ed1b7888be422959b40bbbe1d6f65cba18fe2842955690b4cddf9bce0b4",
+  "saved_metadata_artifacts_unchanged": true,
+  "paths": 1068,
+  "entry_counts": {
+    "directory": 401,
+    "file": 664,
+    "symlink": 3
+  },
+  "regular_files_hashed_and_unchanged": 664,
+  "strict_checks": [
+    "Full path membership",
+    "Entry type and mode",
+    "Regular-file size, exact mtime_ns and SHA-256",
+    "Exact symlink targets",
+    "Non-presentation flag bits"
+  ],
+  "informational_fields": [
+    "Directory mtime_ns",
+    "UF_HIDDEN and UF_TRACKED bits only"
+  ],
+  "changed_field_counts": [
+    {
+      "type": "directory",
+      "field": "flags",
+      "count": 13
+    },
+    {
+      "type": "directory",
+      "field": "mtime_ns",
+      "count": 8
+    },
+    {
+      "type": "file",
+      "field": "flags",
+      "count": 232
+    }
+  ],
+  "flag_normalization": [
+    {
+      "type": "directory",
+      "before": 32768,
+      "after": 0,
+      "changed_bits": 32768,
+      "count": 10
+    },
+    {
+      "type": "directory",
+      "before": 32832,
+      "after": 64,
+      "changed_bits": 32768,
+      "count": 3
+    },
+    {
+      "type": "file",
+      "before": 0,
+      "after": 64,
+      "changed_bits": 64,
+      "count": 1
+    },
+    {
+      "type": "file",
+      "before": 32832,
+      "after": 64,
+      "changed_bits": 32768,
+      "count": 231
+    }
+  ],
+  "metadata_drift": [
+    {
+      "path": ".capture",
+      "type": "directory",
+      "fields": {
+        "mtime_ns": {
+          "before": 1791981546503464297,
+          "after": 1791981580000000000
+        }
+      }
+    },
+    {
+      "path": "Binaries",
+      "type": "directory",
+      "fields": {
+        "mtime_ns": {
+          "before": 1791981559000000000,
+          "after": 1791981580000000000
+        },
+        "flags": {
+          "before": 32768,
+          "after": 0
+        }
+      }
+    },
+    {
+      "path": "Binaries/AppKit",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Binaries/CoreDisplay",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Binaries/CoreGraphics",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Binaries/HIServices",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Binaries/HIToolbox",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Binaries/MultitouchSupport",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Binaries/QuartzCore",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Binaries/SkyLight",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Binaries/WindowManagement",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Binaries/WindowManager",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Cache",
+      "type": "directory",
+      "fields": {
+        "flags": {
+          "before": 32768,
+          "after": 0
+        }
+      }
+    },
+    {
+      "path": "Cache/dyld_shared_cache_arm64e.map",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Cache/exports.tsv.gz",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Cache/images.tsv",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs",
+      "type": "directory",
+      "fields": {
+        "mtime_ns": {
+          "before": 1791981550000000000,
+          "after": 1791981580000000000
+        },
+        "flags": {
+          "before": 32768,
+          "after": 0
+        }
+      }
+    },
+    {
+      "path": "Logs/bundle_Dock.app.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/bundle_Dock.app.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/bundle_Dock.app.stdout.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/bundle_SkyLight.framework.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/bundle_SkyLight.framework.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/bundle_SkyLight.framework.stdout.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/bundle_WindowManager.app.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/bundle_WindowManager.app.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/bundle_WindowManager.app.stdout.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/compile_extractor.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/compile_extractor.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/compile_extractor.stdout.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/compile_objc.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/compile_objc.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/compile_objc.stdout.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/compress_exports.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/compress_exports.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/compress_raw_exports.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/compress_raw_exports.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/copy_AppKit.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/copy_AppKit.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/copy_AppKit.stdout.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/copy_CoreDisplay.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/copy_CoreDisplay.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/copy_CoreDisplay.stdout.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/copy_CoreGraphics.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/copy_CoreGraphics.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/copy_CoreGraphics.stdout.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/copy_HIServices.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/copy_HIServices.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/copy_HIServices.stdout.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/copy_HIToolbox.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/copy_HIToolbox.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/copy_HIToolbox.stdout.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/copy_MultitouchSupport.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/copy_MultitouchSupport.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/copy_MultitouchSupport.stdout.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/copy_QuartzCore.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/copy_QuartzCore.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/copy_QuartzCore.stdout.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/copy_SkyLight.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/copy_SkyLight.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/copy_SkyLight.stdout.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/copy_WindowManagement.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/copy_WindowManagement.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/copy_WindowManagement.stdout.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/copy_WindowManager.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/copy_WindowManager.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/copy_WindowManager.stdout.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/copy_cache_map.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/copy_cache_map.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/copy_cache_map.stdout.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/developer_path.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/developer_path.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/disk_space.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/disk_space.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/disk_space.stdout.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/executable_Dock.app.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/executable_Dock.app.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/executable_Dock.app.stdout.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/executable_WindowManager.app.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/executable_WindowManager.app.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/executable_WindowManager.app.stdout.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/exports_SkyLight.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/exports_SkyLight.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/exports_WindowManager.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/exports_WindowManager.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/extract_binaries.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/extract_binaries.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/extract_binaries.stdout.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/function_starts.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/function_starts.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/kernel.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/kernel.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/model.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/model.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/objc_metadata.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/objc_metadata.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/objc_metadata.stdout.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/parse_exports.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/parse_exports.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/parse_images.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/parse_images.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/parse_strings_AppKit.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/parse_strings_AppKit.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/parse_strings_CoreDisplay.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/parse_strings_CoreDisplay.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/parse_strings_CoreGraphics.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/parse_strings_CoreGraphics.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/parse_strings_Dock.app.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/parse_strings_Dock.app.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/parse_strings_HIServices.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/parse_strings_HIServices.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/parse_strings_HIToolbox.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/parse_strings_HIToolbox.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/parse_strings_MultitouchSupport.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/parse_strings_MultitouchSupport.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/parse_strings_QuartzCore.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/parse_strings_QuartzCore.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/parse_strings_SkyLight.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/parse_strings_SkyLight.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/parse_strings_WindowManagement.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/parse_strings_WindowManagement.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/parse_strings_WindowManager.app.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/parse_strings_WindowManager.app.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/parse_strings_WindowManager.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/parse_strings_WindowManager.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/producer.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/producer.stdout.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/raw_exports.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/raw_exports.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/raw_images.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/raw_images.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/raw_strings_AppKit.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/raw_strings_AppKit.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/raw_strings_AppKit.stdout.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/raw_strings_CoreDisplay.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/raw_strings_CoreDisplay.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/raw_strings_CoreDisplay.stdout.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/raw_strings_CoreGraphics.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/raw_strings_CoreGraphics.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/raw_strings_CoreGraphics.stdout.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/raw_strings_Dock.app.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/raw_strings_Dock.app.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/raw_strings_Dock.app.stdout.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/raw_strings_HIServices.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/raw_strings_HIServices.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/raw_strings_HIServices.stdout.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/raw_strings_HIToolbox.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/raw_strings_HIToolbox.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/raw_strings_HIToolbox.stdout.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/raw_strings_MultitouchSupport.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/raw_strings_MultitouchSupport.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/raw_strings_MultitouchSupport.stdout.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/raw_strings_QuartzCore.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/raw_strings_QuartzCore.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/raw_strings_QuartzCore.stdout.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/raw_strings_SkyLight.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/raw_strings_SkyLight.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/raw_strings_SkyLight.stdout.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/raw_strings_WindowManagement.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/raw_strings_WindowManagement.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/raw_strings_WindowManagement.stdout.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/raw_strings_WindowManager.app.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/raw_strings_WindowManager.app.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/raw_strings_WindowManager.app.stdout.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/raw_strings_WindowManager.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/raw_strings_WindowManager.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/raw_strings_WindowManager.stdout.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/sdk_path.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/sdk_path.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/sdk_version.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/sdk_version.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/sip.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/sip.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/sls.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/sls.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/sort_exports.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/sort_exports.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/sort_images.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/sort_images.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/strings_AppKit.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/strings_AppKit.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/strings_CoreDisplay.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/strings_CoreDisplay.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/strings_CoreGraphics.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/strings_CoreGraphics.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/strings_Dock.app.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/strings_Dock.app.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/strings_HIServices.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/strings_HIServices.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/strings_HIToolbox.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/strings_HIToolbox.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/strings_MultitouchSupport.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/strings_MultitouchSupport.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/strings_QuartzCore.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/strings_QuartzCore.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/strings_SkyLight.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/strings_SkyLight.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/strings_WindowManagement.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/strings_WindowManagement.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/strings_WindowManager.app.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/strings_WindowManager.app.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/strings_WindowManager.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/strings_WindowManager.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/system_version.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/system_version.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/xcode.command.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Logs/xcode.stderr.log",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "ObjC",
+      "type": "directory",
+      "fields": {
+        "flags": {
+          "before": 32768,
+          "after": 0
+        }
+      }
+    },
+    {
+      "path": "ObjC/AppKit.txt",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "ObjC/CoreDisplay.txt",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "ObjC/CoreGraphics.txt",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "ObjC/HIServices.txt",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "ObjC/HIToolbox.txt",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "ObjC/MultitouchSupport.txt",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "ObjC/QuartzCore.txt",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "ObjC/SkyLight.txt",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "ObjC/WindowManagement.txt",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "ObjC/WindowManager.txt",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "README.md",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Strings",
+      "type": "directory",
+      "fields": {
+        "mtime_ns": {
+          "before": 1791981544365861436,
+          "after": 1791981580000000000
+        },
+        "flags": {
+          "before": 32768,
+          "after": 0
+        }
+      }
+    },
+    {
+      "path": "Strings/AppKit.txt",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Strings/CoreDisplay.txt",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Strings/CoreGraphics.txt",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Strings/Dock.app.txt",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Strings/HIServices.txt",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Strings/HIToolbox.txt",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Strings/MultitouchSupport.txt",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Strings/QuartzCore.txt",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Strings/SkyLight.txt",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Strings/WindowManagement.txt",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Strings/WindowManager.app.txt",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Strings/WindowManager.txt",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Symbols",
+      "type": "directory",
+      "fields": {
+        "flags": {
+          "before": 32768,
+          "after": 0
+        }
+      }
+    },
+    {
+      "path": "Symbols/SkyLight_exports.txt",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Symbols/SkyLight_function_starts.txt",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Symbols/SkyLight_sls_apis.txt",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "Symbols/WindowManager_exports.txt",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "System",
+      "type": "directory",
+      "fields": {
+        "mtime_ns": {
+          "before": 1791981557000000000,
+          "after": 1791981595000000000
+        },
+        "flags": {
+          "before": 32768,
+          "after": 0
+        }
+      }
+    },
+    {
+      "path": "System/Library",
+      "type": "directory",
+      "fields": {
+        "mtime_ns": {
+          "before": 1791981544435122505,
+          "after": 1791981595000000000
+        },
+        "flags": {
+          "before": 32768,
+          "after": 0
+        }
+      }
+    },
+    {
+      "path": "System/Library/CoreServices",
+      "type": "directory",
+      "fields": {
+        "mtime_ns": {
+          "before": 1791981544644158139,
+          "after": 1791981595000000000
+        },
+        "flags": {
+          "before": 32768,
+          "after": 0
+        }
+      }
+    },
+    {
+      "path": "System/Library/CoreServices/Dock.app",
+      "type": "directory",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "System/Library/CoreServices/WindowManager.app",
+      "type": "directory",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "System/Library/PrivateFrameworks",
+      "type": "directory",
+      "fields": {
+        "mtime_ns": {
+          "before": 1791981544376789832,
+          "after": 1791981586000000000
+        },
+        "flags": {
+          "before": 32768,
+          "after": 0
+        }
+      }
+    },
+    {
+      "path": "System/Library/PrivateFrameworks/SkyLight.framework",
+      "type": "directory",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "capture-status.json",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 0,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "capture-status.tsv",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    },
+    {
+      "path": "system-info.txt",
+      "type": "file",
+      "fields": {
+        "flags": {
+          "before": 32832,
+          "after": 64
+        }
+      }
+    }
+  ],
+  "verification_errors": [],
+  "explicit_hydration_registration": {
+    "transitioned_files": 0,
+    "receipt_path": null
+  }
+}

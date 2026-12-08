@@ -1,0 +1,44 @@
+
+/Users/barut/macOS-API-Research/snapshots/27.2-26B123-arm64e/Binaries/SkyLight:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+00000001827633c0 <_SLEventCreateData>:
+1827633c0: d503237f    	pacibsp
+1827633c4: d10083ff    	sub	sp, sp, #0x20
+1827633c8: a9017bfd    	stp	x29, x30, [sp, #0x10]
+1827633cc: 910043fd    	add	x29, sp, #0x10
+1827633d0: b02ed348    	adrp	x8, 0x1e01cc000 <_objc_msgSend$zeroingContainer+0x5d4cd760>
+1827633d4: f943f908    	ldr	x8, [x8, #0x7f0]
+1827633d8: f9400108    	ldr	x8, [x8]
+1827633dc: f90007e8    	str	x8, [sp, #0x8]
+1827633e0: b4000321    	cbz	x1, 0x182763444 <_SLEventCreateData+0x84>
+1827633e4: f9400c28    	ldr	x8, [x1, #0x18]
+1827633e8: b40002e8    	cbz	x8, 0x182763444 <_SLEventCreateData+0x84>
+1827633ec: b9401029    	ldr	w9, [x1, #0x10]
+1827633f0: 52928a6a    	mov	w10, #0x9453            ; =37971
+1827633f4: 72b5bc8a    	movk	w10, #0xade4, lsl #16
+1827633f8: 6b0a013f    	cmp	w9, w10
+1827633fc: 54000241    	b.ne	0x182763444 <_SLEventCreateData+0x84>
+182763400: b201f3e9    	mov	x9, #-0x5555555555555556 ; =-6148914691236517206
+182763404: f90003e9    	str	x9, [sp]
+182763408: 910003e0    	mov	x0, sp
+18276340c: aa0803e1    	mov	x1, x8
+182763410: 52800002    	mov	w2, #0x0                ; =0
+182763414: 52800043    	mov	w3, #0x2                ; =2
+182763418: 94000070    	bl	0x1827635d8 <__ZL24_SLEventRecordCreateDataPK14SLSEventRecordjj>
+18276341c: f94003e0    	ldr	x0, [sp]
+182763420: f94007e8    	ldr	x8, [sp, #0x8]
+182763424: b02ed349    	adrp	x9, 0x1e01cc000 <_objc_msgSend$zeroingContainer+0x5d4cd760>
+182763428: f943f929    	ldr	x9, [x9, #0x7f0]
+18276342c: f9400129    	ldr	x9, [x9]
+182763430: eb08013f    	cmp	x9, x8
+182763434: 54000101    	b.ne	0x182763454 <_SLEventCreateData+0x94>
+182763438: a9417bfd    	ldp	x29, x30, [sp, #0x10]
+18276343c: 910083ff    	add	sp, sp, #0x20
+182763440: d65f0fff    	retab
+182763444: aa0103e0    	mov	x0, x1
+182763448: 97fff49d    	bl	0x1827606bc <___SLSLogInvalidEvent>
+18276344c: d2800000    	mov	x0, #0x0                ; =0
+182763450: 17fffff4    	b	0x182763420 <_SLEventCreateData+0x60>
+182763454: 9564233b    	bl	0x18806c140 <_objc_msgSend$zeroingContainer+0x536d8a0>

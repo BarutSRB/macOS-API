@@ -1,0 +1,155 @@
+image: HIToolbox
+old: +[IMKInputSession allocWithZone:] @ 0x18efbcd40 size 268
+new: +[IMKInputSession allocWithZone:] @ 0x18efc1d40 size 268
+kind: data-layout token_delta: 1
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -51,5 +51,5 @@
+ ["B", ["SELF", 140]]
+ ["BL", ["UNRESOLVED"]]
+-3930e2df
++393922df
+ ["BL", ["UNRESOLVED"]]
+ d4200020
+
+== 26B5112a disassembly (extracted Binaries/HIToolbox) ==
+000000018efbcd40 <+[IMKInputSession allocWithZone:]>:
+18efbcd40:     	pacibsp
+18efbcd44:     	sub	sp, sp, #0x40
+18efbcd48:     	stp	x22, x21, [sp, #0x10]
+18efbcd4c:     	stp	x20, x19, [sp, #0x20]
+18efbcd50:     	stp	x29, x30, [sp, #0x30]
+18efbcd54:     	add	x29, sp, #0x30
+18efbcd58:     	mov	x21, x2
+18efbcd5c:     	mov	x20, x1
+18efbcd60:     	mov	x19, x0
+18efbcd64:     	adrp	x8, 0x1e016d000 <_objc_msgSend$zone+0x51036840>
+18efbcd68:     	ldr	x0, [x8, #0xf68]
+18efbcd6c:     	bl	0x19005f290 <_objc_msgSend$zone+0xf28ad0>
+18efbcd70:     	tbz	w0, #0x0, 0x18efbcde8 <+[IMKInputSession allocWithZone:]+0xa8>
+18efbcd74:     	adrp	x22, 0x1eb677000 <__ZZL17UIOptionsAsStringjE2sz+0x380>
+18efbcd78:     	ldrb	w8, [x22, #0xc38]
+18efbcd7c:     	cmp	w8, #0x1
+18efbcd80:     	b.ne	0x18efbcdac <+[IMKInputSession allocWithZone:]+0x6c>
+18efbcd84:     	adrp	x8, 0x1e0891000 <_ShowHideProcess+0x1aba3ff16>
+18efbcd88:     	ldr	x8, [x8, #0xf60]
+18efbcd8c:     	stp	x19, x8, [sp]
+18efbcd90:     	adrp	x8, 0x1f4a7a000 <__ZL25softLinkNSApplicationLoad+0x5eb8128>
+18efbcd94:     	add	x1, x8, #0x6b0
+18efbcd98:     	mov	x0, sp
+18efbcd9c:     	mov	x2, x21
+18efbcda0:     	bl	0x19010ce50 <_objc_msgSend$zone+0xfd6690>
+18efbcda4:     	mov	x21, x0
+18efbcda8:     	b	0x18efbcdd0 <+[IMKInputSession allocWithZone:]+0x90>
+18efbcdac:     	mov	w8, #0x1                ; =1
+18efbcdb0:     	strb	w8, [x22, #0xc38]
+18efbcdb4:     	mov	x0, x19
+18efbcdb8:     	bl	0x1900d1ab0 <_objc_msgSend$zone+0xf9b2f0>
+18efbcdbc:     	mov	x2, x21
+18efbcdc0:     	bl	0x1900418f0 <_objc_msgSend$zone+0xf0b130>
+18efbcdc4:     	mov	x21, x0
+18efbcdc8:     	cbz	x0, 0x18efbcdf8 <+[IMKInputSession allocWithZone:]+0xb8>
+18efbcdcc:     	strb	wzr, [x22, #0xc38]
+18efbcdd0:     	mov	x0, x21
+18efbcdd4:     	ldp	x29, x30, [sp, #0x30]
+18efbcdd8:     	ldp	x20, x19, [sp, #0x20]
+18efbcddc:     	ldp	x22, x21, [sp, #0x10]
+18efbcde0:     	add	sp, sp, #0x40
+18efbcde4:     	retab
+18efbcde8:     	mov	x0, x20
+18efbcdec:     	mov	x1, x19
+18efbcdf0:     	bl	0x18f0d8e5c <+[IMKInputSession allocWithZone:].cold.1>
+18efbcdf4:     	b	0x18efbcd74 <+[IMKInputSession allocWithZone:]+0x34>
+18efbcdf8:     	adrp	x8, 0x1e016d000 <_objc_msgSend$zone+0x51036840>
+18efbcdfc:     	ldr	x0, [x8, #0xa58]
+18efbce00:     	bl	0x19004bb10 <_objc_msgSend$zone+0xf15350>
+18efbce04:     	adrp	x4, 0x1e2e9c000 <_ShowHideProcess+0x1ae04af16>
+18efbce08:     	add	x4, x4, #0xf80
+18efbce0c:     	adrp	x6, 0x1e2e9c000 <_ShowHideProcess+0x1ae04af16>
+18efbce10:     	add	x6, x6, #0xfe0
+18efbce14:     	mov	x2, x20
+18efbce18:     	mov	x3, x19
+18efbce1c:     	mov	w5, #0x71               ; =113
+18efbce20:     	bl	0x190055b70 <_objc_msgSend$zone+0xf1f3b0>
+18efbce24:     	b	0x18efbcdcc <+[IMKInputSession allocWithZone:]+0x8c>
+18efbce28:     	bl	0x19010ccf0 <_objc_msgSend$zone+0xfd6530>
+18efbce2c:     	strb	wzr, [x22, #0xc38]
+18efbce30:     	bl	0x19010cd80 <_objc_msgSend$zone+0xfd65c0>
+18efbce34:     	brk	#0x1
+18efbce38:     	mov	x19, x0
+18efbce3c:     	bl	0x19010cd60 <_objc_msgSend$zone+0xfd65a0>
+18efbce40:     	mov	x0, x19
+18efbce44:     	bl	0x1900f84e0 <_objc_msgSend$zone+0xfc1d20>
+18efbce48:     	bl	0x18ee49c28 <___clang_call_terminate>
+
+== 26B118 disassembly (extracted Binaries/HIToolbox) ==
+000000018efc1d40 <+[IMKInputSession allocWithZone:]>:
+18efc1d40:     	pacibsp
+18efc1d44:     	sub	sp, sp, #0x40
+18efc1d48:     	stp	x22, x21, [sp, #0x10]
+18efc1d4c:     	stp	x20, x19, [sp, #0x20]
+18efc1d50:     	stp	x29, x30, [sp, #0x30]
+18efc1d54:     	add	x29, sp, #0x30
+18efc1d58:     	mov	x21, x2
+18efc1d5c:     	mov	x20, x1
+18efc1d60:     	mov	x19, x0
+18efc1d64:     	adrp	x8, 0x1e0169000 <_objc_msgSend$zone+0x5102c3e0>
+18efc1d68:     	ldr	x0, [x8, #0xf08]
+18efc1d6c:     	bl	0x19005f2c0 <_objc_msgSend$zone+0xf226a0>
+18efc1d70:     	tbz	w0, #0x0, 0x18efc1de8 <+[IMKInputSession allocWithZone:]+0xa8>
+18efc1d74:     	adrp	x22, 0x1eb67b000 <__ZZL17UIOptionsAsStringjE2sz+0x170>
+18efc1d78:     	ldrb	w8, [x22, #0xe48]
+18efc1d7c:     	cmp	w8, #0x1
+18efc1d80:     	b.ne	0x18efc1dac <+[IMKInputSession allocWithZone:]+0x6c>
+18efc1d84:     	adrp	x8, 0x1e088e000 <_ShowHideProcess+0x1ab8e7e65>
+18efc1d88:     	ldr	x8, [x8, #0x70]
+18efc1d8c:     	stp	x19, x8, [sp]
+18efc1d90:     	adrp	x8, 0x1f48ab000 <__ZL25softLinkNSApplicationLoad+0x5cd90e8>
+18efc1d94:     	add	x1, x8, #0x1a0
+18efc1d98:     	mov	x0, sp
+18efc1d9c:     	mov	x2, x21
+18efc1da0:     	bl	0x19010ce60 <_objc_msgSend$zone+0xfd0240>
+18efc1da4:     	mov	x21, x0
+18efc1da8:     	b	0x18efc1dd0 <+[IMKInputSession allocWithZone:]+0x90>
+18efc1dac:     	mov	w8, #0x1                ; =1
+18efc1db0:     	strb	w8, [x22, #0xe48]
+18efc1db4:     	mov	x0, x19
+18efc1db8:     	bl	0x1900d1b30 <_objc_msgSend$zone+0xf94f10>
+18efc1dbc:     	mov	x2, x21
+18efc1dc0:     	bl	0x190041900 <_objc_msgSend$zone+0xf04ce0>
+18efc1dc4:     	mov	x21, x0
+18efc1dc8:     	cbz	x0, 0x18efc1df8 <+[IMKInputSession allocWithZone:]+0xb8>
+18efc1dcc:     	strb	wzr, [x22, #0xe48]
+18efc1dd0:     	mov	x0, x21
+18efc1dd4:     	ldp	x29, x30, [sp, #0x30]
+18efc1dd8:     	ldp	x20, x19, [sp, #0x20]
+18efc1ddc:     	ldp	x22, x21, [sp, #0x10]
+18efc1de0:     	add	sp, sp, #0x40
+18efc1de4:     	retab
+18efc1de8:     	mov	x0, x20
+18efc1dec:     	mov	x1, x19
+18efc1df0:     	bl	0x18f0dec88 <+[IMKInputSession allocWithZone:].cold.1>
+18efc1df4:     	b	0x18efc1d74 <+[IMKInputSession allocWithZone:]+0x34>
+18efc1df8:     	adrp	x8, 0x1e0169000 <_objc_msgSend$zone+0x5102c3e0>
+18efc1dfc:     	ldr	x0, [x8, #0x9f0]
+18efc1e00:     	bl	0x19004bb20 <_objc_msgSend$zone+0xf0ef00>
+18efc1e04:     	adrp	x4, 0x1e2e94000 <_ShowHideProcess+0x1adeede65>
+18efc1e08:     	add	x4, x4, #0xc50
+18efc1e0c:     	adrp	x6, 0x1e2e94000 <_ShowHideProcess+0x1adeede65>
+18efc1e10:     	add	x6, x6, #0xcb0
+18efc1e14:     	mov	x2, x20
+18efc1e18:     	mov	x3, x19
+18efc1e1c:     	mov	w5, #0x71               ; =113
+18efc1e20:     	bl	0x190055b90 <_objc_msgSend$zone+0xf18f70>
+18efc1e24:     	b	0x18efc1dcc <+[IMKInputSession allocWithZone:]+0x8c>
+18efc1e28:     	bl	0x19010cd00 <_objc_msgSend$zone+0xfd00e0>
+18efc1e2c:     	strb	wzr, [x22, #0xe48]
+18efc1e30:     	bl	0x19010cd90 <_objc_msgSend$zone+0xfd0170>
+18efc1e34:     	brk	#0x1
+18efc1e38:     	mov	x19, x0
+18efc1e3c:     	bl	0x19010cd70 <_objc_msgSend$zone+0xfd0150>
+18efc1e40:     	mov	x0, x19
+18efc1e44:     	bl	0x1900f84e0 <_objc_msgSend$zone+0xfbb8c0>
+18efc1e48:     	bl	0x18ee4ec28 <___clang_call_terminate>

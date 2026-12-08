@@ -1,0 +1,26 @@
+image: AppKit
+old: -[NSDragContextMenuController trackingWillBeginAtLocation:] @ 0x18b161d30 size 12
+new: -[NSDragContextMenuController trackingWillBeginAtLocation:] @ 0x18b06fcb0 size 16
+kind: code token_delta: 1
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -1,3 +1,4 @@
+ 6d030400
+ 6d040400
++3901c01f
+ ["B", ["UNRESOLVED"]]
+
+== 26B5112a disassembly (extracted Binaries/AppKit) ==
+000000018b161d30 <-[NSDragContextMenuController trackingWillBeginAtLocation:]>:
+18b161d30:     	stp	d0, d1, [x0, #0x30]
+18b161d34:     	stp	d0, d1, [x0, #0x40]
+18b161d38:     	b	0x1900283a0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x448a5a0>
+
+== 26B118 disassembly (extracted Binaries/AppKit) ==
+000000018b06fcb0 <-[NSDragContextMenuController trackingWillBeginAtLocation:]>:
+18b06fcb0:     	stp	d0, d1, [x0, #0x30]
+18b06fcb4:     	stp	d0, d1, [x0, #0x40]
+18b06fcb8:     	strb	wzr, [x0, #0x70]
+18b06fcbc:     	b	0x1900283c0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44850c0>

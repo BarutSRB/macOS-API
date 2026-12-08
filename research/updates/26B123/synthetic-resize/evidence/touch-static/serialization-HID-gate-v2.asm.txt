@@ -1,0 +1,47 @@
+
+/Users/barut/macOS-API-Research/snapshots/27.2-26B123-arm64e/Binaries/SkyLight:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+0000000182772434 <____ZN3SLS15TokenizedCoding7Encoder28EncodeUsingVersionAndManagerIZL24_SLEventRecordCreateDataPK14SLSEventRecordjjE3$_0EEN2WS5CFRefIPK8__CFDataEENS0_7VersionEOT__block_invoke_2>:
+1827726fc: b9400a88    	ldr	w8, [x20, #0x8]
+182772700: 71007d1f    	cmp	w8, #0x1f
+182772704: 540004c8    	b.hi	0x18277279c <____ZN3SLS15TokenizedCoding7Encoder28EncodeUsingVersionAndManagerIZL24_SLEventRecordCreateDataPK14SLSEventRecordjjE3$_0EEN2WS5CFRefIPK8__CFDataEENS0_7VersionEOT__block_invoke_2+0x368>
+182772708: 52800029    	mov	w9, #0x1                ; =1
+18277270c: 1ac82129    	lsl	w9, w9, w8
+182772710: 528387ca    	mov	w10, #0x1c3e            ; =7230
+182772714: 72be080a    	movk	w10, #0xf040, lsl #16
+182772718: 6a0a013f    	tst	w9, w10
+18277271c: 54001300    	b.eq	0x18277297c <____ZN3SLS15TokenizedCoding7Encoder28EncodeUsingVersionAndManagerIZL24_SLEventRecordCreateDataPK14SLSEventRecordjjE3$_0EEN2WS5CFRefIPK8__CFDataEENS0_7VersionEOT__block_invoke_2+0x548>
+182772720: f9406a95    	ldr	x21, [x20, #0xd0]
+182772724: b40003d5    	cbz	x21, 0x18277279c <____ZN3SLS15TokenizedCoding7Encoder28EncodeUsingVersionAndManagerIZL24_SLEventRecordCreateDataPK14SLSEventRecordjjE3$_0EEN2WS5CFRefIPK8__CFDataEENS0_7VersionEOT__block_invoke_2+0x368>
+182772728: aa1503e0    	mov	x0, x21
+18277272c: 9564349d    	bl	0x18807f9a0 <_objc_msgSend$zeroingContainer+0x5381100>
+182772730: 910003e8    	mov	x8, sp
+182772734: d02ed2d0    	adrp	x16, 0x1e01cc000 <_objc_msgSend$zeroingContainer+0x5d4cd760>
+182772738: f943ea10    	ldr	x16, [x16, #0x7d0]
+18277273c: aa0803f1    	mov	x17, x8
+182772740: f2ed5c31    	movk	x17, #0x6ae1, lsl #48
+182772744: dac10a30    	pacda	x16, x17
+182772748: f90003f0    	str	x16, [sp]
+18277274c: b00025c9    	adrp	x9, 0x182c2b000 <_type_layout_string 7PKGCore24WindowInteractionSessionC11OutputEventO23CommitDragMovementStateV+0x10>
+182772750: fd407d20    	ldr	d0, [x9, #0xf8]
+182772754: fd0007e0    	str	d0, [sp, #0x8]
+182772758: 91004109    	add	x9, x8, #0x10
+18277275c: 90000050    	adrp	x16, 0x18277a000 <__ZN3SLS15TokenizedCoding16VersionedEncoderILNS0_7VersionE2EE16encode_transformEjRK13CATransform3D+0x4a8>
+182772760: 9129d210    	add	x16, x16, #0xa74
+182772764: dac10130    	pacia	x16, x9
+182772768: f02ed669    	adrp	x9, 0x1e0241000 <___block_descriptor_tmp.91+0x10>
+18277276c: 911a6129    	add	x9, x9, #0x698
+182772770: a90127f0    	stp	x16, x9, [sp, #0x10]
+182772774: f90013f5    	str	x21, [sp, #0x20]
+182772778: f9002fe8    	str	x8, [sp, #0x58]
+18277277c: 52800da8    	mov	w8, #0x6d               ; =109
+182772780: b90083e8    	str	w8, [sp, #0x80]
+182772784: a90883f5    	stp	x21, x0, [sp, #0x88]
+182772788: 910163e8    	add	x8, sp, #0x58
+18277278c: f9004fe8    	str	x8, [sp, #0x98]
+182772790: 910203e1    	add	x1, sp, #0x80
+182772794: aa1303e0    	mov	x0, x19
+182772798: 940012fe    	bl	0x182777390 <__ZN3SLS15TokenizedCoding7Encoder16invoke_versionedIZNS1_20encode_data_in_bytesIU13block_pointerFvPvmEEEvjPKvmOT_EUlRS9_E_EEbS9_>
+18277279c: f9407288    	ldr	x8, [x20, #0xe0]

@@ -1,0 +1,4193 @@
+{
+  "analysis_profile": {
+    "digest": "20565088524a2d0359b9b96f46ac48e679d774c7b0092c56abc06de8fdbec11c",
+    "parameters": {
+      "analyzer_preset": "ghidra-default",
+      "annotation_policy": "atomic-function-entry-metadata-v1",
+      "architecture": "arm64",
+      "available_architectures": [
+        "arm64"
+      ],
+      "compiler_spec_id": "auto-default",
+      "decompiler_jump_loads": true,
+      "function_body_evidence": "complete-inclusive-ranges-v1",
+      "function_boundary_observations": "ghidra-terminal-call-limitations-v1",
+      "function_references": "complete-body-and-entry-reference-manager-v2",
+      "import_mode": "ephemeral-source-immutable",
+      "instruction_flow_evidence": "decoded-return-pcode-v1",
+      "jump_table_evidence": "typed-case-default-blocks-v1",
+      "language_id": "auto-from-header",
+      "load_image_observations": "source-mappings-entry-context-v2",
+      "loader": "auto-from-header",
+      "location_resolution": "explicit-address-exact-entry-symbol-first-v3",
+      "no_return_repair": "returning-imports-decoded-return-v2",
+      "process_launch": "inspected-jvm-launch-support-v1",
+      "string_inventory_evidence": "defined-data-coverage-v1",
+      "target_format": "mach-o",
+      "target_kind": "executable"
+    },
+    "provider": {
+      "id": "ghidra",
+      "name": "Ghidra",
+      "version": "12.1.4"
+    }
+  },
+  "authority": "shipped-artifact",
+  "confidence": "observed",
+  "environment": null,
+  "evidence_id": "ev_4f2389496de935b875a568fbc92a41518ac874ad1a80ac3968f41000e5148f68",
+  "evidence_links": [],
+  "limitations": [
+    "The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.",
+    "The imported Program and temporary project are ephemeral and deleted on close. Annotation operations edit session database metadata; original executable bytes are never written.",
+    "Cancelling an active Ghidra request terminates its ephemeral database and discards session annotations. The selected target remains open; the next provider query imports the original artifact again.",
+    "Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.",
+    "References cover the complete Ghidra function-body AddressSet and exact entry. Dossier incoming edges omit sources owned by that function; procedure_references also retains those internal edges.",
+    "The dossier combines Ghidra FunctionManager, Listing, ReferenceManager, BasicBlockModel, and decompiler observations; provider-specific pseudocode and assembly are not cross-provider text invariants.",
+    "Resolved reference metadata identifies computed, indirect, external, call, jump, and data edges; unresolved targetless flows remain unknown, and function classifications distinguish thunks and externals.",
+    "Synthetic Ghidra entry-point references without actionable memory sources are omitted.",
+    "The Java bridge serializes one function request per Program and lets each decompilation run until it completes or the caller cancels.",
+    "macOS sessions require a matching executable Ghidra native decompiler; REA checks for it but does not build native components or change Gatekeeper quarantine state."
+  ],
+  "locations": [],
+  "normalized_result": {
+    "assembly": [
+      "0x18ee379f4: pacibsp",
+      "0x18ee379f8: stp d13, d12, [sp, #-0x50]!",
+      "0x18ee379fc: stp d11, d10, [sp, #0x10]",
+      "0x18ee37a00: stp d9, d8, [sp, #0x20]",
+      "0x18ee37a04: stp x20, x19, [sp, #0x30]",
+      "0x18ee37a08: stp x29, x30, [sp, #0x40]",
+      "0x18ee37a0c: add x29, sp, #0x40",
+      "0x18ee37a10: mov x19, x0",
+      "0x18ee37a14: mov x0, x2",
+      "0x18ee37a18: bl 0x19010ced0",
+      "0x18ee37a1c: mov x20, x0",
+      "0x18ee37a20: adrp x2, 0x1e2e6b000",
+      "0x18ee37a24: add x2, x2, #0x530",
+      "0x18ee37a28: bl 0x19004cb40",
+      "0x18ee37a2c: mov v8.16B, v0.16B",
+      "0x18ee37a30: mov v9.16B, v1.16B",
+      "0x18ee37a34: adrp x2, 0x1e2e6b000",
+      "0x18ee37a38: add x2, x2, #0x550",
+      "0x18ee37a3c: mov x0, x20",
+      "0x18ee37a40: bl 0x19004cb40",
+      "0x18ee37a44: mov v10.16B, v0.16B",
+      "0x18ee37a48: mov v11.16B, v1.16B",
+      "0x18ee37a4c: adrp x2, 0x1e2e6b000",
+      "0x18ee37a50: add x2, x2, #0x570",
+      "0x18ee37a54: mov x0, x20",
+      "0x18ee37a58: bl 0x19004cb40",
+      "0x18ee37a5c: mov v12.16B, v0.16B",
+      "0x18ee37a60: mov v13.16B, v1.16B",
+      "0x18ee37a64: mov x0, x20",
+      "0x18ee37a68: bl 0x19010cec0",
+      "0x18ee37a6c: mov x0, x19",
+      "0x18ee37a70: mov v0.16B, v8.16B",
+      "0x18ee37a74: mov v1.16B, v9.16B",
+      "0x18ee37a78: mov v2.16B, v10.16B",
+      "0x18ee37a7c: mov v3.16B, v11.16B",
+      "0x18ee37a80: mov v4.16B, v12.16B",
+      "0x18ee37a84: mov v5.16B, v13.16B",
+      "0x18ee37a88: ldp x29, x30, [sp, #0x40]",
+      "0x18ee37a8c: ldp x20, x19, [sp, #0x30]",
+      "0x18ee37a90: ldp d9, d8, [sp, #0x20]",
+      "0x18ee37a94: ldp d11, d10, [sp, #0x10]",
+      "0x18ee37a98: ldp d13, d12, [sp], #0x50",
+      "0x18ee37a9c: autibsp",
+      "0x18ee37aa0: eor x16, x30, x30, LSL #0x1",
+      "0x18ee37aa4: tbz x16, #0x3e, 0x18ee37aac",
+      "0x18ee37aa8: brk 0xc471",
+      "0x18ee37aac: b 0x19005a9e0"
+    ],
+    "basic_blocks": [
+      {
+        "end": "0x18ee37aa8",
+        "start": "0x18ee379f4",
+        "successors": [
+          "0x18ee37aa8",
+          "0x18ee37aac"
+        ]
+      },
+      {
+        "end": "0x18ee37aac",
+        "start": "0x18ee37aa8",
+        "successors": []
+      },
+      {
+        "end": "0x18ee37ab0",
+        "start": "0x18ee37aac",
+        "successors": []
+      }
+    ],
+    "callees": [],
+    "callers": [],
+    "comments": [],
+    "incoming_references": [
+      {
+        "kind": {
+          "available": true,
+          "call": false,
+          "computed": false,
+          "conditional": false,
+          "data": true,
+          "external": false,
+          "flow": false,
+          "indirect": false,
+          "jump": false,
+          "operand_index": 0,
+          "primary": true,
+          "provenance": "ghidra-reference-manager",
+          "read": false,
+          "terminal": false,
+          "type": "DATA",
+          "write": false
+        },
+        "source_address": "0x2e65201e6",
+        "source_procedure": null,
+        "target_address": "0x18ee379f4",
+        "target_procedure": {
+          "address": "0x18ee379f4",
+          "body": {
+            "available": true,
+            "contains_entry": true,
+            "non_contiguous": false,
+            "provenance": "ghidra-function-body-address-set",
+            "ranges": [
+              {
+                "end": "0x18ee37aaf",
+                "start": "0x18ee379f4"
+              }
+            ],
+            "span_bytes": 188,
+            "total_bytes": 188
+          },
+          "classification": {
+            "external": false,
+            "provenance": "ghidra-function-manager",
+            "thunk": false,
+            "thunk_target": null
+          },
+          "name": "-[_WMWindowConstraints_initWithCoder:]"
+        }
+      }
+    ],
+    "limitations": [
+      "Unresolved computed or indirect flows without target addresses are not represented as reference edges.",
+      "Thunk and external classifications are Ghidra FunctionManager observations; they do not resolve targetless calls.",
+      "Pseudocode and assembly are Ghidra-specific representations, not original source or Hopper-equivalent text.",
+      "Synthetic Ghidra entry-point references without actionable memory sources are omitted."
+    ],
+    "native_api": {
+      "available": true,
+      "calling_convention": "__swiftcall",
+      "decompiler_artifacts": [
+        "recovered-signature",
+        "register-and-stack-variables",
+        "compiler-generated-control-flow",
+        "pointer-arithmetic",
+        "pseudocode"
+      ],
+      "jump_tables": [],
+      "limitations": [
+        "Types and calling conventions are Ghidra decompiler observations, not source declarations.",
+        "Register variables, compiler-generated blocks, and pointer arithmetic remain decompiler artifacts.",
+        "Pseudocode is neither original source nor guaranteed to compile."
+      ],
+      "parameters": [
+        {
+          "confidence": "low",
+          "data_type": "undefined8",
+          "decompiler_artifacts": [
+            "recovered-signature",
+            "register-or-stack-storage",
+            "compiler-generated-variable"
+          ],
+          "evidence": [
+            {
+              "detail": "Function signature source is default.",
+              "kind": "signature-source",
+              "source": "ghidra-function-manager"
+            },
+            {
+              "detail": "HighFunction recovered data type undefined8.",
+              "kind": "decompiler-type",
+              "source": "ghidra-high-function"
+            }
+          ],
+          "name": "param_1",
+          "ordinal": 0,
+          "role": "parameter",
+          "size_bytes": 8,
+          "storage": "x0:8"
+        },
+        {
+          "confidence": "low",
+          "data_type": "undefined8",
+          "decompiler_artifacts": [
+            "recovered-signature",
+            "register-or-stack-storage",
+            "compiler-generated-variable"
+          ],
+          "evidence": [
+            {
+              "detail": "Function signature source is default.",
+              "kind": "signature-source",
+              "source": "ghidra-function-manager"
+            },
+            {
+              "detail": "HighFunction recovered data type undefined8.",
+              "kind": "decompiler-type",
+              "source": "ghidra-high-function"
+            }
+          ],
+          "name": "param_2",
+          "ordinal": 1,
+          "role": "parameter",
+          "size_bytes": 8,
+          "storage": "x1:8"
+        },
+        {
+          "confidence": "low",
+          "data_type": "undefined8",
+          "decompiler_artifacts": [
+            "recovered-signature",
+            "register-or-stack-storage",
+            "compiler-generated-variable"
+          ],
+          "evidence": [
+            {
+              "detail": "Function signature source is default.",
+              "kind": "signature-source",
+              "source": "ghidra-function-manager"
+            },
+            {
+              "detail": "HighFunction recovered data type undefined8.",
+              "kind": "decompiler-type",
+              "source": "ghidra-high-function"
+            }
+          ],
+          "name": "param_3",
+          "ordinal": 2,
+          "role": "parameter",
+          "size_bytes": 8,
+          "storage": "x2:8"
+        }
+      ],
+      "provenance": "ghidra-high-function",
+      "pseudocode": {
+        "classification": "decompiler-generated-non-source",
+        "compilable": false
+      },
+      "return_type": {
+        "confidence": "low",
+        "data_type": "void",
+        "decompiler_artifacts": [
+          "recovered-signature",
+          "register-or-stack-storage"
+        ],
+        "evidence": [
+          {
+            "detail": "Function signature source is default.",
+            "kind": "signature-source",
+            "source": "ghidra-function-manager"
+          },
+          {
+            "detail": "HighFunction recovered data type void.",
+            "kind": "decompiler-type",
+            "source": "ghidra-high-function"
+          }
+        ],
+        "name": null,
+        "ordinal": null,
+        "role": "return",
+        "size_bytes": 0,
+        "storage": "<VOID>"
+      },
+      "signature_source": "default"
+    },
+    "native_value_flow": {
+      "available": true,
+      "def_use": [
+        {
+          "definition": "0x18ee37a18#560",
+          "input_index": 0,
+          "use": "0x18ee37a28#561"
+        },
+        {
+          "definition": "0x18ee37a18#229",
+          "input_index": 1,
+          "use": "0x18ee37a40#62"
+        },
+        {
+          "definition": "0x18ee37a28#561",
+          "input_index": 2,
+          "use": "0x18ee37a40#62"
+        },
+        {
+          "definition": "0x18ee37a40#566",
+          "input_index": 3,
+          "use": "0x18ee37a40#62"
+        },
+        {
+          "definition": "0x18ee37a28#561",
+          "input_index": 0,
+          "use": "0x18ee37a40#562"
+        },
+        {
+          "definition": "0x18ee37a18#229",
+          "input_index": 1,
+          "use": "0x18ee37a58#79"
+        },
+        {
+          "definition": "0x18ee37a40#562",
+          "input_index": 2,
+          "use": "0x18ee37a58#79"
+        },
+        {
+          "definition": "0x18ee37a58#567",
+          "input_index": 3,
+          "use": "0x18ee37a58#79"
+        },
+        {
+          "definition": "0x18ee37a18#229",
+          "input_index": 1,
+          "use": "0x18ee37a68#88"
+        },
+        {
+          "definition": "0x18ee37aa0#151",
+          "input_index": 1,
+          "use": "0x18ee37aa0#152"
+        },
+        {
+          "definition": "0x18ee37aa0#152",
+          "input_index": 0,
+          "use": "0x18ee37aa4#153"
+        },
+        {
+          "definition": "0x18ee37aa4#153",
+          "input_index": 0,
+          "use": "0x18ee37aa4#154"
+        },
+        {
+          "definition": "0x18ee37aa4#154",
+          "input_index": 0,
+          "use": "0x18ee37aa4#155"
+        },
+        {
+          "definition": "0x18ee37aa4#155",
+          "input_index": 1,
+          "use": "0x18ee37aa4#157"
+        },
+        {
+          "definition": "0x18ee37aa8#568",
+          "input_index": 0,
+          "use": "0x18ee37aa8#159"
+        },
+        {
+          "definition": "0x18ee37aa8#158",
+          "input_index": 0,
+          "use": "0x18ee37aa8#568"
+        }
+      ],
+      "effects": [
+        {
+          "kind": "direct_call",
+          "operand_input": 0,
+          "operation": "0x18ee37a18#34",
+          "value_input": null
+        },
+        {
+          "kind": "direct_call",
+          "operand_input": 0,
+          "operation": "0x18ee37a28#45",
+          "value_input": null
+        },
+        {
+          "kind": "direct_call",
+          "operand_input": 0,
+          "operation": "0x18ee37a40#62",
+          "value_input": null
+        },
+        {
+          "kind": "direct_call",
+          "operand_input": 0,
+          "operation": "0x18ee37a58#79",
+          "value_input": null
+        },
+        {
+          "kind": "direct_call",
+          "operand_input": 0,
+          "operation": "0x18ee37a68#88",
+          "value_input": null
+        },
+        {
+          "kind": "conditional_branch",
+          "operand_input": null,
+          "operation": "0x18ee37aa4#157",
+          "value_input": 1
+        },
+        {
+          "kind": "indirect_call",
+          "operand_input": 0,
+          "operation": "0x18ee37aa8#159",
+          "value_input": null
+        }
+      ],
+      "known_omitted_edges": 0,
+      "known_omitted_inputs": 0,
+      "limitations": [
+        "High p-code is decompiler-derived, not original source or runtime behavior. is_dead preserves the Java AST flag; decoded block members can retain that flag, so block_membership separately reports actual syntax-tree membership.",
+        "Def-use links do not cross function boundaries and may omit memory aliasing, call side effects, or unresolved indirect flow.",
+        "Memory read/write effects include stack and temporary memory operations; they do not identify persistent state or business meaning.",
+        "Operation, input, and def-use limits can truncate large functions; inspect truncation, omitted lower bounds, and known omitted counts before drawing conclusions.",
+        "Known omitted-edge counts cover links omitted from retained operations; omitted operations may contain additional uncounted links."
+      ],
+      "omitted_operations_lower_bound": 0,
+      "operations": [
+        {
+          "address": "0x18ee37a18",
+          "block_membership": "member",
+          "id": "0x18ee37a18#34",
+          "inputs": [
+            {
+              "constant_hex": null,
+              "kind": "address",
+              "location": "0x19010ced0",
+              "size_bytes": 8
+            },
+            {
+              "constant_hex": null,
+              "kind": "register",
+              "location": "register:0x4010",
+              "size_bytes": 8
+            }
+          ],
+          "is_dead": true,
+          "opcode": "CALL",
+          "output": null,
+          "sequence": 34
+        },
+        {
+          "address": "0x18ee37a18",
+          "block_membership": "member",
+          "id": "0x18ee37a18#229",
+          "inputs": [
+            {
+              "constant_hex": null,
+              "kind": "register",
+              "location": "register:0x4010",
+              "size_bytes": 8
+            },
+            {
+              "constant_hex": "22",
+              "kind": "constant",
+              "location": null,
+              "size_bytes": 4
+            }
+          ],
+          "is_dead": true,
+          "opcode": "INDIRECT",
+          "output": {
+            "constant_hex": null,
+            "kind": "register",
+            "location": "register:0x4000",
+            "size_bytes": 8
+          },
+          "sequence": 229
+        },
+        {
+          "address": "0x18ee37a18",
+          "block_membership": "member",
+          "id": "0x18ee37a18#560",
+          "inputs": [
+            {
+              "constant_hex": null,
+              "kind": "register",
+              "location": "register:0x4008",
+              "size_bytes": 8
+            },
+            {
+              "constant_hex": "22",
+              "kind": "constant",
+              "location": null,
+              "size_bytes": 4
+            }
+          ],
+          "is_dead": true,
+          "opcode": "INDIRECT",
+          "output": {
+            "constant_hex": null,
+            "kind": "register",
+            "location": "register:0x4008",
+            "size_bytes": 8
+          },
+          "sequence": 560
+        },
+        {
+          "address": "0x18ee37a28",
+          "block_membership": "member",
+          "id": "0x18ee37a28#45",
+          "inputs": [
+            {
+              "constant_hex": null,
+              "kind": "address",
+              "location": "0x19004cb40",
+              "size_bytes": 8
+            }
+          ],
+          "is_dead": true,
+          "opcode": "CALL",
+          "output": null,
+          "sequence": 45
+        },
+        {
+          "address": "0x18ee37a28",
+          "block_membership": "member",
+          "id": "0x18ee37a28#561",
+          "inputs": [
+            {
+              "constant_hex": null,
+              "kind": "register",
+              "location": "register:0x4008",
+              "size_bytes": 8
+            },
+            {
+              "constant_hex": "2d",
+              "kind": "constant",
+              "location": null,
+              "size_bytes": 4
+            }
+          ],
+          "is_dead": true,
+          "opcode": "INDIRECT",
+          "output": {
+            "constant_hex": null,
+            "kind": "register",
+            "location": "register:0x4008",
+            "size_bytes": 8
+          },
+          "sequence": 561
+        },
+        {
+          "address": "0x18ee37a40",
+          "block_membership": "member",
+          "id": "0x18ee37a40#62",
+          "inputs": [
+            {
+              "constant_hex": null,
+              "kind": "address",
+              "location": "0x19004cb40",
+              "size_bytes": 8
+            },
+            {
+              "constant_hex": null,
+              "kind": "register",
+              "location": "register:0x4000",
+              "size_bytes": 8
+            },
+            {
+              "constant_hex": null,
+              "kind": "register",
+              "location": "register:0x4008",
+              "size_bytes": 8
+            },
+            {
+              "constant_hex": null,
+              "kind": "unique",
+              "location": "unique:0x10000037",
+              "size_bytes": 8
+            }
+          ],
+          "is_dead": true,
+          "opcode": "CALL",
+          "output": null,
+          "sequence": 62
+        },
+        {
+          "address": "0x18ee37a40",
+          "block_membership": "member",
+          "id": "0x18ee37a40#562",
+          "inputs": [
+            {
+              "constant_hex": null,
+              "kind": "register",
+              "location": "register:0x4008",
+              "size_bytes": 8
+            },
+            {
+              "constant_hex": "3e",
+              "kind": "constant",
+              "location": null,
+              "size_bytes": 4
+            }
+          ],
+          "is_dead": true,
+          "opcode": "INDIRECT",
+          "output": {
+            "constant_hex": null,
+            "kind": "register",
+            "location": "register:0x4008",
+            "size_bytes": 8
+          },
+          "sequence": 562
+        },
+        {
+          "address": "0x18ee37a40",
+          "block_membership": "member",
+          "id": "0x18ee37a40#566",
+          "inputs": [
+            {
+              "constant_hex": "0",
+              "kind": "constant",
+              "location": null,
+              "size_bytes": 8
+            },
+            {
+              "constant_hex": "1e2e6b550",
+              "kind": "constant",
+              "location": null,
+              "size_bytes": 8
+            }
+          ],
+          "is_dead": true,
+          "opcode": "PTRSUB",
+          "output": {
+            "constant_hex": null,
+            "kind": "unique",
+            "location": "unique:0x10000037",
+            "size_bytes": 8
+          },
+          "sequence": 566
+        },
+        {
+          "address": "0x18ee37a58",
+          "block_membership": "member",
+          "id": "0x18ee37a58#79",
+          "inputs": [
+            {
+              "constant_hex": null,
+              "kind": "address",
+              "location": "0x19004cb40",
+              "size_bytes": 8
+            },
+            {
+              "constant_hex": null,
+              "kind": "register",
+              "location": "register:0x4000",
+              "size_bytes": 8
+            },
+            {
+              "constant_hex": null,
+              "kind": "register",
+              "location": "register:0x4008",
+              "size_bytes": 8
+            },
+            {
+              "constant_hex": null,
+              "kind": "unique",
+              "location": "unique:0x1000003f",
+              "size_bytes": 8
+            }
+          ],
+          "is_dead": true,
+          "opcode": "CALL",
+          "output": null,
+          "sequence": 79
+        },
+        {
+          "address": "0x18ee37a58",
+          "block_membership": "member",
+          "id": "0x18ee37a58#567",
+          "inputs": [
+            {
+              "constant_hex": "0",
+              "kind": "constant",
+              "location": null,
+              "size_bytes": 8
+            },
+            {
+              "constant_hex": "1e2e6b570",
+              "kind": "constant",
+              "location": null,
+              "size_bytes": 8
+            }
+          ],
+          "is_dead": true,
+          "opcode": "PTRSUB",
+          "output": {
+            "constant_hex": null,
+            "kind": "unique",
+            "location": "unique:0x1000003f",
+            "size_bytes": 8
+          },
+          "sequence": 567
+        },
+        {
+          "address": "0x18ee37a68",
+          "block_membership": "member",
+          "id": "0x18ee37a68#88",
+          "inputs": [
+            {
+              "constant_hex": null,
+              "kind": "address",
+              "location": "0x19010cec0",
+              "size_bytes": 8
+            },
+            {
+              "constant_hex": null,
+              "kind": "register",
+              "location": "register:0x4000",
+              "size_bytes": 8
+            }
+          ],
+          "is_dead": true,
+          "opcode": "CALL",
+          "output": null,
+          "sequence": 88
+        },
+        {
+          "address": "0x18ee37aa0",
+          "block_membership": "member",
+          "id": "0x18ee37aa0#151",
+          "inputs": [
+            {
+              "constant_hex": null,
+              "kind": "register",
+              "location": "register:0x40f0",
+              "size_bytes": 8
+            },
+            {
+              "constant_hex": "1",
+              "kind": "constant",
+              "location": null,
+              "size_bytes": 4
+            }
+          ],
+          "is_dead": true,
+          "opcode": "INT_LEFT",
+          "output": {
+            "constant_hex": null,
+            "kind": "unique",
+            "location": "unique:0x8800",
+            "size_bytes": 8
+          },
+          "sequence": 151
+        },
+        {
+          "address": "0x18ee37aa0",
+          "block_membership": "member",
+          "id": "0x18ee37aa0#152",
+          "inputs": [
+            {
+              "constant_hex": null,
+              "kind": "register",
+              "location": "register:0x40f0",
+              "size_bytes": 8
+            },
+            {
+              "constant_hex": null,
+              "kind": "unique",
+              "location": "unique:0x8800",
+              "size_bytes": 8
+            }
+          ],
+          "is_dead": true,
+          "opcode": "INT_XOR",
+          "output": {
+            "constant_hex": null,
+            "kind": "register",
+            "location": "register:0x4080",
+            "size_bytes": 8
+          },
+          "sequence": 152
+        },
+        {
+          "address": "0x18ee37aa4",
+          "block_membership": "member",
+          "id": "0x18ee37aa4#153",
+          "inputs": [
+            {
+              "constant_hex": null,
+              "kind": "register",
+              "location": "register:0x4080",
+              "size_bytes": 8
+            },
+            {
+              "constant_hex": "3e",
+              "kind": "constant",
+              "location": null,
+              "size_bytes": 4
+            }
+          ],
+          "is_dead": true,
+          "opcode": "INT_RIGHT",
+          "output": {
+            "constant_hex": null,
+            "kind": "unique",
+            "location": "unique:0x30600",
+            "size_bytes": 8
+          },
+          "sequence": 153
+        },
+        {
+          "address": "0x18ee37aa4",
+          "block_membership": "member",
+          "id": "0x18ee37aa4#154",
+          "inputs": [
+            {
+              "constant_hex": null,
+              "kind": "unique",
+              "location": "unique:0x30600",
+              "size_bytes": 8
+            },
+            {
+              "constant_hex": "1",
+              "kind": "constant",
+              "location": null,
+              "size_bytes": 8
+            }
+          ],
+          "is_dead": true,
+          "opcode": "INT_AND",
+          "output": {
+            "constant_hex": null,
+            "kind": "unique",
+            "location": "unique:0x30700",
+            "size_bytes": 8
+          },
+          "sequence": 154
+        },
+        {
+          "address": "0x18ee37aa4",
+          "block_membership": "member",
+          "id": "0x18ee37aa4#155",
+          "inputs": [
+            {
+              "constant_hex": null,
+              "kind": "unique",
+              "location": "unique:0x30700",
+              "size_bytes": 8
+            },
+            {
+              "constant_hex": "0",
+              "kind": "constant",
+              "location": null,
+              "size_bytes": 8
+            }
+          ],
+          "is_dead": true,
+          "opcode": "INT_NOTEQUAL",
+          "output": {
+            "constant_hex": null,
+            "kind": "unique",
+            "location": "unique:0x30900",
+            "size_bytes": 1
+          },
+          "sequence": 155
+        },
+        {
+          "address": "0x18ee37aa4",
+          "block_membership": "member",
+          "id": "0x18ee37aa4#157",
+          "inputs": [
+            {
+              "constant_hex": null,
+              "kind": "address",
+              "location": "0x18ee37aac",
+              "size_bytes": 1
+            },
+            {
+              "constant_hex": null,
+              "kind": "unique",
+              "location": "unique:0x30900",
+              "size_bytes": 1
+            }
+          ],
+          "is_dead": true,
+          "opcode": "CBRANCH",
+          "output": null,
+          "sequence": 157
+        },
+        {
+          "address": "0x18ee37aa8",
+          "block_membership": "member",
+          "id": "0x18ee37aa8#158",
+          "inputs": [
+            {
+              "constant_hex": "54",
+              "kind": "constant",
+              "location": null,
+              "size_bytes": 4
+            },
+            {
+              "constant_hex": "c471",
+              "kind": "constant",
+              "location": null,
+              "size_bytes": 2
+            },
+            {
+              "constant_hex": "18ee37aac",
+              "kind": "constant",
+              "location": null,
+              "size_bytes": 8
+            }
+          ],
+          "is_dead": true,
+          "opcode": "CALLOTHER",
+          "output": {
+            "constant_hex": null,
+            "kind": "unique",
+            "location": "unique:0x10000047",
+            "size_bytes": 8
+          },
+          "sequence": 158
+        },
+        {
+          "address": "0x18ee37aa8",
+          "block_membership": "member",
+          "id": "0x18ee37aa8#159",
+          "inputs": [
+            {
+              "constant_hex": null,
+              "kind": "register",
+              "location": "register:0x0",
+              "size_bytes": 8
+            }
+          ],
+          "is_dead": true,
+          "opcode": "CALLIND",
+          "output": null,
+          "sequence": 159
+        },
+        {
+          "address": "0x18ee37aa8",
+          "block_membership": "member",
+          "id": "0x18ee37aa8#162",
+          "inputs": [
+            {
+              "constant_hex": "1",
+              "kind": "constant",
+              "location": null,
+              "size_bytes": 4
+            }
+          ],
+          "is_dead": true,
+          "opcode": "RETURN",
+          "output": null,
+          "sequence": 162
+        },
+        {
+          "address": "0x18ee37aa8",
+          "block_membership": "member",
+          "id": "0x18ee37aa8#568",
+          "inputs": [
+            {
+              "constant_hex": null,
+              "kind": "unique",
+              "location": "unique:0x10000047",
+              "size_bytes": 8
+            }
+          ],
+          "is_dead": true,
+          "opcode": "CAST",
+          "output": {
+            "constant_hex": null,
+            "kind": "register",
+            "location": "register:0x0",
+            "size_bytes": 8
+          },
+          "sequence": 568
+        },
+        {
+          "address": "0x19005a9e0",
+          "block_membership": "member",
+          "id": "0x19005a9e0#161",
+          "inputs": [
+            {
+              "constant_hex": "1",
+              "kind": "constant",
+              "location": null,
+              "size_bytes": 4
+            }
+          ],
+          "is_dead": true,
+          "opcode": "RETURN",
+          "output": null,
+          "sequence": 161
+        }
+      ],
+      "parameter_uses": [
+        {
+          "input_index": 1,
+          "ordinal": 2,
+          "use": "0x18ee37a18#34"
+        },
+        {
+          "input_index": 0,
+          "ordinal": 2,
+          "use": "0x18ee37a18#229"
+        },
+        {
+          "input_index": 0,
+          "ordinal": 1,
+          "use": "0x18ee37a18#560"
+        },
+        {
+          "input_index": 0,
+          "ordinal": 1,
+          "use": "0x18ee37a28#561"
+        },
+        {
+          "input_index": 1,
+          "ordinal": 2,
+          "use": "0x18ee37a40#62"
+        },
+        {
+          "input_index": 2,
+          "ordinal": 1,
+          "use": "0x18ee37a40#62"
+        },
+        {
+          "input_index": 0,
+          "ordinal": 1,
+          "use": "0x18ee37a40#562"
+        },
+        {
+          "input_index": 1,
+          "ordinal": 2,
+          "use": "0x18ee37a58#79"
+        },
+        {
+          "input_index": 2,
+          "ordinal": 1,
+          "use": "0x18ee37a58#79"
+        },
+        {
+          "input_index": 1,
+          "ordinal": 2,
+          "use": "0x18ee37a68#88"
+        }
+      ],
+      "parameters": [
+        {
+          "data_type": "/undefined8",
+          "name": "param_1",
+          "ordinal": 0
+        },
+        {
+          "data_type": "/undefined8",
+          "name": "param_2",
+          "ordinal": 1
+        },
+        {
+          "data_type": "/undefined8",
+          "name": "param_3",
+          "ordinal": 2
+        }
+      ],
+      "provenance": "ghidra-high-pcode",
+      "truncated": false
+    },
+    "outgoing_references": [
+      {
+        "kind": {
+          "available": true,
+          "call": false,
+          "computed": false,
+          "conditional": false,
+          "data": true,
+          "external": false,
+          "flow": false,
+          "indirect": false,
+          "jump": false,
+          "operand_index": 2,
+          "primary": true,
+          "provenance": "ghidra-reference-manager",
+          "read": false,
+          "terminal": false,
+          "type": "WRITE",
+          "write": true
+        },
+        "source_address": "0x18ee379f8",
+        "source_procedure": {
+          "address": "0x18ee379f4",
+          "body": {
+            "available": true,
+            "contains_entry": true,
+            "non_contiguous": false,
+            "provenance": "ghidra-function-body-address-set",
+            "ranges": [
+              {
+                "end": "0x18ee37aaf",
+                "start": "0x18ee379f4"
+              }
+            ],
+            "span_bytes": 188,
+            "total_bytes": 188
+          },
+          "classification": {
+            "external": false,
+            "provenance": "ghidra-function-manager",
+            "thunk": false,
+            "thunk_target": null
+          },
+          "name": "-[_WMWindowConstraints_initWithCoder:]"
+        },
+        "target_address": "stack:0xffffffffffffffb0",
+        "target_procedure": null
+      },
+      {
+        "kind": {
+          "available": true,
+          "call": false,
+          "computed": false,
+          "conditional": false,
+          "data": true,
+          "external": false,
+          "flow": false,
+          "indirect": false,
+          "jump": false,
+          "operand_index": 2,
+          "primary": true,
+          "provenance": "ghidra-reference-manager",
+          "read": false,
+          "terminal": false,
+          "type": "WRITE",
+          "write": true
+        },
+        "source_address": "0x18ee379fc",
+        "source_procedure": {
+          "address": "0x18ee379f4",
+          "body": {
+            "available": true,
+            "contains_entry": true,
+            "non_contiguous": false,
+            "provenance": "ghidra-function-body-address-set",
+            "ranges": [
+              {
+                "end": "0x18ee37aaf",
+                "start": "0x18ee379f4"
+              }
+            ],
+            "span_bytes": 188,
+            "total_bytes": 188
+          },
+          "classification": {
+            "external": false,
+            "provenance": "ghidra-function-manager",
+            "thunk": false,
+            "thunk_target": null
+          },
+          "name": "-[_WMWindowConstraints_initWithCoder:]"
+        },
+        "target_address": "stack:0xffffffffffffffc0",
+        "target_procedure": null
+      },
+      {
+        "kind": {
+          "available": true,
+          "call": false,
+          "computed": false,
+          "conditional": false,
+          "data": true,
+          "external": false,
+          "flow": false,
+          "indirect": false,
+          "jump": false,
+          "operand_index": 2,
+          "primary": true,
+          "provenance": "ghidra-reference-manager",
+          "read": false,
+          "terminal": false,
+          "type": "WRITE",
+          "write": true
+        },
+        "source_address": "0x18ee37a00",
+        "source_procedure": {
+          "address": "0x18ee379f4",
+          "body": {
+            "available": true,
+            "contains_entry": true,
+            "non_contiguous": false,
+            "provenance": "ghidra-function-body-address-set",
+            "ranges": [
+              {
+                "end": "0x18ee37aaf",
+                "start": "0x18ee379f4"
+              }
+            ],
+            "span_bytes": 188,
+            "total_bytes": 188
+          },
+          "classification": {
+            "external": false,
+            "provenance": "ghidra-function-manager",
+            "thunk": false,
+            "thunk_target": null
+          },
+          "name": "-[_WMWindowConstraints_initWithCoder:]"
+        },
+        "target_address": "stack:0xffffffffffffffd0",
+        "target_procedure": null
+      },
+      {
+        "kind": {
+          "available": true,
+          "call": false,
+          "computed": false,
+          "conditional": false,
+          "data": true,
+          "external": false,
+          "flow": false,
+          "indirect": false,
+          "jump": false,
+          "operand_index": 2,
+          "primary": true,
+          "provenance": "ghidra-reference-manager",
+          "read": false,
+          "terminal": false,
+          "type": "WRITE",
+          "write": true
+        },
+        "source_address": "0x18ee37a04",
+        "source_procedure": {
+          "address": "0x18ee379f4",
+          "body": {
+            "available": true,
+            "contains_entry": true,
+            "non_contiguous": false,
+            "provenance": "ghidra-function-body-address-set",
+            "ranges": [
+              {
+                "end": "0x18ee37aaf",
+                "start": "0x18ee379f4"
+              }
+            ],
+            "span_bytes": 188,
+            "total_bytes": 188
+          },
+          "classification": {
+            "external": false,
+            "provenance": "ghidra-function-manager",
+            "thunk": false,
+            "thunk_target": null
+          },
+          "name": "-[_WMWindowConstraints_initWithCoder:]"
+        },
+        "target_address": "stack:0xffffffffffffffe0",
+        "target_procedure": null
+      },
+      {
+        "kind": {
+          "available": true,
+          "call": false,
+          "computed": false,
+          "conditional": false,
+          "data": true,
+          "external": false,
+          "flow": false,
+          "indirect": false,
+          "jump": false,
+          "operand_index": 2,
+          "primary": true,
+          "provenance": "ghidra-reference-manager",
+          "read": false,
+          "terminal": false,
+          "type": "WRITE",
+          "write": true
+        },
+        "source_address": "0x18ee37a08",
+        "source_procedure": {
+          "address": "0x18ee379f4",
+          "body": {
+            "available": true,
+            "contains_entry": true,
+            "non_contiguous": false,
+            "provenance": "ghidra-function-body-address-set",
+            "ranges": [
+              {
+                "end": "0x18ee37aaf",
+                "start": "0x18ee379f4"
+              }
+            ],
+            "span_bytes": 188,
+            "total_bytes": 188
+          },
+          "classification": {
+            "external": false,
+            "provenance": "ghidra-function-manager",
+            "thunk": false,
+            "thunk_target": null
+          },
+          "name": "-[_WMWindowConstraints_initWithCoder:]"
+        },
+        "target_address": "stack:0xfffffffffffffff0",
+        "target_procedure": null
+      },
+      {
+        "kind": {
+          "available": true,
+          "call": true,
+          "computed": false,
+          "conditional": false,
+          "data": false,
+          "external": false,
+          "flow": true,
+          "indirect": false,
+          "jump": false,
+          "operand_index": 0,
+          "primary": true,
+          "provenance": "ghidra-reference-manager",
+          "read": false,
+          "terminal": false,
+          "type": "UNCONDITIONAL_CALL",
+          "write": false
+        },
+        "source_address": "0x18ee37a18",
+        "source_procedure": {
+          "address": "0x18ee379f4",
+          "body": {
+            "available": true,
+            "contains_entry": true,
+            "non_contiguous": false,
+            "provenance": "ghidra-function-body-address-set",
+            "ranges": [
+              {
+                "end": "0x18ee37aaf",
+                "start": "0x18ee379f4"
+              }
+            ],
+            "span_bytes": 188,
+            "total_bytes": 188
+          },
+          "classification": {
+            "external": false,
+            "provenance": "ghidra-function-manager",
+            "thunk": false,
+            "thunk_target": null
+          },
+          "name": "-[_WMWindowConstraints_initWithCoder:]"
+        },
+        "target_address": "0x19010ced0",
+        "target_procedure": null
+      },
+      {
+        "kind": {
+          "available": true,
+          "call": false,
+          "computed": false,
+          "conditional": false,
+          "data": true,
+          "external": false,
+          "flow": false,
+          "indirect": false,
+          "jump": false,
+          "operand_index": 0,
+          "primary": true,
+          "provenance": "ghidra-reference-manager",
+          "read": false,
+          "terminal": false,
+          "type": "PARAM",
+          "write": false
+        },
+        "source_address": "0x18ee37a24",
+        "source_procedure": {
+          "address": "0x18ee379f4",
+          "body": {
+            "available": true,
+            "contains_entry": true,
+            "non_contiguous": false,
+            "provenance": "ghidra-function-body-address-set",
+            "ranges": [
+              {
+                "end": "0x18ee37aaf",
+                "start": "0x18ee379f4"
+              }
+            ],
+            "span_bytes": 188,
+            "total_bytes": 188
+          },
+          "classification": {
+            "external": false,
+            "provenance": "ghidra-function-manager",
+            "thunk": false,
+            "thunk_target": null
+          },
+          "name": "-[_WMWindowConstraints_initWithCoder:]"
+        },
+        "target_address": "0x1e2e6b530",
+        "target_procedure": null
+      },
+      {
+        "kind": {
+          "available": true,
+          "call": true,
+          "computed": false,
+          "conditional": false,
+          "data": false,
+          "external": false,
+          "flow": true,
+          "indirect": false,
+          "jump": false,
+          "operand_index": 0,
+          "primary": true,
+          "provenance": "ghidra-reference-manager",
+          "read": false,
+          "terminal": false,
+          "type": "UNCONDITIONAL_CALL",
+          "write": false
+        },
+        "source_address": "0x18ee37a28",
+        "source_procedure": {
+          "address": "0x18ee379f4",
+          "body": {
+            "available": true,
+            "contains_entry": true,
+            "non_contiguous": false,
+            "provenance": "ghidra-function-body-address-set",
+            "ranges": [
+              {
+                "end": "0x18ee37aaf",
+                "start": "0x18ee379f4"
+              }
+            ],
+            "span_bytes": 188,
+            "total_bytes": 188
+          },
+          "classification": {
+            "external": false,
+            "provenance": "ghidra-function-manager",
+            "thunk": false,
+            "thunk_target": null
+          },
+          "name": "-[_WMWindowConstraints_initWithCoder:]"
+        },
+        "target_address": "0x19004cb40",
+        "target_procedure": null
+      },
+      {
+        "kind": {
+          "available": true,
+          "call": false,
+          "computed": false,
+          "conditional": false,
+          "data": true,
+          "external": false,
+          "flow": false,
+          "indirect": false,
+          "jump": false,
+          "operand_index": 0,
+          "primary": true,
+          "provenance": "ghidra-reference-manager",
+          "read": false,
+          "terminal": false,
+          "type": "PARAM",
+          "write": false
+        },
+        "source_address": "0x18ee37a38",
+        "source_procedure": {
+          "address": "0x18ee379f4",
+          "body": {
+            "available": true,
+            "contains_entry": true,
+            "non_contiguous": false,
+            "provenance": "ghidra-function-body-address-set",
+            "ranges": [
+              {
+                "end": "0x18ee37aaf",
+                "start": "0x18ee379f4"
+              }
+            ],
+            "span_bytes": 188,
+            "total_bytes": 188
+          },
+          "classification": {
+            "external": false,
+            "provenance": "ghidra-function-manager",
+            "thunk": false,
+            "thunk_target": null
+          },
+          "name": "-[_WMWindowConstraints_initWithCoder:]"
+        },
+        "target_address": "0x1e2e6b550",
+        "target_procedure": null
+      },
+      {
+        "kind": {
+          "available": true,
+          "call": true,
+          "computed": false,
+          "conditional": false,
+          "data": false,
+          "external": false,
+          "flow": true,
+          "indirect": false,
+          "jump": false,
+          "operand_index": 0,
+          "primary": true,
+          "provenance": "ghidra-reference-manager",
+          "read": false,
+          "terminal": false,
+          "type": "UNCONDITIONAL_CALL",
+          "write": false
+        },
+        "source_address": "0x18ee37a40",
+        "source_procedure": {
+          "address": "0x18ee379f4",
+          "body": {
+            "available": true,
+            "contains_entry": true,
+            "non_contiguous": false,
+            "provenance": "ghidra-function-body-address-set",
+            "ranges": [
+              {
+                "end": "0x18ee37aaf",
+                "start": "0x18ee379f4"
+              }
+            ],
+            "span_bytes": 188,
+            "total_bytes": 188
+          },
+          "classification": {
+            "external": false,
+            "provenance": "ghidra-function-manager",
+            "thunk": false,
+            "thunk_target": null
+          },
+          "name": "-[_WMWindowConstraints_initWithCoder:]"
+        },
+        "target_address": "0x19004cb40",
+        "target_procedure": null
+      },
+      {
+        "kind": {
+          "available": true,
+          "call": false,
+          "computed": false,
+          "conditional": false,
+          "data": true,
+          "external": false,
+          "flow": false,
+          "indirect": false,
+          "jump": false,
+          "operand_index": 0,
+          "primary": true,
+          "provenance": "ghidra-reference-manager",
+          "read": false,
+          "terminal": false,
+          "type": "PARAM",
+          "write": false
+        },
+        "source_address": "0x18ee37a50",
+        "source_procedure": {
+          "address": "0x18ee379f4",
+          "body": {
+            "available": true,
+            "contains_entry": true,
+            "non_contiguous": false,
+            "provenance": "ghidra-function-body-address-set",
+            "ranges": [
+              {
+                "end": "0x18ee37aaf",
+                "start": "0x18ee379f4"
+              }
+            ],
+            "span_bytes": 188,
+            "total_bytes": 188
+          },
+          "classification": {
+            "external": false,
+            "provenance": "ghidra-function-manager",
+            "thunk": false,
+            "thunk_target": null
+          },
+          "name": "-[_WMWindowConstraints_initWithCoder:]"
+        },
+        "target_address": "0x1e2e6b570",
+        "target_procedure": null
+      },
+      {
+        "kind": {
+          "available": true,
+          "call": true,
+          "computed": false,
+          "conditional": false,
+          "data": false,
+          "external": false,
+          "flow": true,
+          "indirect": false,
+          "jump": false,
+          "operand_index": 0,
+          "primary": true,
+          "provenance": "ghidra-reference-manager",
+          "read": false,
+          "terminal": false,
+          "type": "UNCONDITIONAL_CALL",
+          "write": false
+        },
+        "source_address": "0x18ee37a58",
+        "source_procedure": {
+          "address": "0x18ee379f4",
+          "body": {
+            "available": true,
+            "contains_entry": true,
+            "non_contiguous": false,
+            "provenance": "ghidra-function-body-address-set",
+            "ranges": [
+              {
+                "end": "0x18ee37aaf",
+                "start": "0x18ee379f4"
+              }
+            ],
+            "span_bytes": 188,
+            "total_bytes": 188
+          },
+          "classification": {
+            "external": false,
+            "provenance": "ghidra-function-manager",
+            "thunk": false,
+            "thunk_target": null
+          },
+          "name": "-[_WMWindowConstraints_initWithCoder:]"
+        },
+        "target_address": "0x19004cb40",
+        "target_procedure": null
+      },
+      {
+        "kind": {
+          "available": true,
+          "call": true,
+          "computed": false,
+          "conditional": false,
+          "data": false,
+          "external": false,
+          "flow": true,
+          "indirect": false,
+          "jump": false,
+          "operand_index": 0,
+          "primary": true,
+          "provenance": "ghidra-reference-manager",
+          "read": false,
+          "terminal": false,
+          "type": "UNCONDITIONAL_CALL",
+          "write": false
+        },
+        "source_address": "0x18ee37a68",
+        "source_procedure": {
+          "address": "0x18ee379f4",
+          "body": {
+            "available": true,
+            "contains_entry": true,
+            "non_contiguous": false,
+            "provenance": "ghidra-function-body-address-set",
+            "ranges": [
+              {
+                "end": "0x18ee37aaf",
+                "start": "0x18ee379f4"
+              }
+            ],
+            "span_bytes": 188,
+            "total_bytes": 188
+          },
+          "classification": {
+            "external": false,
+            "provenance": "ghidra-function-manager",
+            "thunk": false,
+            "thunk_target": null
+          },
+          "name": "-[_WMWindowConstraints_initWithCoder:]"
+        },
+        "target_address": "0x19010cec0",
+        "target_procedure": null
+      },
+      {
+        "kind": {
+          "available": true,
+          "call": false,
+          "computed": false,
+          "conditional": false,
+          "data": true,
+          "external": false,
+          "flow": false,
+          "indirect": false,
+          "jump": false,
+          "operand_index": 0,
+          "primary": true,
+          "provenance": "ghidra-reference-manager",
+          "read": false,
+          "terminal": false,
+          "type": "DATA",
+          "write": false
+        },
+        "source_address": "0x18ee37a88",
+        "source_procedure": {
+          "address": "0x18ee379f4",
+          "body": {
+            "available": true,
+            "contains_entry": true,
+            "non_contiguous": false,
+            "provenance": "ghidra-function-body-address-set",
+            "ranges": [
+              {
+                "end": "0x18ee37aaf",
+                "start": "0x18ee379f4"
+              }
+            ],
+            "span_bytes": 188,
+            "total_bytes": 188
+          },
+          "classification": {
+            "external": false,
+            "provenance": "ghidra-function-manager",
+            "thunk": false,
+            "thunk_target": null
+          },
+          "name": "-[_WMWindowConstraints_initWithCoder:]"
+        },
+        "target_address": "stack:0xfffffffffffffff0",
+        "target_procedure": null
+      },
+      {
+        "kind": {
+          "available": true,
+          "call": false,
+          "computed": false,
+          "conditional": false,
+          "data": true,
+          "external": false,
+          "flow": false,
+          "indirect": false,
+          "jump": false,
+          "operand_index": 2,
+          "primary": true,
+          "provenance": "ghidra-reference-manager",
+          "read": true,
+          "terminal": false,
+          "type": "READ",
+          "write": false
+        },
+        "source_address": "0x18ee37a8c",
+        "source_procedure": {
+          "address": "0x18ee379f4",
+          "body": {
+            "available": true,
+            "contains_entry": true,
+            "non_contiguous": false,
+            "provenance": "ghidra-function-body-address-set",
+            "ranges": [
+              {
+                "end": "0x18ee37aaf",
+                "start": "0x18ee379f4"
+              }
+            ],
+            "span_bytes": 188,
+            "total_bytes": 188
+          },
+          "classification": {
+            "external": false,
+            "provenance": "ghidra-function-manager",
+            "thunk": false,
+            "thunk_target": null
+          },
+          "name": "-[_WMWindowConstraints_initWithCoder:]"
+        },
+        "target_address": "stack:0xffffffffffffffe0",
+        "target_procedure": null
+      },
+      {
+        "kind": {
+          "available": true,
+          "call": false,
+          "computed": false,
+          "conditional": false,
+          "data": true,
+          "external": false,
+          "flow": false,
+          "indirect": false,
+          "jump": false,
+          "operand_index": 2,
+          "primary": true,
+          "provenance": "ghidra-reference-manager",
+          "read": true,
+          "terminal": false,
+          "type": "READ",
+          "write": false
+        },
+        "source_address": "0x18ee37a90",
+        "source_procedure": {
+          "address": "0x18ee379f4",
+          "body": {
+            "available": true,
+            "contains_entry": true,
+            "non_contiguous": false,
+            "provenance": "ghidra-function-body-address-set",
+            "ranges": [
+              {
+                "end": "0x18ee37aaf",
+                "start": "0x18ee379f4"
+              }
+            ],
+            "span_bytes": 188,
+            "total_bytes": 188
+          },
+          "classification": {
+            "external": false,
+            "provenance": "ghidra-function-manager",
+            "thunk": false,
+            "thunk_target": null
+          },
+          "name": "-[_WMWindowConstraints_initWithCoder:]"
+        },
+        "target_address": "stack:0xffffffffffffffd0",
+        "target_procedure": null
+      },
+      {
+        "kind": {
+          "available": true,
+          "call": false,
+          "computed": false,
+          "conditional": false,
+          "data": true,
+          "external": false,
+          "flow": false,
+          "indirect": false,
+          "jump": false,
+          "operand_index": 2,
+          "primary": true,
+          "provenance": "ghidra-reference-manager",
+          "read": true,
+          "terminal": false,
+          "type": "READ",
+          "write": false
+        },
+        "source_address": "0x18ee37a94",
+        "source_procedure": {
+          "address": "0x18ee379f4",
+          "body": {
+            "available": true,
+            "contains_entry": true,
+            "non_contiguous": false,
+            "provenance": "ghidra-function-body-address-set",
+            "ranges": [
+              {
+                "end": "0x18ee37aaf",
+                "start": "0x18ee379f4"
+              }
+            ],
+            "span_bytes": 188,
+            "total_bytes": 188
+          },
+          "classification": {
+            "external": false,
+            "provenance": "ghidra-function-manager",
+            "thunk": false,
+            "thunk_target": null
+          },
+          "name": "-[_WMWindowConstraints_initWithCoder:]"
+        },
+        "target_address": "stack:0xffffffffffffffc0",
+        "target_procedure": null
+      },
+      {
+        "kind": {
+          "available": true,
+          "call": false,
+          "computed": false,
+          "conditional": true,
+          "data": false,
+          "external": false,
+          "flow": true,
+          "indirect": false,
+          "jump": true,
+          "operand_index": 2,
+          "primary": true,
+          "provenance": "ghidra-reference-manager",
+          "read": false,
+          "terminal": false,
+          "type": "CONDITIONAL_JUMP",
+          "write": false
+        },
+        "source_address": "0x18ee37aa4",
+        "source_procedure": {
+          "address": "0x18ee379f4",
+          "body": {
+            "available": true,
+            "contains_entry": true,
+            "non_contiguous": false,
+            "provenance": "ghidra-function-body-address-set",
+            "ranges": [
+              {
+                "end": "0x18ee37aaf",
+                "start": "0x18ee379f4"
+              }
+            ],
+            "span_bytes": 188,
+            "total_bytes": 188
+          },
+          "classification": {
+            "external": false,
+            "provenance": "ghidra-function-manager",
+            "thunk": false,
+            "thunk_target": null
+          },
+          "name": "-[_WMWindowConstraints_initWithCoder:]"
+        },
+        "target_address": "0x18ee37aac",
+        "target_procedure": {
+          "address": "0x18ee379f4",
+          "body": {
+            "available": true,
+            "contains_entry": true,
+            "non_contiguous": false,
+            "provenance": "ghidra-function-body-address-set",
+            "ranges": [
+              {
+                "end": "0x18ee37aaf",
+                "start": "0x18ee379f4"
+              }
+            ],
+            "span_bytes": 188,
+            "total_bytes": 188
+          },
+          "classification": {
+            "external": false,
+            "provenance": "ghidra-function-manager",
+            "thunk": false,
+            "thunk_target": null
+          },
+          "name": "-[_WMWindowConstraints_initWithCoder:]"
+        }
+      },
+      {
+        "kind": {
+          "available": true,
+          "call": false,
+          "computed": false,
+          "conditional": false,
+          "data": false,
+          "external": false,
+          "flow": true,
+          "indirect": false,
+          "jump": true,
+          "operand_index": 0,
+          "primary": true,
+          "provenance": "ghidra-reference-manager",
+          "read": false,
+          "terminal": false,
+          "type": "UNCONDITIONAL_JUMP",
+          "write": false
+        },
+        "source_address": "0x18ee37aac",
+        "source_procedure": {
+          "address": "0x18ee379f4",
+          "body": {
+            "available": true,
+            "contains_entry": true,
+            "non_contiguous": false,
+            "provenance": "ghidra-function-body-address-set",
+            "ranges": [
+              {
+                "end": "0x18ee37aaf",
+                "start": "0x18ee379f4"
+              }
+            ],
+            "span_bytes": 188,
+            "total_bytes": 188
+          },
+          "classification": {
+            "external": false,
+            "provenance": "ghidra-function-manager",
+            "thunk": false,
+            "thunk_target": null
+          },
+          "name": "-[_WMWindowConstraints_initWithCoder:]"
+        },
+        "target_address": "0x19005a9e0",
+        "target_procedure": null
+      }
+    ],
+    "procedure": {
+      "address": "0x18ee379f4",
+      "body": {
+        "available": true,
+        "contains_entry": true,
+        "non_contiguous": false,
+        "provenance": "ghidra-function-body-address-set",
+        "ranges": [
+          {
+            "end": "0x18ee37aaf",
+            "start": "0x18ee379f4"
+          }
+        ],
+        "span_bytes": 188,
+        "total_bytes": 188
+      },
+      "classification": {
+        "external": false,
+        "provenance": "ghidra-function-manager",
+        "thunk": false,
+        "thunk_target": null
+      },
+      "locals": [
+        {
+          "description": "undefined8 local_10 @ Stack[-0x10]:8",
+          "provenance": "ghidra-function-database"
+        },
+        {
+          "description": "undefined8 local_20 @ Stack[-0x20]:8",
+          "provenance": "ghidra-function-database"
+        },
+        {
+          "description": "undefined8 local_30 @ Stack[-0x30]:8",
+          "provenance": "ghidra-function-database"
+        },
+        {
+          "description": "undefined8 local_40 @ Stack[-0x40]:8",
+          "provenance": "ghidra-function-database"
+        },
+        {
+          "description": "undefined8 local_50 @ Stack[-0x50]:8",
+          "provenance": "ghidra-function-database"
+        }
+      ],
+      "name": "-[_WMWindowConstraints_initWithCoder:]",
+      "signature": "undefined -[_WMWindowConstraints_initWithCoder:]()"
+    },
+    "pseudocode": "\n/* WARNING: Control flow encountered bad instruction data */\n\nvoid ___WMWindowConstraints_initWithCoder__\n               (undefined8 param_1,undefined8 param_2,undefined8 param_3)\n\n{\n  code *pcVar1;\n  ulong unaff_x30;\n  \n  func_0x00019010ced0(param_3);\n  func_0x00019004cb40();\n  func_0x00019004cb40(param_3,param_2,&cfstringStruct_1e2e6b550);\n  func_0x00019004cb40(param_3,param_2,&cfstringStruct_1e2e6b570);\n  func_0x00019010cec0(param_3);\n  if (((unaff_x30 ^ unaff_x30 << 1) >> 0x3e & 1) != 0) {\n                    /* WARNING: Does not return */\n    pcVar1 = (code *)SoftwareBreakpoint(0xc471,0x18ee37aac);\n    (*pcVar1)();\n  }\n                    /* WARNING: Bad instruction - Truncating control flow here */\n  halt_baddata();\n}\n\n",
+    "referenced_names": [
+      {
+        "address": "0x18ee37aac",
+        "source_address": "0x18ee37aa4",
+        "value": "LAB_18ee37aac"
+      },
+      {
+        "address": "0x19004cb40",
+        "source_address": "0x18ee37a28",
+        "value": "SUB_19004cb40"
+      },
+      {
+        "address": "0x19004cb40",
+        "source_address": "0x18ee37a40",
+        "value": "SUB_19004cb40"
+      },
+      {
+        "address": "0x19004cb40",
+        "source_address": "0x18ee37a58",
+        "value": "SUB_19004cb40"
+      },
+      {
+        "address": "0x19005a9e0",
+        "source_address": "0x18ee37aac",
+        "value": "LAB_19005a9e0"
+      },
+      {
+        "address": "0x19010cec0",
+        "source_address": "0x18ee37a68",
+        "value": "SUB_19010cec0"
+      },
+      {
+        "address": "0x19010ced0",
+        "source_address": "0x18ee37a18",
+        "value": "SUB_19010ced0"
+      },
+      {
+        "address": "0x1e2e6b530",
+        "source_address": "0x18ee37a24",
+        "value": "cfstringStruct_1e2e6b530"
+      },
+      {
+        "address": "0x1e2e6b550",
+        "source_address": "0x18ee37a38",
+        "value": "cfstringStruct_1e2e6b550"
+      },
+      {
+        "address": "0x1e2e6b570",
+        "source_address": "0x18ee37a50",
+        "value": "cfstringStruct_1e2e6b570"
+      }
+    ],
+    "referenced_strings": []
+  },
+  "operation": "analyze_function",
+  "parameters": {
+    "procedure": "0x18ee379f4"
+  },
+  "predicate_type": "rea.analysis",
+  "provider": {
+    "id": "ghidra",
+    "name": "Ghidra",
+    "version": "12.1.4"
+  },
+  "raw_result": {
+    "limitations": [],
+    "value": {
+      "assembly": [
+        "0x18ee379f4: pacibsp",
+        "0x18ee379f8: stp d13, d12, [sp, #-0x50]!",
+        "0x18ee379fc: stp d11, d10, [sp, #0x10]",
+        "0x18ee37a00: stp d9, d8, [sp, #0x20]",
+        "0x18ee37a04: stp x20, x19, [sp, #0x30]",
+        "0x18ee37a08: stp x29, x30, [sp, #0x40]",
+        "0x18ee37a0c: add x29, sp, #0x40",
+        "0x18ee37a10: mov x19, x0",
+        "0x18ee37a14: mov x0, x2",
+        "0x18ee37a18: bl 0x19010ced0",
+        "0x18ee37a1c: mov x20, x0",
+        "0x18ee37a20: adrp x2, 0x1e2e6b000",
+        "0x18ee37a24: add x2, x2, #0x530",
+        "0x18ee37a28: bl 0x19004cb40",
+        "0x18ee37a2c: mov v8.16B, v0.16B",
+        "0x18ee37a30: mov v9.16B, v1.16B",
+        "0x18ee37a34: adrp x2, 0x1e2e6b000",
+        "0x18ee37a38: add x2, x2, #0x550",
+        "0x18ee37a3c: mov x0, x20",
+        "0x18ee37a40: bl 0x19004cb40",
+        "0x18ee37a44: mov v10.16B, v0.16B",
+        "0x18ee37a48: mov v11.16B, v1.16B",
+        "0x18ee37a4c: adrp x2, 0x1e2e6b000",
+        "0x18ee37a50: add x2, x2, #0x570",
+        "0x18ee37a54: mov x0, x20",
+        "0x18ee37a58: bl 0x19004cb40",
+        "0x18ee37a5c: mov v12.16B, v0.16B",
+        "0x18ee37a60: mov v13.16B, v1.16B",
+        "0x18ee37a64: mov x0, x20",
+        "0x18ee37a68: bl 0x19010cec0",
+        "0x18ee37a6c: mov x0, x19",
+        "0x18ee37a70: mov v0.16B, v8.16B",
+        "0x18ee37a74: mov v1.16B, v9.16B",
+        "0x18ee37a78: mov v2.16B, v10.16B",
+        "0x18ee37a7c: mov v3.16B, v11.16B",
+        "0x18ee37a80: mov v4.16B, v12.16B",
+        "0x18ee37a84: mov v5.16B, v13.16B",
+        "0x18ee37a88: ldp x29, x30, [sp, #0x40]",
+        "0x18ee37a8c: ldp x20, x19, [sp, #0x30]",
+        "0x18ee37a90: ldp d9, d8, [sp, #0x20]",
+        "0x18ee37a94: ldp d11, d10, [sp, #0x10]",
+        "0x18ee37a98: ldp d13, d12, [sp], #0x50",
+        "0x18ee37a9c: autibsp",
+        "0x18ee37aa0: eor x16, x30, x30, LSL #0x1",
+        "0x18ee37aa4: tbz x16, #0x3e, 0x18ee37aac",
+        "0x18ee37aa8: brk 0xc471",
+        "0x18ee37aac: b 0x19005a9e0"
+      ],
+      "basic_blocks": [
+        {
+          "end": "0x18ee37aa8",
+          "start": "0x18ee379f4",
+          "successors": [
+            "0x18ee37aa8",
+            "0x18ee37aac"
+          ]
+        },
+        {
+          "end": "0x18ee37aac",
+          "start": "0x18ee37aa8",
+          "successors": []
+        },
+        {
+          "end": "0x18ee37ab0",
+          "start": "0x18ee37aac",
+          "successors": []
+        }
+      ],
+      "callees": [],
+      "callers": [],
+      "comments": [],
+      "incoming_references": [
+        {
+          "kind": {
+            "available": true,
+            "call": false,
+            "computed": false,
+            "conditional": false,
+            "data": true,
+            "external": false,
+            "flow": false,
+            "indirect": false,
+            "jump": false,
+            "operand_index": 0,
+            "primary": true,
+            "provenance": "ghidra-reference-manager",
+            "read": false,
+            "terminal": false,
+            "type": "DATA",
+            "write": false
+          },
+          "source_address": "0x2e65201e6",
+          "source_procedure": null,
+          "target_address": "0x18ee379f4",
+          "target_procedure": {
+            "address": "0x18ee379f4",
+            "body": {
+              "available": true,
+              "contains_entry": true,
+              "non_contiguous": false,
+              "provenance": "ghidra-function-body-address-set",
+              "ranges": [
+                {
+                  "end": "0x18ee37aaf",
+                  "start": "0x18ee379f4"
+                }
+              ],
+              "span_bytes": 188,
+              "total_bytes": 188
+            },
+            "classification": {
+              "external": false,
+              "provenance": "ghidra-function-manager",
+              "thunk": false,
+              "thunk_target": null
+            },
+            "name": "-[_WMWindowConstraints_initWithCoder:]"
+          }
+        }
+      ],
+      "limitations": [
+        "Unresolved computed or indirect flows without target addresses are not represented as reference edges.",
+        "Thunk and external classifications are Ghidra FunctionManager observations; they do not resolve targetless calls.",
+        "Pseudocode and assembly are Ghidra-specific representations, not original source or Hopper-equivalent text.",
+        "Synthetic Ghidra entry-point references without actionable memory sources are omitted."
+      ],
+      "native_api": {
+        "available": true,
+        "calling_convention": "__swiftcall",
+        "decompiler_artifacts": [
+          "recovered-signature",
+          "register-and-stack-variables",
+          "compiler-generated-control-flow",
+          "pointer-arithmetic",
+          "pseudocode"
+        ],
+        "jump_tables": [],
+        "limitations": [
+          "Types and calling conventions are Ghidra decompiler observations, not source declarations.",
+          "Register variables, compiler-generated blocks, and pointer arithmetic remain decompiler artifacts.",
+          "Pseudocode is neither original source nor guaranteed to compile."
+        ],
+        "parameters": [
+          {
+            "confidence": "low",
+            "data_type": "undefined8",
+            "decompiler_artifacts": [
+              "recovered-signature",
+              "register-or-stack-storage",
+              "compiler-generated-variable"
+            ],
+            "evidence": [
+              {
+                "detail": "Function signature source is default.",
+                "kind": "signature-source",
+                "source": "ghidra-function-manager"
+              },
+              {
+                "detail": "HighFunction recovered data type undefined8.",
+                "kind": "decompiler-type",
+                "source": "ghidra-high-function"
+              }
+            ],
+            "name": "param_1",
+            "ordinal": 0,
+            "role": "parameter",
+            "size_bytes": 8,
+            "storage": "x0:8"
+          },
+          {
+            "confidence": "low",
+            "data_type": "undefined8",
+            "decompiler_artifacts": [
+              "recovered-signature",
+              "register-or-stack-storage",
+              "compiler-generated-variable"
+            ],
+            "evidence": [
+              {
+                "detail": "Function signature source is default.",
+                "kind": "signature-source",
+                "source": "ghidra-function-manager"
+              },
+              {
+                "detail": "HighFunction recovered data type undefined8.",
+                "kind": "decompiler-type",
+                "source": "ghidra-high-function"
+              }
+            ],
+            "name": "param_2",
+            "ordinal": 1,
+            "role": "parameter",
+            "size_bytes": 8,
+            "storage": "x1:8"
+          },
+          {
+            "confidence": "low",
+            "data_type": "undefined8",
+            "decompiler_artifacts": [
+              "recovered-signature",
+              "register-or-stack-storage",
+              "compiler-generated-variable"
+            ],
+            "evidence": [
+              {
+                "detail": "Function signature source is default.",
+                "kind": "signature-source",
+                "source": "ghidra-function-manager"
+              },
+              {
+                "detail": "HighFunction recovered data type undefined8.",
+                "kind": "decompiler-type",
+                "source": "ghidra-high-function"
+              }
+            ],
+            "name": "param_3",
+            "ordinal": 2,
+            "role": "parameter",
+            "size_bytes": 8,
+            "storage": "x2:8"
+          }
+        ],
+        "provenance": "ghidra-high-function",
+        "pseudocode": {
+          "classification": "decompiler-generated-non-source",
+          "compilable": false
+        },
+        "return_type": {
+          "confidence": "low",
+          "data_type": "void",
+          "decompiler_artifacts": [
+            "recovered-signature",
+            "register-or-stack-storage"
+          ],
+          "evidence": [
+            {
+              "detail": "Function signature source is default.",
+              "kind": "signature-source",
+              "source": "ghidra-function-manager"
+            },
+            {
+              "detail": "HighFunction recovered data type void.",
+              "kind": "decompiler-type",
+              "source": "ghidra-high-function"
+            }
+          ],
+          "name": null,
+          "ordinal": null,
+          "role": "return",
+          "size_bytes": 0,
+          "storage": "<VOID>"
+        },
+        "signature_source": "default"
+      },
+      "native_value_flow": {
+        "available": true,
+        "def_use": [
+          {
+            "definition": "0x18ee37a18#560",
+            "input_index": 0,
+            "use": "0x18ee37a28#561"
+          },
+          {
+            "definition": "0x18ee37a18#229",
+            "input_index": 1,
+            "use": "0x18ee37a40#62"
+          },
+          {
+            "definition": "0x18ee37a28#561",
+            "input_index": 2,
+            "use": "0x18ee37a40#62"
+          },
+          {
+            "definition": "0x18ee37a40#566",
+            "input_index": 3,
+            "use": "0x18ee37a40#62"
+          },
+          {
+            "definition": "0x18ee37a28#561",
+            "input_index": 0,
+            "use": "0x18ee37a40#562"
+          },
+          {
+            "definition": "0x18ee37a18#229",
+            "input_index": 1,
+            "use": "0x18ee37a58#79"
+          },
+          {
+            "definition": "0x18ee37a40#562",
+            "input_index": 2,
+            "use": "0x18ee37a58#79"
+          },
+          {
+            "definition": "0x18ee37a58#567",
+            "input_index": 3,
+            "use": "0x18ee37a58#79"
+          },
+          {
+            "definition": "0x18ee37a18#229",
+            "input_index": 1,
+            "use": "0x18ee37a68#88"
+          },
+          {
+            "definition": "0x18ee37aa0#151",
+            "input_index": 1,
+            "use": "0x18ee37aa0#152"
+          },
+          {
+            "definition": "0x18ee37aa0#152",
+            "input_index": 0,
+            "use": "0x18ee37aa4#153"
+          },
+          {
+            "definition": "0x18ee37aa4#153",
+            "input_index": 0,
+            "use": "0x18ee37aa4#154"
+          },
+          {
+            "definition": "0x18ee37aa4#154",
+            "input_index": 0,
+            "use": "0x18ee37aa4#155"
+          },
+          {
+            "definition": "0x18ee37aa4#155",
+            "input_index": 1,
+            "use": "0x18ee37aa4#157"
+          },
+          {
+            "definition": "0x18ee37aa8#568",
+            "input_index": 0,
+            "use": "0x18ee37aa8#159"
+          },
+          {
+            "definition": "0x18ee37aa8#158",
+            "input_index": 0,
+            "use": "0x18ee37aa8#568"
+          }
+        ],
+        "effects": [
+          {
+            "kind": "direct_call",
+            "operand_input": 0,
+            "operation": "0x18ee37a18#34",
+            "value_input": null
+          },
+          {
+            "kind": "direct_call",
+            "operand_input": 0,
+            "operation": "0x18ee37a28#45",
+            "value_input": null
+          },
+          {
+            "kind": "direct_call",
+            "operand_input": 0,
+            "operation": "0x18ee37a40#62",
+            "value_input": null
+          },
+          {
+            "kind": "direct_call",
+            "operand_input": 0,
+            "operation": "0x18ee37a58#79",
+            "value_input": null
+          },
+          {
+            "kind": "direct_call",
+            "operand_input": 0,
+            "operation": "0x18ee37a68#88",
+            "value_input": null
+          },
+          {
+            "kind": "conditional_branch",
+            "operand_input": null,
+            "operation": "0x18ee37aa4#157",
+            "value_input": 1
+          },
+          {
+            "kind": "indirect_call",
+            "operand_input": 0,
+            "operation": "0x18ee37aa8#159",
+            "value_input": null
+          }
+        ],
+        "known_omitted_edges": 0,
+        "known_omitted_inputs": 0,
+        "limitations": [
+          "High p-code is decompiler-derived, not original source or runtime behavior. is_dead preserves the Java AST flag; decoded block members can retain that flag, so block_membership separately reports actual syntax-tree membership.",
+          "Def-use links do not cross function boundaries and may omit memory aliasing, call side effects, or unresolved indirect flow.",
+          "Memory read/write effects include stack and temporary memory operations; they do not identify persistent state or business meaning.",
+          "Operation, input, and def-use limits can truncate large functions; inspect truncation, omitted lower bounds, and known omitted counts before drawing conclusions.",
+          "Known omitted-edge counts cover links omitted from retained operations; omitted operations may contain additional uncounted links."
+        ],
+        "omitted_operations_lower_bound": 0,
+        "operations": [
+          {
+            "address": "0x18ee37a18",
+            "block_membership": "member",
+            "id": "0x18ee37a18#34",
+            "inputs": [
+              {
+                "constant_hex": null,
+                "kind": "address",
+                "location": "0x19010ced0",
+                "size_bytes": 8
+              },
+              {
+                "constant_hex": null,
+                "kind": "register",
+                "location": "register:0x4010",
+                "size_bytes": 8
+              }
+            ],
+            "is_dead": true,
+            "opcode": "CALL",
+            "output": null,
+            "sequence": 34
+          },
+          {
+            "address": "0x18ee37a18",
+            "block_membership": "member",
+            "id": "0x18ee37a18#229",
+            "inputs": [
+              {
+                "constant_hex": null,
+                "kind": "register",
+                "location": "register:0x4010",
+                "size_bytes": 8
+              },
+              {
+                "constant_hex": "22",
+                "kind": "constant",
+                "location": null,
+                "size_bytes": 4
+              }
+            ],
+            "is_dead": true,
+            "opcode": "INDIRECT",
+            "output": {
+              "constant_hex": null,
+              "kind": "register",
+              "location": "register:0x4000",
+              "size_bytes": 8
+            },
+            "sequence": 229
+          },
+          {
+            "address": "0x18ee37a18",
+            "block_membership": "member",
+            "id": "0x18ee37a18#560",
+            "inputs": [
+              {
+                "constant_hex": null,
+                "kind": "register",
+                "location": "register:0x4008",
+                "size_bytes": 8
+              },
+              {
+                "constant_hex": "22",
+                "kind": "constant",
+                "location": null,
+                "size_bytes": 4
+              }
+            ],
+            "is_dead": true,
+            "opcode": "INDIRECT",
+            "output": {
+              "constant_hex": null,
+              "kind": "register",
+              "location": "register:0x4008",
+              "size_bytes": 8
+            },
+            "sequence": 560
+          },
+          {
+            "address": "0x18ee37a28",
+            "block_membership": "member",
+            "id": "0x18ee37a28#45",
+            "inputs": [
+              {
+                "constant_hex": null,
+                "kind": "address",
+                "location": "0x19004cb40",
+                "size_bytes": 8
+              }
+            ],
+            "is_dead": true,
+            "opcode": "CALL",
+            "output": null,
+            "sequence": 45
+          },
+          {
+            "address": "0x18ee37a28",
+            "block_membership": "member",
+            "id": "0x18ee37a28#561",
+            "inputs": [
+              {
+                "constant_hex": null,
+                "kind": "register",
+                "location": "register:0x4008",
+                "size_bytes": 8
+              },
+              {
+                "constant_hex": "2d",
+                "kind": "constant",
+                "location": null,
+                "size_bytes": 4
+              }
+            ],
+            "is_dead": true,
+            "opcode": "INDIRECT",
+            "output": {
+              "constant_hex": null,
+              "kind": "register",
+              "location": "register:0x4008",
+              "size_bytes": 8
+            },
+            "sequence": 561
+          },
+          {
+            "address": "0x18ee37a40",
+            "block_membership": "member",
+            "id": "0x18ee37a40#62",
+            "inputs": [
+              {
+                "constant_hex": null,
+                "kind": "address",
+                "location": "0x19004cb40",
+                "size_bytes": 8
+              },
+              {
+                "constant_hex": null,
+                "kind": "register",
+                "location": "register:0x4000",
+                "size_bytes": 8
+              },
+              {
+                "constant_hex": null,
+                "kind": "register",
+                "location": "register:0x4008",
+                "size_bytes": 8
+              },
+              {
+                "constant_hex": null,
+                "kind": "unique",
+                "location": "unique:0x10000037",
+                "size_bytes": 8
+              }
+            ],
+            "is_dead": true,
+            "opcode": "CALL",
+            "output": null,
+            "sequence": 62
+          },
+          {
+            "address": "0x18ee37a40",
+            "block_membership": "member",
+            "id": "0x18ee37a40#562",
+            "inputs": [
+              {
+                "constant_hex": null,
+                "kind": "register",
+                "location": "register:0x4008",
+                "size_bytes": 8
+              },
+              {
+                "constant_hex": "3e",
+                "kind": "constant",
+                "location": null,
+                "size_bytes": 4
+              }
+            ],
+            "is_dead": true,
+            "opcode": "INDIRECT",
+            "output": {
+              "constant_hex": null,
+              "kind": "register",
+              "location": "register:0x4008",
+              "size_bytes": 8
+            },
+            "sequence": 562
+          },
+          {
+            "address": "0x18ee37a40",
+            "block_membership": "member",
+            "id": "0x18ee37a40#566",
+            "inputs": [
+              {
+                "constant_hex": "0",
+                "kind": "constant",
+                "location": null,
+                "size_bytes": 8
+              },
+              {
+                "constant_hex": "1e2e6b550",
+                "kind": "constant",
+                "location": null,
+                "size_bytes": 8
+              }
+            ],
+            "is_dead": true,
+            "opcode": "PTRSUB",
+            "output": {
+              "constant_hex": null,
+              "kind": "unique",
+              "location": "unique:0x10000037",
+              "size_bytes": 8
+            },
+            "sequence": 566
+          },
+          {
+            "address": "0x18ee37a58",
+            "block_membership": "member",
+            "id": "0x18ee37a58#79",
+            "inputs": [
+              {
+                "constant_hex": null,
+                "kind": "address",
+                "location": "0x19004cb40",
+                "size_bytes": 8
+              },
+              {
+                "constant_hex": null,
+                "kind": "register",
+                "location": "register:0x4000",
+                "size_bytes": 8
+              },
+              {
+                "constant_hex": null,
+                "kind": "register",
+                "location": "register:0x4008",
+                "size_bytes": 8
+              },
+              {
+                "constant_hex": null,
+                "kind": "unique",
+                "location": "unique:0x1000003f",
+                "size_bytes": 8
+              }
+            ],
+            "is_dead": true,
+            "opcode": "CALL",
+            "output": null,
+            "sequence": 79
+          },
+          {
+            "address": "0x18ee37a58",
+            "block_membership": "member",
+            "id": "0x18ee37a58#567",
+            "inputs": [
+              {
+                "constant_hex": "0",
+                "kind": "constant",
+                "location": null,
+                "size_bytes": 8
+              },
+              {
+                "constant_hex": "1e2e6b570",
+                "kind": "constant",
+                "location": null,
+                "size_bytes": 8
+              }
+            ],
+            "is_dead": true,
+            "opcode": "PTRSUB",
+            "output": {
+              "constant_hex": null,
+              "kind": "unique",
+              "location": "unique:0x1000003f",
+              "size_bytes": 8
+            },
+            "sequence": 567
+          },
+          {
+            "address": "0x18ee37a68",
+            "block_membership": "member",
+            "id": "0x18ee37a68#88",
+            "inputs": [
+              {
+                "constant_hex": null,
+                "kind": "address",
+                "location": "0x19010cec0",
+                "size_bytes": 8
+              },
+              {
+                "constant_hex": null,
+                "kind": "register",
+                "location": "register:0x4000",
+                "size_bytes": 8
+              }
+            ],
+            "is_dead": true,
+            "opcode": "CALL",
+            "output": null,
+            "sequence": 88
+          },
+          {
+            "address": "0x18ee37aa0",
+            "block_membership": "member",
+            "id": "0x18ee37aa0#151",
+            "inputs": [
+              {
+                "constant_hex": null,
+                "kind": "register",
+                "location": "register:0x40f0",
+                "size_bytes": 8
+              },
+              {
+                "constant_hex": "1",
+                "kind": "constant",
+                "location": null,
+                "size_bytes": 4
+              }
+            ],
+            "is_dead": true,
+            "opcode": "INT_LEFT",
+            "output": {
+              "constant_hex": null,
+              "kind": "unique",
+              "location": "unique:0x8800",
+              "size_bytes": 8
+            },
+            "sequence": 151
+          },
+          {
+            "address": "0x18ee37aa0",
+            "block_membership": "member",
+            "id": "0x18ee37aa0#152",
+            "inputs": [
+              {
+                "constant_hex": null,
+                "kind": "register",
+                "location": "register:0x40f0",
+                "size_bytes": 8
+              },
+              {
+                "constant_hex": null,
+                "kind": "unique",
+                "location": "unique:0x8800",
+                "size_bytes": 8
+              }
+            ],
+            "is_dead": true,
+            "opcode": "INT_XOR",
+            "output": {
+              "constant_hex": null,
+              "kind": "register",
+              "location": "register:0x4080",
+              "size_bytes": 8
+            },
+            "sequence": 152
+          },
+          {
+            "address": "0x18ee37aa4",
+            "block_membership": "member",
+            "id": "0x18ee37aa4#153",
+            "inputs": [
+              {
+                "constant_hex": null,
+                "kind": "register",
+                "location": "register:0x4080",
+                "size_bytes": 8
+              },
+              {
+                "constant_hex": "3e",
+                "kind": "constant",
+                "location": null,
+                "size_bytes": 4
+              }
+            ],
+            "is_dead": true,
+            "opcode": "INT_RIGHT",
+            "output": {
+              "constant_hex": null,
+              "kind": "unique",
+              "location": "unique:0x30600",
+              "size_bytes": 8
+            },
+            "sequence": 153
+          },
+          {
+            "address": "0x18ee37aa4",
+            "block_membership": "member",
+            "id": "0x18ee37aa4#154",
+            "inputs": [
+              {
+                "constant_hex": null,
+                "kind": "unique",
+                "location": "unique:0x30600",
+                "size_bytes": 8
+              },
+              {
+                "constant_hex": "1",
+                "kind": "constant",
+                "location": null,
+                "size_bytes": 8
+              }
+            ],
+            "is_dead": true,
+            "opcode": "INT_AND",
+            "output": {
+              "constant_hex": null,
+              "kind": "unique",
+              "location": "unique:0x30700",
+              "size_bytes": 8
+            },
+            "sequence": 154
+          },
+          {
+            "address": "0x18ee37aa4",
+            "block_membership": "member",
+            "id": "0x18ee37aa4#155",
+            "inputs": [
+              {
+                "constant_hex": null,
+                "kind": "unique",
+                "location": "unique:0x30700",
+                "size_bytes": 8
+              },
+              {
+                "constant_hex": "0",
+                "kind": "constant",
+                "location": null,
+                "size_bytes": 8
+              }
+            ],
+            "is_dead": true,
+            "opcode": "INT_NOTEQUAL",
+            "output": {
+              "constant_hex": null,
+              "kind": "unique",
+              "location": "unique:0x30900",
+              "size_bytes": 1
+            },
+            "sequence": 155
+          },
+          {
+            "address": "0x18ee37aa4",
+            "block_membership": "member",
+            "id": "0x18ee37aa4#157",
+            "inputs": [
+              {
+                "constant_hex": null,
+                "kind": "address",
+                "location": "0x18ee37aac",
+                "size_bytes": 1
+              },
+              {
+                "constant_hex": null,
+                "kind": "unique",
+                "location": "unique:0x30900",
+                "size_bytes": 1
+              }
+            ],
+            "is_dead": true,
+            "opcode": "CBRANCH",
+            "output": null,
+            "sequence": 157
+          },
+          {
+            "address": "0x18ee37aa8",
+            "block_membership": "member",
+            "id": "0x18ee37aa8#158",
+            "inputs": [
+              {
+                "constant_hex": "54",
+                "kind": "constant",
+                "location": null,
+                "size_bytes": 4
+              },
+              {
+                "constant_hex": "c471",
+                "kind": "constant",
+                "location": null,
+                "size_bytes": 2
+              },
+              {
+                "constant_hex": "18ee37aac",
+                "kind": "constant",
+                "location": null,
+                "size_bytes": 8
+              }
+            ],
+            "is_dead": true,
+            "opcode": "CALLOTHER",
+            "output": {
+              "constant_hex": null,
+              "kind": "unique",
+              "location": "unique:0x10000047",
+              "size_bytes": 8
+            },
+            "sequence": 158
+          },
+          {
+            "address": "0x18ee37aa8",
+            "block_membership": "member",
+            "id": "0x18ee37aa8#159",
+            "inputs": [
+              {
+                "constant_hex": null,
+                "kind": "register",
+                "location": "register:0x0",
+                "size_bytes": 8
+              }
+            ],
+            "is_dead": true,
+            "opcode": "CALLIND",
+            "output": null,
+            "sequence": 159
+          },
+          {
+            "address": "0x18ee37aa8",
+            "block_membership": "member",
+            "id": "0x18ee37aa8#162",
+            "inputs": [
+              {
+                "constant_hex": "1",
+                "kind": "constant",
+                "location": null,
+                "size_bytes": 4
+              }
+            ],
+            "is_dead": true,
+            "opcode": "RETURN",
+            "output": null,
+            "sequence": 162
+          },
+          {
+            "address": "0x18ee37aa8",
+            "block_membership": "member",
+            "id": "0x18ee37aa8#568",
+            "inputs": [
+              {
+                "constant_hex": null,
+                "kind": "unique",
+                "location": "unique:0x10000047",
+                "size_bytes": 8
+              }
+            ],
+            "is_dead": true,
+            "opcode": "CAST",
+            "output": {
+              "constant_hex": null,
+              "kind": "register",
+              "location": "register:0x0",
+              "size_bytes": 8
+            },
+            "sequence": 568
+          },
+          {
+            "address": "0x19005a9e0",
+            "block_membership": "member",
+            "id": "0x19005a9e0#161",
+            "inputs": [
+              {
+                "constant_hex": "1",
+                "kind": "constant",
+                "location": null,
+                "size_bytes": 4
+              }
+            ],
+            "is_dead": true,
+            "opcode": "RETURN",
+            "output": null,
+            "sequence": 161
+          }
+        ],
+        "parameter_uses": [
+          {
+            "input_index": 1,
+            "ordinal": 2,
+            "use": "0x18ee37a18#34"
+          },
+          {
+            "input_index": 0,
+            "ordinal": 2,
+            "use": "0x18ee37a18#229"
+          },
+          {
+            "input_index": 0,
+            "ordinal": 1,
+            "use": "0x18ee37a18#560"
+          },
+          {
+            "input_index": 0,
+            "ordinal": 1,
+            "use": "0x18ee37a28#561"
+          },
+          {
+            "input_index": 1,
+            "ordinal": 2,
+            "use": "0x18ee37a40#62"
+          },
+          {
+            "input_index": 2,
+            "ordinal": 1,
+            "use": "0x18ee37a40#62"
+          },
+          {
+            "input_index": 0,
+            "ordinal": 1,
+            "use": "0x18ee37a40#562"
+          },
+          {
+            "input_index": 1,
+            "ordinal": 2,
+            "use": "0x18ee37a58#79"
+          },
+          {
+            "input_index": 2,
+            "ordinal": 1,
+            "use": "0x18ee37a58#79"
+          },
+          {
+            "input_index": 1,
+            "ordinal": 2,
+            "use": "0x18ee37a68#88"
+          }
+        ],
+        "parameters": [
+          {
+            "data_type": "/undefined8",
+            "name": "param_1",
+            "ordinal": 0
+          },
+          {
+            "data_type": "/undefined8",
+            "name": "param_2",
+            "ordinal": 1
+          },
+          {
+            "data_type": "/undefined8",
+            "name": "param_3",
+            "ordinal": 2
+          }
+        ],
+        "provenance": "ghidra-high-pcode",
+        "truncated": false
+      },
+      "outgoing_references": [
+        {
+          "kind": {
+            "available": true,
+            "call": false,
+            "computed": false,
+            "conditional": false,
+            "data": true,
+            "external": false,
+            "flow": false,
+            "indirect": false,
+            "jump": false,
+            "operand_index": 2,
+            "primary": true,
+            "provenance": "ghidra-reference-manager",
+            "read": false,
+            "terminal": false,
+            "type": "WRITE",
+            "write": true
+          },
+          "source_address": "0x18ee379f8",
+          "source_procedure": {
+            "address": "0x18ee379f4",
+            "body": {
+              "available": true,
+              "contains_entry": true,
+              "non_contiguous": false,
+              "provenance": "ghidra-function-body-address-set",
+              "ranges": [
+                {
+                  "end": "0x18ee37aaf",
+                  "start": "0x18ee379f4"
+                }
+              ],
+              "span_bytes": 188,
+              "total_bytes": 188
+            },
+            "classification": {
+              "external": false,
+              "provenance": "ghidra-function-manager",
+              "thunk": false,
+              "thunk_target": null
+            },
+            "name": "-[_WMWindowConstraints_initWithCoder:]"
+          },
+          "target_address": "stack:0xffffffffffffffb0",
+          "target_procedure": null
+        },
+        {
+          "kind": {
+            "available": true,
+            "call": false,
+            "computed": false,
+            "conditional": false,
+            "data": true,
+            "external": false,
+            "flow": false,
+            "indirect": false,
+            "jump": false,
+            "operand_index": 2,
+            "primary": true,
+            "provenance": "ghidra-reference-manager",
+            "read": false,
+            "terminal": false,
+            "type": "WRITE",
+            "write": true
+          },
+          "source_address": "0x18ee379fc",
+          "source_procedure": {
+            "address": "0x18ee379f4",
+            "body": {
+              "available": true,
+              "contains_entry": true,
+              "non_contiguous": false,
+              "provenance": "ghidra-function-body-address-set",
+              "ranges": [
+                {
+                  "end": "0x18ee37aaf",
+                  "start": "0x18ee379f4"
+                }
+              ],
+              "span_bytes": 188,
+              "total_bytes": 188
+            },
+            "classification": {
+              "external": false,
+              "provenance": "ghidra-function-manager",
+              "thunk": false,
+              "thunk_target": null
+            },
+            "name": "-[_WMWindowConstraints_initWithCoder:]"
+          },
+          "target_address": "stack:0xffffffffffffffc0",
+          "target_procedure": null
+        },
+        {
+          "kind": {
+            "available": true,
+            "call": false,
+            "computed": false,
+            "conditional": false,
+            "data": true,
+            "external": false,
+            "flow": false,
+            "indirect": false,
+            "jump": false,
+            "operand_index": 2,
+            "primary": true,
+            "provenance": "ghidra-reference-manager",
+            "read": false,
+            "terminal": false,
+            "type": "WRITE",
+            "write": true
+          },
+          "source_address": "0x18ee37a00",
+          "source_procedure": {
+            "address": "0x18ee379f4",
+            "body": {
+              "available": true,
+              "contains_entry": true,
+              "non_contiguous": false,
+              "provenance": "ghidra-function-body-address-set",
+              "ranges": [
+                {
+                  "end": "0x18ee37aaf",
+                  "start": "0x18ee379f4"
+                }
+              ],
+              "span_bytes": 188,
+              "total_bytes": 188
+            },
+            "classification": {
+              "external": false,
+              "provenance": "ghidra-function-manager",
+              "thunk": false,
+              "thunk_target": null
+            },
+            "name": "-[_WMWindowConstraints_initWithCoder:]"
+          },
+          "target_address": "stack:0xffffffffffffffd0",
+          "target_procedure": null
+        },
+        {
+          "kind": {
+            "available": true,
+            "call": false,
+            "computed": false,
+            "conditional": false,
+            "data": true,
+            "external": false,
+            "flow": false,
+            "indirect": false,
+            "jump": false,
+            "operand_index": 2,
+            "primary": true,
+            "provenance": "ghidra-reference-manager",
+            "read": false,
+            "terminal": false,
+            "type": "WRITE",
+            "write": true
+          },
+          "source_address": "0x18ee37a04",
+          "source_procedure": {
+            "address": "0x18ee379f4",
+            "body": {
+              "available": true,
+              "contains_entry": true,
+              "non_contiguous": false,
+              "provenance": "ghidra-function-body-address-set",
+              "ranges": [
+                {
+                  "end": "0x18ee37aaf",
+                  "start": "0x18ee379f4"
+                }
+              ],
+              "span_bytes": 188,
+              "total_bytes": 188
+            },
+            "classification": {
+              "external": false,
+              "provenance": "ghidra-function-manager",
+              "thunk": false,
+              "thunk_target": null
+            },
+            "name": "-[_WMWindowConstraints_initWithCoder:]"
+          },
+          "target_address": "stack:0xffffffffffffffe0",
+          "target_procedure": null
+        },
+        {
+          "kind": {
+            "available": true,
+            "call": false,
+            "computed": false,
+            "conditional": false,
+            "data": true,
+            "external": false,
+            "flow": false,
+            "indirect": false,
+            "jump": false,
+            "operand_index": 2,
+            "primary": true,
+            "provenance": "ghidra-reference-manager",
+            "read": false,
+            "terminal": false,
+            "type": "WRITE",
+            "write": true
+          },
+          "source_address": "0x18ee37a08",
+          "source_procedure": {
+            "address": "0x18ee379f4",
+            "body": {
+              "available": true,
+              "contains_entry": true,
+              "non_contiguous": false,
+              "provenance": "ghidra-function-body-address-set",
+              "ranges": [
+                {
+                  "end": "0x18ee37aaf",
+                  "start": "0x18ee379f4"
+                }
+              ],
+              "span_bytes": 188,
+              "total_bytes": 188
+            },
+            "classification": {
+              "external": false,
+              "provenance": "ghidra-function-manager",
+              "thunk": false,
+              "thunk_target": null
+            },
+            "name": "-[_WMWindowConstraints_initWithCoder:]"
+          },
+          "target_address": "stack:0xfffffffffffffff0",
+          "target_procedure": null
+        },
+        {
+          "kind": {
+            "available": true,
+            "call": true,
+            "computed": false,
+            "conditional": false,
+            "data": false,
+            "external": false,
+            "flow": true,
+            "indirect": false,
+            "jump": false,
+            "operand_index": 0,
+            "primary": true,
+            "provenance": "ghidra-reference-manager",
+            "read": false,
+            "terminal": false,
+            "type": "UNCONDITIONAL_CALL",
+            "write": false
+          },
+          "source_address": "0x18ee37a18",
+          "source_procedure": {
+            "address": "0x18ee379f4",
+            "body": {
+              "available": true,
+              "contains_entry": true,
+              "non_contiguous": false,
+              "provenance": "ghidra-function-body-address-set",
+              "ranges": [
+                {
+                  "end": "0x18ee37aaf",
+                  "start": "0x18ee379f4"
+                }
+              ],
+              "span_bytes": 188,
+              "total_bytes": 188
+            },
+            "classification": {
+              "external": false,
+              "provenance": "ghidra-function-manager",
+              "thunk": false,
+              "thunk_target": null
+            },
+            "name": "-[_WMWindowConstraints_initWithCoder:]"
+          },
+          "target_address": "0x19010ced0",
+          "target_procedure": null
+        },
+        {
+          "kind": {
+            "available": true,
+            "call": false,
+            "computed": false,
+            "conditional": false,
+            "data": true,
+            "external": false,
+            "flow": false,
+            "indirect": false,
+            "jump": false,
+            "operand_index": 0,
+            "primary": true,
+            "provenance": "ghidra-reference-manager",
+            "read": false,
+            "terminal": false,
+            "type": "PARAM",
+            "write": false
+          },
+          "source_address": "0x18ee37a24",
+          "source_procedure": {
+            "address": "0x18ee379f4",
+            "body": {
+              "available": true,
+              "contains_entry": true,
+              "non_contiguous": false,
+              "provenance": "ghidra-function-body-address-set",
+              "ranges": [
+                {
+                  "end": "0x18ee37aaf",
+                  "start": "0x18ee379f4"
+                }
+              ],
+              "span_bytes": 188,
+              "total_bytes": 188
+            },
+            "classification": {
+              "external": false,
+              "provenance": "ghidra-function-manager",
+              "thunk": false,
+              "thunk_target": null
+            },
+            "name": "-[_WMWindowConstraints_initWithCoder:]"
+          },
+          "target_address": "0x1e2e6b530",
+          "target_procedure": null
+        },
+        {
+          "kind": {
+            "available": true,
+            "call": true,
+            "computed": false,
+            "conditional": false,
+            "data": false,
+            "external": false,
+            "flow": true,
+            "indirect": false,
+            "jump": false,
+            "operand_index": 0,
+            "primary": true,
+            "provenance": "ghidra-reference-manager",
+            "read": false,
+            "terminal": false,
+            "type": "UNCONDITIONAL_CALL",
+            "write": false
+          },
+          "source_address": "0x18ee37a28",
+          "source_procedure": {
+            "address": "0x18ee379f4",
+            "body": {
+              "available": true,
+              "contains_entry": true,
+              "non_contiguous": false,
+              "provenance": "ghidra-function-body-address-set",
+              "ranges": [
+                {
+                  "end": "0x18ee37aaf",
+                  "start": "0x18ee379f4"
+                }
+              ],
+              "span_bytes": 188,
+              "total_bytes": 188
+            },
+            "classification": {
+              "external": false,
+              "provenance": "ghidra-function-manager",
+              "thunk": false,
+              "thunk_target": null
+            },
+            "name": "-[_WMWindowConstraints_initWithCoder:]"
+          },
+          "target_address": "0x19004cb40",
+          "target_procedure": null
+        },
+        {
+          "kind": {
+            "available": true,
+            "call": false,
+            "computed": false,
+            "conditional": false,
+            "data": true,
+            "external": false,
+            "flow": false,
+            "indirect": false,
+            "jump": false,
+            "operand_index": 0,
+            "primary": true,
+            "provenance": "ghidra-reference-manager",
+            "read": false,
+            "terminal": false,
+            "type": "PARAM",
+            "write": false
+          },
+          "source_address": "0x18ee37a38",
+          "source_procedure": {
+            "address": "0x18ee379f4",
+            "body": {
+              "available": true,
+              "contains_entry": true,
+              "non_contiguous": false,
+              "provenance": "ghidra-function-body-address-set",
+              "ranges": [
+                {
+                  "end": "0x18ee37aaf",
+                  "start": "0x18ee379f4"
+                }
+              ],
+              "span_bytes": 188,
+              "total_bytes": 188
+            },
+            "classification": {
+              "external": false,
+              "provenance": "ghidra-function-manager",
+              "thunk": false,
+              "thunk_target": null
+            },
+            "name": "-[_WMWindowConstraints_initWithCoder:]"
+          },
+          "target_address": "0x1e2e6b550",
+          "target_procedure": null
+        },
+        {
+          "kind": {
+            "available": true,
+            "call": true,
+            "computed": false,
+            "conditional": false,
+            "data": false,
+            "external": false,
+            "flow": true,
+            "indirect": false,
+            "jump": false,
+            "operand_index": 0,
+            "primary": true,
+            "provenance": "ghidra-reference-manager",
+            "read": false,
+            "terminal": false,
+            "type": "UNCONDITIONAL_CALL",
+            "write": false
+          },
+          "source_address": "0x18ee37a40",
+          "source_procedure": {
+            "address": "0x18ee379f4",
+            "body": {
+              "available": true,
+              "contains_entry": true,
+              "non_contiguous": false,
+              "provenance": "ghidra-function-body-address-set",
+              "ranges": [
+                {
+                  "end": "0x18ee37aaf",
+                  "start": "0x18ee379f4"
+                }
+              ],
+              "span_bytes": 188,
+              "total_bytes": 188
+            },
+            "classification": {
+              "external": false,
+              "provenance": "ghidra-function-manager",
+              "thunk": false,
+              "thunk_target": null
+            },
+            "name": "-[_WMWindowConstraints_initWithCoder:]"
+          },
+          "target_address": "0x19004cb40",
+          "target_procedure": null
+        },
+        {
+          "kind": {
+            "available": true,
+            "call": false,
+            "computed": false,
+            "conditional": false,
+            "data": true,
+            "external": false,
+            "flow": false,
+            "indirect": false,
+            "jump": false,
+            "operand_index": 0,
+            "primary": true,
+            "provenance": "ghidra-reference-manager",
+            "read": false,
+            "terminal": false,
+            "type": "PARAM",
+            "write": false
+          },
+          "source_address": "0x18ee37a50",
+          "source_procedure": {
+            "address": "0x18ee379f4",
+            "body": {
+              "available": true,
+              "contains_entry": true,
+              "non_contiguous": false,
+              "provenance": "ghidra-function-body-address-set",
+              "ranges": [
+                {
+                  "end": "0x18ee37aaf",
+                  "start": "0x18ee379f4"
+                }
+              ],
+              "span_bytes": 188,
+              "total_bytes": 188
+            },
+            "classification": {
+              "external": false,
+              "provenance": "ghidra-function-manager",
+              "thunk": false,
+              "thunk_target": null
+            },
+            "name": "-[_WMWindowConstraints_initWithCoder:]"
+          },
+          "target_address": "0x1e2e6b570",
+          "target_procedure": null
+        },
+        {
+          "kind": {
+            "available": true,
+            "call": true,
+            "computed": false,
+            "conditional": false,
+            "data": false,
+            "external": false,
+            "flow": true,
+            "indirect": false,
+            "jump": false,
+            "operand_index": 0,
+            "primary": true,
+            "provenance": "ghidra-reference-manager",
+            "read": false,
+            "terminal": false,
+            "type": "UNCONDITIONAL_CALL",
+            "write": false
+          },
+          "source_address": "0x18ee37a58",
+          "source_procedure": {
+            "address": "0x18ee379f4",
+            "body": {
+              "available": true,
+              "contains_entry": true,
+              "non_contiguous": false,
+              "provenance": "ghidra-function-body-address-set",
+              "ranges": [
+                {
+                  "end": "0x18ee37aaf",
+                  "start": "0x18ee379f4"
+                }
+              ],
+              "span_bytes": 188,
+              "total_bytes": 188
+            },
+            "classification": {
+              "external": false,
+              "provenance": "ghidra-function-manager",
+              "thunk": false,
+              "thunk_target": null
+            },
+            "name": "-[_WMWindowConstraints_initWithCoder:]"
+          },
+          "target_address": "0x19004cb40",
+          "target_procedure": null
+        },
+        {
+          "kind": {
+            "available": true,
+            "call": true,
+            "computed": false,
+            "conditional": false,
+            "data": false,
+            "external": false,
+            "flow": true,
+            "indirect": false,
+            "jump": false,
+            "operand_index": 0,
+            "primary": true,
+            "provenance": "ghidra-reference-manager",
+            "read": false,
+            "terminal": false,
+            "type": "UNCONDITIONAL_CALL",
+            "write": false
+          },
+          "source_address": "0x18ee37a68",
+          "source_procedure": {
+            "address": "0x18ee379f4",
+            "body": {
+              "available": true,
+              "contains_entry": true,
+              "non_contiguous": false,
+              "provenance": "ghidra-function-body-address-set",
+              "ranges": [
+                {
+                  "end": "0x18ee37aaf",
+                  "start": "0x18ee379f4"
+                }
+              ],
+              "span_bytes": 188,
+              "total_bytes": 188
+            },
+            "classification": {
+              "external": false,
+              "provenance": "ghidra-function-manager",
+              "thunk": false,
+              "thunk_target": null
+            },
+            "name": "-[_WMWindowConstraints_initWithCoder:]"
+          },
+          "target_address": "0x19010cec0",
+          "target_procedure": null
+        },
+        {
+          "kind": {
+            "available": true,
+            "call": false,
+            "computed": false,
+            "conditional": false,
+            "data": true,
+            "external": false,
+            "flow": false,
+            "indirect": false,
+            "jump": false,
+            "operand_index": 0,
+            "primary": true,
+            "provenance": "ghidra-reference-manager",
+            "read": false,
+            "terminal": false,
+            "type": "DATA",
+            "write": false
+          },
+          "source_address": "0x18ee37a88",
+          "source_procedure": {
+            "address": "0x18ee379f4",
+            "body": {
+              "available": true,
+              "contains_entry": true,
+              "non_contiguous": false,
+              "provenance": "ghidra-function-body-address-set",
+              "ranges": [
+                {
+                  "end": "0x18ee37aaf",
+                  "start": "0x18ee379f4"
+                }
+              ],
+              "span_bytes": 188,
+              "total_bytes": 188
+            },
+            "classification": {
+              "external": false,
+              "provenance": "ghidra-function-manager",
+              "thunk": false,
+              "thunk_target": null
+            },
+            "name": "-[_WMWindowConstraints_initWithCoder:]"
+          },
+          "target_address": "stack:0xfffffffffffffff0",
+          "target_procedure": null
+        },
+        {
+          "kind": {
+            "available": true,
+            "call": false,
+            "computed": false,
+            "conditional": false,
+            "data": true,
+            "external": false,
+            "flow": false,
+            "indirect": false,
+            "jump": false,
+            "operand_index": 2,
+            "primary": true,
+            "provenance": "ghidra-reference-manager",
+            "read": true,
+            "terminal": false,
+            "type": "READ",
+            "write": false
+          },
+          "source_address": "0x18ee37a8c",
+          "source_procedure": {
+            "address": "0x18ee379f4",
+            "body": {
+              "available": true,
+              "contains_entry": true,
+              "non_contiguous": false,
+              "provenance": "ghidra-function-body-address-set",
+              "ranges": [
+                {
+                  "end": "0x18ee37aaf",
+                  "start": "0x18ee379f4"
+                }
+              ],
+              "span_bytes": 188,
+              "total_bytes": 188
+            },
+            "classification": {
+              "external": false,
+              "provenance": "ghidra-function-manager",
+              "thunk": false,
+              "thunk_target": null
+            },
+            "name": "-[_WMWindowConstraints_initWithCoder:]"
+          },
+          "target_address": "stack:0xffffffffffffffe0",
+          "target_procedure": null
+        },
+        {
+          "kind": {
+            "available": true,
+            "call": false,
+            "computed": false,
+            "conditional": false,
+            "data": true,
+            "external": false,
+            "flow": false,
+            "indirect": false,
+            "jump": false,
+            "operand_index": 2,
+            "primary": true,
+            "provenance": "ghidra-reference-manager",
+            "read": true,
+            "terminal": false,
+            "type": "READ",
+            "write": false
+          },
+          "source_address": "0x18ee37a90",
+          "source_procedure": {
+            "address": "0x18ee379f4",
+            "body": {
+              "available": true,
+              "contains_entry": true,
+              "non_contiguous": false,
+              "provenance": "ghidra-function-body-address-set",
+              "ranges": [
+                {
+                  "end": "0x18ee37aaf",
+                  "start": "0x18ee379f4"
+                }
+              ],
+              "span_bytes": 188,
+              "total_bytes": 188
+            },
+            "classification": {
+              "external": false,
+              "provenance": "ghidra-function-manager",
+              "thunk": false,
+              "thunk_target": null
+            },
+            "name": "-[_WMWindowConstraints_initWithCoder:]"
+          },
+          "target_address": "stack:0xffffffffffffffd0",
+          "target_procedure": null
+        },
+        {
+          "kind": {
+            "available": true,
+            "call": false,
+            "computed": false,
+            "conditional": false,
+            "data": true,
+            "external": false,
+            "flow": false,
+            "indirect": false,
+            "jump": false,
+            "operand_index": 2,
+            "primary": true,
+            "provenance": "ghidra-reference-manager",
+            "read": true,
+            "terminal": false,
+            "type": "READ",
+            "write": false
+          },
+          "source_address": "0x18ee37a94",
+          "source_procedure": {
+            "address": "0x18ee379f4",
+            "body": {
+              "available": true,
+              "contains_entry": true,
+              "non_contiguous": false,
+              "provenance": "ghidra-function-body-address-set",
+              "ranges": [
+                {
+                  "end": "0x18ee37aaf",
+                  "start": "0x18ee379f4"
+                }
+              ],
+              "span_bytes": 188,
+              "total_bytes": 188
+            },
+            "classification": {
+              "external": false,
+              "provenance": "ghidra-function-manager",
+              "thunk": false,
+              "thunk_target": null
+            },
+            "name": "-[_WMWindowConstraints_initWithCoder:]"
+          },
+          "target_address": "stack:0xffffffffffffffc0",
+          "target_procedure": null
+        },
+        {
+          "kind": {
+            "available": true,
+            "call": false,
+            "computed": false,
+            "conditional": true,
+            "data": false,
+            "external": false,
+            "flow": true,
+            "indirect": false,
+            "jump": true,
+            "operand_index": 2,
+            "primary": true,
+            "provenance": "ghidra-reference-manager",
+            "read": false,
+            "terminal": false,
+            "type": "CONDITIONAL_JUMP",
+            "write": false
+          },
+          "source_address": "0x18ee37aa4",
+          "source_procedure": {
+            "address": "0x18ee379f4",
+            "body": {
+              "available": true,
+              "contains_entry": true,
+              "non_contiguous": false,
+              "provenance": "ghidra-function-body-address-set",
+              "ranges": [
+                {
+                  "end": "0x18ee37aaf",
+                  "start": "0x18ee379f4"
+                }
+              ],
+              "span_bytes": 188,
+              "total_bytes": 188
+            },
+            "classification": {
+              "external": false,
+              "provenance": "ghidra-function-manager",
+              "thunk": false,
+              "thunk_target": null
+            },
+            "name": "-[_WMWindowConstraints_initWithCoder:]"
+          },
+          "target_address": "0x18ee37aac",
+          "target_procedure": {
+            "address": "0x18ee379f4",
+            "body": {
+              "available": true,
+              "contains_entry": true,
+              "non_contiguous": false,
+              "provenance": "ghidra-function-body-address-set",
+              "ranges": [
+                {
+                  "end": "0x18ee37aaf",
+                  "start": "0x18ee379f4"
+                }
+              ],
+              "span_bytes": 188,
+              "total_bytes": 188
+            },
+            "classification": {
+              "external": false,
+              "provenance": "ghidra-function-manager",
+              "thunk": false,
+              "thunk_target": null
+            },
+            "name": "-[_WMWindowConstraints_initWithCoder:]"
+          }
+        },
+        {
+          "kind": {
+            "available": true,
+            "call": false,
+            "computed": false,
+            "conditional": false,
+            "data": false,
+            "external": false,
+            "flow": true,
+            "indirect": false,
+            "jump": true,
+            "operand_index": 0,
+            "primary": true,
+            "provenance": "ghidra-reference-manager",
+            "read": false,
+            "terminal": false,
+            "type": "UNCONDITIONAL_JUMP",
+            "write": false
+          },
+          "source_address": "0x18ee37aac",
+          "source_procedure": {
+            "address": "0x18ee379f4",
+            "body": {
+              "available": true,
+              "contains_entry": true,
+              "non_contiguous": false,
+              "provenance": "ghidra-function-body-address-set",
+              "ranges": [
+                {
+                  "end": "0x18ee37aaf",
+                  "start": "0x18ee379f4"
+                }
+              ],
+              "span_bytes": 188,
+              "total_bytes": 188
+            },
+            "classification": {
+              "external": false,
+              "provenance": "ghidra-function-manager",
+              "thunk": false,
+              "thunk_target": null
+            },
+            "name": "-[_WMWindowConstraints_initWithCoder:]"
+          },
+          "target_address": "0x19005a9e0",
+          "target_procedure": null
+        }
+      ],
+      "procedure": {
+        "address": "0x18ee379f4",
+        "body": {
+          "available": true,
+          "contains_entry": true,
+          "non_contiguous": false,
+          "provenance": "ghidra-function-body-address-set",
+          "ranges": [
+            {
+              "end": "0x18ee37aaf",
+              "start": "0x18ee379f4"
+            }
+          ],
+          "span_bytes": 188,
+          "total_bytes": 188
+        },
+        "classification": {
+          "external": false,
+          "provenance": "ghidra-function-manager",
+          "thunk": false,
+          "thunk_target": null
+        },
+        "locals": [
+          {
+            "description": "undefined8 local_10 @ Stack[-0x10]:8",
+            "provenance": "ghidra-function-database"
+          },
+          {
+            "description": "undefined8 local_20 @ Stack[-0x20]:8",
+            "provenance": "ghidra-function-database"
+          },
+          {
+            "description": "undefined8 local_30 @ Stack[-0x30]:8",
+            "provenance": "ghidra-function-database"
+          },
+          {
+            "description": "undefined8 local_40 @ Stack[-0x40]:8",
+            "provenance": "ghidra-function-database"
+          },
+          {
+            "description": "undefined8 local_50 @ Stack[-0x50]:8",
+            "provenance": "ghidra-function-database"
+          }
+        ],
+        "name": "-[_WMWindowConstraints_initWithCoder:]",
+        "signature": "undefined -[_WMWindowConstraints_initWithCoder:]()"
+      },
+      "pseudocode": "\n/* WARNING: Control flow encountered bad instruction data */\n\nvoid ___WMWindowConstraints_initWithCoder__\n               (undefined8 param_1,undefined8 param_2,undefined8 param_3)\n\n{\n  code *pcVar1;\n  ulong unaff_x30;\n  \n  func_0x00019010ced0(param_3);\n  func_0x00019004cb40();\n  func_0x00019004cb40(param_3,param_2,&cfstringStruct_1e2e6b550);\n  func_0x00019004cb40(param_3,param_2,&cfstringStruct_1e2e6b570);\n  func_0x00019010cec0(param_3);\n  if (((unaff_x30 ^ unaff_x30 << 1) >> 0x3e & 1) != 0) {\n                    /* WARNING: Does not return */\n    pcVar1 = (code *)SoftwareBreakpoint(0xc471,0x18ee37aac);\n    (*pcVar1)();\n  }\n                    /* WARNING: Bad instruction - Truncating control flow here */\n  halt_baddata();\n}\n\n",
+      "referenced_names": [
+        {
+          "address": "0x18ee37aac",
+          "source_address": "0x18ee37aa4",
+          "value": "LAB_18ee37aac"
+        },
+        {
+          "address": "0x19004cb40",
+          "source_address": "0x18ee37a28",
+          "value": "SUB_19004cb40"
+        },
+        {
+          "address": "0x19004cb40",
+          "source_address": "0x18ee37a40",
+          "value": "SUB_19004cb40"
+        },
+        {
+          "address": "0x19004cb40",
+          "source_address": "0x18ee37a58",
+          "value": "SUB_19004cb40"
+        },
+        {
+          "address": "0x19005a9e0",
+          "source_address": "0x18ee37aac",
+          "value": "LAB_19005a9e0"
+        },
+        {
+          "address": "0x19010cec0",
+          "source_address": "0x18ee37a68",
+          "value": "SUB_19010cec0"
+        },
+        {
+          "address": "0x19010ced0",
+          "source_address": "0x18ee37a18",
+          "value": "SUB_19010ced0"
+        },
+        {
+          "address": "0x1e2e6b530",
+          "source_address": "0x18ee37a24",
+          "value": "cfstringStruct_1e2e6b530"
+        },
+        {
+          "address": "0x1e2e6b550",
+          "source_address": "0x18ee37a38",
+          "value": "cfstringStruct_1e2e6b550"
+        },
+        {
+          "address": "0x1e2e6b570",
+          "source_address": "0x18ee37a50",
+          "value": "cfstringStruct_1e2e6b570"
+        }
+      ],
+      "referenced_strings": []
+    }
+  },
+  "subject": {
+    "architecture": "arm64",
+    "digest": {
+      "sha256": "73a895eeaf2857caec40331d339a22efd7b1282e6cd265245d4cb60326335f83"
+    },
+    "format": "mach-o",
+    "local_path": "/Users/barut/Desktop/macOS-API-Research/research/updates/26B5112a/omniwm-opportunities/ghidra/inputs/WindowManagement",
+    "name": "WindowManagement"
+  }
+}

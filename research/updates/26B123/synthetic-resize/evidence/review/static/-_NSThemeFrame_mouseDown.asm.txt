@@ -1,0 +1,27 @@
+
+/Users/barut/macOS-API-Research/snapshots/27.2-26B123-arm64e/Binaries/AppKit:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+000000018a663fbc <-[NSThemeFrame mouseDown:]>:
+18a663fbc: d503237f    	pacibsp
+18a663fc0: d100c3ff    	sub	sp, sp, #0x30
+18a663fc4: a9014ff4    	stp	x20, x19, [sp, #0x10]
+18a663fc8: a9027bfd    	stp	x29, x30, [sp, #0x20]
+18a663fcc: 910083fd    	add	x29, sp, #0x20
+18a663fd0: aa0203f3    	mov	x19, x2
+18a663fd4: aa0003f4    	mov	x20, x0
+18a663fd8: 9567c712    	bl	0x190055c20 [handleMouseDown:] <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44b2920>
+18a663fdc: 37000120    	tbnz	w0, #0x0, 0x18a664000 <-[NSThemeFrame mouseDown:]+0x44>
+18a663fe0: f02b0828    	adrp	x8, 0x1e076a000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ab959251>
+18a663fe4: f9472108    	ldr	x8, [x8, #0xe40]
+18a663fe8: a90023f4    	stp	x20, x8, [sp]
+18a663fec: d0352228    	adrp	x8, 0x1f4aa9000 <__NSHitTestResultReportingScope+0x5f3d268>
+18a663ff0: 9112b101    	add	x1, x8, #0x4ac
+18a663ff4: 910003e0    	mov	x0, sp
+18a663ff8: aa1303e2    	mov	x2, x19
+18a663ffc: 956aa399    	bl	0x19010ce60 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569b60>
+18a664000: a9427bfd    	ldp	x29, x30, [sp, #0x20]
+18a664004: a9414ff4    	ldp	x20, x19, [sp, #0x10]
+18a664008: 9100c3ff    	add	sp, sp, #0x30
+18a66400c: d65f0fff    	retab

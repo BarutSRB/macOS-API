@@ -1,0 +1,12 @@
+1d30f7b34	ldrh w9,[x0]
+1d30f7b38	ldr x10,[x0, #0x8]
+1d30f7b3c	ldrb w11,[x0, #0x10]
+1d30f7b40	ldrb w12,[x0, #0x28]
+1d30f7b44	strh w9,[x8, #0x10]
+1d30f7b48	str x10,[x8, #0x18]
+1d30f7b4c	strb w11,[x8, #0x20]
+1d30f7b50	ldur q0,[x0, #0x18]
+1d30f7b54	stur q0,[x8, #0x28]
+1d30f7b58	strb w12,[x8, #0x38]
+1d30f7b5c	stp x1,x2,[x8]
+1d30f7b60	ret

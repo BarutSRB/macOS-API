@@ -1,0 +1,806 @@
+image: HIToolbox
+old: __Z20SetupForFlockingPileP14OpaqueCoreDragP7CALayer7CGPoint @ 0x18f0356c0 size 1212
+new: __Z20SetupForFlockingPileP14OpaqueCoreDragP7CALayer7CGPoint @ 0x18f03a790 size 1208
+kind: code token_delta: 43
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -23,5 +23,4 @@
+ ["BL", ["UNRESOLVED"]]
+ aa0003e1
+-f90007f3
+ aa1303e0
+ 52800002
+@@ -40,10 +39,10 @@
+ 52800204
+ ["BL", ["UNRESOLVED"]]
+-b4001d80
++b4001d60
+ aa0003f5
+ d280001b
+ ["LOAD", 4248829961, ["CONST", "__const", "333333333333d33f"]]
+ f9410be8
+-f940011a
++f9400119
+ 1e6c1008
+ ["ADDR", 2432696342, ["DATA?", "__AUTH_CONST", "__cfstring"]]
+@@ -51,14 +50,14 @@
+ f9000fe8
+ ["LOAD", 4248829952, ["CONST", "__const", "ec51b81e85ebb13f"]]
+-fd0003e0
+-d280001c
++fd0007e0
++d2800014
+ f9410be8
+ f9400108
+-eb1a011f
++eb19011f
+ 54000060
+ f9400be0
+ ["BL", ["UNRESOLVED"]]
+ f94107e8
+-f87c7917
++f8747917
+ aa1703e0
+ ["BL", ["UNRESOLVED"]]
+@@ -73,7 +72,7 @@
+ 6f00e401
+ 1f41240c
+-["LOAD", 4181721088, ["UNRESOLVED"]]
++aa1303e0
+ 4eac1d80
+-["BL", ["UNRESOLVED"]]
++["BL", ["FN", "__ZL27SetFlockTransactionDurationP14OpaqueCoreDragd", 0]]
+ aa1703e0
+ ["BL", ["UNRESOLVED"]]
+@@ -87,16 +86,16 @@
+ ["LOAD", 4181721096, ["UNRESOLVED"]]
+ 6d40010a
+-["B", ["SELF", 504]]
+-["BL", ["UNRESOLVED"]]
+-d29ae173
+-f2ae1473
+-f2c147b3
+-f2f47af3
+-9b537c08
++["B", ["SELF", 500]]
++["BL", ["UNRESOLVED"]]
++d29ae178
++f2ae1478
++f2c147b8
++f2f47af8
++9b587c08
+ 8b000108
+ 9346fd09
+ 8b48fd28
+-52800c94
+-9b148108
++52800c9a
++9b1a8108
+ 9e620100
+ fd400fef
+@@ -107,9 +106,9 @@
+ 1e61080a
+ ["BL", ["UNRESOLVED"]]
+-9b537c08
++9b587c08
+ 8b000108
+ 9346fd09
+ 8b48fd28
+-9b148108
++9b1a8108
+ 9e620100
+ 1e6f1800
+@@ -140,5 +139,5 @@
+ ["BL", ["UNRESOLVED"]]
+ 1e602168
+-5400030d
++540002ed
+ 910603e8
+ 6f00e400
+@@ -161,8 +160,7 @@
+ aa1703e0
+ ["BL", ["UNRESOLVED"]]
+-f94007e8
+-f9007517
+-["B", ["SELF", 852]]
+-91000773
++f9007677
++["B", ["SELF", 844]]
++91000778
+ f1000b7f
+ 54000b8c
+@@ -183,5 +181,5 @@
+ 1e7e1001
+ 1e612800
+-fd4003e1
++fd4007e1
+ 1e610800
+ 910203e8
+@@ -204,5 +202,5 @@
+ aa1703e0
+ ["BL", ["UNRESOLVED"]]
+-aa1303fb
++aa1803fb
+ 6f00e400
+ ad0303e0
+@@ -218,18 +216,18 @@
+ aa0003f8
+ f90013fb
+-aa1503f4
+-aa1a03f5
+-aa1903fb
++aa1303fa
++aa1503f3
++aa1903f5
+ f9402be8
+-f9400113
+-d280001a
++f940011c
++d280001b
+ f9402be8
+ f9400108
+-eb13011f
++eb1c011f
+ 54000060
+ aa1703e0
+ ["BL", ["UNRESOLVED"]]
+ f94027e8
+-f87a7919
++f87b7919
+ aa1903e0
+ ["BL", ["UNRESOLVED"]]
+@@ -243,5 +241,5 @@
+ aa1903e0
+ ["BL", ["UNRESOLVED"]]
+-9100075a
++9100077b
+ f1000718
+ 54fffd61
+@@ -253,16 +251,16 @@
+ aa0003f8
+ b5fffc60
+-aa1b03f9
+-aa1503fa
+-aa1403f5
++aa1503f9
++aa1303f5
++aa1a03f3
+ f94013fb
+-["B", ["SELF", 1080]]
+-6f00e400
+-aa1703e0
+-["BL", ["UNRESOLVED"]]
+-aa1303fb
+-9100079c
+-eb15039f
+-54ffe581
++["B", ["SELF", 1072]]
++6f00e400
++aa1703e0
++["BL", ["UNRESOLVED"]]
++aa1803fb
++91000694
++eb15029f
++54ffe5a1
+ 910803e2
+ 910b03e3
+@@ -271,5 +269,5 @@
+ ["BL", ["UNRESOLVED"]]
+ aa0003f5
+-b5ffe480
++b5ffe4a0
+ ["LOAD", 4181721088, ["UNRESOLVED"]]
+ ["BL", ["UNRESOLVED"]]
+
+== 26B5112a disassembly (extracted Binaries/HIToolbox) ==
+000000018f0356c0 <__Z20SetupForFlockingPileP14OpaqueCoreDragP7CALayer7CGPoint>:
+18f0356c0:     	pacibsp
+18f0356c4:     	stp	d15, d14, [sp, #-0xa0]!
+18f0356c8:     	stp	d13, d12, [sp, #0x10]
+18f0356cc:     	stp	d11, d10, [sp, #0x20]
+18f0356d0:     	stp	d9, d8, [sp, #0x30]
+18f0356d4:     	stp	x28, x27, [sp, #0x40]
+18f0356d8:     	stp	x26, x25, [sp, #0x50]
+18f0356dc:     	stp	x24, x23, [sp, #0x60]
+18f0356e0:     	stp	x22, x21, [sp, #0x70]
+18f0356e4:     	stp	x20, x19, [sp, #0x80]
+18f0356e8:     	stp	x29, x30, [sp, #0x90]
+18f0356ec:     	add	x29, sp, #0x90
+18f0356f0:     	sub	sp, sp, #0x350
+18f0356f4:     	mov	x20, x1
+18f0356f8:     	mov	x19, x0
+18f0356fc:     	adrp	x8, 0x1e01c8000 <_objc_msgSend$zone+0x51091840>
+18f035700:     	ldr	x8, [x8, #0x8a8]
+18f035704:     	ldr	x8, [x8]
+18f035708:     	stur	x8, [x29, #-0xa0]
+18f03570c:     	bl	0x190102dd0 <_objc_msgSend$zone+0xfcc610>
+18f035710:     	str	d0, [sp, #0x38]
+18f035714:     	ldr	x0, [x19, #0xe0]
+18f035718:     	adrp	x2, 0x1e2ea1000 <_ShowHideProcess+0x1ae04ff16>
+18f03571c:     	add	x2, x2, #0xf20
+18f035720:     	bl	0x19008cd50 <_objc_msgSend$zone+0xf56590>
+18f035724:     	mov	x1, x0
+18f035728:     	str	x19, [sp, #0x8]
+18f03572c:     	mov	x0, x19
+18f035730:     	mov	w2, #0x0                ; =0
+18f035734:     	bl	0x18f034df4 <__ZL12MasterOffsetP14OpaqueCoreDragP21CoreDragDraggingLayerb>
+18f035738:     	stp	d1, d0, [sp, #0x28]
+18f03573c:     	adrp	x25, 0x1e0175000 <_objc_msgSend$zone+0x5103e840>
+18f035740:     	ldr	x0, [x25, #0xfb0]
+18f035744:     	bl	0x190044820 <_objc_msgSend$zone+0xf0e060>
+18f035748:     	movi.2d	v0, #0000000000000000
+18f03574c:     	stp	q0, q0, [sp, #0x220]
+18f035750:     	stp	q0, q0, [sp, #0x200]
+18f035754:     	mov	x0, x20
+18f035758:     	bl	0x1900860c0 <_objc_msgSend$zone+0xf4f900>
+18f03575c:     	add	x2, sp, #0x200
+18f035760:     	add	x3, sp, #0x2c0
+18f035764:     	str	x0, [sp, #0x10]
+18f035768:     	mov	w4, #0x10               ; =16
+18f03576c:     	bl	0x19004b470 <_objc_msgSend$zone+0xf14cb0>
+18f035770:     	cbz	x0, 0x18f035b20 <__Z20SetupForFlockingPileP14OpaqueCoreDragP7CALayer7CGPoint+0x460>
+18f035774:     	mov	x21, x0
+18f035778:     	mov	x27, #0x0               ; =0
+18f03577c:     	adrp	x8, 0x18f0f6000 <__ZZL30CopyMenuWindowShadowParametersP10WindowDatahhE15sMenuShadowSpec+0x10>
+18f035780:     	ldr	d9, [x8, #0x2d0]
+18f035784:     	ldr	x8, [sp, #0x210]
+18f035788:     	ldr	x26, [x8]
+18f03578c:     	fmov	d8, #0.50000000
+18f035790:     	adrp	x22, 0x1e2e8d000 <_ShowHideProcess+0x1ae03bf16>
+18f035794:     	add	x22, x22, #0x880
+18f035798:     	mov	x8, #0x4049000000000000 ; =4632233691727265792
+18f03579c:     	str	x8, [sp, #0x18]
+18f0357a0:     	adrp	x8, 0x18f0f2000 <__ZZ22_ThemeImageMapToActualE8mapTable+0x4698>
+18f0357a4:     	ldr	d0, [x8, #0x750]
+18f0357a8:     	str	d0, [sp]
+18f0357ac:     	mov	x28, #0x0               ; =0
+18f0357b0:     	ldr	x8, [sp, #0x210]
+18f0357b4:     	ldr	x8, [x8]
+18f0357b8:     	cmp	x8, x26
+18f0357bc:     	b.eq	0x18f0357c8 <__Z20SetupForFlockingPileP14OpaqueCoreDragP7CALayer7CGPoint+0x108>
+18f0357c0:     	ldr	x0, [sp, #0x10]
+18f0357c4:     	bl	0x19010cd70 <_objc_msgSend$zone+0xfd65b0>
+18f0357c8:     	ldr	x8, [sp, #0x208]
+18f0357cc:     	ldr	x23, [x8, x28, lsl #3]
+18f0357d0:     	mov	x0, x23
+18f0357d4:     	bl	0x19008f3f0 <_objc_msgSend$zone+0xf58c30>
+18f0357d8:     	fcmp	d0, #0.0
+18f0357dc:     	mov.16b	v12, v9
+18f0357e0:     	b.gt	0x18f035800 <__Z20SetupForFlockingPileP14OpaqueCoreDragP7CALayer7CGPoint+0x140>
+18f0357e4:     	bl	0x19010d2c0 <_objc_msgSend$zone+0xfd6b00>
+18f0357e8:     	and	x8, x0, #0xf
+18f0357ec:     	ucvtf	d0, x8
+18f0357f0:     	fmov	d1, #15.00000000
+18f0357f4:     	fdiv	d0, d0, d1
+18f0357f8:     	movi.2d	v1, #0000000000000000
+18f0357fc:     	fmadd	d12, d0, d1, d9
+18f035800:     	ldr	x0, [x25, #0xfb0]
+18f035804:     	mov.16b	v0, v12
+18f035808:     	bl	0x190073460 <_objc_msgSend$zone+0xf3cca0>
+18f03580c:     	mov	x0, x23
+18f035810:     	bl	0x1900455a0 <_objc_msgSend$zone+0xf0ede0>
+18f035814:     	mov.16b	v14, v2
+18f035818:     	mov.16b	v13, v3
+18f03581c:     	mov	x0, x23
+18f035820:     	bl	0x19008f3f0 <_objc_msgSend$zone+0xf58c30>
+18f035824:     	mov.16b	v11, v0
+18f035828:     	fcmp	d0, #0.0
+18f03582c:     	b.le	0x18f035840 <__Z20SetupForFlockingPileP14OpaqueCoreDragP7CALayer7CGPoint+0x180>
+18f035830:     	adrp	x8, 0x1e0160000 <_objc_msgSend$zone+0x51029840>
+18f035834:     	ldr	x8, [x8, #0xdb0]
+18f035838:     	ldp	d10, d0, [x8]
+18f03583c:     	b	0x18f0358b8 <__Z20SetupForFlockingPileP14OpaqueCoreDragP7CALayer7CGPoint+0x1f8>
+18f035840:     	bl	0x19010d2c0 <_objc_msgSend$zone+0xfd6b00>
+18f035844:     	mov	x19, #0xd70b            ; =55051
+18f035848:     	movk	x19, #0x70a3, lsl #16
+18f03584c:     	movk	x19, #0xa3d, lsl #32
+18f035850:     	movk	x19, #0xa3d7, lsl #48
+18f035854:     	smulh	x8, x0, x19
+18f035858:     	add	x8, x8, x0
+18f03585c:     	asr	x9, x8, #6
+18f035860:     	add	x8, x9, x8, lsr #63
+18f035864:     	mov	w20, #0x64              ; =100
+18f035868:     	msub	x8, x8, x20, x0
+18f03586c:     	scvtf	d0, x8
+18f035870:     	ldr	d15, [sp, #0x18]
+18f035874:     	fdiv	d0, d0, d15
+18f035878:     	fmov	d8, #-1.00000000
+18f03587c:     	fadd	d0, d0, d8
+18f035880:     	fmov	d1, #6.00000000
+18f035884:     	fmul	d10, d0, d1
+18f035888:     	bl	0x19010d2c0 <_objc_msgSend$zone+0xfd6b00>
+18f03588c:     	smulh	x8, x0, x19
+18f035890:     	add	x8, x8, x0
+18f035894:     	asr	x9, x8, #6
+18f035898:     	add	x8, x9, x8, lsr #63
+18f03589c:     	msub	x8, x8, x20, x0
+18f0358a0:     	scvtf	d0, x8
+18f0358a4:     	fdiv	d0, d0, d15
+18f0358a8:     	fadd	d0, d0, d8
+18f0358ac:     	fmov	d8, #0.50000000
+18f0358b0:     	fmov	d1, #6.00000000
+18f0358b4:     	fmul	d0, d0, d1
+18f0358b8:     	ldr	d1, [sp, #0x30]
+18f0358bc:     	fadd	d1, d1, d10
+18f0358c0:     	fmadd	d14, d14, d8, d1
+18f0358c4:     	ldr	d1, [sp, #0x28]
+18f0358c8:     	fadd	d0, d1, d0
+18f0358cc:     	fmsub	d13, d13, d8, d0
+18f0358d0:     	mov	x0, x23
+18f0358d4:     	mov.16b	v0, v12
+18f0358d8:     	bl	0x190073460 <_objc_msgSend$zone+0xf3cca0>
+18f0358dc:     	ldr	d0, [sp, #0x38]
+18f0358e0:     	fadd	d0, d0, d12
+18f0358e4:     	mov	x0, x23
+18f0358e8:     	bl	0x1900d1620 <_objc_msgSend$zone+0xf9ae60>
+18f0358ec:     	mov	x0, x23
+18f0358f0:     	mov.16b	v0, v14
+18f0358f4:     	mov.16b	v1, v13
+18f0358f8:     	bl	0x1900d1640 <_objc_msgSend$zone+0xf9ae80>
+18f0358fc:     	mov	x0, x23
+18f035900:     	bl	0x190066960 <_objc_msgSend$zone+0xf301a0>
+18f035904:     	mov	x0, x23
+18f035908:     	bl	0x1900d1630 <_objc_msgSend$zone+0xf9ae70>
+18f03590c:     	fcmp	d11, #0.0
+18f035910:     	b.le	0x18f035970 <__Z20SetupForFlockingPileP14OpaqueCoreDragP7CALayer7CGPoint+0x2b0>
+18f035914:     	add	x8, sp, #0x180
+18f035918:     	movi.2d	v0, #0000000000000000
+18f03591c:     	movi.2d	v1, #0000000000000000
+18f035920:     	movi.2d	v2, #0000000000000000
+18f035924:     	fmov	d3, #1.00000000
+18f035928:     	bl	0x190102c10 <_objc_msgSend$zone+0xfcc450>
+18f03592c:     	ldp	q0, q1, [sp, #0x1c0]
+18f035930:     	stp	q0, q1, [sp, #0x140]
+18f035934:     	ldp	q0, q1, [sp, #0x1e0]
+18f035938:     	stp	q0, q1, [sp, #0x160]
+18f03593c:     	ldp	q0, q1, [sp, #0x180]
+18f035940:     	stp	q0, q1, [sp, #0x100]
+18f035944:     	ldp	q0, q1, [sp, #0x1a0]
+18f035948:     	stp	q0, q1, [sp, #0x120]
+18f03594c:     	add	x2, sp, #0x100
+18f035950:     	mov	x0, x23
+18f035954:     	bl	0x1900805f0 <_objc_msgSend$zone+0xf49e30>
+18f035958:     	fmov	s0, #1.00000000
+18f03595c:     	mov	x0, x23
+18f035960:     	bl	0x19007b5d0 <_objc_msgSend$zone+0xf44e10>
+18f035964:     	ldr	x8, [sp, #0x8]
+18f035968:     	str	x23, [x8, #0xe8]
+18f03596c:     	b	0x18f035a14 <__Z20SetupForFlockingPileP14OpaqueCoreDragP7CALayer7CGPoint+0x354>
+18f035970:     	add	x19, x27, #0x1
+18f035974:     	cmp	x27, #0x2
+18f035978:     	b.gt	0x18f035ae8 <__Z20SetupForFlockingPileP14OpaqueCoreDragP7CALayer7CGPoint+0x428>
+18f03597c:     	bl	0x19010d2c0 <_objc_msgSend$zone+0xfd6b00>
+18f035980:     	mov	x8, #0xd70b             ; =55051
+18f035984:     	movk	x8, #0x70a3, lsl #16
+18f035988:     	movk	x8, #0xa3d, lsl #32
+18f03598c:     	movk	x8, #0xa3d7, lsl #48
+18f035990:     	smulh	x8, x0, x8
+18f035994:     	add	x8, x8, x0
+18f035998:     	asr	x9, x8, #6
+18f03599c:     	add	x8, x9, x8, lsr #63
+18f0359a0:     	mov	w9, #0x64               ; =100
+18f0359a4:     	msub	x8, x8, x9, x0
+18f0359a8:     	scvtf	d0, x8
+18f0359ac:     	ldr	d1, [sp, #0x18]
+18f0359b0:     	fdiv	d0, d0, d1
+18f0359b4:     	fmov	d1, #-1.00000000
+18f0359b8:     	fadd	d0, d0, d1
+18f0359bc:     	ldr	d1, [sp]
+18f0359c0:     	fmul	d0, d0, d1
+18f0359c4:     	add	x8, sp, #0x80
+18f0359c8:     	movi.2d	v1, #0000000000000000
+18f0359cc:     	movi.2d	v2, #0000000000000000
+18f0359d0:     	fmov	d3, #1.00000000
+18f0359d4:     	bl	0x190102c10 <_objc_msgSend$zone+0xfcc450>
+18f0359d8:     	ldp	q0, q1, [sp, #0xc0]
+18f0359dc:     	stp	q0, q1, [sp, #0x140]
+18f0359e0:     	ldp	q0, q1, [sp, #0xe0]
+18f0359e4:     	stp	q0, q1, [sp, #0x160]
+18f0359e8:     	ldp	q0, q1, [sp, #0x80]
+18f0359ec:     	stp	q0, q1, [sp, #0x100]
+18f0359f0:     	ldp	q0, q1, [sp, #0xa0]
+18f0359f4:     	stp	q0, q1, [sp, #0x120]
+18f0359f8:     	add	x2, sp, #0x100
+18f0359fc:     	mov	x0, x23
+18f035a00:     	bl	0x1900805f0 <_objc_msgSend$zone+0xf49e30>
+18f035a04:     	fmov	s0, #0.50000000
+18f035a08:     	mov	x0, x23
+18f035a0c:     	bl	0x19007b5d0 <_objc_msgSend$zone+0xf44e10>
+18f035a10:     	mov	x27, x19
+18f035a14:     	movi.2d	v0, #0000000000000000
+18f035a18:     	stp	q0, q0, [sp, #0x60]
+18f035a1c:     	stp	q0, q0, [sp, #0x40]
+18f035a20:     	mov	x0, x23
+18f035a24:     	bl	0x1900d0690 <_objc_msgSend$zone+0xf99ed0>
+18f035a28:     	mov	x23, x0
+18f035a2c:     	add	x2, sp, #0x40
+18f035a30:     	add	x3, sp, #0x240
+18f035a34:     	mov	w4, #0x10               ; =16
+18f035a38:     	bl	0x19004b470 <_objc_msgSend$zone+0xf14cb0>
+18f035a3c:     	cbz	x0, 0x18f035af8 <__Z20SetupForFlockingPileP14OpaqueCoreDragP7CALayer7CGPoint+0x438>
+18f035a40:     	mov	x24, x0
+18f035a44:     	str	x27, [sp, #0x20]
+18f035a48:     	mov	x20, x21
+18f035a4c:     	mov	x21, x26
+18f035a50:     	mov	x27, x25
+18f035a54:     	ldr	x8, [sp, #0x50]
+18f035a58:     	ldr	x19, [x8]
+18f035a5c:     	mov	x26, #0x0               ; =0
+18f035a60:     	ldr	x8, [sp, #0x50]
+18f035a64:     	ldr	x8, [x8]
+18f035a68:     	cmp	x8, x19
+18f035a6c:     	b.eq	0x18f035a78 <__Z20SetupForFlockingPileP14OpaqueCoreDragP7CALayer7CGPoint+0x3b8>
+18f035a70:     	mov	x0, x23
+18f035a74:     	bl	0x19010cd70 <_objc_msgSend$zone+0xfd65b0>
+18f035a78:     	ldr	x8, [sp, #0x48]
+18f035a7c:     	ldr	x25, [x8, x26, lsl #3]
+18f035a80:     	mov	x0, x25
+18f035a84:     	bl	0x190065040 <_objc_msgSend$zone+0xf2e880>
+18f035a88:     	mov	x2, x22
+18f035a8c:     	bl	0x19005e8f0 <_objc_msgSend$zone+0xf28130>
+18f035a90:     	tbnz	w0, #0x0, 0x18f035aa0 <__Z20SetupForFlockingPileP14OpaqueCoreDragP7CALayer7CGPoint+0x3e0>
+18f035a94:     	mov	x0, x25
+18f035a98:     	bl	0x1900d0fc0 <_objc_msgSend$zone+0xf9a800>
+18f035a9c:     	tbnz	w0, #0x0, 0x18f035aac <__Z20SetupForFlockingPileP14OpaqueCoreDragP7CALayer7CGPoint+0x3ec>
+18f035aa0:     	fmov	s0, #1.00000000
+18f035aa4:     	mov	x0, x25
+18f035aa8:     	bl	0x19007b5d0 <_objc_msgSend$zone+0xf44e10>
+18f035aac:     	add	x26, x26, #0x1
+18f035ab0:     	subs	x24, x24, #0x1
+18f035ab4:     	b.ne	0x18f035a60 <__Z20SetupForFlockingPileP14OpaqueCoreDragP7CALayer7CGPoint+0x3a0>
+18f035ab8:     	add	x2, sp, #0x40
+18f035abc:     	add	x3, sp, #0x240
+18f035ac0:     	mov	x0, x23
+18f035ac4:     	mov	w4, #0x10               ; =16
+18f035ac8:     	bl	0x19004b470 <_objc_msgSend$zone+0xf14cb0>
+18f035acc:     	mov	x24, x0
+18f035ad0:     	cbnz	x0, 0x18f035a5c <__Z20SetupForFlockingPileP14OpaqueCoreDragP7CALayer7CGPoint+0x39c>
+18f035ad4:     	mov	x25, x27
+18f035ad8:     	mov	x26, x21
+18f035adc:     	mov	x21, x20
+18f035ae0:     	ldr	x27, [sp, #0x20]
+18f035ae4:     	b	0x18f035af8 <__Z20SetupForFlockingPileP14OpaqueCoreDragP7CALayer7CGPoint+0x438>
+18f035ae8:     	movi.2d	v0, #0000000000000000
+18f035aec:     	mov	x0, x23
+18f035af0:     	bl	0x19007b5d0 <_objc_msgSend$zone+0xf44e10>
+18f035af4:     	mov	x27, x19
+18f035af8:     	add	x28, x28, #0x1
+18f035afc:     	cmp	x28, x21
+18f035b00:     	b.ne	0x18f0357b0 <__Z20SetupForFlockingPileP14OpaqueCoreDragP7CALayer7CGPoint+0xf0>
+18f035b04:     	add	x2, sp, #0x200
+18f035b08:     	add	x3, sp, #0x2c0
+18f035b0c:     	ldr	x0, [sp, #0x10]
+18f035b10:     	mov	w4, #0x10               ; =16
+18f035b14:     	bl	0x19004b470 <_objc_msgSend$zone+0xf14cb0>
+18f035b18:     	mov	x21, x0
+18f035b1c:     	cbnz	x0, 0x18f0357ac <__Z20SetupForFlockingPileP14OpaqueCoreDragP7CALayer7CGPoint+0xec>
+18f035b20:     	ldr	x0, [x25, #0xfb0]
+18f035b24:     	bl	0x190048c70 <_objc_msgSend$zone+0xf124b0>
+18f035b28:     	ldr	x0, [x25, #0xfb0]
+18f035b2c:     	bl	0x190053ba0 <_objc_msgSend$zone+0xf1d3e0>
+18f035b30:     	ldur	x8, [x29, #-0xa0]
+18f035b34:     	adrp	x9, 0x1e01c8000 <_objc_msgSend$zone+0x51091840>
+18f035b38:     	ldr	x9, [x9, #0x8a8]
+18f035b3c:     	ldr	x9, [x9]
+18f035b40:     	cmp	x9, x8
+18f035b44:     	b.ne	0x18f035b78 <__Z20SetupForFlockingPileP14OpaqueCoreDragP7CALayer7CGPoint+0x4b8>
+18f035b48:     	add	sp, sp, #0x350
+18f035b4c:     	ldp	x29, x30, [sp, #0x90]
+18f035b50:     	ldp	x20, x19, [sp, #0x80]
+18f035b54:     	ldp	x22, x21, [sp, #0x70]
+18f035b58:     	ldp	x24, x23, [sp, #0x60]
+18f035b5c:     	ldp	x26, x25, [sp, #0x50]
+18f035b60:     	ldp	x28, x27, [sp, #0x40]
+18f035b64:     	ldp	d9, d8, [sp, #0x30]
+18f035b68:     	ldp	d11, d10, [sp, #0x20]
+18f035b6c:     	ldp	d13, d12, [sp, #0x10]
+18f035b70:     	ldp	d15, d14, [sp], #0xa0
+18f035b74:     	retab
+18f035b78:     	bl	0x1900f9ac0 <_objc_msgSend$zone+0xfc3300>
+
+== 26B118 disassembly (extracted Binaries/HIToolbox) ==
+000000018f03a790 <__Z20SetupForFlockingPileP14OpaqueCoreDragP7CALayer7CGPoint>:
+18f03a790:     	pacibsp
+18f03a794:     	stp	d15, d14, [sp, #-0xa0]!
+18f03a798:     	stp	d13, d12, [sp, #0x10]
+18f03a79c:     	stp	d11, d10, [sp, #0x20]
+18f03a7a0:     	stp	d9, d8, [sp, #0x30]
+18f03a7a4:     	stp	x28, x27, [sp, #0x40]
+18f03a7a8:     	stp	x26, x25, [sp, #0x50]
+18f03a7ac:     	stp	x24, x23, [sp, #0x60]
+18f03a7b0:     	stp	x22, x21, [sp, #0x70]
+18f03a7b4:     	stp	x20, x19, [sp, #0x80]
+18f03a7b8:     	stp	x29, x30, [sp, #0x90]
+18f03a7bc:     	add	x29, sp, #0x90
+18f03a7c0:     	sub	sp, sp, #0x350
+18f03a7c4:     	mov	x20, x1
+18f03a7c8:     	mov	x19, x0
+18f03a7cc:     	adrp	x8, 0x1e01c4000 <_objc_msgSend$zone+0x510873e0>
+18f03a7d0:     	ldr	x8, [x8, #0x920]
+18f03a7d4:     	ldr	x8, [x8]
+18f03a7d8:     	stur	x8, [x29, #-0xa0]
+18f03a7dc:     	bl	0x190102de0 <_objc_msgSend$zone+0xfc61c0>
+18f03a7e0:     	str	d0, [sp, #0x38]
+18f03a7e4:     	ldr	x0, [x19, #0xe0]
+18f03a7e8:     	adrp	x2, 0x1e2e99000 <_ShowHideProcess+0x1adef2e65>
+18f03a7ec:     	add	x2, x2, #0xc70
+18f03a7f0:     	bl	0x19008cdd0 <_objc_msgSend$zone+0xf501b0>
+18f03a7f4:     	mov	x1, x0
+18f03a7f8:     	mov	x0, x19
+18f03a7fc:     	mov	w2, #0x0                ; =0
+18f03a800:     	bl	0x18f039e44 <__ZL12MasterOffsetP14OpaqueCoreDragP21CoreDragDraggingLayerb>
+18f03a804:     	stp	d1, d0, [sp, #0x28]
+18f03a808:     	adrp	x8, 0x1e0171000 <_objc_msgSend$zone+0x510343e0>
+18f03a80c:     	ldr	x0, [x8, #0xf50]
+18f03a810:     	bl	0x190044830 <_objc_msgSend$zone+0xf07c10>
+18f03a814:     	movi.2d	v0, #0000000000000000
+18f03a818:     	stp	q0, q0, [sp, #0x220]
+18f03a81c:     	stp	q0, q0, [sp, #0x200]
+18f03a820:     	mov	x0, x20
+18f03a824:     	bl	0x190086140 <_objc_msgSend$zone+0xf49520>
+18f03a828:     	add	x2, sp, #0x200
+18f03a82c:     	add	x3, sp, #0x2c0
+18f03a830:     	str	x0, [sp, #0x10]
+18f03a834:     	mov	w4, #0x10               ; =16
+18f03a838:     	bl	0x19004b480 <_objc_msgSend$zone+0xf0e860>
+18f03a83c:     	cbz	x0, 0x18f03abe8 <__Z20SetupForFlockingPileP14OpaqueCoreDragP7CALayer7CGPoint+0x458>
+18f03a840:     	mov	x21, x0
+18f03a844:     	mov	x27, #0x0               ; =0
+18f03a848:     	adrp	x8, 0x18f0fc000 <__ZZL20CopyWindowDragShapesP10WindowDataPPK9__HIShapeS4_E14kWindowTitleID+0x10>
+18f03a84c:     	ldr	d9, [x8, #0x190]
+18f03a850:     	ldr	x8, [sp, #0x210]
+18f03a854:     	ldr	x25, [x8]
+18f03a858:     	fmov	d8, #0.50000000
+18f03a85c:     	adrp	x22, 0x1e2e85000 <_ShowHideProcess+0x1adedee65>
+18f03a860:     	add	x22, x22, #0x550
+18f03a864:     	mov	x8, #0x4049000000000000 ; =4632233691727265792
+18f03a868:     	str	x8, [sp, #0x18]
+18f03a86c:     	adrp	x8, 0x18f0f8000 <__ZZ22_ThemeImageMapToActualE8mapTable+0x47d8>
+18f03a870:     	ldr	d0, [x8, #0x610]
+18f03a874:     	str	d0, [sp, #0x8]
+18f03a878:     	mov	x20, #0x0               ; =0
+18f03a87c:     	ldr	x8, [sp, #0x210]
+18f03a880:     	ldr	x8, [x8]
+18f03a884:     	cmp	x8, x25
+18f03a888:     	b.eq	0x18f03a894 <__Z20SetupForFlockingPileP14OpaqueCoreDragP7CALayer7CGPoint+0x104>
+18f03a88c:     	ldr	x0, [sp, #0x10]
+18f03a890:     	bl	0x19010cd80 <_objc_msgSend$zone+0xfd0160>
+18f03a894:     	ldr	x8, [sp, #0x208]
+18f03a898:     	ldr	x23, [x8, x20, lsl #3]
+18f03a89c:     	mov	x0, x23
+18f03a8a0:     	bl	0x19008f470 <_objc_msgSend$zone+0xf52850>
+18f03a8a4:     	fcmp	d0, #0.0
+18f03a8a8:     	mov.16b	v12, v9
+18f03a8ac:     	b.gt	0x18f03a8cc <__Z20SetupForFlockingPileP14OpaqueCoreDragP7CALayer7CGPoint+0x13c>
+18f03a8b0:     	bl	0x19010d2d0 <_objc_msgSend$zone+0xfd06b0>
+18f03a8b4:     	and	x8, x0, #0xf
+18f03a8b8:     	ucvtf	d0, x8
+18f03a8bc:     	fmov	d1, #15.00000000
+18f03a8c0:     	fdiv	d0, d0, d1
+18f03a8c4:     	movi.2d	v1, #0000000000000000
+18f03a8c8:     	fmadd	d12, d0, d1, d9
+18f03a8cc:     	mov	x0, x19
+18f03a8d0:     	mov.16b	v0, v12
+18f03a8d4:     	bl	0x18f03a2fc <__ZL27SetFlockTransactionDurationP14OpaqueCoreDragd>
+18f03a8d8:     	mov	x0, x23
+18f03a8dc:     	bl	0x1900455b0 <_objc_msgSend$zone+0xf08990>
+18f03a8e0:     	mov.16b	v14, v2
+18f03a8e4:     	mov.16b	v13, v3
+18f03a8e8:     	mov	x0, x23
+18f03a8ec:     	bl	0x19008f470 <_objc_msgSend$zone+0xf52850>
+18f03a8f0:     	mov.16b	v11, v0
+18f03a8f4:     	fcmp	d0, #0.0
+18f03a8f8:     	b.le	0x18f03a90c <__Z20SetupForFlockingPileP14OpaqueCoreDragP7CALayer7CGPoint+0x17c>
+18f03a8fc:     	adrp	x8, 0x1e015c000 <_objc_msgSend$zone+0x5101f3e0>
+18f03a900:     	ldr	x8, [x8, #0xdc0]
+18f03a904:     	ldp	d10, d0, [x8]
+18f03a908:     	b	0x18f03a984 <__Z20SetupForFlockingPileP14OpaqueCoreDragP7CALayer7CGPoint+0x1f4>
+18f03a90c:     	bl	0x19010d2d0 <_objc_msgSend$zone+0xfd06b0>
+18f03a910:     	mov	x24, #0xd70b            ; =55051
+18f03a914:     	movk	x24, #0x70a3, lsl #16
+18f03a918:     	movk	x24, #0xa3d, lsl #32
+18f03a91c:     	movk	x24, #0xa3d7, lsl #48
+18f03a920:     	smulh	x8, x0, x24
+18f03a924:     	add	x8, x8, x0
+18f03a928:     	asr	x9, x8, #6
+18f03a92c:     	add	x8, x9, x8, lsr #63
+18f03a930:     	mov	w26, #0x64              ; =100
+18f03a934:     	msub	x8, x8, x26, x0
+18f03a938:     	scvtf	d0, x8
+18f03a93c:     	ldr	d15, [sp, #0x18]
+18f03a940:     	fdiv	d0, d0, d15
+18f03a944:     	fmov	d8, #-1.00000000
+18f03a948:     	fadd	d0, d0, d8
+18f03a94c:     	fmov	d1, #6.00000000
+18f03a950:     	fmul	d10, d0, d1
+18f03a954:     	bl	0x19010d2d0 <_objc_msgSend$zone+0xfd06b0>
+18f03a958:     	smulh	x8, x0, x24
+18f03a95c:     	add	x8, x8, x0
+18f03a960:     	asr	x9, x8, #6
+18f03a964:     	add	x8, x9, x8, lsr #63
+18f03a968:     	msub	x8, x8, x26, x0
+18f03a96c:     	scvtf	d0, x8
+18f03a970:     	fdiv	d0, d0, d15
+18f03a974:     	fadd	d0, d0, d8
+18f03a978:     	fmov	d8, #0.50000000
+18f03a97c:     	fmov	d1, #6.00000000
+18f03a980:     	fmul	d0, d0, d1
+18f03a984:     	ldr	d1, [sp, #0x30]
+18f03a988:     	fadd	d1, d1, d10
+18f03a98c:     	fmadd	d14, d14, d8, d1
+18f03a990:     	ldr	d1, [sp, #0x28]
+18f03a994:     	fadd	d0, d1, d0
+18f03a998:     	fmsub	d13, d13, d8, d0
+18f03a99c:     	mov	x0, x23
+18f03a9a0:     	mov.16b	v0, v12
+18f03a9a4:     	bl	0x1900734a0 <_objc_msgSend$zone+0xf36880>
+18f03a9a8:     	ldr	d0, [sp, #0x38]
+18f03a9ac:     	fadd	d0, d0, d12
+18f03a9b0:     	mov	x0, x23
+18f03a9b4:     	bl	0x1900d16a0 <_objc_msgSend$zone+0xf94a80>
+18f03a9b8:     	mov	x0, x23
+18f03a9bc:     	mov.16b	v0, v14
+18f03a9c0:     	mov.16b	v1, v13
+18f03a9c4:     	bl	0x1900d16c0 <_objc_msgSend$zone+0xf94aa0>
+18f03a9c8:     	mov	x0, x23
+18f03a9cc:     	bl	0x190066990 <_objc_msgSend$zone+0xf29d70>
+18f03a9d0:     	mov	x0, x23
+18f03a9d4:     	bl	0x1900d16b0 <_objc_msgSend$zone+0xf94a90>
+18f03a9d8:     	fcmp	d11, #0.0
+18f03a9dc:     	b.le	0x18f03aa38 <__Z20SetupForFlockingPileP14OpaqueCoreDragP7CALayer7CGPoint+0x2a8>
+18f03a9e0:     	add	x8, sp, #0x180
+18f03a9e4:     	movi.2d	v0, #0000000000000000
+18f03a9e8:     	movi.2d	v1, #0000000000000000
+18f03a9ec:     	movi.2d	v2, #0000000000000000
+18f03a9f0:     	fmov	d3, #1.00000000
+18f03a9f4:     	bl	0x190102c20 <_objc_msgSend$zone+0xfc6000>
+18f03a9f8:     	ldp	q0, q1, [sp, #0x1c0]
+18f03a9fc:     	stp	q0, q1, [sp, #0x140]
+18f03aa00:     	ldp	q0, q1, [sp, #0x1e0]
+18f03aa04:     	stp	q0, q1, [sp, #0x160]
+18f03aa08:     	ldp	q0, q1, [sp, #0x180]
+18f03aa0c:     	stp	q0, q1, [sp, #0x100]
+18f03aa10:     	ldp	q0, q1, [sp, #0x1a0]
+18f03aa14:     	stp	q0, q1, [sp, #0x120]
+18f03aa18:     	add	x2, sp, #0x100
+18f03aa1c:     	mov	x0, x23
+18f03aa20:     	bl	0x190080660 <_objc_msgSend$zone+0xf43a40>
+18f03aa24:     	fmov	s0, #1.00000000
+18f03aa28:     	mov	x0, x23
+18f03aa2c:     	bl	0x19007b620 <_objc_msgSend$zone+0xf3ea00>
+18f03aa30:     	str	x23, [x19, #0xe8]
+18f03aa34:     	b	0x18f03aadc <__Z20SetupForFlockingPileP14OpaqueCoreDragP7CALayer7CGPoint+0x34c>
+18f03aa38:     	add	x24, x27, #0x1
+18f03aa3c:     	cmp	x27, #0x2
+18f03aa40:     	b.gt	0x18f03abb0 <__Z20SetupForFlockingPileP14OpaqueCoreDragP7CALayer7CGPoint+0x420>
+18f03aa44:     	bl	0x19010d2d0 <_objc_msgSend$zone+0xfd06b0>
+18f03aa48:     	mov	x8, #0xd70b             ; =55051
+18f03aa4c:     	movk	x8, #0x70a3, lsl #16
+18f03aa50:     	movk	x8, #0xa3d, lsl #32
+18f03aa54:     	movk	x8, #0xa3d7, lsl #48
+18f03aa58:     	smulh	x8, x0, x8
+18f03aa5c:     	add	x8, x8, x0
+18f03aa60:     	asr	x9, x8, #6
+18f03aa64:     	add	x8, x9, x8, lsr #63
+18f03aa68:     	mov	w9, #0x64               ; =100
+18f03aa6c:     	msub	x8, x8, x9, x0
+18f03aa70:     	scvtf	d0, x8
+18f03aa74:     	ldr	d1, [sp, #0x18]
+18f03aa78:     	fdiv	d0, d0, d1
+18f03aa7c:     	fmov	d1, #-1.00000000
+18f03aa80:     	fadd	d0, d0, d1
+18f03aa84:     	ldr	d1, [sp, #0x8]
+18f03aa88:     	fmul	d0, d0, d1
+18f03aa8c:     	add	x8, sp, #0x80
+18f03aa90:     	movi.2d	v1, #0000000000000000
+18f03aa94:     	movi.2d	v2, #0000000000000000
+18f03aa98:     	fmov	d3, #1.00000000
+18f03aa9c:     	bl	0x190102c20 <_objc_msgSend$zone+0xfc6000>
+18f03aaa0:     	ldp	q0, q1, [sp, #0xc0]
+18f03aaa4:     	stp	q0, q1, [sp, #0x140]
+18f03aaa8:     	ldp	q0, q1, [sp, #0xe0]
+18f03aaac:     	stp	q0, q1, [sp, #0x160]
+18f03aab0:     	ldp	q0, q1, [sp, #0x80]
+18f03aab4:     	stp	q0, q1, [sp, #0x100]
+18f03aab8:     	ldp	q0, q1, [sp, #0xa0]
+18f03aabc:     	stp	q0, q1, [sp, #0x120]
+18f03aac0:     	add	x2, sp, #0x100
+18f03aac4:     	mov	x0, x23
+18f03aac8:     	bl	0x190080660 <_objc_msgSend$zone+0xf43a40>
+18f03aacc:     	fmov	s0, #0.50000000
+18f03aad0:     	mov	x0, x23
+18f03aad4:     	bl	0x19007b620 <_objc_msgSend$zone+0xf3ea00>
+18f03aad8:     	mov	x27, x24
+18f03aadc:     	movi.2d	v0, #0000000000000000
+18f03aae0:     	stp	q0, q0, [sp, #0x60]
+18f03aae4:     	stp	q0, q0, [sp, #0x40]
+18f03aae8:     	mov	x0, x23
+18f03aaec:     	bl	0x1900d0710 <_objc_msgSend$zone+0xf93af0>
+18f03aaf0:     	mov	x23, x0
+18f03aaf4:     	add	x2, sp, #0x40
+18f03aaf8:     	add	x3, sp, #0x240
+18f03aafc:     	mov	w4, #0x10               ; =16
+18f03ab00:     	bl	0x19004b480 <_objc_msgSend$zone+0xf0e860>
+18f03ab04:     	cbz	x0, 0x18f03abc0 <__Z20SetupForFlockingPileP14OpaqueCoreDragP7CALayer7CGPoint+0x430>
+18f03ab08:     	mov	x24, x0
+18f03ab0c:     	str	x27, [sp, #0x20]
+18f03ab10:     	mov	x26, x19
+18f03ab14:     	mov	x19, x21
+18f03ab18:     	mov	x21, x25
+18f03ab1c:     	ldr	x8, [sp, #0x50]
+18f03ab20:     	ldr	x28, [x8]
+18f03ab24:     	mov	x27, #0x0               ; =0
+18f03ab28:     	ldr	x8, [sp, #0x50]
+18f03ab2c:     	ldr	x8, [x8]
+18f03ab30:     	cmp	x8, x28
+18f03ab34:     	b.eq	0x18f03ab40 <__Z20SetupForFlockingPileP14OpaqueCoreDragP7CALayer7CGPoint+0x3b0>
+18f03ab38:     	mov	x0, x23
+18f03ab3c:     	bl	0x19010cd80 <_objc_msgSend$zone+0xfd0160>
+18f03ab40:     	ldr	x8, [sp, #0x48]
+18f03ab44:     	ldr	x25, [x8, x27, lsl #3]
+18f03ab48:     	mov	x0, x25
+18f03ab4c:     	bl	0x190065070 <_objc_msgSend$zone+0xf28450>
+18f03ab50:     	mov	x2, x22
+18f03ab54:     	bl	0x19005e920 <_objc_msgSend$zone+0xf21d00>
+18f03ab58:     	tbnz	w0, #0x0, 0x18f03ab68 <__Z20SetupForFlockingPileP14OpaqueCoreDragP7CALayer7CGPoint+0x3d8>
+18f03ab5c:     	mov	x0, x25
+18f03ab60:     	bl	0x1900d1040 <_objc_msgSend$zone+0xf94420>
+18f03ab64:     	tbnz	w0, #0x0, 0x18f03ab74 <__Z20SetupForFlockingPileP14OpaqueCoreDragP7CALayer7CGPoint+0x3e4>
+18f03ab68:     	fmov	s0, #1.00000000
+18f03ab6c:     	mov	x0, x25
+18f03ab70:     	bl	0x19007b620 <_objc_msgSend$zone+0xf3ea00>
+18f03ab74:     	add	x27, x27, #0x1
+18f03ab78:     	subs	x24, x24, #0x1
+18f03ab7c:     	b.ne	0x18f03ab28 <__Z20SetupForFlockingPileP14OpaqueCoreDragP7CALayer7CGPoint+0x398>
+18f03ab80:     	add	x2, sp, #0x40
+18f03ab84:     	add	x3, sp, #0x240
+18f03ab88:     	mov	x0, x23
+18f03ab8c:     	mov	w4, #0x10               ; =16
+18f03ab90:     	bl	0x19004b480 <_objc_msgSend$zone+0xf0e860>
+18f03ab94:     	mov	x24, x0
+18f03ab98:     	cbnz	x0, 0x18f03ab24 <__Z20SetupForFlockingPileP14OpaqueCoreDragP7CALayer7CGPoint+0x394>
+18f03ab9c:     	mov	x25, x21
+18f03aba0:     	mov	x21, x19
+18f03aba4:     	mov	x19, x26
+18f03aba8:     	ldr	x27, [sp, #0x20]
+18f03abac:     	b	0x18f03abc0 <__Z20SetupForFlockingPileP14OpaqueCoreDragP7CALayer7CGPoint+0x430>
+18f03abb0:     	movi.2d	v0, #0000000000000000
+18f03abb4:     	mov	x0, x23
+18f03abb8:     	bl	0x19007b620 <_objc_msgSend$zone+0xf3ea00>
+18f03abbc:     	mov	x27, x24
+18f03abc0:     	add	x20, x20, #0x1
+18f03abc4:     	cmp	x20, x21
+18f03abc8:     	b.ne	0x18f03a87c <__Z20SetupForFlockingPileP14OpaqueCoreDragP7CALayer7CGPoint+0xec>
+18f03abcc:     	add	x2, sp, #0x200
+18f03abd0:     	add	x3, sp, #0x2c0
+18f03abd4:     	ldr	x0, [sp, #0x10]
+18f03abd8:     	mov	w4, #0x10               ; =16
+18f03abdc:     	bl	0x19004b480 <_objc_msgSend$zone+0xf0e860>
+18f03abe0:     	mov	x21, x0
+18f03abe4:     	cbnz	x0, 0x18f03a878 <__Z20SetupForFlockingPileP14OpaqueCoreDragP7CALayer7CGPoint+0xe8>
+18f03abe8:     	adrp	x19, 0x1e0171000 <_objc_msgSend$zone+0x510343e0>
+18f03abec:     	ldr	x0, [x19, #0xf50]
+18f03abf0:     	bl	0x190048c80 <_objc_msgSend$zone+0xf0c060>
+18f03abf4:     	ldr	x0, [x19, #0xf50]
+18f03abf8:     	bl	0x190053bc0 <_objc_msgSend$zone+0xf16fa0>
+18f03abfc:     	ldur	x8, [x29, #-0xa0]
+18f03ac00:     	adrp	x9, 0x1e01c4000 <_objc_msgSend$zone+0x510873e0>
+18f03ac04:     	ldr	x9, [x9, #0x920]
+18f03ac08:     	ldr	x9, [x9]
+18f03ac0c:     	cmp	x9, x8
+18f03ac10:     	b.ne	0x18f03ac44 <__Z20SetupForFlockingPileP14OpaqueCoreDragP7CALayer7CGPoint+0x4b4>
+18f03ac14:     	add	sp, sp, #0x350
+18f03ac18:     	ldp	x29, x30, [sp, #0x90]
+18f03ac1c:     	ldp	x20, x19, [sp, #0x80]
+18f03ac20:     	ldp	x22, x21, [sp, #0x70]
+18f03ac24:     	ldp	x24, x23, [sp, #0x60]
+18f03ac28:     	ldp	x26, x25, [sp, #0x50]
+18f03ac2c:     	ldp	x28, x27, [sp, #0x40]
+18f03ac30:     	ldp	d9, d8, [sp, #0x30]
+18f03ac34:     	ldp	d11, d10, [sp, #0x20]
+18f03ac38:     	ldp	d13, d12, [sp, #0x10]
+18f03ac3c:     	ldp	d15, d14, [sp], #0xa0
+18f03ac40:     	retab
+18f03ac44:     	bl	0x1900f9ac0 <_objc_msgSend$zone+0xfbcea0>

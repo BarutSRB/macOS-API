@@ -1,0 +1,519 @@
+
+/Users/barut/macOS-API-Research/snapshots/27.2-26B123-arm64e/Binaries/SkyLight:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+00000001827621e4 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx>:
+1827621e4: d503237f    	pacibsp
+1827621e8: a9be4ff4    	stp	x20, x19, [sp, #-0x20]!
+1827621ec: a9017bfd    	stp	x29, x30, [sp, #0x10]
+1827621f0: 910043fd    	add	x29, sp, #0x10
+1827621f4: aa0203f4    	mov	x20, x2
+1827621f8: aa0003f3    	mov	x19, x0
+1827621fc: 7101503f    	cmp	w1, #0x54
+182762200: 540001ec    	b.gt	0x18276223c <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x58>
+182762204: 51009c30    	sub	w16, w1, #0x27
+182762208: 7100521f    	cmp	w16, #0x14
+18276220c: 54000e08    	b.hi	0x1827623cc <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1e8>
+182762210: f100521f    	cmp	x16, #0x14
+182762214: 9a9f9210    	csel	x16, x16, xzr, ls
+182762218: d0fffa31    	adrp	x17, 0x1826a8000 <_displayConfigFinalizedProc+0x2e24>
+18276221c: 910c3231    	add	x17, x17, #0x30c
+182762220: b8b07a30    	ldrsw	x16, [x17, x16, lsl #2]
+182762224: 10000011    	adr	x17, 0x182762224 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x40>
+182762228: 8b100230    	add	x16, x17, x16
+18276222c: d61f0200    	br	x16
+182762230: 93d48288    	ror	x8, x20, #0x20
+182762234: f8074268    	stur	x8, [x19, #0x74]
+182762238: 14000062    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+18276223c: 7101a03f    	cmp	w1, #0x68
+182762240: 540001ad    	b.le	0x182762274 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x90>
+182762244: 7102303f    	cmp	w1, #0x8c
+182762248: 540003ad    	b.le	0x1827622bc <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0xd8>
+18276224c: 7102943f    	cmp	w1, #0xa5
+182762250: 5400046c    	b.gt	0x1827622dc <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0xf8>
+182762254: 7102343f    	cmp	w1, #0x8d
+182762258: 54000a20    	b.eq	0x18276239c <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1b8>
+18276225c: 7102483f    	cmp	w1, #0x92
+182762260: 54000b61    	b.ne	0x1827623cc <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1e8>
+182762264: f9407268    	ldr	x8, [x19, #0xe0]
+182762268: b4000ec8    	cbz	x8, 0x182762440 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x25c>
+18276226c: b9001114    	str	w20, [x8, #0x10]
+182762270: 14000054    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+182762274: 7101943f    	cmp	w1, #0x65
+182762278: 5400012c    	b.gt	0x18276229c <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0xb8>
+18276227c: 7101543f    	cmp	w1, #0x55
+182762280: 54000860    	b.eq	0x18276238c <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1a8>
+182762284: 71015c3f    	cmp	w1, #0x57
+182762288: 540007a0    	b.eq	0x18276237c <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x198>
+18276228c: 7101943f    	cmp	w1, #0x65
+182762290: 540009e1    	b.ne	0x1827623cc <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1e8>
+182762294: b9005674    	str	w20, [x19, #0x54]
+182762298: 1400004a    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+18276229c: 7101983f    	cmp	w1, #0x66
+1827622a0: 540007a0    	b.eq	0x182762394 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1b0>
+1827622a4: 71019c3f    	cmp	w1, #0x67
+1827622a8: 540006e0    	b.eq	0x182762384 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1a0>
+1827622ac: 7101a03f    	cmp	w1, #0x68
+1827622b0: 540008e1    	b.ne	0x1827623cc <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1e8>
+1827622b4: 39019e74    	strb	w20, [x19, #0x67]
+1827622b8: 14000042    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+1827622bc: 7101a43f    	cmp	w1, #0x69
+1827622c0: 540007e0    	b.eq	0x1827623bc <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1d8>
+1827622c4: 7101a83f    	cmp	w1, #0x6a
+1827622c8: 54000760    	b.eq	0x1827623b4 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1d0>
+1827622cc: 7101ac3f    	cmp	w1, #0x6b
+1827622d0: 540007e1    	b.ne	0x1827623cc <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1e8>
+1827622d4: 7901b674    	strh	w20, [x19, #0xda]
+1827622d8: 1400003a    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+1827622dc: 7102983f    	cmp	w1, #0xa6
+1827622e0: 54000620    	b.eq	0x1827623a4 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1c0>
+1827622e4: 7102a43f    	cmp	w1, #0xa9
+1827622e8: 54000721    	b.ne	0x1827623cc <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1e8>
+1827622ec: f9407268    	ldr	x8, [x19, #0xe0]
+1827622f0: b4000b28    	cbz	x8, 0x182762454 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x270>
+1827622f4: f9001d14    	str	x20, [x8, #0x38]
+1827622f8: 14000032    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+1827622fc: b9004274    	str	w20, [x19, #0x40]
+182762300: 14000030    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+182762304: b9000674    	str	w20, [x19, #0x4]
+182762308: 1400002e    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+18276230c: b9005274    	str	w20, [x19, #0x50]
+182762310: 1400002c    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+182762314: b9004e74    	str	w20, [x19, #0x4c]
+182762318: 1400002a    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+18276231c: b9003e74    	str	w20, [x19, #0x3c]
+182762320: 14000028    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+182762324: b9004a74    	str	w20, [x19, #0x48]
+182762328: 14000026    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+18276232c: b9007274    	str	w20, [x19, #0x70]
+182762330: 14000024    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+182762334: b9006274    	str	w20, [x19, #0x60]
+182762338: 14000022    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+18276233c: 79000674    	strh	w20, [x19, #0x2]
+182762340: 14000020    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+182762344: b9405668    	ldr	w8, [x19, #0x54]
+182762348: 370803c8    	tbnz	w8, #0x1, 0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+18276234c: f9002e74    	str	x20, [x19, #0x58]
+182762350: 321f0108    	orr	w8, w8, #0x2
+182762354: b9005668    	str	w8, [x19, #0x54]
+182762358: 1400001a    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+18276235c: 79000274    	strh	w20, [x19]
+182762360: 14000018    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+182762364: f9001a74    	str	x20, [x19, #0x30]
+182762368: 14000016    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+18276236c: b9003a74    	str	w20, [x19, #0x38]
+182762370: 14000014    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+182762374: b9000a74    	str	w20, [x19, #0x8]
+182762378: 14000012    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+18276237c: f9003674    	str	x20, [x19, #0x68]
+182762380: 14000010    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+182762384: 39019a74    	strb	w20, [x19, #0x66]
+182762388: 1400000e    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+18276238c: b9007e74    	str	w20, [x19, #0x7c]
+182762390: 1400000c    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+182762394: 7900ca74    	strh	w20, [x19, #0x64]
+182762398: 1400000a    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+18276239c: b900ea74    	str	w20, [x19, #0xe8]
+1827623a0: 14000008    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+1827623a4: f9407268    	ldr	x8, [x19, #0xe0]
+1827623a8: b4000428    	cbz	x8, 0x18276242c <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x248>
+1827623ac: f9002114    	str	x20, [x8, #0x40]
+1827623b0: 14000004    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+1827623b4: 7901b274    	strh	w20, [x19, #0xd8]
+1827623b8: 14000002    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+1827623bc: b9008274    	str	w20, [x19, #0x80]
+1827623c0: a9417bfd    	ldp	x29, x30, [sp, #0x10]
+1827623c4: a8c24ff4    	ldp	x20, x19, [sp], #0x20
+1827623c8: d65f0fff    	retab
+1827623cc: b9400a68    	ldr	w8, [x19, #0x8]
+1827623d0: 51000510    	sub	w16, w8, #0x1
+1827623d4: 71007a1f    	cmp	w16, #0x1e
+1827623d8: 54ffff48    	b.hi	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+1827623dc: f1007a1f    	cmp	x16, #0x1e
+1827623e0: 9a9f9210    	csel	x16, x16, xzr, ls
+1827623e4: d0fffa31    	adrp	x17, 0x1826a8000 <_displayConfigFinalizedProc+0x2e24>
+1827623e8: 910d8231    	add	x17, x17, #0x360
+1827623ec: b8b07a30    	ldrsw	x16, [x17, x16, lsl #2]
+1827623f0: 10000011    	adr	x17, 0x1827623f0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x20c>
+1827623f4: 8b100230    	add	x16, x17, x16
+1827623f8: d61f0200    	br	x16
+1827623fc: 7100183f    	cmp	w1, #0x6
+182762400: 5400034d    	b.le	0x182762468 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x284>
+182762404: 71016c3f    	cmp	w1, #0x5b
+182762408: 54000bcc    	b.gt	0x182762580 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x39c>
+18276240c: 7101643f    	cmp	w1, #0x59
+182762410: 5400128c    	b.gt	0x182762660 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x47c>
+182762414: 71001c3f    	cmp	w1, #0x7
+182762418: 54001a60    	b.eq	0x182762764 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x580>
+18276241c: 7101643f    	cmp	w1, #0x59
+182762420: 54001b61    	b.ne	0x18276278c <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x5a8>
+182762424: 39022274    	strb	w20, [x19, #0x88]
+182762428: 17ffffe6    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+18276242c: b4fffcb4    	cbz	x20, 0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+182762430: 97fce97a    	bl	0x18269ca18 <_CGSEventAppendixCreate>
+182762434: f9007260    	str	x0, [x19, #0xe0]
+182762438: f9002014    	str	x20, [x0, #0x40]
+18276243c: 17ffffe1    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+182762440: 34fffc14    	cbz	w20, 0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+182762444: 97fce975    	bl	0x18269ca18 <_CGSEventAppendixCreate>
+182762448: f9007260    	str	x0, [x19, #0xe0]
+18276244c: b9001014    	str	w20, [x0, #0x10]
+182762450: 17ffffdc    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+182762454: b4fffb74    	cbz	x20, 0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+182762458: 97fce970    	bl	0x18269ca18 <_CGSEventAppendixCreate>
+18276245c: f9007260    	str	x0, [x19, #0xe0]
+182762460: f9001c14    	str	x20, [x0, #0x38]
+182762464: 17ffffd7    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+182762468: 7100083f    	cmp	w1, #0x2
+18276246c: 540009ad    	b.le	0x1827625a0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x3bc>
+182762470: 7100103f    	cmp	w1, #0x4
+182762474: 54000e4c    	b.gt	0x18276263c <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x458>
+182762478: 71000c3f    	cmp	w1, #0x3
+18276247c: 540016c0    	b.eq	0x182762754 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x570>
+182762480: 7100103f    	cmp	w1, #0x4
+182762484: 54001841    	b.ne	0x18276278c <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x5a8>
+182762488: 140000a9    	b	0x18276272c <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x548>
+18276248c: 51025428    	sub	w8, w1, #0x95
+182762490: 71003d1f    	cmp	w8, #0xf
+182762494: 54001022    	b.hs	0x182762698 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x4b4>
+182762498: aa1303e0    	mov	x0, x19
+18276249c: aa0803e1    	mov	x1, x8
+1827624a0: aa1403e2    	mov	x2, x20
+1827624a4: a9417bfd    	ldp	x29, x30, [sp, #0x10]
+1827624a8: a8c24ff4    	ldp	x20, x19, [sp], #0x20
+1827624ac: d50323ff    	autibsp
+1827624b0: ca1e07d0    	eor	x16, x30, x30, lsl #1
+1827624b4: b6f00050    	tbz	x16, #0x3e, 0x1827624bc <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x2d8>
+1827624b8: d4388e20    	brk	#0xc471
+1827624bc: 17fe3dd8    	b	0x1826f1c1c <_SLSEventRecordSetCompoundInt>
+1827624c0: 51010030    	sub	w16, w1, #0x40
+1827624c4: 71002e1f    	cmp	w16, #0xb
+1827624c8: 54fff7c8    	b.hi	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+1827624cc: f1002e1f    	cmp	x16, #0xb
+1827624d0: 9a9f9210    	csel	x16, x16, xzr, ls
+1827624d4: d0fffa31    	adrp	x17, 0x1826a8000 <_displayConfigFinalizedProc+0x2e24>
+1827624d8: 9111a231    	add	x17, x17, #0x468
+1827624dc: b8b07a30    	ldrsw	x16, [x17, x16, lsl #2]
+1827624e0: 10000011    	adr	x17, 0x1827624e0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x2fc>
+1827624e4: 8b100230    	add	x16, x17, x16
+1827624e8: d61f0200    	br	x16
+1827624ec: 79011274    	strh	w20, [x19, #0x88]
+1827624f0: 17ffffb4    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+1827624f4: 5101b830    	sub	w16, w1, #0x6e
+1827624f8: 71008a1f    	cmp	w16, #0x22
+1827624fc: 54001a28    	b.hi	0x182762840 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x65c>
+182762500: f1008a1f    	cmp	x16, #0x22
+182762504: 9a9f9210    	csel	x16, x16, xzr, ls
+182762508: d0fffa31    	adrp	x17, 0x1826a8000 <_displayConfigFinalizedProc+0x2e24>
+18276250c: 910f7231    	add	x17, x17, #0x3dc
+182762510: b8b07a30    	ldrsw	x16, [x17, x16, lsl #2]
+182762514: 10000011    	adr	x17, 0x182762514 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x330>
+182762518: 8b100230    	add	x16, x17, x16
+18276251c: d61f0200    	br	x16
+182762520: 9e220280    	scvtf	s0, x20
+182762524: bd00a660    	str	s0, [x19, #0xa4]
+182762528: 17ffffa6    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+18276252c: 7100f43f    	cmp	w1, #0x3d
+182762530: 5400066c    	b.gt	0x1827625fc <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x418>
+182762534: 7100f03f    	cmp	w1, #0x3c
+182762538: 540017c0    	b.eq	0x182762830 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x64c>
+18276253c: 7100f43f    	cmp	w1, #0x3d
+182762540: 54fff401    	b.ne	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+182762544: b9008e74    	str	w20, [x19, #0x8c]
+182762548: f9005274    	str	x20, [x19, #0xa0]
+18276254c: 17ffff9d    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+182762550: 7101343f    	cmp	w1, #0x4d
+182762554: 5400060d    	b.le	0x182762614 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x430>
+182762558: 7101403f    	cmp	w1, #0x50
+18276255c: 54000ecc    	b.gt	0x182762734 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x550>
+182762560: 7101383f    	cmp	w1, #0x4e
+182762564: 54001ae0    	b.eq	0x1827628c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x6dc>
+182762568: 71013c3f    	cmp	w1, #0x4f
+18276256c: 54000e00    	b.eq	0x18276272c <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x548>
+182762570: 7101403f    	cmp	w1, #0x50
+182762574: 54fff261    	b.ne	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+182762578: 39025e74    	strb	w20, [x19, #0x97]
+18276257c: 17ffff91    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+182762580: 7102a43f    	cmp	w1, #0xa9
+182762584: 540007ac    	b.gt	0x182762678 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x494>
+182762588: 7101703f    	cmp	w1, #0x5c
+18276258c: 54000f00    	b.eq	0x18276276c <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x588>
+182762590: 7101b03f    	cmp	w1, #0x6c
+182762594: 54000fc1    	b.ne	0x18276278c <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x5a8>
+182762598: b900c674    	str	w20, [x19, #0xc4]
+18276259c: 17ffff89    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+1827625a0: 34001481    	cbz	w1, 0x182762830 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x64c>
+1827625a4: 7100043f    	cmp	w1, #0x1
+1827625a8: 54001aa0    	b.eq	0x1827628fc <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x718>
+1827625ac: 7100083f    	cmp	w1, #0x2
+1827625b0: 54000ee1    	b.ne	0x18276278c <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x5a8>
+1827625b4: 39024274    	strb	w20, [x19, #0x90]
+1827625b8: 17ffff82    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+1827625bc: 71017c3f    	cmp	w1, #0x5f
+1827625c0: 5400092c    	b.gt	0x1827626e4 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x500>
+1827625c4: 71015c3f    	cmp	w1, #0x57
+1827625c8: 5400106c    	b.gt	0x1827627d4 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x5f0>
+1827625cc: 7100303f    	cmp	w1, #0xc
+1827625d0: 5400146c    	b.gt	0x18276285c <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x678>
+1827625d4: 71002c3f    	cmp	w1, #0xb
+1827625d8: 54001d40    	b.eq	0x182762980 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x79c>
+1827625dc: 7100303f    	cmp	w1, #0xc
+1827625e0: 54ffef01    	b.ne	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+1827625e4: 79011674    	strh	w20, [x19, #0x8a]
+1827625e8: 53103e88    	lsl	w8, w20, #16
+1827625ec: b9009668    	str	w8, [x19, #0x94]
+1827625f0: 531d7288    	lsl	w8, w20, #3
+1827625f4: b900a268    	str	w8, [x19, #0xa0]
+1827625f8: 17ffff72    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+1827625fc: 7100f83f    	cmp	w1, #0x3e
+182762600: 54000d40    	b.eq	0x1827627a8 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x5c4>
+182762604: 7100fc3f    	cmp	w1, #0x3f
+182762608: 54ffedc1    	b.ne	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+18276260c: b9009674    	str	w20, [x19, #0x94]
+182762610: 17ffff6c    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+182762614: 7100243f    	cmp	w1, #0x9
+182762618: 54000d2d    	b.le	0x1827627bc <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x5d8>
+18276261c: 7100283f    	cmp	w1, #0xa
+182762620: 54001400    	b.eq	0x1827628a0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x6bc>
+182762624: 7101303f    	cmp	w1, #0x4c
+182762628: 54001160    	b.eq	0x182762854 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x670>
+18276262c: 7101343f    	cmp	w1, #0x4d
+182762630: 54ffec81    	b.ne	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+182762634: 79011e74    	strh	w20, [x19, #0x8e]
+182762638: 17ffff62    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+18276263c: 7100143f    	cmp	w1, #0x5
+182762640: 540008e0    	b.eq	0x18276275c <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x578>
+182762644: 7100183f    	cmp	w1, #0x6
+182762648: 54000a21    	b.ne	0x18276278c <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x5a8>
+18276264c: f100029f    	cmp	x20, #0x0
+182762650: b940ba68    	ldr	w8, [x19, #0xb8]
+182762654: 121f7908    	and	w8, w8, #0xfffffffe
+182762658: 1a880508    	cinc	w8, w8, ne
+18276265c: 140000e1    	b	0x1827629e0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x7fc>
+182762660: 7101683f    	cmp	w1, #0x5a
+182762664: 54000880    	b.eq	0x182762774 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x590>
+182762668: 71016c3f    	cmp	w1, #0x5b
+18276266c: 54000901    	b.ne	0x18276278c <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x5a8>
+182762670: b900be74    	str	w20, [x19, #0xbc]
+182762674: 17ffff53    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+182762678: 7102a83f    	cmp	w1, #0xaa
+18276267c: 54000800    	b.eq	0x18276277c <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x598>
+182762680: 7102ac3f    	cmp	w1, #0xab
+182762684: 54000841    	b.ne	0x18276278c <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x5a8>
+182762688: f9407268    	ldr	x8, [x19, #0xe0]
+18276268c: b40011e8    	cbz	x8, 0x1827628c8 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x6e4>
+182762690: b9004d14    	str	w20, [x8, #0x4c]
+182762694: 17ffff4b    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+182762698: 71018c3f    	cmp	w1, #0x63
+18276269c: 54000c2d    	b.le	0x182762820 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x63c>
+1827626a0: 7101903f    	cmp	w1, #0x64
+1827626a4: 540012a0    	b.eq	0x1827628f8 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x714>
+1827626a8: 7101e43f    	cmp	w1, #0x79
+1827626ac: 540012c0    	b.eq	0x182762904 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x720>
+1827626b0: 7101e83f    	cmp	w1, #0x7a
+1827626b4: 54ffe861    	b.ne	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+1827626b8: 79013674    	strh	w20, [x19, #0x9a]
+1827626bc: 17ffff41    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+1827626c0: 91022260    	add	x0, x19, #0x88
+1827626c4: aa1403e2    	mov	x2, x20
+1827626c8: a9417bfd    	ldp	x29, x30, [sp, #0x10]
+1827626cc: a8c24ff4    	ldp	x20, x19, [sp], #0x20
+1827626d0: d50323ff    	autibsp
+1827626d4: ca1e07d0    	eor	x16, x30, x30, lsl #1
+1827626d8: b6f00050    	tbz	x16, #0x3e, 0x1827626e0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x4fc>
+1827626dc: d4388e20    	brk	#0xc471
+1827626e0: 140004f2    	b	0x182763aa8 <__ZL26setTabletPointIntegerValueR19_CGSTabletPointData12CGEventFieldx>
+1827626e4: 71018c3f    	cmp	w1, #0x63
+1827626e8: 5400086c    	b.gt	0x1827627f4 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x610>
+1827626ec: 7101843f    	cmp	w1, #0x61
+1827626f0: 54000c0c    	b.gt	0x182762870 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x68c>
+1827626f4: 7101803f    	cmp	w1, #0x60
+1827626f8: 540005e0    	b.eq	0x1827627b4 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x5d0>
+1827626fc: 7101843f    	cmp	w1, #0x61
+182762700: 54ffe601    	b.ne	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+182762704: 14000012    	b	0x18276274c <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x568>
+182762708: 91022260    	add	x0, x19, #0x88
+18276270c: aa1403e2    	mov	x2, x20
+182762710: a9417bfd    	ldp	x29, x30, [sp, #0x10]
+182762714: a8c24ff4    	ldp	x20, x19, [sp], #0x20
+182762718: d50323ff    	autibsp
+18276271c: ca1e07d0    	eor	x16, x30, x30, lsl #1
+182762720: b6f00050    	tbz	x16, #0x3e, 0x182762728 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x544>
+182762724: d4388e20    	brk	#0xc471
+182762728: 14000505    	b	0x182763b3c <__ZL30setTabletProximityIntegerValueR23_CGSTabletProximityData12CGEventFieldx>
+18276272c: 79012a74    	strh	w20, [x19, #0x94]
+182762730: 17ffff24    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+182762734: 7101443f    	cmp	w1, #0x51
+182762738: 54000a80    	b.eq	0x182762888 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x6a4>
+18276273c: 7101fc3f    	cmp	w1, #0x7f
+182762740: 540003a0    	b.eq	0x1827627b4 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x5d0>
+182762744: 7102003f    	cmp	w1, #0x80
+182762748: 54ffe3c1    	b.ne	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+18276274c: b900a274    	str	w20, [x19, #0xa0]
+182762750: 17ffff1c    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+182762754: 39024674    	strb	w20, [x19, #0x91]
+182762758: 17ffff1a    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+18276275c: 79012e74    	strh	w20, [x19, #0x96]
+182762760: 17ffff18    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+182762764: 39024a74    	strb	w20, [x19, #0x92]
+182762768: 17ffff16    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+18276276c: b900c274    	str	w20, [x19, #0xc0]
+182762770: 17ffff14    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+182762774: 39022674    	strb	w20, [x19, #0x89]
+182762778: 17ffff12    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+18276277c: f9407268    	ldr	x8, [x19, #0xe0]
+182762780: b4000ae8    	cbz	x8, 0x1827628dc <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x6f8>
+182762784: b9004914    	str	w20, [x8, #0x48]
+182762788: 17ffff0e    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+18276278c: 39424a68    	ldrb	w8, [x19, #0x92]
+182762790: 7100091f    	cmp	w8, #0x2
+182762794: 54000ae0    	b.eq	0x1827628f0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x70c>
+182762798: 7100051f    	cmp	w8, #0x1
+18276279c: 54ffe121    	b.ne	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+1827627a0: 91026260    	add	x0, x19, #0x98
+1827627a4: 17ffffc8    	b	0x1827626c4 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x4e0>
+1827627a8: b9009274    	str	w20, [x19, #0x90]
+1827627ac: f9004e74    	str	x20, [x19, #0x98]
+1827627b0: 17ffff04    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+1827627b4: b9009e74    	str	w20, [x19, #0x9c]
+1827627b8: 17ffff02    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+1827627bc: 7100203f    	cmp	w1, #0x8
+1827627c0: 54000380    	b.eq	0x182762830 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x64c>
+1827627c4: 7100243f    	cmp	w1, #0x9
+1827627c8: 54ffdfc1    	b.ne	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+1827627cc: 79012274    	strh	w20, [x19, #0x90]
+1827627d0: 17fffefc    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+1827627d4: 7101743f    	cmp	w1, #0x5d
+1827627d8: 540005cc    	b.gt	0x182762890 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x6ac>
+1827627dc: 7101603f    	cmp	w1, #0x58
+1827627e0: 54000dc0    	b.eq	0x182762998 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x7b4>
+1827627e4: 7101743f    	cmp	w1, #0x5d
+1827627e8: 54ffdec1    	b.ne	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+1827627ec: b9009274    	str	w20, [x19, #0x90]
+1827627f0: 17fffef4    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+1827627f4: 7102203f    	cmp	w1, #0x88
+1827627f8: 5400058c    	b.gt	0x1827628a8 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x6c4>
+1827627fc: 7101903f    	cmp	w1, #0x64
+182762800: 540000c0    	b.eq	0x182762818 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x634>
+182762804: 7101ec3f    	cmp	w1, #0x7b
+182762808: 54ffddc1    	b.ne	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+18276280c: 12000e88    	and	w8, w20, #0xf
+182762810: b900b668    	str	w8, [x19, #0xb4]
+182762814: 17fffeeb    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+182762818: b900ae74    	str	w20, [x19, #0xac]
+18276281c: 17fffee9    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+182762820: 71014c3f    	cmp	w1, #0x53
+182762824: 54000060    	b.eq	0x182762830 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x64c>
+182762828: 71018c3f    	cmp	w1, #0x63
+18276282c: 54ffdca1    	b.ne	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+182762830: 79011674    	strh	w20, [x19, #0x8a]
+182762834: 17fffee3    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+182762838: b900b274    	str	w20, [x19, #0xb0]
+18276283c: 17fffee1    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+182762840: 7102903f    	cmp	w1, #0xa4
+182762844: 54000220    	b.eq	0x182762888 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x6a4>
+182762848: 7102943f    	cmp	w1, #0xa5
+18276284c: 54ffdba1    	b.ne	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+182762850: 1400000c    	b	0x182762880 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x69c>
+182762854: 79011a74    	strh	w20, [x19, #0x8c]
+182762858: 17fffeda    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+18276285c: 7100343f    	cmp	w1, #0xd
+182762860: 54000a80    	b.eq	0x1827629b0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x7cc>
+182762864: 7100383f    	cmp	w1, #0xe
+182762868: 54ffdac1    	b.ne	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+18276286c: 17ffff78    	b	0x18276264c <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x468>
+182762870: 7101883f    	cmp	w1, #0x62
+182762874: 540000a0    	b.eq	0x182762888 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x6a4>
+182762878: 71018c3f    	cmp	w1, #0x63
+18276287c: 54ffda21    	b.ne	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+182762880: b900aa74    	str	w20, [x19, #0xa8]
+182762884: 17fffecf    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+182762888: b900a674    	str	w20, [x19, #0xa4]
+18276288c: 17fffecd    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+182762890: 7101783f    	cmp	w1, #0x5e
+182762894: 54ffebc0    	b.eq	0x18276260c <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x428>
+182762898: 71017c3f    	cmp	w1, #0x5f
+18276289c: 54ffd921    	b.ne	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+1827628a0: b9009a74    	str	w20, [x19, #0x98]
+1827628a4: 17fffec7    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+1827628a8: 7102243f    	cmp	w1, #0x89
+1827628ac: 540008e0    	b.eq	0x1827629c8 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x7e4>
+1827628b0: 7102b43f    	cmp	w1, #0xad
+1827628b4: 54ffd861    	b.ne	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+1827628b8: b900b674    	str	w20, [x19, #0xb4]
+1827628bc: 17fffec1    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+1827628c0: 79012674    	strh	w20, [x19, #0x92]
+1827628c4: 17fffebf    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+1827628c8: 34ffd7d4    	cbz	w20, 0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+1827628cc: 97fce853    	bl	0x18269ca18 <_CGSEventAppendixCreate>
+1827628d0: f9007260    	str	x0, [x19, #0xe0]
+1827628d4: b9004c14    	str	w20, [x0, #0x4c]
+1827628d8: 17fffeba    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+1827628dc: 34ffd734    	cbz	w20, 0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+1827628e0: 97fce84e    	bl	0x18269ca18 <_CGSEventAppendixCreate>
+1827628e4: f9007260    	str	x0, [x19, #0xe0]
+1827628e8: b9004814    	str	w20, [x0, #0x48]
+1827628ec: 17fffeb5    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+1827628f0: 91026260    	add	x0, x19, #0x98
+1827628f4: 17ffff86    	b	0x18276270c <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x528>
+1827628f8: f9004a74    	str	x20, [x19, #0x90]
+1827628fc: b9008e74    	str	w20, [x19, #0x8c]
+182762900: 17fffeb0    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+182762904: 79013274    	strh	w20, [x19, #0x98]
+182762908: 17fffeae    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+18276290c: 9e220280    	scvtf	s0, x20
+182762910: bd00ae60    	str	s0, [x19, #0xac]
+182762914: 17fffeab    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+182762918: 39025a74    	strb	w20, [x19, #0x96]
+18276291c: 17fffea9    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+182762920: 9e220280    	scvtf	s0, x20
+182762924: bd00aa60    	str	s0, [x19, #0xa8]
+182762928: 17fffea6    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+18276292c: f100029f    	cmp	x20, #0x0
+182762930: 1a9f07e8    	cset	w8, ne
+182762934: 39025668    	strb	w8, [x19, #0x95]
+182762938: b4ffd454    	cbz	x20, 0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+18276293c: 528007c8    	mov	w8, #0x3e               ; =62
+182762940: b9008a68    	str	w8, [x19, #0x88]
+182762944: 17fffe9f    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+182762948: f100029f    	cmp	x20, #0x0
+18276294c: 1a9f07e8    	cset	w8, ne
+182762950: 39025268    	strb	w8, [x19, #0x94]
+182762954: 17fffe9b    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+182762958: 39028a74    	strb	w20, [x19, #0xa2]
+18276295c: 17fffe99    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+182762960: b9008a74    	str	w20, [x19, #0x88]
+182762964: 17fffe97    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+182762968: b900ce74    	str	w20, [x19, #0xcc]
+18276296c: 17fffe95    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+182762970: 79014274    	strh	w20, [x19, #0xa0]
+182762974: 17fffe93    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+182762978: b900ca74    	str	w20, [x19, #0xc8]
+18276297c: 17fffe91    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+182762980: 79011274    	strh	w20, [x19, #0x88]
+182762984: 53103e88    	lsl	w8, w20, #16
+182762988: b9009268    	str	w8, [x19, #0x90]
+18276298c: 531d7288    	lsl	w8, w20, #3
+182762990: b9009e68    	str	w8, [x19, #0x9c]
+182762994: 17fffe8b    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+182762998: b940ba68    	ldr	w8, [x19, #0xb8]
+18276299c: f100029f    	cmp	x20, #0x0
+1827629a0: 52800049    	mov	w9, #0x2                ; =2
+1827629a4: 1a8903e9    	csel	w9, wzr, w9, eq
+1827629a8: 121e7908    	and	w8, w8, #0xfffffffd
+1827629ac: 1400000c    	b	0x1827629dc <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x7f8>
+1827629b0: 79011a74    	strh	w20, [x19, #0x8c]
+1827629b4: 53103e88    	lsl	w8, w20, #16
+1827629b8: b9009a68    	str	w8, [x19, #0x98]
+1827629bc: 531d7288    	lsl	w8, w20, #3
+1827629c0: b900a668    	str	w8, [x19, #0xa4]
+1827629c4: 17fffe7f    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>
+1827629c8: b940ba68    	ldr	w8, [x19, #0xb8]
+1827629cc: f100029f    	cmp	x20, #0x0
+1827629d0: 52800089    	mov	w9, #0x4                ; =4
+1827629d4: 1a8903e9    	csel	w9, wzr, w9, eq
+1827629d8: 121d7908    	and	w8, w8, #0xfffffffb
+1827629dc: 2a090108    	orr	w8, w8, w9
+1827629e0: b900ba68    	str	w8, [x19, #0xb8]
+1827629e4: 17fffe77    	b	0x1827623c0 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx+0x1dc>

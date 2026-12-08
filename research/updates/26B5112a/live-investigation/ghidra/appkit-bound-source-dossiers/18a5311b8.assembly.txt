@@ -1,0 +1,54 @@
+18a5311b8: pacibsp
+18a5311bc: sub sp,sp,#0x40
+18a5311c0: stp x20,x19,[sp, #0x20]
+18a5311c4: stp x29,x30,[sp, #0x30]
+18a5311c8: add x29,sp,#0x30
+18a5311cc: mov x19,x0
+18a5311d0: adrp x8,0x1eb422000
+18a5311d4: ldrsw x8,[x8, #0xe08]
+18a5311d8: add x8,x0,x8
+18a5311dc: ldr x8,[x8]
+18a5311e0: ldrb w8,[x8, #0xfa]
+18a5311e4: tbnz w8,#0x5,0x18a531248
+18a5311e8: stp xzr,xzr,[sp, #0x10]
+18a5311ec: stp xzr,xzr,[sp]
+18a5311f0: add x2,sp,#0x10
+18a5311f4: mov x3,sp
+18a5311f8: mov x0,x19
+18a5311fc: bl 0x190015cd0
+18a531200: adrp x8,0x1eb422000
+18a531204: ldrsw x20,[x8, #0xe18]
+18a531208: add x8,x19,x20
+18a53120c: ldr x0,[x8]
+18a531210: adrp x8,0x1f58f6000
+18a531214: add x1,x8,#0x937
+18a531218: bl 0x19010ce90
+18a53121c: tbz w0,#0x0,0x18a531278
+18a531220: ldr x0,[x19, x20#0x0]
+18a531224: bl 0x190064120
+18a531228: mov v0.D[0x1],v1.D[0x0]
+18a53122c: ldr q1,[sp, #0x10]
+18a531230: fcmgt v2.2D,v1.2D,v0.2D
+18a531234: bit v0.16B,v1.16B,v2.16B
+18a531238: fcvtn v0.2S,v0.2D
+18a53123c: frintp v0.2S,v0.2S
+18a531240: fcvtl v0.2D,v0.2S
+18a531244: b 0x18a53127c
+18a531248: adrp x8,0x1f58f6000
+18a53124c: add x1,x8,#0x9c7
+18a531250: mov x0,x19
+18a531254: bl 0x19010cda0
+18a531258: ldp x29,x30,[sp, #0x30]
+18a53125c: ldp x20,x19,[sp, #0x20]
+18a531260: add sp,sp,#0x40
+18a531264: autibsp
+18a531268: eor x16,x30,x30, LSL #0x1
+18a53126c: tbz x16,#0x3e,0x18a531274
+18a531270: brk #0xc471
+18a531274: b 0x190084260
+18a531278: ldr q0,[sp, #0x10]
+18a53127c: dup d1,v0.D[0x1]
+18a531280: ldp x29,x30,[sp, #0x30]
+18a531284: ldp x20,x19,[sp, #0x20]
+18a531288: add sp,sp,#0x40
+18a53128c: retab

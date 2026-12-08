@@ -1,0 +1,42 @@
+
+/Users/barut/macOS-API-Research/snapshots/27.2-26B123-arm64e/Binaries/SkyLight:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+0000000182760ea0 <_SLEventCreateSourceFromEvent>:
+182760ea0: d503237f    	pacibsp
+182760ea4: a9be4ff4    	stp	x20, x19, [sp, #-0x20]!
+182760ea8: a9017bfd    	stp	x29, x30, [sp, #0x10]
+182760eac: 910043fd    	add	x29, sp, #0x10
+182760eb0: aa0003f3    	mov	x19, x0
+182760eb4: b4000360    	cbz	x0, 0x182760f20 <_SLEventCreateSourceFromEvent+0x80>
+182760eb8: f9400e68    	ldr	x8, [x19, #0x18]
+182760ebc: b4000328    	cbz	x8, 0x182760f20 <_SLEventCreateSourceFromEvent+0x80>
+182760ec0: b9401269    	ldr	w9, [x19, #0x10]
+182760ec4: 52928a6a    	mov	w10, #0x9453            ; =37971
+182760ec8: 72b5bc8a    	movk	w10, #0xade4, lsl #16
+182760ecc: 6b0a013f    	cmp	w9, w10
+182760ed0: 54000281    	b.ne	0x182760f20 <_SLEventCreateSourceFromEvent+0x80>
+182760ed4: b9406100    	ldr	w0, [x8, #0x60]
+182760ed8: 97ff08b0    	bl	0x182723198 <_SLEventSourceCreate>
+182760edc: b40001c0    	cbz	x0, 0x182760f14 <_SLEventCreateSourceFromEvent+0x74>
+182760ee0: f9400e68    	ldr	x8, [x19, #0x18]
+182760ee4: 3cc48100    	ldur	q0, [x8, #0x48]
+182760ee8: f9403509    	ldr	x9, [x8, #0x68]
+182760eec: 3cc58101    	ldur	q1, [x8, #0x58]
+182760ef0: 3c828001    	stur	q1, [x0, #0x28]
+182760ef4: f9001c09    	str	x9, [x0, #0x38]
+182760ef8: 3c818000    	stur	q0, [x0, #0x18]
+182760efc: 7d406800    	ldr	h0, [x0, #0x34]
+182760f00: 7e61d800    	ucvtf	d0, d0
+182760f04: f0002648    	adrp	x8, 0x182c2b000 <_type_layout_string 7PKGCore24WindowInteractionSessionC11OutputEventO23CommitDragMovementStateV+0x10>
+182760f08: fd41f501    	ldr	d1, [x8, #0x3e8]
+182760f0c: 1e611800    	fdiv	d0, d0, d1
+182760f10: fd002000    	str	d0, [x0, #0x40]
+182760f14: a9417bfd    	ldp	x29, x30, [sp, #0x10]
+182760f18: a8c24ff4    	ldp	x20, x19, [sp], #0x20
+182760f1c: d65f0fff    	retab
+182760f20: aa1303e0    	mov	x0, x19
+182760f24: 97fffde6    	bl	0x1827606bc <___SLSLogInvalidEvent>
+182760f28: d2800000    	mov	x0, #0x0                ; =0
+182760f2c: 17fffffa    	b	0x182760f14 <_SLEventCreateSourceFromEvent+0x74>

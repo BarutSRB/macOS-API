@@ -1,0 +1,101 @@
+18a439188: pacibsp
+18a43918c: sub sp,sp,#0x90
+18a439190: stp d9,d8,[sp, #0x50]
+18a439194: stp x22,x21,[sp, #0x60]
+18a439198: stp x20,x19,[sp, #0x70]
+18a43919c: stp x29,x30,[sp, #0x80]
+18a4391a0: add x29,sp,#0x80
+18a4391a4: mov x19,x0
+18a4391a8: cbz w2,0x18a4391d8
+18a4391ac: mov x0,x19
+18a4391b0: ldp x29,x30,[sp, #0x80]
+18a4391b4: ldp x20,x19,[sp, #0x70]
+18a4391b8: ldp x22,x21,[sp, #0x60]
+18a4391bc: ldp d9,d8,[sp, #0x50]
+18a4391c0: add sp,sp,#0x90
+18a4391c4: autibsp
+18a4391c8: eor x16,x30,x30, LSL #0x1
+18a4391cc: tbz x16,#0x3e,0x18a4391d4
+18a4391d0: brk #0xc471
+18a4391d4: b 0x190010410
+18a4391d8: mov x0,x19
+18a4391dc: bl 0x190020ce0
+18a4391e0: cbz w0,0x18a439304
+18a4391e4: adrp x8,0x1eb422000
+18a4391e8: add x8,x8,#0xe08
+18a4391ec: ldrsw x20,[x8]
+18a4391f0: add x8,x19,x20
+18a4391f4: ldr x8,[x8]
+18a4391f8: cbz x8,0x18a439304
+18a4391fc: ldrb w8,[x8, #0xfc]
+18a439200: tbnz w8,#0x7,0x18a439304
+18a439204: mov x0,x19
+18a439208: bl 0x19001afd0
+18a43920c: tbnz w0,#0x0,0x18a439304
+18a439210: adrp x8,0x1e016e000
+18a439214: ldr x0,[x8, #0x148]
+18a439218: mov x2,x19
+18a43921c: bl 0x19008cf50
+18a439220: mov x21,sp
+18a439224: ldr x8,[x19, x20#0x0]
+18a439228: ldr x9,[x8, #0xf8]
+18a43922c: orr x9,x9,#0x8000000000
+18a439230: str x9,[x8, #0xf8]
+18a439234: adrp x16,0x1e01c8000
+18a439238: ldr x16,[x16, #0x888]
+18a43923c: mov x17,x21
+18a439240: movk x17,#0x6ae1, LSL #48
+18a439244: pacda x16,x17
+18a439248: str x16,[sp]
+18a43924c: adrp x8,0x18b7e8000
+18a439250: ldr d8,[x8, #0x6d8]
+18a439254: str d8,[sp, #0x8]
+18a439258: add x8,x21,#0x10
+18a43925c: adrp x16,0x18a530000
+18a439260: add x16,x16,#0xe34
+18a439264: pacia x16,x8
+18a439268: adrp x8,0x1e2812000
+18a43926c: add x8,x8,#0xec8
+18a439270: stp x16,x8,[sp, #0x10]
+18a439274: str x0,[sp, #0x20]
+18a439278: adrp x8,0x1e0160000
+18a43927c: ldr x8,[x8, #0x508]
+18a439280: ldr x19,[x8]
+18a439284: bl 0x190102dd0
+18a439288: fmov d1,0x3fd0000000000000
+18a43928c: fadd d0,d0,d1
+18a439290: add x8,sp,#0x28
+18a439294: adrp x16,0x1e01c8000
+18a439298: ldr x16,[x16, #0x888]
+18a43929c: mov x17,x8
+18a4392a0: movk x17,#0x6ae1, LSL #48
+18a4392a4: pacda x16,x17
+18a4392a8: str x16,[sp, #0x28]
+18a4392ac: str d8,[sp, #0x30]
+18a4392b0: add x8,x8,#0x10
+18a4392b4: adrp x16,0x18b6ca000
+18a4392b8: add x16,x16,#0xe0
+18a4392bc: pacia x16,x8
+18a4392c0: adrp x8,0x1e2813000
+18a4392c4: add x8,x8,#0xf88
+18a4392c8: stp x16,x8,[sp, #0x38]
+18a4392cc: str x21,[sp, #0x48]
+18a4392d0: movi v1.2D,#0x0
+18a4392d4: add x3,sp,#0x28
+18a4392d8: mov x0,#0x0
+18a4392dc: mov x1,#0x0
+18a4392e0: mov x2,#0x0
+18a4392e4: bl 0x190103730
+18a4392e8: mov x20,x0
+18a4392ec: bl 0x190103640
+18a4392f0: mov x1,x20
+18a4392f4: mov x2,x19
+18a4392f8: bl 0x190103600
+18a4392fc: mov x0,x20
+18a439300: bl 0x1900f8370
+18a439304: ldp x29,x30,[sp, #0x80]
+18a439308: ldp x20,x19,[sp, #0x70]
+18a43930c: ldp x22,x21,[sp, #0x60]
+18a439310: ldp d9,d8,[sp, #0x50]
+18a439314: add sp,sp,#0x90
+18a439318: retab

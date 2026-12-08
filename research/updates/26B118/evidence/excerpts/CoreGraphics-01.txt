@@ -1,0 +1,209 @@
+image: CoreGraphics
+old: _cs_retain_count @ 0x181edcd58 size 176
+new: _cs_retain_count @ 0x181edcd58 size 276
+kind: code token_delta: 41
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -1,6 +1,7 @@
+ d503237f
+-a9be4ff4
+-a9017bfd
+-910043fd
++a9bd57f6
++a9014ff4
++a9027bfd
++910083fd
+ aa0103f3
+ b100041f
+@@ -8,26 +9,48 @@
+ b4000160
+ f100041f
+-540003a1
++540006c1
+ f9400e68
+ 39402108
+-37000348
++37000668
+ 52800000
+ 91004268
+ 52800029
+ b8290108
+-["B", ["SELF", 156]]
++["B", ["SELF", 260]]
+ f9400e68
+ 39402108
+-360002c8
++36000348
+ 12800000
+-["B", ["SELF", 156]]
++["B", ["SELF", 260]]
+ f9400e60
+ 39402008
+-370001a8
++370004c8
++f9403274
++b40002b4
++aa1403e0
++["BL", ["UNRESOLVED"]]
++91004268
++12800015
++b8350108
++7100051f
++54000361
++f900069f
++aa1403e0
++["BL", ["UNRESOLVED"]]
++91001288
++b8350108
++7100051f
++54000061
++aa1403e0
++["BL", ["UNRESOLVED"]]
++f9400e60
++["B", ["SELF", 216]]
++b9401260
++["B", ["SELF", 260]]
+ 91004268
+ 12800009
+ b8290108
+ 7100051f
+-54000101
++54000161
+ ["BL", ["FN", "_color_space_state_unregister", 0]]
+ 91008260
+@@ -37,8 +60,10 @@
+ aa1303e1
+ ["BL", ["UNRESOLVED"]]
++["B", ["SELF", 256]]
++aa1403e0
++["BL", ["UNRESOLVED"]]
+ 52800000
+-a9417bfd
+-a8c24ff4
++a9427bfd
++a9414ff4
++a8c357f6
+ d65f0fff
+-b9401260
+-["B", ["SELF", 156]]
+
+== 26B5112a disassembly (extracted Binaries/CoreGraphics) ==
+0000000181edcd58 <_cs_retain_count>:
+181edcd58:     	pacibsp
+181edcd5c:     	stp	x20, x19, [sp, #-0x20]!
+181edcd60:     	stp	x29, x30, [sp, #0x10]
+181edcd64:     	add	x29, sp, #0x10
+181edcd68:     	mov	x19, x1
+181edcd6c:     	cmn	x0, #0x1
+181edcd70:     	b.eq	0x181edcdb4 <_cs_retain_count+0x5c>
+181edcd74:     	cbz	x0, 0x181edcda0 <_cs_retain_count+0x48>
+181edcd78:     	cmp	x0, #0x1
+181edcd7c:     	b.ne	0x181edcdf0 <_cs_retain_count+0x98>
+181edcd80:     	ldr	x8, [x19, #0x18]
+181edcd84:     	ldrb	w8, [x8, #0x8]
+181edcd88:     	tbnz	w8, #0x0, 0x181edcdf0 <_cs_retain_count+0x98>
+181edcd8c:     	mov	w0, #0x0                ; =0
+181edcd90:     	add	x8, x19, #0x10
+181edcd94:     	mov	w9, #0x1                ; =1
+181edcd98:     	ldadd	w9, w8, [x8]
+181edcd9c:     	b	0x181edcdf4 <_cs_retain_count+0x9c>
+181edcda0:     	ldr	x8, [x19, #0x18]
+181edcda4:     	ldrb	w8, [x8, #0x8]
+181edcda8:     	tbz	w8, #0x0, 0x181edce00 <_cs_retain_count+0xa8>
+181edcdac:     	mov	w0, #-0x1               ; =-1
+181edcdb0:     	b	0x181edcdf4 <_cs_retain_count+0x9c>
+181edcdb4:     	ldr	x0, [x19, #0x18]
+181edcdb8:     	ldrb	w8, [x0, #0x8]
+181edcdbc:     	tbnz	w8, #0x0, 0x181edcdf0 <_cs_retain_count+0x98>
+181edcdc0:     	add	x8, x19, #0x10
+181edcdc4:     	mov	w9, #-0x1               ; =-1
+181edcdc8:     	ldadd	w9, w8, [x8]
+181edcdcc:     	cmp	w8, #0x1
+181edcdd0:     	b.ne	0x181edcdf0 <_cs_retain_count+0x98>
+181edcdd4:     	bl	0x181f5aa70 <_color_space_state_unregister>
+181edcdd8:     	add	x0, x19, #0x20
+181edcddc:     	bl	0x1880773a0 <_cglsTexImagePBuffer+0x1535bceae>
+181edcde0:     	mov	x0, x19
+181edcde4:     	bl	0x1880731d0 <_cglsTexImagePBuffer+0x1535b8cde>
+181edcde8:     	mov	x1, x19
+181edcdec:     	bl	0x1880728d0 <_cglsTexImagePBuffer+0x1535b83de>
+181edcdf0:     	mov	w0, #0x0                ; =0
+181edcdf4:     	ldp	x29, x30, [sp, #0x10]
+181edcdf8:     	ldp	x20, x19, [sp], #0x20
+181edcdfc:     	retab
+181edce00:     	ldr	w0, [x19, #0x10]
+181edce04:     	b	0x181edcdf4 <_cs_retain_count+0x9c>
+
+== 26B118 disassembly (extracted Binaries/CoreGraphics) ==
+0000000181edcd58 <_cs_retain_count>:
+181edcd58:     	pacibsp
+181edcd5c:     	stp	x22, x21, [sp, #-0x30]!
+181edcd60:     	stp	x20, x19, [sp, #0x10]
+181edcd64:     	stp	x29, x30, [sp, #0x20]
+181edcd68:     	add	x29, sp, #0x20
+181edcd6c:     	mov	x19, x1
+181edcd70:     	cmn	x0, #0x1
+181edcd74:     	b.eq	0x181edcdb8 <_cs_retain_count+0x60>
+181edcd78:     	cbz	x0, 0x181edcda4 <_cs_retain_count+0x4c>
+181edcd7c:     	cmp	x0, #0x1
+181edcd80:     	b.ne	0x181edce58 <_cs_retain_count+0x100>
+181edcd84:     	ldr	x8, [x19, #0x18]
+181edcd88:     	ldrb	w8, [x8, #0x8]
+181edcd8c:     	tbnz	w8, #0x0, 0x181edce58 <_cs_retain_count+0x100>
+181edcd90:     	mov	w0, #0x0                ; =0
+181edcd94:     	add	x8, x19, #0x10
+181edcd98:     	mov	w9, #0x1                ; =1
+181edcd9c:     	ldadd	w9, w8, [x8]
+181edcda0:     	b	0x181edce5c <_cs_retain_count+0x104>
+181edcda4:     	ldr	x8, [x19, #0x18]
+181edcda8:     	ldrb	w8, [x8, #0x8]
+181edcdac:     	tbz	w8, #0x0, 0x181edce14 <_cs_retain_count+0xbc>
+181edcdb0:     	mov	w0, #-0x1               ; =-1
+181edcdb4:     	b	0x181edce5c <_cs_retain_count+0x104>
+181edcdb8:     	ldr	x0, [x19, #0x18]
+181edcdbc:     	ldrb	w8, [x0, #0x8]
+181edcdc0:     	tbnz	w8, #0x0, 0x181edce58 <_cs_retain_count+0x100>
+181edcdc4:     	ldr	x20, [x19, #0x60]
+181edcdc8:     	cbz	x20, 0x181edce1c <_cs_retain_count+0xc4>
+181edcdcc:     	mov	x0, x20
+181edcdd0:     	bl	0x18806ebf0 <_cglsTexImagePBuffer+0x15345f699>
+181edcdd4:     	add	x8, x19, #0x10
+181edcdd8:     	mov	w21, #-0x1              ; =-1
+181edcddc:     	ldadd	w21, w8, [x8]
+181edcde0:     	cmp	w8, #0x1
+181edcde4:     	b.ne	0x181edce50 <_cs_retain_count+0xf8>
+181edcde8:     	str	xzr, [x20, #0x8]
+181edcdec:     	mov	x0, x20
+181edcdf0:     	bl	0x18806c600 <_cglsTexImagePBuffer+0x15345d0a9>
+181edcdf4:     	add	x8, x20, #0x4
+181edcdf8:     	ldadd	w21, w8, [x8]
+181edcdfc:     	cmp	w8, #0x1
+181edce00:     	b.ne	0x181edce0c <_cs_retain_count+0xb4>
+181edce04:     	mov	x0, x20
+181edce08:     	bl	0x18806c3d0 <_cglsTexImagePBuffer+0x15345ce79>
+181edce0c:     	ldr	x0, [x19, #0x18]
+181edce10:     	b	0x181edce30 <_cs_retain_count+0xd8>
+181edce14:     	ldr	w0, [x19, #0x10]
+181edce18:     	b	0x181edce5c <_cs_retain_count+0x104>
+181edce1c:     	add	x8, x19, #0x10
+181edce20:     	mov	w9, #-0x1               ; =-1
+181edce24:     	ldadd	w9, w8, [x8]
+181edce28:     	cmp	w8, #0x1
+181edce2c:     	b.ne	0x181edce58 <_cs_retain_count+0x100>
+181edce30:     	bl	0x181f5aba4 <_color_space_state_unregister>
+181edce34:     	add	x0, x19, #0x20
+181edce38:     	bl	0x1880773a0 <_cglsTexImagePBuffer+0x153467e49>
+181edce3c:     	mov	x0, x19
+181edce40:     	bl	0x1880731d0 <_cglsTexImagePBuffer+0x153463c79>
+181edce44:     	mov	x1, x19
+181edce48:     	bl	0x1880728d0 <_cglsTexImagePBuffer+0x153463379>
+181edce4c:     	b	0x181edce58 <_cs_retain_count+0x100>
+181edce50:     	mov	x0, x20
+181edce54:     	bl	0x18806c600 <_cglsTexImagePBuffer+0x15345d0a9>
+181edce58:     	mov	w0, #0x0                ; =0
+181edce5c:     	ldp	x29, x30, [sp, #0x20]
+181edce60:     	ldp	x20, x19, [sp, #0x10]
+181edce64:     	ldp	x22, x21, [sp], #0x30
+181edce68:     	retab

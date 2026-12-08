@@ -1,0 +1,529 @@
+image: CoreGraphics
+old: __ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_ @ 0x1823866f0 size 1016
+new: __ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_ @ 0x182386830 size 1016
+kind: data-layout token_delta: 1
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -144,5 +144,5 @@
+ ["BL", ["UNRESOLVED"]]
+ ["BL", ["SECT", "__delay_helper", null]]
+-f945b100
++f945fd00
+ ["BL", ["UNRESOLVED"]]
+ f9400fe8
+
+== 26B5112a disassembly (extracted Binaries/CoreGraphics) ==
+00000001823866f0 <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_>:
+1823866f0:     	pacibsp
+1823866f4:     	stp	x28, x27, [sp, #-0x60]!
+1823866f8:     	stp	x26, x25, [sp, #0x10]
+1823866fc:     	stp	x24, x23, [sp, #0x20]
+182386700:     	stp	x22, x21, [sp, #0x30]
+182386704:     	stp	x20, x19, [sp, #0x40]
+182386708:     	stp	x29, x30, [sp, #0x50]
+18238670c:     	add	x29, sp, #0x50
+182386710:     	sub	sp, sp, #0x1c0
+182386714:     	mov	x19, x0
+182386718:     	adrp	x8, 0x1e01c8000 <_cglsTexImagePBuffer+0x1ab70db0e>
+18238671c:     	ldr	x8, [x8, #0x8a8]
+182386720:     	ldr	x8, [x8]
+182386724:     	stur	x8, [x29, #-0x60]
+182386728:     	adrp	x22, 0x1e015f000 <_cglsTexImagePBuffer+0x1ab6a4b0e>
+18238672c:     	ldr	x0, [x22, #0x9f8]
+182386730:     	ldr	x20, [x1]
+182386734:     	ldr	x23, [x19, #0x8]
+182386738:     	bl	0x18806ea90 <_cglsTexImagePBuffer+0x1535b459e>
+18238673c:     	stp	x20, x0, [sp, #0x18]
+182386740:     	stp	xzr, xzr, [x29, #-0xe0]
+182386744:     	stur	xzr, [x29, #-0xd0]
+182386748:     	ldp	x1, x2, [x20, #0x48]
+18238674c:     	sub	x8, x2, x1
+182386750:     	asr	x3, x8, #4
+182386754:     	sub	x0, x29, #0xe0
+182386758:     	bl	0x1821f0f10 <__ZNSt3__16vectorINS_10shared_ptrI8TextLineEENS_9allocatorIS3_EEE16__init_with_sizeB9fqe220106IPS3_S8_EEvT_T0_m>
+18238675c:     	ldp	x24, x25, [x29, #-0xe0]
+182386760:     	cmp	x24, x25
+182386764:     	b.eq	0x1823867b4 <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0xc4>
+182386768:     	ldr	x8, [x24], #0x10
+18238676c:     	ldr	w1, [x8, #0x40]
+182386770:     	str	w1, [sp, #0xb0]
+182386774:     	add	x0, x23, #0x190
+182386778:     	add	x2, sp, #0xb0
+18238677c:     	bl	0x182386304 <__ZZNSt3__112__hash_tableINS_17__hash_value_typeIjU8__strongP16PDFAtomicElementEENS_22__unordered_map_hasherIjNS_4pairIKjS4_EENS_4hashIjEENS_8equal_toIjEEEENS_21__unordered_map_equalIjS9_SD_SB_EENS_9allocatorIS9_EEE16__emplace_uniqueB9fqe220106IJRKNS_21piecewise_construct_tENS_5tupleIJOjEEENSO_IJEEEEEENS7_INS_15__hash_iteratorIPNS_11__hash_nodeIS5_PvEEEEbEEDpOT_ENKUlRS8_SN_OSQ_OSR_E_clES12_SN_S13_S14_>
+182386780:     	ldr	x0, [x0, #0x18]
+182386784:     	bl	0x18806eae0 <_cglsTexImagePBuffer+0x1535b45ee>
+182386788:     	mov	x20, x0
+18238678c:     	ldr	x0, [sp, #0x20]
+182386790:     	mov	x2, x20
+182386794:     	bl	0x18268b9a0 <_objc_msgSend$addObject:>
+182386798:     	ldr	x8, [x19, #0x10]
+18238679c:     	ldr	x0, [x8]
+1823867a0:     	mov	x2, x20
+1823867a4:     	bl	0x182690820 <_objc_msgSend$removeObject:>
+1823867a8:     	mov	x0, x20
+1823867ac:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x1535b45de>
+1823867b0:     	b	0x182386760 <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x70>
+1823867b4:     	sub	x0, x29, #0xe0
+1823867b8:     	bl	0x1821b2bc4 <__ZNSt3__16vectorINS_10shared_ptrIKN2CG16DisplayListEntryEEENS_9allocatorIS5_EEE16__destroy_vectorclB9fqe220106Ev>
+1823867bc:     	ldr	x0, [x22, #0x9f8]
+1823867c0:     	bl	0x18806ea90 <_cglsTexImagePBuffer+0x1535b459e>
+1823867c4:     	mov	x20, x0
+1823867c8:     	ldr	x8, [x19, #0x18]
+1823867cc:     	ldr	x23, [x8]
+1823867d0:     	bl	0x18237ff98 <__ZN10PageLayout20createFineCTLDConfigEv>
+1823867d4:     	bl	0x18806e980 <_cglsTexImagePBuffer+0x1535b448e>
+1823867d8:     	mov	x22, x0
+1823867dc:     	mov	x0, x23
+1823867e0:     	ldr	x2, [sp, #0x20]
+1823867e4:     	mov	x3, x22
+1823867e8:     	mov	x4, #0x0                ; =0
+1823867ec:     	bl	0x18268dac0 <_objc_msgSend$groupAndOrderRegions:config:delegate:>
+1823867f0:     	bl	0x18806e980 <_cglsTexImagePBuffer+0x1535b448e>
+1823867f4:     	mov	x23, x0
+1823867f8:     	mov	x0, x22
+1823867fc:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x1535b45de>
+182386800:     	movi.2d	v0, #0000000000000000
+182386804:     	stp	q0, q0, [sp, #0x90]
+182386808:     	stp	q0, q0, [sp, #0x70]
+18238680c:     	mov	x0, x23
+182386810:     	bl	0x18806eae0 <_cglsTexImagePBuffer+0x1535b45ee>
+182386814:     	add	x2, sp, #0x70
+182386818:     	sub	x3, x29, #0xe0
+18238681c:     	str	x0, [sp, #0x28]
+182386820:     	mov	w4, #0x10               ; =16
+182386824:     	bl	0x18268cb80 <_objc_msgSend$countByEnumeratingWithState:objects:count:>
+182386828:     	mov	x23, x0
+18238682c:     	cbz	x0, 0x182386930 <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x240>
+182386830:     	ldr	x8, [sp, #0x80]
+182386834:     	ldr	x28, [x8]
+182386838:     	mov	x27, #0x0               ; =0
+18238683c:     	ldr	x8, [sp, #0x80]
+182386840:     	ldr	x8, [x8]
+182386844:     	cmp	x8, x28
+182386848:     	b.eq	0x182386854 <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x164>
+18238684c:     	ldr	x0, [sp, #0x28]
+182386850:     	bl	0x188076ee0 <_cglsTexImagePBuffer+0x1535bc9ee>
+182386854:     	ldr	x8, [sp, #0x78]
+182386858:     	ldr	x0, [x8, x27, lsl #3]
+18238685c:     	bl	0x18806eae0 <_cglsTexImagePBuffer+0x1535b45ee>
+182386860:     	mov	x24, x0
+182386864:     	movi.2d	v0, #0000000000000000
+182386868:     	stp	q0, q0, [sp, #0x30]
+18238686c:     	stp	q0, q0, [sp, #0x50]
+182386870:     	bl	0x182692260 <_objc_msgSend$subregions>
+182386874:     	bl	0x18806e980 <_cglsTexImagePBuffer+0x1535b448e>
+182386878:     	mov	x25, x0
+18238687c:     	add	x2, sp, #0x30
+182386880:     	add	x3, sp, #0xb0
+182386884:     	mov	w4, #0x10               ; =16
+182386888:     	bl	0x18268cb80 <_objc_msgSend$countByEnumeratingWithState:objects:count:>
+18238688c:     	mov	x26, x0
+182386890:     	mov	x22, x19
+182386894:     	cbz	x0, 0x1823868f4 <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x204>
+182386898:     	ldr	x8, [sp, #0x40]
+18238689c:     	ldr	x19, [x8]
+1823868a0:     	mov	x21, #0x0               ; =0
+1823868a4:     	ldr	x8, [sp, #0x40]
+1823868a8:     	ldr	x8, [x8]
+1823868ac:     	cmp	x8, x19
+1823868b0:     	b.eq	0x1823868bc <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x1cc>
+1823868b4:     	mov	x0, x25
+1823868b8:     	bl	0x188076ee0 <_cglsTexImagePBuffer+0x1535bc9ee>
+1823868bc:     	ldr	x8, [sp, #0x38]
+1823868c0:     	ldr	x2, [x8, x21, lsl #3]
+1823868c4:     	mov	x0, x20
+1823868c8:     	bl	0x18268b9a0 <_objc_msgSend$addObject:>
+1823868cc:     	add	x21, x21, #0x1
+1823868d0:     	subs	x26, x26, #0x1
+1823868d4:     	b.ne	0x1823868a4 <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x1b4>
+1823868d8:     	add	x2, sp, #0x30
+1823868dc:     	add	x3, sp, #0xb0
+1823868e0:     	mov	x0, x25
+1823868e4:     	mov	w4, #0x10               ; =16
+1823868e8:     	bl	0x18268cb80 <_objc_msgSend$countByEnumeratingWithState:objects:count:>
+1823868ec:     	mov	x26, x0
+1823868f0:     	cbnz	x0, 0x1823868a0 <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x1b0>
+1823868f4:     	mov	x0, x25
+1823868f8:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x1535b45de>
+1823868fc:     	mov	x19, x22
+182386900:     	mov	x0, x24
+182386904:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x1535b45de>
+182386908:     	add	x27, x27, #0x1
+18238690c:     	cmp	x27, x23
+182386910:     	b.ne	0x18238683c <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x14c>
+182386914:     	add	x2, sp, #0x70
+182386918:     	sub	x3, x29, #0xe0
+18238691c:     	ldr	x0, [sp, #0x28]
+182386920:     	mov	w4, #0x10               ; =16
+182386924:     	bl	0x18268cb80 <_objc_msgSend$countByEnumeratingWithState:objects:count:>
+182386928:     	mov	x23, x0
+18238692c:     	cbnz	x0, 0x182386838 <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x148>
+182386930:     	ldr	x0, [sp, #0x28]
+182386934:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x1535b45de>
+182386938:     	bl	0x182439f6c <_OBJC_CLASS_$_CRNormalizedQuad$loadHelper_x8>
+18238693c:     	ldr	x0, [x8, #0xb60]
+182386940:     	bl	0x188076e20 <_cglsTexImagePBuffer+0x1535bc92e>
+182386944:     	ldr	x8, [sp, #0x18]
+182386948:     	ldp	d0, d1, [x8]
+18238694c:     	ldp	d2, d3, [x8, #0x10]
+182386950:     	ldr	x8, [x19, #0x28]
+182386954:     	ldp	d4, d5, [x8, #0x10]
+182386958:     	bl	0x18268e420 <_objc_msgSend$initWithNormalizedBoundingBox:size:>
+18238695c:     	mov	x23, x0
+182386960:     	adrp	x8, 0x1eeadc000 <_OBJC_METACLASS_$_PDFImageElement>
+182386964:     	add	x0, x8, #0x348
+182386968:     	bl	0x188076e20 <_cglsTexImagePBuffer+0x1535bc92e>
+18238696c:     	ldr	x8, [x19, #0x30]
+182386970:     	ldr	x6, [x8]
+182386974:     	ldr	x8, [sp, #0x18]
+182386978:     	ldr	x7, [x8, #0x20]
+18238697c:     	ldur	q0, [x8, #0x28]
+182386980:     	ldr	x8, [x8, #0x38]
+182386984:     	str	x8, [sp, #0x10]
+182386988:     	str	q0, [sp]
+18238698c:     	mov	x2, x23
+182386990:     	mov	w3, #0x1                ; =1
+182386994:     	mov	x4, x20
+182386998:     	mov	x5, #0x0                ; =0
+18238699c:     	bl	0x18268e140 <_objc_msgSend$initWithBoundingQuad:layoutDirection:subregions:parent:groupID:rowIndex:colIndex:rowSpan:colSpan:>
+1823869a0:     	mov	x24, x0
+1823869a4:     	ldr	x8, [x19, #0x38]
+1823869a8:     	ldr	x0, [x8]
+1823869ac:     	mov	x2, x24
+1823869b0:     	bl	0x18268b9a0 <_objc_msgSend$addObject:>
+1823869b4:     	mov	x0, x24
+1823869b8:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x1535b45de>
+1823869bc:     	mov	x0, x23
+1823869c0:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x1535b45de>
+1823869c4:     	ldr	x0, [sp, #0x28]
+1823869c8:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x1535b45de>
+1823869cc:     	mov	x0, x20
+1823869d0:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x1535b45de>
+1823869d4:     	ldr	x0, [sp, #0x20]
+1823869d8:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x1535b45de>
+1823869dc:     	ldur	x8, [x29, #-0x60]
+1823869e0:     	adrp	x9, 0x1e01c8000 <_cglsTexImagePBuffer+0x1ab70db0e>
+1823869e4:     	ldr	x9, [x9, #0x8a8]
+1823869e8:     	ldr	x9, [x9]
+1823869ec:     	cmp	x9, x8
+1823869f0:     	b.ne	0x182386a14 <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x324>
+1823869f4:     	add	sp, sp, #0x1c0
+1823869f8:     	ldp	x29, x30, [sp, #0x50]
+1823869fc:     	ldp	x20, x19, [sp, #0x40]
+182386a00:     	ldp	x22, x21, [sp, #0x30]
+182386a04:     	ldp	x24, x23, [sp, #0x20]
+182386a08:     	ldp	x26, x25, [sp, #0x10]
+182386a0c:     	ldp	x28, x27, [sp], #0x60
+182386a10:     	retab
+182386a14:     	bl	0x18806c140 <_cglsTexImagePBuffer+0x1535b1c4e>
+182386a18:     	mov	x21, x0
+182386a1c:     	mov	x0, x24
+182386a20:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x1535b45de>
+182386a24:     	b	0x182386a54 <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x364>
+182386a28:     	b	0x182386a8c <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x39c>
+182386a2c:     	mov	x21, x0
+182386a30:     	mov	x0, x22
+182386a34:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x1535b45de>
+182386a38:     	b	0x182386ac8 <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x3d8>
+182386a3c:     	mov	x21, x0
+182386a40:     	b	0x182386ac8 <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x3d8>
+182386a44:     	b	0x182386a48 <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x358>
+182386a48:     	mov	x21, x0
+182386a4c:     	b	0x182386ad0 <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x3e0>
+182386a50:     	mov	x21, x0
+182386a54:     	mov	x0, x23
+182386a58:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x1535b45de>
+182386a5c:     	b	0x182386ac0 <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x3d0>
+182386a60:     	mov	x21, x0
+182386a64:     	b	0x182386ac0 <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x3d0>
+182386a68:     	b	0x182386a8c <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x39c>
+182386a6c:     	mov	x21, x0
+182386a70:     	b	0x182386a80 <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x390>
+182386a74:     	mov	x21, x0
+182386a78:     	mov	x0, x20
+182386a7c:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x1535b45de>
+182386a80:     	sub	x0, x29, #0xe0
+182386a84:     	bl	0x1821b2bc4 <__ZNSt3__16vectorINS_10shared_ptrIKN2CG16DisplayListEntryEEENS_9allocatorIS5_EEE16__destroy_vectorclB9fqe220106Ev>
+182386a88:     	b	0x182386ad0 <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x3e0>
+182386a8c:     	mov	x21, x0
+182386a90:     	b	0x182386ab8 <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x3c8>
+182386a94:     	mov	x21, x0
+182386a98:     	b	0x182386ab0 <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x3c0>
+182386a9c:     	b	0x182386aa4 <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x3b4>
+182386aa0:     	b	0x182386aa4 <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x3b4>
+182386aa4:     	mov	x21, x0
+182386aa8:     	mov	x0, x25
+182386aac:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x1535b45de>
+182386ab0:     	mov	x0, x24
+182386ab4:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x1535b45de>
+182386ab8:     	ldr	x0, [sp, #0x28]
+182386abc:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x1535b45de>
+182386ac0:     	ldr	x0, [sp, #0x28]
+182386ac4:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x1535b45de>
+182386ac8:     	mov	x0, x20
+182386acc:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x1535b45de>
+182386ad0:     	ldr	x0, [sp, #0x20]
+182386ad4:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x1535b45de>
+182386ad8:     	b	0x182386ae0 <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x3f0>
+182386adc:     	mov	x21, x0
+182386ae0:     	mov	x0, x21
+182386ae4:     	bl	0x18806c090 <_cglsTexImagePBuffer+0x1535b1b9e>
+
+== 26B118 disassembly (extracted Binaries/CoreGraphics) ==
+0000000182386830 <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_>:
+182386830:     	pacibsp
+182386834:     	stp	x28, x27, [sp, #-0x60]!
+182386838:     	stp	x26, x25, [sp, #0x10]
+18238683c:     	stp	x24, x23, [sp, #0x20]
+182386840:     	stp	x22, x21, [sp, #0x30]
+182386844:     	stp	x20, x19, [sp, #0x40]
+182386848:     	stp	x29, x30, [sp, #0x50]
+18238684c:     	add	x29, sp, #0x50
+182386850:     	sub	sp, sp, #0x1c0
+182386854:     	mov	x19, x0
+182386858:     	adrp	x8, 0x1e01c4000 <_cglsTexImagePBuffer+0x1ab5b4aa9>
+18238685c:     	ldr	x8, [x8, #0x920]
+182386860:     	ldr	x8, [x8]
+182386864:     	stur	x8, [x29, #-0x60]
+182386868:     	adrp	x22, 0x1e015b000 <_cglsTexImagePBuffer+0x1ab54baa9>
+18238686c:     	ldr	x0, [x22, #0xa10]
+182386870:     	ldr	x20, [x1]
+182386874:     	ldr	x23, [x19, #0x8]
+182386878:     	bl	0x18806ea90 <_cglsTexImagePBuffer+0x15345f539>
+18238687c:     	stp	x20, x0, [sp, #0x18]
+182386880:     	stp	xzr, xzr, [x29, #-0xe0]
+182386884:     	stur	xzr, [x29, #-0xd0]
+182386888:     	ldp	x1, x2, [x20, #0x48]
+18238688c:     	sub	x8, x2, x1
+182386890:     	asr	x3, x8, #4
+182386894:     	sub	x0, x29, #0xe0
+182386898:     	bl	0x1821f1050 <__ZNSt3__16vectorINS_10shared_ptrI8TextLineEENS_9allocatorIS3_EEE16__init_with_sizeB9fqe220106IPS3_S8_EEvT_T0_m>
+18238689c:     	ldp	x24, x25, [x29, #-0xe0]
+1823868a0:     	cmp	x24, x25
+1823868a4:     	b.eq	0x1823868f4 <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0xc4>
+1823868a8:     	ldr	x8, [x24], #0x10
+1823868ac:     	ldr	w1, [x8, #0x40]
+1823868b0:     	str	w1, [sp, #0xb0]
+1823868b4:     	add	x0, x23, #0x190
+1823868b8:     	add	x2, sp, #0xb0
+1823868bc:     	bl	0x182386444 <__ZZNSt3__112__hash_tableINS_17__hash_value_typeIjU8__strongP16PDFAtomicElementEENS_22__unordered_map_hasherIjNS_4pairIKjS4_EENS_4hashIjEENS_8equal_toIjEEEENS_21__unordered_map_equalIjS9_SD_SB_EENS_9allocatorIS9_EEE16__emplace_uniqueB9fqe220106IJRKNS_21piecewise_construct_tENS_5tupleIJOjEEENSO_IJEEEEEENS7_INS_15__hash_iteratorIPNS_11__hash_nodeIS5_PvEEEEbEEDpOT_ENKUlRS8_SN_OSQ_OSR_E_clES12_SN_S13_S14_>
+1823868c0:     	ldr	x0, [x0, #0x18]
+1823868c4:     	bl	0x18806eae0 <_cglsTexImagePBuffer+0x15345f589>
+1823868c8:     	mov	x20, x0
+1823868cc:     	ldr	x0, [sp, #0x20]
+1823868d0:     	mov	x2, x20
+1823868d4:     	bl	0x18268bb40 <_objc_msgSend$addObject:>
+1823868d8:     	ldr	x8, [x19, #0x10]
+1823868dc:     	ldr	x0, [x8]
+1823868e0:     	mov	x2, x20
+1823868e4:     	bl	0x1826909c0 <_objc_msgSend$removeObject:>
+1823868e8:     	mov	x0, x20
+1823868ec:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x15345f579>
+1823868f0:     	b	0x1823868a0 <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x70>
+1823868f4:     	sub	x0, x29, #0xe0
+1823868f8:     	bl	0x1821b2d04 <__ZNSt3__16vectorINS_10shared_ptrIKN2CG16DisplayListEntryEEENS_9allocatorIS5_EEE16__destroy_vectorclB9fqe220106Ev>
+1823868fc:     	ldr	x0, [x22, #0xa10]
+182386900:     	bl	0x18806ea90 <_cglsTexImagePBuffer+0x15345f539>
+182386904:     	mov	x20, x0
+182386908:     	ldr	x8, [x19, #0x18]
+18238690c:     	ldr	x23, [x8]
+182386910:     	bl	0x1823800d8 <__ZN10PageLayout20createFineCTLDConfigEv>
+182386914:     	bl	0x18806e980 <_cglsTexImagePBuffer+0x15345f429>
+182386918:     	mov	x22, x0
+18238691c:     	mov	x0, x23
+182386920:     	ldr	x2, [sp, #0x20]
+182386924:     	mov	x3, x22
+182386928:     	mov	x4, #0x0                ; =0
+18238692c:     	bl	0x18268dc60 <_objc_msgSend$groupAndOrderRegions:config:delegate:>
+182386930:     	bl	0x18806e980 <_cglsTexImagePBuffer+0x15345f429>
+182386934:     	mov	x23, x0
+182386938:     	mov	x0, x22
+18238693c:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x15345f579>
+182386940:     	movi.2d	v0, #0000000000000000
+182386944:     	stp	q0, q0, [sp, #0x90]
+182386948:     	stp	q0, q0, [sp, #0x70]
+18238694c:     	mov	x0, x23
+182386950:     	bl	0x18806eae0 <_cglsTexImagePBuffer+0x15345f589>
+182386954:     	add	x2, sp, #0x70
+182386958:     	sub	x3, x29, #0xe0
+18238695c:     	str	x0, [sp, #0x28]
+182386960:     	mov	w4, #0x10               ; =16
+182386964:     	bl	0x18268cd20 <_objc_msgSend$countByEnumeratingWithState:objects:count:>
+182386968:     	mov	x23, x0
+18238696c:     	cbz	x0, 0x182386a70 <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x240>
+182386970:     	ldr	x8, [sp, #0x80]
+182386974:     	ldr	x28, [x8]
+182386978:     	mov	x27, #0x0               ; =0
+18238697c:     	ldr	x8, [sp, #0x80]
+182386980:     	ldr	x8, [x8]
+182386984:     	cmp	x8, x28
+182386988:     	b.eq	0x182386994 <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x164>
+18238698c:     	ldr	x0, [sp, #0x28]
+182386990:     	bl	0x188076ee0 <_cglsTexImagePBuffer+0x153467989>
+182386994:     	ldr	x8, [sp, #0x78]
+182386998:     	ldr	x0, [x8, x27, lsl #3]
+18238699c:     	bl	0x18806eae0 <_cglsTexImagePBuffer+0x15345f589>
+1823869a0:     	mov	x24, x0
+1823869a4:     	movi.2d	v0, #0000000000000000
+1823869a8:     	stp	q0, q0, [sp, #0x30]
+1823869ac:     	stp	q0, q0, [sp, #0x50]
+1823869b0:     	bl	0x182692400 <_objc_msgSend$subregions>
+1823869b4:     	bl	0x18806e980 <_cglsTexImagePBuffer+0x15345f429>
+1823869b8:     	mov	x25, x0
+1823869bc:     	add	x2, sp, #0x30
+1823869c0:     	add	x3, sp, #0xb0
+1823869c4:     	mov	w4, #0x10               ; =16
+1823869c8:     	bl	0x18268cd20 <_objc_msgSend$countByEnumeratingWithState:objects:count:>
+1823869cc:     	mov	x26, x0
+1823869d0:     	mov	x22, x19
+1823869d4:     	cbz	x0, 0x182386a34 <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x204>
+1823869d8:     	ldr	x8, [sp, #0x40]
+1823869dc:     	ldr	x19, [x8]
+1823869e0:     	mov	x21, #0x0               ; =0
+1823869e4:     	ldr	x8, [sp, #0x40]
+1823869e8:     	ldr	x8, [x8]
+1823869ec:     	cmp	x8, x19
+1823869f0:     	b.eq	0x1823869fc <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x1cc>
+1823869f4:     	mov	x0, x25
+1823869f8:     	bl	0x188076ee0 <_cglsTexImagePBuffer+0x153467989>
+1823869fc:     	ldr	x8, [sp, #0x38]
+182386a00:     	ldr	x2, [x8, x21, lsl #3]
+182386a04:     	mov	x0, x20
+182386a08:     	bl	0x18268bb40 <_objc_msgSend$addObject:>
+182386a0c:     	add	x21, x21, #0x1
+182386a10:     	subs	x26, x26, #0x1
+182386a14:     	b.ne	0x1823869e4 <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x1b4>
+182386a18:     	add	x2, sp, #0x30
+182386a1c:     	add	x3, sp, #0xb0
+182386a20:     	mov	x0, x25
+182386a24:     	mov	w4, #0x10               ; =16
+182386a28:     	bl	0x18268cd20 <_objc_msgSend$countByEnumeratingWithState:objects:count:>
+182386a2c:     	mov	x26, x0
+182386a30:     	cbnz	x0, 0x1823869e0 <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x1b0>
+182386a34:     	mov	x0, x25
+182386a38:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x15345f579>
+182386a3c:     	mov	x19, x22
+182386a40:     	mov	x0, x24
+182386a44:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x15345f579>
+182386a48:     	add	x27, x27, #0x1
+182386a4c:     	cmp	x27, x23
+182386a50:     	b.ne	0x18238697c <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x14c>
+182386a54:     	add	x2, sp, #0x70
+182386a58:     	sub	x3, x29, #0xe0
+182386a5c:     	ldr	x0, [sp, #0x28]
+182386a60:     	mov	w4, #0x10               ; =16
+182386a64:     	bl	0x18268cd20 <_objc_msgSend$countByEnumeratingWithState:objects:count:>
+182386a68:     	mov	x23, x0
+182386a6c:     	cbnz	x0, 0x182386978 <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x148>
+182386a70:     	ldr	x0, [sp, #0x28]
+182386a74:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x15345f579>
+182386a78:     	bl	0x18243a0d4 <_OBJC_CLASS_$_CRNormalizedQuad$loadHelper_x8>
+182386a7c:     	ldr	x0, [x8, #0xbf8]
+182386a80:     	bl	0x188076e20 <_cglsTexImagePBuffer+0x1534678c9>
+182386a84:     	ldr	x8, [sp, #0x18]
+182386a88:     	ldp	d0, d1, [x8]
+182386a8c:     	ldp	d2, d3, [x8, #0x10]
+182386a90:     	ldr	x8, [x19, #0x28]
+182386a94:     	ldp	d4, d5, [x8, #0x10]
+182386a98:     	bl	0x18268e5c0 <_objc_msgSend$initWithNormalizedBoundingBox:size:>
+182386a9c:     	mov	x23, x0
+182386aa0:     	adrp	x8, 0x1eeaec000 <_OBJC_METACLASS_$_PDFImageElement>
+182386aa4:     	add	x0, x8, #0x348
+182386aa8:     	bl	0x188076e20 <_cglsTexImagePBuffer+0x1534678c9>
+182386aac:     	ldr	x8, [x19, #0x30]
+182386ab0:     	ldr	x6, [x8]
+182386ab4:     	ldr	x8, [sp, #0x18]
+182386ab8:     	ldr	x7, [x8, #0x20]
+182386abc:     	ldur	q0, [x8, #0x28]
+182386ac0:     	ldr	x8, [x8, #0x38]
+182386ac4:     	str	x8, [sp, #0x10]
+182386ac8:     	str	q0, [sp]
+182386acc:     	mov	x2, x23
+182386ad0:     	mov	w3, #0x1                ; =1
+182386ad4:     	mov	x4, x20
+182386ad8:     	mov	x5, #0x0                ; =0
+182386adc:     	bl	0x18268e2e0 <_objc_msgSend$initWithBoundingQuad:layoutDirection:subregions:parent:groupID:rowIndex:colIndex:rowSpan:colSpan:>
+182386ae0:     	mov	x24, x0
+182386ae4:     	ldr	x8, [x19, #0x38]
+182386ae8:     	ldr	x0, [x8]
+182386aec:     	mov	x2, x24
+182386af0:     	bl	0x18268bb40 <_objc_msgSend$addObject:>
+182386af4:     	mov	x0, x24
+182386af8:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x15345f579>
+182386afc:     	mov	x0, x23
+182386b00:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x15345f579>
+182386b04:     	ldr	x0, [sp, #0x28]
+182386b08:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x15345f579>
+182386b0c:     	mov	x0, x20
+182386b10:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x15345f579>
+182386b14:     	ldr	x0, [sp, #0x20]
+182386b18:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x15345f579>
+182386b1c:     	ldur	x8, [x29, #-0x60]
+182386b20:     	adrp	x9, 0x1e01c4000 <_cglsTexImagePBuffer+0x1ab5b4aa9>
+182386b24:     	ldr	x9, [x9, #0x920]
+182386b28:     	ldr	x9, [x9]
+182386b2c:     	cmp	x9, x8
+182386b30:     	b.ne	0x182386b54 <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x324>
+182386b34:     	add	sp, sp, #0x1c0
+182386b38:     	ldp	x29, x30, [sp, #0x50]
+182386b3c:     	ldp	x20, x19, [sp, #0x40]
+182386b40:     	ldp	x22, x21, [sp, #0x30]
+182386b44:     	ldp	x24, x23, [sp, #0x20]
+182386b48:     	ldp	x26, x25, [sp, #0x10]
+182386b4c:     	ldp	x28, x27, [sp], #0x60
+182386b50:     	retab
+182386b54:     	bl	0x18806c140 <_cglsTexImagePBuffer+0x15345cbe9>
+182386b58:     	mov	x21, x0
+182386b5c:     	mov	x0, x24
+182386b60:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x15345f579>
+182386b64:     	b	0x182386b94 <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x364>
+182386b68:     	b	0x182386bcc <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x39c>
+182386b6c:     	mov	x21, x0
+182386b70:     	mov	x0, x22
+182386b74:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x15345f579>
+182386b78:     	b	0x182386c08 <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x3d8>
+182386b7c:     	mov	x21, x0
+182386b80:     	b	0x182386c08 <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x3d8>
+182386b84:     	b	0x182386b88 <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x358>
+182386b88:     	mov	x21, x0
+182386b8c:     	b	0x182386c10 <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x3e0>
+182386b90:     	mov	x21, x0
+182386b94:     	mov	x0, x23
+182386b98:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x15345f579>
+182386b9c:     	b	0x182386c00 <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x3d0>
+182386ba0:     	mov	x21, x0
+182386ba4:     	b	0x182386c00 <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x3d0>
+182386ba8:     	b	0x182386bcc <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x39c>
+182386bac:     	mov	x21, x0
+182386bb0:     	b	0x182386bc0 <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x390>
+182386bb4:     	mov	x21, x0
+182386bb8:     	mov	x0, x20
+182386bbc:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x15345f579>
+182386bc0:     	sub	x0, x29, #0xe0
+182386bc4:     	bl	0x1821b2d04 <__ZNSt3__16vectorINS_10shared_ptrIKN2CG16DisplayListEntryEEENS_9allocatorIS5_EEE16__destroy_vectorclB9fqe220106Ev>
+182386bc8:     	b	0x182386c10 <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x3e0>
+182386bcc:     	mov	x21, x0
+182386bd0:     	b	0x182386bf8 <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x3c8>
+182386bd4:     	mov	x21, x0
+182386bd8:     	b	0x182386bf0 <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x3c0>
+182386bdc:     	b	0x182386be4 <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x3b4>
+182386be0:     	b	0x182386be4 <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x3b4>
+182386be4:     	mov	x21, x0
+182386be8:     	mov	x0, x25
+182386bec:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x15345f579>
+182386bf0:     	mov	x0, x24
+182386bf4:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x15345f579>
+182386bf8:     	ldr	x0, [sp, #0x28]
+182386bfc:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x15345f579>
+182386c00:     	ldr	x0, [sp, #0x28]
+182386c04:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x15345f579>
+182386c08:     	mov	x0, x20
+182386c0c:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x15345f579>
+182386c10:     	ldr	x0, [sp, #0x20]
+182386c14:     	bl	0x18806ead0 <_cglsTexImagePBuffer+0x15345f579>
+182386c18:     	b	0x182386c20 <__ZNSt3__110__function6__funcIZN10PageLayout23insertTableFromAnalysisEPK9__CFArrayE3$_0FvPN15PageLayoutTable9TableCellEEEclEOS9_+0x3f0>
+182386c1c:     	mov	x21, x0
+182386c20:     	mov	x0, x21
+182386c24:     	bl	0x18806c090 <_cglsTexImagePBuffer+0x15345cb39>

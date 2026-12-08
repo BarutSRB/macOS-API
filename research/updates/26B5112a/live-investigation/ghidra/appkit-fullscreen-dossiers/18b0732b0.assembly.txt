@@ -1,0 +1,24 @@
+18b0732b0: pacibsp
+18b0732b4: stp x20,x19,[sp, #-0x20]!
+18b0732b8: stp x29,x30,[sp, #0x10]
+18b0732bc: add x29,sp,#0x10
+18b0732c0: mov x19,x0
+18b0732c4: ldr x0,[x0, #0x20]
+18b0732c8: ldrb w8,[x0, #0x2a]
+18b0732cc: cmp w8,#0x1
+18b0732d0: b.ne 0x18b073304
+18b0732d4: bl 0x190084a10
+18b0732d8: bl 0x19005eef0
+18b0732dc: cbz w0,0x18b073304
+18b0732e0: ldr x0,[x19, #0x20]
+18b0732e4: bl 0x190084a10
+18b0732e8: ldp x29,x30,[sp, #0x10]
+18b0732ec: ldp x20,x19,[sp], #0x20
+18b0732f0: autibsp
+18b0732f4: eor x16,x30,x30, LSL #0x1
+18b0732f8: tbz x16,#0x3e,0x18b073300
+18b0732fc: brk #0xc471
+18b073300: b 0x19008bfb0
+18b073304: ldp x29,x30,[sp, #0x10]
+18b073308: ldp x20,x19,[sp], #0x20
+18b07330c: retab

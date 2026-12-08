@@ -1,0 +1,272 @@
+image: HIToolbox
+old: __CloseMenu @ 0x18f0a6c60 size 420
+new: __CloseMenu @ 0x18f0aca8c size 420
+kind: data-layout token_delta: 7
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -15,5 +15,5 @@
+ ["BL", ["FN", "_GetFirstData", 0]]
+ aa0003f3
+-f9417f00
++f9428700
+ aa1303e1
+ 52800022
+@@ -22,5 +22,5 @@
+ aa1303e0
+ ["BL", ["FN", "__ZL16FindMBEntryIndexP8MenuData", 0]]
+-f9417f17
++f9428717
+ b100041f
+ 54000960
+@@ -35,5 +35,5 @@
+ 52800022
+ ["BL", ["FN", "__Z14SetCurrentMenuP14MenuSelectDataP8MenuDatah", 0]]
+-f9417f17
++f9428717
+ f9400af4
+ ["B", ["SELF", 176]]
+@@ -48,5 +48,5 @@
+ 52800002
+ ["BL", ["FN", "__ZL11MenuChangedP14MenuSelectDatahh", 0]]
+-f9417f00
++f9428700
+ 52800001
+ d2800002
+@@ -54,10 +54,10 @@
+ eb1402bf
+ 540002c0
+-f9417f00
++f9428700
+ aa1503e1
+ ["BL", ["FN", "__ZL10RestoreMTDP14MenuSelectDataP12MenuTreeData", 0]]
+ b5000256
+ 34000220
+-f9417f16
++f9428716
+ f94006d5
+ aa1503e0
+@@ -75,5 +75,5 @@
+ aa1403e0
+ ["BL", ["UNRESOLVED"]]
+-f9417f08
++f9428708
+ f9400909
+ b40001a9
+
+== 26B5112a disassembly (extracted Binaries/HIToolbox) ==
+000000018f0a6c60 <__CloseMenu>:
+18f0a6c60:     	pacibsp
+18f0a6c64:     	stp	x26, x25, [sp, #-0x50]!
+18f0a6c68:     	stp	x24, x23, [sp, #0x10]
+18f0a6c6c:     	stp	x22, x21, [sp, #0x20]
+18f0a6c70:     	stp	x20, x19, [sp, #0x30]
+18f0a6c74:     	stp	x29, x30, [sp, #0x40]
+18f0a6c78:     	add	x29, sp, #0x40
+18f0a6c7c:     	mov	x0, x1
+18f0a6c80:     	bl	0x18ef4b4ec <__Z11GetMenuDataP13OpaqueMenuRef>
+18f0a6c84:     	cbz	x0, 0x18f0a6de8 <__CloseMenu+0x188>
+18f0a6c88:     	bl	0x18ef49228 <_OUTLINED_FUNCTION_19>
+18f0a6c8c:     	cbz	x8, 0x18f0a6dfc <__CloseMenu+0x19c>
+18f0a6c90:     	ldrb	w8, [x8, #0x1d0]
+18f0a6c94:     	cbnz	w8, 0x18f0a6dcc <__CloseMenu+0x16c>
+18f0a6c98:     	bl	0x18ef55d30 <_GetFirstData>
+18f0a6c9c:     	mov	x19, x0
+18f0a6ca0:     	ldr	x0, [x24, #0x2f8]
+18f0a6ca4:     	mov	x1, x19
+18f0a6ca8:     	mov	w2, #0x1                ; =1
+18f0a6cac:     	bl	0x18ef41934 <__ZL9EnsureMTDP14MenuSelectDataP8MenuDatah>
+18f0a6cb0:     	mov	x21, x0
+18f0a6cb4:     	mov	x0, x19
+18f0a6cb8:     	bl	0x18ef426b4 <__ZL16FindMBEntryIndexP8MenuData>
+18f0a6cbc:     	ldr	x23, [x24, #0x2f8]
+18f0a6cc0:     	cmn	x0, #0x1
+18f0a6cc4:     	b.eq	0x18f0a6df0 <__CloseMenu+0x190>
+18f0a6cc8:     	mov	x22, x0
+18f0a6ccc:     	ldr	x20, [x23, #0x10]
+18f0a6cd0:     	cbz	x20, 0x18f0a6d10 <__CloseMenu+0xb0>
+18f0a6cd4:     	cbz	x22, 0x18f0a6cfc <__CloseMenu+0x9c>
+18f0a6cd8:     	sub	x0, x22, #0x1
+18f0a6cdc:     	bl	0x18ef41ee4 <__Z11FindMBEntrym>
+18f0a6ce0:     	ldr	x1, [x0, #0x20]
+18f0a6ce4:     	mov	x0, x23
+18f0a6ce8:     	mov	w2, #0x1                ; =1
+18f0a6cec:     	bl	0x18ef3fc20 <__Z14SetCurrentMenuP14MenuSelectDataP8MenuDatah>
+18f0a6cf0:     	ldr	x23, [x24, #0x2f8]
+18f0a6cf4:     	ldr	x20, [x23, #0x10]
+18f0a6cf8:     	b	0x18f0a6d10 <__CloseMenu+0xb0>
+18f0a6cfc:     	ldr	x8, [x20]
+18f0a6d00:     	cbz	x8, 0x18f0a6d08 <__CloseMenu+0xa8>
+18f0a6d04:     	str	xzr, [x20]
+18f0a6d08:     	mov	w8, #0x1                ; =1
+18f0a6d0c:     	strb	w8, [x23, #0x2c]
+18f0a6d10:     	ldr	x25, [x23, #0x40]
+18f0a6d14:     	mov	x0, x23
+18f0a6d18:     	mov	w1, #0x1                ; =1
+18f0a6d1c:     	mov	w2, #0x0                ; =0
+18f0a6d20:     	bl	0x18ef41a94 <__ZL11MenuChangedP14MenuSelectDatahh>
+18f0a6d24:     	ldr	x0, [x24, #0x2f8]
+18f0a6d28:     	mov	w1, #0x0                ; =0
+18f0a6d2c:     	mov	x2, #0x0                ; =0
+18f0a6d30:     	bl	0x18ef41f94 <__ZL15RestoreSomeBitsP14MenuSelectDatahP9__CFArray>
+18f0a6d34:     	cmp	x21, x20
+18f0a6d38:     	b.eq	0x18f0a6d90 <__CloseMenu+0x130>
+18f0a6d3c:     	ldr	x0, [x24, #0x2f8]
+18f0a6d40:     	mov	x1, x21
+18f0a6d44:     	bl	0x18ef41ddc <__ZL10RestoreMTDP14MenuSelectDataP12MenuTreeData>
+18f0a6d48:     	cbnz	x22, 0x18f0a6d90 <__CloseMenu+0x130>
+18f0a6d4c:     	cbz	w0, 0x18f0a6d90 <__CloseMenu+0x130>
+18f0a6d50:     	ldr	x22, [x24, #0x2f8]
+18f0a6d54:     	ldr	x21, [x22, #0x8]
+18f0a6d58:     	mov	x0, x21
+18f0a6d5c:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfc1940>
+18f0a6d60:     	mov	x2, x0
+18f0a6d64:     	mov	x0, x21
+18f0a6d68:     	mov	x1, #0x0                ; =0
+18f0a6d6c:     	mov	x3, x20
+18f0a6d70:     	bl	0x190102e00 <_objc_msgSend$zone+0xfcc640>
+18f0a6d74:     	mov	x1, x0
+18f0a6d78:     	ldr	x0, [x22, #0x8]
+18f0a6d7c:     	bl	0x1900f8130 <_objc_msgSend$zone+0xfc1970>
+18f0a6d80:     	ldr	x0, [x20, #0x18]
+18f0a6d84:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfc1bb0>
+18f0a6d88:     	mov	x0, x20
+18f0a6d8c:     	bl	0x1900f9dc0 <_objc_msgSend$zone+0xfc3600>
+18f0a6d90:     	ldr	x8, [x24, #0x2f8]
+18f0a6d94:     	ldr	x9, [x8, #0x10]
+18f0a6d98:     	cbz	x9, 0x18f0a6dcc <__CloseMenu+0x16c>
+18f0a6d9c:     	mov	w0, #0x0                ; =0
+18f0a6da0:     	ldrb	w10, [x8, #0x1c5]
+18f0a6da4:     	cbnz	w10, 0x18f0a6dd0 <__CloseMenu+0x170>
+18f0a6da8:     	cmp	x25, x19
+18f0a6dac:     	b.ne	0x18f0a6dd0 <__CloseMenu+0x170>
+18f0a6db0:     	ldr	x1, [x9]
+18f0a6db4:     	cbz	x1, 0x18f0a6dd0 <__CloseMenu+0x170>
+18f0a6db8:     	mov	x0, x8
+18f0a6dbc:     	mov	x2, #0x0                ; =0
+18f0a6dc0:     	mov	w3, #0x1                ; =1
+18f0a6dc4:     	mov	w4, #0x1                ; =1
+18f0a6dc8:     	bl	0x18ef426e0 <__ZL12FocusOnTitleP14MenuSelectDataP8MenuDataS2_hh>
+18f0a6dcc:     	mov	w0, #0x0                ; =0
+18f0a6dd0:     	ldp	x29, x30, [sp, #0x40]
+18f0a6dd4:     	ldp	x20, x19, [sp, #0x30]
+18f0a6dd8:     	ldp	x22, x21, [sp, #0x20]
+18f0a6ddc:     	ldp	x24, x23, [sp, #0x10]
+18f0a6de0:     	ldp	x26, x25, [sp], #0x50
+18f0a6de4:     	retab
+18f0a6de8:     	mov	w0, #-0x15f7            ; =-5623
+18f0a6dec:     	b	0x18f0a6dd0 <__CloseMenu+0x170>
+18f0a6df0:     	mov	x0, x23
+18f0a6df4:     	mov	x1, x21
+18f0a6df8:     	bl	0x18ef41ddc <__ZL10RestoreMTDP14MenuSelectDataP12MenuTreeData>
+18f0a6dfc:     	mov	w0, #-0x32              ; =-50
+18f0a6e00:     	b	0x18f0a6dd0 <__CloseMenu+0x170>
+
+== 26B118 disassembly (extracted Binaries/HIToolbox) ==
+000000018f0aca8c <__CloseMenu>:
+18f0aca8c:     	pacibsp
+18f0aca90:     	stp	x26, x25, [sp, #-0x50]!
+18f0aca94:     	stp	x24, x23, [sp, #0x10]
+18f0aca98:     	stp	x22, x21, [sp, #0x20]
+18f0aca9c:     	stp	x20, x19, [sp, #0x30]
+18f0acaa0:     	stp	x29, x30, [sp, #0x40]
+18f0acaa4:     	add	x29, sp, #0x40
+18f0acaa8:     	mov	x0, x1
+18f0acaac:     	bl	0x18ef504ec <__Z11GetMenuDataP13OpaqueMenuRef>
+18f0acab0:     	cbz	x0, 0x18f0acc14 <__CloseMenu+0x188>
+18f0acab4:     	bl	0x18ef4e228 <_OUTLINED_FUNCTION_19>
+18f0acab8:     	cbz	x8, 0x18f0acc28 <__CloseMenu+0x19c>
+18f0acabc:     	ldrb	w8, [x8, #0x1d0]
+18f0acac0:     	cbnz	w8, 0x18f0acbf8 <__CloseMenu+0x16c>
+18f0acac4:     	bl	0x18ef5ad30 <_GetFirstData>
+18f0acac8:     	mov	x19, x0
+18f0acacc:     	ldr	x0, [x24, #0x508]
+18f0acad0:     	mov	x1, x19
+18f0acad4:     	mov	w2, #0x1                ; =1
+18f0acad8:     	bl	0x18ef46934 <__ZL9EnsureMTDP14MenuSelectDataP8MenuDatah>
+18f0acadc:     	mov	x21, x0
+18f0acae0:     	mov	x0, x19
+18f0acae4:     	bl	0x18ef476b4 <__ZL16FindMBEntryIndexP8MenuData>
+18f0acae8:     	ldr	x23, [x24, #0x508]
+18f0acaec:     	cmn	x0, #0x1
+18f0acaf0:     	b.eq	0x18f0acc1c <__CloseMenu+0x190>
+18f0acaf4:     	mov	x22, x0
+18f0acaf8:     	ldr	x20, [x23, #0x10]
+18f0acafc:     	cbz	x20, 0x18f0acb3c <__CloseMenu+0xb0>
+18f0acb00:     	cbz	x22, 0x18f0acb28 <__CloseMenu+0x9c>
+18f0acb04:     	sub	x0, x22, #0x1
+18f0acb08:     	bl	0x18ef46ee4 <__Z11FindMBEntrym>
+18f0acb0c:     	ldr	x1, [x0, #0x20]
+18f0acb10:     	mov	x0, x23
+18f0acb14:     	mov	w2, #0x1                ; =1
+18f0acb18:     	bl	0x18ef44c20 <__Z14SetCurrentMenuP14MenuSelectDataP8MenuDatah>
+18f0acb1c:     	ldr	x23, [x24, #0x508]
+18f0acb20:     	ldr	x20, [x23, #0x10]
+18f0acb24:     	b	0x18f0acb3c <__CloseMenu+0xb0>
+18f0acb28:     	ldr	x8, [x20]
+18f0acb2c:     	cbz	x8, 0x18f0acb34 <__CloseMenu+0xa8>
+18f0acb30:     	str	xzr, [x20]
+18f0acb34:     	mov	w8, #0x1                ; =1
+18f0acb38:     	strb	w8, [x23, #0x2c]
+18f0acb3c:     	ldr	x25, [x23, #0x40]
+18f0acb40:     	mov	x0, x23
+18f0acb44:     	mov	w1, #0x1                ; =1
+18f0acb48:     	mov	w2, #0x0                ; =0
+18f0acb4c:     	bl	0x18ef46a94 <__ZL11MenuChangedP14MenuSelectDatahh>
+18f0acb50:     	ldr	x0, [x24, #0x508]
+18f0acb54:     	mov	w1, #0x0                ; =0
+18f0acb58:     	mov	x2, #0x0                ; =0
+18f0acb5c:     	bl	0x18ef46f94 <__ZL15RestoreSomeBitsP14MenuSelectDatahP9__CFArray>
+18f0acb60:     	cmp	x21, x20
+18f0acb64:     	b.eq	0x18f0acbbc <__CloseMenu+0x130>
+18f0acb68:     	ldr	x0, [x24, #0x508]
+18f0acb6c:     	mov	x1, x21
+18f0acb70:     	bl	0x18ef46ddc <__ZL10RestoreMTDP14MenuSelectDataP12MenuTreeData>
+18f0acb74:     	cbnz	x22, 0x18f0acbbc <__CloseMenu+0x130>
+18f0acb78:     	cbz	w0, 0x18f0acbbc <__CloseMenu+0x130>
+18f0acb7c:     	ldr	x22, [x24, #0x508]
+18f0acb80:     	ldr	x21, [x22, #0x8]
+18f0acb84:     	mov	x0, x21
+18f0acb88:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfbb4e0>
+18f0acb8c:     	mov	x2, x0
+18f0acb90:     	mov	x0, x21
+18f0acb94:     	mov	x1, #0x0                ; =0
+18f0acb98:     	mov	x3, x20
+18f0acb9c:     	bl	0x190102e10 <_objc_msgSend$zone+0xfc61f0>
+18f0acba0:     	mov	x1, x0
+18f0acba4:     	ldr	x0, [x22, #0x8]
+18f0acba8:     	bl	0x1900f8130 <_objc_msgSend$zone+0xfbb510>
+18f0acbac:     	ldr	x0, [x20, #0x18]
+18f0acbb0:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfbb750>
+18f0acbb4:     	mov	x0, x20
+18f0acbb8:     	bl	0x1900f9dc0 <_objc_msgSend$zone+0xfbd1a0>
+18f0acbbc:     	ldr	x8, [x24, #0x508]
+18f0acbc0:     	ldr	x9, [x8, #0x10]
+18f0acbc4:     	cbz	x9, 0x18f0acbf8 <__CloseMenu+0x16c>
+18f0acbc8:     	mov	w0, #0x0                ; =0
+18f0acbcc:     	ldrb	w10, [x8, #0x1c5]
+18f0acbd0:     	cbnz	w10, 0x18f0acbfc <__CloseMenu+0x170>
+18f0acbd4:     	cmp	x25, x19
+18f0acbd8:     	b.ne	0x18f0acbfc <__CloseMenu+0x170>
+18f0acbdc:     	ldr	x1, [x9]
+18f0acbe0:     	cbz	x1, 0x18f0acbfc <__CloseMenu+0x170>
+18f0acbe4:     	mov	x0, x8
+18f0acbe8:     	mov	x2, #0x0                ; =0
+18f0acbec:     	mov	w3, #0x1                ; =1
+18f0acbf0:     	mov	w4, #0x1                ; =1
+18f0acbf4:     	bl	0x18ef476e0 <__ZL12FocusOnTitleP14MenuSelectDataP8MenuDataS2_hh>
+18f0acbf8:     	mov	w0, #0x0                ; =0
+18f0acbfc:     	ldp	x29, x30, [sp, #0x40]
+18f0acc00:     	ldp	x20, x19, [sp, #0x30]
+18f0acc04:     	ldp	x22, x21, [sp, #0x20]
+18f0acc08:     	ldp	x24, x23, [sp, #0x10]
+18f0acc0c:     	ldp	x26, x25, [sp], #0x50
+18f0acc10:     	retab
+18f0acc14:     	mov	w0, #-0x15f7            ; =-5623
+18f0acc18:     	b	0x18f0acbfc <__CloseMenu+0x170>
+18f0acc1c:     	mov	x0, x23
+18f0acc20:     	mov	x1, x21
+18f0acc24:     	bl	0x18ef46ddc <__ZL10RestoreMTDP14MenuSelectDataP12MenuTreeData>
+18f0acc28:     	mov	w0, #-0x32              ; =-50
+18f0acc2c:     	b	0x18f0acbfc <__CloseMenu+0x170>

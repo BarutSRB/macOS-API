@@ -1,0 +1,5170 @@
+##### __XContextRecorderAddContext: changed
+--- 26B5112a __XContextRecorderAddContext
++++ 26B118 __XContextRecorderAddContext
+@@ -2,63 +2,426 @@
+ 
+ /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+ 
+-void __XContextRecorderAddContext
+-               (undefined1 param_1 [16],undefined1 param_2 [16],int *param_3,long param_4)
++long * __XContextRecorderAddContext
++                 (undefined1 param_1 [16],double param_2,ulong param_3,long *param_4,long param_5,
++                 uint param_6)
+ 
+ {
+-  uint uVar1;
+-  uint uVar2;
+-  ulong uVar3;
+-  code *pcVar4;
+-  int iVar5;
++  int iVar1;
++  byte bVar2;
++  uint uVar3;
++  ulong uVar4;
++  code *pcVar5;
+   undefined1 uVar6;
+   int iVar7;
+-  undefined4 uVar8;
+-  long lVar9;
+-  undefined4 *puVar10;
+-  long *plVar11;
+-  undefined8 uVar12;
+-  int *piVar13;
+-  long *plVar14;
++  uint uVar8;
++  undefined4 *puVar9;
++  long *plVar10;
++  int *piVar11;
++  long *plVar12;
++  long lVar13;
++  undefined8 uVar14;
++  long *plVar15;
++  long lVar16;
++  undefined4 extraout_w1;
++  undefined4 extraout_w1_00;
+   undefined8 extraout_x1;
+   undefined8 extraout_x1_00;
+   undefined8 extraout_x1_01;
+   undefined8 extraout_x1_02;
+   undefined8 extraout_x1_03;
+-  ulong uVar15;
+-  long *plVar16;
+-  long *plVar17;
+-  ulong uVar18;
++  undefined8 extraout_x1_04;
++  undefined8 extraout_x1_05;
++  undefined8 extraout_x1_06;
++  ulong *puVar17;
++  undefined1 *puVar18;
+   ulong uVar19;
+-  long *plVar20;
+-  long lVar21;
+-  ulong uVar22;
+-  ulong uVar23;
+-  ulong uVar24;
+-  long lVar25;
++  uint *puVar20;
++  undefined4 uVar21;
++  undefined8 *puVar22;
++  undefined4 uVar23;
++  undefined4 uVar24;
++  long *plVar25;
++  ulong uVar26;
++  ulong uVar27;
++  long *plVar28;
++  ulong uVar29;
++  long lVar30;
+   long *unaff_x19;
+-  long unaff_x20;
+-  undefined8 *unaff_x22;
+-  bool bVar26;
+-  uint uVar27;
+-  float fVar28;
+-  double dVar29;
+-  undefined4 uVar30;
+-  undefined1 auVar31 [16];
+-  undefined *local_6b8;
+-  undefined8 local_6b0;
+-  undefined8 local_6a8;
+-  undefined8 local_6a0;
+-  long local_698;
+-  undefined8 *local_690;
+-  code *local_688;
+-  undefined *puStack_680;
+-  undefined8 *local_678;
++  uint uVar31;
++  long *unaff_x21;
++  long *unaff_x22;
++  long *unaff_x24;
++  ulong unaff_x25;
++  bool bVar32;
++  ulong unaff_x26;
++  double dVar33;
++  undefined8 extraout_d0;
++  float fVar34;
++  undefined1 auVar35 [16];
++  undefined8 uStack_1158;
++  undefined4 uStack_1150;
++  undefined4 uStack_114c;
++  undefined4 uStack_1148;
++  undefined4 uStack_1144;
++  undefined8 uStack_1140;
++  undefined4 uStack_1138;
++  undefined1 uStack_1134;
++  undefined2 uStack_1133;
++  undefined1 uStack_1131;
++  undefined1 uStack_1130;
++  undefined2 uStack_112f;
++  undefined1 uStack_112d;
++  undefined1 uStack_112c;
++  undefined2 uStack_112b;
++  undefined1 uStack_1129;
++  long lStack_1128;
++  long *plStack_1120;
++  long *plStack_1118;
++  undefined8 ****ppppuStack_1110;
++  code *pcStack_1108;
++  undefined8 uStack_10f8;
++  undefined4 uStack_10f0;
++  undefined4 uStack_10ec;
++  undefined4 uStack_10e8;
++  undefined4 uStack_10e4;
++  undefined8 uStack_10e0;
++  undefined4 uStack_10d8;
++  undefined1 uStack_10d4;
++  undefined2 uStack_10d3;
++  undefined1 uStack_10d1;
++  undefined1 uStack_10d0;
++  undefined2 uStack_10cf;
++  undefined1 uStack_10cd;
++  undefined1 uStack_10cc;
++  undefined2 uStack_10cb;
++  undefined1 uStack_10c9;
++  long lStack_10c8;
++  long *plStack_10c0;
++  long *plStack_10b8;
++  undefined8 ****ppppuStack_10b0;
++  code *pcStack_10a8;
++  uint uStack_10a0;
++  long lStack_109c;
++  ulong uStack_1094;
++  undefined8 uStack_108c;
++  ulong uStack_1084;
++  undefined4 uStack_107c;
++  undefined8 uStack_1078;
++  undefined8 uStack_1070;
++  undefined8 uStack_1068;
++  undefined8 uStack_1060;
++  undefined8 uStack_1058;
++  undefined8 uStack_1050;
++  undefined8 uStack_1048;
++  undefined8 uStack_1040;
++  long lStack_1038;
++  long *plStack_1030;
++  long *plStack_1028;
++  undefined8 ****ppppuStack_1020;
++  code *pcStack_1018;
++  undefined8 uStack_1010;
++  undefined4 uStack_1008;
++  undefined4 uStack_1004;
++  undefined4 uStack_1000;
++  undefined4 uStack_ffc;
++  undefined8 uStack_ff8;
++  undefined4 uStack_ff0;
++  long lStack_fe8;
++  long *plStack_fe0;
++  long *plStack_fd8;
++  undefined8 ****ppppuStack_fd0;
++  code *pcStack_fc8;
++  undefined8 uStack_fb8;
++  undefined4 uStack_fb0;
++  undefined4 uStack_fac;
++  undefined4 uStack_fa8;
++  undefined4 uStack_fa4;
++  undefined8 uStack_fa0;
++  undefined4 uStack_f98;
++  undefined4 uStack_f94;
++  undefined8 uStack_f90;
++  double dStack_f88;
++  ulong uStack_f80;
++  long lStack_f78;
++  long *plStack_f70;
++  long *plStack_f68;
++  undefined8 ****ppppuStack_f60;
++  code *pcStack_f58;
++  undefined8 uStack_f48;
++  undefined4 uStack_f40;
++  undefined4 uStack_f3c;
++  undefined4 uStack_f38;
++  undefined4 uStack_f34;
++  undefined8 uStack_f30;
++  undefined4 uStack_f28;
++  undefined4 uStack_f24;
++  undefined4 uStack_f20;
++  long lStack_f18;
++  long *plStack_f10;
++  long *plStack_f08;
++  undefined8 ****ppppuStack_f00;
++  code *pcStack_ef8;
++  undefined8 uStack_ef0;
++  undefined4 uStack_ee8;
++  undefined4 uStack_ee4;
++  undefined4 uStack_ee0;
++  undefined4 uStack_edc;
++  undefined8 uStack_ed8;
++  uint uStack_ed0;
++  long lStack_ec8;
++  long *plStack_ec0;
++  long lStack_eb8;
++  undefined8 ****ppppuStack_eb0;
++  code *pcStack_ea8;
++  uint uStack_e98;
++  undefined4 uStack_e94;
++  undefined4 uStack_e90;
++  uint uStack_e8c;
++  undefined8 uStack_e88;
++  long lStack_e80;
++  long lStack_e78;
++  double dStack_e70;
++  long lStack_e68;
++  long lStack_e58;
++  undefined8 ****ppppuStack_e30;
++  code *pcStack_e28;
++  long lStack_e20;
++  long lStack_e18;
++  long lStack_e10;
++  long lStack_e08;
++  undefined8 uStack_e00;
++  long lStack_df8;
++  long lStack_de8;
++  long *plStack_de0;
++  long *plStack_dd8;
++  long *plStack_dd0;
++  long lStack_dc8;
++  undefined8 ****ppppuStack_dc0;
++  code *pcStack_db8;
++  undefined8 uStack_db0;
++  undefined8 uStack_da8;
++  double dStack_da0;
++  undefined8 uStack_d98;
++  long lStack_d88;
++  long *plStack_d80;
++  long lStack_d78;
++  undefined8 ****ppppuStack_d70;
++  code *pcStack_d68;
++  undefined8 uStack_d58;
++  int iStack_d50;
++  undefined4 uStack_d4c;
++  undefined4 uStack_d48;
++  undefined4 uStack_d44;
++  undefined4 uStack_d40;
++  undefined4 uStack_d3c;
++  undefined4 uStack_d38;
++  undefined4 uStack_d34;
++  undefined4 uStack_d30;
++  long lStack_d28;
++  ulong uStack_d20;
++  ulong uStack_d18;
++  long *plStack_d10;
++  long *plStack_d08;
++  long *plStack_d00;
++  long *plStack_cf8;
++  long *plStack_cf0;
++  long lStack_ce8;
++  undefined8 ****ppppuStack_ce0;
++  code *pcStack_cd8;
++  undefined4 uStack_cd0;
++  uint uStack_ccc;
++  ulong uStack_cc0;
++  uint uStack_cb8;
++  undefined8 uStack_cb0;
++  undefined8 uStack_ca8;
++  double dStack_ca0;
++  undefined8 uStack_c98;
++  long lStack_c88;
++  long *plStack_c80;
++  long *plStack_c78;
++  long *plStack_c70;
++  long lStack_c68;
++  undefined8 ****ppppuStack_c60;
++  code *pcStack_c58;
++  undefined4 uStack_c50;
++  uint uStack_c4c;
++  ulong uStack_c48;
++  long lStack_c40;
++  long lStack_c38;
++  double dStack_c30;
++  long lStack_c28;
++  long lStack_c18;
++  long *plStack_c10;
++  long *plStack_c08;
++  long *plStack_c00;
++  uint *puStack_bf8;
++  undefined8 ****ppppuStack_bf0;
++  code *pcStack_be8;
++  long *plStack_bd8;
++  ulong uStack_bd0;
++  undefined8 uStack_bc8;
++  long lStack_bc0;
++  long lStack_bb8;
++  double dStack_bb0;
++  long lStack_ba8;
++  long lStack_b98;
++  long *plStack_b90;
++  long *plStack_b88;
++  long *plStack_b80;
++  long lStack_b78;
++  undefined8 ****ppppuStack_b70;
++  code *pcStack_b68;
++  undefined1 uStack_b51;
++  long lStack_b50;
++  long lStack_b48;
++  double dStack_b40;
++  long lStack_b38;
++  long lStack_b28;
++  long *plStack_b20;
++  uint *puStack_b18;
++  undefined8 ****ppppuStack_b10;
++  code *pcStack_b08;
++  long lStack_b00;
++  ulong uStack_af8;
++  long **pplStack_af0;
++  long *plStack_ae8;
++  long *plStack_ae0;
++  undefined8 uStack_ad8;
++  long lStack_ad0;
++  long lStack_ac8;
++  double dStack_ac0;
++  long lStack_ab8;
++  long lStack_aa8;
++  long *plStack_aa0;
++  long *plStack_a98;
++  long *plStack_a90;
++  long lStack_a88;
++  undefined8 ****ppppuStack_a80;
++  code *pcStack_a78;
++  long lStack_a70;
++  long lStack_a68;
++  double dStack_a60;
++  long lStack_a58;
++  long lStack_a48;
++  long *plStack_a40;
++  long lStack_a38;
++  undefined8 ****ppppuStack_a30;
++  code *pcStack_a28;
++  double dStack_a20;
++  long lStack_a18;
++  ulong uStack_a10;
++  long lStack_a08;
++  long lStack_9f8;
++  long *plStack_9f0;
++  uint *puStack_9e8;
++  undefined8 ****ppppuStack_9e0;
++  code *pcStack_9d8;
++  long lStack_9d0;
++  ulong uStack_9c8;
++  long **pplStack_9c0;
++  long *plStack_9b8;
++  long *plStack_9b0;
++  undefined8 uStack_9a8;
++  long lStack_9a0;
++  long lStack_998;
++  double dStack_990;
++  long lStack_988;
++  long lStack_978;
++  long *plStack_970;
++  long *plStack_968;
++  long *plStack_960;
++  long lStack_958;
++  undefined8 ****ppppuStack_950;
++  code *pcStack_948;
++  long lStack_940;
++  long lStack_938;
++  double dStack_930;
++  long lStack_928;
++  long lStack_918;
++  long *plStack_910;
++  long lStack_908;
++  undefined8 ****ppppuStack_900;
++  code *pcStack_8f8;
++  undefined8 uStack_8f0;
++  undefined8 uStack_8e8;
++  double dStack_8e0;
++  undefined8 uStack_8d8;
++  long lStack_8c8;
++  long *plStack_8c0;
++  long lStack_8b8;
++  undefined8 ****ppppuStack_8b0;
++  code *pcStack_8a8;
++  long lStack_8a0;
++  long lStack_898;
++  double dStack_890;
++  long lStack_888;
++  long lStack_878;
++  long *plStack_870;
++  long lStack_868;
++  undefined8 ****ppppuStack_860;
++  code *pcStack_858;
++  long lStack_850;
++  long lStack_848;
++  double dStack_840;
++  long lStack_838;
++  long lStack_828;
++  long *plStack_820;
++  long lStack_818;
++  undefined1 ****ppppuStack_810;
++  code *pcStack_808;
++  long lStack_800;
++  long lStack_7f8;
++  double dStack_7f0;
++  long lStack_7e8;
++  long lStack_7d8;
++  long *plStack_7d0;
++  uint *puStack_7c8;
++  undefined1 ***pppuStack_7c0;
++  code *pcStack_7b8;
++  ulong uStack_7b0;
++  long lStack_7a8;
++  long lStack_7a0;
++  long lStack_798;
++  double dStack_790;
++  long lStack_788;
++  long lStack_778;
++  long *plStack_770;
++  long lStack_768;
++  undefined1 **ppuStack_760;
++  code *pcStack_758;
++  long lStack_750;
++  long lStack_748;
++  double dStack_740;
++  long lStack_738;
++  long lStack_728;
++  long *plStack_720;
++  long *plStack_718;
++  long *plStack_710;
++  long *plStack_708;
++  undefined1 *puStack_700;
++  code *pcStack_6f8;
++  long *local_6f0;
++  ulong local_6e8;
++  undefined8 uStack_6e0;
++  undefined *local_6d8;
++  undefined8 local_6d0;
++  undefined8 local_6c8;
++  undefined8 local_6c0;
++  long local_6b8;
++  long *local_6b0;
++  code *local_6a8;
++  undefined *puStack_6a0;
++  long *local_698;
++  undefined8 local_690;
++  undefined8 uStack_688;
++  double dStack_680;
++  undefined8 uStack_678;
+   long local_670;
+-  undefined8 *puStack_668;
++  long *plStack_668;
+   code *local_660;
+   undefined *puStack_658;
+-  undefined8 *local_650;
++  long *local_650;
+   undefined8 uStack_648;
+   undefined8 uStack_640;
+   undefined8 uStack_638;
+@@ -119,170 +482,180 @@
+   undefined8 uStack_480;
+   undefined8 uStack_478;
+   long local_470;
+-  undefined8 *local_468;
++  long *local_468;
+   code *local_460;
+   undefined *local_458;
+-  undefined8 *local_450;
++  long *local_450;
+   long local_70;
+   
+-  uVar30 = param_2._4_4_;
+-  uVar8 = param_2._0_4_;
+   local_70 = *_DAT_<addr>;
+-  if ((*param_3 < 0) || (param_3[1] != 0x28)) {
+-    uVar8 = 0xfffffed0;
+-LAB_<addr>:
+-    *(undefined4 *)(param_4 + 0x20) = uVar8;
+-    *(undefined8 *)(param_4 + 0x18) = *_DAT_<addr>;
++  if (((int)*param_4 < 0) || (*(int *)((long)param_4 + 4) != 0x28)) {
++    uVar24 = 0xfffffed0;
++LAB_<addr>:
++    *(undefined4 *)(param_5 + 0x20) = uVar24;
++    *(undefined8 *)(param_5 + 0x18) = *_DAT_<addr>;
+ LAB_<addr>:
+     if (*_DAT_<addr> == local_70) {
+-      return;
++      return param_4;
+     }
+     func_0x0001900f9ac0();
+-    plVar14 = unaff_x19;
++    plVar12 = unaff_x19;
+   }
+   else {
+-    if ((param_3[10] != 0) || ((uint)param_3[0xb] < 0x20)) {
+-      uVar8 = 0xfffffecb;
+-      goto LAB_<addr>;
+-    }
+-    uVar1 = param_3[8];
+-    uVar15 = (ulong)uVar1;
++    if (((int)param_4[5] != 0) || (*(uint *)((long)param_4 + 0x2c) < 0x20)) {
++      uVar24 = 0xfffffecb;
++      goto LAB_<addr>;
++    }
++    uVar31 = *(uint *)(param_4 + 4);
++    uVar19 = (ulong)uVar31;
++    uStack_688 = *(undefined8 *)((long)param_4 + 0x44);
++    local_690 = *(undefined8 *)((long)param_4 + 0x3c);
++    uStack_678 = *(undefined8 *)((long)param_4 + 0x54);
++    param_2 = *(double *)((long)param_4 + 0x4c);
++    dStack_680 = param_2;
++    param_4 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t(&local_690);
++    if (((uint)param_4 >> 8 & 1) == 0) {
++      uVar24 = 0xfb294001;
++      goto LAB_<addr>;
++    }
+     if (__ZZN2CA6Render15ContextRecorder15shared_recorderEvE4once != -1) {
+-      func_0x00019010c420(&__ZZN2CA6Render15ContextRecorder15shared_recorderEvE4once,
++      func_0x00019010c430(&__ZZN2CA6Render15ContextRecorder15shared_recorderEvE4once,
+                           &___block_literal_global_6662);
+     }
+-    unaff_x20 = __ZZN2CA6Render15ContextRecorder15shared_recorderEvE8instance;
+-    plVar14 = (long *)__ZN2CA6Render7Context13context_by_idEj(uVar15);
+-    if (plVar14 == (long *)0x0) {
+-      uVar8 = 5;
+-      goto LAB_<addr>;
+-    }
+-    func_0x00019010d0a0(unaff_x20);
+-    lVar9 = __ZNSt3__112__hash_tableIjNS_4hashIjEENS_8equal_toIjEENS_9allocatorIjEEE4findIjEENS_15__hash_iteratorIPNS_11__hash_nodeIjPvEEEERKT_
+-                      (unaff_x20 + 8,uVar15);
+-    if (lVar9 != 0) {
+-      unaff_x22 = *(undefined8 **)(lVar9 + 0x18);
+-      func_0x00019010d0c0(unaff_x20);
+-      if (unaff_x22 == (undefined8 *)0x0) {
+-        func_0x00019010bce0("add_context","render-context-recorder.mm",0xf3,"recorder");
++    unaff_x21 = __ZZN2CA6Render15ContextRecorder15shared_recorderEvE8instance;
++    plVar12 = (long *)__ZN2CA6Render7Context13context_by_idEj(uVar19);
++    if (plVar12 == (long *)0x0) {
++      uVar24 = 5;
++      param_4 = (long *)0x0;
++      goto LAB_<addr>;
++    }
++    func_0x00019010d0b0(unaff_x21);
++    lVar16 = __ZNSt3__112__hash_tableIjNS_4hashIjEENS_8equal_toIjEENS_9allocatorIjEEE4findIjEENS_15__hash_iteratorIPNS_11__hash_nodeIjPvEEEERKT_
++                       (unaff_x21 + 1,uVar19);
++    if (lVar16 != 0) {
++      unaff_x22 = *(long **)(lVar16 + 0x18);
++      func_0x00019010d0d0(unaff_x21);
++      if (unaff_x22 == (long *)0x0) {
++        func_0x00019010bcf0("add_context","render-context-recorder.mm",0xf3,"recorder");
+                     /* WARNING: Does not return */
+-        pcVar4 = (code *)SoftwareBreakpoint(1,<addr>);
+-        (*pcVar4)();
+-      }
+-LAB_<addr>:
+-      __ZN2CA6Render7Context14set_serializerEPNS0_10SerializerE(plVar14,unaff_x22[1]);
+-      lVar9 = unaff_x22[1];
+-      func_0x00019010d240(lVar9 + 8);
+-      *(undefined4 *)(lVar9 + 0x60) = 1;
+-      func_0x00019010d250(lVar9 + 8);
+-      lVar9 = unaff_x22[1];
+-      func_0x00019010d240(lVar9 + 8);
+-      uVar1 = *(uint *)(lVar9 + 100);
+-      func_0x00019010d250(lVar9 + 8);
+-      unaff_x20 = unaff_x22[1];
+-      func_0x00019010d240(unaff_x20 + 8);
+-      *(uint *)(unaff_x20 + 100) = uVar1 | 1;
+-      func_0x00019010d250(unaff_x20 + 8);
++        pcVar5 = (code *)SoftwareBreakpoint(1,<addr>);
++        (*pcVar5)();
++      }
++LAB_<addr>:
++      __ZN2CA6Render7Context14set_serializerEPNS0_10SerializerE(plVar12,unaff_x22[1]);
++      lVar16 = unaff_x22[1];
++      func_0x00019010d250(lVar16 + 8);
++      *(undefined4 *)(lVar16 + 0x60) = 1;
++      func_0x00019010d260(lVar16 + 8);
++      lVar16 = unaff_x22[1];
++      func_0x00019010d250(lVar16 + 8);
++      uVar31 = *(uint *)(lVar16 + 100);
++      func_0x00019010d260(lVar16 + 8);
++      unaff_x21 = (long *)unaff_x22[1];
++      func_0x00019010d250(unaff_x21 + 1);
++      *(uint *)((long)unaff_x21 + 100) = uVar31 | 1;
++      func_0x00019010d260(unaff_x21 + 1);
+       __ZN2CA6Render10Serializer11set_enabledEb(unaff_x22[1],1);
+-      __ZN2CA6Render7Context9serializeEPKj(plVar14,0);
++      __ZN2CA6Render7Context9serializeEPKj(plVar12,0);
+       LOAcquire();
+-      iVar7 = (int)plVar14[1];
+-      *(int *)(plVar14 + 1) = iVar7 + -1;
++      iVar7 = (int)plVar12[1];
++      *(int *)(plVar12 + 1) = iVar7 + -1;
+       LORelease();
+       if (iVar7 == 1) {
+-        (**(code **)(*plVar14 + 0x10))(plVar14);
+-      }
+-      *(undefined4 *)(param_4 + 0x20) = 0;
++        (**(code **)(*plVar12 + 0x10))(plVar12);
++      }
++      *(undefined4 *)(param_5 + 0x20) = 0;
+       unaff_x19 = (long *)*_DAT_<addr>;
+-      *(long **)(param_4 + 0x18) = unaff_x19;
+-      lVar9 = func_0x0001900fa440(param_4 + 0x2c);
+-      if (lVar9 + 1U >> 0x20 == 0) {
+-        iVar7 = (int)(lVar9 + 1U);
+-        *(undefined4 *)(param_4 + 0x24) = 0;
+-        *(int *)(param_4 + 0x28) = iVar7;
+-        *(uint *)(param_4 + 4) = (iVar7 + 3U & 0xfffffffc) + 0x2c;
++      *(long **)(param_5 + 0x18) = unaff_x19;
++      param_4 = (long *)func_0x0001900fa440(param_5 + 0x2c);
++      if ((long)param_4 + 1U >> 0x20 == 0) {
++        iVar7 = (int)((long)param_4 + 1U);
++        *(undefined4 *)(param_5 + 0x24) = 0;
++        *(int *)(param_5 + 0x28) = iVar7;
++        *(uint *)(param_5 + 4) = (iVar7 + 3U & 0xfffffffc) + 0x2c;
+       }
+       else {
+-        *(undefined4 *)(param_4 + 0x20) = 0xfffffed0;
+-        *(long **)(param_4 + 0x18) = unaff_x19;
+-      }
+-      goto LAB_<addr>;
+-    }
+-    unaff_x22 = (undefined8 *)func_0x00019011db50(0xdd8,<addr>19b1c5);
+-    local_6b8 = &DAT_<addr>;
+-    *unaff_x22 = &DAT_<addr>;
++        *(undefined4 *)(param_5 + 0x20) = 0xfffffed0;
++        *(long **)(param_5 + 0x18) = unaff_x19;
++      }
++      goto LAB_<addr>;
++    }
++    unaff_x22 = (long *)func_0x00019011db60(0xdd8,<addr>19b1c5);
++    local_6d8 = &DAT_<addr>;
++    *unaff_x22 = (long)&DAT_<addr>;
+     unaff_x22[1] = 0;
+-    unaff_x22[2] = unaff_x20;
++    unaff_x22[2] = (long)unaff_x21;
+     *(undefined1 *)(unaff_x22 + 0x14b) = 0;
+     local_470 = _DAT_<addr>;
+     local_468 = DAT_<addr>;
+     local_460 = ____ZN2CA6Render8RecorderC2ERNS0_15ContextRecorderE_block_invoke;
+     local_458 = &___block_descriptor_40_e41_v16__0r__CARenderSerializerEventInfo_Ii_8l;
+     local_670 = _DAT_<addr>;
+-    puStack_668 = DAT_<addr>;
++    plStack_668 = DAT_<addr>;
+     local_660 = ____ZN2CA6Render8RecorderC2ERNS0_15ContextRecorderE_block_invoke_2;
+     puStack_658 = &
+                   ___block_descriptor_40_e80_v16__0r__CARenderSerializerEncodedBytesInfo_iI_vQ__CARenderSerializerAssetID_I_8l
+     ;
+-    local_698 = _DAT_<addr>;
+-    local_690 = DAT_<addr>;
+-    local_688 = ____ZN2CA6Render8RecorderC2ERNS0_15ContextRecorderE_block_invoke_3;
+-    puStack_680 = &
++    local_6b8 = _DAT_<addr>;
++    local_6b0 = DAT_<addr>;
++    local_6a8 = ____ZN2CA6Render8RecorderC2ERNS0_15ContextRecorderE_block_invoke_3;
++    puStack_6a0 = &
+                   ___block_descriptor_40_e83_v16__0r__CARenderSerializerEncodedAssetsInfo_III__CARenderSerializerEncodedAsset__8l
+     ;
+-    local_678 = unaff_x22;
++    local_698 = unaff_x22;
+     local_650 = unaff_x22;
+     local_450 = unaff_x22;
+     func_0x0001900f9c30(unaff_x22 + 3,0xa40);
+-    func_0x0001900bdc40(DAT_<addr>);
+-    lVar9 = func_0x0001900bbfa0();
+-    if (lVar9 != 0) {
+-      uVar23 = 0;
+-      uVar18 = 0;
++    func_0x0001900bdcc0(DAT_<addr>);
++    lVar16 = func_0x0001900bc020();
++    if (lVar16 != 0) {
++      uVar27 = 0;
++      uVar26 = 0;
+       while( true ) {
+-        auVar31 = func_0x00019004b460(lVar9);
+-        if (auVar31._0_8_ <= uVar23 || 9 < uVar18) break;
+-        func_0x000190066550(lVar9,auVar31._8_8_,uVar23);
+-        iVar7 = func_0x000190051320();
++        auVar35 = func_0x00019004b470(lVar16);
++        if (auVar35._0_8_ <= uVar27 || 9 < uVar26) break;
++        func_0x000190066580(lVar16,auVar35._8_8_,uVar27);
++        iVar7 = func_0x000190051340();
+         if (iVar7 != 0) {
+-          piVar13 = (int *)((long)unaff_x22 + uVar18 * 0x100 + 0x54);
+-          func_0x000190066550(lVar9,extraout_x1,uVar23);
+-          dVar29 = (double)func_0x0001900bd170();
+-          *piVar13 = (int)dVar29;
+-          func_0x000190066550(lVar9,extraout_x1_00,uVar23);
+-          func_0x0001900bd170();
+-          piVar13[1] = (int)(double)CONCAT44(uVar30,uVar8);
+-          func_0x000190066550(lVar9,extraout_x1_01,uVar23);
+-          dVar29 = (double)func_0x0001900bdbb0();
+-          piVar13[2] = (int)(float)dVar29;
+-          func_0x000190066550(lVar9,extraout_x1_02,uVar23);
+-          func_0x0001900bdbb0();
+-          piVar13[3] = (int)(float)(double)CONCAT44(uVar30,uVar8);
+-          func_0x000190066550(lVar9,extraout_x1_03,uVar23);
+-          uVar6 = func_0x0001900bbf80();
+-          *(undefined1 *)(piVar13 + 4) = uVar6;
+-          uVar18 = uVar18 + 1;
+-        }
+-        uVar23 = (ulong)((int)uVar23 + 1);
+-      }
+-      *(int *)(unaff_x22 + 10) = (int)uVar18;
+-    }
+-    func_0x00019010ca70(unaff_x22 + 7);
+-    uVar12 = func_0x00019010c9f0();
+-    unaff_x22[8] = uVar12;
+-    local_6a0 = 0x10;
+-    func_0x0001900fa4f0("kern.osversion",unaff_x22 + 5,&local_6a0,0,0);
+-    local_6a8 = 0x10;
+-    func_0x0001900fa4f0("hw.model",unaff_x22 + 3,&local_6a8,0,0);
+-    uVar12 = func_0x00019011db50(0x98,<addr>e70047);
+-    uVar12 = __ZN2CA6Render10SerializerC2EU13block_pointerFvPK27CARenderSerializerEventInfoEU13block_pointerFvPK34CARenderSerializerEncodedBytesInfoEU13block_pointerFvPK35CARenderSerializerEncodedAssetsInfoEj
+-                       (uVar12,&local_470,&local_670,&local_698,0);
+-    lVar9 = unaff_x22[1];
+-    unaff_x22[1] = uVar12;
+-    if (lVar9 != 0) {
+-      __ZNK2CA6Render10Serializer5unrefEv(lVar9);
+-    }
+-    *unaff_x22 = &DAT_<addr>;
++          piVar11 = (int *)((long)unaff_x22 + uVar26 * 0x100 + 0x54);
++          func_0x000190066580(lVar16,extraout_x1,uVar27);
++          dVar33 = (double)func_0x0001900bd1f0();
++          *piVar11 = (int)dVar33;
++          func_0x000190066580(lVar16,extraout_x1_00,uVar27);
++          func_0x0001900bd1f0();
++          piVar11[1] = (int)param_2;
++          func_0x000190066580(lVar16,extraout_x1_01,uVar27);
++          dVar33 = (double)func_0x0001900bdc30();
++          piVar11[2] = (int)(float)dVar33;
++          func_0x000190066580(lVar16,extraout_x1_02,uVar27);
++          func_0x0001900bdc30();
++          piVar11[3] = (int)(float)param_2;
++          func_0x000190066580(lVar16,extraout_x1_03,uVar27);
++          uVar6 = func_0x0001900bc000();
++          *(undefined1 *)(piVar11 + 4) = uVar6;
++          uVar26 = uVar26 + 1;
++        }
++        uVar27 = (ulong)((int)uVar27 + 1);
++      }
++      *(int *)(unaff_x22 + 10) = (int)uVar26;
++    }
++    func_0x00019010ca80(unaff_x22 + 7);
++    lVar16 = func_0x00019010ca00();
++    unaff_x22[8] = lVar16;
++    local_6c0 = 0x10;
++    func_0x0001900fa4f0("kern.osversion",unaff_x22 + 5,&local_6c0,0,0);
++    local_6c8 = 0x10;
++    func_0x0001900fa4f0("hw.model",unaff_x22 + 3,&local_6c8,0,0);
++    uVar14 = func_0x00019011db60(0x98,<addr>e70047);
++    unaff_x24 = (long *)((ulong)unaff_x22 & 0xffffffffffff | 0x4a77000000000000);
++    lVar16 = __ZN2CA6Render10SerializerC2EU13block_pointerFvPK27CARenderSerializerEventInfoEU13block_pointerFvPK34CARenderSerializerEncodedBytesInfoEU13block_pointerFvPK35CARenderSerializerEncodedAssetsInfoEj
++                       (uVar14,&local_470,&local_670,&local_6b8,0);
++    lVar13 = unaff_x22[1];
++    unaff_x22[1] = lVar16;
++    if (lVar13 != 0) {
++      __ZNK2CA6Render10Serializer5unrefEv(lVar13);
++    }
++    *unaff_x22 = (long)&DAT_<addr>;
+     unaff_x22[0x14c] = 0;
+     unaff_x22[0x1b4] = 0;
+     unaff_x22[0x14f] = 0;
+@@ -297,37 +670,39 @@
+     unaff_x22[0x1b8] = 0;
+     unaff_x22[0x1ba] = 0;
+     func_0x0001900f9c30(&local_470,0x400);
+-    iVar7 = func_0x00019010c760();
++    iVar7 = func_0x00019010c770();
+     if (iVar7 == 0) {
+       local_470 = CONCAT26(local_470._6_2_,0x2f00000000);
+       local_470 = CONCAT44(local_470._4_4_,0x706d742f);
+ LAB_<addr>:
+-      local_698 = 0;
+-      func_0x00019011b910(0);
+-      func_0x00019010c080(&local_698,"%srecording_%x_%ld.carp");
+-      if (local_698 == 0) {
++      local_6b8 = 0;
++      uStack_6e0 = func_0x00019011b920(0);
++      local_6f0 = &local_470;
++      local_6e8 = uVar19;
++      func_0x00019010c090(&local_6b8,"%srecording_%x_%ld.carp");
++      if (local_6b8 == 0) {
+         __ZN2CA6Render12DiskRecorder9set_errorEPKcz(unaff_x22,"Cannot allocate filename");
+       }
+       else {
+-        lVar9 = unaff_x22[1];
+-        func_0x00019010d240(lVar9 + 8);
+-        uVar27 = *(uint *)(lVar9 + 100);
+-        func_0x00019010d250(lVar9 + 8);
+-        func_0x00019010d240(lVar9 + 8);
+-        *(uint *)(lVar9 + 100) = uVar27 | 0x10;
+-        func_0x00019010d250(lVar9 + 8);
+-        lVar9 = func_0x0001900f9d70(local_698,"w");
+-        unaff_x22[0x14c] = lVar9;
+-        if (lVar9 == 0) {
+-          puVar10 = (undefined4 *)func_0x0001900f9a80();
+-          func_0x0001900fa420(*puVar10);
++        unaff_x24 = (long *)unaff_x22[1];
++        func_0x00019010d250(unaff_x24 + 1);
++        uVar8 = *(uint *)((long)unaff_x24 + 100);
++        func_0x00019010d260(unaff_x24 + 1);
++        func_0x00019010d250(unaff_x24 + 1);
++        *(uint *)((long)unaff_x24 + 100) = uVar8 | 0x10;
++        func_0x00019010d260(unaff_x24 + 1);
++        lVar16 = func_0x0001900f9d70(local_6b8,"w");
++        unaff_x22[0x14c] = lVar16;
++        if (lVar16 == 0) {
++          puVar9 = (undefined4 *)func_0x0001900f9a80();
++          local_6f0 = (long *)func_0x0001900fa420(*puVar9);
+           __ZN2CA6Render12DiskRecorder9set_errorEPKcz(unaff_x22,"Cannot open file stream: %s");
+-          func_0x0001900f9dc0(local_698);
++          func_0x0001900f9dc0(local_6b8);
+         }
+         else {
+-          uVar8 = func_0x0001900f9d50();
+-          *(undefined4 *)(unaff_x22 + 0x14d) = uVar8;
+-          unaff_x22[0x1b9] = local_698;
++          iVar7 = func_0x0001900f9d50();
++          *(int *)(unaff_x22 + 0x14d) = iVar7;
++          unaff_x22[0x1b9] = local_6b8;
+           uStack_488 = 0;
+           local_490 = 0;
+           uStack_478 = 0;
+@@ -385,10 +760,10 @@
+           uStack_618 = 0;
+           uStack_620 = 0;
+           uStack_648 = 0;
+-          local_650 = (undefined8 *)0x0;
++          local_650 = (long *)0x0;
+           uStack_638 = 0;
+           uStack_640 = 0;
+-          puStack_668 = (undefined8 *)0x0;
++          plStack_668 = (long *)0x0;
+           local_670 = 0;
+           puStack_658 = (undefined *)0x0;
+           local_660 = (code *)0x0;
+@@ -404,364 +779,1640 @@
+       }
+     }
+     else {
+-      lVar9 = func_0x0001900f9c70(0x10001,&local_470,0x400);
+-      if (lVar9 != 0) goto LAB_<addr>;
++      lVar16 = func_0x0001900f9c70(0x10001,&local_470,0x400);
++      if (lVar16 != 0) goto LAB_<addr>;
+       __ZN2CA6Render12DiskRecorder9set_errorEPKcz(unaff_x22,"Cannot get temp directory");
+     }
+     func_0x0001900f9c30(unaff_x22 + 0x154,0x300);
+-    uVar12 = func_0x00019010c460(0,9,0);
+-    uVar12 = func_0x00019010c470("com.apple.backboardd.carp_disk_writer",uVar12);
+-    unaff_x22[0x1b5] = uVar12;
+-    func_0x0001900fa460(param_4 + 0x2c,unaff_x22[0x1b9],0x100);
+-    local_470 = CONCAT44(local_470._4_4_,uVar1);
+-    local_6b0 = 0;
+-    uVar18 = *(ulong *)(unaff_x20 + 0x10);
++    uVar14 = func_0x00019010c470(0,9,0);
++    lVar16 = func_0x00019010c480("com.apple.backboardd.carp_disk_writer",uVar14);
++    unaff_x22[0x1b5] = lVar16;
++    param_6 = 0x100;
++    func_0x0001900fa460(param_5 + 0x2c,unaff_x22[0x1b9]);
++    local_470 = CONCAT44(local_470._4_4_,uVar31);
++    local_6d0 = 0;
++    unaff_x26 = unaff_x21[2];
+     local_468 = unaff_x22;
+-    if (uVar18 == 0) {
+-      uVar23 = 0;
++    if (unaff_x26 == 0) {
++      unaff_x25 = 0;
+     }
+     else {
+-      uVar24 = uVar18 - 1;
+-      uVar27 = (uint)uVar18;
+-      if ((uVar18 & uVar24) == 0) {
+-        uVar23 = (ulong)(uVar27 - 1 & uVar1);
++      uVar26 = unaff_x26 - 1;
++      uVar8 = (uint)unaff_x26;
++      if ((unaff_x26 & uVar26) == 0) {
++        unaff_x25 = (ulong)(uVar8 - 1 & uVar31);
+       }
+       else {
+-        uVar23 = uVar15;
+-        if (uVar18 <= uVar15) {
+-          uVar2 = 0;
+-          if (uVar27 != 0) {
+-            uVar2 = uVar1 / uVar27;
++        unaff_x25 = uVar19;
++        if (unaff_x26 <= uVar19) {
++          uVar3 = 0;
++          if (uVar8 != 0) {
++            uVar3 = uVar31 / uVar8;
+           }
+-          uVar23 = (ulong)(uVar1 - uVar2 * uVar27);
+-        }
+-      }
+-      plVar16 = *(long **)(*(long *)(unaff_x20 + 8) + uVar23 * 8);
+-      if (plVar16 != (long *)0x0) {
++          unaff_x25 = (ulong)(uVar31 - uVar3 * uVar8);
++        }
++      }
++      plVar25 = *(long **)(unaff_x21[1] + unaff_x25 * 8);
++      if (plVar25 != (long *)0x0) {
+         do {
+           while( true ) {
+-            plVar16 = (long *)*plVar16;
+-            if (plVar16 == (long *)0x0) goto LAB_<addr>;
+-            uVar19 = plVar16[1];
+-            if (uVar19 != uVar15) break;
+-            if (*(uint *)(plVar16 + 2) == uVar1) goto LAB_<addr>;
++            plVar25 = (long *)*plVar25;
++            if (plVar25 == (long *)0x0) goto LAB_<addr>;
++            uVar27 = plVar25[1];
++            if (uVar27 != uVar19) break;
++            if (*(uint *)(plVar25 + 2) == uVar31) goto LAB_<addr>;
+           }
+-          if ((uVar18 & uVar24) == 0) {
+-            uVar19 = uVar19 & uVar24;
++          if ((unaff_x26 & uVar26) == 0) {
++            uVar27 = uVar27 & uVar26;
+           }
+           else {
+-            uVar22 = 0;
+-            if (uVar18 != 0) {
+-              uVar22 = uVar19 / uVar18;
++            uVar29 = 0;
++            if (unaff_x26 != 0) {
++              uVar29 = uVar27 / unaff_x26;
+             }
+-            if (uVar18 <= uVar19) {
+-              uVar19 = uVar19 - uVar22 * uVar18;
++            if (unaff_x26 <= uVar27) {
++              uVar27 = uVar27 - uVar29 * unaff_x26;
+             }
+           }
+-        } while (uVar19 == uVar23);
+-      }
+-    }
+-LAB_<addr>:
+-    plVar11 = (long *)func_0x00019011db50(0x20,<addr>4e0153);
+-    plVar16 = (long *)(unaff_x20 + 0x18);
+-    *plVar11 = 0;
+-    plVar11[1] = uVar15;
+-    *(uint *)(plVar11 + 2) = uVar1;
+-    local_468 = (undefined8 *)0x0;
+-    plVar11[3] = (long)unaff_x22;
+-    fVar28 = (float)(*(long *)(unaff_x20 + 0x20) + 1);
+-    if (fVar28 <= *(float *)(unaff_x20 + 0x28) * (float)uVar18) {
+-LAB_<addr>:
+-      lVar9 = *(long *)(unaff_x20 + 8);
+-      plVar17 = *(long **)(lVar9 + uVar23 * 8);
+-      if (plVar17 == (long *)0x0) {
+-        *plVar11 = *plVar16;
+-        *plVar16 = (long)plVar11;
+-        *(long **)(lVar9 + uVar23 * 8) = plVar16;
+-        if (*plVar11 != 0) {
+-          uVar15 = *(ulong *)(*plVar11 + 8);
+-          if ((uVar18 & uVar18 - 1) == 0) {
+-            uVar15 = uVar15 & uVar18 - 1;
++        } while (uVar27 == unaff_x25);
++      }
++    }
++LAB_<addr>:
++    unaff_x24 = (long *)func_0x00019011db60(0x20,<addr>4e0153);
++    plVar25 = unaff_x21 + 3;
++    *unaff_x24 = 0;
++    unaff_x24[1] = uVar19;
++    *(uint *)(unaff_x24 + 2) = uVar31;
++    local_468 = (long *)0x0;
++    unaff_x24[3] = (long)unaff_x22;
++    fVar34 = *(float *)(unaff_x21 + 5);
++    param_2 = (double)(ulong)(uint)fVar34;
++    param_3 = (ulong)(uint)(fVar34 * (float)unaff_x26);
++    if ((float)(unaff_x21[4] + 1) <= fVar34 * (float)unaff_x26) {
++LAB_<addr>:
++      lVar16 = unaff_x21[1];
++      plVar10 = *(long **)(lVar16 + unaff_x25 * 8);
++      if (plVar10 == (long *)0x0) {
++        *unaff_x24 = *plVar25;
++        *plVar25 = (long)unaff_x24;
++        *(long **)(lVar16 + unaff_x25 * 8) = plVar25;
++        if (*unaff_x24 != 0) {
++          uVar19 = *(ulong *)(*unaff_x24 + 8);
++          if ((unaff_x26 & unaff_x26 - 1) == 0) {
++            uVar19 = uVar19 & unaff_x26 - 1;
+           }
+-          else if (uVar18 <= uVar15) {
+-            uVar23 = 0;
+-            if (uVar18 != 0) {
+-              uVar23 = uVar15 / uVar18;
++          else if (unaff_x26 <= uVar19) {
++            uVar26 = 0;
++            if (unaff_x26 != 0) {
++              uVar26 = uVar19 / unaff_x26;
+             }
+-            uVar15 = uVar15 - uVar23 * uVar18;
++            uVar19 = uVar19 - uVar26 * unaff_x26;
+           }
+-          *(long **)(lVar9 + uVar15 * 8) = plVar11;
++          *(long **)(lVar16 + uVar19 * 8) = unaff_x24;
+         }
+       }
+       else {
+-        *plVar11 = *plVar17;
+-        *plVar17 = (long)plVar11;
+-      }
+-      *(long *)(unaff_x20 + 0x20) = *(long *)(unaff_x20 + 0x20) + 1;
++        *unaff_x24 = *plVar10;
++        *plVar10 = (long)unaff_x24;
++      }
++      unaff_x21[4] = unaff_x21[4] + 1;
+ LAB_<addr>:
+       __ZNSt3__110unique_ptrIN2CA6Render12DiskRecorderENS_14default_deleteIS3_EEED1B9nqn220106Ev
+                 (&local_468);
+       __ZNSt3__110unique_ptrIN2CA6Render12DiskRecorderENS_14default_deleteIS3_EEED1B9nqn220106Ev
+-                (&local_6b0);
+-      func_0x00019010d0c0(unaff_x20);
+-      goto LAB_<addr>;
+-    }
+-    uVar23 = 1;
+-    if (2 < uVar18) {
+-      uVar23 = (ulong)((uVar18 & uVar18 - 1) != 0);
+-    }
+-    uVar23 = uVar23 | uVar18 << 1;
+-    uVar18 = (ulong)(fVar28 / *(float *)(unaff_x20 + 0x28));
+-    if (uVar23 <= uVar18) {
+-      uVar23 = uVar18;
+-    }
+-    if (uVar23 - 1 == 0) {
+-      uVar23 = 2;
+-    }
+-    else if ((uVar23 & uVar23 - 1) != 0) {
+-      uVar23 = func_0x0001900f8fd0(uVar23);
+-    }
+-    uVar18 = *(ulong *)(unaff_x20 + 0x10);
+-    if (uVar23 <= uVar18) {
+-      if (uVar23 < uVar18) {
+-        uVar24 = (ulong)((float)*(ulong *)(unaff_x20 + 0x20) / *(float *)(unaff_x20 + 0x28));
+-        if ((uVar18 < 3) || ((uVar18 & uVar18 - 1) != 0)) {
+-          uVar24 = func_0x0001900f8fd0();
+-        }
+-        else if (1 < uVar24) {
+-          uVar24 = 1L << (-LZCOUNT(uVar24 - 1) & 0x3fU);
+-        }
+-        if (uVar23 <= uVar24) {
+-          uVar23 = uVar24;
+-        }
+-        if (uVar23 < uVar18) {
+-          if (uVar23 != 0) goto LAB_<addr>;
+-          uVar12 = 0;
+-          bVar26 = true;
++                (&local_6d0);
++      func_0x00019010d0d0(unaff_x21);
++      goto LAB_<addr>;
++    }
++    uVar26 = 1;
++    if (2 < unaff_x26) {
++      uVar26 = (ulong)((unaff_x26 & unaff_x26 - 1) != 0);
++    }
++    unaff_x25 = uVar26 | unaff_x26 << 1;
++    uVar26 = (ulong)((float)(unaff_x21[4] + 1) / fVar34);
++    if (unaff_x25 <= uVar26) {
++      unaff_x25 = uVar26;
++    }
++    if (unaff_x25 - 1 == 0) {
++      unaff_x25 = 2;
++    }
++    else if ((unaff_x25 & unaff_x25 - 1) != 0) {
++      unaff_x25 = func_0x0001900f8fd0(unaff_x25);
++    }
++    unaff_x26 = unaff_x21[2];
++    if (unaff_x25 <= unaff_x26) {
++      if (unaff_x25 < unaff_x26) {
++        param_2 = (double)(ulong)(uint)*(float *)(unaff_x21 + 5);
++        uVar26 = (ulong)((float)(ulong)unaff_x21[4] / *(float *)(unaff_x21 + 5));
++        if ((unaff_x26 < 3) || ((unaff_x26 & unaff_x26 - 1) != 0)) {
++          uVar26 = func_0x0001900f8fd0();
++        }
++        else if (1 < uVar26) {
++          uVar26 = 1L << (-LZCOUNT(uVar26 - 1) & 0x3fU);
++        }
++        if (unaff_x25 <= uVar26) {
++          unaff_x25 = uVar26;
++        }
++        if (unaff_x25 < unaff_x26) {
++          if (unaff_x25 != 0) goto LAB_<addr>;
++          lVar16 = 0;
++          bVar32 = true;
+           goto LAB_<addr>;
+         }
+-        uVar18 = *(ulong *)(unaff_x20 + 0x10);
+-      }
+-LAB_<addr>:
+-      if ((uVar18 & uVar18 - 1) == 0) {
+-        uVar23 = (ulong)((int)uVar18 - 1U & uVar1);
++        unaff_x26 = unaff_x21[2];
++      }
++LAB_<addr>:
++      if ((unaff_x26 & unaff_x26 - 1) == 0) {
++        unaff_x25 = (ulong)((int)unaff_x26 - 1U & uVar31);
+       }
+       else {
+-        uVar23 = uVar15;
+-        if (uVar18 <= uVar15) {
+-          uVar23 = 0;
+-          if (uVar18 != 0) {
+-            uVar23 = uVar15 / uVar18;
++        unaff_x25 = uVar19;
++        if (unaff_x26 <= uVar19) {
++          uVar26 = 0;
++          if (unaff_x26 != 0) {
++            uVar26 = uVar19 / unaff_x26;
+           }
+-          uVar23 = uVar15 - uVar23 * uVar18;
+-        }
+-      }
+-      goto LAB_<addr>;
+-    }
+-LAB_<addr>:
+-    if (uVar23 >> 0x3d == 0) {
+-      uVar12 = func_0x00019011db50(uVar23 << 3,0x20c0093837f09);
+-      bVar26 = false;
+-LAB_<addr>:
+-      lVar9 = *(long *)(unaff_x20 + 8);
+-      *(undefined8 *)(unaff_x20 + 8) = uVar12;
+-      if (lVar9 != 0) {
+-        func_0x00019011db20(lVar9);
+-      }
+-      *(ulong *)(unaff_x20 + 0x10) = uVar23;
+-      uVar18 = uVar23;
+-      if (!bVar26) {
+-        lVar9 = *(long *)(unaff_x20 + 8);
+-        func_0x0001900f9c30(lVar9,uVar23 << 3);
+-        plVar17 = (long *)*plVar16;
+-        if (plVar17 != (long *)0x0) {
+-          uVar24 = plVar17[1];
+-          uVar19 = uVar23 - 1;
+-          if ((uVar23 & uVar19) == 0) {
+-            uVar24 = uVar24 & uVar19;
++          unaff_x25 = uVar19 - uVar26 * unaff_x26;
++        }
++      }
++      goto LAB_<addr>;
++    }
++LAB_<addr>:
++    if (unaff_x25 >> 0x3d == 0) {
++      lVar16 = func_0x00019011db60(unaff_x25 << 3,0x20c0093837f09);
++      bVar32 = false;
++LAB_<addr>:
++      lVar13 = unaff_x21[1];
++      unaff_x21[1] = lVar16;
++      if (lVar13 != 0) {
++        func_0x00019011db30(lVar13);
++      }
++      unaff_x21[2] = unaff_x25;
++      unaff_x26 = unaff_x25;
++      if (!bVar32) {
++        lVar16 = unaff_x21[1];
++        func_0x0001900f9c30(lVar16,unaff_x25 << 3);
++        plVar10 = (long *)*plVar25;
++        if (plVar10 != (long *)0x0) {
++          uVar26 = plVar10[1];
++          uVar27 = unaff_x25 - 1;
++          if ((unaff_x25 & uVar27) == 0) {
++            uVar26 = uVar26 & uVar27;
+           }
+-          else if (uVar23 <= uVar24) {
+-            uVar22 = 0;
+-            if (uVar23 != 0) {
+-              uVar22 = uVar24 / uVar23;
++          else if (unaff_x25 <= uVar26) {
++            uVar29 = 0;
++            if (unaff_x25 != 0) {
++              uVar29 = uVar26 / unaff_x25;
+             }
+-            uVar24 = uVar24 - uVar22 * uVar23;
++            uVar26 = uVar26 - uVar29 * unaff_x25;
+           }
+-          *(long **)(lVar9 + uVar24 * 8) = plVar16;
+-          for (plVar20 = (long *)*plVar17; plVar20 != (long *)0x0; plVar20 = (long *)*plVar20) {
+-            uVar22 = plVar20[1];
+-            if ((uVar23 & uVar19) == 0) {
+-              uVar22 = uVar22 & uVar19;
++          *(long **)(lVar16 + uVar26 * 8) = plVar25;
++          for (plVar15 = (long *)*plVar10; plVar15 != (long *)0x0; plVar15 = (long *)*plVar15) {
++            uVar29 = plVar15[1];
++            if ((unaff_x25 & uVar27) == 0) {
++              uVar29 = uVar29 & uVar27;
+             }
+             else {
+-              uVar3 = 0;
+-              if (uVar23 != 0) {
+-                uVar3 = uVar22 / uVar23;
++              uVar4 = 0;
++              if (unaff_x25 != 0) {
++                uVar4 = uVar29 / unaff_x25;
+               }
+-              if (uVar23 <= uVar22) {
+-                uVar22 = uVar22 - uVar3 * uVar23;
++              if (unaff_x25 <= uVar29) {
++                uVar29 = uVar29 - uVar4 * unaff_x25;
+               }
+             }
+-            if (uVar22 != uVar24) {
+-              if (*(long *)(lVar9 + uVar22 * 8) == 0) {
+-                *(long **)(lVar9 + uVar22 * 8) = plVar17;
+-                uVar24 = uVar22;
++            if (uVar29 != uVar26) {
++              if (*(long *)(lVar16 + uVar29 * 8) == 0) {
++                *(long **)(lVar16 + uVar29 * 8) = plVar10;
++                uVar26 = uVar29;
+               }
+               else {
+-                *plVar17 = *plVar20;
+-                *plVar20 = **(undefined8 **)(lVar9 + uVar22 * 8);
+-                **(long **)(lVar9 + uVar22 * 8) = (long)plVar20;
+-                plVar20 = plVar17;
++                *plVar10 = *plVar15;
++                *plVar15 = **(undefined8 **)(lVar16 + uVar29 * 8);
++                **(long **)(lVar16 + uVar29 * 8) = (long)plVar15;
++                plVar15 = plVar10;
+               }
+             }
+-            plVar17 = plVar20;
++            plVar10 = plVar15;
+           }
+         }
+       }
+       goto LAB_<addr>;
+     }
+   }
+-  uVar12 = __ZSt28__throw_bad_array_new_lengthB9nqn220106v();
++  plVar10 = (long *)__ZSt28__throw_bad_array_new_lengthB9nqn220106v();
++  plVar25 = unaff_x22 + 0x14e;
+   if (unaff_x22[0x151] != 0) {
+     unaff_x22[0x152] = unaff_x22[0x151];
+-    func_0x00019011db20();
+-  }
+-  if (unaff_x22[0x14e] != 0) {
+-    unaff_x22[0x14f] = unaff_x22[0x14e];
+-    func_0x00019011db20();
+-  }
+-  *unaff_x22 = local_6b8;
++    func_0x00019011db30();
++  }
++  if (*plVar25 != 0) {
++    unaff_x22[0x14f] = *plVar25;
++    func_0x00019011db30();
++  }
++  *unaff_x22 = (long)local_6d8;
+   if (unaff_x22[1] != 0) {
+     __ZNK2CA6Render10Serializer5unrefEv();
+   }
+-  func_0x00019011db30(unaff_x22,<addr>19b1c5);
+-  func_0x00019010d0c0(unaff_x20);
++  func_0x00019011db40(unaff_x22,<addr>19b1c5);
++  func_0x00019010d0d0(unaff_x21);
+   LOAcquire();
+-  iVar7 = (int)plVar14[1];
+-  *(int *)(plVar14 + 1) = iVar7 + -1;
++  iVar7 = (int)plVar12[1];
++  *(int *)(plVar12 + 1) = iVar7 + -1;
+   LORelease();
+   if (iVar7 == 1) {
+-    (**(code **)(*plVar14 + 0x10))(plVar14);
+-  }
+-  auVar31 = func_0x0001900f84e0(uVar12);
+-  piVar13 = auVar31._0_8_;
+-  if ((*piVar13 < 0) || (piVar13[1] != 0x24)) {
+-    uVar8 = 0xfffffed0;
+-    goto LAB_<addr>;
+-  }
+-  if ((piVar13[9] != 0) || ((uint)piVar13[10] < 0x20)) {
+-    uVar8 = 0xfffffecb;
+-    goto LAB_<addr>;
+-  }
+-  iVar7 = piVar13[8];
+-  if (__ZZN2CA6Render15ContextRecorder15shared_recorderEvE4once != -1) {
+-    func_0x00019010c420(&__ZZN2CA6Render15ContextRecorder15shared_recorderEvE4once,
+-                        &___block_literal_global_6662);
+-  }
+-  lVar9 = __ZZN2CA6Render15ContextRecorder15shared_recorderEvE8instance;
+-  func_0x00019010d0a0(__ZZN2CA6Render15ContextRecorder15shared_recorderEvE8instance);
+-  plVar14 = (long *)__ZN2CA6Render7Context13context_by_idEj(iVar7);
+-  if (plVar14 != (long *)0x0) {
+-    __ZN2CA6Render7Context14set_serializerEPNS0_10SerializerE(plVar14,0);
+-    LOAcquire();
+-    iVar5 = (int)plVar14[1];
+-    *(int *)(plVar14 + 1) = iVar5 + -1;
+-    LORelease();
+-    if (iVar5 == 1) {
+-      (**(code **)(*plVar14 + 0x10))(plVar14);
+-    }
+-  }
+-  plVar14 = (long *)__ZNSt3__112__hash_tableIjNS_4hashIjEENS_8equal_toIjEENS_9allocatorIjEEE4findIjEENS_15__hash_iteratorIPNS_11__hash_nodeIjPvEEEERKT_
+-                              (lVar9 + 8,iVar7);
+-  if (plVar14 != (long *)0x0) {
+-    uVar18 = *(ulong *)(lVar9 + 0x10);
+-    uVar15 = plVar14[1];
+-    uVar23 = uVar18 - 1;
+-    if ((uVar18 & uVar23) == 0) {
+-      uVar15 = uVar23 & uVar15;
++    (**(code **)(*plVar12 + 0x10))(plVar12);
++  }
++  auVar35 = func_0x0001900f84e0(plVar10);
++  lVar16 = auVar35._8_8_;
++  plVar15 = auVar35._0_8_;
++  pcStack_6f8 = __XContextRecorderRemoveContext;
++  lStack_728 = *_DAT_<addr>;
++  plStack_720 = unaff_x22;
++  plStack_718 = unaff_x21;
++  plStack_710 = plVar10;
++  plStack_708 = plVar12;
++  puStack_700 = &stack0xfffffffffffffff0;
++  if (((int)*plVar15 < 0) || (*(int *)((long)plVar15 + 4) != 0x24)) {
++    uVar24 = 0xfffffed0;
++  }
++  else if ((*(int *)((long)plVar15 + 0x24) == 0) && (0x1f < *(uint *)(plVar15 + 5))) {
++    plVar12 = (long *)(ulong)*(uint *)(plVar15 + 4);
++    lStack_748 = plVar15[8];
++    lStack_750 = plVar15[7];
++    lStack_738 = plVar15[10];
++    param_2 = (double)plVar15[9];
++    dStack_740 = param_2;
++    plVar15 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t(&lStack_750)
++    ;
++    unaff_x21 = plVar12;
++    if (((uint)plVar15 >> 8 & 1) == 0) {
++      uVar24 = 0xfb294001;
+     }
+     else {
++      if (__ZZN2CA6Render15ContextRecorder15shared_recorderEvE4once != -1) {
++        func_0x00019010c430(&__ZZN2CA6Render15ContextRecorder15shared_recorderEvE4once,
++                            &___block_literal_global_6662);
++      }
++      plVar10 = __ZZN2CA6Render15ContextRecorder15shared_recorderEvE8instance;
++      func_0x00019010d0b0(__ZZN2CA6Render15ContextRecorder15shared_recorderEvE8instance);
++      plVar15 = (long *)__ZN2CA6Render7Context13context_by_idEj(plVar12);
++      if (plVar15 != (long *)0x0) {
++        __ZN2CA6Render7Context14set_serializerEPNS0_10SerializerE(plVar15,0);
++        LOAcquire();
++        iVar7 = (int)plVar15[1];
++        *(int *)(plVar15 + 1) = iVar7 + -1;
++        LORelease();
++        unaff_x22 = plVar15;
++        if (iVar7 == 1) {
++          (**(code **)(*plVar15 + 0x10))(plVar15);
++        }
++      }
++      plVar12 = (long *)__ZNSt3__112__hash_tableIjNS_4hashIjEENS_8equal_toIjEENS_9allocatorIjEEE4findIjEENS_15__hash_iteratorIPNS_11__hash_nodeIjPvEEEERKT_
++                                  (plVar10 + 1,plVar12);
++      if (plVar12 != (long *)0x0) {
++        uVar26 = plVar10[2];
++        uVar19 = plVar12[1];
++        uVar27 = uVar26 - 1;
++        if ((uVar26 & uVar27) == 0) {
++          uVar19 = uVar27 & uVar19;
++        }
++        else {
++          uVar29 = 0;
++          if (uVar26 != 0) {
++            uVar29 = uVar19 / uVar26;
++          }
++          if (uVar26 <= uVar19) {
++            uVar19 = uVar19 - uVar29 * uVar26;
++          }
++        }
++        lVar13 = plVar10[1];
++        plVar15 = *(long **)(lVar13 + uVar19 * 8);
++        do {
++          plVar28 = plVar15;
++          plVar15 = (long *)*plVar28;
++        } while ((long *)*plVar28 != plVar12);
++        if (plVar28 == plVar10 + 3) {
++LAB_<addr>:
++          if (*plVar12 != 0) {
++            uVar29 = *(ulong *)(*plVar12 + 8);
++            if ((uVar26 & uVar27) == 0) {
++              uVar29 = uVar29 & uVar27;
++            }
++            else {
++              uVar4 = 0;
++              if (uVar26 != 0) {
++                uVar4 = uVar29 / uVar26;
++              }
++              if (uVar26 <= uVar29) {
++                uVar29 = uVar29 - uVar4 * uVar26;
++              }
++            }
++            if (uVar29 == uVar19) goto LAB_<addr>;
++          }
++          *(undefined8 *)(lVar13 + uVar19 * 8) = 0;
++        }
++        else {
++          uVar29 = plVar28[1];
++          if ((uVar26 & uVar27) == 0) {
++            uVar29 = uVar29 & uVar27;
++          }
++          else {
++            uVar4 = 0;
++            if (uVar26 != 0) {
++              uVar4 = uVar29 / uVar26;
++            }
++            if (uVar26 <= uVar29) {
++              uVar29 = uVar29 - uVar4 * uVar26;
++            }
++          }
++          if (uVar29 != uVar19) goto LAB_<addr>;
++        }
++LAB_<addr>:
++        lVar30 = *plVar12;
++        if (lVar30 != 0) {
++          uVar29 = *(ulong *)(lVar30 + 8);
++          if ((uVar26 & uVar27) == 0) {
++            uVar29 = uVar29 & uVar27;
++          }
++          else {
++            uVar27 = 0;
++            if (uVar26 != 0) {
++              uVar27 = uVar29 / uVar26;
++            }
++            if (uVar26 <= uVar29) {
++              uVar29 = uVar29 - uVar27 * uVar26;
++            }
++          }
++          if (uVar29 != uVar19) {
++            *(long **)(lVar13 + uVar29 * 8) = plVar28;
++            lVar30 = *plVar12;
++          }
++        }
++        *plVar28 = lVar30;
++        *plVar12 = 0;
++        plVar10[4] = plVar10[4] + -1;
++        __ZNSt3__122__hash_node_destructorINS_9allocatorINS_11__hash_nodeINS_17__hash_value_typeIjNS_10unique_ptrIN2CA6Render8RecorderENS_14default_deleteIS7_EEEEEEPvEEEEEclB9nqn220106EPSD_
++                  (1);
++      }
++      plVar15 = (long *)func_0x00019010d0d0(plVar10);
+       uVar24 = 0;
+-      if (uVar18 != 0) {
+-        uVar24 = uVar15 / uVar18;
+-      }
+-      if (uVar18 <= uVar15) {
+-        uVar15 = uVar15 - uVar24 * uVar18;
+-      }
+-    }
+-    lVar21 = *(long *)(lVar9 + 8);
+-    plVar16 = *(long **)(lVar21 + uVar15 * 8);
+-    do {
+-      plVar11 = plVar16;
+-      plVar16 = (long *)*plVar11;
+-    } while ((long *)*plVar11 != plVar14);
+-    if (plVar11 == (long *)(lVar9 + 0x18)) {
+-LAB_<addr>:
+-      if (*plVar14 != 0) {
+-        uVar24 = *(ulong *)(*plVar14 + 8);
+-        if ((uVar18 & uVar23) == 0) {
+-          uVar24 = uVar24 & uVar23;
++    }
++  }
++  else {
++    uVar24 = 0xfffffecb;
++  }
++  *(undefined4 *)(lVar16 + 0x20) = uVar24;
++  *(undefined8 *)(lVar16 + 0x18) = *_DAT_<addr>;
++  if (*_DAT_<addr> == lStack_728) {
++    return plVar15;
++  }
++  auVar35 = func_0x0001900f9ac0();
++  puVar20 = auVar35._8_8_;
++  plVar12 = auVar35._0_8_;
++  pcStack_758 = __XGetDisplayStateShmem;
++  lStack_778 = *_DAT_<addr>;
++  plStack_770 = plVar10;
++  lStack_768 = lVar16;
++  ppuStack_760 = &puStack_700;
++  if (((int)*plVar12 < 0) || (*(int *)((long)plVar12 + 4) != 0x24)) {
++    uVar31 = 0xfffffed0;
++LAB_<addr>:
++    puVar20[8] = uVar31;
++    *(undefined8 *)(puVar20 + 6) = *_DAT_<addr>;
++  }
++  else {
++    if ((*(int *)((long)plVar12 + 0x24) != 0) || (*(uint *)(plVar12 + 5) < 0x20)) {
++      uVar31 = 0xfffffecb;
++      goto LAB_<addr>;
++    }
++    *(undefined8 *)(puVar20 + 8) = DAT_<addr>;
++    uVar31 = *(uint *)(plVar12 + 4);
++    plVar10 = (long *)(ulong)uVar31;
++    lStack_798 = plVar12[8];
++    lStack_7a0 = plVar12[7];
++    lStack_788 = plVar12[10];
++    param_2 = (double)plVar12[9];
++    dStack_790 = param_2;
++    plVar12 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t(&lStack_7a0)
++    ;
++    if (((((uint)plVar12 >> 7 & 1) != 0) ||
++        (plVar12 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t
++                                     (&lStack_7a0), ((uint)plVar12 >> 0x11 & 1) != 0)) ||
++       (plVar12 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t
++                                    (&lStack_7a0), ((uint)plVar12 >> 0x10 & 1) == 0)) {
++      uVar31 = 0xfb294001;
++      goto LAB_<addr>;
++    }
++    lStack_7a8 = 0;
++    uStack_7b0 = (ulong)uVar31;
++    param_6 = (uint)&uStack_7b0;
++    __ZN2CA6Render17post_notificationENS0_16NotificationNameEPNS0_6ObjectEPvb(0x40,0,&uStack_7b0,0);
++    if (lStack_7a8 == 0) {
++      uVar14 = 0;
++      puVar20[7] = 0;
++      plVar12 = (long *)0x0;
++    }
++    else {
++      plVar12 = (long *)__ZNK2CA6Render5Shmem4portEv();
++      puVar20[7] = (uint)plVar12;
++      uVar14 = 0;
++      if (lStack_7a8 != 0) {
++        uVar14 = *(undefined8 *)(lStack_7a8 + 0x10);
++      }
++    }
++    *(undefined8 *)(puVar20 + 10) = *_DAT_<addr>;
++    *(undefined8 *)(puVar20 + 0xc) = uVar14;
++    *puVar20 = *puVar20 | 0x80000000;
++    puVar20[1] = 0x38;
++    puVar20[6] = 1;
++  }
++  if (*_DAT_<addr> == lStack_778) {
++    return plVar12;
++  }
++  auVar35 = func_0x0001900f9ac0();
++  lVar16 = auVar35._8_8_;
++  plVar12 = auVar35._0_8_;
++  pcStack_7b8 = __XSetDisplayState;
++  lStack_7d8 = *_DAT_<addr>;
++  plStack_7d0 = plVar10;
++  puStack_7c8 = puVar20;
++  pppuStack_7c0 = &ppuStack_760;
++  if ((((int)*plVar12 < 0) && ((int)plVar12[3] == 1)) && (*(int *)((long)plVar12 + 4) == 0x3c)) {
++    if (*(short *)((long)plVar12 + 0x26) != 0x11) {
++      uVar24 = 0xfffffed4;
++      goto LAB_<addr>;
++    }
++    if ((*(int *)((long)plVar12 + 0x3c) != 0) || (*(uint *)(plVar12 + 8) < 0x20)) {
++      uVar24 = 0xfffffecb;
++      goto LAB_<addr>;
++    }
++    param_6 = (uint)*(byte *)((long)plVar12 + 0x34);
++    lStack_7f8 = plVar12[0xb];
++    lStack_800 = plVar12[10];
++    lStack_7e8 = plVar12[0xd];
++    param_2 = (double)plVar12[0xc];
++    dStack_7f0 = param_2;
++    plVar12 = (long *)_CASSetDisplayState(*(int *)((long)plVar12 + 0x1c),(int)plVar12[6],
++                                          *(byte *)((long)plVar12 + 0x34),(char)plVar12[7],
++                                          &lStack_800);
++    *(int *)(lVar16 + 0x20) = (int)plVar12;
++  }
++  else {
++    uVar24 = 0xfffffed0;
++LAB_<addr>:
++    *(undefined4 *)(lVar16 + 0x20) = uVar24;
++    *(undefined8 *)(lVar16 + 0x18) = *_DAT_<addr>;
++  }
++  if (*_DAT_<addr> == lStack_7d8) {
++    return plVar12;
++  }
++  auVar35 = func_0x0001900f9ac0();
++  lVar13 = auVar35._8_8_;
++  plVar12 = auVar35._0_8_;
++  pcStack_808 = __XSetDisplayCloningState;
++  lStack_828 = *_DAT_<addr>;
++  plStack_820 = plVar10;
++  lStack_818 = lVar16;
++  ppppuStack_810 = &pppuStack_7c0;
++  if ((((int)*plVar12 < 0) && ((int)plVar12[3] == 1)) && (*(int *)((long)plVar12 + 4) == 0x3c)) {
++    if (*(short *)((long)plVar12 + 0x26) != 0x11) {
++      uVar24 = 0xfffffed4;
++      goto LAB_<addr>;
++    }
++    if ((*(int *)((long)plVar12 + 0x3c) != 0) || (*(uint *)(plVar12 + 8) < 0x20)) {
++      uVar24 = 0xfffffecb;
++      goto LAB_<addr>;
++    }
++    param_6 = (uint)*(byte *)((long)plVar12 + 0x34);
++    lStack_848 = plVar12[0xb];
++    lStack_850 = plVar12[10];
++    lStack_838 = plVar12[0xd];
++    param_2 = (double)plVar12[0xc];
++    dStack_840 = param_2;
++    plVar12 = (long *)_CASSetDisplayCloningState
++                                (*(int *)((long)plVar12 + 0x1c),(int)plVar12[6],
++                                 *(byte *)((long)plVar12 + 0x34),(char)plVar12[7],&lStack_850);
++    *(int *)(lVar13 + 0x20) = (int)plVar12;
++  }
++  else {
++    uVar24 = 0xfffffed0;
++LAB_<addr>:
++    *(undefined4 *)(lVar13 + 0x20) = uVar24;
++    *(undefined8 *)(lVar13 + 0x18) = *_DAT_<addr>;
++  }
++  if (*_DAT_<addr> == lStack_828) {
++    return plVar12;
++  }
++  auVar35 = func_0x0001900f9ac0();
++  lVar16 = auVar35._8_8_;
++  plVar12 = auVar35._0_8_;
++  pcStack_858 = __XCreateDisplayPowerAssertion;
++  lStack_878 = *_DAT_<addr>;
++  plStack_870 = plVar10;
++  lStack_868 = lVar13;
++  ppppuStack_860 = &ppppuStack_810;
++  if ((((int)*plVar12 < 0) && ((int)plVar12[3] == 1)) && (*(int *)((long)plVar12 + 4) == 0x3c)) {
++    if (*(short *)((long)plVar12 + 0x26) != 0x11) {
++      uVar24 = 0xfffffed4;
++      goto LAB_<addr>;
++    }
++    if ((*(int *)((long)plVar12 + 0x3c) != 0) || (*(uint *)(plVar12 + 8) < 0x20)) {
++      uVar24 = 0xfffffecb;
++      goto LAB_<addr>;
++    }
++    param_6 = *(uint *)((long)plVar12 + 0x1c);
++    lStack_898 = plVar12[0xb];
++    lStack_8a0 = plVar12[10];
++    lStack_888 = plVar12[0xd];
++    param_2 = (double)plVar12[0xc];
++    dStack_890 = param_2;
++    plVar12 = (long *)__Z28_CreateDisplayPowerAssertionjjijjb13audit_token_t
++                                ((int)plVar12[6],*(int *)((long)plVar12 + 0x34),param_6,
++                                 (int)plVar12[7],0,&lStack_8a0);
++    *(int *)(lVar16 + 0x20) = (int)plVar12;
++  }
++  else {
++    uVar24 = 0xfffffed0;
++LAB_<addr>:
++    *(undefined4 *)(lVar16 + 0x20) = uVar24;
++    *(undefined8 *)(lVar16 + 0x18) = *_DAT_<addr>;
++  }
++  if (*_DAT_<addr> == lStack_878) {
++    return plVar12;
++  }
++  auVar35 = func_0x0001900f9ac0();
++  lVar13 = auVar35._8_8_;
++  piVar11 = auVar35._0_8_;
++  pcStack_8a8 = __XCreateDisplayPowerAssertionSync;
++  lStack_8c8 = *_DAT_<addr>;
++  plStack_8c0 = plVar10;
++  lStack_8b8 = lVar16;
++  ppppuStack_8b0 = &ppppuStack_860;
++  if (((*piVar11 < 0) && (piVar11[6] == 1)) && (piVar11[1] == 0x3c)) {
++    if (*(short *)((long)piVar11 + 0x26) == 0x11) {
++      if ((piVar11[0xf] == 0) && (0x1f < (uint)piVar11[0x10])) {
++        param_6 = piVar11[7];
++        uStack_8e8 = *(undefined8 *)(piVar11 + 0x16);
++        uStack_8f0 = *(undefined8 *)(piVar11 + 0x14);
++        uStack_8d8 = *(undefined8 *)(piVar11 + 0x1a);
++        param_2 = *(double *)(piVar11 + 0x18);
++        dStack_8e0 = param_2;
++        plVar12 = (long *)__Z28_CreateDisplayPowerAssertionjjijjb13audit_token_t
++                                    (piVar11[0xc],piVar11[0xd],param_6,piVar11[0xe],1,&uStack_8f0);
++      }
++      else {
++        plVar12 = (long *)0xfffffecb;
++      }
++    }
++    else {
++      plVar12 = (long *)0xfffffed4;
++    }
++  }
++  else {
++    plVar12 = (long *)0xfffffed0;
++  }
++  *(int *)(lVar13 + 0x20) = (int)plVar12;
++  *(undefined8 *)(lVar13 + 0x18) = *_DAT_<addr>;
++  if (*_DAT_<addr> == lStack_8c8) {
++    return plVar12;
++  }
++  auVar35 = func_0x0001900f9ac0();
++  lVar16 = auVar35._8_8_;
++  plVar12 = auVar35._0_8_;
++  pcStack_8f8 = __XDestroyDisplayPowerAssertion;
++  lStack_918 = *_DAT_<addr>;
++  plStack_910 = plVar10;
++  lStack_908 = lVar13;
++  ppppuStack_900 = &ppppuStack_8b0;
++  if ((((int)*plVar12 < 0) && ((int)plVar12[3] == 1)) && (*(int *)((long)plVar12 + 4) == 0x34)) {
++    if (*(short *)((long)plVar12 + 0x26) != 0x11) {
++      uVar24 = 0xfffffed4;
++      goto LAB_<addr>;
++    }
++    if ((*(int *)((long)plVar12 + 0x34) != 0) || (*(uint *)(plVar12 + 7) < 0x20)) {
++      uVar24 = 0xfffffecb;
++      goto LAB_<addr>;
++    }
++    lStack_938 = plVar12[10];
++    lStack_940 = plVar12[9];
++    lStack_928 = plVar12[0xc];
++    param_2 = (double)plVar12[0xb];
++    dStack_930 = param_2;
++    param_6 = (uint)&lStack_940;
++    plVar12 = (long *)_CASDestroyDisplayPowerAssertion
++                                ((int)plVar12[6],*(int *)((long)plVar12 + 0x1c));
++    *(int *)(lVar16 + 0x20) = (int)plVar12;
++  }
++  else {
++    uVar24 = 0xfffffed0;
++LAB_<addr>:
++    *(undefined4 *)(lVar16 + 0x20) = uVar24;
++    *(undefined8 *)(lVar16 + 0x18) = *_DAT_<addr>;
++  }
++  if (*_DAT_<addr> == lStack_918) {
++    return plVar12;
++  }
++  auVar35 = func_0x0001900f9ac0();
++  puVar20 = auVar35._8_8_;
++  plVar12 = auVar35._0_8_;
++  pcStack_948 = __XCopyDisplayPowerAssertionInfo;
++  lStack_978 = *_DAT_<addr>;
++  plStack_970 = unaff_x22;
++  plStack_968 = unaff_x21;
++  plStack_960 = plVar10;
++  lStack_958 = lVar16;
++  ppppuStack_950 = &ppppuStack_900;
++  if (((int)*plVar12 < 0) || (*(int *)((long)plVar12 + 4) != 0x24)) {
++    uVar31 = 0xfffffed0;
++LAB_<addr>:
++    puVar20[8] = uVar31;
++    *(undefined8 *)(puVar20 + 6) = *_DAT_<addr>;
++  }
++  else {
++    if ((*(int *)((long)plVar12 + 0x24) != 0) || (*(uint *)(plVar12 + 5) < 0x20)) {
++      uVar31 = 0xfffffecb;
++      goto LAB_<addr>;
++    }
++    puVar20[9] = 0x1000101;
++    uVar8 = *(uint *)(plVar12 + 4);
++    lStack_998 = plVar12[8];
++    lStack_9a0 = plVar12[7];
++    lStack_988 = plVar12[10];
++    param_2 = (double)plVar12[9];
++    dStack_990 = param_2;
++    plVar12 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t(&lStack_9a0)
++    ;
++    if ((((((uint)plVar12 >> 7 & 1) != 0) ||
++         (plVar12 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t
++                                      (&lStack_9a0), ((uint)plVar12 >> 0x11 & 1) != 0)) ||
++        (plVar12 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t
++                                     (&lStack_9a0), ((uint)plVar12 >> 8 & 1) == 0)) ||
++       (plVar12 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t
++                                    (&lStack_9a0), ((uint)plVar12 >> 0x10 & 1) == 0)) {
++      uVar31 = 0xfb294001;
++      plVar10 = (long *)(ulong)uVar8;
++      goto LAB_<addr>;
++    }
++    plStack_9b8 = (long *)0x0;
++    plStack_9b0 = (long *)0x0;
++    uStack_9a8 = 0;
++    pplStack_9c0 = &plStack_9b8;
++    uStack_9c8 = (ulong)uVar8;
++    puVar17 = &uStack_9c8;
++    plVar12 = (long *)__ZN2CA6Render17post_notificationENS0_16NotificationNameEPNS0_6ObjectEPvb
++                                (0x45,0,puVar17,0);
++    unaff_x21 = plStack_9b0;
++    unaff_x22 = plStack_9b8;
++    param_6 = (uint)puVar17;
++    lStack_9d0 = 0;
++    plVar10 = (long *)((long)plStack_9b0 - (long)plStack_9b8);
++    if (plVar10 != (long *)0x0) {
++      uVar19 = (long)plVar10 + *_DAT_<addr> + -1 & -*_DAT_<addr>;
++      func_0x00019010dea0(*_DAT_<addr>,&lStack_9d0,uVar19,1);
++      param_6 = (uint)uVar19;
++      plVar12 = (long *)0x0;
++      if (lStack_9d0 != 0) {
++        plVar15 = plVar10;
++        plVar12 = (long *)func_0x0001900f9ff0();
++        param_6 = (uint)plVar15;
++      }
++    }
++    if (plStack_9b8 != (long *)0x0) {
++      plVar12 = (long *)func_0x0001900f9dc0(plStack_9b8);
++    }
++    uVar31 = 0;
++    if (lStack_9d0 != 0) {
++      uVar31 = (uint)plVar10;
++    }
++    *(long *)(puVar20 + 7) = lStack_9d0;
++    puVar20[0xd] = uVar31;
++    if ((unaff_x21 != unaff_x22) && (lStack_9d0 == 0)) {
++      uVar31 = 5;
++      goto LAB_<addr>;
++    }
++    puVar20[10] = uVar31;
++    *(undefined8 *)(puVar20 + 0xb) = *_DAT_<addr>;
++    *puVar20 = *puVar20 | 0x80000000;
++    puVar20[1] = 0x38;
++    puVar20[6] = 1;
++  }
++  if (*_DAT_<addr> == lStack_978) {
++    return plVar12;
++  }
++  auVar35 = func_0x0001900f9ac0();
++  lVar16 = auVar35._8_8_;
++  plVar12 = auVar35._0_8_;
++  pcStack_9d8 = __XCreateDisplayFrameRateAssertion;
++  lStack_9f8 = *_DAT_<addr>;
++  plStack_9f0 = plVar10;
++  puStack_9e8 = puVar20;
++  ppppuStack_9e0 = &ppppuStack_950;
++  if ((((int)*plVar12 < 0) && ((int)plVar12[3] == 1)) && (*(int *)((long)plVar12 + 4) == 0x3c)) {
++    if (*(short *)((long)plVar12 + 0x26) != 0x11) {
++      uVar24 = 0xfffffed4;
++      goto LAB_<addr>;
++    }
++    if ((*(int *)((long)plVar12 + 0x3c) != 0) || (*(uint *)(plVar12 + 8) < 0x20)) {
++      uVar24 = 0xfffffecb;
++      goto LAB_<addr>;
++    }
++    param_6 = *(uint *)((long)plVar12 + 0x1c);
++    lStack_a18 = plVar12[0xb];
++    param_2 = (double)plVar12[10];
++    lStack_a08 = plVar12[0xd];
++    param_3 = plVar12[0xc];
++    dStack_a20 = param_2;
++    uStack_a10 = param_3;
++    plVar12 = (long *)_CASCreateDisplayFrameRateAssertion
++                                ((int)plVar12[7],(int)plVar12[6],*(int *)((long)plVar12 + 0x34),
++                                 param_6,&dStack_a20);
++    *(int *)(lVar16 + 0x20) = (int)plVar12;
++  }
++  else {
++    uVar24 = 0xfffffed0;
++LAB_<addr>:
++    *(undefined4 *)(lVar16 + 0x20) = uVar24;
++    *(undefined8 *)(lVar16 + 0x18) = *_DAT_<addr>;
++  }
++  if (*_DAT_<addr> == lStack_9f8) {
++    return plVar12;
++  }
++  auVar35 = func_0x0001900f9ac0();
++  lVar13 = auVar35._8_8_;
++  plVar12 = auVar35._0_8_;
++  pcStack_a28 = __XDestroyDisplayFrameRateAssertion;
++  lStack_a48 = *_DAT_<addr>;
++  plStack_a40 = plVar10;
++  lStack_a38 = lVar16;
++  ppppuStack_a30 = &ppppuStack_9e0;
++  if ((((int)*plVar12 < 0) && ((int)plVar12[3] == 1)) && (*(int *)((long)plVar12 + 4) == 0x34)) {
++    if (*(short *)((long)plVar12 + 0x26) != 0x11) {
++      uVar24 = 0xfffffed4;
++      goto LAB_<addr>;
++    }
++    if ((*(int *)((long)plVar12 + 0x34) != 0) || (*(uint *)(plVar12 + 7) < 0x20)) {
++      uVar24 = 0xfffffecb;
++      goto LAB_<addr>;
++    }
++    lStack_a68 = plVar12[10];
++    lStack_a70 = plVar12[9];
++    lStack_a58 = plVar12[0xc];
++    param_2 = (double)plVar12[0xb];
++    dStack_a60 = param_2;
++    param_6 = (uint)&lStack_a70;
++    plVar12 = (long *)_CASDestroyDisplayFrameRateAssertion
++                                ((int)plVar12[6],*(int *)((long)plVar12 + 0x1c));
++    *(int *)(lVar13 + 0x20) = (int)plVar12;
++  }
++  else {
++    uVar24 = 0xfffffed0;
++LAB_<addr>:
++    *(undefined4 *)(lVar13 + 0x20) = uVar24;
++    *(undefined8 *)(lVar13 + 0x18) = *_DAT_<addr>;
++  }
++  if (*_DAT_<addr> == lStack_a48) {
++    return plVar12;
++  }
++  auVar35 = func_0x0001900f9ac0();
++  puVar20 = auVar35._8_8_;
++  plVar12 = auVar35._0_8_;
++  pcStack_a78 = __XCopyDisplayFrameRateAssertionInfo;
++  lStack_aa8 = *_DAT_<addr>;
++  plStack_aa0 = unaff_x22;
++  plStack_a98 = unaff_x21;
++  plStack_a90 = plVar10;
++  lStack_a88 = lVar13;
++  ppppuStack_a80 = &ppppuStack_a30;
++  if (((int)*plVar12 < 0) || (*(int *)((long)plVar12 + 4) != 0x24)) {
++    uVar31 = 0xfffffed0;
++LAB_<addr>:
++    puVar20[8] = uVar31;
++    *(undefined8 *)(puVar20 + 6) = *_DAT_<addr>;
++  }
++  else {
++    if ((*(int *)((long)plVar12 + 0x24) != 0) || (*(uint *)(plVar12 + 5) < 0x20)) {
++      uVar31 = 0xfffffecb;
++      goto LAB_<addr>;
++    }
++    puVar20[9] = 0x1000101;
++    uVar8 = *(uint *)(plVar12 + 4);
++    lStack_ac8 = plVar12[8];
++    lStack_ad0 = plVar12[7];
++    lStack_ab8 = plVar12[10];
++    param_2 = (double)plVar12[9];
++    dStack_ac0 = param_2;
++    plVar12 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t(&lStack_ad0)
++    ;
++    if ((((((uint)plVar12 >> 7 & 1) != 0) ||
++         (plVar12 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t
++                                      (&lStack_ad0), ((uint)plVar12 >> 0x11 & 1) != 0)) ||
++        (plVar12 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t
++                                     (&lStack_ad0), ((uint)plVar12 >> 8 & 1) == 0)) ||
++       (plVar12 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t
++                                    (&lStack_ad0), ((uint)plVar12 >> 0x10 & 1) == 0)) {
++      uVar31 = 0xfb294001;
++      plVar10 = (long *)(ulong)uVar8;
++      goto LAB_<addr>;
++    }
++    plStack_ae8 = (long *)0x0;
++    plStack_ae0 = (long *)0x0;
++    uStack_ad8 = 0;
++    pplStack_af0 = &plStack_ae8;
++    uStack_af8 = (ulong)uVar8;
++    puVar17 = &uStack_af8;
++    plVar12 = (long *)__ZN2CA6Render17post_notificationENS0_16NotificationNameEPNS0_6ObjectEPvb
++                                (0x48,0,puVar17,0);
++    unaff_x21 = plStack_ae0;
++    unaff_x22 = plStack_ae8;
++    param_6 = (uint)puVar17;
++    lStack_b00 = 0;
++    plVar10 = (long *)((long)plStack_ae0 - (long)plStack_ae8);
++    if (plVar10 != (long *)0x0) {
++      uVar19 = (long)plVar10 + *_DAT_<addr> + -1 & -*_DAT_<addr>;
++      func_0x00019010dea0(*_DAT_<addr>,&lStack_b00,uVar19,1);
++      param_6 = (uint)uVar19;
++      plVar12 = (long *)0x0;
++      if (lStack_b00 != 0) {
++        plVar15 = plVar10;
++        plVar12 = (long *)func_0x0001900f9ff0();
++        param_6 = (uint)plVar15;
++      }
++    }
++    if (plStack_ae8 != (long *)0x0) {
++      plVar12 = (long *)func_0x0001900f9dc0(plStack_ae8);
++    }
++    uVar31 = 0;
++    if (lStack_b00 != 0) {
++      uVar31 = (uint)plVar10;
++    }
++    *(long *)(puVar20 + 7) = lStack_b00;
++    puVar20[0xd] = uVar31;
++    if ((unaff_x21 != unaff_x22) && (lStack_b00 == 0)) {
++      uVar31 = 5;
++      goto LAB_<addr>;
++    }
++    puVar20[10] = uVar31;
++    *(undefined8 *)(puVar20 + 0xb) = *_DAT_<addr>;
++    *puVar20 = *puVar20 | 0x80000000;
++    puVar20[1] = 0x38;
++    puVar20[6] = 1;
++  }
++  if (*_DAT_<addr> == lStack_aa8) {
++    return plVar12;
++  }
++  auVar35 = func_0x0001900f9ac0();
++  lVar16 = auVar35._8_8_;
++  plVar12 = auVar35._0_8_;
++  pcStack_b08 = __XDebugDisplayStateOldInterface;
++  lStack_b28 = *_DAT_<addr>;
++  plStack_b20 = plVar10;
++  puStack_b18 = puVar20;
++  ppppuStack_b10 = &ppppuStack_a80;
++  if (((int)*plVar12 < 0) || (*(int *)((long)plVar12 + 4) != 0x24)) {
++    uVar24 = 0xfffffed0;
++  }
++  else if ((*(int *)((long)plVar12 + 0x24) == 0) && (0x1f < *(uint *)(plVar12 + 5))) {
++    uStack_b51 = (undefined1)plVar12[4];
++    lStack_b48 = plVar12[8];
++    lStack_b50 = plVar12[7];
++    lStack_b38 = plVar12[10];
++    param_2 = (double)plVar12[9];
++    dStack_b40 = param_2;
++    plVar12 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t(&lStack_b50)
++    ;
++    if ((((((uint)plVar12 >> 7 & 1) == 0) &&
++         (plVar12 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t
++                                      (&lStack_b50), ((uint)plVar12 >> 0x11 & 1) == 0)) &&
++        (plVar12 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t
++                                     (&lStack_b50), ((uint)plVar12 >> 8 & 1) != 0)) &&
++       (plVar12 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t
++                                    (&lStack_b50), ((uint)plVar12 >> 0x10 & 1) != 0)) {
++      puVar18 = &uStack_b51;
++      plVar12 = (long *)__ZN2CA6Render17post_notificationENS0_16NotificationNameEPNS0_6ObjectEPvb
++                                  (0x49,0,puVar18,0);
++      param_6 = (uint)puVar18;
++      uVar24 = 0;
++    }
++    else {
++      uVar24 = 0xfb294001;
++    }
++  }
++  else {
++    uVar24 = 0xfffffecb;
++  }
++  *(undefined4 *)(lVar16 + 0x20) = uVar24;
++  *(undefined8 *)(lVar16 + 0x18) = *_DAT_<addr>;
++  if (*_DAT_<addr> == lStack_b28) {
++    return plVar12;
++  }
++  auVar35 = func_0x0001900f9ac0();
++  puVar20 = auVar35._8_8_;
++  plVar12 = auVar35._0_8_;
++  pcStack_b68 = __XGetDisplayDebugProperties;
++  lStack_b98 = *_DAT_<addr>;
++  plStack_b90 = unaff_x22;
++  plStack_b88 = unaff_x21;
++  plStack_b80 = plVar10;
++  lStack_b78 = lVar16;
++  ppppuStack_b70 = &ppppuStack_b10;
++  if (((int)*plVar12 < 0) || (*(int *)((long)plVar12 + 4) != 0x24)) {
++    uVar31 = 0xfffffed0;
++LAB_<addr>:
++    puVar20[8] = uVar31;
++    *(undefined8 *)(puVar20 + 6) = *_DAT_<addr>;
++  }
++  else {
++    if ((*(int *)((long)plVar12 + 0x24) != 0) || (*(uint *)(plVar12 + 5) < 0x20)) {
++      uVar31 = 0xfffffecb;
++      goto LAB_<addr>;
++    }
++    puVar20[9] = 0x1000101;
++    uVar31 = *(uint *)(plVar12 + 4);
++    plVar10 = (long *)(ulong)uVar31;
++    lStack_bb8 = plVar12[8];
++    lStack_bc0 = plVar12[7];
++    lStack_ba8 = plVar12[10];
++    param_2 = (double)plVar12[9];
++    dStack_bb0 = param_2;
++    plVar12 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t(&lStack_bc0)
++    ;
++    if (((((uint)plVar12 >> 7 & 1) != 0) ||
++        (plVar12 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t
++                                     (&lStack_bc0), ((uint)plVar12 >> 0x11 & 1) != 0)) ||
++       (plVar12 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t
++                                    (&lStack_bc0), ((uint)plVar12 >> 8 & 1) == 0)) {
++      uVar31 = 0xfb294001;
++      goto LAB_<addr>;
++    }
++    uStack_bd0 = (ulong)uVar31;
++    uStack_bc8 = func_0x0001900f81f0(0,0,_DAT_<addr>,_DAT_<addr>);
++    puVar17 = &uStack_bd0;
++    __ZN2CA6Render17post_notificationENS0_16NotificationNameEPNS0_6ObjectEPvb(0x4b,0,puVar17,0);
++    param_6 = (uint)puVar17;
++    lVar16 = func_0x0001900f8210(uStack_bc8);
++    if (lVar16 == 0) {
++      plVar12 = (long *)func_0x0001900f8370(uStack_bc8);
++      uVar31 = puVar20[0xd];
++    }
++    else {
++      plStack_bd8 = (long *)0x0;
++      param_6 = 200;
++      plVar12 = (long *)func_0x0001901035a0(*_DAT_<addr>,uStack_bc8,200,0,0);
++      if (plVar12 == (long *)0x0) {
++        plVar10 = (long *)0x0;
++      }
++      else {
++        plVar10 = (long *)func_0x0001900f8190();
++        uVar19 = (long)plVar10 + *_DAT_<addr> + -1 & -*_DAT_<addr>;
++        func_0x00019010dea0(*_DAT_<addr>,&plStack_bd8,uVar19,1);
++        unaff_x22 = plStack_bd8;
++        param_6 = (uint)uVar19;
++        if (plStack_bd8 != (long *)0x0) {
++          uVar14 = func_0x0001900f8170(plVar12);
++          plVar15 = plVar10;
++          func_0x0001900f9ff0(unaff_x22,uVar14);
++          param_6 = (uint)plVar15;
++        }
++        func_0x0001900f8370(plVar12);
++        unaff_x21 = plVar12;
++      }
++      plVar12 = (long *)func_0x0001900f8370(uStack_bc8);
++      uVar31 = 0;
++      if (plStack_bd8 != (long *)0x0) {
++        uVar31 = (uint)plVar10;
++      }
++      *(long **)(puVar20 + 7) = plStack_bd8;
++      puVar20[0xd] = uVar31;
++      if (plStack_bd8 == (long *)0x0) {
++        uVar31 = 5;
++        goto LAB_<addr>;
++      }
++    }
++    puVar20[10] = uVar31;
++    *(undefined8 *)(puVar20 + 0xb) = *_DAT_<addr>;
++    *puVar20 = *puVar20 | 0x80000000;
++    puVar20[1] = 0x38;
++    puVar20[6] = 1;
++  }
++  if (*_DAT_<addr> == lStack_b98) {
++    return plVar12;
++  }
++  auVar35 = func_0x0001900f9ac0();
++  lVar16 = auVar35._8_8_;
++  plVar12 = auVar35._0_8_;
++  pcStack_be8 = __XDisableAutomaticWirelessDisplayStateControl;
++  lStack_c18 = *_DAT_<addr>;
++  plStack_c10 = unaff_x22;
++  plStack_c08 = unaff_x21;
++  plStack_c00 = plVar10;
++  puStack_bf8 = puVar20;
++  ppppuStack_bf0 = &ppppuStack_b70;
++  if (((int)*plVar12 < 0) || (*(int *)((long)plVar12 + 4) != 0x24)) {
++    uVar24 = 0xfffffed0;
++  }
++  else if ((*(int *)((long)plVar12 + 0x24) == 0) && (0x1f < *(uint *)(plVar12 + 5))) {
++    uVar31 = *(uint *)(plVar12 + 4);
++    lStack_c38 = plVar12[8];
++    lStack_c40 = plVar12[7];
++    lStack_c28 = plVar12[10];
++    param_2 = (double)plVar12[9];
++    dStack_c30 = param_2;
++    plVar12 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t(&lStack_c40)
++    ;
++    unaff_x21 = (long *)(ulong)uVar31;
++    if ((((uint)plVar12 >> 7 & 1) == 0) &&
++       (plVar12 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t
++                                    (&lStack_c40), ((uint)plVar12 >> 0x11 & 1) == 0)) {
++      uStack_c48 = (ulong)uVar31 << 0x20;
++      puVar17 = &uStack_c48;
++      plVar12 = (long *)__ZN2CA6Render17post_notificationENS0_16NotificationNameEPNS0_6ObjectEPvb
++                                  (0x4c,0,puVar17,0);
++      param_6 = (uint)puVar17;
++      if ((uStack_c48 & 1) == 0) {
++        if (__ZZ23x_log_get_display_statevE4once != -1) {
++          func_0x00019010c430(&__ZZ23x_log_get_display_statevE4once,&___block_literal_global_5_6365)
++          ;
++        }
++        plVar10 = __ZZ23x_log_get_display_statevE3log;
++        plVar12 = (long *)func_0x0001900fa0c0(__ZZ23x_log_get_display_statevE3log,0x10);
++        if ((int)plVar12 != 0) {
++          uStack_c50 = (undefined4)DAT_<addr>;
++          param_6 = 0x10;
++          uStack_c4c = uVar31;
++          plVar12 = (long *)func_0x0001900f9b50(&MACH_HEADER,plVar10,0x10,
++                                                "Failed to find display %u to disable state control."
++                                                ,&uStack_c50,8);
++        }
++      }
++      uVar24 = 0;
++    }
++    else {
++      uVar24 = 0xfb294001;
++    }
++  }
++  else {
++    uVar24 = 0xfffffecb;
++  }
++  *(undefined4 *)(lVar16 + 0x20) = uVar24;
++  *(undefined8 *)(lVar16 + 0x18) = *_DAT_<addr>;
++  if (*_DAT_<addr> == lStack_c18) {
++    return plVar12;
++  }
++  auVar35 = func_0x0001900f9ac0();
++  lVar13 = auVar35._8_8_;
++  plVar12 = auVar35._0_8_;
++  pcStack_c58 = __XSetDisplayCloningDisabled;
++  lStack_c88 = *_DAT_<addr>;
++  plStack_c80 = unaff_x22;
++  plStack_c78 = unaff_x21;
++  plStack_c70 = plVar10;
++  lStack_c68 = lVar16;
++  ppppuStack_c60 = &ppppuStack_bf0;
++  if (((int)*plVar12 < 0) || (*(int *)((long)plVar12 + 4) != 0x28)) {
++    uVar24 = 0xfffffed0;
++LAB_<addr>:
++    *(undefined4 *)(lVar13 + 0x20) = uVar24;
++    *(undefined8 *)(lVar13 + 0x18) = *_DAT_<addr>;
++    plVar15 = unaff_x21;
++  }
++  else {
++    if (((int)plVar12[5] != 0) || (*(uint *)((long)plVar12 + 0x2c) < 0x20)) {
++      uVar24 = 0xfffffecb;
++      goto LAB_<addr>;
++    }
++    uVar31 = *(uint *)(plVar12 + 4);
++    plVar15 = (long *)(ulong)uVar31;
++    bVar2 = *(byte *)((long)plVar12 + 0x24);
++    plVar10 = (long *)(ulong)bVar2;
++    uStack_ca8 = *(undefined8 *)((long)plVar12 + 0x44);
++    uStack_cb0 = *(undefined8 *)((long)plVar12 + 0x3c);
++    uStack_c98 = *(undefined8 *)((long)plVar12 + 0x54);
++    param_2 = *(double *)((long)plVar12 + 0x4c);
++    dStack_ca0 = param_2;
++    plVar12 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t(&uStack_cb0)
++    ;
++    if (((((uint)plVar12 >> 7 & 1) == 0) &&
++        (plVar12 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t
++                                     (&uStack_cb0), ((uint)plVar12 >> 0x11 & 1) == 0)) &&
++       (plVar12 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t
++                                    (&uStack_cb0), ((uint)plVar12 >> 0x10 & 1) != 0)) {
++      uStack_cc0 = (ulong)uVar31 << 0x20;
++      uStack_cb8 = (uint)(bVar2 != 0);
++      puVar17 = &uStack_cc0;
++      plVar12 = (long *)__ZN2CA6Render17post_notificationENS0_16NotificationNameEPNS0_6ObjectEPvb
++                                  (0x4d,0,puVar17,0);
++      param_6 = (uint)puVar17;
++      if ((uStack_cc0 & 1) == 0) {
++        if (__ZZ23x_log_get_display_statevE4once != -1) {
++          func_0x00019010c430(&__ZZ23x_log_get_display_statevE4once,&___block_literal_global_5_6365)
++          ;
++        }
++        plVar10 = __ZZ23x_log_get_display_statevE3log;
++        plVar12 = (long *)func_0x0001900fa0c0(__ZZ23x_log_get_display_statevE3log,0x10);
++        if ((int)plVar12 != 0) {
++          uStack_cd0 = (undefined4)DAT_<addr>;
++          param_6 = 0x10;
++          uStack_ccc = uVar31;
++          plVar12 = (long *)func_0x0001900f9b50(&MACH_HEADER,plVar10,0x10,
++                                                "Failed to find display %u to set cloning disabled."
++                                                ,&uStack_cd0,8);
++        }
++      }
++      uVar24 = 0;
++    }
++    else {
++      uVar24 = 0xfb294001;
++    }
++    *(undefined4 *)(lVar13 + 0x20) = uVar24;
++  }
++  if (*_DAT_<addr> == lStack_c88) {
++    return plVar12;
++  }
++  auVar35 = func_0x0001900f9ac0();
++  lVar16 = auVar35._8_8_;
++  plVar12 = auVar35._0_8_;
++  pcStack_cd8 = __XGetArchivedLocalLayerTree;
++  lStack_d28 = *_DAT_<addr>;
++  uStack_d20 = unaff_x26;
++  uStack_d18 = unaff_x25;
++  plStack_d10 = unaff_x24;
++  plStack_d08 = plVar25;
++  plStack_d00 = unaff_x22;
++  plStack_cf8 = plVar15;
++  plStack_cf0 = plVar10;
++  lStack_ce8 = lVar13;
++  ppppuStack_ce0 = &ppppuStack_c60;
++  if ((((int)*plVar12 < 0) && ((int)plVar12[3] == 1)) && (*(int *)((long)plVar12 + 4) == 0x38)) {
++    if (*(short *)((long)plVar12 + 0x26) != 0x12) {
++      uVar24 = 0xfffffed4;
++      goto LAB_<addr>;
++    }
++    iVar7 = *(int *)((long)plVar12 + 0x1c);
++    if (iVar7 == 0) {
++      plVar15 = (long *)0x0;
++    }
++    else {
++      iVar1 = *(int *)((long)plVar12 + 0x34);
++      lVar13 = __ZN2CA7Context29retain_context_with_client_idEj((int)plVar12[6]);
++      if (lVar13 == 0) {
++        plVar10 = (long *)0x0;
++      }
++      else {
++        plVar12 = (long *)__ZNK2CA7Context12retain_layerEv();
++        uVar6 = _CAEncodeIOSurfacesAsCGImages;
++        if (plVar12 == (long *)0x0) {
++          plVar10 = (long *)0x0;
+         }
+         else {
+-          uVar19 = 0;
+-          if (uVar18 != 0) {
+-            uVar19 = uVar24 / uVar18;
+-          }
+-          if (uVar18 <= uVar24) {
+-            uVar24 = uVar24 - uVar19 * uVar18;
+-          }
+-        }
+-        if (uVar24 == uVar15) goto LAB_<addr>;
+-      }
+-      *(undefined8 *)(lVar21 + uVar15 * 8) = 0;
++          _CAEncodeIOSurfacesAsCGImages = (byte)iVar1 & 1;
++          plVar10 = (long *)_CAEncodeLayerTreeWithInfo(plVar12,0);
++          _CAEncodeIOSurfacesAsCGImages = uVar6;
++          func_0x0001900f8370(plVar12);
++          unaff_x22 = plVar12;
++        }
++        __ZN2CA7Context5unrefEb(lVar13,0);
++      }
++      uStack_d30 = 0;
++      uStack_d38 = 0;
++      uStack_d34 = 0;
++      uStack_d40 = 0;
++      uStack_d3c = 0;
++      uStack_d58 = DAT_<addr>;
++      uStack_d4c = 0;
++      uStack_d48 = 0;
++      uStack_d44 = 0x47414c54;
++      iStack_d50 = iVar7;
++      if (plVar10 != (long *)0x0) {
++        uStack_d58 = CONCAT44((int)((ulong)DAT_<addr> >> 0x20),0x80000012);
++        uStack_d40 = 1;
++        uVar14 = func_0x0001900f8170(plVar10);
++        uStack_d3c = (undefined4)uVar14;
++        uStack_d38 = (undefined4)((ulong)uVar14 >> 0x20);
++        uStack_d30 = func_0x0001900f8190(plVar10);
++        uStack_d34 = 0x1000100;
++      }
++      param_6 = 0x2c;
++      plVar15 = (long *)func_0x00019010ca10(&uStack_d58,1,0x2c,0,0,0,0);
++      plVar12 = plVar15;
++      if ((int)plVar15 + 0xeffffffdU < 2) {
++        plVar12 = (long *)func_0x00019011ddc0(&uStack_d58);
++      }
++      if (plVar10 != (long *)0x0) {
++        plVar12 = (long *)func_0x0001900f8370(plVar10);
++      }
++    }
++    *(int *)(lVar16 + 0x20) = (int)plVar15;
++  }
++  else {
++    uVar24 = 0xfffffed0;
++LAB_<addr>:
++    *(undefined4 *)(lVar16 + 0x20) = uVar24;
++    *(undefined8 *)(lVar16 + 0x18) = *_DAT_<addr>;
++  }
++  if (*_DAT_<addr> == lStack_d28) {
++    return plVar12;
++  }
++  auVar35 = func_0x0001900f9ac0();
++  lVar13 = auVar35._8_8_;
++  plVar12 = auVar35._0_8_;
++  pcStack_d68 = __XEnableOutOfProcessDisplayObservation;
++  lStack_d88 = *_DAT_<addr>;
++  plStack_d80 = plVar10;
++  lStack_d78 = lVar16;
++  ppppuStack_d70 = &ppppuStack_ce0;
++  if (((int)*plVar12 < 0) || (*(int *)((long)plVar12 + 4) != 0x18)) {
++    uVar24 = 0xfffffed0;
++  }
++  else if (((int)plVar12[3] == 0) && (0x1f < *(uint *)((long)plVar12 + 0x1c))) {
++    uStack_da8 = *(undefined8 *)((long)plVar12 + 0x34);
++    uStack_db0 = *(undefined8 *)((long)plVar12 + 0x2c);
++    uStack_d98 = *(undefined8 *)((long)plVar12 + 0x44);
++    param_2 = *(double *)((long)plVar12 + 0x3c);
++    dStack_da0 = param_2;
++    plVar12 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t(&uStack_db0)
++    ;
++    if (((((uint)plVar12 >> 7 & 1) == 0) &&
++        (plVar12 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t
++                                     (&uStack_db0), ((uint)plVar12 >> 0x11 & 1) == 0)) &&
++       (plVar12 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t
++                                    (&uStack_db0), ((uint)plVar12 >> 8 & 1) != 0)) {
++      __ZN2CA6Render6Server33_oop_display_observation_disabledE_0 = '\0';
++      plVar12 = (long *)func_0x00019010cc40("com.apple.CoreAnimation.CAWindowServer.DisplayChanged")
++      ;
++      uVar24 = 0;
+     }
+     else {
+-      uVar24 = plVar11[1];
+-      if ((uVar18 & uVar23) == 0) {
+-        uVar24 = uVar24 & uVar23;
++      uVar24 = 0xfb294001;
++    }
++  }
++  else {
++    uVar24 = 0xfffffecb;
++    plVar12 = plVar12 + 3;
++  }
++  *(undefined4 *)(lVar13 + 0x20) = uVar24;
++  *(undefined8 *)(lVar13 + 0x18) = *_DAT_<addr>;
++  if (*_DAT_<addr> == lStack_d88) {
++    return plVar12;
++  }
++  auVar35 = func_0x0001900f9ac0();
++  puVar20 = auVar35._8_8_;
++  plVar12 = auVar35._0_8_;
++  pcStack_db8 = __XGetDisplayInfoShmem;
++  lStack_de8 = *_DAT_<addr>;
++  plStack_de0 = unaff_x22;
++  plStack_dd8 = plVar15;
++  plStack_dd0 = plVar10;
++  lStack_dc8 = lVar13;
++  ppppuStack_dc0 = &ppppuStack_d70;
++  if (((int)*plVar12 < 0) || (*(int *)((long)plVar12 + 4) != 0x24)) {
++    uVar31 = 0xfffffed0;
++LAB_<addr>:
++    puVar20[8] = uVar31;
++LAB_<addr>:
++    *(undefined8 *)(puVar20 + 6) = *_DAT_<addr>;
++  }
++  else {
++    if ((*(int *)((long)plVar12 + 0x24) != 0) || (*(uint *)(plVar12 + 5) < 0x20)) {
++      uVar31 = 0xfffffecb;
++      goto LAB_<addr>;
++    }
++    plVar10 = (long *)0xfb294001;
++    *(undefined8 *)(puVar20 + 8) = DAT_<addr>;
++    uVar31 = *(uint *)(plVar12 + 4);
++    lStack_e08 = plVar12[8];
++    lStack_e10 = plVar12[7];
++    lStack_df8 = plVar12[10];
++    param_2 = (double)plVar12[9];
++    uStack_e00 = param_2;
++    plVar12 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t(&lStack_e10)
++    ;
++    if ((((uint)plVar12 >> 7 & 1) != 0) ||
++       (plVar12 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t
++                                    (&lStack_e10), ((uint)plVar12 >> 0x11 & 1) != 0)) {
++LAB_<addr>:
++      puVar20[8] = (uint)plVar10;
++      goto LAB_<addr>;
++    }
++    if (__ZN2CA6Render6Server33_oop_display_observation_disabledE_0 == '\x01') {
++      iVar7 = uStack_e00._4_4_;
++      plVar12 = (long *)func_0x0001900f9e60();
++      if (iVar7 != (int)plVar12) {
++        plVar10 = (long *)0xfb294002;
++        goto LAB_<addr>;
++      }
++    }
++    lStack_e18 = 0;
++    lStack_e20 = (ulong)uVar31 << 0x20;
++    param_6 = (uint)&lStack_e20;
++    plVar12 = (long *)__ZN2CA6Render17post_notificationENS0_16NotificationNameEPNS0_6ObjectEPvb
++                                (0x1f,0,&lStack_e20,0);
++    if ((char)lStack_e20 != '\x01') {
++      plVar10 = (long *)0x38;
++      goto LAB_<addr>;
++    }
++    if (lStack_e18 == 0) {
++      uVar14 = 0;
++      puVar20[7] = 0;
++      plVar12 = (long *)0x0;
++    }
++    else {
++      plVar12 = (long *)__ZNK2CA6Render5Shmem4portEv();
++      puVar20[7] = (uint)plVar12;
++      uVar14 = 0;
++      if (lStack_e18 != 0) {
++        uVar14 = *(undefined8 *)(lStack_e18 + 0x10);
++      }
++    }
++    *(undefined8 *)(puVar20 + 10) = *_DAT_<addr>;
++    *(undefined8 *)(puVar20 + 0xc) = uVar14;
++    *puVar20 = *puVar20 | 0x80000000;
++    puVar20[1] = 0x38;
++    puVar20[6] = 1;
++  }
++  if (*_DAT_<addr> == lStack_de8) {
++    return plVar12;
++  }
++  auVar35 = func_0x0001900f9ac0();
++  lVar16 = auVar35._8_8_;
++  plVar12 = auVar35._0_8_;
++  pcStack_e28 = __XGetSecureIndicatorSteadyDeadline;
++  lStack_e58 = *_DAT_<addr>;
++  ppppuStack_e30 = &ppppuStack_dc0;
++  if (((int)*plVar12 < 0) || (*(int *)((long)plVar12 + 4) != 0x2c)) {
++    uVar24 = 0xfffffed0;
++  }
++  else if ((*(int *)((long)plVar12 + 0x2c) == 0) && (0x1f < *(uint *)(plVar12 + 6))) {
++    lVar13 = plVar12[4];
++    uVar31 = *(uint *)(plVar12 + 5);
++    plVar10 = (long *)(ulong)uVar31;
++    lStack_e78 = plVar12[9];
++    lStack_e80 = plVar12[8];
++    lStack_e68 = plVar12[0xb];
++    param_2 = (double)plVar12[10];
++    *(undefined8 *)(lVar16 + 0x24) = 0;
++    dStack_e70 = param_2;
++    plVar12 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t(&lStack_e80)
++    ;
++    if (((((uint)plVar12 >> 7 & 1) == 0) &&
++        (plVar12 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t
++                                     (&lStack_e80), ((uint)plVar12 >> 0x11 & 1) == 0)) &&
++       (plVar12 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t
++                                    (&lStack_e80), ((uint)plVar12 >> 0xc & 1) != 0)) {
++      if (uVar31 < 2) {
++        uStack_e98 = 0;
++        uStack_e94 = (undefined4)lVar13;
++        uStack_e90 = (undefined4)((ulong)lVar13 >> 0x20);
++        uStack_e88 = 0xffffffffffffffff;
++        puVar20 = &uStack_e98;
++        uStack_e8c = uVar31;
++        plVar12 = (long *)__ZN2CA6Render17post_notificationENS0_16NotificationNameEPNS0_6ObjectEPvb
++                                    (0x4e,0,puVar20,0);
++        param_6 = (uint)puVar20;
++        if ((uStack_e98 & 1) != 0) {
++          *(undefined8 *)(lVar16 + 0x24) = uStack_e88;
++          *(undefined4 *)(lVar16 + 0x20) = 0;
++          *(undefined8 *)(lVar16 + 0x18) = *_DAT_<addr>;
++          *(undefined4 *)(lVar16 + 4) = 0x2c;
++          goto LAB_<addr>;
++        }
++        uVar24 = 0x38;
+       }
+       else {
+-        uVar19 = 0;
+-        if (uVar18 != 0) {
+-          uVar19 = uVar24 / uVar18;
+-        }
+-        if (uVar18 <= uVar24) {
+-          uVar24 = uVar24 - uVar19 * uVar18;
+-        }
+-      }
+-      if (uVar24 != uVar15) goto LAB_<addr>;
+-    }
+-LAB_<addr>:
+-    lVar25 = *plVar14;
+-    if (lVar25 != 0) {
+-      uVar24 = *(ulong *)(lVar25 + 8);
+-      if ((uVar18 & uVar23) == 0) {
+-        uVar24 = uVar24 & uVar23;
+-      }
+-      else {
+-        uVar23 = 0;
+-        if (uVar18 != 0) {
+-          uVar23 = uVar24 / uVar18;
+-        }
+-        if (uVar18 <= uVar24) {
+-          uVar24 = uVar24 - uVar23 * uVar18;
+-        }
+-      }
+-      if (uVar24 != uVar15) {
+-        *(long **)(lVar21 + uVar24 * 8) = plVar11;
+-        lVar25 = *plVar14;
+-      }
+-    }
+-    *plVar11 = lVar25;
+-    *plVar14 = 0;
+-    *(long *)(lVar9 + 0x20) = *(long *)(lVar9 + 0x20) + -1;
+-    __ZNSt3__122__hash_node_destructorINS_9allocatorINS_11__hash_nodeINS_17__hash_value_typeIjNS_10unique_ptrIN2CA6Render8RecorderENS_14default_deleteIS7_EEEEEEPvEEEEEclB9nqn220106EPSD_
+-              (1);
+-  }
+-  func_0x00019010d0c0(lVar9);
+-  uVar8 = 0;
+-LAB_<addr>:
+-  *(undefined4 *)(auVar31._8_8_ + 0x20) = uVar8;
+-  *(undefined8 *)(auVar31._8_8_ + 0x18) = *_DAT_<addr>;
+-  return;
++        uVar24 = 4;
++      }
++    }
++    else {
++      uVar24 = 0xfb294001;
++    }
++  }
++  else {
++    uVar24 = 0xfffffecb;
++  }
++  *(undefined4 *)(lVar16 + 0x20) = uVar24;
++  *(undefined8 *)(lVar16 + 0x18) = *_DAT_<addr>;
++LAB_<addr>:
++  if (*_DAT_<addr> == lStack_e58) {
++    return plVar12;
++  }
++  uStack_ee8 = func_0x0001900f9ac0();
++  pcStack_ea8 = __CACImageQueueCollectable;
++  lStack_ec8 = *_DAT_<addr>;
++  uStack_ed8 = *_DAT_<addr>;
++  uStack_ef0 = DAT_<addr>;
++  uStack_ee0 = 0;
++  uStack_edc = 0x9dd3;
++  uStack_ee4 = 0;
++  uStack_ed0 = param_6;
++  plStack_ec0 = plVar10;
++  lStack_eb8 = lVar16;
++  ppppuStack_eb0 = &ppppuStack_e30;
++  if (_DAT_<addr> != 0) {
++    func_0x000190115290(&uStack_ef0);
++  }
++  uVar24 = 0x24;
++  uVar21 = 0;
++  uVar23 = 0;
++  plVar12 = (long *)func_0x00019010ca10(&uStack_ef0,0x11);
++  if ((int)plVar12 + 0xeffffffdU < 2) {
++    if (((uint)uStack_ef0 & 0x1f00) == 0x1100) {
++      func_0x0001900f9f60(*_DAT_<addr>,uStack_ee4);
++    }
++    func_0x00019011ddc0(&uStack_ef0);
++  }
++  if (*_DAT_<addr> == lStack_ec8) {
++    return plVar12;
++  }
++  uStack_f40 = func_0x0001900f9ac0();
++  pcStack_ef8 = __CACImageQueueDidComposite;
++  lStack_f18 = *_DAT_<addr>;
++  uStack_f30 = *_DAT_<addr>;
++  uStack_f48 = DAT_<addr>;
++  uStack_f38 = 0;
++  uStack_f34 = 0x9dd4;
++  uStack_f3c = 0;
++  uStack_f28 = uVar24;
++  uStack_f24 = uVar21;
++  uStack_f20 = uVar23;
++  plStack_f10 = plVar10;
++  plStack_f08 = plVar12;
++  ppppuStack_f00 = &ppppuStack_eb0;
++  if (_DAT_<addr> != 0) {
++    func_0x000190115290(&uStack_f48);
++  }
++  uVar24 = 0x2c;
++  uVar21 = 0;
++  plVar12 = (long *)func_0x00019010ca10(&uStack_f48,0x11,0x2c,0,0,extraout_x1_04,0);
++  if ((int)plVar12 + 0xeffffffdU < 2) {
++    if (((uint)uStack_f48 & 0x1f00) == 0x1100) {
++      func_0x0001900f9f60(*_DAT_<addr>,uStack_f3c);
++    }
++    func_0x00019011ddc0(&uStack_f48);
++  }
++  if (*_DAT_<addr> == lStack_f18) {
++    return plVar12;
++  }
++  uStack_fb0 = func_0x0001900f9ac0();
++  pcStack_f58 = __CACImageQueueDidPresent;
++  lStack_f78 = *_DAT_<addr>;
++  uStack_fa0 = *_DAT_<addr>;
++  uStack_fb8 = DAT_<addr>;
++  uStack_fa8 = 0;
++  uStack_fa4 = 0x9dd5;
++  uStack_fac = 0;
++  uStack_f98 = uVar24;
++  uStack_f94 = uVar21;
++  uStack_f90 = extraout_d0;
++  dStack_f88 = param_2;
++  uStack_f80 = param_3;
++  plStack_f70 = plVar10;
++  plStack_f68 = plVar12;
++  ppppuStack_f60 = &ppppuStack_f00;
++  if (_DAT_<addr> != 0) {
++    func_0x000190115290(&uStack_fb8);
++  }
++  uVar24 = 0x40;
++  plVar12 = (long *)func_0x00019010ca10(&uStack_fb8,0x11,0x40,0,0,extraout_x1_05,0);
++  if ((int)plVar12 + 0xeffffffdU < 2) {
++    if (((uint)uStack_fb8 & 0x1f00) == 0x1100) {
++      func_0x0001900f9f60(*_DAT_<addr>,uStack_fac);
++    }
++    func_0x00019011ddc0(&uStack_fb8);
++  }
++  if (*_DAT_<addr> != lStack_f78) {
++    uStack_1008 = func_0x0001900f9ac0();
++    pcStack_fc8 = __CACImageQueueDidChangeDisplay;
++    lStack_fe8 = *_DAT_<addr>;
++    uStack_ff8 = *_DAT_<addr>;
++    uStack_1010 = DAT_<addr>;
++    uStack_1000 = 0;
++    uStack_ffc = 0x9dd6;
++    uStack_1004 = 0;
++    uStack_ff0 = uVar24;
++    plStack_fe0 = plVar10;
++    plStack_fd8 = plVar12;
++    ppppuStack_fd0 = &ppppuStack_f60;
++    if (_DAT_<addr> != 0) {
++      func_0x000190115290(&uStack_1010);
++    }
++    uVar31 = 0x24;
++    puVar22 = (undefined8 *)0x0;
++    plVar12 = (long *)func_0x00019010ca10(&uStack_1010,0x11,0x24,0,0,extraout_x1_06,0);
++    if ((int)plVar12 + 0xeffffffdU < 2) {
++      if (((uint)uStack_1010 & 0x1f00) == 0x1100) {
++        func_0x0001900f9f60(*_DAT_<addr>,uStack_1004);
++      }
++      func_0x00019011ddc0(&uStack_1010);
++    }
++    if (*_DAT_<addr> == lStack_fe8) {
++      return plVar12;
++    }
++    uVar8 = func_0x0001900f9ac0();
++    pcStack_1018 = __CACContentStreamSurfaceProduced;
++    lStack_1038 = *_DAT_<addr>;
++    uStack_1094 = 0;
++    uStack_1084 = (ulong)uVar31;
++    uStack_107c = 0x130000;
++    uStack_1078 = *_DAT_<addr>;
++    uStack_1068 = puVar22[1];
++    uStack_1070 = *puVar22;
++    uStack_1058 = puVar22[3];
++    uStack_1060 = puVar22[2];
++    uStack_1048 = puVar22[5];
++    uStack_1050 = puVar22[4];
++    uStack_1040 = puVar22[6];
++    uStack_10a0 = 0x80000013;
++    lStack_109c = (ulong)uVar8 << 0x20;
++    uStack_108c = DAT_<addr>;
++    plStack_1030 = plVar10;
++    plStack_1028 = plVar12;
++    ppppuStack_1020 = &ppppuStack_fd0;
++    if (_DAT_<addr> != 0) {
++      func_0x000190115290(&uStack_10a0);
++    }
++    uStack_10d4 = 0x68;
++    uStack_10d0 = 0;
++    uStack_10cc = 0;
++    plVar12 = (long *)func_0x00019010ca10(&uStack_10a0,0x11);
++    if ((int)plVar12 + 0xeffffffdU < 2) {
++      if ((uStack_10a0 & 0x1f00) == 0x1100) {
++        func_0x0001900f9f60(*_DAT_<addr>,uStack_1094 & 0xffffffff);
++      }
++      func_0x00019011ddc0(&uStack_10a0);
++    }
++    if (*_DAT_<addr> == lStack_1038) {
++      return plVar12;
++    }
++    uStack_10f0 = func_0x0001900f9ac0();
++    pcStack_10a8 = __CACDisplayStateDidChange;
++    lStack_10c8 = *_DAT_<addr>;
++    uStack_10e0 = *_DAT_<addr>;
++    uStack_10d3 = 0;
++    uStack_10d1 = 0;
++    uStack_10cf = 0;
++    uStack_10cd = 0;
++    uStack_10cb = 0;
++    uStack_10c9 = 0;
++    uStack_10f8 = DAT_<addr>;
++    uStack_10e8 = 0;
++    uStack_10e4 = 0x9ddc;
++    uStack_10ec = 0;
++    uStack_10d8 = extraout_w1;
++    plStack_10c0 = plVar10;
++    plStack_10b8 = plVar12;
++    ppppuStack_10b0 = &ppppuStack_1020;
++    if (_DAT_<addr> != 0) {
++      func_0x000190115290(&uStack_10f8);
++    }
++    uStack_1134 = 0x30;
++    uStack_1130 = 0;
++    uStack_112c = 0;
++    plVar12 = (long *)func_0x00019010ca10(&uStack_10f8,0x11);
++    if ((int)plVar12 + 0xeffffffdU < 2) {
++      if (((uint)uStack_10f8 & 0x1f00) == 0x1100) {
++        func_0x0001900f9f60(*_DAT_<addr>,uStack_10ec);
++      }
++      func_0x00019011ddc0(&uStack_10f8);
++    }
++    if (*_DAT_<addr> != lStack_10c8) {
++      uStack_1150 = func_0x0001900f9ac0();
++      pcStack_1108 = __CACDisplayCloningStateDidChange;
++      lStack_1128 = *_DAT_<addr>;
++      uStack_1140 = *_DAT_<addr>;
++      uStack_1133 = 0;
++      uStack_1131 = 0;
++      uStack_112f = 0;
++      uStack_112d = 0;
++      uStack_112b = 0;
++      uStack_1129 = 0;
++      uStack_1158 = DAT_<addr>;
++      uStack_1148 = 0;
++      uStack_1144 = 0x9ddd;
++      uStack_114c = 0;
++      uStack_1138 = extraout_w1_00;
++      plStack_1120 = plVar10;
++      plStack_1118 = plVar12;
++      ppppuStack_1110 = &ppppuStack_10b0;
++      if (_DAT_<addr> != 0) {
++        func_0x000190115290(&uStack_1158);
++      }
++      plVar12 = (long *)func_0x00019010ca10(&uStack_1158,0x11,0x30,0,0,0,0);
++      if ((int)plVar12 + 0xeffffffdU < 2) {
++        if (((uint)uStack_1158 & 0x1f00) == 0x1100) {
++          func_0x0001900f9f60(*_DAT_<addr>,uStack_114c);
++        }
++        func_0x00019011ddc0(&uStack_1158);
++      }
++      if (*_DAT_<addr> != lStack_1128) {
++        lVar16 = func_0x0001900f9ac0();
++        if (0xffffffed < *(int *)(lVar16 + 0x14) - 0x9de2U) {
++          return *(long **)(&UNK_1e2cfbe28 + (ulong)(*(int *)(lVar16 + 0x14) - 0x9dd0) * 0x28);
++        }
++        return (long *)0x0;
++      }
++      return plVar12;
++    }
++    return plVar12;
++  }
++  return plVar12;
+ }
+
+##### __XContextRecorderRemoveContext: changed
+--- 26B5112a __XContextRecorderRemoveContext
++++ 26B118 __XContextRecorderRemoveContext
+@@ -2,141 +2,1736 @@
+ 
+ /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+ 
+-void __XContextRecorderRemoveContext(int *param_1,long param_2)
++long * __XContextRecorderRemoveContext
++                 (undefined1 param_1 [16],long param_2,long param_3,long *param_4,long param_5,
++                 uint param_6)
+ 
+ {
+   int iVar1;
+-  ulong uVar2;
+-  long lVar3;
+-  long *plVar4;
++  byte bVar2;
++  ulong uVar3;
++  undefined1 uVar4;
+   int iVar5;
+-  long *plVar6;
+-  undefined4 uVar7;
+-  ulong uVar8;
+-  ulong uVar9;
+-  long lVar10;
+-  ulong uVar11;
++  uint uVar6;
++  int *piVar7;
++  long *plVar8;
++  long lVar9;
++  ulong uVar10;
++  undefined8 uVar11;
+   long *plVar12;
+-  ulong uVar13;
+-  long lVar14;
++  long lVar13;
++  undefined4 extraout_w1;
++  undefined4 extraout_w1_00;
++  undefined8 extraout_x1;
++  undefined8 extraout_x1_00;
++  undefined8 extraout_x1_01;
++  ulong *puVar14;
++  undefined1 *puVar15;
++  ulong uVar16;
++  uint *puVar17;
++  undefined4 uVar18;
++  undefined8 *puVar19;
++  undefined4 uVar20;
++  undefined4 uVar21;
++  ulong uVar22;
++  long *plVar23;
++  ulong uVar24;
++  uint uVar25;
++  ulong unaff_x20;
++  long *unaff_x21;
++  long *unaff_x22;
++  undefined8 extraout_d0;
++  undefined1 auVar26 [16];
++  undefined8 uStack_a68;
++  undefined4 uStack_a60;
++  undefined4 uStack_a5c;
++  undefined4 uStack_a58;
++  undefined4 uStack_a54;
++  undefined8 uStack_a50;
++  undefined4 uStack_a48;
++  undefined1 uStack_a44;
++  undefined2 uStack_a43;
++  undefined1 uStack_a41;
++  undefined1 uStack_a40;
++  undefined2 uStack_a3f;
++  undefined1 uStack_a3d;
++  undefined1 uStack_a3c;
++  undefined2 uStack_a3b;
++  undefined1 uStack_a39;
++  long lStack_a38;
++  ulong uStack_a30;
++  long *plStack_a28;
++  undefined8 ***pppuStack_a20;
++  code *pcStack_a18;
++  undefined8 uStack_a08;
++  undefined4 uStack_a00;
++  undefined4 uStack_9fc;
++  undefined4 uStack_9f8;
++  undefined4 uStack_9f4;
++  undefined8 uStack_9f0;
++  undefined4 uStack_9e8;
++  undefined1 uStack_9e4;
++  undefined2 uStack_9e3;
++  undefined1 uStack_9e1;
++  undefined1 uStack_9e0;
++  undefined2 uStack_9df;
++  undefined1 uStack_9dd;
++  undefined1 uStack_9dc;
++  undefined2 uStack_9db;
++  undefined1 uStack_9d9;
++  long lStack_9d8;
++  ulong uStack_9d0;
++  long *plStack_9c8;
++  undefined8 ***pppuStack_9c0;
++  code *pcStack_9b8;
++  uint uStack_9b0;
++  long lStack_9ac;
++  ulong uStack_9a4;
++  undefined8 uStack_99c;
++  ulong uStack_994;
++  undefined4 uStack_98c;
++  undefined8 uStack_988;
++  undefined8 uStack_980;
++  undefined8 uStack_978;
++  undefined8 uStack_970;
++  undefined8 uStack_968;
++  undefined8 uStack_960;
++  undefined8 uStack_958;
++  undefined8 uStack_950;
++  long lStack_948;
++  ulong uStack_940;
++  long *plStack_938;
++  undefined8 ***pppuStack_930;
++  code *pcStack_928;
++  undefined8 uStack_920;
++  undefined4 uStack_918;
++  undefined4 uStack_914;
++  undefined4 uStack_910;
++  undefined4 uStack_90c;
++  undefined8 uStack_908;
++  undefined4 uStack_900;
++  long lStack_8f8;
++  ulong uStack_8f0;
++  long *plStack_8e8;
++  undefined8 ***pppuStack_8e0;
++  code *pcStack_8d8;
++  undefined8 uStack_8c8;
++  undefined4 uStack_8c0;
++  undefined4 uStack_8bc;
++  undefined4 uStack_8b8;
++  undefined4 uStack_8b4;
++  undefined8 uStack_8b0;
++  undefined4 uStack_8a8;
++  undefined4 uStack_8a4;
++  undefined8 uStack_8a0;
++  long lStack_898;
++  long lStack_890;
++  long lStack_888;
++  ulong uStack_880;
++  long *plStack_878;
++  undefined8 ***pppuStack_870;
++  code *pcStack_868;
++  undefined8 uStack_858;
++  undefined4 uStack_850;
++  undefined4 uStack_84c;
++  undefined4 uStack_848;
++  undefined4 uStack_844;
++  undefined8 uStack_840;
++  undefined4 uStack_838;
++  undefined4 uStack_834;
++  undefined4 uStack_830;
++  long lStack_828;
++  ulong uStack_820;
++  long *plStack_818;
++  undefined8 ***pppuStack_810;
++  code *pcStack_808;
++  undefined8 uStack_800;
++  undefined4 uStack_7f8;
++  undefined4 uStack_7f4;
++  undefined4 uStack_7f0;
++  undefined4 uStack_7ec;
++  undefined8 uStack_7e8;
++  uint uStack_7e0;
++  long lStack_7d8;
++  ulong uStack_7d0;
++  long lStack_7c8;
++  undefined8 ***pppuStack_7c0;
++  code *pcStack_7b8;
++  uint uStack_7a8;
++  undefined4 uStack_7a4;
++  undefined4 uStack_7a0;
++  uint uStack_79c;
++  undefined8 uStack_798;
++  long lStack_790;
++  long lStack_788;
++  long lStack_780;
++  long lStack_778;
++  long lStack_768;
++  undefined8 ***pppuStack_740;
++  code *pcStack_738;
++  long lStack_730;
++  long lStack_728;
++  long lStack_720;
++  long lStack_718;
++  undefined8 uStack_710;
++  long lStack_708;
++  long lStack_6f8;
++  long *plStack_6f0;
++  long *plStack_6e8;
++  ulong uStack_6e0;
++  long lStack_6d8;
++  undefined8 ***pppuStack_6d0;
++  code *pcStack_6c8;
++  undefined8 uStack_6c0;
++  undefined8 uStack_6b8;
++  long lStack_6b0;
++  undefined8 uStack_6a8;
++  long lStack_698;
++  ulong uStack_690;
++  long lStack_688;
++  undefined8 ***pppuStack_680;
++  code *pcStack_678;
++  undefined8 uStack_668;
++  int iStack_660;
++  undefined4 uStack_65c;
++  undefined4 uStack_658;
++  undefined4 uStack_654;
++  undefined4 uStack_650;
++  undefined4 uStack_64c;
++  undefined4 uStack_648;
++  undefined4 uStack_644;
++  undefined4 uStack_640;
++  long lStack_638;
++  undefined8 ***pppuStack_5f0;
++  code *pcStack_5e8;
++  undefined4 uStack_5e0;
++  uint uStack_5dc;
++  ulong uStack_5d0;
++  uint uStack_5c8;
++  undefined8 uStack_5c0;
++  undefined8 uStack_5b8;
++  long lStack_5b0;
++  undefined8 uStack_5a8;
++  long lStack_598;
++  long *plStack_590;
++  long *plStack_588;
++  ulong uStack_580;
++  long lStack_578;
++  undefined8 ***pppuStack_570;
++  code *pcStack_568;
++  undefined4 uStack_560;
++  uint uStack_55c;
++  ulong uStack_558;
++  long lStack_550;
++  long lStack_548;
++  long lStack_540;
++  long lStack_538;
++  long lStack_528;
++  long *plStack_520;
++  long *plStack_518;
++  ulong uStack_510;
++  uint *puStack_508;
++  undefined8 ***pppuStack_500;
++  code *pcStack_4f8;
++  long *plStack_4e8;
++  ulong uStack_4e0;
++  undefined8 uStack_4d8;
++  long lStack_4d0;
++  long lStack_4c8;
++  long lStack_4c0;
++  long lStack_4b8;
++  long lStack_4a8;
++  long *plStack_4a0;
++  long *plStack_498;
++  ulong uStack_490;
++  long lStack_488;
++  undefined8 ***pppuStack_480;
++  code *pcStack_478;
++  undefined1 uStack_461;
++  long lStack_460;
++  long lStack_458;
++  long lStack_450;
++  long lStack_448;
++  long lStack_438;
++  ulong uStack_430;
++  uint *puStack_428;
++  undefined8 ***pppuStack_420;
++  code *pcStack_418;
++  long lStack_410;
++  ulong uStack_408;
++  long **pplStack_400;
++  long *plStack_3f8;
++  long *plStack_3f0;
++  undefined8 uStack_3e8;
++  long lStack_3e0;
++  long lStack_3d8;
++  long lStack_3d0;
++  long lStack_3c8;
++  long lStack_3b8;
++  long *plStack_3b0;
++  long *plStack_3a8;
++  ulong uStack_3a0;
++  long lStack_398;
++  undefined8 ***pppuStack_390;
++  code *pcStack_388;
++  long lStack_380;
++  long lStack_378;
++  long lStack_370;
++  long lStack_368;
++  long lStack_358;
++  ulong uStack_350;
++  long lStack_348;
++  undefined8 ***pppuStack_340;
++  code *pcStack_338;
++  long lStack_330;
++  long lStack_328;
++  long lStack_320;
++  long lStack_318;
++  long lStack_308;
++  ulong uStack_300;
++  uint *puStack_2f8;
++  undefined8 ***pppuStack_2f0;
++  code *pcStack_2e8;
++  long lStack_2e0;
++  ulong uStack_2d8;
++  long **pplStack_2d0;
++  long *plStack_2c8;
++  long *plStack_2c0;
++  undefined8 uStack_2b8;
++  long lStack_2b0;
++  long lStack_2a8;
++  long lStack_2a0;
++  long lStack_298;
++  long lStack_288;
++  long *plStack_280;
++  long *plStack_278;
++  ulong uStack_270;
++  long lStack_268;
++  undefined8 ***pppuStack_260;
++  code *pcStack_258;
++  long lStack_250;
++  long lStack_248;
++  long lStack_240;
++  long lStack_238;
++  long lStack_228;
++  ulong uStack_220;
++  long lStack_218;
++  undefined8 ***pppuStack_210;
++  code *pcStack_208;
++  undefined8 uStack_200;
++  undefined8 uStack_1f8;
++  long lStack_1f0;
++  undefined8 uStack_1e8;
++  long lStack_1d8;
++  ulong uStack_1d0;
++  long lStack_1c8;
++  undefined8 ***pppuStack_1c0;
++  code *pcStack_1b8;
++  long lStack_1b0;
++  long lStack_1a8;
++  long lStack_1a0;
++  long lStack_198;
++  long lStack_188;
++  ulong uStack_180;
++  long lStack_178;
++  undefined8 ***pppuStack_170;
++  code *pcStack_168;
++  long lStack_160;
++  long lStack_158;
++  long lStack_150;
++  long lStack_148;
++  long lStack_138;
++  ulong uStack_130;
++  long lStack_128;
++  undefined1 ***pppuStack_120;
++  code *pcStack_118;
++  long lStack_110;
++  long lStack_108;
++  long lStack_100;
++  long lStack_f8;
++  long lStack_e8;
++  ulong uStack_e0;
++  uint *puStack_d8;
++  undefined1 **ppuStack_d0;
++  code *pcStack_c8;
++  ulong uStack_c0;
++  long lStack_b8;
++  long lStack_b0;
++  long lStack_a8;
++  long lStack_a0;
++  long lStack_98;
++  long lStack_88;
++  ulong uStack_80;
++  long lStack_78;
++  undefined1 *puStack_70;
++  code *pcStack_68;
++  long local_60;
++  long lStack_58;
++  long lStack_50;
++  long lStack_48;
++  long local_38;
+   
+-  if ((*param_1 < 0) || (param_1[1] != 0x24)) {
+-    uVar7 = 0xfffffed0;
+-    goto LAB_<addr>;
+-  }
+-  if ((param_1[9] != 0) || ((uint)param_1[10] < 0x20)) {
+-    uVar7 = 0xfffffecb;
+-    goto LAB_<addr>;
+-  }
+-  iVar1 = param_1[8];
+-  if (__ZZN2CA6Render15ContextRecorder15shared_recorderEvE4once != -1) {
+-    func_0x00019010c420(&__ZZN2CA6Render15ContextRecorder15shared_recorderEvE4once,
+-                        &___block_literal_global_6662);
+-  }
+-  lVar3 = __ZZN2CA6Render15ContextRecorder15shared_recorderEvE8instance;
+-  func_0x00019010d0a0(__ZZN2CA6Render15ContextRecorder15shared_recorderEvE8instance);
+-  plVar6 = (long *)__ZN2CA6Render7Context13context_by_idEj(iVar1);
+-  if (plVar6 != (long *)0x0) {
+-    __ZN2CA6Render7Context14set_serializerEPNS0_10SerializerE(plVar6,0);
+-    LOAcquire();
+-    iVar5 = (int)plVar6[1];
+-    *(int *)(plVar6 + 1) = iVar5 + -1;
+-    LORelease();
+-    if (iVar5 == 1) {
+-      (**(code **)(*plVar6 + 0x10))(plVar6);
+-    }
+-  }
+-  plVar6 = (long *)__ZNSt3__112__hash_tableIjNS_4hashIjEENS_8equal_toIjEENS_9allocatorIjEEE4findIjEENS_15__hash_iteratorIPNS_11__hash_nodeIjPvEEEERKT_
+-                             (lVar3 + 8,iVar1);
+-  if (plVar6 != (long *)0x0) {
+-    uVar9 = *(ulong *)(lVar3 + 0x10);
+-    uVar8 = plVar6[1];
+-    uVar11 = uVar9 - 1;
+-    if ((uVar9 & uVar11) == 0) {
+-      uVar8 = uVar11 & uVar8;
++  local_38 = *_DAT_<addr>;
++  if (((int)*param_4 < 0) || (*(int *)((long)param_4 + 4) != 0x24)) {
++    uVar21 = 0xfffffed0;
++  }
++  else if ((*(int *)((long)param_4 + 0x24) == 0) && (0x1f < *(uint *)(param_4 + 5))) {
++    unaff_x21 = (long *)(ulong)*(uint *)(param_4 + 4);
++    lStack_58 = param_4[8];
++    local_60 = param_4[7];
++    lStack_48 = param_4[10];
++    param_2 = param_4[9];
++    lStack_50 = param_2;
++    param_4 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t(&local_60);
++    if (((uint)param_4 >> 8 & 1) == 0) {
++      uVar21 = 0xfb294001;
+     }
+     else {
+-      uVar13 = 0;
+-      if (uVar9 != 0) {
+-        uVar13 = uVar8 / uVar9;
+-      }
+-      if (uVar9 <= uVar8) {
+-        uVar8 = uVar8 - uVar13 * uVar9;
+-      }
+-    }
+-    lVar10 = *(long *)(lVar3 + 8);
+-    plVar4 = *(long **)(lVar10 + uVar8 * 8);
+-    do {
+-      plVar12 = plVar4;
+-      plVar4 = (long *)*plVar12;
+-    } while ((long *)*plVar12 != plVar6);
+-    if (plVar12 == (long *)(lVar3 + 0x18)) {
+-LAB_<addr>:
+-      if (*plVar6 != 0) {
+-        uVar13 = *(ulong *)(*plVar6 + 8);
+-        if ((uVar9 & uVar11) == 0) {
+-          uVar13 = uVar13 & uVar11;
++      if (__ZZN2CA6Render15ContextRecorder15shared_recorderEvE4once != -1) {
++        func_0x00019010c430(&__ZZN2CA6Render15ContextRecorder15shared_recorderEvE4once,
++                            &___block_literal_global_6662);
++      }
++      unaff_x20 = __ZZN2CA6Render15ContextRecorder15shared_recorderEvE8instance;
++      func_0x00019010d0b0(__ZZN2CA6Render15ContextRecorder15shared_recorderEvE8instance);
++      plVar8 = (long *)__ZN2CA6Render7Context13context_by_idEj(unaff_x21);
++      if (plVar8 != (long *)0x0) {
++        __ZN2CA6Render7Context14set_serializerEPNS0_10SerializerE(plVar8,0);
++        LOAcquire();
++        iVar5 = (int)plVar8[1];
++        *(int *)(plVar8 + 1) = iVar5 + -1;
++        LORelease();
++        unaff_x22 = plVar8;
++        if (iVar5 == 1) {
++          (**(code **)(*plVar8 + 0x10))(plVar8);
++        }
++      }
++      plVar8 = (long *)__ZNSt3__112__hash_tableIjNS_4hashIjEENS_8equal_toIjEENS_9allocatorIjEEE4findIjEENS_15__hash_iteratorIPNS_11__hash_nodeIjPvEEEERKT_
++                                 (unaff_x20 + 8,unaff_x21);
++      if (plVar8 != (long *)0x0) {
++        uVar16 = *(ulong *)(unaff_x20 + 0x10);
++        uVar10 = plVar8[1];
++        uVar22 = uVar16 - 1;
++        if ((uVar16 & uVar22) == 0) {
++          uVar10 = uVar22 & uVar10;
+         }
+         else {
+-          uVar2 = 0;
+-          if (uVar9 != 0) {
+-            uVar2 = uVar13 / uVar9;
++          uVar24 = 0;
++          if (uVar16 != 0) {
++            uVar24 = uVar10 / uVar16;
+           }
+-          if (uVar9 <= uVar13) {
+-            uVar13 = uVar13 - uVar2 * uVar9;
++          if (uVar16 <= uVar10) {
++            uVar10 = uVar10 - uVar24 * uVar16;
+           }
+         }
+-        if (uVar13 == uVar8) goto LAB_<addr>;
+-      }
+-      *(undefined8 *)(lVar10 + uVar8 * 8) = 0;
++        lVar13 = *(long *)(unaff_x20 + 8);
++        plVar12 = *(long **)(lVar13 + uVar10 * 8);
++        do {
++          plVar23 = plVar12;
++          plVar12 = (long *)*plVar23;
++        } while ((long *)*plVar23 != plVar8);
++        if (plVar23 == (long *)(unaff_x20 + 0x18)) {
++LAB_<addr>:
++          if (*plVar8 != 0) {
++            uVar24 = *(ulong *)(*plVar8 + 8);
++            if ((uVar16 & uVar22) == 0) {
++              uVar24 = uVar24 & uVar22;
++            }
++            else {
++              uVar3 = 0;
++              if (uVar16 != 0) {
++                uVar3 = uVar24 / uVar16;
++              }
++              if (uVar16 <= uVar24) {
++                uVar24 = uVar24 - uVar3 * uVar16;
++              }
++            }
++            if (uVar24 == uVar10) goto LAB_<addr>;
++          }
++          *(undefined8 *)(lVar13 + uVar10 * 8) = 0;
++        }
++        else {
++          uVar24 = plVar23[1];
++          if ((uVar16 & uVar22) == 0) {
++            uVar24 = uVar24 & uVar22;
++          }
++          else {
++            uVar3 = 0;
++            if (uVar16 != 0) {
++              uVar3 = uVar24 / uVar16;
++            }
++            if (uVar16 <= uVar24) {
++              uVar24 = uVar24 - uVar3 * uVar16;
++            }
++          }
++          if (uVar24 != uVar10) goto LAB_<addr>;
++        }
++LAB_<addr>:
++        lVar9 = *plVar8;
++        if (lVar9 != 0) {
++          uVar24 = *(ulong *)(lVar9 + 8);
++          if ((uVar16 & uVar22) == 0) {
++            uVar24 = uVar24 & uVar22;
++          }
++          else {
++            uVar22 = 0;
++            if (uVar16 != 0) {
++              uVar22 = uVar24 / uVar16;
++            }
++            if (uVar16 <= uVar24) {
++              uVar24 = uVar24 - uVar22 * uVar16;
++            }
++          }
++          if (uVar24 != uVar10) {
++            *(long **)(lVar13 + uVar24 * 8) = plVar23;
++            lVar9 = *plVar8;
++          }
++        }
++        *plVar23 = lVar9;
++        *plVar8 = 0;
++        *(long *)(unaff_x20 + 0x20) = *(long *)(unaff_x20 + 0x20) + -1;
++        __ZNSt3__122__hash_node_destructorINS_9allocatorINS_11__hash_nodeINS_17__hash_value_typeIjNS_10unique_ptrIN2CA6Render8RecorderENS_14default_deleteIS7_EEEEEEPvEEEEEclB9nqn220106EPSD_
++                  (1);
++      }
++      param_4 = (long *)func_0x00019010d0d0(unaff_x20);
++      uVar21 = 0;
++    }
++  }
++  else {
++    uVar21 = 0xfffffecb;
++  }
++  *(undefined4 *)(param_5 + 0x20) = uVar21;
++  *(undefined8 *)(param_5 + 0x18) = *_DAT_<addr>;
++  if (*_DAT_<addr> == local_38) {
++    return param_4;
++  }
++  auVar26 = func_0x0001900f9ac0();
++  puVar17 = auVar26._8_8_;
++  plVar8 = auVar26._0_8_;
++  pcStack_68 = __XGetDisplayStateShmem;
++  lStack_88 = *_DAT_<addr>;
++  uStack_80 = unaff_x20;
++  lStack_78 = param_5;
++  puStack_70 = &stack0xfffffffffffffff0;
++  if (((int)*plVar8 < 0) || (*(int *)((long)plVar8 + 4) != 0x24)) {
++    uVar25 = 0xfffffed0;
++LAB_<addr>:
++    puVar17[8] = uVar25;
++    *(undefined8 *)(puVar17 + 6) = *_DAT_<addr>;
++    uVar10 = unaff_x20;
++  }
++  else {
++    if ((*(int *)((long)plVar8 + 0x24) != 0) || (*(uint *)(plVar8 + 5) < 0x20)) {
++      uVar25 = 0xfffffecb;
++      goto LAB_<addr>;
++    }
++    *(undefined8 *)(puVar17 + 8) = DAT_<addr>;
++    uVar25 = *(uint *)(plVar8 + 4);
++    uVar10 = (ulong)uVar25;
++    lStack_a8 = plVar8[8];
++    lStack_b0 = plVar8[7];
++    lStack_98 = plVar8[10];
++    param_2 = plVar8[9];
++    lStack_a0 = param_2;
++    plVar8 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t(&lStack_b0);
++    if (((((uint)plVar8 >> 7 & 1) != 0) ||
++        (plVar8 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t
++                                    (&lStack_b0), ((uint)plVar8 >> 0x11 & 1) != 0)) ||
++       (plVar8 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t
++                                   (&lStack_b0), ((uint)plVar8 >> 0x10 & 1) == 0)) {
++      uVar25 = 0xfb294001;
++      unaff_x20 = uVar10;
++      goto LAB_<addr>;
++    }
++    lStack_b8 = 0;
++    uStack_c0 = (ulong)uVar25;
++    param_6 = (uint)&uStack_c0;
++    __ZN2CA6Render17post_notificationENS0_16NotificationNameEPNS0_6ObjectEPvb(0x40,0,&uStack_c0,0);
++    if (lStack_b8 == 0) {
++      uVar11 = 0;
++      puVar17[7] = 0;
++      plVar8 = (long *)0x0;
+     }
+     else {
+-      uVar13 = plVar12[1];
+-      if ((uVar9 & uVar11) == 0) {
+-        uVar13 = uVar13 & uVar11;
++      plVar8 = (long *)__ZNK2CA6Render5Shmem4portEv();
++      puVar17[7] = (uint)plVar8;
++      uVar11 = 0;
++      if (lStack_b8 != 0) {
++        uVar11 = *(undefined8 *)(lStack_b8 + 0x10);
++      }
++    }
++    *(undefined8 *)(puVar17 + 10) = *_DAT_<addr>;
++    *(undefined8 *)(puVar17 + 0xc) = uVar11;
++    *puVar17 = *puVar17 | 0x80000000;
++    puVar17[1] = 0x38;
++    puVar17[6] = 1;
++  }
++  if (*_DAT_<addr> == lStack_88) {
++    return plVar8;
++  }
++  auVar26 = func_0x0001900f9ac0();
++  lVar13 = auVar26._8_8_;
++  plVar8 = auVar26._0_8_;
++  pcStack_c8 = __XSetDisplayState;
++  lStack_e8 = *_DAT_<addr>;
++  uStack_e0 = uVar10;
++  puStack_d8 = puVar17;
++  ppuStack_d0 = &puStack_70;
++  if ((((int)*plVar8 < 0) && ((int)plVar8[3] == 1)) && (*(int *)((long)plVar8 + 4) == 0x3c)) {
++    if (*(short *)((long)plVar8 + 0x26) != 0x11) {
++      uVar21 = 0xfffffed4;
++      goto LAB_<addr>;
++    }
++    if ((*(int *)((long)plVar8 + 0x3c) != 0) || (*(uint *)(plVar8 + 8) < 0x20)) {
++      uVar21 = 0xfffffecb;
++      goto LAB_<addr>;
++    }
++    param_6 = (uint)*(byte *)((long)plVar8 + 0x34);
++    lStack_108 = plVar8[0xb];
++    lStack_110 = plVar8[10];
++    lStack_f8 = plVar8[0xd];
++    param_2 = plVar8[0xc];
++    lStack_100 = param_2;
++    plVar8 = (long *)_CASSetDisplayState(*(int *)((long)plVar8 + 0x1c),(int)plVar8[6],
++                                         *(byte *)((long)plVar8 + 0x34),(char)plVar8[7],&lStack_110)
++    ;
++    *(int *)(lVar13 + 0x20) = (int)plVar8;
++  }
++  else {
++    uVar21 = 0xfffffed0;
++LAB_<addr>:
++    *(undefined4 *)(lVar13 + 0x20) = uVar21;
++    *(undefined8 *)(lVar13 + 0x18) = *_DAT_<addr>;
++  }
++  if (*_DAT_<addr> == lStack_e8) {
++    return plVar8;
++  }
++  auVar26 = func_0x0001900f9ac0();
++  lVar9 = auVar26._8_8_;
++  plVar8 = auVar26._0_8_;
++  pcStack_118 = __XSetDisplayCloningState;
++  lStack_138 = *_DAT_<addr>;
++  uStack_130 = uVar10;
++  lStack_128 = lVar13;
++  pppuStack_120 = &ppuStack_d0;
++  if ((((int)*plVar8 < 0) && ((int)plVar8[3] == 1)) && (*(int *)((long)plVar8 + 4) == 0x3c)) {
++    if (*(short *)((long)plVar8 + 0x26) != 0x11) {
++      uVar21 = 0xfffffed4;
++      goto LAB_<addr>;
++    }
++    if ((*(int *)((long)plVar8 + 0x3c) != 0) || (*(uint *)(plVar8 + 8) < 0x20)) {
++      uVar21 = 0xfffffecb;
++      goto LAB_<addr>;
++    }
++    param_6 = (uint)*(byte *)((long)plVar8 + 0x34);
++    lStack_158 = plVar8[0xb];
++    lStack_160 = plVar8[10];
++    lStack_148 = plVar8[0xd];
++    param_2 = plVar8[0xc];
++    lStack_150 = param_2;
++    plVar8 = (long *)_CASSetDisplayCloningState
++                               (*(int *)((long)plVar8 + 0x1c),(int)plVar8[6],
++                                *(byte *)((long)plVar8 + 0x34),(char)plVar8[7],&lStack_160);
++    *(int *)(lVar9 + 0x20) = (int)plVar8;
++  }
++  else {
++    uVar21 = 0xfffffed0;
++LAB_<addr>:
++    *(undefined4 *)(lVar9 + 0x20) = uVar21;
++    *(undefined8 *)(lVar9 + 0x18) = *_DAT_<addr>;
++  }
++  if (*_DAT_<addr> == lStack_138) {
++    return plVar8;
++  }
++  auVar26 = func_0x0001900f9ac0();
++  lVar13 = auVar26._8_8_;
++  plVar8 = auVar26._0_8_;
++  pcStack_168 = __XCreateDisplayPowerAssertion;
++  lStack_188 = *_DAT_<addr>;
++  uStack_180 = uVar10;
++  lStack_178 = lVar9;
++  pppuStack_170 = &pppuStack_120;
++  if ((((int)*plVar8 < 0) && ((int)plVar8[3] == 1)) && (*(int *)((long)plVar8 + 4) == 0x3c)) {
++    if (*(short *)((long)plVar8 + 0x26) != 0x11) {
++      uVar21 = 0xfffffed4;
++      goto LAB_<addr>;
++    }
++    if ((*(int *)((long)plVar8 + 0x3c) != 0) || (*(uint *)(plVar8 + 8) < 0x20)) {
++      uVar21 = 0xfffffecb;
++      goto LAB_<addr>;
++    }
++    param_6 = *(uint *)((long)plVar8 + 0x1c);
++    lStack_1a8 = plVar8[0xb];
++    lStack_1b0 = plVar8[10];
++    lStack_198 = plVar8[0xd];
++    param_2 = plVar8[0xc];
++    lStack_1a0 = param_2;
++    plVar8 = (long *)__Z28_CreateDisplayPowerAssertionjjijjb13audit_token_t
++                               ((int)plVar8[6],*(int *)((long)plVar8 + 0x34),param_6,(int)plVar8[7],
++                                0,&lStack_1b0);
++    *(int *)(lVar13 + 0x20) = (int)plVar8;
++  }
++  else {
++    uVar21 = 0xfffffed0;
++LAB_<addr>:
++    *(undefined4 *)(lVar13 + 0x20) = uVar21;
++    *(undefined8 *)(lVar13 + 0x18) = *_DAT_<addr>;
++  }
++  if (*_DAT_<addr> == lStack_188) {
++    return plVar8;
++  }
++  auVar26 = func_0x0001900f9ac0();
++  lVar9 = auVar26._8_8_;
++  piVar7 = auVar26._0_8_;
++  pcStack_1b8 = __XCreateDisplayPowerAssertionSync;
++  lStack_1d8 = *_DAT_<addr>;
++  uStack_1d0 = uVar10;
++  lStack_1c8 = lVar13;
++  pppuStack_1c0 = &pppuStack_170;
++  if (((*piVar7 < 0) && (piVar7[6] == 1)) && (piVar7[1] == 0x3c)) {
++    if (*(short *)((long)piVar7 + 0x26) == 0x11) {
++      if ((piVar7[0xf] == 0) && (0x1f < (uint)piVar7[0x10])) {
++        param_6 = piVar7[7];
++        uStack_1f8 = *(undefined8 *)(piVar7 + 0x16);
++        uStack_200 = *(undefined8 *)(piVar7 + 0x14);
++        uStack_1e8 = *(undefined8 *)(piVar7 + 0x1a);
++        param_2 = *(long *)(piVar7 + 0x18);
++        lStack_1f0 = param_2;
++        plVar8 = (long *)__Z28_CreateDisplayPowerAssertionjjijjb13audit_token_t
++                                   (piVar7[0xc],piVar7[0xd],param_6,piVar7[0xe],1,&uStack_200);
+       }
+       else {
+-        uVar2 = 0;
+-        if (uVar9 != 0) {
+-          uVar2 = uVar13 / uVar9;
++        plVar8 = (long *)0xfffffecb;
++      }
++    }
++    else {
++      plVar8 = (long *)0xfffffed4;
++    }
++  }
++  else {
++    plVar8 = (long *)0xfffffed0;
++  }
++  *(int *)(lVar9 + 0x20) = (int)plVar8;
++  *(undefined8 *)(lVar9 + 0x18) = *_DAT_<addr>;
++  if (*_DAT_<addr> == lStack_1d8) {
++    return plVar8;
++  }
++  auVar26 = func_0x0001900f9ac0();
++  lVar13 = auVar26._8_8_;
++  plVar8 = auVar26._0_8_;
++  pcStack_208 = __XDestroyDisplayPowerAssertion;
++  lStack_228 = *_DAT_<addr>;
++  uStack_220 = uVar10;
++  lStack_218 = lVar9;
++  pppuStack_210 = &pppuStack_1c0;
++  if ((((int)*plVar8 < 0) && ((int)plVar8[3] == 1)) && (*(int *)((long)plVar8 + 4) == 0x34)) {
++    if (*(short *)((long)plVar8 + 0x26) != 0x11) {
++      uVar21 = 0xfffffed4;
++      goto LAB_<addr>;
++    }
++    if ((*(int *)((long)plVar8 + 0x34) != 0) || (*(uint *)(plVar8 + 7) < 0x20)) {
++      uVar21 = 0xfffffecb;
++      goto LAB_<addr>;
++    }
++    lStack_248 = plVar8[10];
++    lStack_250 = plVar8[9];
++    lStack_238 = plVar8[0xc];
++    param_2 = plVar8[0xb];
++    lStack_240 = param_2;
++    param_6 = (uint)&lStack_250;
++    plVar8 = (long *)_CASDestroyDisplayPowerAssertion((int)plVar8[6],*(int *)((long)plVar8 + 0x1c));
++    *(int *)(lVar13 + 0x20) = (int)plVar8;
++  }
++  else {
++    uVar21 = 0xfffffed0;
++LAB_<addr>:
++    *(undefined4 *)(lVar13 + 0x20) = uVar21;
++    *(undefined8 *)(lVar13 + 0x18) = *_DAT_<addr>;
++  }
++  if (*_DAT_<addr> == lStack_228) {
++    return plVar8;
++  }
++  auVar26 = func_0x0001900f9ac0();
++  puVar17 = auVar26._8_8_;
++  plVar8 = auVar26._0_8_;
++  pcStack_258 = __XCopyDisplayPowerAssertionInfo;
++  lStack_288 = *_DAT_<addr>;
++  plStack_280 = unaff_x22;
++  plStack_278 = unaff_x21;
++  uStack_270 = uVar10;
++  lStack_268 = lVar13;
++  pppuStack_260 = &pppuStack_210;
++  if (((int)*plVar8 < 0) || (*(int *)((long)plVar8 + 4) != 0x24)) {
++    uVar25 = 0xfffffed0;
++LAB_<addr>:
++    puVar17[8] = uVar25;
++    *(undefined8 *)(puVar17 + 6) = *_DAT_<addr>;
++  }
++  else {
++    if ((*(int *)((long)plVar8 + 0x24) != 0) || (*(uint *)(plVar8 + 5) < 0x20)) {
++      uVar25 = 0xfffffecb;
++      goto LAB_<addr>;
++    }
++    puVar17[9] = 0x1000101;
++    uVar6 = *(uint *)(plVar8 + 4);
++    lStack_2a8 = plVar8[8];
++    lStack_2b0 = plVar8[7];
++    lStack_298 = plVar8[10];
++    param_2 = plVar8[9];
++    lStack_2a0 = param_2;
++    plVar8 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t(&lStack_2b0);
++    if ((((((uint)plVar8 >> 7 & 1) != 0) ||
++         (plVar8 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t
++                                     (&lStack_2b0), ((uint)plVar8 >> 0x11 & 1) != 0)) ||
++        (plVar8 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t
++                                    (&lStack_2b0), ((uint)plVar8 >> 8 & 1) == 0)) ||
++       (plVar8 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t
++                                   (&lStack_2b0), ((uint)plVar8 >> 0x10 & 1) == 0)) {
++      uVar25 = 0xfb294001;
++      uVar10 = (ulong)uVar6;
++      goto LAB_<addr>;
++    }
++    plStack_2c8 = (long *)0x0;
++    plStack_2c0 = (long *)0x0;
++    uStack_2b8 = 0;
++    pplStack_2d0 = &plStack_2c8;
++    uStack_2d8 = (ulong)uVar6;
++    puVar14 = &uStack_2d8;
++    plVar8 = (long *)__ZN2CA6Render17post_notificationENS0_16NotificationNameEPNS0_6ObjectEPvb
++                               (0x45,0,puVar14,0);
++    unaff_x21 = plStack_2c0;
++    unaff_x22 = plStack_2c8;
++    param_6 = (uint)puVar14;
++    lStack_2e0 = 0;
++    uVar10 = (long)plStack_2c0 - (long)plStack_2c8;
++    if (uVar10 != 0) {
++      uVar16 = (uVar10 + *_DAT_<addr>) - 1 & -*_DAT_<addr>;
++      func_0x00019010dea0(*_DAT_<addr>,&lStack_2e0,uVar16,1);
++      param_6 = (uint)uVar16;
++      plVar8 = (long *)0x0;
++      if (lStack_2e0 != 0) {
++        uVar16 = uVar10;
++        plVar8 = (long *)func_0x0001900f9ff0();
++        param_6 = (uint)uVar16;
++      }
++    }
++    if (plStack_2c8 != (long *)0x0) {
++      plVar8 = (long *)func_0x0001900f9dc0(plStack_2c8);
++    }
++    uVar25 = 0;
++    if (lStack_2e0 != 0) {
++      uVar25 = (uint)uVar10;
++    }
++    *(long *)(puVar17 + 7) = lStack_2e0;
++    puVar17[0xd] = uVar25;
++    if ((unaff_x21 != unaff_x22) && (lStack_2e0 == 0)) {
++      uVar25 = 5;
++      goto LAB_<addr>;
++    }
++    puVar17[10] = uVar25;
++    *(undefined8 *)(puVar17 + 0xb) = *_DAT_<addr>;
++    *puVar17 = *puVar17 | 0x80000000;
++    puVar17[1] = 0x38;
++    puVar17[6] = 1;
++  }
++  if (*_DAT_<addr> == lStack_288) {
++    return plVar8;
++  }
++  auVar26 = func_0x0001900f9ac0();
++  lVar13 = auVar26._8_8_;
++  plVar8 = auVar26._0_8_;
++  pcStack_2e8 = __XCreateDisplayFrameRateAssertion;
++  lStack_308 = *_DAT_<addr>;
++  uStack_300 = uVar10;
++  puStack_2f8 = puVar17;
++  pppuStack_2f0 = &pppuStack_260;
++  if ((((int)*plVar8 < 0) && ((int)plVar8[3] == 1)) && (*(int *)((long)plVar8 + 4) == 0x3c)) {
++    if (*(short *)((long)plVar8 + 0x26) != 0x11) {
++      uVar21 = 0xfffffed4;
++      goto LAB_<addr>;
++    }
++    if ((*(int *)((long)plVar8 + 0x3c) != 0) || (*(uint *)(plVar8 + 8) < 0x20)) {
++      uVar21 = 0xfffffecb;
++      goto LAB_<addr>;
++    }
++    param_6 = *(uint *)((long)plVar8 + 0x1c);
++    lStack_328 = plVar8[0xb];
++    param_2 = plVar8[10];
++    lStack_318 = plVar8[0xd];
++    param_3 = plVar8[0xc];
++    lStack_330 = param_2;
++    lStack_320 = param_3;
++    plVar8 = (long *)_CASCreateDisplayFrameRateAssertion
++                               ((int)plVar8[7],(int)plVar8[6],*(int *)((long)plVar8 + 0x34),param_6,
++                                &lStack_330);
++    *(int *)(lVar13 + 0x20) = (int)plVar8;
++  }
++  else {
++    uVar21 = 0xfffffed0;
++LAB_<addr>:
++    *(undefined4 *)(lVar13 + 0x20) = uVar21;
++    *(undefined8 *)(lVar13 + 0x18) = *_DAT_<addr>;
++  }
++  if (*_DAT_<addr> == lStack_308) {
++    return plVar8;
++  }
++  auVar26 = func_0x0001900f9ac0();
++  lVar9 = auVar26._8_8_;
++  plVar8 = auVar26._0_8_;
++  pcStack_338 = __XDestroyDisplayFrameRateAssertion;
++  lStack_358 = *_DAT_<addr>;
++  uStack_350 = uVar10;
++  lStack_348 = lVar13;
++  pppuStack_340 = &pppuStack_2f0;
++  if ((((int)*plVar8 < 0) && ((int)plVar8[3] == 1)) && (*(int *)((long)plVar8 + 4) == 0x34)) {
++    if (*(short *)((long)plVar8 + 0x26) != 0x11) {
++      uVar21 = 0xfffffed4;
++      goto LAB_<addr>;
++    }
++    if ((*(int *)((long)plVar8 + 0x34) != 0) || (*(uint *)(plVar8 + 7) < 0x20)) {
++      uVar21 = 0xfffffecb;
++      goto LAB_<addr>;
++    }
++    lStack_378 = plVar8[10];
++    lStack_380 = plVar8[9];
++    lStack_368 = plVar8[0xc];
++    param_2 = plVar8[0xb];
++    lStack_370 = param_2;
++    param_6 = (uint)&lStack_380;
++    plVar8 = (long *)_CASDestroyDisplayFrameRateAssertion
++                               ((int)plVar8[6],*(int *)((long)plVar8 + 0x1c));
++    *(int *)(lVar9 + 0x20) = (int)plVar8;
++  }
++  else {
++    uVar21 = 0xfffffed0;
++LAB_<addr>:
++    *(undefined4 *)(lVar9 + 0x20) = uVar21;
++    *(undefined8 *)(lVar9 + 0x18) = *_DAT_<addr>;
++  }
++  if (*_DAT_<addr> == lStack_358) {
++    return plVar8;
++  }
++  auVar26 = func_0x0001900f9ac0();
++  puVar17 = auVar26._8_8_;
++  plVar8 = auVar26._0_8_;
++  pcStack_388 = __XCopyDisplayFrameRateAssertionInfo;
++  lStack_3b8 = *_DAT_<addr>;
++  plStack_3b0 = unaff_x22;
++  plStack_3a8 = unaff_x21;
++  uStack_3a0 = uVar10;
++  lStack_398 = lVar9;
++  pppuStack_390 = &pppuStack_340;
++  if (((int)*plVar8 < 0) || (*(int *)((long)plVar8 + 4) != 0x24)) {
++    uVar25 = 0xfffffed0;
++LAB_<addr>:
++    puVar17[8] = uVar25;
++    *(undefined8 *)(puVar17 + 6) = *_DAT_<addr>;
++  }
++  else {
++    if ((*(int *)((long)plVar8 + 0x24) != 0) || (*(uint *)(plVar8 + 5) < 0x20)) {
++      uVar25 = 0xfffffecb;
++      goto LAB_<addr>;
++    }
++    puVar17[9] = 0x1000101;
++    uVar6 = *(uint *)(plVar8 + 4);
++    lStack_3d8 = plVar8[8];
++    lStack_3e0 = plVar8[7];
++    lStack_3c8 = plVar8[10];
++    param_2 = plVar8[9];
++    lStack_3d0 = param_2;
++    plVar8 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t(&lStack_3e0);
++    if ((((((uint)plVar8 >> 7 & 1) != 0) ||
++         (plVar8 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t
++                                     (&lStack_3e0), ((uint)plVar8 >> 0x11 & 1) != 0)) ||
++        (plVar8 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t
++                                    (&lStack_3e0), ((uint)plVar8 >> 8 & 1) == 0)) ||
++       (plVar8 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t
++                                   (&lStack_3e0), ((uint)plVar8 >> 0x10 & 1) == 0)) {
++      uVar25 = 0xfb294001;
++      uVar10 = (ulong)uVar6;
++      goto LAB_<addr>;
++    }
++    plStack_3f8 = (long *)0x0;
++    plStack_3f0 = (long *)0x0;
++    uStack_3e8 = 0;
++    pplStack_400 = &plStack_3f8;
++    uStack_408 = (ulong)uVar6;
++    puVar14 = &uStack_408;
++    plVar8 = (long *)__ZN2CA6Render17post_notificationENS0_16NotificationNameEPNS0_6ObjectEPvb
++                               (0x48,0,puVar14,0);
++    unaff_x21 = plStack_3f0;
++    unaff_x22 = plStack_3f8;
++    param_6 = (uint)puVar14;
++    lStack_410 = 0;
++    uVar10 = (long)plStack_3f0 - (long)plStack_3f8;
++    if (uVar10 != 0) {
++      uVar16 = (uVar10 + *_DAT_<addr>) - 1 & -*_DAT_<addr>;
++      func_0x00019010dea0(*_DAT_<addr>,&lStack_410,uVar16,1);
++      param_6 = (uint)uVar16;
++      plVar8 = (long *)0x0;
++      if (lStack_410 != 0) {
++        uVar16 = uVar10;
++        plVar8 = (long *)func_0x0001900f9ff0();
++        param_6 = (uint)uVar16;
++      }
++    }
++    if (plStack_3f8 != (long *)0x0) {
++      plVar8 = (long *)func_0x0001900f9dc0(plStack_3f8);
++    }
++    uVar25 = 0;
++    if (lStack_410 != 0) {
++      uVar25 = (uint)uVar10;
++    }
++    *(long *)(puVar17 + 7) = lStack_410;
++    puVar17[0xd] = uVar25;
++    if ((unaff_x21 != unaff_x22) && (lStack_410 == 0)) {
++      uVar25 = 5;
++      goto LAB_<addr>;
++    }
++    puVar17[10] = uVar25;
++    *(undefined8 *)(puVar17 + 0xb) = *_DAT_<addr>;
++    *puVar17 = *puVar17 | 0x80000000;
++    puVar17[1] = 0x38;
++    puVar17[6] = 1;
++  }
++  if (*_DAT_<addr> == lStack_3b8) {
++    return plVar8;
++  }
++  auVar26 = func_0x0001900f9ac0();
++  lVar13 = auVar26._8_8_;
++  plVar8 = auVar26._0_8_;
++  pcStack_418 = __XDebugDisplayStateOldInterface;
++  lStack_438 = *_DAT_<addr>;
++  uStack_430 = uVar10;
++  puStack_428 = puVar17;
++  pppuStack_420 = &pppuStack_390;
++  if (((int)*plVar8 < 0) || (*(int *)((long)plVar8 + 4) != 0x24)) {
++    uVar21 = 0xfffffed0;
++  }
++  else if ((*(int *)((long)plVar8 + 0x24) == 0) && (0x1f < *(uint *)(plVar8 + 5))) {
++    uStack_461 = (undefined1)plVar8[4];
++    lStack_458 = plVar8[8];
++    lStack_460 = plVar8[7];
++    lStack_448 = plVar8[10];
++    param_2 = plVar8[9];
++    lStack_450 = param_2;
++    plVar8 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t(&lStack_460);
++    if ((((((uint)plVar8 >> 7 & 1) == 0) &&
++         (plVar8 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t
++                                     (&lStack_460), ((uint)plVar8 >> 0x11 & 1) == 0)) &&
++        (plVar8 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t
++                                    (&lStack_460), ((uint)plVar8 >> 8 & 1) != 0)) &&
++       (plVar8 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t
++                                   (&lStack_460), ((uint)plVar8 >> 0x10 & 1) != 0)) {
++      puVar15 = &uStack_461;
++      plVar8 = (long *)__ZN2CA6Render17post_notificationENS0_16NotificationNameEPNS0_6ObjectEPvb
++                                 (0x49,0,puVar15,0);
++      param_6 = (uint)puVar15;
++      uVar21 = 0;
++    }
++    else {
++      uVar21 = 0xfb294001;
++    }
++  }
++  else {
++    uVar21 = 0xfffffecb;
++  }
++  *(undefined4 *)(lVar13 + 0x20) = uVar21;
++  *(undefined8 *)(lVar13 + 0x18) = *_DAT_<addr>;
++  if (*_DAT_<addr> == lStack_438) {
++    return plVar8;
++  }
++  auVar26 = func_0x0001900f9ac0();
++  puVar17 = auVar26._8_8_;
++  plVar8 = auVar26._0_8_;
++  pcStack_478 = __XGetDisplayDebugProperties;
++  lStack_4a8 = *_DAT_<addr>;
++  plStack_4a0 = unaff_x22;
++  plStack_498 = unaff_x21;
++  uStack_490 = uVar10;
++  lStack_488 = lVar13;
++  pppuStack_480 = &pppuStack_420;
++  if (((int)*plVar8 < 0) || (*(int *)((long)plVar8 + 4) != 0x24)) {
++    uVar25 = 0xfffffed0;
++LAB_<addr>:
++    puVar17[8] = uVar25;
++    *(undefined8 *)(puVar17 + 6) = *_DAT_<addr>;
++  }
++  else {
++    if ((*(int *)((long)plVar8 + 0x24) != 0) || (*(uint *)(plVar8 + 5) < 0x20)) {
++      uVar25 = 0xfffffecb;
++      goto LAB_<addr>;
++    }
++    puVar17[9] = 0x1000101;
++    uVar25 = *(uint *)(plVar8 + 4);
++    uVar10 = (ulong)uVar25;
++    lStack_4c8 = plVar8[8];
++    lStack_4d0 = plVar8[7];
++    lStack_4b8 = plVar8[10];
++    param_2 = plVar8[9];
++    lStack_4c0 = param_2;
++    plVar8 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t(&lStack_4d0);
++    if (((((uint)plVar8 >> 7 & 1) != 0) ||
++        (plVar8 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t
++                                    (&lStack_4d0), ((uint)plVar8 >> 0x11 & 1) != 0)) ||
++       (plVar8 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t
++                                   (&lStack_4d0), ((uint)plVar8 >> 8 & 1) == 0)) {
++      uVar25 = 0xfb294001;
++      goto LAB_<addr>;
++    }
++    uStack_4e0 = (ulong)uVar25;
++    uStack_4d8 = func_0x0001900f81f0(0,0,_DAT_<addr>,_DAT_<addr>);
++    puVar14 = &uStack_4e0;
++    __ZN2CA6Render17post_notificationENS0_16NotificationNameEPNS0_6ObjectEPvb(0x4b,0,puVar14,0);
++    param_6 = (uint)puVar14;
++    lVar13 = func_0x0001900f8210(uStack_4d8);
++    if (lVar13 == 0) {
++      plVar8 = (long *)func_0x0001900f8370(uStack_4d8);
++      uVar25 = puVar17[0xd];
++    }
++    else {
++      plStack_4e8 = (long *)0x0;
++      param_6 = 200;
++      plVar8 = (long *)func_0x0001901035a0(*_DAT_<addr>,uStack_4d8,200,0,0);
++      if (plVar8 == (long *)0x0) {
++        uVar10 = 0;
++      }
++      else {
++        uVar10 = func_0x0001900f8190();
++        uVar16 = (uVar10 + *_DAT_<addr>) - 1 & -*_DAT_<addr>;
++        func_0x00019010dea0(*_DAT_<addr>,&plStack_4e8,uVar16,1);
++        unaff_x22 = plStack_4e8;
++        param_6 = (uint)uVar16;
++        if (plStack_4e8 != (long *)0x0) {
++          uVar11 = func_0x0001900f8170(plVar8);
++          uVar16 = uVar10;
++          func_0x0001900f9ff0(unaff_x22,uVar11);
++          param_6 = (uint)uVar16;
+         }
+-        if (uVar9 <= uVar13) {
+-          uVar13 = uVar13 - uVar2 * uVar9;
++        func_0x0001900f8370(plVar8);
++        unaff_x21 = plVar8;
++      }
++      plVar8 = (long *)func_0x0001900f8370(uStack_4d8);
++      uVar25 = 0;
++      if (plStack_4e8 != (long *)0x0) {
++        uVar25 = (uint)uVar10;
++      }
++      *(long **)(puVar17 + 7) = plStack_4e8;
++      puVar17[0xd] = uVar25;
++      if (plStack_4e8 == (long *)0x0) {
++        uVar25 = 5;
++        goto LAB_<addr>;
++      }
++    }
++    puVar17[10] = uVar25;
++    *(undefined8 *)(puVar17 + 0xb) = *_DAT_<addr>;
++    *puVar17 = *puVar17 | 0x80000000;
++    puVar17[1] = 0x38;
++    puVar17[6] = 1;
++  }
++  if (*_DAT_<addr> == lStack_4a8) {
++    return plVar8;
++  }
++  auVar26 = func_0x0001900f9ac0();
++  lVar13 = auVar26._8_8_;
++  plVar8 = auVar26._0_8_;
++  pcStack_4f8 = __XDisableAutomaticWirelessDisplayStateControl;
++  lStack_528 = *_DAT_<addr>;
++  plStack_520 = unaff_x22;
++  plStack_518 = unaff_x21;
++  uStack_510 = uVar10;
++  puStack_508 = puVar17;
++  pppuStack_500 = &pppuStack_480;
++  if (((int)*plVar8 < 0) || (*(int *)((long)plVar8 + 4) != 0x24)) {
++    uVar21 = 0xfffffed0;
++  }
++  else if ((*(int *)((long)plVar8 + 0x24) == 0) && (0x1f < *(uint *)(plVar8 + 5))) {
++    uVar25 = *(uint *)(plVar8 + 4);
++    lStack_548 = plVar8[8];
++    lStack_550 = plVar8[7];
++    lStack_538 = plVar8[10];
++    param_2 = plVar8[9];
++    lStack_540 = param_2;
++    plVar8 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t(&lStack_550);
++    unaff_x21 = (long *)(ulong)uVar25;
++    if ((((uint)plVar8 >> 7 & 1) == 0) &&
++       (plVar8 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t
++                                   (&lStack_550), ((uint)plVar8 >> 0x11 & 1) == 0)) {
++      uStack_558 = (ulong)uVar25 << 0x20;
++      puVar14 = &uStack_558;
++      plVar8 = (long *)__ZN2CA6Render17post_notificationENS0_16NotificationNameEPNS0_6ObjectEPvb
++                                 (0x4c,0,puVar14,0);
++      param_6 = (uint)puVar14;
++      if ((uStack_558 & 1) == 0) {
++        if (__ZZ23x_log_get_display_statevE4once != -1) {
++          func_0x00019010c430(&__ZZ23x_log_get_display_statevE4once,&___block_literal_global_5_6365)
++          ;
+         }
+-      }
+-      if (uVar13 != uVar8) goto LAB_<addr>;
+-    }
++        uVar10 = __ZZ23x_log_get_display_statevE3log;
++        plVar8 = (long *)func_0x0001900fa0c0(__ZZ23x_log_get_display_statevE3log,0x10);
++        if ((int)plVar8 != 0) {
++          uStack_560 = (undefined4)DAT_<addr>;
++          param_6 = 0x10;
++          uStack_55c = uVar25;
++          plVar8 = (long *)func_0x0001900f9b50(&MACH_HEADER,uVar10,0x10,
++                                               "Failed to find display %u to disable state control."
++                                               ,&uStack_560,8);
++        }
++      }
++      uVar21 = 0;
++    }
++    else {
++      uVar21 = 0xfb294001;
++    }
++  }
++  else {
++    uVar21 = 0xfffffecb;
++  }
++  *(undefined4 *)(lVar13 + 0x20) = uVar21;
++  *(undefined8 *)(lVar13 + 0x18) = *_DAT_<addr>;
++  if (*_DAT_<addr> == lStack_528) {
++    return plVar8;
++  }
++  auVar26 = func_0x0001900f9ac0();
++  lVar9 = auVar26._8_8_;
++  plVar8 = auVar26._0_8_;
++  pcStack_568 = __XSetDisplayCloningDisabled;
++  lStack_598 = *_DAT_<addr>;
++  plStack_590 = unaff_x22;
++  plStack_588 = unaff_x21;
++  uStack_580 = uVar10;
++  lStack_578 = lVar13;
++  pppuStack_570 = &pppuStack_500;
++  if (((int)*plVar8 < 0) || (*(int *)((long)plVar8 + 4) != 0x28)) {
++    uVar21 = 0xfffffed0;
+ LAB_<addr>:
+-    lVar14 = *plVar6;
+-    if (lVar14 != 0) {
+-      uVar13 = *(ulong *)(lVar14 + 8);
+-      if ((uVar9 & uVar11) == 0) {
+-        uVar13 = uVar13 & uVar11;
++    *(undefined4 *)(lVar9 + 0x20) = uVar21;
++    *(undefined8 *)(lVar9 + 0x18) = *_DAT_<addr>;
++    plVar12 = unaff_x21;
++  }
++  else {
++    if (((int)plVar8[5] != 0) || (*(uint *)((long)plVar8 + 0x2c) < 0x20)) {
++      uVar21 = 0xfffffecb;
++      goto LAB_<addr>;
++    }
++    uVar25 = *(uint *)(plVar8 + 4);
++    plVar12 = (long *)(ulong)uVar25;
++    bVar2 = *(byte *)((long)plVar8 + 0x24);
++    uVar10 = (ulong)bVar2;
++    uStack_5b8 = *(undefined8 *)((long)plVar8 + 0x44);
++    uStack_5c0 = *(undefined8 *)((long)plVar8 + 0x3c);
++    uStack_5a8 = *(undefined8 *)((long)plVar8 + 0x54);
++    param_2 = *(long *)((long)plVar8 + 0x4c);
++    lStack_5b0 = param_2;
++    plVar8 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t(&uStack_5c0);
++    if (((((uint)plVar8 >> 7 & 1) == 0) &&
++        (plVar8 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t
++                                    (&uStack_5c0), ((uint)plVar8 >> 0x11 & 1) == 0)) &&
++       (plVar8 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t
++                                   (&uStack_5c0), ((uint)plVar8 >> 0x10 & 1) != 0)) {
++      uStack_5d0 = (ulong)uVar25 << 0x20;
++      uStack_5c8 = (uint)(bVar2 != 0);
++      puVar14 = &uStack_5d0;
++      plVar8 = (long *)__ZN2CA6Render17post_notificationENS0_16NotificationNameEPNS0_6ObjectEPvb
++                                 (0x4d,0,puVar14,0);
++      param_6 = (uint)puVar14;
++      if ((uStack_5d0 & 1) == 0) {
++        if (__ZZ23x_log_get_display_statevE4once != -1) {
++          func_0x00019010c430(&__ZZ23x_log_get_display_statevE4once,&___block_literal_global_5_6365)
++          ;
++        }
++        uVar10 = __ZZ23x_log_get_display_statevE3log;
++        plVar8 = (long *)func_0x0001900fa0c0(__ZZ23x_log_get_display_statevE3log,0x10);
++        if ((int)plVar8 != 0) {
++          uStack_5e0 = (undefined4)DAT_<addr>;
++          param_6 = 0x10;
++          uStack_5dc = uVar25;
++          plVar8 = (long *)func_0x0001900f9b50(&MACH_HEADER,uVar10,0x10,
++                                               "Failed to find display %u to set cloning disabled.",
++                                               &uStack_5e0,8);
++        }
++      }
++      uVar21 = 0;
++    }
++    else {
++      uVar21 = 0xfb294001;
++    }
++    *(undefined4 *)(lVar9 + 0x20) = uVar21;
++  }
++  if (*_DAT_<addr> == lStack_598) {
++    return plVar8;
++  }
++  auVar26 = func_0x0001900f9ac0();
++  lVar13 = auVar26._8_8_;
++  plVar8 = auVar26._0_8_;
++  pcStack_5e8 = __XGetArchivedLocalLayerTree;
++  lStack_638 = *_DAT_<addr>;
++  pppuStack_5f0 = &pppuStack_570;
++  if ((((int)*plVar8 < 0) && ((int)plVar8[3] == 1)) && (*(int *)((long)plVar8 + 4) == 0x38)) {
++    if (*(short *)((long)plVar8 + 0x26) != 0x12) {
++      uVar21 = 0xfffffed4;
++      goto LAB_<addr>;
++    }
++    iVar5 = *(int *)((long)plVar8 + 0x1c);
++    if (iVar5 == 0) {
++      plVar12 = (long *)0x0;
++    }
++    else {
++      iVar1 = *(int *)((long)plVar8 + 0x34);
++      lVar9 = __ZN2CA7Context29retain_context_with_client_idEj((int)plVar8[6]);
++      if (lVar9 == 0) {
++        uVar10 = 0;
+       }
+       else {
+-        uVar11 = 0;
+-        if (uVar9 != 0) {
+-          uVar11 = uVar13 / uVar9;
++        plVar8 = (long *)__ZNK2CA7Context12retain_layerEv();
++        uVar4 = _CAEncodeIOSurfacesAsCGImages;
++        if (plVar8 == (long *)0x0) {
++          uVar10 = 0;
+         }
+-        if (uVar9 <= uVar13) {
+-          uVar13 = uVar13 - uVar11 * uVar9;
++        else {
++          _CAEncodeIOSurfacesAsCGImages = (byte)iVar1 & 1;
++          uVar10 = _CAEncodeLayerTreeWithInfo(plVar8,0);
++          _CAEncodeIOSurfacesAsCGImages = uVar4;
++          func_0x0001900f8370(plVar8);
++          unaff_x22 = plVar8;
+         }
+-      }
+-      if (uVar13 != uVar8) {
+-        *(long **)(lVar10 + uVar13 * 8) = plVar12;
+-        lVar14 = *plVar6;
+-      }
+-    }
+-    *plVar12 = lVar14;
+-    *plVar6 = 0;
+-    *(long *)(lVar3 + 0x20) = *(long *)(lVar3 + 0x20) + -1;
+-    __ZNSt3__122__hash_node_destructorINS_9allocatorINS_11__hash_nodeINS_17__hash_value_typeIjNS_10unique_ptrIN2CA6Render8RecorderENS_14default_deleteIS7_EEEEEEPvEEEEEclB9nqn220106EPSD_
+-              (1);
+-  }
+-  func_0x00019010d0c0(lVar3);
+-  uVar7 = 0;
++        __ZN2CA7Context5unrefEb(lVar9,0);
++      }
++      uStack_640 = 0;
++      uStack_648 = 0;
++      uStack_644 = 0;
++      uStack_650 = 0;
++      uStack_64c = 0;
++      uStack_668 = DAT_<addr>;
++      uStack_65c = 0;
++      uStack_658 = 0;
++      uStack_654 = 0x47414c54;
++      iStack_660 = iVar5;
++      if (uVar10 != 0) {
++        uStack_668 = CONCAT44((int)((ulong)DAT_<addr> >> 0x20),0x80000012);
++        uStack_650 = 1;
++        uVar11 = func_0x0001900f8170(uVar10);
++        uStack_64c = (undefined4)uVar11;
++        uStack_648 = (undefined4)((ulong)uVar11 >> 0x20);
++        uStack_640 = func_0x0001900f8190(uVar10);
++        uStack_644 = 0x1000100;
++      }
++      param_6 = 0x2c;
++      plVar12 = (long *)func_0x00019010ca10(&uStack_668,1,0x2c,0,0,0,0);
++      plVar8 = plVar12;
++      if ((int)plVar12 + 0xeffffffdU < 2) {
++        plVar8 = (long *)func_0x00019011ddc0(&uStack_668);
++      }
++      if (uVar10 != 0) {
++        plVar8 = (long *)func_0x0001900f8370(uVar10);
++      }
++    }
++    *(int *)(lVar13 + 0x20) = (int)plVar12;
++  }
++  else {
++    uVar21 = 0xfffffed0;
+ LAB_<addr>:
+-  *(undefined4 *)(param_2 + 0x20) = uVar7;
+-  *(undefined8 *)(param_2 + 0x18) = *_DAT_<addr>;
+-  return;
++    *(undefined4 *)(lVar13 + 0x20) = uVar21;
++    *(undefined8 *)(lVar13 + 0x18) = *_DAT_<addr>;
++  }
++  if (*_DAT_<addr> == lStack_638) {
++    return plVar8;
++  }
++  auVar26 = func_0x0001900f9ac0();
++  lVar9 = auVar26._8_8_;
++  plVar8 = auVar26._0_8_;
++  pcStack_678 = __XEnableOutOfProcessDisplayObservation;
++  lStack_698 = *_DAT_<addr>;
++  uStack_690 = uVar10;
++  lStack_688 = lVar13;
++  pppuStack_680 = &pppuStack_5f0;
++  if (((int)*plVar8 < 0) || (*(int *)((long)plVar8 + 4) != 0x18)) {
++    uVar21 = 0xfffffed0;
++  }
++  else if (((int)plVar8[3] == 0) && (0x1f < *(uint *)((long)plVar8 + 0x1c))) {
++    uStack_6b8 = *(undefined8 *)((long)plVar8 + 0x34);
++    uStack_6c0 = *(undefined8 *)((long)plVar8 + 0x2c);
++    uStack_6a8 = *(undefined8 *)((long)plVar8 + 0x44);
++    param_2 = *(long *)((long)plVar8 + 0x3c);
++    lStack_6b0 = param_2;
++    plVar8 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t(&uStack_6c0);
++    if (((((uint)plVar8 >> 7 & 1) == 0) &&
++        (plVar8 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t
++                                    (&uStack_6c0), ((uint)plVar8 >> 0x11 & 1) == 0)) &&
++       (plVar8 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t
++                                   (&uStack_6c0), ((uint)plVar8 >> 8 & 1) != 0)) {
++      __ZN2CA6Render6Server33_oop_display_observation_disabledE_0 = '\0';
++      plVar8 = (long *)func_0x00019010cc40("com.apple.CoreAnimation.CAWindowServer.DisplayChanged");
++      uVar21 = 0;
++    }
++    else {
++      uVar21 = 0xfb294001;
++    }
++  }
++  else {
++    uVar21 = 0xfffffecb;
++    plVar8 = plVar8 + 3;
++  }
++  *(undefined4 *)(lVar9 + 0x20) = uVar21;
++  *(undefined8 *)(lVar9 + 0x18) = *_DAT_<addr>;
++  if (*_DAT_<addr> == lStack_698) {
++    return plVar8;
++  }
++  auVar26 = func_0x0001900f9ac0();
++  puVar17 = auVar26._8_8_;
++  plVar8 = auVar26._0_8_;
++  pcStack_6c8 = __XGetDisplayInfoShmem;
++  lStack_6f8 = *_DAT_<addr>;
++  plStack_6f0 = unaff_x22;
++  plStack_6e8 = plVar12;
++  uStack_6e0 = uVar10;
++  lStack_6d8 = lVar9;
++  pppuStack_6d0 = &pppuStack_680;
++  if (((int)*plVar8 < 0) || (*(int *)((long)plVar8 + 4) != 0x24)) {
++    uVar25 = 0xfffffed0;
++LAB_<addr>:
++    puVar17[8] = uVar25;
++LAB_<addr>:
++    *(undefined8 *)(puVar17 + 6) = *_DAT_<addr>;
++  }
++  else {
++    if ((*(int *)((long)plVar8 + 0x24) != 0) || (*(uint *)(plVar8 + 5) < 0x20)) {
++      uVar25 = 0xfffffecb;
++      goto LAB_<addr>;
++    }
++    uVar10 = 0xfb294001;
++    *(undefined8 *)(puVar17 + 8) = DAT_<addr>;
++    uVar25 = *(uint *)(plVar8 + 4);
++    lStack_718 = plVar8[8];
++    lStack_720 = plVar8[7];
++    lStack_708 = plVar8[10];
++    param_2 = plVar8[9];
++    uStack_710 = param_2;
++    plVar8 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t(&lStack_720);
++    if ((((uint)plVar8 >> 7 & 1) != 0) ||
++       (plVar8 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t
++                                   (&lStack_720), ((uint)plVar8 >> 0x11 & 1) != 0)) {
++LAB_<addr>:
++      puVar17[8] = (uint)uVar10;
++      goto LAB_<addr>;
++    }
++    if (__ZN2CA6Render6Server33_oop_display_observation_disabledE_0 == '\x01') {
++      iVar5 = uStack_710._4_4_;
++      plVar8 = (long *)func_0x0001900f9e60();
++      if (iVar5 != (int)plVar8) {
++        uVar10 = 0xfb294002;
++        goto LAB_<addr>;
++      }
++    }
++    lStack_728 = 0;
++    lStack_730 = (ulong)uVar25 << 0x20;
++    param_6 = (uint)&lStack_730;
++    plVar8 = (long *)__ZN2CA6Render17post_notificationENS0_16NotificationNameEPNS0_6ObjectEPvb
++                               (0x1f,0,&lStack_730,0);
++    if ((char)lStack_730 != '\x01') {
++      uVar10 = 0x38;
++      goto LAB_<addr>;
++    }
++    if (lStack_728 == 0) {
++      uVar11 = 0;
++      puVar17[7] = 0;
++      plVar8 = (long *)0x0;
++    }
++    else {
++      plVar8 = (long *)__ZNK2CA6Render5Shmem4portEv();
++      puVar17[7] = (uint)plVar8;
++      uVar11 = 0;
++      if (lStack_728 != 0) {
++        uVar11 = *(undefined8 *)(lStack_728 + 0x10);
++      }
++    }
++    *(undefined8 *)(puVar17 + 10) = *_DAT_<addr>;
++    *(undefined8 *)(puVar17 + 0xc) = uVar11;
++    *puVar17 = *puVar17 | 0x80000000;
++    puVar17[1] = 0x38;
++    puVar17[6] = 1;
++  }
++  if (*_DAT_<addr> == lStack_6f8) {
++    return plVar8;
++  }
++  auVar26 = func_0x0001900f9ac0();
++  lVar13 = auVar26._8_8_;
++  plVar8 = auVar26._0_8_;
++  pcStack_738 = __XGetSecureIndicatorSteadyDeadline;
++  lStack_768 = *_DAT_<addr>;
++  pppuStack_740 = &pppuStack_6d0;
++  if (((int)*plVar8 < 0) || (*(int *)((long)plVar8 + 4) != 0x2c)) {
++    uVar21 = 0xfffffed0;
++  }
++  else if ((*(int *)((long)plVar8 + 0x2c) == 0) && (0x1f < *(uint *)(plVar8 + 6))) {
++    lVar9 = plVar8[4];
++    uVar25 = *(uint *)(plVar8 + 5);
++    uVar10 = (ulong)uVar25;
++    lStack_788 = plVar8[9];
++    lStack_790 = plVar8[8];
++    lStack_778 = plVar8[0xb];
++    param_2 = plVar8[10];
++    *(undefined8 *)(lVar13 + 0x24) = 0;
++    lStack_780 = param_2;
++    plVar8 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t(&lStack_790);
++    if (((((uint)plVar8 >> 7 & 1) == 0) &&
++        (plVar8 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t
++                                    (&lStack_790), ((uint)plVar8 >> 0x11 & 1) == 0)) &&
++       (plVar8 = (long *)__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t
++                                   (&lStack_790), ((uint)plVar8 >> 0xc & 1) != 0)) {
++      if (uVar25 < 2) {
++        uStack_7a8 = 0;
++        uStack_7a4 = (undefined4)lVar9;
++        uStack_7a0 = (undefined4)((ulong)lVar9 >> 0x20);
++        uStack_798 = 0xffffffffffffffff;
++        puVar17 = &uStack_7a8;
++        uStack_79c = uVar25;
++        plVar8 = (long *)__ZN2CA6Render17post_notificationENS0_16NotificationNameEPNS0_6ObjectEPvb
++                                   (0x4e,0,puVar17,0);
++        param_6 = (uint)puVar17;
++        if ((uStack_7a8 & 1) != 0) {
++          *(undefined8 *)(lVar13 + 0x24) = uStack_798;
++          *(undefined4 *)(lVar13 + 0x20) = 0;
++          *(undefined8 *)(lVar13 + 0x18) = *_DAT_<addr>;
++          *(undefined4 *)(lVar13 + 4) = 0x2c;
++          goto LAB_<addr>;
++        }
++        uVar21 = 0x38;
++      }
++      else {
++        uVar21 = 4;
++      }
++    }
++    else {
++      uVar21 = 0xfb294001;
++    }
++  }
++  else {
++    uVar21 = 0xfffffecb;
++  }
++  *(undefined4 *)(lVar13 + 0x20) = uVar21;
++  *(undefined8 *)(lVar13 + 0x18) = *_DAT_<addr>;
++LAB_<addr>:
++  if (*_DAT_<addr> == lStack_768) {
++    return plVar8;
++  }
++  uStack_7f8 = func_0x0001900f9ac0();
++  pcStack_7b8 = __CACImageQueueCollectable;
++  lStack_7d8 = *_DAT_<addr>;
++  uStack_7e8 = *_DAT_<addr>;
++  uStack_800 = DAT_<addr>;
++  uStack_7f0 = 0;
++  uStack_7ec = 0x9dd3;
++  uStack_7f4 = 0;
++  uStack_7e0 = param_6;
++  uStack_7d0 = uVar10;
++  lStack_7c8 = lVar13;
++  pppuStack_7c0 = &pppuStack_740;
++  if (_DAT_<addr> != 0) {
++    func_0x000190115290(&uStack_800);
++  }
++  uVar21 = 0x24;
++  uVar18 = 0;
++  uVar20 = 0;
++  plVar8 = (long *)func_0x00019010ca10(&uStack_800,0x11);
++  if ((int)plVar8 + 0xeffffffdU < 2) {
++    if (((uint)uStack_800 & 0x1f00) == 0x1100) {
++      func_0x0001900f9f60(*_DAT_<addr>,uStack_7f4);
++    }
++    func_0x00019011ddc0(&uStack_800);
++  }
++  if (*_DAT_<addr> == lStack_7d8) {
++    return plVar8;
++  }
++  uStack_850 = func_0x0001900f9ac0();
++  pcStack_808 = __CACImageQueueDidComposite;
++  lStack_828 = *_DAT_<addr>;
++  uStack_840 = *_DAT_<addr>;
++  uStack_858 = DAT_<addr>;
++  uStack_848 = 0;
++  uStack_844 = 0x9dd4;
++  uStack_84c = 0;
++  uStack_838 = uVar21;
++  uStack_834 = uVar18;
++  uStack_830 = uVar20;
++  uStack_820 = uVar10;
++  plStack_818 = plVar8;
++  pppuStack_810 = &pppuStack_7c0;
++  if (_DAT_<addr> != 0) {
++    func_0x000190115290(&uStack_858);
++  }
++  uVar21 = 0x2c;
++  uVar18 = 0;
++  plVar8 = (long *)func_0x00019010ca10(&uStack_858,0x11,0x2c,0,0,extraout_x1,0);
++  if ((int)plVar8 + 0xeffffffdU < 2) {
++    if (((uint)uStack_858 & 0x1f00) == 0x1100) {
++      func_0x0001900f9f60(*_DAT_<addr>,uStack_84c);
++    }
++    func_0x00019011ddc0(&uStack_858);
++  }
++  if (*_DAT_<addr> == lStack_828) {
++    return plVar8;
++  }
++  uStack_8c0 = func_0x0001900f9ac0();
++  pcStack_868 = __CACImageQueueDidPresent;
++  lStack_888 = *_DAT_<addr>;
++  uStack_8b0 = *_DAT_<addr>;
++  uStack_8c8 = DAT_<addr>;
++  uStack_8b8 = 0;
++  uStack_8b4 = 0x9dd5;
++  uStack_8bc = 0;
++  uStack_8a8 = uVar21;
++  uStack_8a4 = uVar18;
++  uStack_8a0 = extraout_d0;
++  lStack_898 = param_2;
++  lStack_890 = param_3;
++  uStack_880 = uVar10;
++  plStack_878 = plVar8;
++  pppuStack_870 = &pppuStack_810;
++  if (_DAT_<addr> != 0) {
++    func_0x000190115290(&uStack_8c8);
++  }
++  uVar21 = 0x40;
++  plVar8 = (long *)func_0x00019010ca10(&uStack_8c8,0x11,0x40,0,0,extraout_x1_00,0);
++  if ((int)plVar8 + 0xeffffffdU < 2) {
++    if (((uint)uStack_8c8 & 0x1f00) == 0x1100) {
++      func_0x0001900f9f60(*_DAT_<addr>,uStack_8bc);
++    }
++    func_0x00019011ddc0(&uStack_8c8);
++  }
++  if (*_DAT_<addr> != lStack_888) {
++    uStack_918 = func_0x0001900f9ac0();
++    pcStack_8d8 = __CACImageQueueDidChangeDisplay;
++    lStack_8f8 = *_DAT_<addr>;
++    uStack_908 = *_DAT_<addr>;
++    uStack_920 = DAT_<addr>;
++    uStack_910 = 0;
++    uStack_90c = 0x9dd6;
++    uStack_914 = 0;
++    uStack_900 = uVar21;
++    uStack_8f0 = uVar10;
++    plStack_8e8 = plVar8;
++    pppuStack_8e0 = &pppuStack_870;
++    if (_DAT_<addr> != 0) {
++      func_0x000190115290(&uStack_920);
++    }
++    uVar25 = 0x24;
++    puVar19 = (undefined8 *)0x0;
++    plVar8 = (long *)func_0x00019010ca10(&uStack_920,0x11,0x24,0,0,extraout_x1_01,0);
++    if ((int)plVar8 + 0xeffffffdU < 2) {
++      if (((uint)uStack_920 & 0x1f00) == 0x1100) {
++        func_0x0001900f9f60(*_DAT_<addr>,uStack_914);
++      }
++      func_0x00019011ddc0(&uStack_920);
++    }
++    if (*_DAT_<addr> == lStack_8f8) {
++      return plVar8;
++    }
++    uVar6 = func_0x0001900f9ac0();
++    pcStack_928 = __CACContentStreamSurfaceProduced;
++    lStack_948 = *_DAT_<addr>;
++    uStack_9a4 = 0;
++    uStack_994 = (ulong)uVar25;
++    uStack_98c = 0x130000;
++    uStack_988 = *_DAT_<addr>;
++    uStack_978 = puVar19[1];
++    uStack_980 = *puVar19;
++    uStack_968 = puVar19[3];
++    uStack_970 = puVar19[2];
++    uStack_958 = puVar19[5];
++    uStack_960 = puVar19[4];
++    uStack_950 = puVar19[6];
++    uStack_9b0 = 0x80000013;
++    lStack_9ac = (ulong)uVar6 << 0x20;
++    uStack_99c = DAT_<addr>;
++    uStack_940 = uVar10;
++    plStack_938 = plVar8;
++    pppuStack_930 = &pppuStack_8e0;
++    if (_DAT_<addr> != 0) {
++      func_0x000190115290(&uStack_9b0);
++    }
++    uStack_9e4 = 0x68;
++    uStack_9e0 = 0;
++    uStack_9dc = 0;
++    plVar8 = (long *)func_0x00019010ca10(&uStack_9b0,0x11);
++    if ((int)plVar8 + 0xeffffffdU < 2) {
++      if ((uStack_9b0 & 0x1f00) == 0x1100) {
++        func_0x0001900f9f60(*_DAT_<addr>,uStack_9a4 & 0xffffffff);
++      }
++      func_0x00019011ddc0(&uStack_9b0);
++    }
++    if (*_DAT_<addr> == lStack_948) {
++      return plVar8;
++    }
++    uStack_a00 = func_0x0001900f9ac0();
++    pcStack_9b8 = __CACDisplayStateDidChange;
++    lStack_9d8 = *_DAT_<addr>;
++    uStack_9f0 = *_DAT_<addr>;
++    uStack_9e3 = 0;
++    uStack_9e1 = 0;
++    uStack_9df = 0;
++    uStack_9dd = 0;
++    uStack_9db = 0;
++    uStack_9d9 = 0;
++    uStack_a08 = DAT_<addr>;
++    uStack_9f8 = 0;
++    uStack_9f4 = 0x9ddc;
++    uStack_9fc = 0;
++    uStack_9e8 = extraout_w1;
++    uStack_9d0 = uVar10;
++    plStack_9c8 = plVar8;
++    pppuStack_9c0 = &pppuStack_930;
++    if (_DAT_<addr> != 0) {
++      func_0x000190115290(&uStack_a08);
++    }
++    uStack_a44 = 0x30;
++    uStack_a40 = 0;
++    uStack_a3c = 0;
++    plVar8 = (long *)func_0x00019010ca10(&uStack_a08,0x11);
++    if ((int)plVar8 + 0xeffffffdU < 2) {
++      if (((uint)uStack_a08 & 0x1f00) == 0x1100) {
++        func_0x0001900f9f60(*_DAT_<addr>,uStack_9fc);
++      }
++      func_0x00019011ddc0(&uStack_a08);
++    }
++    if (*_DAT_<addr> != lStack_9d8) {
++      uStack_a60 = func_0x0001900f9ac0();
++      pcStack_a18 = __CACDisplayCloningStateDidChange;
++      lStack_a38 = *_DAT_<addr>;
++      uStack_a50 = *_DAT_<addr>;
++      uStack_a43 = 0;
++      uStack_a41 = 0;
++      uStack_a3f = 0;
++      uStack_a3d = 0;
++      uStack_a3b = 0;
++      uStack_a39 = 0;
++      uStack_a68 = DAT_<addr>;
++      uStack_a58 = 0;
++      uStack_a54 = 0x9ddd;
++      uStack_a5c = 0;
++      uStack_a48 = extraout_w1_00;
++      uStack_a30 = uVar10;
++      plStack_a28 = plVar8;
++      pppuStack_a20 = &pppuStack_9c0;
++      if (_DAT_<addr> != 0) {
++        func_0x000190115290(&uStack_a68);
++      }
++      plVar8 = (long *)func_0x00019010ca10(&uStack_a68,0x11,0x30,0,0,0,0);
++      if ((int)plVar8 + 0xeffffffdU < 2) {
++        if (((uint)uStack_a68 & 0x1f00) == 0x1100) {
++          func_0x0001900f9f60(*_DAT_<addr>,uStack_a5c);
++        }
++        func_0x00019011ddc0(&uStack_a68);
++      }
++      if (*_DAT_<addr> != lStack_a38) {
++        lVar13 = func_0x0001900f9ac0();
++        if (0xffffffed < *(int *)(lVar13 + 0x14) - 0x9de2U) {
++          return *(long **)(&UNK_1e2cfbe28 + (ulong)(*(int *)(lVar13 + 0x14) - 0x9dd0) * 0x28);
++        }
++        return (long *)0x0;
++      }
++      return plVar8;
++    }
++    return plVar8;
++  }
++  return plVar8;
+ }
+
+##### __ZN2CA12WindowServer12IOMFBDisplay13finish_updateEPNS_6Render6UpdateEjy: changed
+--- 26B5112a __ZN2CA12WindowServer12IOMFBDisplay13finish_updateEPNS_6Render6UpdateEjy
++++ 26B118 __ZN2CA12WindowServer12IOMFBDisplay13finish_updateEPNS_6Render6UpdateEjy
+@@ -1,7 +1,7 @@
+ // key: __ZN2CA12WindowServer12IOMFBDisplay13finish_updateEPNS_6Render6UpdateEjy
+ 
+-/* WARNING: Removing unreachable block (ram,0x00018e0ae40c) */
+-/* WARNING: Removing unreachable block (ram,0x00018e0ad304) */
++/* WARNING: Removing unreachable block (ram,0x00018e0b340c) */
++/* WARNING: Removing unreachable block (ram,0x00018e0b2304) */
+ /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+ 
+ ulong __ZN2CA12WindowServer12IOMFBDisplay13finish_updateEPNS_6Render6UpdateEjy
+@@ -123,7 +123,7 @@
+   local_a8 = *_DAT_<addr>;
+   pbVar2 = (byte *)(param_6 + 0xc87);
+   local_1e8 = param_7;
+-  uVar17 = func_0x00019010ccd0();
++  uVar17 = func_0x00019010cce0();
+   bVar13 = DAT_<addr>;
+   *(undefined1 *)(param_6 + 0xc9d) = 0;
+   puVar37 = (undefined8 *)((ulong)param_6 & 0xffffffffffff | 0x27e3000000000000);
+@@ -154,7 +154,7 @@
+       puStack_1d8 = (undefined8 *)0x0;
+       local_1d0 = (undefined8 *)((ulong)local_1d0 & 0xffffffff00000000);
+       in_stack_fffffffffffffd30 = &local_1e0;
+-      iVar14 = func_0x000190108bc0(&local_1a0);
++      iVar14 = func_0x000190108bd0(&local_1a0);
+       if (iVar14 == 0) {
+         local_220 = 1;
+         uVar29 = 1;
+@@ -167,7 +167,7 @@
+     }
+     if (DAT_<addr> == '\x01') {
+       if (__ZZ22x_log_get_windowservervE4once != -1) {
+-        func_0x00019010c420(&__ZZ22x_log_get_windowservervE4once,&___block_literal_global_20078);
++        func_0x00019010c430(&__ZZ22x_log_get_windowservervE4once,&___block_literal_global_20078);
+       }
+       uVar56 = __ZZ22x_log_get_windowservervE3log;
+       iVar14 = func_0x0001900fa0c0(__ZZ22x_log_get_windowservervE3log,0);
+@@ -217,11 +217,11 @@
+   }
+   uVar29 = (uint)param_8;
+   if ((uVar29 >> 3 & 1) != 0) {
+-    func_0x00019010d240(param_6 + 0xcde);
++    func_0x00019010d250(param_6 + 0xcde);
+     uVar18 = (ulong)*(uint *)((long)param_6 + 0x66dc);
+     param_8 = (int *)(uVar18 * 0x30 + 0x18);
+     if ((int)(param_6 + 0xce6)[uVar18 * 6 + 3] != 0) {
+-      func_0x00019011d430(param_6[0xc9f]);
++      func_0x00019011d440(param_6[0xc9f]);
+       *(undefined4 *)(param_6 + 0xce6 + uVar18 * 6 + 3) = 0;
+     }
+     if ((undefined8 *)param_6[0xd51] != (undefined8 *)0x0) {
+@@ -244,10 +244,10 @@
+   if (*(char *)((long)param_6 + 0x7556) == '\x01') {
+     *(undefined1 *)((long)param_6 + 0x7557) = 1;
+     if (((int)param_6[0xc9e] == 0) ||
+-       (iVar14 = func_0x00019011d5f0((int)param_6[0xc9e],&cfstringStruct_1e2d1f620,*_DAT_<addr>),
++       (iVar14 = func_0x00019011d600((int)param_6[0xc9e],&cfstringStruct_1e2d17290,*_DAT_<addr>),
+        iVar14 != 0)) {
+       if (__ZZ22x_log_get_windowservervE4once != -1) {
+-        func_0x00019010c420(&__ZZ22x_log_get_windowservervE4once,&___block_literal_global_20078);
++        func_0x00019010c430(&__ZZ22x_log_get_windowservervE4once,&___block_literal_global_20078);
+       }
+       uVar56 = __ZZ22x_log_get_windowservervE3log;
+       iVar14 = func_0x0001900fa0c0(__ZZ22x_log_get_windowservervE3log,0x10);
+@@ -286,7 +286,7 @@
+   unaff_d12 = param_6[0x15];
+   local_26c = (int)param_6[0x16];
+   local_28c = *(int *)((long)param_6 + 0xb4);
+-  func_0x00019010d240(param_6 + 0xcde);
++  func_0x00019010d250(param_6 + 0xcde);
+   uVar18 = (ulong)*(uint *)((long)param_6 + 0x66e4);
+   if (*(uint *)((long)param_6 + 0x66e4) == 0) {
+     puVar37 = (undefined8 *)0x0;
+@@ -405,7 +405,7 @@
+   uVar19 = _CAHostTimeWithTime(auVar40);
+   func_0x0001900f9eb0(0x31ca02c4,uVar19,0,0,0);
+   param_6[0xea6] = (long)unaff_d8;
+-  func_0x00019010d0a0(param_6 + 0xd17);
++  func_0x00019010d0b0(param_6 + 0xd17);
+   __ZN2CA12WindowServer12IOMFBDisplay18initialize_timingsEv(param_6);
+   lVar30 = param_6[0xd19];
+   if (lVar30 != 0) {
+@@ -414,7 +414,7 @@
+     uVar56 = _CAHostTimeWithTime(auVar41);
+     *(undefined8 *)(lVar30 + 8) = uVar56;
+   }
+-  func_0x00019010d0c0(param_6 + 0xd17);
++  func_0x00019010d0d0(param_6 + 0xd17);
+   local_298 = lVar34;
+   local_268 = param_9;
+   local_25c = uVar29;
+@@ -430,7 +430,7 @@
+     if (*(uint *)(param_6 + (ulong)*(uint *)((long)param_6 + 0x66dc) * 6 + 0xce9) <
+         *(uint *)(param_6 + (ulong)(uVar29 - uVar1 * uVar28) * 6 + 0xce9)) {
+       if (__ZZ22x_log_get_windowservervE4once != -1) {
+-        func_0x00019010c420(&__ZZ22x_log_get_windowservervE4once,&___block_literal_global_20078);
++        func_0x00019010c430(&__ZZ22x_log_get_windowservervE4once,&___block_literal_global_20078);
+       }
+       uVar56 = __ZZ22x_log_get_windowservervE3log;
+       iVar14 = func_0x0001900fa0c0(__ZZ22x_log_get_windowservervE3log,0x10);
+@@ -492,7 +492,7 @@
+   param_7 = param_6 + (ulong)*(uint *)((long)param_6 + 0x66dc) * 6 + 0xce6;
+   local_230 = param_7 + 3;
+   if (((int)*local_230 == 0) &&
+-     (iVar15 = func_0x00019011d420(param_6[0xca2],local_230), iVar15 == 0)) {
++     (iVar15 = func_0x00019011d430(param_6[0xca2],local_230), iVar15 == 0)) {
+     *(undefined1 *)(param_6 + 0xca1) = 0;
+   }
+   *(undefined4 *)(param_6 + 0xcf9) = 0;
+@@ -507,7 +507,7 @@
+   local_1a0._0_2_ = (undefined2)uVar17;
+   local_1a0._2_2_ = (undefined2)((ulong)uVar17 >> 0x10);
+   local_1a0._4_4_ = (uint)((ulong)uVar17 >> 0x20);
+-  func_0x00019011d580(param_6[0xc9f],&local_1e0,&local_1a0,1);
++  func_0x00019011d590(param_6[0xc9f],&local_1e0,&local_1a0,1);
+   auVar44._0_8_ = (double)param_6[0xd53] + (double)unaff_d9;
+   auVar44._8_8_ = 0;
+   uVar17 = _CAHostTimeWithTime(auVar44);
+@@ -515,12 +515,12 @@
+   local_1a0._0_2_ = (undefined2)uVar17;
+   local_1a0._2_2_ = (undefined2)((ulong)uVar17 >> 0x10);
+   local_1a0._4_4_ = (uint)((ulong)uVar17 >> 0x20);
+-  func_0x00019011d580(param_6[0xc9f],&local_1e0,&local_1a0,1);
++  func_0x00019011d590(param_6[0xc9f],&local_1e0,&local_1a0,1);
+   if (((*(byte *)((long)param_6 + 0x7547) & 1) != 0) ||
+      ((uint)*pbVar33 != (*(uint *)(param_6 + 0x56) >> 2 & 1))) {
+     param_2 = ZEXT816(0);
+     param_3 = 0.0;
+-    func_0x00019011d480(ZEXT816(0),*local_248);
++    func_0x00019011d490(ZEXT816(0),*local_248);
+   }
+   *pbVar33 = (byte)(*(uint *)(param_6 + 0x56) >> 2) & 1;
+   if ((char)param_6[0xeaf] == '\x01') {
+@@ -531,7 +531,7 @@
+     if (*(char *)((long)param_6 + 0x7545) == '\0') {
+       cVar32 = *(char *)((long)param_6 + 0x7542);
+     }
+-    func_0x00019011d4c0(param_6[0xc9f],cVar32);
++    func_0x00019011d4d0(param_6[0xc9f],cVar32);
+     *(undefined1 *)(param_6 + 0xeaf) = 0;
+   }
+   if (*(char *)((long)param_6 + 0x6475) == '\x01') {
+@@ -555,11 +555,11 @@
+       local_1a0._0_2_ = 0;
+       local_1a0._2_2_ = 0;
+       local_1a0._4_4_ = 0;
+-      func_0x00019011d3d0(*local_248,9,&local_1a0);
++      func_0x00019011d3e0(*local_248,9,&local_1a0);
+     }
+     else {
+       if (__ZZ24CADeviceUseHarmonyXYZD50E4once != -1) {
+-        func_0x00019010c420(&__ZZ24CADeviceUseHarmonyXYZD50E4once,&___block_literal_global_180);
++        func_0x00019010c430(&__ZZ24CADeviceUseHarmonyXYZD50E4once,&___block_literal_global_180);
+       }
+       if (__ZZ24CADeviceUseHarmonyXYZD50E11use_d50_xyz != '\x01') goto LAB_<addr>;
+       uStack_16c = 0;
+@@ -593,7 +593,7 @@
+      (iVar15 = __ZN2CA12WindowServer12IOMFBDisplay25set_framebuffer_ax_matrixEv(param_6),
+      iVar15 != 0)) {
+     if (__ZZ22x_log_get_windowservervE4once != -1) {
+-      func_0x00019010c420(&__ZZ22x_log_get_windowservervE4once,&___block_literal_global_20078);
++      func_0x00019010c430(&__ZZ22x_log_get_windowservervE4once,&___block_literal_global_20078);
+     }
+     uVar17 = __ZZ22x_log_get_windowservervE3log;
+     iVar15 = func_0x0001900fa0c0(__ZZ22x_log_get_windowservervE3log,0x10);
+@@ -604,22 +604,22 @@
+     }
+   }
+   if (__ZL11initialized != -1) {
+-    func_0x00019010f8b0(&__ZL11initialized,0,__ZL10init_debugPv);
++    func_0x00019010f8c0(&__ZL11initialized,0,__ZL10init_debugPv);
+   }
+   if ((int)DAT_<addr> != 0) {
+-    func_0x00019010d240(&__ZN2CA12WindowServer12IOMFBDisplay9_ctx_lockE);
++    func_0x00019010d250(&__ZN2CA12WindowServer12IOMFBDisplay9_ctx_lockE);
+     lVar34 = __ZN2CA12WindowServer12IOMFBDisplay7get_ctxEv(param_6);
+     if (lVar34 != 0) {
+-      func_0x00019010d0a0(&__ZN2CA6Render14FlattenManager14flattened_lockE);
++      func_0x00019010d0b0(&__ZN2CA6Render14FlattenManager14flattened_lockE);
+       if (__ZN2CA6Render14FlattenManager15flattened_cacheE != (uint *)0x0) {
+         if (__ZL11initialized != -1) {
+-          func_0x00019010f8b0(&__ZL11initialized,0,__ZL10init_debugPv);
++          func_0x00019010f8c0(&__ZL11initialized,0,__ZL10init_debugPv);
+         }
+         puVar3 = __ZN2CA6Render14FlattenManager15flattened_cacheE;
+         lVar30 = 0;
+         puStack_188 = &local_1a0;
+         local_1e0 = (undefined8 *)CONCAT44(local_1e0._4_4_,(int)DAT_<addr>);
+-        local_1a0._0_2_ = 0x9fc8;
++        local_1a0._0_2_ = 0x1c38;
+         local_1a0._2_2_ = 0xe2cf;
+         local_1a0._4_4_ = 1;
+         puStack_198 = &local_1e0;
+@@ -636,15 +636,15 @@
+         __ZNSt3__110__function12__value_funcIFvjPN2CA6Render19FlattenedCacheEntryEEED2B9nqn220106Ev
+                   (&local_1a0);
+       }
+-      func_0x00019010d0c0(&__ZN2CA6Render14FlattenManager14flattened_lockE);
++      func_0x00019010d0d0(&__ZN2CA6Render14FlattenManager14flattened_lockE);
+     }
+     if (0.0 < DAT_<addr>) {
+       param_2 = ZEXT816(0xbf800000);
+       DAT_<addr> = DAT_<addr> + -1.0;
+     }
+-    func_0x00019010d250(&__ZN2CA12WindowServer12IOMFBDisplay9_ctx_lockE);
++    func_0x00019010d260(&__ZN2CA12WindowServer12IOMFBDisplay9_ctx_lockE);
+     if (__ZL11initialized != -1) {
+-      func_0x00019010f8b0(&__ZL11initialized,0,__ZL10init_debugPv);
++      func_0x00019010f8c0(&__ZL11initialized,0,__ZL10init_debugPv);
+     }
+   }
+   plVar22 = &local_1a0;
+@@ -742,7 +742,7 @@
+   local_1c8 = param_2._8_8_;
+   local_1d0 = param_2._0_8_;
+   if (__ZL11initialized != -1) {
+-    func_0x00019010f8b0(&__ZL11initialized,0,__ZL10init_debugPv);
++    func_0x00019010f8c0(&__ZL11initialized,0,__ZL10init_debugPv);
+   }
+   if (((int)DAT_<addr> != 0) &&
+      (lVar34 = _CAIOSurfaceWriteToFileWithSuffix(puVar37,"detached-src"), lVar34 != 0)) {
+@@ -765,12 +765,12 @@
+   uStack_e8 = 0;
+   local_e0 = 0;
+   in_stack_fffffffffffffd30 = &local_f0;
+-  iVar14 = func_0x000190108bc0(&local_d0);
++  iVar14 = func_0x000190108bd0(&local_d0);
+   if ((iVar14 != 0) && (((*(ushort *)(param_6 + 0x5a) & 0x1c00) == 0 & local_220) == 1)) {
+     *(undefined1 *)(param_6 + 0xc9d) = 1;
+   }
+   if (__ZZ22CADeviceSupportsMedinaE4once != -1) {
+-    func_0x00019010c420(&__ZZ22CADeviceSupportsMedinaE4once,&___block_literal_global_220);
++    func_0x00019010c430(&__ZZ22CADeviceSupportsMedinaE4once,&___block_literal_global_220);
+   }
+   if ((((__ZZ22CADeviceSupportsMedinaE6medina == '\x01') && (param_6[0xca7] != 0)) &&
+       (iVar14 = __ZN2CA12WindowServer6SILMgr5validEv(), iVar14 != 0)) &&
+@@ -830,14 +830,14 @@
+                  (long)local_1c8);
+     }
+     iVar14 = *(int *)((long)param_6 + (ulong)*(byte *)((long)param_6 + 0x6a41) * 4 + 0x6cf4);
+-    iVar15 = func_0x000190108830(puVar37);
++    iVar15 = func_0x000190108840(puVar37);
+     uVar36 = (ulong)*(byte *)((long)param_6 + 0x6a41);
+     if (iVar14 == iVar15) {
+       uVar18 = 0;
+     }
+     else {
+-      uVar18 = *(ulong *)(&UNK_18e10b980 + uVar36 * 8);
+-      uVar16 = func_0x000190108830(puVar37);
++      uVar18 = *(ulong *)(&UNK_18e110a00 + uVar36 * 8);
++      uVar16 = func_0x000190108840(puVar37);
+       uVar36 = (ulong)*(byte *)((long)param_6 + 0x6a41);
+       *(undefined4 *)((long)param_6 + uVar36 * 4 + 0x6cf4) = uVar16;
+     }
+@@ -866,7 +866,7 @@
+     }
+ LAB_<addr>:
+     if (local_240[0x54] == 1) {
+-      func_0x00019011d560(*local_248,0,0,4);
++      func_0x00019011d570(*local_248,0,0,4);
+     }
+     uVar29 = *(uint *)(param_6 + 0xcbb);
+     if (uVar29 < 2) {
+@@ -896,7 +896,7 @@
+       if ((iVar14 == 0) || (((ulong)local_1e0 & 1) != 0)) {
+         *(undefined4 *)(param_6 + 0xcbb) = 0;
+         if (__ZZ16x_log_get_cursorvE4once != -1) {
+-          func_0x00019010c420(&__ZZ16x_log_get_cursorvE4once,&___block_literal_global_26598);
++          func_0x00019010c430(&__ZZ16x_log_get_cursorvE4once,&___block_literal_global_26598);
+         }
+         uVar17 = __ZZ16x_log_get_cursorvE3log;
+         iVar14 = func_0x0001900fa0c0(__ZZ16x_log_get_cursorvE3log,0x10);
+@@ -1248,7 +1248,7 @@
+         }
+ LAB_<addr>:
+         if (__ZZ21CADeviceIsVirtualizedE4once != -1) {
+-          func_0x00019010c420(&__ZZ21CADeviceIsVirtualizedE4once,&___block_literal_global_189);
++          func_0x00019010c430(&__ZZ21CADeviceIsVirtualizedE4once,&___block_literal_global_189);
+         }
+         if ((((__ZZ21CADeviceIsVirtualizedE14is_virtualized == '\x01') &&
+              (lVar34 = param_6[0x58], lVar34 != 0)) && (((uint)lVar34 >> 0x1c & 1) == 0)) &&
+@@ -1264,7 +1264,7 @@
+                    ,(int)local_1e8[0x1e],in_stack_fffffffffffffd30,&local_d0);
+         *(byte *)(param_7 + 5) = *(byte *)(param_7 + 5) & 0x7f | (char)local_d0 << 7;
+         if (__ZL11initialized != -1) {
+-          func_0x00019010f8b0(&__ZL11initialized,0,__ZL10init_debugPv);
++          func_0x00019010f8c0(&__ZL11initialized,0,__ZL10init_debugPv);
+         }
+         if ((int)DAT_<addr> != 0) {
+           uVar17 = (**(code **)(*plVar20 + 0xa8))(plVar20);
+@@ -1272,17 +1272,17 @@
+         }
+         iVar14 = *(int *)((long)param_6 + (ulong)*(byte *)(param_6 + 0xd48) * 4 + 0x6cf4);
+         (**(code **)(*plVar20 + 0xa8))(plVar20);
+-        iVar15 = func_0x000190108830();
++        iVar15 = func_0x000190108840();
+         if (iVar14 != iVar15) {
+           uVar18 = *(ulong *)(&__ZN2CA12WindowServerL11layer_valueE +
+                              (ulong)*(byte *)(param_6 + 0xd48) * 8) | uVar18;
+           (**(code **)(*plVar20 + 0xa8))(plVar20);
+-          uVar16 = func_0x000190108830();
++          uVar16 = func_0x000190108840();
+           *(undefined4 *)((long)param_6 + (ulong)*(byte *)(param_6 + 0xd48) * 4 + 0x6cf4) = uVar16;
+         }
+       }
+     }
+-    func_0x00019010c9e0();
++    func_0x00019010c9f0();
+     lVar34 = _CATimeWithHostTime();
+     local_1e8[0x10] = lVar34;
+     local_1e8[0x9e] = uVar18;
+@@ -1293,7 +1293,7 @@
+     local_1a0._0_2_ = (undefined2)uVar17;
+     local_1a0._2_2_ = (undefined2)((ulong)uVar17 >> 0x10);
+     local_1a0._4_4_ = (uint)((ulong)uVar17 >> 0x20);
+-    func_0x00019011d580(param_6[0xc9f],&local_1e0,&local_1a0,1);
++    func_0x00019011d590(param_6[0xc9f],&local_1e0,&local_1a0,1);
+     auVar52._0_8_ = local_1e8[0x10];
+     auVar52._8_8_ = 0;
+     uVar17 = _CAHostTimeWithTime(auVar52);
+@@ -1301,7 +1301,7 @@
+     local_1a0._0_2_ = (undefined2)uVar17;
+     local_1a0._2_2_ = (undefined2)((ulong)uVar17 >> 0x10);
+     local_1a0._4_4_ = (uint)((ulong)uVar17 >> 0x20);
+-    func_0x00019011d580(param_6[0xc9f],&local_1e0,&local_1a0,1);
++    func_0x00019011d590(param_6[0xc9f],&local_1e0,&local_1a0,1);
+     __ZN2CA12WindowServer12IOMFBDisplay36update_contrast_preservation_allowedEv(param_6);
+     if ((local_234 & 1) == 0) {
+       __ZN2CA12WindowServer12IOMFBDisplay15swap_brightnessEv(param_6);
+@@ -1316,10 +1316,10 @@
+       if ((double)local_1e8[0x57] != 0.0) {
+         local_1e0 = (undefined8 *)CONCAT44((int)((double)local_1e8[0x57] * 65536.0),1);
+         puStack_1d8 = (undefined8 *)((ulong)puStack_1d8 & 0xffffffff00000000);
+-        iVar14 = func_0x00019011d560(*local_248,&local_1e0,0xc,1);
++        iVar14 = func_0x00019011d570(*local_248,&local_1e0,0xc,1);
+         if (iVar14 != 0) {
+           if (__ZZ22x_log_get_windowservervE4once != -1) {
+-            func_0x00019010c420(&__ZZ22x_log_get_windowservervE4once,&___block_literal_global_20078)
++            func_0x00019010c430(&__ZZ22x_log_get_windowservervE4once,&___block_literal_global_20078)
+             ;
+           }
+           uVar17 = __ZZ22x_log_get_windowservervE3log;
+@@ -1340,14 +1340,14 @@
+       lVar30 = local_1e8[0x59];
+       uVar18 = local_1e8[0xaf];
+       if (__ZZ10init_iomfbvE4once != -1) {
+-        func_0x00019010c420(&__ZZ10init_iomfbvE4once,&___block_literal_global_16777);
++        func_0x00019010c430(&__ZZ10init_iomfbvE4once,&___block_literal_global_16777);
+       }
+       if (((__ZL31iomfb_swap_set_lfc_timestamps_f != (code *)0x0) &&
+           (iVar14 = (*__ZL31iomfb_swap_set_lfc_timestamps_f)
+                               (*local_248,lVar34,lVar30,uVar18 >> 10 & 1), iVar14 != -0x1ffffd39))
+          && (iVar14 != 0)) {
+         if (__ZZ22x_log_get_windowservervE4once != -1) {
+-          func_0x00019010c420(&__ZZ22x_log_get_windowservervE4once,&___block_literal_global_20078);
++          func_0x00019010c430(&__ZZ22x_log_get_windowservervE4once,&___block_literal_global_20078);
+         }
+         uVar17 = __ZZ22x_log_get_windowservervE3log;
+         iVar15 = func_0x0001900fa0c0(__ZZ22x_log_get_windowservervE3log,0x10);
+@@ -1367,16 +1367,16 @@
+     if ((*(byte *)(param_7 + 5) & 1) == 0) {
+       uVar18 = local_278;
+     }
+-    func_0x00019011d450(param_6[0xc9f],local_268,uVar18 | (ulong)(*(byte *)(param_7 + 5) >> 3) & 2);
++    func_0x00019011d460(param_6[0xc9f],local_268,uVar18 | (ulong)(*(byte *)(param_7 + 5) >> 3) & 2);
+     if (((((local_240[0x5c] & 1) == 0) && (param_6[0xca7] != 0)) &&
+         (iVar14 = __ZN2CA12WindowServer6SILMgr5validEv(), iVar14 != 0)) &&
+        ((double)param_6[0xd55] != 0.0)) {
+-      func_0x00019011d570(*local_248,1);
++      func_0x00019011d580(*local_248,1);
+     }
+     if (local_240[0x22] == 1) {
+-      func_0x00019010d240(param_6 + 0xd06);
++      func_0x00019010d250(param_6 + 0xd06);
+       *(int *)(param_6 + 0xd14) = (int)*local_230;
+-      func_0x00019010d250(param_6 + 0xd06);
++      func_0x00019010d260(param_6 + 0xd06);
+     }
+     local_f0 = local_f0 & 0xffffffffffffff00;
+     param_8 = (int *)__ZN2CA19IOMobileFramebuffer8swap_endEjPb(local_248,(int)*local_230,&local_f0);
+@@ -1387,7 +1387,7 @@
+       __ZN2CA19IOMobileFramebuffer9swap_waitEjj(local_248,0,2);
+       local_1a0._0_2_ = 0;
+       local_1a0._2_2_ = 0;
+-      iVar14 = func_0x00019011d420(param_6[0xca2],&local_1a0);
++      iVar14 = func_0x00019011d430(param_6[0xca2],&local_1a0);
+       if (iVar14 == 0) {
+         *(undefined1 *)(param_6 + 0xca1) = 0;
+       }
+@@ -1416,10 +1416,10 @@
+         local_240[0x11] = 1;
+         __ZN2CA19IOMobileFramebuffer9swap_waitEjj(local_248,(int)*local_230,1);
+         if (((int)param_6[0xc9e] == 0) ||
+-           (iVar14 = func_0x00019011d5f0((int)param_6[0xc9e],&cfstringStruct_1e2d1f620,
++           (iVar14 = func_0x00019011d600((int)param_6[0xc9e],&cfstringStruct_1e2d17290,
+                                          *_DAT_<addr>), iVar14 != 0)) {
+           if (__ZZ22x_log_get_windowservervE4once != -1) {
+-            func_0x00019010c420(&__ZZ22x_log_get_windowservervE4once,&___block_literal_global_20078)
++            func_0x00019010c430(&__ZZ22x_log_get_windowservervE4once,&___block_literal_global_20078)
+             ;
+           }
+           uVar56 = __ZZ22x_log_get_windowservervE3log;
+@@ -1433,9 +1433,9 @@
+         }
+       }
+       if (__ZZ17x_malloc_get_zoneE4once != -1) {
+-        func_0x00019010f8b0(&__ZZ17x_malloc_get_zoneE4once,0,__ZL16malloc_zone_initv);
+-      }
+-      param_8 = (int *)func_0x00019011de60(__ZL11malloc_zone,1,0xe0,&DAT_<addr>);
++        func_0x00019010f8c0(&__ZZ17x_malloc_get_zoneE4once,0,__ZL16malloc_zone_initv);
++      }
++      param_8 = (int *)func_0x00019011de70(__ZL11malloc_zone,1,0xe0,&DAT_<addr>);
+       if (param_8 != (int *)0x0) {
+         piVar31 = param_8 + 0x14;
+         piVar31[0] = 0;
+@@ -1464,7 +1464,7 @@
+         *param_8 = (int)*local_230;
+         if (((long *)puVar37[4] != (long *)0x0) &&
+            (lVar34 = (**(code **)(*(long *)puVar37[4] + 0xa8))(), lVar34 != 0)) {
+-          iVar14 = func_0x000190108830();
++          iVar14 = func_0x000190108840();
+           param_8[0x30] = iVar14;
+         }
+         plVar35 = local_1e8;
+@@ -1518,7 +1518,7 @@
+         local_1a0._0_2_ = 0;
+         local_1a0._2_2_ = 0;
+         local_1a0._4_4_ = 0;
+-        func_0x00019011dda0(&local_1a0,&puStack_198,0);
++        func_0x00019011ddb0(&local_1a0,&puStack_198,0);
+         *(long *)(param_8 + 8) =
+              (long)puStack_198 +
+              (lVar34 - CONCAT44(local_1a0._4_4_,CONCAT22(local_1a0._2_2_,(undefined2)local_1a0)));
+@@ -1531,7 +1531,7 @@
+         local_1a0._0_2_ = 0;
+         local_1a0._2_2_ = 0;
+         local_1a0._4_4_ = 0;
+-        func_0x00019011dda0(&local_1a0,&puStack_198,0);
++        func_0x00019011ddb0(&local_1a0,&puStack_198,0);
+         *(long *)(param_8 + 10) =
+              ((long)puStack_198 -
+              CONCAT44(local_1a0._4_4_,CONCAT22(local_1a0._2_2_,(undefined2)local_1a0))) +
+@@ -1555,11 +1555,11 @@
+       iVar14 = __ZN2CA12WindowServer12IOMFBDisplay14finish_update_EPNS1_4PageEPNS_6Render6UpdateEj
+                          (param_6,param_7,plVar35,local_25c);
+       if (local_240[0x22] == 1) {
+-        lVar34 = func_0x00019010c9f0();
++        lVar34 = func_0x00019010ca00();
+         param_7 = local_d0;
+         puVar37 = &local_1a0;
+         local_d0[6] = lVar34;
+-        func_0x00019010d0a0((long)param_6 + 0x67d4);
++        func_0x00019010d0b0((long)param_6 + 0x67d4);
+         plVar20 = param_6 + 0xcfe;
+         plVar35 = &local_1e0;
+         local_1e0 = auStack_1c0;
+@@ -1610,11 +1610,11 @@
+                               (param_6 + 0xcfb,&local_d0);
+         }
+         param_6[0xcfc] = (long)puVar25;
+-        func_0x00019010d0c0((long)param_6 + 0x67d4);
+-        func_0x00019010d240(param_6 + 0xd06);
++        func_0x00019010d0d0((long)param_6 + 0x67d4);
++        func_0x00019010d250(param_6 + 0xd06);
+         *(undefined4 *)(param_6 + 0xd14) = 0;
+-        func_0x00019010d1d0(param_6 + 0xd0e);
+-        func_0x00019010d250(param_6 + 0xd06);
++        func_0x00019010d1e0(param_6 + 0xd0e);
++        func_0x00019010d260(param_6 + 0xd06);
+       }
+       __ZN2CA12WindowServer12IOMFBDisplay20finish_cursor_updateEv(param_6);
+       if ((int)param_6[0xd5a] != 0) {
+@@ -1630,7 +1630,7 @@
+     }
+     else {
+       if (__ZZ22x_log_get_windowservervE4once != -1) {
+-        func_0x00019010c420(&__ZZ22x_log_get_windowservervE4once,&___block_literal_global_20078);
++        func_0x00019010c430(&__ZZ22x_log_get_windowservervE4once,&___block_literal_global_20078);
+       }
+       uVar56 = __ZZ22x_log_get_windowservervE3log;
+       iVar15 = func_0x0001900fa0c0(__ZZ22x_log_get_windowservervE3log,0x10);
+@@ -1649,14 +1649,14 @@
+       uVar29 = (uint)*(byte *)(param_7 + 5);
+       if ((*(byte *)(param_7 + 5) >> 6 & 1) != 0) {
+         lVar30 = *(long *)(param_7[2] + 0x10);
+-        lVar34 = func_0x0001900beef0(*(undefined8 *)(lVar30 + 0x20));
++        lVar34 = func_0x0001900bef70(*(undefined8 *)(lVar30 + 0x20));
+         __ZN2CA13CASharedEvent14force_completeEybb(lVar30,lVar34 + 1,0,1);
+         uVar29 = *(byte *)(param_7 + 5) & 0xffffffbf;
+         *(char *)(param_7 + 5) = (char)uVar29;
+       }
+       if (uVar29 >> 7 != 0) {
+         lVar30 = *(long *)(*(long *)(param_7[1] + 0x20) + 0x10);
+-        lVar34 = func_0x0001900beef0(*(undefined8 *)(lVar30 + 0x20));
++        lVar34 = func_0x0001900bef70(*(undefined8 *)(lVar30 + 0x20));
+         __ZN2CA13CASharedEvent14force_completeEybb(lVar30,lVar34 + 1,0,1);
+         *(byte *)(param_7 + 5) = *(byte *)(param_7 + 5) & 0x7f;
+       }
+@@ -1666,10 +1666,10 @@
+     }
+ LAB_<addr>:
+     pbVar33 = (byte *)0x66f0;
+-    func_0x00019010d250(param_6 + 0xcde);
++    func_0x00019010d260(param_6 + 0xcde);
+ LAB_<addr>:
+     uVar28 = (uint)pbVar33;
+-    func_0x00019010ccc0(uVar17);
++    func_0x00019010ccd0(uVar17);
+     if (*_DAT_<addr> == local_a8) {
+       return uVar18;
+     }
+@@ -1677,13 +1677,13 @@
+     puVar23 = param_2._0_8_;
+ LAB_<addr>:
+     uVar29 = (uint)uVar18;
+-    func_0x00019010c420(&__ZZ16CADeviceHasNotchE4once,&___block_literal_global_196);
++    func_0x00019010c430(&__ZZ16CADeviceHasNotchE4once,&___block_literal_global_196);
+     param_2._8_8_ = 0;
+     param_2._0_8_ = puVar23;
+ LAB_<addr>:
+     fVar38 = DAT_<addr>;
+     if (__ZZ16CADeviceHasNotchE9has_notch == '\0') {
+-      fVar38 = (float)param_8[0x25b];
++      fVar38 = (float)param_8[0x27b];
+     }
+ LAB_<addr>:
+     dVar39 = param_4 - (double)(int)uVar29;

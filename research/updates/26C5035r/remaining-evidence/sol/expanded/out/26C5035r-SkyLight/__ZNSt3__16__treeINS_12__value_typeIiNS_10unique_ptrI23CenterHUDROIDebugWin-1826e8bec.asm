@@ -1,0 +1,20 @@
+1826e8bec	cbz x0,0x1826e8c38
+1826e8bf0	pacibsp
+1826e8bf4	stp x20,x19,[sp, #-0x20]!
+1826e8bf8	stp x29,x30,[sp, #0x10]
+1826e8bfc	add x29,sp,#0x10
+1826e8c00	mov x19,x0
+1826e8c04	ldr x0,[x19]
+1826e8c08	bl 0x1826e8bec
+1826e8c0c	ldr x20,[x19, #0x8]
+1826e8c10	add x0,x19,#0x28
+1826e8c14	mov x1,#0x0
+1826e8c18	bl 0x1826e8c3c
+1826e8c1c	mov x0,x19
+1826e8c20	bl 0x188080890
+1826e8c24	mov x19,x20
+1826e8c28	cbnz x20,0x1826e8c04
+1826e8c2c	ldp x29,x30,[sp, #0x10]
+1826e8c30	ldp x20,x19,[sp], #0x20
+1826e8c34	autibsp
+1826e8c38	ret

@@ -1,0 +1,2032 @@
+image: HIToolbox
+old: _ProcessInputSourceSwitchEventCandidate @ 0x18f0bb750 size 4008
+new: _ProcessInputSourceSwitchEventCandidate @ 0x18f0c157c size 4008
+kind: data-layout token_delta: 2
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -454,5 +454,5 @@
+ 6b19013f
+ 54000081
+-b943c508
++b945d508
+ 6a28033f
+ 54000101
+@@ -593,5 +593,5 @@
+ 34000068
+ b940a7e8
+-b903cac8
++b905dac8
+ 910273e4
+ aa1303e0
+
+== 26B5112a disassembly (extracted Binaries/HIToolbox) ==
+000000018f0bb750 <_ProcessInputSourceSwitchEventCandidate>:
+18f0bb750:     	pacibsp
+18f0bb754:     	sub	sp, sp, #0x160
+18f0bb758:     	stp	x28, x27, [sp, #0x100]
+18f0bb75c:     	stp	x26, x25, [sp, #0x110]
+18f0bb760:     	stp	x24, x23, [sp, #0x120]
+18f0bb764:     	stp	x22, x21, [sp, #0x130]
+18f0bb768:     	stp	x20, x19, [sp, #0x140]
+18f0bb76c:     	stp	x29, x30, [sp, #0x150]
+18f0bb770:     	add	x29, sp, #0x150
+18f0bb774:     	mov	x19, x0
+18f0bb778:     	mov	w28, #0x207f            ; =8319
+18f0bb77c:     	movk	w28, #0x9f, lsl #16
+18f0bb780:     	stur	wzr, [x29, #-0x94]
+18f0bb784:     	sturh	wzr, [x29, #-0x96]
+18f0bb788:     	sturb	wzr, [x29, #-0x97]
+18f0bb78c:     	stur	wzr, [x29, #-0x9c]
+18f0bb790:     	sturh	wzr, [x29, #-0x9e]
+18f0bb794:     	sturb	wzr, [x29, #-0x9f]
+18f0bb798:     	stur	wzr, [x29, #-0xa4]
+18f0bb79c:     	str	wzr, [sp, #0xa8]
+18f0bb7a0:     	adrp	x8, 0x1eb677000 <__ZZL17UIOptionsAsStringjE2sz+0x380>
+18f0bb7a4:     	ldrb	w8, [x8, #0x3b5]
+18f0bb7a8:     	adrp	x20, 0x1ed944000 <__ZZL14DragAndDropLogvE5sOnce+0x22cc168>
+18f0bb7ac:     	bl	0x18ef801b4 <_OUTLINED_FUNCTION_41>
+18f0bb7b0:     	adrp	x25, 0x1eb677000 <__ZZL17UIOptionsAsStringjE2sz+0x380>
+18f0bb7b4:     	adrp	x21, 0x1eb677000 <__ZZL17UIOptionsAsStringjE2sz+0x380>
+18f0bb7b8:     	cmp	w8, #0x1
+18f0bb7bc:     	b.ne	0x18f0bb7c8 <_ProcessInputSourceSwitchEventCandidate+0x78>
+18f0bb7c0:     	ldr	w27, [x21, #0x3cc]
+18f0bb7c4:     	b	0x18f0bb8d8 <_ProcessInputSourceSwitchEventCandidate+0x188>
+18f0bb7c8:     	stur	wzr, [x29, #-0x60]
+18f0bb7cc:     	movi.2d	v0, #0000000000000000
+18f0bb7d0:     	stp	q0, q0, [x29, #-0x80]
+18f0bb7d4:     	stur	q0, [x29, #-0x90]
+18f0bb7d8:     	sub	x1, x29, #0x90
+18f0bb7dc:     	mov	w0, #0xa4               ; =164
+18f0bb7e0:     	mov	w2, #0x34               ; =52
+18f0bb7e4:     	bl	0x190123120 <_objc_msgSend$zone+0xfec960>
+18f0bb7e8:     	cbz	w0, 0x18f0bb800 <_ProcessInputSourceSwitchEventCandidate+0xb0>
+18f0bb7ec:     	bl	0x18ef7ff0c <_OUTLINED_FUNCTION_8>
+18f0bb7f0:     	b.ne	0x18f0bb824 <_ProcessInputSourceSwitchEventCandidate+0xd4>
+18f0bb7f4:     	ldrb	w0, [x25, #0x3a8]
+18f0bb7f8:     	cbnz	w0, 0x18f0bb830 <_ProcessInputSourceSwitchEventCandidate+0xe0>
+18f0bb7fc:     	b	0x18f0bb840 <_ProcessInputSourceSwitchEventCandidate+0xf0>
+18f0bb800:     	ldur	w8, [x29, #-0x64]
+18f0bb804:     	cmp	w8, #0x1
+18f0bb808:     	b.eq	0x18f0bbd64 <_ProcessInputSourceSwitchEventCandidate+0x614>
+18f0bb80c:     	cmp	w8, #0x3
+18f0bb810:     	b.ne	0x18f0bbd74 <_ProcessInputSourceSwitchEventCandidate+0x624>
+18f0bb814:     	bl	0x18ef7ff0c <_OUTLINED_FUNCTION_8>
+18f0bb818:     	b.ne	0x18f0bbde8 <_ProcessInputSourceSwitchEventCandidate+0x698>
+18f0bb81c:     	ldrb	w0, [x25, #0x3a8]
+18f0bb820:     	b	0x18f0bbdf0 <_ProcessInputSourceSwitchEventCandidate+0x6a0>
+18f0bb824:     	bl	0x18ef7ff64 <_OUTLINED_FUNCTION_13>
+18f0bb828:     	bl	0x18ef7fec4 <_OUTLINED_FUNCTION_4>
+18f0bb82c:     	cbz	w0, 0x18f0bb840 <_ProcessInputSourceSwitchEventCandidate+0xf0>
+18f0bb830:     	adrp	x1, 0x1e2e99000 <_ShowHideProcess+0x1ae047f16>
+18f0bb834:     	add	x1, x1, #0x5c0
+18f0bb838:     	mov	w0, #0x2                ; =2
+18f0bb83c:     	bl	0x19010e4a0 <_objc_msgSend$zone+0xfd7ce0>
+18f0bb840:     	mov	w8, #0x1                ; =1
+18f0bb844:     	strb	w8, [x20, #0xebc]
+18f0bb848:     	adrp	x21, 0x1eb677000 <__ZZL17UIOptionsAsStringjE2sz+0x380>
+18f0bb84c:     	ldrb	w8, [x21, #0x3b6]
+18f0bb850:     	adrp	x22, 0x1eb677000 <__ZZL17UIOptionsAsStringjE2sz+0x380>
+18f0bb854:     	tbnz	w8, #0x0, 0x18f0bb8c0 <_ProcessInputSourceSwitchEventCandidate+0x170>
+18f0bb858:     	adrp	x0, 0x1e2e99000 <_ShowHideProcess+0x1ae047f16>
+18f0bb85c:     	add	x0, x0, #0x5e0
+18f0bb860:     	mov	w23, #0x10              ; =16
+18f0bb864:     	mov	w1, #0x10               ; =16
+18f0bb868:     	bl	0x18ef95e7c <_TBGetNumberPref>
+18f0bb86c:     	ands	w8, w0, w28
+18f0bb870:     	csel	w8, w23, w8, eq
+18f0bb874:     	bl	0x18ef80004 <_OUTLINED_FUNCTION_20>
+18f0bb878:     	stur	w8, [x24, #0x29]
+18f0bb87c:     	ldrb	w8, [x24]
+18f0bb880:     	cmp	w8, #0x1
+18f0bb884:     	b.ne	0x18f0bb894 <_ProcessInputSourceSwitchEventCandidate+0x144>
+18f0bb888:     	ldrb	w0, [x25, #0x3a8]
+18f0bb88c:     	cbnz	w0, 0x18f0bb8a0 <_ProcessInputSourceSwitchEventCandidate+0x150>
+18f0bb890:     	b	0x18f0bb8b8 <_ProcessInputSourceSwitchEventCandidate+0x168>
+18f0bb894:     	bl	0x18ef7ff64 <_OUTLINED_FUNCTION_13>
+18f0bb898:     	bl	0x18ef7fec4 <_OUTLINED_FUNCTION_4>
+18f0bb89c:     	cbz	w0, 0x18f0bb8b8 <_ProcessInputSourceSwitchEventCandidate+0x168>
+18f0bb8a0:     	ldr	w8, [x22, #0x3d0]
+18f0bb8a4:     	str	x8, [sp]
+18f0bb8a8:     	adrp	x1, 0x1e2e99000 <_ShowHideProcess+0x1ae047f16>
+18f0bb8ac:     	add	x1, x1, #0x600
+18f0bb8b0:     	mov	w0, #0x2                ; =2
+18f0bb8b4:     	bl	0x19010e4a0 <_objc_msgSend$zone+0xfd7ce0>
+18f0bb8b8:     	mov	w8, #0x1                ; =1
+18f0bb8bc:     	strb	w8, [x21, #0x3b6]
+18f0bb8c0:     	ldr	w8, [x22, #0x3d0]
+18f0bb8c4:     	and	w27, w8, w28
+18f0bb8c8:     	adrp	x8, 0x1eb677000 <__ZZL17UIOptionsAsStringjE2sz+0x380>
+18f0bb8cc:     	add	x8, x8, #0x3b5
+18f0bb8d0:     	stur	w27, [x8, #0x17]
+18f0bb8d4:     	bl	0x18ef80078 <_OUTLINED_FUNCTION_24>
+18f0bb8d8:     	ldrb	w23, [x20, #0xebc]
+18f0bb8dc:     	adrp	x8, 0x1eb677000 <__ZZL17UIOptionsAsStringjE2sz+0x380>
+18f0bb8e0:     	ldrb	w8, [x8, #0x3b7]
+18f0bb8e4:     	cmp	w8, #0x1
+18f0bb8e8:     	b.ne	0x18f0bb8f8 <_ProcessInputSourceSwitchEventCandidate+0x1a8>
+18f0bb8ec:     	adrp	x8, 0x1eb677000 <__ZZL17UIOptionsAsStringjE2sz+0x380>
+18f0bb8f0:     	ldr	w25, [x8, #0x3d4]
+18f0bb8f4:     	b	0x18f0bba0c <_ProcessInputSourceSwitchEventCandidate+0x2bc>
+18f0bb8f8:     	adrp	x8, 0x1eb677000 <__ZZL17UIOptionsAsStringjE2sz+0x380>
+18f0bb8fc:     	ldrb	w8, [x8, #0x3b8]
+18f0bb900:     	cmp	w8, #0x1
+18f0bb904:     	b.ne	0x18f0bb928 <_ProcessInputSourceSwitchEventCandidate+0x1d8>
+18f0bb908:     	adrp	x8, 0x1eb677000 <__ZZL17UIOptionsAsStringjE2sz+0x380>
+18f0bb90c:     	ldrb	w0, [x8, #0x3b9]
+18f0bb910:     	cbz	w0, 0x18f0bb948 <_ProcessInputSourceSwitchEventCandidate+0x1f8>
+18f0bb914:     	bl	0x18ef7ff0c <_OUTLINED_FUNCTION_8>
+18f0bb918:     	b.ne	0x18f0bb954 <_ProcessInputSourceSwitchEventCandidate+0x204>
+18f0bb91c:     	ldrb	w0, [x25, #0x3a8]
+18f0bb920:     	cbnz	w0, 0x18f0bb960 <_ProcessInputSourceSwitchEventCandidate+0x210>
+18f0bb924:     	b	0x18f0bb970 <_ProcessInputSourceSwitchEventCandidate+0x220>
+18f0bb928:     	adrp	x0, 0x1e2e99000 <_ShowHideProcess+0x1ae047f16>
+18f0bb92c:     	add	x0, x0, #0x640
+18f0bb930:     	mov	w1, #0x0                ; =0
+18f0bb934:     	bl	0x18ef96110 <_TBGetBooleanPref>
+18f0bb938:     	adrp	x8, 0x1eb677000 <__ZZL17UIOptionsAsStringjE2sz+0x380>
+18f0bb93c:     	add	x8, x8, #0x3b8
+18f0bb940:     	bl	0x18ef7feec <_OUTLINED_FUNCTION_6>
+18f0bb944:     	cbnz	w0, 0x18f0bb914 <_ProcessInputSourceSwitchEventCandidate+0x1c4>
+18f0bb948:     	adrp	x20, 0x1eb677000 <__ZZL17UIOptionsAsStringjE2sz+0x380>
+18f0bb94c:     	add	x20, x20, #0x3d4
+18f0bb950:     	b	0x18f0bb9f4 <_ProcessInputSourceSwitchEventCandidate+0x2a4>
+18f0bb954:     	bl	0x18ef7ff64 <_OUTLINED_FUNCTION_13>
+18f0bb958:     	bl	0x18ef7fec4 <_OUTLINED_FUNCTION_4>
+18f0bb95c:     	cbz	w0, 0x18f0bb970 <_ProcessInputSourceSwitchEventCandidate+0x220>
+18f0bb960:     	adrp	x1, 0x1e2e99000 <_ShowHideProcess+0x1ae047f16>
+18f0bb964:     	add	x1, x1, #0x620
+18f0bb968:     	mov	w0, #0x2                ; =2
+18f0bb96c:     	bl	0x19010e4a0 <_objc_msgSend$zone+0xfd7ce0>
+18f0bb970:     	adrp	x20, 0x1eb677000 <__ZZL17UIOptionsAsStringjE2sz+0x380>
+18f0bb974:     	add	x20, x20, #0x3ba
+18f0bb978:     	ldrb	w8, [x20]
+18f0bb97c:     	tbz	w8, #0x0, 0x18f0bb988 <_ProcessInputSourceSwitchEventCandidate+0x238>
+18f0bb980:     	add	x20, x20, #0x1e
+18f0bb984:     	b	0x18f0bb9f4 <_ProcessInputSourceSwitchEventCandidate+0x2a4>
+18f0bb988:     	adrp	x0, 0x1e2e99000 <_ShowHideProcess+0x1ae047f16>
+18f0bb98c:     	add	x0, x0, #0x660
+18f0bb990:     	mov	w21, #0x800000          ; =8388608
+18f0bb994:     	mov	w1, #0x800000           ; =8388608
+18f0bb998:     	bl	0x18ef95e7c <_TBGetNumberPref>
+18f0bb99c:     	ands	w8, w0, w28
+18f0bb9a0:     	csel	w8, w21, w8, eq
+18f0bb9a4:     	bl	0x18ef80004 <_OUTLINED_FUNCTION_20>
+18f0bb9a8:     	stur	w8, [x24, #0x31]
+18f0bb9ac:     	ldrb	w8, [x24]
+18f0bb9b0:     	cmp	w8, #0x1
+18f0bb9b4:     	b.ne	0x18f0bb9c4 <_ProcessInputSourceSwitchEventCandidate+0x274>
+18f0bb9b8:     	ldrb	w0, [x25, #0x3a8]
+18f0bb9bc:     	cbnz	w0, 0x18f0bb9d0 <_ProcessInputSourceSwitchEventCandidate+0x280>
+18f0bb9c0:     	b	0x18f0bb9ec <_ProcessInputSourceSwitchEventCandidate+0x29c>
+18f0bb9c4:     	bl	0x18ef7ff64 <_OUTLINED_FUNCTION_13>
+18f0bb9c8:     	bl	0x18ef7fec4 <_OUTLINED_FUNCTION_4>
+18f0bb9cc:     	cbz	w0, 0x18f0bb9ec <_ProcessInputSourceSwitchEventCandidate+0x29c>
+18f0bb9d0:     	adrp	x8, 0x1eb677000 <__ZZL17UIOptionsAsStringjE2sz+0x380>
+18f0bb9d4:     	ldr	w8, [x8, #0x3d8]
+18f0bb9d8:     	str	x8, [sp]
+18f0bb9dc:     	adrp	x1, 0x1e2e99000 <_ShowHideProcess+0x1ae047f16>
+18f0bb9e0:     	add	x1, x1, #0x680
+18f0bb9e4:     	mov	w0, #0x2                ; =2
+18f0bb9e8:     	bl	0x19010e4a0 <_objc_msgSend$zone+0xfd7ce0>
+18f0bb9ec:     	mov	w8, #0x1                ; =1
+18f0bb9f0:     	strb	w8, [x20], #0x1e
+18f0bb9f4:     	ldr	w8, [x20]
+18f0bb9f8:     	and	w25, w8, w28
+18f0bb9fc:     	adrp	x8, 0x1eb677000 <__ZZL17UIOptionsAsStringjE2sz+0x380>
+18f0bba00:     	add	x8, x8, #0x3b7
+18f0bba04:     	stur	w25, [x8, #0x1d]
+18f0bba08:     	bl	0x18ef80078 <_OUTLINED_FUNCTION_24>
+18f0bba0c:     	adrp	x8, 0x1eb677000 <__ZZL17UIOptionsAsStringjE2sz+0x380>
+18f0bba10:     	ldrb	w8, [x8, #0x3bb]
+18f0bba14:     	cmp	w8, #0x1
+18f0bba18:     	b.ne	0x18f0bba28 <_ProcessInputSourceSwitchEventCandidate+0x2d8>
+18f0bba1c:     	adrp	x8, 0x1eb677000 <__ZZL17UIOptionsAsStringjE2sz+0x380>
+18f0bba20:     	ldr	w26, [x8, #0x3dc]
+18f0bba24:     	b	0x18f0bba84 <_ProcessInputSourceSwitchEventCandidate+0x334>
+18f0bba28:     	adrp	x20, 0x1eb677000 <__ZZL17UIOptionsAsStringjE2sz+0x380>
+18f0bba2c:     	ldrb	w8, [x20, #0x3b2]
+18f0bba30:     	adrp	x21, 0x1ed944000 <__ZZL14DragAndDropLogvE5sOnce+0x22cc168>
+18f0bba34:     	cmp	w8, #0x1
+18f0bba38:     	b.ne	0x18f0bba44 <_ProcessInputSourceSwitchEventCandidate+0x2f4>
+18f0bba3c:     	ldrb	w0, [x21, #0xebb]
+18f0bba40:     	b	0x18f0bba60 <_ProcessInputSourceSwitchEventCandidate+0x310>
+18f0bba44:     	adrp	x0, 0x1e2e99000 <_ShowHideProcess+0x1ae047f16>
+18f0bba48:     	add	x0, x0, #0x180
+18f0bba4c:     	mov	w22, #0x1               ; =1
+18f0bba50:     	mov	w1, #0x1                ; =1
+18f0bba54:     	bl	0x18ef96110 <_TBGetBooleanPref>
+18f0bba58:     	strb	w0, [x21, #0xebb]
+18f0bba5c:     	strb	w22, [x20, #0x3b2]
+18f0bba60:     	adrp	x8, 0x1eb677000 <__ZZL17UIOptionsAsStringjE2sz+0x380>
+18f0bba64:     	add	x8, x8, #0x3bb
+18f0bba68:     	ldur	w9, [x8, #0x21]
+18f0bba6c:     	and	w9, w9, w28
+18f0bba70:     	mov	w10, #0x10000           ; =65536
+18f0bba74:     	cmp	w0, #0x0
+18f0bba78:     	csel	w26, w9, w10, eq
+18f0bba7c:     	stur	w26, [x8, #0x21]
+18f0bba80:     	bl	0x18ef80078 <_OUTLINED_FUNCTION_24>
+18f0bba84:     	str	xzr, [sp, #0xa0]
+18f0bba88:     	cbz	x19, 0x18f0bc3f4 <_ProcessInputSourceSwitchEventCandidate+0xca4>
+18f0bba8c:     	mov	x0, x19
+18f0bba90:     	bl	0x18f08a1cc <_GetEventClass>
+18f0bba94:     	bl	0x18ef7ff9c <_OUTLINED_FUNCTION_15>
+18f0bba98:     	b.ne	0x18f0bc3f4 <_ProcessInputSourceSwitchEventCandidate+0xca4>
+18f0bba9c:     	str	w23, [sp, #0x64]
+18f0bbaa0:     	mov	x0, x19
+18f0bbaa4:     	bl	0x18f08a188 <_GetEventKind>
+18f0bbaa8:     	mov	w23, #-0x2692           ; =-9874
+18f0bbaac:     	cmp	w0, #0x4
+18f0bbab0:     	b.hi	0x18f0bc534 <_ProcessInputSourceSwitchEventCandidate+0xde4>
+18f0bbab4:     	mov	x22, x0
+18f0bbab8:     	mov	w8, #0x1                ; =1
+18f0bbabc:     	lsl	w8, w8, w0
+18f0bbac0:     	mov	w9, #0x16               ; =22
+18f0bbac4:     	tst	w8, w9
+18f0bbac8:     	b.eq	0x18f0bc534 <_ProcessInputSourceSwitchEventCandidate+0xde4>
+18f0bbacc:     	mov	x0, x19
+18f0bbad0:     	bl	0x18f08a23c <_CopyEventCGEvent>
+18f0bbad4:     	mov	x20, x0
+18f0bbad8:     	add	x6, sp, #0xa0
+18f0bbadc:     	mov	x0, x19
+18f0bbae0:     	mov	w1, #0x6f64             ; =28516
+18f0bbae4:     	movk	w1, #0x6b63, lsl #16
+18f0bbae8:     	bl	0x18ef7fe78 <_OUTLINED_FUNCTION_1>
+18f0bbaec:     	add	x6, sp, #0xa4
+18f0bbaf0:     	mov	x0, x19
+18f0bbaf4:     	mov	w1, #0x6f64             ; =28516
+18f0bbaf8:     	movk	w1, #0x6b6d, lsl #16
+18f0bbafc:     	bl	0x18ef7fe78 <_OUTLINED_FUNCTION_1>
+18f0bbb00:     	ldr	w23, [sp, #0xa4]
+18f0bbb04:     	and	w21, w23, #0xfffffbff
+18f0bbb08:     	cbz	x20, 0x18f0bbb28 <_ProcessInputSourceSwitchEventCandidate+0x3d8>
+18f0bbb0c:     	mov	x0, x20
+18f0bbb10:     	bl	0x190104e30 <_objc_msgSend$zone+0xfce670>
+18f0bbb14:     	mov	x23, x0
+18f0bbb18:     	bl	0x18ef7ff0c <_OUTLINED_FUNCTION_8>
+18f0bbb1c:     	b.ne	0x18f0bbb34 <_ProcessInputSourceSwitchEventCandidate+0x3e4>
+18f0bbb20:     	bl	0x18ef80050 <_OUTLINED_FUNCTION_21>
+18f0bbb24:     	b	0x18f0bbb3c <_ProcessInputSourceSwitchEventCandidate+0x3ec>
+18f0bbb28:     	str	xzr, [sp, #0x58]
+18f0bbb2c:     	mov	w28, #0x0               ; =0
+18f0bbb30:     	b	0x18f0bbc34 <_ProcessInputSourceSwitchEventCandidate+0x4e4>
+18f0bbb34:     	bl	0x18ef7ff64 <_OUTLINED_FUNCTION_13>
+18f0bbb38:     	bl	0x18ef7fec4 <_OUTLINED_FUNCTION_4>
+18f0bbb3c:     	and	w24, w23, w28
+18f0bbb40:     	cbz	w0, 0x18f0bbb60 <_ProcessInputSourceSwitchEventCandidate+0x410>
+18f0bbb44:     	str	x24, [sp]
+18f0bbb48:     	adrp	x1, 0x1e2e98000 <_ShowHideProcess+0x1ae046f16>
+18f0bbb4c:     	add	x1, x1, #0x560
+18f0bbb50:     	mov	w0, #0x2                ; =2
+18f0bbb54:     	bl	0x19010e4a0 <_objc_msgSend$zone+0xfd7ce0>
+18f0bbb58:     	bl	0x18ef8005c <_OUTLINED_FUNCTION_22>
+18f0bbb5c:     	b	0x18f0bbb64 <_ProcessInputSourceSwitchEventCandidate+0x414>
+18f0bbb60:     	mov	w8, #0x1                ; =1
+18f0bbb64:     	and	w9, w27, #0x1ffff8
+18f0bbb68:     	and	w9, w9, #0xfff0001f
+18f0bbb6c:     	sub	w10, w28, #0x18
+18f0bbb70:     	tst	w23, #0x100000
+18f0bbb74:     	csel	w10, w28, w10, eq
+18f0bbb78:     	and	w10, w10, w23
+18f0bbb7c:     	cmp	w9, #0x100, lsl #12     ; =0x100000
+18f0bbb80:     	csel	w9, w10, w24, eq
+18f0bbb84:     	mov	w10, #0x2001            ; =8193
+18f0bbb88:     	movk	w10, #0x4, lsl #16
+18f0bbb8c:     	and	w10, w27, w10
+18f0bbb90:     	tst	w9, #0x40000
+18f0bbb94:     	mov	w11, #0x7e              ; =126
+18f0bbb98:     	movk	w11, #0x9e, lsl #16
+18f0bbb9c:     	mov	w12, #0x207f            ; =8319
+18f0bbba0:     	movk	w12, #0x9e, lsl #16
+18f0bbba4:     	csel	w11, w12, w11, eq
+18f0bbba8:     	cmp	w10, #0x40, lsl #12     ; =0x40000
+18f0bbbac:     	csel	w10, w11, w12, eq
+18f0bbbb0:     	and	w11, w27, #0x3fffe
+18f0bbbb4:     	and	w11, w11, #0xfffe0007
+18f0bbbb8:     	sub	w13, w12, #0x6
+18f0bbbbc:     	tst	w9, #0x20000
+18f0bbbc0:     	csel	w13, w12, w13, eq
+18f0bbbc4:     	cmp	w11, #0x20, lsl #12     ; =0x20000
+18f0bbbc8:     	csel	w11, w13, w12, eq
+18f0bbbcc:     	and	w13, w27, #0xfffe0
+18f0bbbd0:     	and	w13, w13, #0xfff8007f
+18f0bbbd4:     	sub	w14, w12, #0x60
+18f0bbbd8:     	tst	w9, #0x80000
+18f0bbbdc:     	csel	w14, w12, w14, eq
+18f0bbbe0:     	cmp	w13, #0x80, lsl #12     ; =0x80000
+18f0bbbe4:     	csel	w12, w14, w12, eq
+18f0bbbe8:     	and	w23, w11, w10
+18f0bbbec:     	and	w24, w12, w9
+18f0bbbf0:     	cbz	w8, 0x18f0bbbfc <_ProcessInputSourceSwitchEventCandidate+0x4ac>
+18f0bbbf4:     	bl	0x18ef80050 <_OUTLINED_FUNCTION_21>
+18f0bbbf8:     	b	0x18f0bbc04 <_ProcessInputSourceSwitchEventCandidate+0x4b4>
+18f0bbbfc:     	bl	0x18ef7ff64 <_OUTLINED_FUNCTION_13>
+18f0bbc00:     	bl	0x18ef7fed4 <_OUTLINED_FUNCTION_5>
+18f0bbc04:     	and	w23, w23, w24
+18f0bbc08:     	cbz	w0, 0x18f0bbc20 <_ProcessInputSourceSwitchEventCandidate+0x4d0>
+18f0bbc0c:     	str	x23, [sp]
+18f0bbc10:     	adrp	x1, 0x1e2e98000 <_ShowHideProcess+0x1ae046f16>
+18f0bbc14:     	add	x1, x1, #0x580
+18f0bbc18:     	mov	w0, #0x2                ; =2
+18f0bbc1c:     	bl	0x19010e4a0 <_objc_msgSend$zone+0xfd7ce0>
+18f0bbc20:     	str	x23, [sp, #0x58]
+18f0bbc24:     	ldr	w23, [sp, #0xa4]
+18f0bbc28:     	mov	x0, x20
+18f0bbc2c:     	bl	0x190104e30 <_objc_msgSend$zone+0xfce670>
+18f0bbc30:     	and	w28, w0, w28
+18f0bbc34:     	sub	x1, x29, #0x94
+18f0bbc38:     	sub	x2, x29, #0x96
+18f0bbc3c:     	sub	x3, x29, #0xa4
+18f0bbc40:     	sub	x4, x29, #0x97
+18f0bbc44:     	mov	w0, #0x3c               ; =60
+18f0bbc48:     	bl	0x18f085af0 <__GetSymbolicHotKeyValue2>
+18f0bbc4c:     	ldur	w8, [x29, #-0xa4]
+18f0bbc50:     	mov	w24, #0x1900            ; =6400
+18f0bbc54:     	and	w8, w8, w24
+18f0bbc58:     	stur	w8, [x29, #-0xa4]
+18f0bbc5c:     	sub	x1, x29, #0x9c
+18f0bbc60:     	sub	x2, x29, #0x9e
+18f0bbc64:     	add	x3, sp, #0xa8
+18f0bbc68:     	sub	x4, x29, #0x9f
+18f0bbc6c:     	mov	w0, #0x3d               ; =61
+18f0bbc70:     	bl	0x18f085af0 <__GetSymbolicHotKeyValue2>
+18f0bbc74:     	ldr	w8, [sp, #0xa8]
+18f0bbc78:     	and	w8, w8, w24
+18f0bbc7c:     	str	w8, [sp, #0xa8]
+18f0bbc80:     	adrp	x24, 0x1eb677000 <__ZZL17UIOptionsAsStringjE2sz+0x380>
+18f0bbc84:     	cmp	w22, #0x4
+18f0bbc88:     	b.eq	0x18f0bbd7c <_ProcessInputSourceSwitchEventCandidate+0x62c>
+18f0bbc8c:     	mov	w0, #0x1                ; =1
+18f0bbc90:     	mov	x1, x21
+18f0bbc94:     	mov	x2, x19
+18f0bbc98:     	mov	w3, #0x0                ; =0
+18f0bbc9c:     	bl	0x18ef7bba4 <_TSMAdjustDoubleTapAction>
+18f0bbca0:     	mov	w0, #0x1                ; =1
+18f0bbca4:     	bl	0x18ef801d8 <_OUTLINED_FUNCTION_43>
+18f0bbca8:     	cmp	w22, #0x2
+18f0bbcac:     	b.eq	0x18f0bbd24 <_ProcessInputSourceSwitchEventCandidate+0x5d4>
+18f0bbcb0:     	cmp	w22, #0x1
+18f0bbcb4:     	b.ne	0x18f0bc524 <_ProcessInputSourceSwitchEventCandidate+0xdd4>
+18f0bbcb8:     	mov	x0, x19
+18f0bbcbc:     	bl	0x18f0bc6f8 <_ProcessInputSourceAnalytic>
+18f0bbcc0:     	stur	wzr, [x29, #-0x90]
+18f0bbcc4:     	strb	wzr, [sp, #0x9c]
+18f0bbcc8:     	sub	x1, x29, #0x90
+18f0bbccc:     	add	x2, sp, #0x9c
+18f0bbcd0:     	mov	x0, x19
+18f0bbcd4:     	bl	0x18eef95a0 <__IsSymbolicHotKeyEvent>
+18f0bbcd8:     	cbz	w0, 0x18f0bbe54 <_ProcessInputSourceSwitchEventCandidate+0x704>
+18f0bbcdc:     	ldrb	w8, [sp, #0x9c]
+18f0bbce0:     	cbz	w8, 0x18f0bbe54 <_ProcessInputSourceSwitchEventCandidate+0x704>
+18f0bbce4:     	ldur	w8, [x29, #-0x90]
+18f0bbce8:     	cmp	w8, #0x3d
+18f0bbcec:     	b.eq	0x18f0bc33c <_ProcessInputSourceSwitchEventCandidate+0xbec>
+18f0bbcf0:     	cmp	w8, #0x3c
+18f0bbcf4:     	b.ne	0x18f0bbe54 <_ProcessInputSourceSwitchEventCandidate+0x704>
+18f0bbcf8:     	ldr	x0, [x24, #0x400]
+18f0bbcfc:     	cbnz	x0, 0x18f0bbd10 <_ProcessInputSourceSwitchEventCandidate+0x5c0>
+18f0bbd00:     	mov	w0, #0x2                ; =2
+18f0bbd04:     	bl	0x18ef7cda0 <_InitInputSourceSwitchContext>
+18f0bbd08:     	ldr	x0, [x24, #0x400]
+18f0bbd0c:     	cbz	x0, 0x18f0bc3f4 <_ProcessInputSourceSwitchEventCandidate+0xca4>
+18f0bbd10:     	bl	0x18f0bca6c <_ShowNextInputSource>
+18f0bbd14:     	ldur	w8, [x29, #-0xa4]
+18f0bbd18:     	cbz	w8, 0x18f0bc360 <_ProcessInputSourceSwitchEventCandidate+0xc10>
+18f0bbd1c:     	mov	x23, x0
+18f0bbd20:     	b	0x18f0bc528 <_ProcessInputSourceSwitchEventCandidate+0xdd8>
+18f0bbd24:     	ldr	w8, [sp, #0xa0]
+18f0bbd28:     	cmp	w8, #0x68
+18f0bbd2c:     	b.eq	0x18f0bbd38 <_ProcessInputSourceSwitchEventCandidate+0x5e8>
+18f0bbd30:     	cmp	w8, #0x66
+18f0bbd34:     	b.ne	0x18f0bc524 <_ProcessInputSourceSwitchEventCandidate+0xdd4>
+18f0bbd38:     	mov	w0, #0x1                ; =1
+18f0bbd3c:     	bl	0x18ef2722c <_CopyKeyboardInputSourceRefForScript>
+18f0bbd40:     	cbz	x0, 0x18f0bc2d0 <_ProcessInputSourceSwitchEventCandidate+0xb80>
+18f0bbd44:     	mov	x19, x0
+18f0bbd48:     	ldr	w1, [sp, #0xa0]
+18f0bbd4c:     	mov	w0, #0x2                ; =2
+18f0bbd50:     	bl	0x18ef275b4 <_ProcessKanaEisuKey>
+18f0bbd54:     	mov	x23, x0
+18f0bbd58:     	mov	x0, x19
+18f0bbd5c:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfc1bb0>
+18f0bbd60:     	b	0x18f0bc528 <_ProcessInputSourceSwitchEventCandidate+0xdd8>
+18f0bbd64:     	bl	0x18ef7ff0c <_OUTLINED_FUNCTION_8>
+18f0bbd68:     	b.ne	0x18f0bbe1c <_ProcessInputSourceSwitchEventCandidate+0x6cc>
+18f0bbd6c:     	ldrb	w0, [x25, #0x3a8]
+18f0bbd70:     	b	0x18f0bbe24 <_ProcessInputSourceSwitchEventCandidate+0x6d4>
+18f0bbd74:     	ldr	w8, [x21, #0x3cc]
+18f0bbd78:     	b	0x18f0bb8c4 <_ProcessInputSourceSwitchEventCandidate+0x174>
+18f0bbd7c:     	str	x28, [sp, #0x40]
+18f0bbd80:     	mov	x0, x19
+18f0bbd84:     	bl	0x18f0bc6f8 <_ProcessInputSourceAnalytic>
+18f0bbd88:     	adrp	x8, 0x1eb677000 <__ZZL17UIOptionsAsStringjE2sz+0x380>
+18f0bbd8c:     	ldr	x8, [x8, #0x3e0]
+18f0bbd90:     	str	x8, [sp, #0x48]
+18f0bbd94:     	mov	w8, #0x1                ; =1
+18f0bbd98:     	str	w8, [sp, #0x9c]
+18f0bbd9c:     	add	x6, sp, #0x9c
+18f0bbda0:     	mov	x0, x19
+18f0bbda4:     	mov	w1, #0x6c70             ; =27760
+18f0bbda8:     	movk	w1, #0x7461, lsl #16
+18f0bbdac:     	bl	0x18ef7fe78 <_OUTLINED_FUNCTION_1>
+18f0bbdb0:     	mov	x28, x0
+18f0bbdb4:     	adrp	x8, 0x1eb677000 <__ZZL17UIOptionsAsStringjE2sz+0x380>
+18f0bbdb8:     	ldr	x9, [sp, #0x58]
+18f0bbdbc:     	cmp	w9, w27
+18f0bbdc0:     	b.ne	0x18f0bbdd0 <_ProcessInputSourceSwitchEventCandidate+0x680>
+18f0bbdc4:     	ldr	w9, [x8, #0x3c4]
+18f0bbdc8:     	bics	wzr, w27, w9
+18f0bbdcc:     	b.ne	0x18f0bbeec <_ProcessInputSourceSwitchEventCandidate+0x79c>
+18f0bbdd0:     	cmp	w21, #0x0
+18f0bbdd4:     	cset	w9, eq
+18f0bbdd8:     	adrp	x10, 0x1eb677000 <__ZZL17UIOptionsAsStringjE2sz+0x380>
+18f0bbddc:     	ldrb	w10, [x10, #0x399]
+18f0bbde0:     	and	w9, w9, w10
+18f0bbde4:     	b	0x18f0bbef0 <_ProcessInputSourceSwitchEventCandidate+0x7a0>
+18f0bbde8:     	bl	0x18ef7ff64 <_OUTLINED_FUNCTION_13>
+18f0bbdec:     	bl	0x18ef7fec4 <_OUTLINED_FUNCTION_4>
+18f0bbdf0:     	cbz	w0, 0x18f0bbe0c <_ProcessInputSourceSwitchEventCandidate+0x6bc>
+18f0bbdf4:     	ldp	w8, w9, [x29, #-0x8c]
+18f0bbdf8:     	stp	x8, x9, [sp]
+18f0bbdfc:     	adrp	x1, 0x1e2e99000 <_ShowHideProcess+0x1ae047f16>
+18f0bbe00:     	add	x1, x1, #0x580
+18f0bbe04:     	mov	w0, #0x2                ; =2
+18f0bbe08:     	bl	0x19010e4a0 <_objc_msgSend$zone+0xfd7ce0>
+18f0bbe0c:     	mov	w8, #0x1                ; =1
+18f0bbe10:     	strb	w8, [x20, #0xebc]
+18f0bbe14:     	ldur	w8, [x29, #-0x88]
+18f0bbe18:     	b	0x18f0bb8c4 <_ProcessInputSourceSwitchEventCandidate+0x174>
+18f0bbe1c:     	bl	0x18ef7ff64 <_OUTLINED_FUNCTION_13>
+18f0bbe20:     	bl	0x18ef7fec4 <_OUTLINED_FUNCTION_4>
+18f0bbe24:     	cbz	w0, 0x18f0bbe48 <_ProcessInputSourceSwitchEventCandidate+0x6f8>
+18f0bbe28:     	ldp	w8, w9, [x29, #-0x8c]
+18f0bbe2c:     	ldur	w10, [x29, #-0x84]
+18f0bbe30:     	stp	x9, x10, [sp, #0x8]
+18f0bbe34:     	str	x8, [sp]
+18f0bbe38:     	adrp	x1, 0x1e2e99000 <_ShowHideProcess+0x1ae047f16>
+18f0bbe3c:     	add	x1, x1, #0x5a0
+18f0bbe40:     	mov	w0, #0x2                ; =2
+18f0bbe44:     	bl	0x19010e4a0 <_objc_msgSend$zone+0xfd7ce0>
+18f0bbe48:     	strb	wzr, [x20, #0xebc]
+18f0bbe4c:     	ldur	w8, [x29, #-0x84]
+18f0bbe50:     	b	0x18f0bb8c4 <_ProcessInputSourceSwitchEventCandidate+0x174>
+18f0bbe54:     	ldr	w8, [sp, #0xa0]
+18f0bbe58:     	cmp	w8, #0x68
+18f0bbe5c:     	b.eq	0x18f0bbe68 <_ProcessInputSourceSwitchEventCandidate+0x718>
+18f0bbe60:     	cmp	w8, #0x66
+18f0bbe64:     	b.ne	0x18f0bc524 <_ProcessInputSourceSwitchEventCandidate+0xdd4>
+18f0bbe68:     	mov	w0, #0x1                ; =1
+18f0bbe6c:     	bl	0x18ef2722c <_CopyKeyboardInputSourceRefForScript>
+18f0bbe70:     	mov	x21, x0
+18f0bbe74:     	ldr	w8, [sp, #0xa0]
+18f0bbe78:     	cmp	w8, #0x68
+18f0bbe7c:     	b.ne	0x18f0bc190 <_ProcessInputSourceSwitchEventCandidate+0xa40>
+18f0bbe80:     	cbz	x21, 0x18f0bc2d0 <_ProcessInputSourceSwitchEventCandidate+0xb80>
+18f0bbe84:     	adrp	x1, 0x1e2e8f000 <_ShowHideProcess+0x1ae03df16>
+18f0bbe88:     	add	x1, x1, #0xca0
+18f0bbe8c:     	mov	x0, x21
+18f0bbe90:     	bl	0x18f091b94 <_TSMGetInputSourceProperty>
+18f0bbe94:     	cbz	x0, 0x18f0bc3e8 <_ProcessInputSourceSwitchEventCandidate+0xc98>
+18f0bbe98:     	bl	0x1900f8160 <_objc_msgSend$zone+0xfc19a0>
+18f0bbe9c:     	cbz	w0, 0x18f0bc3e8 <_ProcessInputSourceSwitchEventCandidate+0xc98>
+18f0bbea0:     	bl	0x18ef800f0 <_OUTLINED_FUNCTION_31>
+18f0bbea4:     	ldr	x0, [x8]
+18f0bbea8:     	mov	w1, #0x6973             ; =26995
+18f0bbeac:     	movk	w1, #0x656e, lsl #16
+18f0bbeb0:     	bl	0x18f0c0e04 <_CopyTSMDocumentCFTypeProperty>
+18f0bbeb4:     	cbz	x0, 0x18f0bc194 <_ProcessInputSourceSwitchEventCandidate+0xa44>
+18f0bbeb8:     	mov	x22, x0
+18f0bbebc:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfc1940>
+18f0bbec0:     	mov	x2, x0
+18f0bbec4:     	mov	x0, x22
+18f0bbec8:     	mov	x1, #0x0                ; =0
+18f0bbecc:     	mov	x3, x21
+18f0bbed0:     	bl	0x1900f80b0 <_objc_msgSend$zone+0xfc18f0>
+18f0bbed4:     	mov	x23, x0
+18f0bbed8:     	mov	x0, x22
+18f0bbedc:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfc1bb0>
+18f0bbee0:     	cmp	w23, #0x0
+18f0bbee4:     	cset	w8, ne
+18f0bbee8:     	b	0x18f0bc198 <_ProcessInputSourceSwitchEventCandidate+0xa48>
+18f0bbeec:     	mov	w9, #0x1                ; =1
+18f0bbef0:     	str	w9, [sp, #0x38]
+18f0bbef4:     	bl	0x18ef801b4 <_OUTLINED_FUNCTION_41>
+18f0bbef8:     	ldr	x9, [sp, #0x58]
+18f0bbefc:     	cmp	w9, w25
+18f0bbf00:     	b.ne	0x18f0bbf10 <_ProcessInputSourceSwitchEventCandidate+0x7c0>
+18f0bbf04:     	ldr	w8, [x8, #0x3c4]
+18f0bbf08:     	bics	wzr, w25, w8
+18f0bbf0c:     	b.ne	0x18f0bbf2c <_ProcessInputSourceSwitchEventCandidate+0x7dc>
+18f0bbf10:     	cmp	w21, #0x0
+18f0bbf14:     	adrp	x8, 0x1eb677000 <__ZZL17UIOptionsAsStringjE2sz+0x380>
+18f0bbf18:     	ldrb	w8, [x8, #0x39a]
+18f0bbf1c:     	and	w8, w8, #0xff
+18f0bbf20:     	ccmp	w8, #0x1, #0x0, eq
+18f0bbf24:     	cset	w8, eq
+18f0bbf28:     	b	0x18f0bbf30 <_ProcessInputSourceSwitchEventCandidate+0x7e0>
+18f0bbf2c:     	mov	w8, #0x1                ; =1
+18f0bbf30:     	str	w8, [sp, #0x3c]
+18f0bbf34:     	mov	w25, #0x1               ; =1
+18f0bbf38:     	strb	w25, [sp, #0x98]
+18f0bbf3c:     	strb	w25, [sp, #0x94]
+18f0bbf40:     	bl	0x18ef8020c <_OUTLINED_FUNCTION_45>
+18f0bbf44:     	str	x0, [sp, #0x50]
+18f0bbf48:     	adrp	x8, 0x1eb677000 <__ZZL17UIOptionsAsStringjE2sz+0x380>
+18f0bbf4c:     	ldrb	w8, [x8, #0x3ab]
+18f0bbf50:     	adrp	x22, 0x1eb677000 <__ZZL17UIOptionsAsStringjE2sz+0x380>
+18f0bbf54:     	add	x22, x22, #0x3ab
+18f0bbf58:     	adrp	x9, 0x1eb677000 <__ZZL17UIOptionsAsStringjE2sz+0x380>
+18f0bbf5c:     	cmp	w8, #0x1
+18f0bbf60:     	b.ne	0x18f0bbf6c <_ProcessInputSourceSwitchEventCandidate+0x81c>
+18f0bbf64:     	ldrb	w0, [x9, #0x3ac]
+18f0bbf68:     	b	0x18f0bbf78 <_ProcessInputSourceSwitchEventCandidate+0x828>
+18f0bbf6c:     	bl	0x18ef7ffac <_OUTLINED_FUNCTION_16>
+18f0bbf70:     	strb	w0, [x22, #0x1]
+18f0bbf74:     	strb	w25, [x22]
+18f0bbf78:     	adrp	x22, 0x1eb677000 <__ZZL17UIOptionsAsStringjE2sz+0x380>
+18f0bbf7c:     	cbz	w0, 0x18f0bbfd8 <_ProcessInputSourceSwitchEventCandidate+0x888>
+18f0bbf80:     	ldr	x8, [sp, #0x40]
+18f0bbf84:     	stp	x23, x8, [sp]
+18f0bbf88:     	adrp	x1, 0x1e2e98000 <_ShowHideProcess+0x1ae046f16>
+18f0bbf8c:     	add	x1, x1, #0x5c0
+18f0bbf90:     	mov	w0, #0x2                ; =2
+18f0bbf94:     	bl	0x19010e4a0 <_objc_msgSend$zone+0xfd7ce0>
+18f0bbf98:     	ldrb	w24, [sp, #0x98]
+18f0bbf9c:     	ldrb	w25, [sp, #0x94]
+18f0bbfa0:     	adrp	x8, 0x1eb677000 <__ZZL17UIOptionsAsStringjE2sz+0x380>
+18f0bbfa4:     	ldr	w22, [x8, #0x3c8]
+18f0bbfa8:     	bl	0x18ef18a24 <__ISGetCapsLockModifierState>
+18f0bbfac:     	stp	x25, x0, [sp, #0x20]
+18f0bbfb0:     	stp	x22, x24, [sp, #0x10]
+18f0bbfb4:     	bl	0x18ef801b4 <_OUTLINED_FUNCTION_41>
+18f0bbfb8:     	adrp	x22, 0x1eb677000 <__ZZL17UIOptionsAsStringjE2sz+0x380>
+18f0bbfbc:     	mov	w8, #0x1                ; =1
+18f0bbfc0:     	ldr	x9, [sp, #0x50]
+18f0bbfc4:     	stp	x8, x9, [sp]
+18f0bbfc8:     	adrp	x1, 0x1e2e98000 <_ShowHideProcess+0x1ae046f16>
+18f0bbfcc:     	add	x1, x1, #0x5e0
+18f0bbfd0:     	mov	w0, #0x2                ; =2
+18f0bbfd4:     	bl	0x19010e4a0 <_objc_msgSend$zone+0xfd7ce0>
+18f0bbfd8:     	bl	0x18ef1830c <_TISIsRomanSwitchEnabled>
+18f0bbfdc:     	cbz	w0, 0x18f0bc0b8 <_ProcessInputSourceSwitchEventCandidate+0x968>
+18f0bbfe0:     	ldr	x9, [sp, #0x48]
+18f0bbfe4:     	cbz	x9, 0x18f0bc04c <_ProcessInputSourceSwitchEventCandidate+0x8fc>
+18f0bbfe8:     	ldrb	w8, [x9, #0x1d]
+18f0bbfec:     	cbnz	w8, 0x18f0bc080 <_ProcessInputSourceSwitchEventCandidate+0x930>
+18f0bbff0:     	ldr	w9, [sp, #0xa4]
+18f0bbff4:     	adrp	x8, 0x1eb677000 <__ZZL17UIOptionsAsStringjE2sz+0x380>
+18f0bbff8:     	cbz	w9, 0x18f0bc374 <_ProcessInputSourceSwitchEventCandidate+0xc24>
+18f0bbffc:     	cmp	w9, #0x400
+18f0bc000:     	b.ne	0x18f0bc0b8 <_ProcessInputSourceSwitchEventCandidate+0x968>
+18f0bc004:     	ldrb	w9, [sp, #0x98]
+18f0bc008:     	cbz	w9, 0x18f0bc0b8 <_ProcessInputSourceSwitchEventCandidate+0x968>
+18f0bc00c:     	ldrb	w8, [x8, #0x3c9]
+18f0bc010:     	tbnz	w8, #0x2, 0x18f0bc0b8 <_ProcessInputSourceSwitchEventCandidate+0x968>
+18f0bc014:     	bl	0x18ef18a24 <__ISGetCapsLockModifierState>
+18f0bc018:     	cmp	w0, #0x1
+18f0bc01c:     	b.eq	0x18f0bc0b8 <_ProcessInputSourceSwitchEventCandidate+0x968>
+18f0bc020:     	str	w28, [sp, #0x48]
+18f0bc024:     	ldr	w8, [sp, #0xa4]
+18f0bc028:     	and	w25, w8, #0x1f00
+18f0bc02c:     	cmp	w25, #0x400
+18f0bc030:     	cset	w0, eq
+18f0bc034:     	bl	0x18ef18db0 <__ISSetPhysicalKeyboardCapsLockState>
+18f0bc038:     	mov	x22, x0
+18f0bc03c:     	bl	0x18ef7ff54 <_OUTLINED_FUNCTION_12>
+18f0bc040:     	b.ne	0x18f0bc670 <_ProcessInputSourceSwitchEventCandidate+0xf20>
+18f0bc044:     	bl	0x18ef80128 <_OUTLINED_FUNCTION_34>
+18f0bc048:     	b	0x18f0bc678 <_ProcessInputSourceSwitchEventCandidate+0xf28>
+18f0bc04c:     	adrp	x24, 0x1eb677000 <__ZZL17UIOptionsAsStringjE2sz+0x380>
+18f0bc050:     	ldr	x0, [x24, #0x418]
+18f0bc054:     	cbz	x0, 0x18f0bc060 <_ProcessInputSourceSwitchEventCandidate+0x910>
+18f0bc058:     	bl	0x18f089fa8 <_ReleaseEvent>
+18f0bc05c:     	str	xzr, [x24, #0x418]
+18f0bc060:     	mov	x0, x19
+18f0bc064:     	bl	0x18ef039fc <_CopyEvent>
+18f0bc068:     	adrp	x8, 0x1eb677000 <__ZZL17UIOptionsAsStringjE2sz+0x380>
+18f0bc06c:     	add	x8, x8, #0x3b3
+18f0bc070:     	stur	x0, [x8, #0x65]
+18f0bc074:     	bl	0x18ef80078 <_OUTLINED_FUNCTION_24>
+18f0bc078:     	bl	0x18ef801b4 <_OUTLINED_FUNCTION_41>
+18f0bc07c:     	ldr	x9, [sp, #0x48]
+18f0bc080:     	bl	0x18ef7ff54 <_OUTLINED_FUNCTION_12>
+18f0bc084:     	b.ne	0x18f0bc090 <_ProcessInputSourceSwitchEventCandidate+0x940>
+18f0bc088:     	bl	0x18ef80128 <_OUTLINED_FUNCTION_34>
+18f0bc08c:     	b	0x18f0bc09c <_ProcessInputSourceSwitchEventCandidate+0x94c>
+18f0bc090:     	bl	0x18ef7ffac <_OUTLINED_FUNCTION_16>
+18f0bc094:     	bl	0x18ef7fe9c <_OUTLINED_FUNCTION_2>
+18f0bc098:     	ldr	x9, [sp, #0x48]
+18f0bc09c:     	cbz	w0, 0x18f0bc0b4 <_ProcessInputSourceSwitchEventCandidate+0x964>
+18f0bc0a0:     	stp	x9, xzr, [sp]
+18f0bc0a4:     	adrp	x1, 0x1e2e98000 <_ShowHideProcess+0x1ae046f16>
+18f0bc0a8:     	add	x1, x1, #0x600
+18f0bc0ac:     	mov	w0, #0x2                ; =2
+18f0bc0b0:     	bl	0x19010e4a0 <_objc_msgSend$zone+0xfd7ce0>
+18f0bc0b4:     	str	xzr, [sp, #0x50]
+18f0bc0b8:     	ldr	w8, [sp, #0xa4]
+18f0bc0bc:     	mov	w9, #0x1900             ; =6400
+18f0bc0c0:     	and	w8, w8, w9
+18f0bc0c4:     	ldur	w9, [x29, #-0xa4]
+18f0bc0c8:     	adrp	x10, 0x1eb677000 <__ZZL17UIOptionsAsStringjE2sz+0x380>
+18f0bc0cc:     	ldr	x0, [x10, #0x400]
+18f0bc0d0:     	bl	0x18ef80264 <_OUTLINED_FUNCTION_49>
+18f0bc0d4:     	cmp	w8, w9
+18f0bc0d8:     	b.ne	0x18f0bc0f4 <_ProcessInputSourceSwitchEventCandidate+0x9a4>
+18f0bc0dc:     	cbz	x0, 0x18f0bc0f4 <_ProcessInputSourceSwitchEventCandidate+0x9a4>
+18f0bc0e0:     	ldr	w8, [x0]
+18f0bc0e4:     	cmp	w8, #0x1
+18f0bc0e8:     	b.ne	0x18f0bc14c <_ProcessInputSourceSwitchEventCandidate+0x9fc>
+18f0bc0ec:     	mov	w8, #0x2                ; =2
+18f0bc0f0:     	b	0x18f0bc114 <_ProcessInputSourceSwitchEventCandidate+0x9c4>
+18f0bc0f4:     	ldr	w10, [sp, #0xa8]
+18f0bc0f8:     	cmp	w8, w10
+18f0bc0fc:     	b.ne	0x18f0bc11c <_ProcessInputSourceSwitchEventCandidate+0x9cc>
+18f0bc100:     	cbz	x0, 0x18f0bc11c <_ProcessInputSourceSwitchEventCandidate+0x9cc>
+18f0bc104:     	ldr	w8, [x0]
+18f0bc108:     	cmp	w8, #0x2
+18f0bc10c:     	b.ne	0x18f0bc14c <_ProcessInputSourceSwitchEventCandidate+0x9fc>
+18f0bc110:     	mov	w8, #0x1                ; =1
+18f0bc114:     	str	w8, [x0]
+18f0bc118:     	b	0x18f0bc14c <_ProcessInputSourceSwitchEventCandidate+0x9fc>
+18f0bc11c:     	cbz	x0, 0x18f0bc2d8 <_ProcessInputSourceSwitchEventCandidate+0xb88>
+18f0bc120:     	tst	w8, w9
+18f0bc124:     	adrp	x24, 0x1eb677000 <__ZZL17UIOptionsAsStringjE2sz+0x380>
+18f0bc128:     	b.ne	0x18f0bc138 <_ProcessInputSourceSwitchEventCandidate+0x9e8>
+18f0bc12c:     	ldr	w9, [x0]
+18f0bc130:     	cmp	w9, #0x2
+18f0bc134:     	b.eq	0x18f0bc558 <_ProcessInputSourceSwitchEventCandidate+0xe08>
+18f0bc138:     	tst	w10, w8
+18f0bc13c:     	b.ne	0x18f0bc14c <_ProcessInputSourceSwitchEventCandidate+0x9fc>
+18f0bc140:     	ldr	w8, [x0]
+18f0bc144:     	cmp	w8, #0x1
+18f0bc148:     	b.eq	0x18f0bc558 <_ProcessInputSourceSwitchEventCandidate+0xe08>
+18f0bc14c:     	mov	w23, #-0x2692           ; =-9874
+18f0bc150:     	bl	0x18ef8024c <_OUTLINED_FUNCTION_47>
+18f0bc154:     	b.ne	0x18f0bc528 <_ProcessInputSourceSwitchEventCandidate+0xdd8>
+18f0bc158:     	ldr	x8, [sp, #0x58]
+18f0bc15c:     	stp	w21, w8, [x25]
+18f0bc160:     	ldrb	w8, [sp, #0x98]
+18f0bc164:     	cbz	w8, 0x18f0bc170 <_ProcessInputSourceSwitchEventCandidate+0xa20>
+18f0bc168:     	ldr	w8, [sp, #0xa4]
+18f0bc16c:     	str	w8, [x22, #0x3c8]
+18f0bc170:     	add	x4, sp, #0x9c
+18f0bc174:     	mov	x0, x19
+18f0bc178:     	mov	w1, #0x6c70             ; =27760
+18f0bc17c:     	movk	w1, #0x7461, lsl #16
+18f0bc180:     	bl	0x18ef7ffc8 <_OUTLINED_FUNCTION_17>
+18f0bc184:     	mov	w3, #0x4                ; =4
+18f0bc188:     	bl	0x18f08a2f4 <_SetEventParameter>
+18f0bc18c:     	b	0x18f0bc528 <_ProcessInputSourceSwitchEventCandidate+0xdd8>
+18f0bc190:     	cbz	x21, 0x18f0bc2d0 <_ProcessInputSourceSwitchEventCandidate+0xb80>
+18f0bc194:     	mov	w8, #0x1                ; =1
+18f0bc198:     	mov	w23, #0x0               ; =0
+18f0bc19c:     	ldrb	w9, [sp, #0xa5]
+18f0bc1a0:     	tbnz	w9, #0x0, 0x18f0bc3ec <_ProcessInputSourceSwitchEventCandidate+0xc9c>
+18f0bc1a4:     	cbz	w8, 0x18f0bc3ec <_ProcessInputSourceSwitchEventCandidate+0xc9c>
+18f0bc1a8:     	mov	w8, #0x1                ; =1
+18f0bc1ac:     	str	w8, [sp, #0x9c]
+18f0bc1b0:     	add	x6, sp, #0x9c
+18f0bc1b4:     	mov	x0, x19
+18f0bc1b8:     	mov	w1, #0x6c70             ; =27760
+18f0bc1bc:     	movk	w1, #0x7461, lsl #16
+18f0bc1c0:     	bl	0x18ef7fe78 <_OUTLINED_FUNCTION_1>
+18f0bc1c4:     	mov	w8, #-0x268e            ; =-9870
+18f0bc1c8:     	ldr	w1, [sp, #0xa0]
+18f0bc1cc:     	cmp	w0, w8
+18f0bc1d0:     	b.ne	0x18f0bc3c4 <_ProcessInputSourceSwitchEventCandidate+0xc74>
+18f0bc1d4:     	mov	w0, #0x1                ; =1
+18f0bc1d8:     	bl	0x18ef275b4 <_ProcessKanaEisuKey>
+18f0bc1dc:     	mov	x23, x0
+18f0bc1e0:     	cbz	w0, 0x18f0bc1f0 <_ProcessInputSourceSwitchEventCandidate+0xaa0>
+18f0bc1e4:     	mov	w8, #-0x2692            ; =-9874
+18f0bc1e8:     	cmp	w23, w8
+18f0bc1ec:     	b.ne	0x18f0bc3ec <_ProcessInputSourceSwitchEventCandidate+0xc9c>
+18f0bc1f0:     	mov	w0, #0x0                ; =0
+18f0bc1f4:     	bl	0x18ef78d84 <_ShowSourceIndicator>
+18f0bc1f8:     	mov	w8, #-0x2692            ; =-9874
+18f0bc1fc:     	cmp	w23, w8
+18f0bc200:     	b.ne	0x18f0bc3ec <_ProcessInputSourceSwitchEventCandidate+0xc9c>
+18f0bc204:     	stur	xzr, [x29, #-0x90]
+18f0bc208:     	ldp	w2, w3, [sp, #0xa0]
+18f0bc20c:     	movi.2d	v0, #0000000000000000
+18f0bc210:     	sub	x4, x29, #0x90
+18f0bc214:     	mov	w0, #0x1                ; =1
+18f0bc218:     	mov	w1, #0x0                ; =0
+18f0bc21c:     	bl	0x18f084c60 <_CreateKeyboardEvent>
+18f0bc220:     	mov	w23, #-0x2692           ; =-9874
+18f0bc224:     	cbnz	w0, 0x18f0bc3ec <_ProcessInputSourceSwitchEventCandidate+0xc9c>
+18f0bc228:     	ldur	x8, [x29, #-0x90]
+18f0bc22c:     	cbz	x8, 0x18f0bc3ec <_ProcessInputSourceSwitchEventCandidate+0xc9c>
+18f0bc230:     	bl	0x18ef27a88 <_LMGetKbdType>
+18f0bc234:     	str	w0, [sp, #0x98]
+18f0bc238:     	ldur	x0, [x29, #-0x90]
+18f0bc23c:     	add	x4, sp, #0x98
+18f0bc240:     	mov	w1, #0x6474             ; =25716
+18f0bc244:     	movk	w1, #0x6b62, lsl #16
+18f0bc248:     	bl	0x18ef7ffc8 <_OUTLINED_FUNCTION_17>
+18f0bc24c:     	mov	w3, #0x4                ; =4
+18f0bc250:     	bl	0x18f08a2f4 <_SetEventParameter>
+18f0bc254:     	mov	w8, #0x1                ; =1
+18f0bc258:     	str	w8, [sp, #0x94]
+18f0bc25c:     	ldur	x0, [x29, #-0x90]
+18f0bc260:     	add	x4, sp, #0x94
+18f0bc264:     	mov	w1, #0x6c70             ; =27760
+18f0bc268:     	movk	w1, #0x7461, lsl #16
+18f0bc26c:     	bl	0x18ef7ffc8 <_OUTLINED_FUNCTION_17>
+18f0bc270:     	mov	w3, #0x4                ; =4
+18f0bc274:     	bl	0x18f08a2f4 <_SetEventParameter>
+18f0bc278:     	ldur	x0, [x29, #-0x90]
+18f0bc27c:     	add	x8, sp, #0x68
+18f0bc280:     	adrp	x16, 0x1e01c8000 <_objc_msgSend$zone+0x51091840>
+18f0bc284:     	ldr	x16, [x16, #0x888]
+18f0bc288:     	mov	x17, x8
+18f0bc28c:     	movk	x17, #0x6ae1, lsl #48
+18f0bc290:     	pacda	x16, x17
+18f0bc294:     	str	x16, [sp, #0x68]
+18f0bc298:     	adrp	x9, 0x18f0f2000 <__ZZ22_ThemeImageMapToActualE8mapTable+0x4698>
+18f0bc29c:     	ldr	d0, [x9, #0x4d0]
+18f0bc2a0:     	str	d0, [sp, #0x70]
+18f0bc2a4:     	add	x8, x8, #0x10
+18f0bc2a8:     	adrp	x16, 0x18ef7d000 <_InitInputSourceSwitchContext+0x260>
+18f0bc2ac:     	add	x16, x16, #0x570
+18f0bc2b0:     	pacia	x16, x8
+18f0bc2b4:     	adrp	x8, 0x1e088d000 <_regionLanguageToDefaultASCIIKeyLayout+0x10>
+18f0bc2b8:     	add	x8, x8, #0xa20
+18f0bc2bc:     	stp	x16, x8, [sp, #0x78]
+18f0bc2c0:     	str	x0, [sp, #0x88]
+18f0bc2c4:     	add	x1, sp, #0x68
+18f0bc2c8:     	bl	0x18ef77400 <_TSMProcessRawKeyEventWithCompletionHandler>
+18f0bc2cc:     	b	0x18f0bc3e8 <_ProcessInputSourceSwitchEventCandidate+0xc98>
+18f0bc2d0:     	mov	w23, #0x0               ; =0
+18f0bc2d4:     	b	0x18f0bc528 <_ProcessInputSourceSwitchEventCandidate+0xdd8>
+18f0bc2d8:     	mov	x25, x22
+18f0bc2dc:     	ldr	w8, [sp, #0x64]
+18f0bc2e0:     	cmp	w8, #0x0
+18f0bc2e4:     	cset	w8, ne
+18f0bc2e8:     	ldr	w9, [sp, #0x38]
+18f0bc2ec:     	and	w22, w8, w9
+18f0bc2f0:     	ldr	w8, [sp, #0x3c]
+18f0bc2f4:     	orr	w8, w22, w8
+18f0bc2f8:     	tbz	w8, #0x0, 0x18f0bc31c <_ProcessInputSourceSwitchEventCandidate+0xbcc>
+18f0bc2fc:     	stur	wzr, [x29, #-0x90]
+18f0bc300:     	bl	0x190106510 <_objc_msgSend$zone+0xfcfd50>
+18f0bc304:     	sub	x1, x29, #0x90
+18f0bc308:     	bl	0x190106240 <_objc_msgSend$zone+0xfcfa80>
+18f0bc30c:     	ldur	w8, [x29, #-0x90]
+18f0bc310:     	and	w8, w8, #0x3
+18f0bc314:     	orr	w8, w0, w8
+18f0bc318:     	cbz	w8, 0x18f0bc3b4 <_ProcessInputSourceSwitchEventCandidate+0xc64>
+18f0bc31c:     	ldr	x8, [sp, #0x50]
+18f0bc320:     	cbz	w8, 0x18f0bc3a4 <_ProcessInputSourceSwitchEventCandidate+0xc54>
+18f0bc324:     	bl	0x18ef7ff54 <_OUTLINED_FUNCTION_12>
+18f0bc328:     	adrp	x22, 0x1eb677000 <__ZZL17UIOptionsAsStringjE2sz+0x380>
+18f0bc32c:     	add	x22, x22, #0x3ab
+18f0bc330:     	b.ne	0x18f0bc3fc <_ProcessInputSourceSwitchEventCandidate+0xcac>
+18f0bc334:     	bl	0x18ef80128 <_OUTLINED_FUNCTION_34>
+18f0bc338:     	b	0x18f0bc404 <_ProcessInputSourceSwitchEventCandidate+0xcb4>
+18f0bc33c:     	ldr	x0, [x24, #0x400]
+18f0bc340:     	cbnz	x0, 0x18f0bc354 <_ProcessInputSourceSwitchEventCandidate+0xc04>
+18f0bc344:     	mov	w0, #0x1                ; =1
+18f0bc348:     	bl	0x18ef7cda0 <_InitInputSourceSwitchContext>
+18f0bc34c:     	ldr	x0, [x24, #0x400]
+18f0bc350:     	cbz	x0, 0x18f0bc3f4 <_ProcessInputSourceSwitchEventCandidate+0xca4>
+18f0bc354:     	bl	0x18f0bca6c <_ShowNextInputSource>
+18f0bc358:     	ldr	w8, [sp, #0xa8]
+18f0bc35c:     	cbnz	w8, 0x18f0bbd1c <_ProcessInputSourceSwitchEventCandidate+0x5cc>
+18f0bc360:     	ldr	x0, [x24, #0x400]
+18f0bc364:     	bl	0x18f0bcb2c <_CommitDisplayedInputSource>
+18f0bc368:     	mov	x23, x0
+18f0bc36c:     	str	xzr, [x24, #0x400]
+18f0bc370:     	b	0x18f0bc528 <_ProcessInputSourceSwitchEventCandidate+0xdd8>
+18f0bc374:     	ldrb	w8, [x8, #0x3c9]
+18f0bc378:     	tbz	w8, #0x2, 0x18f0bc0b8 <_ProcessInputSourceSwitchEventCandidate+0x968>
+18f0bc37c:     	ldrb	w8, [sp, #0x98]
+18f0bc380:     	cbnz	w8, 0x18f0bc0b8 <_ProcessInputSourceSwitchEventCandidate+0x968>
+18f0bc384:     	mov	x25, x22
+18f0bc388:     	mov	w0, #0x0                ; =0
+18f0bc38c:     	bl	0x18ef18db0 <__ISSetPhysicalKeyboardCapsLockState>
+18f0bc390:     	mov	x22, x0
+18f0bc394:     	bl	0x18ef7ff54 <_OUTLINED_FUNCTION_12>
+18f0bc398:     	b.ne	0x18f0bc5fc <_ProcessInputSourceSwitchEventCandidate+0xeac>
+18f0bc39c:     	bl	0x18ef80128 <_OUTLINED_FUNCTION_34>
+18f0bc3a0:     	b	0x18f0bc604 <_ProcessInputSourceSwitchEventCandidate+0xeb4>
+18f0bc3a4:     	bl	0x18ef7ff0c <_OUTLINED_FUNCTION_8>
+18f0bc3a8:     	b.ne	0x18f0bc440 <_ProcessInputSourceSwitchEventCandidate+0xcf0>
+18f0bc3ac:     	bl	0x18ef80050 <_OUTLINED_FUNCTION_21>
+18f0bc3b0:     	b	0x18f0bc448 <_ProcessInputSourceSwitchEventCandidate+0xcf8>
+18f0bc3b4:     	bl	0x18ef7ff0c <_OUTLINED_FUNCTION_8>
+18f0bc3b8:     	b.ne	0x18f0bc4ac <_ProcessInputSourceSwitchEventCandidate+0xd5c>
+18f0bc3bc:     	bl	0x18ef80050 <_OUTLINED_FUNCTION_21>
+18f0bc3c0:     	b	0x18f0bc4b4 <_ProcessInputSourceSwitchEventCandidate+0xd64>
+18f0bc3c4:     	mov	w8, #0x1                ; =1
+18f0bc3c8:     	stp	x8, x1, [sp, #0x8]
+18f0bc3cc:     	str	x21, [sp]
+18f0bc3d0:     	adrp	x1, 0x1e2e98000 <_ShowHideProcess+0x1ae046f16>
+18f0bc3d4:     	add	x1, x1, #0x5a0
+18f0bc3d8:     	mov	w0, #0x2                ; =2
+18f0bc3dc:     	bl	0x19010e4a0 <_objc_msgSend$zone+0xfd7ce0>
+18f0bc3e0:     	mov	w0, #0x0                ; =0
+18f0bc3e4:     	bl	0x18ef78d84 <_ShowSourceIndicator>
+18f0bc3e8:     	mov	w23, #0x0               ; =0
+18f0bc3ec:     	mov	x0, x21
+18f0bc3f0:     	b	0x18f0bbd5c <_ProcessInputSourceSwitchEventCandidate+0x60c>
+18f0bc3f4:     	mov	w23, #-0x2692           ; =-9874
+18f0bc3f8:     	b	0x18f0bc534 <_ProcessInputSourceSwitchEventCandidate+0xde4>
+18f0bc3fc:     	bl	0x18ef7ffac <_OUTLINED_FUNCTION_16>
+18f0bc400:     	bl	0x18ef7feb4 <_OUTLINED_FUNCTION_3>
+18f0bc404:     	cbz	w0, 0x18f0bc428 <_ProcessInputSourceSwitchEventCandidate+0xcd8>
+18f0bc408:     	mov	x8, x28
+18f0bc40c:     	ldr	x28, [sp, #0x40]
+18f0bc410:     	stp	x23, x28, [sp]
+18f0bc414:     	mov	x28, x8
+18f0bc418:     	adrp	x1, 0x1e2e98000 <_ShowHideProcess+0x1ae046f16>
+18f0bc41c:     	add	x1, x1, #0x6c0
+18f0bc420:     	mov	w0, #0x2                ; =2
+18f0bc424:     	bl	0x19010e4a0 <_objc_msgSend$zone+0xfd7ce0>
+18f0bc428:     	bl	0x18ef8024c <_OUTLINED_FUNCTION_47>
+18f0bc42c:     	b.ne	0x18f0bc524 <_ProcessInputSourceSwitchEventCandidate+0xdd4>
+18f0bc430:     	mov	x0, x19
+18f0bc434:     	bl	0x18f0bce38 <_ProcessCapsLockModifierChangedEvent>
+18f0bc438:     	mov	x23, x0
+18f0bc43c:     	b	0x18f0bc518 <_ProcessInputSourceSwitchEventCandidate+0xdc8>
+18f0bc440:     	bl	0x18ef7ff64 <_OUTLINED_FUNCTION_13>
+18f0bc444:     	bl	0x18ef7fec4 <_OUTLINED_FUNCTION_4>
+18f0bc448:     	ldr	x22, [sp, #0x58]
+18f0bc44c:     	cbz	w0, 0x18f0bc478 <_ProcessInputSourceSwitchEventCandidate+0xd28>
+18f0bc450:     	adrp	x9, 0x1eb677000 <__ZZL17UIOptionsAsStringjE2sz+0x380>
+18f0bc454:     	add	x9, x9, #0x3c0
+18f0bc458:     	ldp	w8, w9, [x9]
+18f0bc45c:     	mov	x10, x22
+18f0bc460:     	stp	x10, x9, [sp, #0x10]
+18f0bc464:     	stp	x21, x8, [sp]
+18f0bc468:     	adrp	x1, 0x1e2e98000 <_ShowHideProcess+0x1ae046f16>
+18f0bc46c:     	add	x1, x1, #0x6e0
+18f0bc470:     	mov	w0, #0x2                ; =2
+18f0bc474:     	bl	0x19010e4a0 <_objc_msgSend$zone+0xfd7ce0>
+18f0bc478:     	bl	0x18ef8024c <_OUTLINED_FUNCTION_47>
+18f0bc47c:     	b.ne	0x18f0bc524 <_ProcessInputSourceSwitchEventCandidate+0xdd4>
+18f0bc480:     	bics	wzr, w22, w27
+18f0bc484:     	b.eq	0x18f0bc568 <_ProcessInputSourceSwitchEventCandidate+0xe18>
+18f0bc488:     	mov	w0, #0x1                ; =1
+18f0bc48c:     	mov	x1, x21
+18f0bc490:     	mov	x2, x19
+18f0bc494:     	mov	w3, #0x0                ; =0
+18f0bc498:     	bl	0x18ef7bba4 <_TSMAdjustDoubleTapAction>
+18f0bc49c:     	mov	x22, x25
+18f0bc4a0:     	ldr	x23, [sp, #0x40]
+18f0bc4a4:     	bl	0x18ef80264 <_OUTLINED_FUNCTION_49>
+18f0bc4a8:     	b	0x18f0bc5a0 <_ProcessInputSourceSwitchEventCandidate+0xe50>
+18f0bc4ac:     	bl	0x18ef7ff64 <_OUTLINED_FUNCTION_13>
+18f0bc4b0:     	bl	0x18ef7fec4 <_OUTLINED_FUNCTION_4>
+18f0bc4b4:     	ldr	x10, [sp, #0x58]
+18f0bc4b8:     	cbz	w0, 0x18f0bc4e0 <_ProcessInputSourceSwitchEventCandidate+0xd90>
+18f0bc4bc:     	adrp	x9, 0x1eb677000 <__ZZL17UIOptionsAsStringjE2sz+0x380>
+18f0bc4c0:     	add	x9, x9, #0x3c0
+18f0bc4c4:     	ldp	w8, w9, [x9]
+18f0bc4c8:     	stp	x10, x9, [sp, #0x10]
+18f0bc4cc:     	stp	x21, x8, [sp]
+18f0bc4d0:     	adrp	x1, 0x1e2e98000 <_ShowHideProcess+0x1ae046f16>
+18f0bc4d4:     	add	x1, x1, #0x6a0
+18f0bc4d8:     	mov	w0, #0x2                ; =2
+18f0bc4dc:     	bl	0x19010e4a0 <_objc_msgSend$zone+0xfd7ce0>
+18f0bc4e0:     	bl	0x18ef8024c <_OUTLINED_FUNCTION_47>
+18f0bc4e4:     	b.ne	0x18f0bc524 <_ProcessInputSourceSwitchEventCandidate+0xdd4>
+18f0bc4e8:     	eor	w8, w22, #0x1
+18f0bc4ec:     	ldr	w9, [sp, #0x3c]
+18f0bc4f0:     	and	w8, w9, w8
+18f0bc4f4:     	adrp	x22, 0x1eb677000 <__ZZL17UIOptionsAsStringjE2sz+0x380>
+18f0bc4f8:     	strb	w8, [x22, #0x39c]
+18f0bc4fc:     	mov	w0, #0x0                ; =0
+18f0bc500:     	mov	x1, x21
+18f0bc504:     	mov	x2, x19
+18f0bc508:     	mov	w3, #0x0                ; =0
+18f0bc50c:     	bl	0x18ef7bba4 <_TSMAdjustDoubleTapAction>
+18f0bc510:     	strb	wzr, [x22, #0x39c]
+18f0bc514:     	mov	w23, #-0x2692           ; =-9874
+18f0bc518:     	mov	x22, x25
+18f0bc51c:     	bl	0x18ef80264 <_OUTLINED_FUNCTION_49>
+18f0bc520:     	b	0x18f0bc158 <_ProcessInputSourceSwitchEventCandidate+0xa08>
+18f0bc524:     	mov	w23, #-0x2692           ; =-9874
+18f0bc528:     	cbz	x20, 0x18f0bc534 <_ProcessInputSourceSwitchEventCandidate+0xde4>
+18f0bc52c:     	mov	x0, x20
+18f0bc530:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfc1bb0>
+18f0bc534:     	mov	x0, x23
+18f0bc538:     	ldp	x29, x30, [sp, #0x150]
+18f0bc53c:     	ldp	x20, x19, [sp, #0x140]
+18f0bc540:     	ldp	x22, x21, [sp, #0x130]
+18f0bc544:     	ldp	x24, x23, [sp, #0x120]
+18f0bc548:     	ldp	x26, x25, [sp, #0x110]
+18f0bc54c:     	ldp	x28, x27, [sp, #0x100]
+18f0bc550:     	add	sp, sp, #0x160
+18f0bc554:     	retab
+18f0bc558:     	bl	0x18f0bcb2c <_CommitDisplayedInputSource>
+18f0bc55c:     	mov	x23, x0
+18f0bc560:     	str	xzr, [x24, #0x400]
+18f0bc564:     	b	0x18f0bc150 <_ProcessInputSourceSwitchEventCandidate+0xa00>
+18f0bc568:     	bl	0x18ef7ff0c <_OUTLINED_FUNCTION_8>
+18f0bc56c:     	mov	x22, x25
+18f0bc570:     	ldr	x23, [sp, #0x40]
+18f0bc574:     	b.ne	0x18f0bc580 <_ProcessInputSourceSwitchEventCandidate+0xe30>
+18f0bc578:     	bl	0x18ef80050 <_OUTLINED_FUNCTION_21>
+18f0bc57c:     	b	0x18f0bc588 <_ProcessInputSourceSwitchEventCandidate+0xe38>
+18f0bc580:     	bl	0x18ef7ff64 <_OUTLINED_FUNCTION_13>
+18f0bc584:     	bl	0x18ef7fec4 <_OUTLINED_FUNCTION_4>
+18f0bc588:     	bl	0x18ef80264 <_OUTLINED_FUNCTION_49>
+18f0bc58c:     	cbz	w0, 0x18f0bc5a0 <_ProcessInputSourceSwitchEventCandidate+0xe50>
+18f0bc590:     	adrp	x1, 0x1e2e98000 <_ShowHideProcess+0x1ae046f16>
+18f0bc594:     	add	x1, x1, #0x700
+18f0bc598:     	mov	w0, #0x2                ; =2
+18f0bc59c:     	bl	0x19010e4a0 <_objc_msgSend$zone+0xfd7ce0>
+18f0bc5a0:     	bics	wzr, w23, w26
+18f0bc5a4:     	b.eq	0x18f0bc5b4 <_ProcessInputSourceSwitchEventCandidate+0xe64>
+18f0bc5a8:     	mov	w0, #0x1                ; =1
+18f0bc5ac:     	bl	0x18ef801d8 <_OUTLINED_FUNCTION_43>
+18f0bc5b0:     	b	0x18f0bc5e0 <_ProcessInputSourceSwitchEventCandidate+0xe90>
+18f0bc5b4:     	bl	0x18ef7ff54 <_OUTLINED_FUNCTION_12>
+18f0bc5b8:     	b.ne	0x18f0bc5c4 <_ProcessInputSourceSwitchEventCandidate+0xe74>
+18f0bc5bc:     	bl	0x18ef80128 <_OUTLINED_FUNCTION_34>
+18f0bc5c0:     	b	0x18f0bc5cc <_ProcessInputSourceSwitchEventCandidate+0xe7c>
+18f0bc5c4:     	bl	0x18ef7ffac <_OUTLINED_FUNCTION_16>
+18f0bc5c8:     	bl	0x18ef7fe9c <_OUTLINED_FUNCTION_2>
+18f0bc5cc:     	cbz	w0, 0x18f0bc5e0 <_ProcessInputSourceSwitchEventCandidate+0xe90>
+18f0bc5d0:     	adrp	x1, 0x1e2e98000 <_ShowHideProcess+0x1ae046f16>
+18f0bc5d4:     	add	x1, x1, #0x720
+18f0bc5d8:     	mov	w0, #0x2                ; =2
+18f0bc5dc:     	bl	0x19010e4a0 <_objc_msgSend$zone+0xfd7ce0>
+18f0bc5e0:     	ldrb	w8, [sp, #0x94]
+18f0bc5e4:     	mov	w23, #-0x2692           ; =-9874
+18f0bc5e8:     	cbz	w8, 0x18f0bc158 <_ProcessInputSourceSwitchEventCandidate+0xa08>
+18f0bc5ec:     	ldr	w8, [sp, #0xa4]
+18f0bc5f0:     	tst	w8, #0xfffffbff
+18f0bc5f4:     	csel	w23, wzr, w23, eq
+18f0bc5f8:     	b	0x18f0bc158 <_ProcessInputSourceSwitchEventCandidate+0xa08>
+18f0bc5fc:     	bl	0x18ef7ffac <_OUTLINED_FUNCTION_16>
+18f0bc600:     	bl	0x18ef7fe9c <_OUTLINED_FUNCTION_2>
+18f0bc604:     	cbz	w0, 0x18f0bc61c <_ProcessInputSourceSwitchEventCandidate+0xecc>
+18f0bc608:     	stp	xzr, x22, [sp]
+18f0bc60c:     	adrp	x1, 0x1e2e98000 <_ShowHideProcess+0x1ae046f16>
+18f0bc610:     	add	x1, x1, #0x620
+18f0bc614:     	mov	w0, #0x2                ; =2
+18f0bc618:     	bl	0x19010e4a0 <_objc_msgSend$zone+0xfd7ce0>
+18f0bc61c:     	bl	0x18ef8020c <_OUTLINED_FUNCTION_45>
+18f0bc620:     	str	x0, [sp, #0x50]
+18f0bc624:     	bl	0x18ef7ff54 <_OUTLINED_FUNCTION_12>
+18f0bc628:     	b.ne	0x18f0bc634 <_ProcessInputSourceSwitchEventCandidate+0xee4>
+18f0bc62c:     	bl	0x18ef80128 <_OUTLINED_FUNCTION_34>
+18f0bc630:     	b	0x18f0bc63c <_ProcessInputSourceSwitchEventCandidate+0xeec>
+18f0bc634:     	bl	0x18ef7ffac <_OUTLINED_FUNCTION_16>
+18f0bc638:     	bl	0x18ef7fe9c <_OUTLINED_FUNCTION_2>
+18f0bc63c:     	str	w28, [sp, #0x48]
+18f0bc640:     	cbz	w0, 0x18f0bc668 <_ProcessInputSourceSwitchEventCandidate+0xf18>
+18f0bc644:     	ldrb	w22, [sp, #0x98]
+18f0bc648:     	ldrb	w24, [sp, #0x94]
+18f0bc64c:     	mov	x28, x25
+18f0bc650:     	ldr	w25, [x25, #0x3c8]
+18f0bc654:     	bl	0x18ef18a24 <__ISGetCapsLockModifierState>
+18f0bc658:     	bl	0x18ef80150 <_OUTLINED_FUNCTION_36>
+18f0bc65c:     	adrp	x1, 0x1e2e98000 <_ShowHideProcess+0x1ae046f16>
+18f0bc660:     	add	x1, x1, #0x640
+18f0bc664:     	b	0x18f0bc6dc <_ProcessInputSourceSwitchEventCandidate+0xf8c>
+18f0bc668:     	mov	x22, x25
+18f0bc66c:     	b	0x18f0bc6e8 <_ProcessInputSourceSwitchEventCandidate+0xf98>
+18f0bc670:     	bl	0x18ef7ffac <_OUTLINED_FUNCTION_16>
+18f0bc674:     	bl	0x18ef7fe9c <_OUTLINED_FUNCTION_2>
+18f0bc678:     	cbz	w0, 0x18f0bc698 <_ProcessInputSourceSwitchEventCandidate+0xf48>
+18f0bc67c:     	cmp	w25, #0x400
+18f0bc680:     	cset	w8, eq
+18f0bc684:     	stp	x8, x22, [sp]
+18f0bc688:     	adrp	x1, 0x1e2e98000 <_ShowHideProcess+0x1ae046f16>
+18f0bc68c:     	add	x1, x1, #0x660
+18f0bc690:     	mov	w0, #0x2                ; =2
+18f0bc694:     	bl	0x19010e4a0 <_objc_msgSend$zone+0xfd7ce0>
+18f0bc698:     	bl	0x18ef8020c <_OUTLINED_FUNCTION_45>
+18f0bc69c:     	str	x0, [sp, #0x50]
+18f0bc6a0:     	bl	0x18ef7ff54 <_OUTLINED_FUNCTION_12>
+18f0bc6a4:     	b.ne	0x18f0bc6b0 <_ProcessInputSourceSwitchEventCandidate+0xf60>
+18f0bc6a8:     	bl	0x18ef80128 <_OUTLINED_FUNCTION_34>
+18f0bc6ac:     	b	0x18f0bc6b8 <_ProcessInputSourceSwitchEventCandidate+0xf68>
+18f0bc6b0:     	bl	0x18ef7ffac <_OUTLINED_FUNCTION_16>
+18f0bc6b4:     	bl	0x18ef7fe9c <_OUTLINED_FUNCTION_2>
+18f0bc6b8:     	cbz	w0, 0x18f0bc6f0 <_ProcessInputSourceSwitchEventCandidate+0xfa0>
+18f0bc6bc:     	ldrb	w22, [sp, #0x98]
+18f0bc6c0:     	ldrb	w24, [sp, #0x94]
+18f0bc6c4:     	adrp	x28, 0x1eb677000 <__ZZL17UIOptionsAsStringjE2sz+0x380>
+18f0bc6c8:     	ldr	w25, [x28, #0x3c8]
+18f0bc6cc:     	bl	0x18ef18a24 <__ISGetCapsLockModifierState>
+18f0bc6d0:     	bl	0x18ef80150 <_OUTLINED_FUNCTION_36>
+18f0bc6d4:     	adrp	x1, 0x1e2e98000 <_ShowHideProcess+0x1ae046f16>
+18f0bc6d8:     	add	x1, x1, #0x680
+18f0bc6dc:     	mov	w0, #0x2                ; =2
+18f0bc6e0:     	bl	0x19010e4a0 <_objc_msgSend$zone+0xfd7ce0>
+18f0bc6e4:     	bl	0x18ef801b4 <_OUTLINED_FUNCTION_41>
+18f0bc6e8:     	ldr	w28, [sp, #0x48]
+18f0bc6ec:     	b	0x18f0bc0b8 <_ProcessInputSourceSwitchEventCandidate+0x968>
+18f0bc6f0:     	adrp	x22, 0x1eb677000 <__ZZL17UIOptionsAsStringjE2sz+0x380>
+18f0bc6f4:     	b	0x18f0bc6e8 <_ProcessInputSourceSwitchEventCandidate+0xf98>
+
+== 26B118 disassembly (extracted Binaries/HIToolbox) ==
+000000018f0c157c <_ProcessInputSourceSwitchEventCandidate>:
+18f0c157c:     	pacibsp
+18f0c1580:     	sub	sp, sp, #0x160
+18f0c1584:     	stp	x28, x27, [sp, #0x100]
+18f0c1588:     	stp	x26, x25, [sp, #0x110]
+18f0c158c:     	stp	x24, x23, [sp, #0x120]
+18f0c1590:     	stp	x22, x21, [sp, #0x130]
+18f0c1594:     	stp	x20, x19, [sp, #0x140]
+18f0c1598:     	stp	x29, x30, [sp, #0x150]
+18f0c159c:     	add	x29, sp, #0x150
+18f0c15a0:     	mov	x19, x0
+18f0c15a4:     	mov	w28, #0x207f            ; =8319
+18f0c15a8:     	movk	w28, #0x9f, lsl #16
+18f0c15ac:     	stur	wzr, [x29, #-0x94]
+18f0c15b0:     	sturh	wzr, [x29, #-0x96]
+18f0c15b4:     	sturb	wzr, [x29, #-0x97]
+18f0c15b8:     	stur	wzr, [x29, #-0x9c]
+18f0c15bc:     	sturh	wzr, [x29, #-0x9e]
+18f0c15c0:     	sturb	wzr, [x29, #-0x9f]
+18f0c15c4:     	stur	wzr, [x29, #-0xa4]
+18f0c15c8:     	str	wzr, [sp, #0xa8]
+18f0c15cc:     	adrp	x8, 0x1eb67b000 <__ZZL17UIOptionsAsStringjE2sz+0x170>
+18f0c15d0:     	ldrb	w8, [x8, #0x5c5]
+18f0c15d4:     	adrp	x20, 0x1ed94c000 <__ZZ14DragAndDropLogE5sOnce+0x22cff58>
+18f0c15d8:     	bl	0x18ef851b4 <_OUTLINED_FUNCTION_41>
+18f0c15dc:     	adrp	x25, 0x1eb67b000 <__ZZL17UIOptionsAsStringjE2sz+0x170>
+18f0c15e0:     	adrp	x21, 0x1eb67b000 <__ZZL17UIOptionsAsStringjE2sz+0x170>
+18f0c15e4:     	cmp	w8, #0x1
+18f0c15e8:     	b.ne	0x18f0c15f4 <_ProcessInputSourceSwitchEventCandidate+0x78>
+18f0c15ec:     	ldr	w27, [x21, #0x5dc]
+18f0c15f0:     	b	0x18f0c1704 <_ProcessInputSourceSwitchEventCandidate+0x188>
+18f0c15f4:     	stur	wzr, [x29, #-0x60]
+18f0c15f8:     	movi.2d	v0, #0000000000000000
+18f0c15fc:     	stp	q0, q0, [x29, #-0x80]
+18f0c1600:     	stur	q0, [x29, #-0x90]
+18f0c1604:     	sub	x1, x29, #0x90
+18f0c1608:     	mov	w0, #0xa4               ; =164
+18f0c160c:     	mov	w2, #0x34               ; =52
+18f0c1610:     	bl	0x190123130 <_objc_msgSend$zone+0xfe6510>
+18f0c1614:     	cbz	w0, 0x18f0c162c <_ProcessInputSourceSwitchEventCandidate+0xb0>
+18f0c1618:     	bl	0x18ef84f0c <_OUTLINED_FUNCTION_8>
+18f0c161c:     	b.ne	0x18f0c1650 <_ProcessInputSourceSwitchEventCandidate+0xd4>
+18f0c1620:     	ldrb	w0, [x25, #0x5b8]
+18f0c1624:     	cbnz	w0, 0x18f0c165c <_ProcessInputSourceSwitchEventCandidate+0xe0>
+18f0c1628:     	b	0x18f0c166c <_ProcessInputSourceSwitchEventCandidate+0xf0>
+18f0c162c:     	ldur	w8, [x29, #-0x64]
+18f0c1630:     	cmp	w8, #0x1
+18f0c1634:     	b.eq	0x18f0c1b90 <_ProcessInputSourceSwitchEventCandidate+0x614>
+18f0c1638:     	cmp	w8, #0x3
+18f0c163c:     	b.ne	0x18f0c1ba0 <_ProcessInputSourceSwitchEventCandidate+0x624>
+18f0c1640:     	bl	0x18ef84f0c <_OUTLINED_FUNCTION_8>
+18f0c1644:     	b.ne	0x18f0c1c14 <_ProcessInputSourceSwitchEventCandidate+0x698>
+18f0c1648:     	ldrb	w0, [x25, #0x5b8]
+18f0c164c:     	b	0x18f0c1c1c <_ProcessInputSourceSwitchEventCandidate+0x6a0>
+18f0c1650:     	bl	0x18ef84f64 <_OUTLINED_FUNCTION_13>
+18f0c1654:     	bl	0x18ef84ec4 <_OUTLINED_FUNCTION_4>
+18f0c1658:     	cbz	w0, 0x18f0c166c <_ProcessInputSourceSwitchEventCandidate+0xf0>
+18f0c165c:     	adrp	x1, 0x1e2e91000 <_ShowHideProcess+0x1adeeae65>
+18f0c1660:     	add	x1, x1, #0x290
+18f0c1664:     	mov	w0, #0x2                ; =2
+18f0c1668:     	bl	0x19010e4b0 <_objc_msgSend$zone+0xfd1890>
+18f0c166c:     	mov	w8, #0x1                ; =1
+18f0c1670:     	strb	w8, [x20, #0xebc]
+18f0c1674:     	adrp	x21, 0x1eb67b000 <__ZZL17UIOptionsAsStringjE2sz+0x170>
+18f0c1678:     	ldrb	w8, [x21, #0x5c6]
+18f0c167c:     	adrp	x22, 0x1eb67b000 <__ZZL17UIOptionsAsStringjE2sz+0x170>
+18f0c1680:     	tbnz	w8, #0x0, 0x18f0c16ec <_ProcessInputSourceSwitchEventCandidate+0x170>
+18f0c1684:     	adrp	x0, 0x1e2e91000 <_ShowHideProcess+0x1adeeae65>
+18f0c1688:     	add	x0, x0, #0x2b0
+18f0c168c:     	mov	w23, #0x10              ; =16
+18f0c1690:     	mov	w1, #0x10               ; =16
+18f0c1694:     	bl	0x18ef9ae7c <_TBGetNumberPref>
+18f0c1698:     	ands	w8, w0, w28
+18f0c169c:     	csel	w8, w23, w8, eq
+18f0c16a0:     	bl	0x18ef85004 <_OUTLINED_FUNCTION_20>
+18f0c16a4:     	stur	w8, [x24, #0x29]
+18f0c16a8:     	ldrb	w8, [x24]
+18f0c16ac:     	cmp	w8, #0x1
+18f0c16b0:     	b.ne	0x18f0c16c0 <_ProcessInputSourceSwitchEventCandidate+0x144>
+18f0c16b4:     	ldrb	w0, [x25, #0x5b8]
+18f0c16b8:     	cbnz	w0, 0x18f0c16cc <_ProcessInputSourceSwitchEventCandidate+0x150>
+18f0c16bc:     	b	0x18f0c16e4 <_ProcessInputSourceSwitchEventCandidate+0x168>
+18f0c16c0:     	bl	0x18ef84f64 <_OUTLINED_FUNCTION_13>
+18f0c16c4:     	bl	0x18ef84ec4 <_OUTLINED_FUNCTION_4>
+18f0c16c8:     	cbz	w0, 0x18f0c16e4 <_ProcessInputSourceSwitchEventCandidate+0x168>
+18f0c16cc:     	ldr	w8, [x22, #0x5e0]
+18f0c16d0:     	str	x8, [sp]
+18f0c16d4:     	adrp	x1, 0x1e2e91000 <_ShowHideProcess+0x1adeeae65>
+18f0c16d8:     	add	x1, x1, #0x2d0
+18f0c16dc:     	mov	w0, #0x2                ; =2
+18f0c16e0:     	bl	0x19010e4b0 <_objc_msgSend$zone+0xfd1890>
+18f0c16e4:     	mov	w8, #0x1                ; =1
+18f0c16e8:     	strb	w8, [x21, #0x5c6]
+18f0c16ec:     	ldr	w8, [x22, #0x5e0]
+18f0c16f0:     	and	w27, w8, w28
+18f0c16f4:     	adrp	x8, 0x1eb67b000 <__ZZL17UIOptionsAsStringjE2sz+0x170>
+18f0c16f8:     	add	x8, x8, #0x5c5
+18f0c16fc:     	stur	w27, [x8, #0x17]
+18f0c1700:     	bl	0x18ef85078 <_OUTLINED_FUNCTION_24>
+18f0c1704:     	ldrb	w23, [x20, #0xebc]
+18f0c1708:     	adrp	x8, 0x1eb67b000 <__ZZL17UIOptionsAsStringjE2sz+0x170>
+18f0c170c:     	ldrb	w8, [x8, #0x5c7]
+18f0c1710:     	cmp	w8, #0x1
+18f0c1714:     	b.ne	0x18f0c1724 <_ProcessInputSourceSwitchEventCandidate+0x1a8>
+18f0c1718:     	adrp	x8, 0x1eb67b000 <__ZZL17UIOptionsAsStringjE2sz+0x170>
+18f0c171c:     	ldr	w25, [x8, #0x5e4]
+18f0c1720:     	b	0x18f0c1838 <_ProcessInputSourceSwitchEventCandidate+0x2bc>
+18f0c1724:     	adrp	x8, 0x1eb67b000 <__ZZL17UIOptionsAsStringjE2sz+0x170>
+18f0c1728:     	ldrb	w8, [x8, #0x5c8]
+18f0c172c:     	cmp	w8, #0x1
+18f0c1730:     	b.ne	0x18f0c1754 <_ProcessInputSourceSwitchEventCandidate+0x1d8>
+18f0c1734:     	adrp	x8, 0x1eb67b000 <__ZZL17UIOptionsAsStringjE2sz+0x170>
+18f0c1738:     	ldrb	w0, [x8, #0x5c9]
+18f0c173c:     	cbz	w0, 0x18f0c1774 <_ProcessInputSourceSwitchEventCandidate+0x1f8>
+18f0c1740:     	bl	0x18ef84f0c <_OUTLINED_FUNCTION_8>
+18f0c1744:     	b.ne	0x18f0c1780 <_ProcessInputSourceSwitchEventCandidate+0x204>
+18f0c1748:     	ldrb	w0, [x25, #0x5b8]
+18f0c174c:     	cbnz	w0, 0x18f0c178c <_ProcessInputSourceSwitchEventCandidate+0x210>
+18f0c1750:     	b	0x18f0c179c <_ProcessInputSourceSwitchEventCandidate+0x220>
+18f0c1754:     	adrp	x0, 0x1e2e91000 <_ShowHideProcess+0x1adeeae65>
+18f0c1758:     	add	x0, x0, #0x310
+18f0c175c:     	mov	w1, #0x0                ; =0
+18f0c1760:     	bl	0x18ef9b110 <_TBGetBooleanPref>
+18f0c1764:     	adrp	x8, 0x1eb67b000 <__ZZL17UIOptionsAsStringjE2sz+0x170>
+18f0c1768:     	add	x8, x8, #0x5c8
+18f0c176c:     	bl	0x18ef84eec <_OUTLINED_FUNCTION_6>
+18f0c1770:     	cbnz	w0, 0x18f0c1740 <_ProcessInputSourceSwitchEventCandidate+0x1c4>
+18f0c1774:     	adrp	x20, 0x1eb67b000 <__ZZL17UIOptionsAsStringjE2sz+0x170>
+18f0c1778:     	add	x20, x20, #0x5e4
+18f0c177c:     	b	0x18f0c1820 <_ProcessInputSourceSwitchEventCandidate+0x2a4>
+18f0c1780:     	bl	0x18ef84f64 <_OUTLINED_FUNCTION_13>
+18f0c1784:     	bl	0x18ef84ec4 <_OUTLINED_FUNCTION_4>
+18f0c1788:     	cbz	w0, 0x18f0c179c <_ProcessInputSourceSwitchEventCandidate+0x220>
+18f0c178c:     	adrp	x1, 0x1e2e91000 <_ShowHideProcess+0x1adeeae65>
+18f0c1790:     	add	x1, x1, #0x2f0
+18f0c1794:     	mov	w0, #0x2                ; =2
+18f0c1798:     	bl	0x19010e4b0 <_objc_msgSend$zone+0xfd1890>
+18f0c179c:     	adrp	x20, 0x1eb67b000 <__ZZL17UIOptionsAsStringjE2sz+0x170>
+18f0c17a0:     	add	x20, x20, #0x5ca
+18f0c17a4:     	ldrb	w8, [x20]
+18f0c17a8:     	tbz	w8, #0x0, 0x18f0c17b4 <_ProcessInputSourceSwitchEventCandidate+0x238>
+18f0c17ac:     	add	x20, x20, #0x1e
+18f0c17b0:     	b	0x18f0c1820 <_ProcessInputSourceSwitchEventCandidate+0x2a4>
+18f0c17b4:     	adrp	x0, 0x1e2e91000 <_ShowHideProcess+0x1adeeae65>
+18f0c17b8:     	add	x0, x0, #0x330
+18f0c17bc:     	mov	w21, #0x800000          ; =8388608
+18f0c17c0:     	mov	w1, #0x800000           ; =8388608
+18f0c17c4:     	bl	0x18ef9ae7c <_TBGetNumberPref>
+18f0c17c8:     	ands	w8, w0, w28
+18f0c17cc:     	csel	w8, w21, w8, eq
+18f0c17d0:     	bl	0x18ef85004 <_OUTLINED_FUNCTION_20>
+18f0c17d4:     	stur	w8, [x24, #0x31]
+18f0c17d8:     	ldrb	w8, [x24]
+18f0c17dc:     	cmp	w8, #0x1
+18f0c17e0:     	b.ne	0x18f0c17f0 <_ProcessInputSourceSwitchEventCandidate+0x274>
+18f0c17e4:     	ldrb	w0, [x25, #0x5b8]
+18f0c17e8:     	cbnz	w0, 0x18f0c17fc <_ProcessInputSourceSwitchEventCandidate+0x280>
+18f0c17ec:     	b	0x18f0c1818 <_ProcessInputSourceSwitchEventCandidate+0x29c>
+18f0c17f0:     	bl	0x18ef84f64 <_OUTLINED_FUNCTION_13>
+18f0c17f4:     	bl	0x18ef84ec4 <_OUTLINED_FUNCTION_4>
+18f0c17f8:     	cbz	w0, 0x18f0c1818 <_ProcessInputSourceSwitchEventCandidate+0x29c>
+18f0c17fc:     	adrp	x8, 0x1eb67b000 <__ZZL17UIOptionsAsStringjE2sz+0x170>
+18f0c1800:     	ldr	w8, [x8, #0x5e8]
+18f0c1804:     	str	x8, [sp]
+18f0c1808:     	adrp	x1, 0x1e2e91000 <_ShowHideProcess+0x1adeeae65>
+18f0c180c:     	add	x1, x1, #0x350
+18f0c1810:     	mov	w0, #0x2                ; =2
+18f0c1814:     	bl	0x19010e4b0 <_objc_msgSend$zone+0xfd1890>
+18f0c1818:     	mov	w8, #0x1                ; =1
+18f0c181c:     	strb	w8, [x20], #0x1e
+18f0c1820:     	ldr	w8, [x20]
+18f0c1824:     	and	w25, w8, w28
+18f0c1828:     	adrp	x8, 0x1eb67b000 <__ZZL17UIOptionsAsStringjE2sz+0x170>
+18f0c182c:     	add	x8, x8, #0x5c7
+18f0c1830:     	stur	w25, [x8, #0x1d]
+18f0c1834:     	bl	0x18ef85078 <_OUTLINED_FUNCTION_24>
+18f0c1838:     	adrp	x8, 0x1eb67b000 <__ZZL17UIOptionsAsStringjE2sz+0x170>
+18f0c183c:     	ldrb	w8, [x8, #0x5cb]
+18f0c1840:     	cmp	w8, #0x1
+18f0c1844:     	b.ne	0x18f0c1854 <_ProcessInputSourceSwitchEventCandidate+0x2d8>
+18f0c1848:     	adrp	x8, 0x1eb67b000 <__ZZL17UIOptionsAsStringjE2sz+0x170>
+18f0c184c:     	ldr	w26, [x8, #0x5ec]
+18f0c1850:     	b	0x18f0c18b0 <_ProcessInputSourceSwitchEventCandidate+0x334>
+18f0c1854:     	adrp	x20, 0x1eb67b000 <__ZZL17UIOptionsAsStringjE2sz+0x170>
+18f0c1858:     	ldrb	w8, [x20, #0x5c2]
+18f0c185c:     	adrp	x21, 0x1ed94c000 <__ZZ14DragAndDropLogE5sOnce+0x22cff58>
+18f0c1860:     	cmp	w8, #0x1
+18f0c1864:     	b.ne	0x18f0c1870 <_ProcessInputSourceSwitchEventCandidate+0x2f4>
+18f0c1868:     	ldrb	w0, [x21, #0xebb]
+18f0c186c:     	b	0x18f0c188c <_ProcessInputSourceSwitchEventCandidate+0x310>
+18f0c1870:     	adrp	x0, 0x1e2e90000 <_ShowHideProcess+0x1adee9e65>
+18f0c1874:     	add	x0, x0, #0xe50
+18f0c1878:     	mov	w22, #0x1               ; =1
+18f0c187c:     	mov	w1, #0x1                ; =1
+18f0c1880:     	bl	0x18ef9b110 <_TBGetBooleanPref>
+18f0c1884:     	strb	w0, [x21, #0xebb]
+18f0c1888:     	strb	w22, [x20, #0x5c2]
+18f0c188c:     	adrp	x8, 0x1eb67b000 <__ZZL17UIOptionsAsStringjE2sz+0x170>
+18f0c1890:     	add	x8, x8, #0x5cb
+18f0c1894:     	ldur	w9, [x8, #0x21]
+18f0c1898:     	and	w9, w9, w28
+18f0c189c:     	mov	w10, #0x10000           ; =65536
+18f0c18a0:     	cmp	w0, #0x0
+18f0c18a4:     	csel	w26, w9, w10, eq
+18f0c18a8:     	stur	w26, [x8, #0x21]
+18f0c18ac:     	bl	0x18ef85078 <_OUTLINED_FUNCTION_24>
+18f0c18b0:     	str	xzr, [sp, #0xa0]
+18f0c18b4:     	cbz	x19, 0x18f0c2220 <_ProcessInputSourceSwitchEventCandidate+0xca4>
+18f0c18b8:     	mov	x0, x19
+18f0c18bc:     	bl	0x18f08fff8 <_GetEventClass>
+18f0c18c0:     	bl	0x18ef84f9c <_OUTLINED_FUNCTION_15>
+18f0c18c4:     	b.ne	0x18f0c2220 <_ProcessInputSourceSwitchEventCandidate+0xca4>
+18f0c18c8:     	str	w23, [sp, #0x64]
+18f0c18cc:     	mov	x0, x19
+18f0c18d0:     	bl	0x18f08ffb4 <_GetEventKind>
+18f0c18d4:     	mov	w23, #-0x2692           ; =-9874
+18f0c18d8:     	cmp	w0, #0x4
+18f0c18dc:     	b.hi	0x18f0c2360 <_ProcessInputSourceSwitchEventCandidate+0xde4>
+18f0c18e0:     	mov	x22, x0
+18f0c18e4:     	mov	w8, #0x1                ; =1
+18f0c18e8:     	lsl	w8, w8, w0
+18f0c18ec:     	mov	w9, #0x16               ; =22
+18f0c18f0:     	tst	w8, w9
+18f0c18f4:     	b.eq	0x18f0c2360 <_ProcessInputSourceSwitchEventCandidate+0xde4>
+18f0c18f8:     	mov	x0, x19
+18f0c18fc:     	bl	0x18f090068 <_CopyEventCGEvent>
+18f0c1900:     	mov	x20, x0
+18f0c1904:     	add	x6, sp, #0xa0
+18f0c1908:     	mov	x0, x19
+18f0c190c:     	mov	w1, #0x6f64             ; =28516
+18f0c1910:     	movk	w1, #0x6b63, lsl #16
+18f0c1914:     	bl	0x18ef84e78 <_OUTLINED_FUNCTION_1>
+18f0c1918:     	add	x6, sp, #0xa4
+18f0c191c:     	mov	x0, x19
+18f0c1920:     	mov	w1, #0x6f64             ; =28516
+18f0c1924:     	movk	w1, #0x6b6d, lsl #16
+18f0c1928:     	bl	0x18ef84e78 <_OUTLINED_FUNCTION_1>
+18f0c192c:     	ldr	w23, [sp, #0xa4]
+18f0c1930:     	and	w21, w23, #0xfffffbff
+18f0c1934:     	cbz	x20, 0x18f0c1954 <_ProcessInputSourceSwitchEventCandidate+0x3d8>
+18f0c1938:     	mov	x0, x20
+18f0c193c:     	bl	0x190104e40 <_objc_msgSend$zone+0xfc8220>
+18f0c1940:     	mov	x23, x0
+18f0c1944:     	bl	0x18ef84f0c <_OUTLINED_FUNCTION_8>
+18f0c1948:     	b.ne	0x18f0c1960 <_ProcessInputSourceSwitchEventCandidate+0x3e4>
+18f0c194c:     	bl	0x18ef85050 <_OUTLINED_FUNCTION_21>
+18f0c1950:     	b	0x18f0c1968 <_ProcessInputSourceSwitchEventCandidate+0x3ec>
+18f0c1954:     	str	xzr, [sp, #0x58]
+18f0c1958:     	mov	w28, #0x0               ; =0
+18f0c195c:     	b	0x18f0c1a60 <_ProcessInputSourceSwitchEventCandidate+0x4e4>
+18f0c1960:     	bl	0x18ef84f64 <_OUTLINED_FUNCTION_13>
+18f0c1964:     	bl	0x18ef84ec4 <_OUTLINED_FUNCTION_4>
+18f0c1968:     	and	w24, w23, w28
+18f0c196c:     	cbz	w0, 0x18f0c198c <_ProcessInputSourceSwitchEventCandidate+0x410>
+18f0c1970:     	str	x24, [sp]
+18f0c1974:     	adrp	x1, 0x1e2e90000 <_ShowHideProcess+0x1adee9e65>
+18f0c1978:     	add	x1, x1, #0x230
+18f0c197c:     	mov	w0, #0x2                ; =2
+18f0c1980:     	bl	0x19010e4b0 <_objc_msgSend$zone+0xfd1890>
+18f0c1984:     	bl	0x18ef8505c <_OUTLINED_FUNCTION_22>
+18f0c1988:     	b	0x18f0c1990 <_ProcessInputSourceSwitchEventCandidate+0x414>
+18f0c198c:     	mov	w8, #0x1                ; =1
+18f0c1990:     	and	w9, w27, #0x1ffff8
+18f0c1994:     	and	w9, w9, #0xfff0001f
+18f0c1998:     	sub	w10, w28, #0x18
+18f0c199c:     	tst	w23, #0x100000
+18f0c19a0:     	csel	w10, w28, w10, eq
+18f0c19a4:     	and	w10, w10, w23
+18f0c19a8:     	cmp	w9, #0x100, lsl #12     ; =0x100000
+18f0c19ac:     	csel	w9, w10, w24, eq
+18f0c19b0:     	mov	w10, #0x2001            ; =8193
+18f0c19b4:     	movk	w10, #0x4, lsl #16
+18f0c19b8:     	and	w10, w27, w10
+18f0c19bc:     	tst	w9, #0x40000
+18f0c19c0:     	mov	w11, #0x7e              ; =126
+18f0c19c4:     	movk	w11, #0x9e, lsl #16
+18f0c19c8:     	mov	w12, #0x207f            ; =8319
+18f0c19cc:     	movk	w12, #0x9e, lsl #16
+18f0c19d0:     	csel	w11, w12, w11, eq
+18f0c19d4:     	cmp	w10, #0x40, lsl #12     ; =0x40000
+18f0c19d8:     	csel	w10, w11, w12, eq
+18f0c19dc:     	and	w11, w27, #0x3fffe
+18f0c19e0:     	and	w11, w11, #0xfffe0007
+18f0c19e4:     	sub	w13, w12, #0x6
+18f0c19e8:     	tst	w9, #0x20000
+18f0c19ec:     	csel	w13, w12, w13, eq
+18f0c19f0:     	cmp	w11, #0x20, lsl #12     ; =0x20000
+18f0c19f4:     	csel	w11, w13, w12, eq
+18f0c19f8:     	and	w13, w27, #0xfffe0
+18f0c19fc:     	and	w13, w13, #0xfff8007f
+18f0c1a00:     	sub	w14, w12, #0x60
+18f0c1a04:     	tst	w9, #0x80000
+18f0c1a08:     	csel	w14, w12, w14, eq
+18f0c1a0c:     	cmp	w13, #0x80, lsl #12     ; =0x80000
+18f0c1a10:     	csel	w12, w14, w12, eq
+18f0c1a14:     	and	w23, w11, w10
+18f0c1a18:     	and	w24, w12, w9
+18f0c1a1c:     	cbz	w8, 0x18f0c1a28 <_ProcessInputSourceSwitchEventCandidate+0x4ac>
+18f0c1a20:     	bl	0x18ef85050 <_OUTLINED_FUNCTION_21>
+18f0c1a24:     	b	0x18f0c1a30 <_ProcessInputSourceSwitchEventCandidate+0x4b4>
+18f0c1a28:     	bl	0x18ef84f64 <_OUTLINED_FUNCTION_13>
+18f0c1a2c:     	bl	0x18ef84ed4 <_OUTLINED_FUNCTION_5>
+18f0c1a30:     	and	w23, w23, w24
+18f0c1a34:     	cbz	w0, 0x18f0c1a4c <_ProcessInputSourceSwitchEventCandidate+0x4d0>
+18f0c1a38:     	str	x23, [sp]
+18f0c1a3c:     	adrp	x1, 0x1e2e90000 <_ShowHideProcess+0x1adee9e65>
+18f0c1a40:     	add	x1, x1, #0x250
+18f0c1a44:     	mov	w0, #0x2                ; =2
+18f0c1a48:     	bl	0x19010e4b0 <_objc_msgSend$zone+0xfd1890>
+18f0c1a4c:     	str	x23, [sp, #0x58]
+18f0c1a50:     	ldr	w23, [sp, #0xa4]
+18f0c1a54:     	mov	x0, x20
+18f0c1a58:     	bl	0x190104e40 <_objc_msgSend$zone+0xfc8220>
+18f0c1a5c:     	and	w28, w0, w28
+18f0c1a60:     	sub	x1, x29, #0x94
+18f0c1a64:     	sub	x2, x29, #0x96
+18f0c1a68:     	sub	x3, x29, #0xa4
+18f0c1a6c:     	sub	x4, x29, #0x97
+18f0c1a70:     	mov	w0, #0x3c               ; =60
+18f0c1a74:     	bl	0x18f08b91c <__GetSymbolicHotKeyValue2>
+18f0c1a78:     	ldur	w8, [x29, #-0xa4]
+18f0c1a7c:     	mov	w24, #0x1900            ; =6400
+18f0c1a80:     	and	w8, w8, w24
+18f0c1a84:     	stur	w8, [x29, #-0xa4]
+18f0c1a88:     	sub	x1, x29, #0x9c
+18f0c1a8c:     	sub	x2, x29, #0x9e
+18f0c1a90:     	add	x3, sp, #0xa8
+18f0c1a94:     	sub	x4, x29, #0x9f
+18f0c1a98:     	mov	w0, #0x3d               ; =61
+18f0c1a9c:     	bl	0x18f08b91c <__GetSymbolicHotKeyValue2>
+18f0c1aa0:     	ldr	w8, [sp, #0xa8]
+18f0c1aa4:     	and	w8, w8, w24
+18f0c1aa8:     	str	w8, [sp, #0xa8]
+18f0c1aac:     	adrp	x24, 0x1eb67b000 <__ZZL17UIOptionsAsStringjE2sz+0x170>
+18f0c1ab0:     	cmp	w22, #0x4
+18f0c1ab4:     	b.eq	0x18f0c1ba8 <_ProcessInputSourceSwitchEventCandidate+0x62c>
+18f0c1ab8:     	mov	w0, #0x1                ; =1
+18f0c1abc:     	mov	x1, x21
+18f0c1ac0:     	mov	x2, x19
+18f0c1ac4:     	mov	w3, #0x0                ; =0
+18f0c1ac8:     	bl	0x18ef80ba4 <_TSMAdjustDoubleTapAction>
+18f0c1acc:     	mov	w0, #0x1                ; =1
+18f0c1ad0:     	bl	0x18ef851d8 <_OUTLINED_FUNCTION_43>
+18f0c1ad4:     	cmp	w22, #0x2
+18f0c1ad8:     	b.eq	0x18f0c1b50 <_ProcessInputSourceSwitchEventCandidate+0x5d4>
+18f0c1adc:     	cmp	w22, #0x1
+18f0c1ae0:     	b.ne	0x18f0c2350 <_ProcessInputSourceSwitchEventCandidate+0xdd4>
+18f0c1ae4:     	mov	x0, x19
+18f0c1ae8:     	bl	0x18f0c2524 <_ProcessInputSourceAnalytic>
+18f0c1aec:     	stur	wzr, [x29, #-0x90]
+18f0c1af0:     	strb	wzr, [sp, #0x9c]
+18f0c1af4:     	sub	x1, x29, #0x90
+18f0c1af8:     	add	x2, sp, #0x9c
+18f0c1afc:     	mov	x0, x19
+18f0c1b00:     	bl	0x18eefe5a0 <__IsSymbolicHotKeyEvent>
+18f0c1b04:     	cbz	w0, 0x18f0c1c80 <_ProcessInputSourceSwitchEventCandidate+0x704>
+18f0c1b08:     	ldrb	w8, [sp, #0x9c]
+18f0c1b0c:     	cbz	w8, 0x18f0c1c80 <_ProcessInputSourceSwitchEventCandidate+0x704>
+18f0c1b10:     	ldur	w8, [x29, #-0x90]
+18f0c1b14:     	cmp	w8, #0x3d
+18f0c1b18:     	b.eq	0x18f0c2168 <_ProcessInputSourceSwitchEventCandidate+0xbec>
+18f0c1b1c:     	cmp	w8, #0x3c
+18f0c1b20:     	b.ne	0x18f0c1c80 <_ProcessInputSourceSwitchEventCandidate+0x704>
+18f0c1b24:     	ldr	x0, [x24, #0x610]
+18f0c1b28:     	cbnz	x0, 0x18f0c1b3c <_ProcessInputSourceSwitchEventCandidate+0x5c0>
+18f0c1b2c:     	mov	w0, #0x2                ; =2
+18f0c1b30:     	bl	0x18ef81da0 <_InitInputSourceSwitchContext>
+18f0c1b34:     	ldr	x0, [x24, #0x610]
+18f0c1b38:     	cbz	x0, 0x18f0c2220 <_ProcessInputSourceSwitchEventCandidate+0xca4>
+18f0c1b3c:     	bl	0x18f0c2898 <_ShowNextInputSource>
+18f0c1b40:     	ldur	w8, [x29, #-0xa4]
+18f0c1b44:     	cbz	w8, 0x18f0c218c <_ProcessInputSourceSwitchEventCandidate+0xc10>
+18f0c1b48:     	mov	x23, x0
+18f0c1b4c:     	b	0x18f0c2354 <_ProcessInputSourceSwitchEventCandidate+0xdd8>
+18f0c1b50:     	ldr	w8, [sp, #0xa0]
+18f0c1b54:     	cmp	w8, #0x68
+18f0c1b58:     	b.eq	0x18f0c1b64 <_ProcessInputSourceSwitchEventCandidate+0x5e8>
+18f0c1b5c:     	cmp	w8, #0x66
+18f0c1b60:     	b.ne	0x18f0c2350 <_ProcessInputSourceSwitchEventCandidate+0xdd4>
+18f0c1b64:     	mov	w0, #0x1                ; =1
+18f0c1b68:     	bl	0x18ef2c22c <_CopyKeyboardInputSourceRefForScript>
+18f0c1b6c:     	cbz	x0, 0x18f0c20fc <_ProcessInputSourceSwitchEventCandidate+0xb80>
+18f0c1b70:     	mov	x19, x0
+18f0c1b74:     	ldr	w1, [sp, #0xa0]
+18f0c1b78:     	mov	w0, #0x2                ; =2
+18f0c1b7c:     	bl	0x18ef2c5b4 <_ProcessKanaEisuKey>
+18f0c1b80:     	mov	x23, x0
+18f0c1b84:     	mov	x0, x19
+18f0c1b88:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfbb750>
+18f0c1b8c:     	b	0x18f0c2354 <_ProcessInputSourceSwitchEventCandidate+0xdd8>
+18f0c1b90:     	bl	0x18ef84f0c <_OUTLINED_FUNCTION_8>
+18f0c1b94:     	b.ne	0x18f0c1c48 <_ProcessInputSourceSwitchEventCandidate+0x6cc>
+18f0c1b98:     	ldrb	w0, [x25, #0x5b8]
+18f0c1b9c:     	b	0x18f0c1c50 <_ProcessInputSourceSwitchEventCandidate+0x6d4>
+18f0c1ba0:     	ldr	w8, [x21, #0x5dc]
+18f0c1ba4:     	b	0x18f0c16f0 <_ProcessInputSourceSwitchEventCandidate+0x174>
+18f0c1ba8:     	str	x28, [sp, #0x40]
+18f0c1bac:     	mov	x0, x19
+18f0c1bb0:     	bl	0x18f0c2524 <_ProcessInputSourceAnalytic>
+18f0c1bb4:     	adrp	x8, 0x1eb67b000 <__ZZL17UIOptionsAsStringjE2sz+0x170>
+18f0c1bb8:     	ldr	x8, [x8, #0x5f0]
+18f0c1bbc:     	str	x8, [sp, #0x48]
+18f0c1bc0:     	mov	w8, #0x1                ; =1
+18f0c1bc4:     	str	w8, [sp, #0x9c]
+18f0c1bc8:     	add	x6, sp, #0x9c
+18f0c1bcc:     	mov	x0, x19
+18f0c1bd0:     	mov	w1, #0x6c70             ; =27760
+18f0c1bd4:     	movk	w1, #0x7461, lsl #16
+18f0c1bd8:     	bl	0x18ef84e78 <_OUTLINED_FUNCTION_1>
+18f0c1bdc:     	mov	x28, x0
+18f0c1be0:     	adrp	x8, 0x1eb67b000 <__ZZL17UIOptionsAsStringjE2sz+0x170>
+18f0c1be4:     	ldr	x9, [sp, #0x58]
+18f0c1be8:     	cmp	w9, w27
+18f0c1bec:     	b.ne	0x18f0c1bfc <_ProcessInputSourceSwitchEventCandidate+0x680>
+18f0c1bf0:     	ldr	w9, [x8, #0x5d4]
+18f0c1bf4:     	bics	wzr, w27, w9
+18f0c1bf8:     	b.ne	0x18f0c1d18 <_ProcessInputSourceSwitchEventCandidate+0x79c>
+18f0c1bfc:     	cmp	w21, #0x0
+18f0c1c00:     	cset	w9, eq
+18f0c1c04:     	adrp	x10, 0x1eb67b000 <__ZZL17UIOptionsAsStringjE2sz+0x170>
+18f0c1c08:     	ldrb	w10, [x10, #0x5a9]
+18f0c1c0c:     	and	w9, w9, w10
+18f0c1c10:     	b	0x18f0c1d1c <_ProcessInputSourceSwitchEventCandidate+0x7a0>
+18f0c1c14:     	bl	0x18ef84f64 <_OUTLINED_FUNCTION_13>
+18f0c1c18:     	bl	0x18ef84ec4 <_OUTLINED_FUNCTION_4>
+18f0c1c1c:     	cbz	w0, 0x18f0c1c38 <_ProcessInputSourceSwitchEventCandidate+0x6bc>
+18f0c1c20:     	ldp	w8, w9, [x29, #-0x8c]
+18f0c1c24:     	stp	x8, x9, [sp]
+18f0c1c28:     	adrp	x1, 0x1e2e91000 <_ShowHideProcess+0x1adeeae65>
+18f0c1c2c:     	add	x1, x1, #0x250
+18f0c1c30:     	mov	w0, #0x2                ; =2
+18f0c1c34:     	bl	0x19010e4b0 <_objc_msgSend$zone+0xfd1890>
+18f0c1c38:     	mov	w8, #0x1                ; =1
+18f0c1c3c:     	strb	w8, [x20, #0xebc]
+18f0c1c40:     	ldur	w8, [x29, #-0x88]
+18f0c1c44:     	b	0x18f0c16f0 <_ProcessInputSourceSwitchEventCandidate+0x174>
+18f0c1c48:     	bl	0x18ef84f64 <_OUTLINED_FUNCTION_13>
+18f0c1c4c:     	bl	0x18ef84ec4 <_OUTLINED_FUNCTION_4>
+18f0c1c50:     	cbz	w0, 0x18f0c1c74 <_ProcessInputSourceSwitchEventCandidate+0x6f8>
+18f0c1c54:     	ldp	w8, w9, [x29, #-0x8c]
+18f0c1c58:     	ldur	w10, [x29, #-0x84]
+18f0c1c5c:     	stp	x9, x10, [sp, #0x8]
+18f0c1c60:     	str	x8, [sp]
+18f0c1c64:     	adrp	x1, 0x1e2e91000 <_ShowHideProcess+0x1adeeae65>
+18f0c1c68:     	add	x1, x1, #0x270
+18f0c1c6c:     	mov	w0, #0x2                ; =2
+18f0c1c70:     	bl	0x19010e4b0 <_objc_msgSend$zone+0xfd1890>
+18f0c1c74:     	strb	wzr, [x20, #0xebc]
+18f0c1c78:     	ldur	w8, [x29, #-0x84]
+18f0c1c7c:     	b	0x18f0c16f0 <_ProcessInputSourceSwitchEventCandidate+0x174>
+18f0c1c80:     	ldr	w8, [sp, #0xa0]
+18f0c1c84:     	cmp	w8, #0x68
+18f0c1c88:     	b.eq	0x18f0c1c94 <_ProcessInputSourceSwitchEventCandidate+0x718>
+18f0c1c8c:     	cmp	w8, #0x66
+18f0c1c90:     	b.ne	0x18f0c2350 <_ProcessInputSourceSwitchEventCandidate+0xdd4>
+18f0c1c94:     	mov	w0, #0x1                ; =1
+18f0c1c98:     	bl	0x18ef2c22c <_CopyKeyboardInputSourceRefForScript>
+18f0c1c9c:     	mov	x21, x0
+18f0c1ca0:     	ldr	w8, [sp, #0xa0]
+18f0c1ca4:     	cmp	w8, #0x68
+18f0c1ca8:     	b.ne	0x18f0c1fbc <_ProcessInputSourceSwitchEventCandidate+0xa40>
+18f0c1cac:     	cbz	x21, 0x18f0c20fc <_ProcessInputSourceSwitchEventCandidate+0xb80>
+18f0c1cb0:     	adrp	x1, 0x1e2e87000 <_ShowHideProcess+0x1adee0e65>
+18f0c1cb4:     	add	x1, x1, #0x970
+18f0c1cb8:     	mov	x0, x21
+18f0c1cbc:     	bl	0x18f0979c0 <_TSMGetInputSourceProperty>
+18f0c1cc0:     	cbz	x0, 0x18f0c2214 <_ProcessInputSourceSwitchEventCandidate+0xc98>
+18f0c1cc4:     	bl	0x1900f8160 <_objc_msgSend$zone+0xfbb540>
+18f0c1cc8:     	cbz	w0, 0x18f0c2214 <_ProcessInputSourceSwitchEventCandidate+0xc98>
+18f0c1ccc:     	bl	0x18ef850f0 <_OUTLINED_FUNCTION_31>
+18f0c1cd0:     	ldr	x0, [x8]
+18f0c1cd4:     	mov	w1, #0x6973             ; =26995
+18f0c1cd8:     	movk	w1, #0x656e, lsl #16
+18f0c1cdc:     	bl	0x18f0c6c30 <_CopyTSMDocumentCFTypeProperty>
+18f0c1ce0:     	cbz	x0, 0x18f0c1fc0 <_ProcessInputSourceSwitchEventCandidate+0xa44>
+18f0c1ce4:     	mov	x22, x0
+18f0c1ce8:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfbb4e0>
+18f0c1cec:     	mov	x2, x0
+18f0c1cf0:     	mov	x0, x22
+18f0c1cf4:     	mov	x1, #0x0                ; =0
+18f0c1cf8:     	mov	x3, x21
+18f0c1cfc:     	bl	0x1900f80b0 <_objc_msgSend$zone+0xfbb490>
+18f0c1d00:     	mov	x23, x0
+18f0c1d04:     	mov	x0, x22
+18f0c1d08:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfbb750>
+18f0c1d0c:     	cmp	w23, #0x0
+18f0c1d10:     	cset	w8, ne
+18f0c1d14:     	b	0x18f0c1fc4 <_ProcessInputSourceSwitchEventCandidate+0xa48>
+18f0c1d18:     	mov	w9, #0x1                ; =1
+18f0c1d1c:     	str	w9, [sp, #0x38]
+18f0c1d20:     	bl	0x18ef851b4 <_OUTLINED_FUNCTION_41>
+18f0c1d24:     	ldr	x9, [sp, #0x58]
+18f0c1d28:     	cmp	w9, w25
+18f0c1d2c:     	b.ne	0x18f0c1d3c <_ProcessInputSourceSwitchEventCandidate+0x7c0>
+18f0c1d30:     	ldr	w8, [x8, #0x5d4]
+18f0c1d34:     	bics	wzr, w25, w8
+18f0c1d38:     	b.ne	0x18f0c1d58 <_ProcessInputSourceSwitchEventCandidate+0x7dc>
+18f0c1d3c:     	cmp	w21, #0x0
+18f0c1d40:     	adrp	x8, 0x1eb67b000 <__ZZL17UIOptionsAsStringjE2sz+0x170>
+18f0c1d44:     	ldrb	w8, [x8, #0x5aa]
+18f0c1d48:     	and	w8, w8, #0xff
+18f0c1d4c:     	ccmp	w8, #0x1, #0x0, eq
+18f0c1d50:     	cset	w8, eq
+18f0c1d54:     	b	0x18f0c1d5c <_ProcessInputSourceSwitchEventCandidate+0x7e0>
+18f0c1d58:     	mov	w8, #0x1                ; =1
+18f0c1d5c:     	str	w8, [sp, #0x3c]
+18f0c1d60:     	mov	w25, #0x1               ; =1
+18f0c1d64:     	strb	w25, [sp, #0x98]
+18f0c1d68:     	strb	w25, [sp, #0x94]
+18f0c1d6c:     	bl	0x18ef8520c <_OUTLINED_FUNCTION_45>
+18f0c1d70:     	str	x0, [sp, #0x50]
+18f0c1d74:     	adrp	x8, 0x1eb67b000 <__ZZL17UIOptionsAsStringjE2sz+0x170>
+18f0c1d78:     	ldrb	w8, [x8, #0x5bb]
+18f0c1d7c:     	adrp	x22, 0x1eb67b000 <__ZZL17UIOptionsAsStringjE2sz+0x170>
+18f0c1d80:     	add	x22, x22, #0x5bb
+18f0c1d84:     	adrp	x9, 0x1eb67b000 <__ZZL17UIOptionsAsStringjE2sz+0x170>
+18f0c1d88:     	cmp	w8, #0x1
+18f0c1d8c:     	b.ne	0x18f0c1d98 <_ProcessInputSourceSwitchEventCandidate+0x81c>
+18f0c1d90:     	ldrb	w0, [x9, #0x5bc]
+18f0c1d94:     	b	0x18f0c1da4 <_ProcessInputSourceSwitchEventCandidate+0x828>
+18f0c1d98:     	bl	0x18ef84fac <_OUTLINED_FUNCTION_16>
+18f0c1d9c:     	strb	w0, [x22, #0x1]
+18f0c1da0:     	strb	w25, [x22]
+18f0c1da4:     	adrp	x22, 0x1eb67b000 <__ZZL17UIOptionsAsStringjE2sz+0x170>
+18f0c1da8:     	cbz	w0, 0x18f0c1e04 <_ProcessInputSourceSwitchEventCandidate+0x888>
+18f0c1dac:     	ldr	x8, [sp, #0x40]
+18f0c1db0:     	stp	x23, x8, [sp]
+18f0c1db4:     	adrp	x1, 0x1e2e90000 <_ShowHideProcess+0x1adee9e65>
+18f0c1db8:     	add	x1, x1, #0x290
+18f0c1dbc:     	mov	w0, #0x2                ; =2
+18f0c1dc0:     	bl	0x19010e4b0 <_objc_msgSend$zone+0xfd1890>
+18f0c1dc4:     	ldrb	w24, [sp, #0x98]
+18f0c1dc8:     	ldrb	w25, [sp, #0x94]
+18f0c1dcc:     	adrp	x8, 0x1eb67b000 <__ZZL17UIOptionsAsStringjE2sz+0x170>
+18f0c1dd0:     	ldr	w22, [x8, #0x5d8]
+18f0c1dd4:     	bl	0x18ef1da24 <__ISGetCapsLockModifierState>
+18f0c1dd8:     	stp	x25, x0, [sp, #0x20]
+18f0c1ddc:     	stp	x22, x24, [sp, #0x10]
+18f0c1de0:     	bl	0x18ef851b4 <_OUTLINED_FUNCTION_41>
+18f0c1de4:     	adrp	x22, 0x1eb67b000 <__ZZL17UIOptionsAsStringjE2sz+0x170>
+18f0c1de8:     	mov	w8, #0x1                ; =1
+18f0c1dec:     	ldr	x9, [sp, #0x50]
+18f0c1df0:     	stp	x8, x9, [sp]
+18f0c1df4:     	adrp	x1, 0x1e2e90000 <_ShowHideProcess+0x1adee9e65>
+18f0c1df8:     	add	x1, x1, #0x2b0
+18f0c1dfc:     	mov	w0, #0x2                ; =2
+18f0c1e00:     	bl	0x19010e4b0 <_objc_msgSend$zone+0xfd1890>
+18f0c1e04:     	bl	0x18ef1d30c <_TISIsRomanSwitchEnabled>
+18f0c1e08:     	cbz	w0, 0x18f0c1ee4 <_ProcessInputSourceSwitchEventCandidate+0x968>
+18f0c1e0c:     	ldr	x9, [sp, #0x48]
+18f0c1e10:     	cbz	x9, 0x18f0c1e78 <_ProcessInputSourceSwitchEventCandidate+0x8fc>
+18f0c1e14:     	ldrb	w8, [x9, #0x1d]
+18f0c1e18:     	cbnz	w8, 0x18f0c1eac <_ProcessInputSourceSwitchEventCandidate+0x930>
+18f0c1e1c:     	ldr	w9, [sp, #0xa4]
+18f0c1e20:     	adrp	x8, 0x1eb67b000 <__ZZL17UIOptionsAsStringjE2sz+0x170>
+18f0c1e24:     	cbz	w9, 0x18f0c21a0 <_ProcessInputSourceSwitchEventCandidate+0xc24>
+18f0c1e28:     	cmp	w9, #0x400
+18f0c1e2c:     	b.ne	0x18f0c1ee4 <_ProcessInputSourceSwitchEventCandidate+0x968>
+18f0c1e30:     	ldrb	w9, [sp, #0x98]
+18f0c1e34:     	cbz	w9, 0x18f0c1ee4 <_ProcessInputSourceSwitchEventCandidate+0x968>
+18f0c1e38:     	ldrb	w8, [x8, #0x5d9]
+18f0c1e3c:     	tbnz	w8, #0x2, 0x18f0c1ee4 <_ProcessInputSourceSwitchEventCandidate+0x968>
+18f0c1e40:     	bl	0x18ef1da24 <__ISGetCapsLockModifierState>
+18f0c1e44:     	cmp	w0, #0x1
+18f0c1e48:     	b.eq	0x18f0c1ee4 <_ProcessInputSourceSwitchEventCandidate+0x968>
+18f0c1e4c:     	str	w28, [sp, #0x48]
+18f0c1e50:     	ldr	w8, [sp, #0xa4]
+18f0c1e54:     	and	w25, w8, #0x1f00
+18f0c1e58:     	cmp	w25, #0x400
+18f0c1e5c:     	cset	w0, eq
+18f0c1e60:     	bl	0x18ef1ddb0 <__ISSetPhysicalKeyboardCapsLockState>
+18f0c1e64:     	mov	x22, x0
+18f0c1e68:     	bl	0x18ef84f54 <_OUTLINED_FUNCTION_12>
+18f0c1e6c:     	b.ne	0x18f0c249c <_ProcessInputSourceSwitchEventCandidate+0xf20>
+18f0c1e70:     	bl	0x18ef85128 <_OUTLINED_FUNCTION_34>
+18f0c1e74:     	b	0x18f0c24a4 <_ProcessInputSourceSwitchEventCandidate+0xf28>
+18f0c1e78:     	adrp	x24, 0x1eb67b000 <__ZZL17UIOptionsAsStringjE2sz+0x170>
+18f0c1e7c:     	ldr	x0, [x24, #0x628]
+18f0c1e80:     	cbz	x0, 0x18f0c1e8c <_ProcessInputSourceSwitchEventCandidate+0x910>
+18f0c1e84:     	bl	0x18f08fdd4 <_ReleaseEvent>
+18f0c1e88:     	str	xzr, [x24, #0x628]
+18f0c1e8c:     	mov	x0, x19
+18f0c1e90:     	bl	0x18ef089fc <_CopyEvent>
+18f0c1e94:     	adrp	x8, 0x1eb67b000 <__ZZL17UIOptionsAsStringjE2sz+0x170>
+18f0c1e98:     	add	x8, x8, #0x5c3
+18f0c1e9c:     	stur	x0, [x8, #0x65]
+18f0c1ea0:     	bl	0x18ef85078 <_OUTLINED_FUNCTION_24>
+18f0c1ea4:     	bl	0x18ef851b4 <_OUTLINED_FUNCTION_41>
+18f0c1ea8:     	ldr	x9, [sp, #0x48]
+18f0c1eac:     	bl	0x18ef84f54 <_OUTLINED_FUNCTION_12>
+18f0c1eb0:     	b.ne	0x18f0c1ebc <_ProcessInputSourceSwitchEventCandidate+0x940>
+18f0c1eb4:     	bl	0x18ef85128 <_OUTLINED_FUNCTION_34>
+18f0c1eb8:     	b	0x18f0c1ec8 <_ProcessInputSourceSwitchEventCandidate+0x94c>
+18f0c1ebc:     	bl	0x18ef84fac <_OUTLINED_FUNCTION_16>
+18f0c1ec0:     	bl	0x18ef84e9c <_OUTLINED_FUNCTION_2>
+18f0c1ec4:     	ldr	x9, [sp, #0x48]
+18f0c1ec8:     	cbz	w0, 0x18f0c1ee0 <_ProcessInputSourceSwitchEventCandidate+0x964>
+18f0c1ecc:     	stp	x9, xzr, [sp]
+18f0c1ed0:     	adrp	x1, 0x1e2e90000 <_ShowHideProcess+0x1adee9e65>
+18f0c1ed4:     	add	x1, x1, #0x2d0
+18f0c1ed8:     	mov	w0, #0x2                ; =2
+18f0c1edc:     	bl	0x19010e4b0 <_objc_msgSend$zone+0xfd1890>
+18f0c1ee0:     	str	xzr, [sp, #0x50]
+18f0c1ee4:     	ldr	w8, [sp, #0xa4]
+18f0c1ee8:     	mov	w9, #0x1900             ; =6400
+18f0c1eec:     	and	w8, w8, w9
+18f0c1ef0:     	ldur	w9, [x29, #-0xa4]
+18f0c1ef4:     	adrp	x10, 0x1eb67b000 <__ZZL17UIOptionsAsStringjE2sz+0x170>
+18f0c1ef8:     	ldr	x0, [x10, #0x610]
+18f0c1efc:     	bl	0x18ef85264 <_OUTLINED_FUNCTION_49>
+18f0c1f00:     	cmp	w8, w9
+18f0c1f04:     	b.ne	0x18f0c1f20 <_ProcessInputSourceSwitchEventCandidate+0x9a4>
+18f0c1f08:     	cbz	x0, 0x18f0c1f20 <_ProcessInputSourceSwitchEventCandidate+0x9a4>
+18f0c1f0c:     	ldr	w8, [x0]
+18f0c1f10:     	cmp	w8, #0x1
+18f0c1f14:     	b.ne	0x18f0c1f78 <_ProcessInputSourceSwitchEventCandidate+0x9fc>
+18f0c1f18:     	mov	w8, #0x2                ; =2
+18f0c1f1c:     	b	0x18f0c1f40 <_ProcessInputSourceSwitchEventCandidate+0x9c4>
+18f0c1f20:     	ldr	w10, [sp, #0xa8]
+18f0c1f24:     	cmp	w8, w10
+18f0c1f28:     	b.ne	0x18f0c1f48 <_ProcessInputSourceSwitchEventCandidate+0x9cc>
+18f0c1f2c:     	cbz	x0, 0x18f0c1f48 <_ProcessInputSourceSwitchEventCandidate+0x9cc>
+18f0c1f30:     	ldr	w8, [x0]
+18f0c1f34:     	cmp	w8, #0x2
+18f0c1f38:     	b.ne	0x18f0c1f78 <_ProcessInputSourceSwitchEventCandidate+0x9fc>
+18f0c1f3c:     	mov	w8, #0x1                ; =1
+18f0c1f40:     	str	w8, [x0]
+18f0c1f44:     	b	0x18f0c1f78 <_ProcessInputSourceSwitchEventCandidate+0x9fc>
+18f0c1f48:     	cbz	x0, 0x18f0c2104 <_ProcessInputSourceSwitchEventCandidate+0xb88>
+18f0c1f4c:     	tst	w8, w9
+18f0c1f50:     	adrp	x24, 0x1eb67b000 <__ZZL17UIOptionsAsStringjE2sz+0x170>
+18f0c1f54:     	b.ne	0x18f0c1f64 <_ProcessInputSourceSwitchEventCandidate+0x9e8>
+18f0c1f58:     	ldr	w9, [x0]
+18f0c1f5c:     	cmp	w9, #0x2
+18f0c1f60:     	b.eq	0x18f0c2384 <_ProcessInputSourceSwitchEventCandidate+0xe08>
+18f0c1f64:     	tst	w10, w8
+18f0c1f68:     	b.ne	0x18f0c1f78 <_ProcessInputSourceSwitchEventCandidate+0x9fc>
+18f0c1f6c:     	ldr	w8, [x0]
+18f0c1f70:     	cmp	w8, #0x1
+18f0c1f74:     	b.eq	0x18f0c2384 <_ProcessInputSourceSwitchEventCandidate+0xe08>
+18f0c1f78:     	mov	w23, #-0x2692           ; =-9874
+18f0c1f7c:     	bl	0x18ef8524c <_OUTLINED_FUNCTION_47>
+18f0c1f80:     	b.ne	0x18f0c2354 <_ProcessInputSourceSwitchEventCandidate+0xdd8>
+18f0c1f84:     	ldr	x8, [sp, #0x58]
+18f0c1f88:     	stp	w21, w8, [x25]
+18f0c1f8c:     	ldrb	w8, [sp, #0x98]
+18f0c1f90:     	cbz	w8, 0x18f0c1f9c <_ProcessInputSourceSwitchEventCandidate+0xa20>
+18f0c1f94:     	ldr	w8, [sp, #0xa4]
+18f0c1f98:     	str	w8, [x22, #0x5d8]
+18f0c1f9c:     	add	x4, sp, #0x9c
+18f0c1fa0:     	mov	x0, x19
+18f0c1fa4:     	mov	w1, #0x6c70             ; =27760
+18f0c1fa8:     	movk	w1, #0x7461, lsl #16
+18f0c1fac:     	bl	0x18ef84fc8 <_OUTLINED_FUNCTION_17>
+18f0c1fb0:     	mov	w3, #0x4                ; =4
+18f0c1fb4:     	bl	0x18f090120 <_SetEventParameter>
+18f0c1fb8:     	b	0x18f0c2354 <_ProcessInputSourceSwitchEventCandidate+0xdd8>
+18f0c1fbc:     	cbz	x21, 0x18f0c20fc <_ProcessInputSourceSwitchEventCandidate+0xb80>
+18f0c1fc0:     	mov	w8, #0x1                ; =1
+18f0c1fc4:     	mov	w23, #0x0               ; =0
+18f0c1fc8:     	ldrb	w9, [sp, #0xa5]
+18f0c1fcc:     	tbnz	w9, #0x0, 0x18f0c2218 <_ProcessInputSourceSwitchEventCandidate+0xc9c>
+18f0c1fd0:     	cbz	w8, 0x18f0c2218 <_ProcessInputSourceSwitchEventCandidate+0xc9c>
+18f0c1fd4:     	mov	w8, #0x1                ; =1
+18f0c1fd8:     	str	w8, [sp, #0x9c]
+18f0c1fdc:     	add	x6, sp, #0x9c
+18f0c1fe0:     	mov	x0, x19
+18f0c1fe4:     	mov	w1, #0x6c70             ; =27760
+18f0c1fe8:     	movk	w1, #0x7461, lsl #16
+18f0c1fec:     	bl	0x18ef84e78 <_OUTLINED_FUNCTION_1>
+18f0c1ff0:     	mov	w8, #-0x268e            ; =-9870
+18f0c1ff4:     	ldr	w1, [sp, #0xa0]
+18f0c1ff8:     	cmp	w0, w8
+18f0c1ffc:     	b.ne	0x18f0c21f0 <_ProcessInputSourceSwitchEventCandidate+0xc74>
+18f0c2000:     	mov	w0, #0x1                ; =1
+18f0c2004:     	bl	0x18ef2c5b4 <_ProcessKanaEisuKey>
+18f0c2008:     	mov	x23, x0
+18f0c200c:     	cbz	w0, 0x18f0c201c <_ProcessInputSourceSwitchEventCandidate+0xaa0>
+18f0c2010:     	mov	w8, #-0x2692            ; =-9874
+18f0c2014:     	cmp	w23, w8
+18f0c2018:     	b.ne	0x18f0c2218 <_ProcessInputSourceSwitchEventCandidate+0xc9c>
+18f0c201c:     	mov	w0, #0x0                ; =0
+18f0c2020:     	bl	0x18ef7dd84 <_ShowSourceIndicator>
+18f0c2024:     	mov	w8, #-0x2692            ; =-9874
+18f0c2028:     	cmp	w23, w8
+18f0c202c:     	b.ne	0x18f0c2218 <_ProcessInputSourceSwitchEventCandidate+0xc9c>
+18f0c2030:     	stur	xzr, [x29, #-0x90]
+18f0c2034:     	ldp	w2, w3, [sp, #0xa0]
+18f0c2038:     	movi.2d	v0, #0000000000000000
+18f0c203c:     	sub	x4, x29, #0x90
+18f0c2040:     	mov	w0, #0x1                ; =1
+18f0c2044:     	mov	w1, #0x0                ; =0
+18f0c2048:     	bl	0x18f08aa8c <_CreateKeyboardEvent>
+18f0c204c:     	mov	w23, #-0x2692           ; =-9874
+18f0c2050:     	cbnz	w0, 0x18f0c2218 <_ProcessInputSourceSwitchEventCandidate+0xc9c>
+18f0c2054:     	ldur	x8, [x29, #-0x90]
+18f0c2058:     	cbz	x8, 0x18f0c2218 <_ProcessInputSourceSwitchEventCandidate+0xc9c>
+18f0c205c:     	bl	0x18ef2ca88 <_LMGetKbdType>
+18f0c2060:     	str	w0, [sp, #0x98]
+18f0c2064:     	ldur	x0, [x29, #-0x90]
+18f0c2068:     	add	x4, sp, #0x98
+18f0c206c:     	mov	w1, #0x6474             ; =25716
+18f0c2070:     	movk	w1, #0x6b62, lsl #16
+18f0c2074:     	bl	0x18ef84fc8 <_OUTLINED_FUNCTION_17>
+18f0c2078:     	mov	w3, #0x4                ; =4
+18f0c207c:     	bl	0x18f090120 <_SetEventParameter>
+18f0c2080:     	mov	w8, #0x1                ; =1
+18f0c2084:     	str	w8, [sp, #0x94]
+18f0c2088:     	ldur	x0, [x29, #-0x90]
+18f0c208c:     	add	x4, sp, #0x94
+18f0c2090:     	mov	w1, #0x6c70             ; =27760
+18f0c2094:     	movk	w1, #0x7461, lsl #16
+18f0c2098:     	bl	0x18ef84fc8 <_OUTLINED_FUNCTION_17>
+18f0c209c:     	mov	w3, #0x4                ; =4
+18f0c20a0:     	bl	0x18f090120 <_SetEventParameter>
+18f0c20a4:     	ldur	x0, [x29, #-0x90]
+18f0c20a8:     	add	x8, sp, #0x68
+18f0c20ac:     	adrp	x16, 0x1e01c4000 <_objc_msgSend$zone+0x510873e0>
+18f0c20b0:     	ldr	x16, [x16, #0x900]
+18f0c20b4:     	mov	x17, x8
+18f0c20b8:     	movk	x17, #0x6ae1, lsl #48
+18f0c20bc:     	pacda	x16, x17
+18f0c20c0:     	str	x16, [sp, #0x68]
+18f0c20c4:     	adrp	x9, 0x18f0f8000 <__ZZ22_ThemeImageMapToActualE8mapTable+0x47d8>
+18f0c20c8:     	ldr	d0, [x9, #0x390]
+18f0c20cc:     	str	d0, [sp, #0x70]
+18f0c20d0:     	add	x8, x8, #0x10
+18f0c20d4:     	adrp	x16, 0x18ef82000 <_InitInputSourceSwitchContext+0x260>
+18f0c20d8:     	add	x16, x16, #0x570
+18f0c20dc:     	pacia	x16, x8
+18f0c20e0:     	adrp	x8, 0x1e0889000 <_localeToDefaultASCIIKeyLayout+0x120>
+18f0c20e4:     	add	x8, x8, #0xb10
+18f0c20e8:     	stp	x16, x8, [sp, #0x78]
+18f0c20ec:     	str	x0, [sp, #0x88]
+18f0c20f0:     	add	x1, sp, #0x68
+18f0c20f4:     	bl	0x18ef7c400 <_TSMProcessRawKeyEventWithCompletionHandler>
+18f0c20f8:     	b	0x18f0c2214 <_ProcessInputSourceSwitchEventCandidate+0xc98>
+18f0c20fc:     	mov	w23, #0x0               ; =0
+18f0c2100:     	b	0x18f0c2354 <_ProcessInputSourceSwitchEventCandidate+0xdd8>
+18f0c2104:     	mov	x25, x22
+18f0c2108:     	ldr	w8, [sp, #0x64]
+18f0c210c:     	cmp	w8, #0x0
+18f0c2110:     	cset	w8, ne
+18f0c2114:     	ldr	w9, [sp, #0x38]
+18f0c2118:     	and	w22, w8, w9
+18f0c211c:     	ldr	w8, [sp, #0x3c]
+18f0c2120:     	orr	w8, w22, w8
+18f0c2124:     	tbz	w8, #0x0, 0x18f0c2148 <_ProcessInputSourceSwitchEventCandidate+0xbcc>
+18f0c2128:     	stur	wzr, [x29, #-0x90]
+18f0c212c:     	bl	0x190106520 <_objc_msgSend$zone+0xfc9900>
+18f0c2130:     	sub	x1, x29, #0x90
+18f0c2134:     	bl	0x190106250 <_objc_msgSend$zone+0xfc9630>
+18f0c2138:     	ldur	w8, [x29, #-0x90]
+18f0c213c:     	and	w8, w8, #0x3
+18f0c2140:     	orr	w8, w0, w8
+18f0c2144:     	cbz	w8, 0x18f0c21e0 <_ProcessInputSourceSwitchEventCandidate+0xc64>
+18f0c2148:     	ldr	x8, [sp, #0x50]
+18f0c214c:     	cbz	w8, 0x18f0c21d0 <_ProcessInputSourceSwitchEventCandidate+0xc54>
+18f0c2150:     	bl	0x18ef84f54 <_OUTLINED_FUNCTION_12>
+18f0c2154:     	adrp	x22, 0x1eb67b000 <__ZZL17UIOptionsAsStringjE2sz+0x170>
+18f0c2158:     	add	x22, x22, #0x5bb
+18f0c215c:     	b.ne	0x18f0c2228 <_ProcessInputSourceSwitchEventCandidate+0xcac>
+18f0c2160:     	bl	0x18ef85128 <_OUTLINED_FUNCTION_34>
+18f0c2164:     	b	0x18f0c2230 <_ProcessInputSourceSwitchEventCandidate+0xcb4>
+18f0c2168:     	ldr	x0, [x24, #0x610]
+18f0c216c:     	cbnz	x0, 0x18f0c2180 <_ProcessInputSourceSwitchEventCandidate+0xc04>
+18f0c2170:     	mov	w0, #0x1                ; =1
+18f0c2174:     	bl	0x18ef81da0 <_InitInputSourceSwitchContext>
+18f0c2178:     	ldr	x0, [x24, #0x610]
+18f0c217c:     	cbz	x0, 0x18f0c2220 <_ProcessInputSourceSwitchEventCandidate+0xca4>
+18f0c2180:     	bl	0x18f0c2898 <_ShowNextInputSource>
+18f0c2184:     	ldr	w8, [sp, #0xa8]
+18f0c2188:     	cbnz	w8, 0x18f0c1b48 <_ProcessInputSourceSwitchEventCandidate+0x5cc>
+18f0c218c:     	ldr	x0, [x24, #0x610]
+18f0c2190:     	bl	0x18f0c2958 <_CommitDisplayedInputSource>
+18f0c2194:     	mov	x23, x0
+18f0c2198:     	str	xzr, [x24, #0x610]
+18f0c219c:     	b	0x18f0c2354 <_ProcessInputSourceSwitchEventCandidate+0xdd8>
+18f0c21a0:     	ldrb	w8, [x8, #0x5d9]
+18f0c21a4:     	tbz	w8, #0x2, 0x18f0c1ee4 <_ProcessInputSourceSwitchEventCandidate+0x968>
+18f0c21a8:     	ldrb	w8, [sp, #0x98]
+18f0c21ac:     	cbnz	w8, 0x18f0c1ee4 <_ProcessInputSourceSwitchEventCandidate+0x968>
+18f0c21b0:     	mov	x25, x22
+18f0c21b4:     	mov	w0, #0x0                ; =0
+18f0c21b8:     	bl	0x18ef1ddb0 <__ISSetPhysicalKeyboardCapsLockState>
+18f0c21bc:     	mov	x22, x0
+18f0c21c0:     	bl	0x18ef84f54 <_OUTLINED_FUNCTION_12>
+18f0c21c4:     	b.ne	0x18f0c2428 <_ProcessInputSourceSwitchEventCandidate+0xeac>
+18f0c21c8:     	bl	0x18ef85128 <_OUTLINED_FUNCTION_34>
+18f0c21cc:     	b	0x18f0c2430 <_ProcessInputSourceSwitchEventCandidate+0xeb4>
+18f0c21d0:     	bl	0x18ef84f0c <_OUTLINED_FUNCTION_8>
+18f0c21d4:     	b.ne	0x18f0c226c <_ProcessInputSourceSwitchEventCandidate+0xcf0>
+18f0c21d8:     	bl	0x18ef85050 <_OUTLINED_FUNCTION_21>
+18f0c21dc:     	b	0x18f0c2274 <_ProcessInputSourceSwitchEventCandidate+0xcf8>
+18f0c21e0:     	bl	0x18ef84f0c <_OUTLINED_FUNCTION_8>
+18f0c21e4:     	b.ne	0x18f0c22d8 <_ProcessInputSourceSwitchEventCandidate+0xd5c>
+18f0c21e8:     	bl	0x18ef85050 <_OUTLINED_FUNCTION_21>
+18f0c21ec:     	b	0x18f0c22e0 <_ProcessInputSourceSwitchEventCandidate+0xd64>
+18f0c21f0:     	mov	w8, #0x1                ; =1
+18f0c21f4:     	stp	x8, x1, [sp, #0x8]
+18f0c21f8:     	str	x21, [sp]
+18f0c21fc:     	adrp	x1, 0x1e2e90000 <_ShowHideProcess+0x1adee9e65>
+18f0c2200:     	add	x1, x1, #0x270
+18f0c2204:     	mov	w0, #0x2                ; =2
+18f0c2208:     	bl	0x19010e4b0 <_objc_msgSend$zone+0xfd1890>
+18f0c220c:     	mov	w0, #0x0                ; =0
+18f0c2210:     	bl	0x18ef7dd84 <_ShowSourceIndicator>
+18f0c2214:     	mov	w23, #0x0               ; =0
+18f0c2218:     	mov	x0, x21
+18f0c221c:     	b	0x18f0c1b88 <_ProcessInputSourceSwitchEventCandidate+0x60c>
+18f0c2220:     	mov	w23, #-0x2692           ; =-9874
+18f0c2224:     	b	0x18f0c2360 <_ProcessInputSourceSwitchEventCandidate+0xde4>
+18f0c2228:     	bl	0x18ef84fac <_OUTLINED_FUNCTION_16>
+18f0c222c:     	bl	0x18ef84eb4 <_OUTLINED_FUNCTION_3>
+18f0c2230:     	cbz	w0, 0x18f0c2254 <_ProcessInputSourceSwitchEventCandidate+0xcd8>
+18f0c2234:     	mov	x8, x28
+18f0c2238:     	ldr	x28, [sp, #0x40]
+18f0c223c:     	stp	x23, x28, [sp]
+18f0c2240:     	mov	x28, x8
+18f0c2244:     	adrp	x1, 0x1e2e90000 <_ShowHideProcess+0x1adee9e65>
+18f0c2248:     	add	x1, x1, #0x390
+18f0c224c:     	mov	w0, #0x2                ; =2
+18f0c2250:     	bl	0x19010e4b0 <_objc_msgSend$zone+0xfd1890>
+18f0c2254:     	bl	0x18ef8524c <_OUTLINED_FUNCTION_47>
+18f0c2258:     	b.ne	0x18f0c2350 <_ProcessInputSourceSwitchEventCandidate+0xdd4>
+18f0c225c:     	mov	x0, x19
+18f0c2260:     	bl	0x18f0c2c64 <_ProcessCapsLockModifierChangedEvent>
+18f0c2264:     	mov	x23, x0
+18f0c2268:     	b	0x18f0c2344 <_ProcessInputSourceSwitchEventCandidate+0xdc8>
+18f0c226c:     	bl	0x18ef84f64 <_OUTLINED_FUNCTION_13>
+18f0c2270:     	bl	0x18ef84ec4 <_OUTLINED_FUNCTION_4>
+18f0c2274:     	ldr	x22, [sp, #0x58]
+18f0c2278:     	cbz	w0, 0x18f0c22a4 <_ProcessInputSourceSwitchEventCandidate+0xd28>
+18f0c227c:     	adrp	x9, 0x1eb67b000 <__ZZL17UIOptionsAsStringjE2sz+0x170>
+18f0c2280:     	add	x9, x9, #0x5d0
+18f0c2284:     	ldp	w8, w9, [x9]
+18f0c2288:     	mov	x10, x22
+18f0c228c:     	stp	x10, x9, [sp, #0x10]
+18f0c2290:     	stp	x21, x8, [sp]
+18f0c2294:     	adrp	x1, 0x1e2e90000 <_ShowHideProcess+0x1adee9e65>
+18f0c2298:     	add	x1, x1, #0x3b0
+18f0c229c:     	mov	w0, #0x2                ; =2
+18f0c22a0:     	bl	0x19010e4b0 <_objc_msgSend$zone+0xfd1890>
+18f0c22a4:     	bl	0x18ef8524c <_OUTLINED_FUNCTION_47>
+18f0c22a8:     	b.ne	0x18f0c2350 <_ProcessInputSourceSwitchEventCandidate+0xdd4>
+18f0c22ac:     	bics	wzr, w22, w27
+18f0c22b0:     	b.eq	0x18f0c2394 <_ProcessInputSourceSwitchEventCandidate+0xe18>
+18f0c22b4:     	mov	w0, #0x1                ; =1
+18f0c22b8:     	mov	x1, x21
+18f0c22bc:     	mov	x2, x19
+18f0c22c0:     	mov	w3, #0x0                ; =0
+18f0c22c4:     	bl	0x18ef80ba4 <_TSMAdjustDoubleTapAction>
+18f0c22c8:     	mov	x22, x25
+18f0c22cc:     	ldr	x23, [sp, #0x40]
+18f0c22d0:     	bl	0x18ef85264 <_OUTLINED_FUNCTION_49>
+18f0c22d4:     	b	0x18f0c23cc <_ProcessInputSourceSwitchEventCandidate+0xe50>
+18f0c22d8:     	bl	0x18ef84f64 <_OUTLINED_FUNCTION_13>
+18f0c22dc:     	bl	0x18ef84ec4 <_OUTLINED_FUNCTION_4>
+18f0c22e0:     	ldr	x10, [sp, #0x58]
+18f0c22e4:     	cbz	w0, 0x18f0c230c <_ProcessInputSourceSwitchEventCandidate+0xd90>
+18f0c22e8:     	adrp	x9, 0x1eb67b000 <__ZZL17UIOptionsAsStringjE2sz+0x170>
+18f0c22ec:     	add	x9, x9, #0x5d0
+18f0c22f0:     	ldp	w8, w9, [x9]
+18f0c22f4:     	stp	x10, x9, [sp, #0x10]
+18f0c22f8:     	stp	x21, x8, [sp]
+18f0c22fc:     	adrp	x1, 0x1e2e90000 <_ShowHideProcess+0x1adee9e65>
+18f0c2300:     	add	x1, x1, #0x370
+18f0c2304:     	mov	w0, #0x2                ; =2
+18f0c2308:     	bl	0x19010e4b0 <_objc_msgSend$zone+0xfd1890>
+18f0c230c:     	bl	0x18ef8524c <_OUTLINED_FUNCTION_47>
+18f0c2310:     	b.ne	0x18f0c2350 <_ProcessInputSourceSwitchEventCandidate+0xdd4>
+18f0c2314:     	eor	w8, w22, #0x1
+18f0c2318:     	ldr	w9, [sp, #0x3c]
+18f0c231c:     	and	w8, w9, w8
+18f0c2320:     	adrp	x22, 0x1eb67b000 <__ZZL17UIOptionsAsStringjE2sz+0x170>
+18f0c2324:     	strb	w8, [x22, #0x5ac]
+18f0c2328:     	mov	w0, #0x0                ; =0
+18f0c232c:     	mov	x1, x21
+18f0c2330:     	mov	x2, x19
+18f0c2334:     	mov	w3, #0x0                ; =0
+18f0c2338:     	bl	0x18ef80ba4 <_TSMAdjustDoubleTapAction>
+18f0c233c:     	strb	wzr, [x22, #0x5ac]
+18f0c2340:     	mov	w23, #-0x2692           ; =-9874
+18f0c2344:     	mov	x22, x25
+18f0c2348:     	bl	0x18ef85264 <_OUTLINED_FUNCTION_49>
+18f0c234c:     	b	0x18f0c1f84 <_ProcessInputSourceSwitchEventCandidate+0xa08>
+18f0c2350:     	mov	w23, #-0x2692           ; =-9874
+18f0c2354:     	cbz	x20, 0x18f0c2360 <_ProcessInputSourceSwitchEventCandidate+0xde4>
+18f0c2358:     	mov	x0, x20
+18f0c235c:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfbb750>
+18f0c2360:     	mov	x0, x23
+18f0c2364:     	ldp	x29, x30, [sp, #0x150]
+18f0c2368:     	ldp	x20, x19, [sp, #0x140]
+18f0c236c:     	ldp	x22, x21, [sp, #0x130]
+18f0c2370:     	ldp	x24, x23, [sp, #0x120]
+18f0c2374:     	ldp	x26, x25, [sp, #0x110]
+18f0c2378:     	ldp	x28, x27, [sp, #0x100]
+18f0c237c:     	add	sp, sp, #0x160
+18f0c2380:     	retab
+18f0c2384:     	bl	0x18f0c2958 <_CommitDisplayedInputSource>
+18f0c2388:     	mov	x23, x0
+18f0c238c:     	str	xzr, [x24, #0x610]
+18f0c2390:     	b	0x18f0c1f7c <_ProcessInputSourceSwitchEventCandidate+0xa00>
+18f0c2394:     	bl	0x18ef84f0c <_OUTLINED_FUNCTION_8>
+18f0c2398:     	mov	x22, x25
+18f0c239c:     	ldr	x23, [sp, #0x40]
+18f0c23a0:     	b.ne	0x18f0c23ac <_ProcessInputSourceSwitchEventCandidate+0xe30>
+18f0c23a4:     	bl	0x18ef85050 <_OUTLINED_FUNCTION_21>
+18f0c23a8:     	b	0x18f0c23b4 <_ProcessInputSourceSwitchEventCandidate+0xe38>
+18f0c23ac:     	bl	0x18ef84f64 <_OUTLINED_FUNCTION_13>
+18f0c23b0:     	bl	0x18ef84ec4 <_OUTLINED_FUNCTION_4>
+18f0c23b4:     	bl	0x18ef85264 <_OUTLINED_FUNCTION_49>
+18f0c23b8:     	cbz	w0, 0x18f0c23cc <_ProcessInputSourceSwitchEventCandidate+0xe50>
+18f0c23bc:     	adrp	x1, 0x1e2e90000 <_ShowHideProcess+0x1adee9e65>
+18f0c23c0:     	add	x1, x1, #0x3d0
+18f0c23c4:     	mov	w0, #0x2                ; =2
+18f0c23c8:     	bl	0x19010e4b0 <_objc_msgSend$zone+0xfd1890>
+18f0c23cc:     	bics	wzr, w23, w26
+18f0c23d0:     	b.eq	0x18f0c23e0 <_ProcessInputSourceSwitchEventCandidate+0xe64>
+18f0c23d4:     	mov	w0, #0x1                ; =1
+18f0c23d8:     	bl	0x18ef851d8 <_OUTLINED_FUNCTION_43>
+18f0c23dc:     	b	0x18f0c240c <_ProcessInputSourceSwitchEventCandidate+0xe90>
+18f0c23e0:     	bl	0x18ef84f54 <_OUTLINED_FUNCTION_12>
+18f0c23e4:     	b.ne	0x18f0c23f0 <_ProcessInputSourceSwitchEventCandidate+0xe74>
+18f0c23e8:     	bl	0x18ef85128 <_OUTLINED_FUNCTION_34>
+18f0c23ec:     	b	0x18f0c23f8 <_ProcessInputSourceSwitchEventCandidate+0xe7c>
+18f0c23f0:     	bl	0x18ef84fac <_OUTLINED_FUNCTION_16>
+18f0c23f4:     	bl	0x18ef84e9c <_OUTLINED_FUNCTION_2>
+18f0c23f8:     	cbz	w0, 0x18f0c240c <_ProcessInputSourceSwitchEventCandidate+0xe90>
+18f0c23fc:     	adrp	x1, 0x1e2e90000 <_ShowHideProcess+0x1adee9e65>
+18f0c2400:     	add	x1, x1, #0x3f0
+18f0c2404:     	mov	w0, #0x2                ; =2
+18f0c2408:     	bl	0x19010e4b0 <_objc_msgSend$zone+0xfd1890>
+18f0c240c:     	ldrb	w8, [sp, #0x94]
+18f0c2410:     	mov	w23, #-0x2692           ; =-9874
+18f0c2414:     	cbz	w8, 0x18f0c1f84 <_ProcessInputSourceSwitchEventCandidate+0xa08>
+18f0c2418:     	ldr	w8, [sp, #0xa4]
+18f0c241c:     	tst	w8, #0xfffffbff
+18f0c2420:     	csel	w23, wzr, w23, eq
+18f0c2424:     	b	0x18f0c1f84 <_ProcessInputSourceSwitchEventCandidate+0xa08>
+18f0c2428:     	bl	0x18ef84fac <_OUTLINED_FUNCTION_16>
+18f0c242c:     	bl	0x18ef84e9c <_OUTLINED_FUNCTION_2>
+18f0c2430:     	cbz	w0, 0x18f0c2448 <_ProcessInputSourceSwitchEventCandidate+0xecc>
+18f0c2434:     	stp	xzr, x22, [sp]
+18f0c2438:     	adrp	x1, 0x1e2e90000 <_ShowHideProcess+0x1adee9e65>
+18f0c243c:     	add	x1, x1, #0x2f0
+18f0c2440:     	mov	w0, #0x2                ; =2
+18f0c2444:     	bl	0x19010e4b0 <_objc_msgSend$zone+0xfd1890>
+18f0c2448:     	bl	0x18ef8520c <_OUTLINED_FUNCTION_45>
+18f0c244c:     	str	x0, [sp, #0x50]
+18f0c2450:     	bl	0x18ef84f54 <_OUTLINED_FUNCTION_12>
+18f0c2454:     	b.ne	0x18f0c2460 <_ProcessInputSourceSwitchEventCandidate+0xee4>
+18f0c2458:     	bl	0x18ef85128 <_OUTLINED_FUNCTION_34>
+18f0c245c:     	b	0x18f0c2468 <_ProcessInputSourceSwitchEventCandidate+0xeec>
+18f0c2460:     	bl	0x18ef84fac <_OUTLINED_FUNCTION_16>
+18f0c2464:     	bl	0x18ef84e9c <_OUTLINED_FUNCTION_2>
+18f0c2468:     	str	w28, [sp, #0x48]
+18f0c246c:     	cbz	w0, 0x18f0c2494 <_ProcessInputSourceSwitchEventCandidate+0xf18>
+18f0c2470:     	ldrb	w22, [sp, #0x98]
+18f0c2474:     	ldrb	w24, [sp, #0x94]
+18f0c2478:     	mov	x28, x25
+18f0c247c:     	ldr	w25, [x25, #0x5d8]
+18f0c2480:     	bl	0x18ef1da24 <__ISGetCapsLockModifierState>
+18f0c2484:     	bl	0x18ef85150 <_OUTLINED_FUNCTION_36>
+18f0c2488:     	adrp	x1, 0x1e2e90000 <_ShowHideProcess+0x1adee9e65>
+18f0c248c:     	add	x1, x1, #0x310
+18f0c2490:     	b	0x18f0c2508 <_ProcessInputSourceSwitchEventCandidate+0xf8c>
+18f0c2494:     	mov	x22, x25
+18f0c2498:     	b	0x18f0c2514 <_ProcessInputSourceSwitchEventCandidate+0xf98>
+18f0c249c:     	bl	0x18ef84fac <_OUTLINED_FUNCTION_16>
+18f0c24a0:     	bl	0x18ef84e9c <_OUTLINED_FUNCTION_2>
+18f0c24a4:     	cbz	w0, 0x18f0c24c4 <_ProcessInputSourceSwitchEventCandidate+0xf48>
+18f0c24a8:     	cmp	w25, #0x400
+18f0c24ac:     	cset	w8, eq
+18f0c24b0:     	stp	x8, x22, [sp]
+18f0c24b4:     	adrp	x1, 0x1e2e90000 <_ShowHideProcess+0x1adee9e65>
+18f0c24b8:     	add	x1, x1, #0x330
+18f0c24bc:     	mov	w0, #0x2                ; =2
+18f0c24c0:     	bl	0x19010e4b0 <_objc_msgSend$zone+0xfd1890>
+18f0c24c4:     	bl	0x18ef8520c <_OUTLINED_FUNCTION_45>
+18f0c24c8:     	str	x0, [sp, #0x50]
+18f0c24cc:     	bl	0x18ef84f54 <_OUTLINED_FUNCTION_12>
+18f0c24d0:     	b.ne	0x18f0c24dc <_ProcessInputSourceSwitchEventCandidate+0xf60>
+18f0c24d4:     	bl	0x18ef85128 <_OUTLINED_FUNCTION_34>
+18f0c24d8:     	b	0x18f0c24e4 <_ProcessInputSourceSwitchEventCandidate+0xf68>
+18f0c24dc:     	bl	0x18ef84fac <_OUTLINED_FUNCTION_16>
+18f0c24e0:     	bl	0x18ef84e9c <_OUTLINED_FUNCTION_2>
+18f0c24e4:     	cbz	w0, 0x18f0c251c <_ProcessInputSourceSwitchEventCandidate+0xfa0>
+18f0c24e8:     	ldrb	w22, [sp, #0x98]
+18f0c24ec:     	ldrb	w24, [sp, #0x94]
+18f0c24f0:     	adrp	x28, 0x1eb67b000 <__ZZL17UIOptionsAsStringjE2sz+0x170>
+18f0c24f4:     	ldr	w25, [x28, #0x5d8]
+18f0c24f8:     	bl	0x18ef1da24 <__ISGetCapsLockModifierState>
+18f0c24fc:     	bl	0x18ef85150 <_OUTLINED_FUNCTION_36>
+18f0c2500:     	adrp	x1, 0x1e2e90000 <_ShowHideProcess+0x1adee9e65>
+18f0c2504:     	add	x1, x1, #0x350
+18f0c2508:     	mov	w0, #0x2                ; =2
+18f0c250c:     	bl	0x19010e4b0 <_objc_msgSend$zone+0xfd1890>
+18f0c2510:     	bl	0x18ef851b4 <_OUTLINED_FUNCTION_41>
+18f0c2514:     	ldr	w28, [sp, #0x48]
+18f0c2518:     	b	0x18f0c1ee4 <_ProcessInputSourceSwitchEventCandidate+0x968>
+18f0c251c:     	adrp	x22, 0x1eb67b000 <__ZZL17UIOptionsAsStringjE2sz+0x170>
+18f0c2520:     	b	0x18f0c2514 <_ProcessInputSourceSwitchEventCandidate+0xf98>

@@ -1,0 +1,6182 @@
+{
+  "question": "Remaining QuartzCore intersector, nine gain-map exports, layer bridge and connected cursor/backend path",
+  "context": {
+    "old": "macOS27.2 26B123 arm64e",
+    "new": "macOS27.3 26C5035r arm64e",
+    "evidence_kind": "static bounded assembly and current cache encoded unslid targets"
+  },
+  "scope_limits": [
+    "Coverage is this follow-up only, not the complete parent investigation.",
+    "No assertion that all532 generated bodies were read.",
+    "Full5241-instruction swap_gain_map body and both generator bodies remain unreviewed; only listed ranges/samples were read.",
+    "C output can exceed bounded function tails and mishandle FP aggregate ABI; assembly is authoritative.",
+    "No target execution, runtime hardware support/PAC validation, settings changes or live window/API probes."
+  ],
+  "old_quartzcore": [
+    {
+      "symbol": "_CAContentIntersectorCreate",
+      "start_vm": "18de7bd58",
+      "end_vm_exclusive": "18de7bd60",
+      "generated_instruction_count": 2,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26B123-QuartzCore/_CAContentIntersectorCreate-18de7bd58.asm",
+      "assembly_sha256": "1a2015a10faf6f3f43c7f09506fe1e2849f92326a83c4fa7500507a83f03bc2a",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          2
+        ]
+      ],
+      "read_instruction_count": 2,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "_CAContentIntersectorDestroy",
+      "start_vm": "18de7bd60",
+      "end_vm_exclusive": "18de7bd64",
+      "generated_instruction_count": 1,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26B123-QuartzCore/_CAContentIntersectorDestroy-18de7bd60.asm",
+      "assembly_sha256": "807cc278be4da71436c3ef48be848db7f555d496d65570d47a374a610cb7683d",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          1
+        ]
+      ],
+      "read_instruction_count": 1,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "_CAContentIntersectorBuildAccelerationStructure",
+      "start_vm": "18de7bd64",
+      "end_vm_exclusive": "18de7bd6c",
+      "generated_instruction_count": 2,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26B123-QuartzCore/_CAContentIntersectorBuildAccelerationStructure-18de7bd64.asm",
+      "assembly_sha256": "b45987bba18fbe5a933c4cf63d5b31a193b87112aa2b1288d4353744068bbc0f",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          2
+        ]
+      ],
+      "read_instruction_count": 2,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "_CAContentIntersectorIntersectsLayer",
+      "start_vm": "18de7bd6c",
+      "end_vm_exclusive": "18de7bd74",
+      "generated_instruction_count": 2,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26B123-QuartzCore/_CAContentIntersectorIntersectsLayer-18de7bd6c.asm",
+      "assembly_sha256": "9cd9ef3fcd25a21e1e0b3d37eec231c0320ba14733f45b91acd3d6f80b45ad5e",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          2
+        ]
+      ],
+      "read_instruction_count": 2,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "_CAContentIntersectorRectCountForLevel",
+      "start_vm": "18de7bd74",
+      "end_vm_exclusive": "18de7bd7c",
+      "generated_instruction_count": 2,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26B123-QuartzCore/_CAContentIntersectorRectCountForLevel-18de7bd74.asm",
+      "assembly_sha256": "e9044f1cc185eb4e63ed7673a17ba68671a5ba3e718fb2c011eaa72b740d2779",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          2
+        ]
+      ],
+      "read_instruction_count": 2,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "_CAContentIntersectorCopyRectsForLevel",
+      "start_vm": "18de7bd7c",
+      "end_vm_exclusive": "18de7bd84",
+      "generated_instruction_count": 2,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26B123-QuartzCore/_CAContentIntersectorCopyRectsForLevel-18de7bd7c.asm",
+      "assembly_sha256": "03b1e9d5316bd296fb1e2cba44a06b2ae550a6b6ceb63933e8f0efe88ff37f67",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          2
+        ]
+      ],
+      "read_instruction_count": 2,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "_CAContentIntersectorGetTopLevelRect",
+      "start_vm": "18de7bd84",
+      "end_vm_exclusive": "18de7bd98",
+      "generated_instruction_count": 5,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26B123-QuartzCore/_CAContentIntersectorGetTopLevelRect-18de7bd84.asm",
+      "assembly_sha256": "dac664ed52712062ad8c2c3b6aca2cd43ddb66eb3def05abcc2adc3cde4d6a9f",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          5
+        ]
+      ],
+      "read_instruction_count": 5,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "_CAContentIntersectorCopySerializedData",
+      "start_vm": "18de7bd98",
+      "end_vm_exclusive": "18de7bda0",
+      "generated_instruction_count": 2,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26B123-QuartzCore/_CAContentIntersectorCopySerializedData-18de7bd98.asm",
+      "assembly_sha256": "3af7b078ddd71fb8405601bae720619434b81be451b08cfe2623049c9f01bd42",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          2
+        ]
+      ],
+      "read_instruction_count": 2,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "_CAContentIntersectorCreateWithSerializedData",
+      "start_vm": "18de7bda0",
+      "end_vm_exclusive": "18de7bda8",
+      "generated_instruction_count": 2,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26B123-QuartzCore/_CAContentIntersectorCreateWithSerializedData-18de7bda0.asm",
+      "assembly_sha256": "03f18bfbcd0efb3b1c15962ebae52046c966ec605b42b90f282d62c913a7652c",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          2
+        ]
+      ],
+      "read_instruction_count": 2,
+      "selected_evidence": []
+    }
+  ],
+  "new_quartzcore": [
+    {
+      "symbol": "+[CAGainMapLayer _hasRenderLayerSubclass]",
+      "start_vm": "18df590e0",
+      "end_vm_exclusive": "18df590e8",
+      "generated_instruction_count": 2,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/__CAGainMapLayer__hasRenderLayerSubclass_-18df590e0.asm",
+      "assembly_sha256": "032b48ff6243e274507ff17795aa490ada689318d7ebcc22d4e2dafa678b5362",
+      "review_coverage": "not_read_this_followup",
+      "read_line_ranges_1_based_inclusive": [],
+      "read_instruction_count": 0,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "+[CAGainMapLayer defaultValueForKey:]",
+      "start_vm": "18df590e8",
+      "end_vm_exclusive": "18df59200",
+      "generated_instruction_count": 70,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/__CAGainMapLayer_defaultValueForKey__-18df590e8.asm",
+      "assembly_sha256": "39a175105b82789e1461265d6705323c86cccf318730415f89455c52dfdba311",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          70
+        ]
+      ],
+      "read_instruction_count": 70,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "-[CAGainMapLayer didChangeValueForKey:]",
+      "start_vm": "18df59200",
+      "end_vm_exclusive": "18df592c4",
+      "generated_instruction_count": 49,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/-_CAGainMapLayer_didChangeValueForKey__-18df59200.asm",
+      "assembly_sha256": "507b03fe54b41a976d3e83ff3eaac3546c7f92d533e6d795c4c4ed9e093a7d1c",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          49
+        ]
+      ],
+      "read_instruction_count": 49,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "-[CAGainMapLayer _renderLayerDefinesProperty:]",
+      "start_vm": "18df592c4",
+      "end_vm_exclusive": "18df59358",
+      "generated_instruction_count": 37,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/-_CAGainMapLayer__renderLayerDefinesProperty__-18df592c4.asm",
+      "assembly_sha256": "9b65bdf0f64fea4db30c5e40f9de0d6e496161544b272f8c7cebd4c647f5a3e8",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          37
+        ]
+      ],
+      "read_instruction_count": 37,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "-[CAGainMapLayer _copyRenderLayer:layerFlags:commitFlags:]",
+      "start_vm": "18df59358",
+      "end_vm_exclusive": "18df59600",
+      "generated_instruction_count": 170,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/-_CAGainMapLayer__copyRenderLayer_layerFlags_commitFlags__-18df59358.asm",
+      "assembly_sha256": "5628f842af0de6f5e94cc960a7b38d65642986d4c6b8ff157cd9c4b4231ca477",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          170
+        ]
+      ],
+      "read_instruction_count": 170,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "+[CAGainMapLayer CA_automaticallyNotifiesObservers:]",
+      "start_vm": "18df59600",
+      "end_vm_exclusive": "18df59694",
+      "generated_instruction_count": 37,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/__CAGainMapLayer_CA_automaticallyNotifiesObservers__-18df59600.asm",
+      "assembly_sha256": "84c7d3957254e1c11bfa97b6f6b85255a7c3e5b9fbe0ef3b2e90c2a36f2a8eb1",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          37
+        ]
+      ],
+      "read_instruction_count": 37,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "-[CAGainMapLayer renderMode]",
+      "start_vm": "18df59694",
+      "end_vm_exclusive": "18df596f8",
+      "generated_instruction_count": 25,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/-_CAGainMapLayer_renderMode_-18df59694.asm",
+      "assembly_sha256": "6cb7e18daec80fd63d4a84cb0568e981afd2b4d79f662db2fb8382ec0d54ee46",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          25
+        ]
+      ],
+      "read_instruction_count": 25,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "-[CAGainMapLayer setRenderMode:]",
+      "start_vm": "18df596f8",
+      "end_vm_exclusive": "18df59758",
+      "generated_instruction_count": 24,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/-_CAGainMapLayer_setRenderMode__-18df596f8.asm",
+      "assembly_sha256": "6874f41e96f85e9441955deaf5b7a74a944ebdc943e08544294e62fba0aca72e",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          24
+        ]
+      ],
+      "read_instruction_count": 24,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "-[CAGainMapLayer disableResolutionTransition]",
+      "start_vm": "18df59758",
+      "end_vm_exclusive": "18df597bc",
+      "generated_instruction_count": 25,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/-_CAGainMapLayer_disableResolutionTransition_-18df59758.asm",
+      "assembly_sha256": "925345e2f7af5a4a22b622edca6584931dfff2e9bed869e61e1e896aa859b0c3",
+      "review_coverage": "property_implementation_sample_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          9,
+          15
+        ]
+      ],
+      "read_instruction_count": 7,
+      "selected_evidence": [
+        {
+          "line_1_based": 9,
+          "assembly": "18df59778\tldr x0,[x0, #0x10]"
+        },
+        {
+          "line_1_based": 10,
+          "assembly": "18df5977c\tstrb wzr,[sp, #0x7]"
+        },
+        {
+          "line_1_based": 11,
+          "assembly": "18df59780\tadd x3,sp,#0x7"
+        },
+        {
+          "line_1_based": 12,
+          "assembly": "18df59784\tmov w1,#0xce"
+        },
+        {
+          "line_1_based": 13,
+          "assembly": "18df59788\tmov w2,#0x6"
+        },
+        {
+          "line_1_based": 14,
+          "assembly": "18df5978c\tbl 0x18de2fe34"
+        },
+        {
+          "line_1_based": 15,
+          "assembly": "18df59790\tldrb w0,[sp, #0x7]"
+        }
+      ]
+    },
+    {
+      "symbol": "-[CAGainMapLayer setDisableResolutionTransition:]",
+      "start_vm": "18df597bc",
+      "end_vm_exclusive": "18df5981c",
+      "generated_instruction_count": 24,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/-_CAGainMapLayer_setDisableResolutionTransition__-18df597bc.asm",
+      "assembly_sha256": "82b90bb0cc789dea67e9df12ed158f6e5ddd0e646bc37423b883bf18c1f0c9d1",
+      "review_coverage": "property_implementation_sample_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          9,
+          15
+        ]
+      ],
+      "read_instruction_count": 7,
+      "selected_evidence": [
+        {
+          "line_1_based": 9,
+          "assembly": "18df597dc\tldr x0,[x0, #0x10]"
+        },
+        {
+          "line_1_based": 10,
+          "assembly": "18df597e0\tstrb w2,[sp, #0x7]"
+        },
+        {
+          "line_1_based": 11,
+          "assembly": "18df597e4\tadd x3,sp,#0x7"
+        },
+        {
+          "line_1_based": 12,
+          "assembly": "18df597e8\tmov w1,#0xce"
+        },
+        {
+          "line_1_based": 13,
+          "assembly": "18df597ec\tmov w2,#0x6"
+        },
+        {
+          "line_1_based": 14,
+          "assembly": "18df597f0\tbl 0x18de2d048"
+        },
+        {
+          "line_1_based": 15,
+          "assembly": "18df597f4\tldr x8,[sp, #0x8]"
+        }
+      ]
+    },
+    {
+      "symbol": "-[CAGainMapLayer resolutionTransitionStrength]",
+      "start_vm": "18df5981c",
+      "end_vm_exclusive": "18df59880",
+      "generated_instruction_count": 25,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/-_CAGainMapLayer_resolutionTransitionStrength_-18df5981c.asm",
+      "assembly_sha256": "6b5d25bdf6ee2065bb998334716f4a7d9a6782c52b0981e755cae3432e0b2e9e",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          25
+        ]
+      ],
+      "read_instruction_count": 25,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "-[CAGainMapLayer setResolutionTransitionStrength:]",
+      "start_vm": "18df59880",
+      "end_vm_exclusive": "18df598e0",
+      "generated_instruction_count": 24,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/-_CAGainMapLayer_setResolutionTransitionStrength__-18df59880.asm",
+      "assembly_sha256": "20627eebd2523c465e3013e522b2cc86b30d2abb7477d13fb7e57e11f6f9b56b",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          24
+        ]
+      ],
+      "read_instruction_count": 24,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "-[CAGainMapLayer maskableByExclusionLayers]",
+      "start_vm": "18df598e0",
+      "end_vm_exclusive": "18df59944",
+      "generated_instruction_count": 25,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/-_CAGainMapLayer_maskableByExclusionLayers_-18df598e0.asm",
+      "assembly_sha256": "4d193399b5b7a4aa0c5b601b7ae620fe2298361940077d18217b1276bf0c807f",
+      "review_coverage": "property_implementation_sample_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          9,
+          15
+        ]
+      ],
+      "read_instruction_count": 7,
+      "selected_evidence": [
+        {
+          "line_1_based": 9,
+          "assembly": "18df59900\tldr x0,[x0, #0x10]"
+        },
+        {
+          "line_1_based": 10,
+          "assembly": "18df59904\tstrb wzr,[sp, #0x7]"
+        },
+        {
+          "line_1_based": 11,
+          "assembly": "18df59908\tadd x3,sp,#0x7"
+        },
+        {
+          "line_1_based": 12,
+          "assembly": "18df5990c\tmov w1,#0x21b"
+        },
+        {
+          "line_1_based": 13,
+          "assembly": "18df59910\tmov w2,#0x6"
+        },
+        {
+          "line_1_based": 14,
+          "assembly": "18df59914\tbl 0x18de2fe34"
+        },
+        {
+          "line_1_based": 15,
+          "assembly": "18df59918\tldrb w0,[sp, #0x7]"
+        }
+      ]
+    },
+    {
+      "symbol": "-[CAGainMapLayer setMaskableByExclusionLayers:]",
+      "start_vm": "18df59944",
+      "end_vm_exclusive": "18df599a4",
+      "generated_instruction_count": 24,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/-_CAGainMapLayer_setMaskableByExclusionLayers__-18df59944.asm",
+      "assembly_sha256": "0af1a9df9ab5eebbfef8972475593bd17421814caf0c196bbe6ff392165e0bd1",
+      "review_coverage": "property_implementation_sample_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          9,
+          15
+        ]
+      ],
+      "read_instruction_count": 7,
+      "selected_evidence": [
+        {
+          "line_1_based": 9,
+          "assembly": "18df59964\tldr x0,[x0, #0x10]"
+        },
+        {
+          "line_1_based": 10,
+          "assembly": "18df59968\tstrb w2,[sp, #0x7]"
+        },
+        {
+          "line_1_based": 11,
+          "assembly": "18df5996c\tadd x3,sp,#0x7"
+        },
+        {
+          "line_1_based": 12,
+          "assembly": "18df59970\tmov w1,#0x21b"
+        },
+        {
+          "line_1_based": 13,
+          "assembly": "18df59974\tmov w2,#0x6"
+        },
+        {
+          "line_1_based": 14,
+          "assembly": "18df59978\tbl 0x18de2d048"
+        },
+        {
+          "line_1_based": 15,
+          "assembly": "18df5997c\tldr x8,[sp, #0x8]"
+        }
+      ]
+    },
+    {
+      "symbol": "-[CAGainMapLayer intersectsContents]",
+      "start_vm": "18df599a4",
+      "end_vm_exclusive": "18df59a08",
+      "generated_instruction_count": 25,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/-_CAGainMapLayer_intersectsContents_-18df599a4.asm",
+      "assembly_sha256": "ffa9bc56775e06bb5f245bd7d4345312cdc632db0178da0571eadf73cec415c1",
+      "review_coverage": "property_implementation_sample_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          9,
+          15
+        ]
+      ],
+      "read_instruction_count": 7,
+      "selected_evidence": [
+        {
+          "line_1_based": 9,
+          "assembly": "18df599c4\tldr x0,[x0, #0x10]"
+        },
+        {
+          "line_1_based": 10,
+          "assembly": "18df599c8\tstrb wzr,[sp, #0x7]"
+        },
+        {
+          "line_1_based": 11,
+          "assembly": "18df599cc\tadd x3,sp,#0x7"
+        },
+        {
+          "line_1_based": 12,
+          "assembly": "18df599d0\tmov w1,#0x1e0"
+        },
+        {
+          "line_1_based": 13,
+          "assembly": "18df599d4\tmov w2,#0x6"
+        },
+        {
+          "line_1_based": 14,
+          "assembly": "18df599d8\tbl 0x18de2fe34"
+        },
+        {
+          "line_1_based": 15,
+          "assembly": "18df599dc\tldrb w0,[sp, #0x7]"
+        }
+      ]
+    },
+    {
+      "symbol": "-[CAGainMapLayer setIntersectsContents:]",
+      "start_vm": "18df59a08",
+      "end_vm_exclusive": "18df59a68",
+      "generated_instruction_count": 24,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/-_CAGainMapLayer_setIntersectsContents__-18df59a08.asm",
+      "assembly_sha256": "403c33464adc4d7e5ef15a53bd7124cab1967da4297de18ffafc4c1a14024c06",
+      "review_coverage": "property_implementation_sample_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          9,
+          15
+        ]
+      ],
+      "read_instruction_count": 7,
+      "selected_evidence": [
+        {
+          "line_1_based": 9,
+          "assembly": "18df59a28\tldr x0,[x0, #0x10]"
+        },
+        {
+          "line_1_based": 10,
+          "assembly": "18df59a2c\tstrb w2,[sp, #0x7]"
+        },
+        {
+          "line_1_based": 11,
+          "assembly": "18df59a30\tadd x3,sp,#0x7"
+        },
+        {
+          "line_1_based": 12,
+          "assembly": "18df59a34\tmov w1,#0x1e0"
+        },
+        {
+          "line_1_based": 13,
+          "assembly": "18df59a38\tmov w2,#0x6"
+        },
+        {
+          "line_1_based": 14,
+          "assembly": "18df59a3c\tbl 0x18de2d048"
+        },
+        {
+          "line_1_based": 15,
+          "assembly": "18df59a40\tldr x8,[sp, #0x8]"
+        }
+      ]
+    },
+    {
+      "symbol": "-[CAGainMapLayer pinned]",
+      "start_vm": "18df59a68",
+      "end_vm_exclusive": "18df59acc",
+      "generated_instruction_count": 25,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/-_CAGainMapLayer_pinned_-18df59a68.asm",
+      "assembly_sha256": "5300b3d3878085047ca976cc9009943cc67d265e5e106be4b02ff1d2eaedc3ce",
+      "review_coverage": "property_implementation_sample_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          9,
+          15
+        ]
+      ],
+      "read_instruction_count": 7,
+      "selected_evidence": [
+        {
+          "line_1_based": 9,
+          "assembly": "18df59a88\tldr x0,[x0, #0x10]"
+        },
+        {
+          "line_1_based": 10,
+          "assembly": "18df59a8c\tstrb wzr,[sp, #0x7]"
+        },
+        {
+          "line_1_based": 11,
+          "assembly": "18df59a90\tadd x3,sp,#0x7"
+        },
+        {
+          "line_1_based": 12,
+          "assembly": "18df59a94\tmov w1,#0x24f"
+        },
+        {
+          "line_1_based": 13,
+          "assembly": "18df59a98\tmov w2,#0x6"
+        },
+        {
+          "line_1_based": 14,
+          "assembly": "18df59a9c\tbl 0x18de2fe34"
+        },
+        {
+          "line_1_based": 15,
+          "assembly": "18df59aa0\tldrb w0,[sp, #0x7]"
+        }
+      ]
+    },
+    {
+      "symbol": "-[CAGainMapLayer setPinned:]",
+      "start_vm": "18df59acc",
+      "end_vm_exclusive": "18df59b2c",
+      "generated_instruction_count": 24,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/-_CAGainMapLayer_setPinned__-18df59acc.asm",
+      "assembly_sha256": "b79529ffc074fae6727b578294a412b798564c6ba50409ad3c3a940e59986935",
+      "review_coverage": "property_implementation_sample_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          9,
+          15
+        ]
+      ],
+      "read_instruction_count": 7,
+      "selected_evidence": [
+        {
+          "line_1_based": 9,
+          "assembly": "18df59aec\tldr x0,[x0, #0x10]"
+        },
+        {
+          "line_1_based": 10,
+          "assembly": "18df59af0\tstrb w2,[sp, #0x7]"
+        },
+        {
+          "line_1_based": 11,
+          "assembly": "18df59af4\tadd x3,sp,#0x7"
+        },
+        {
+          "line_1_based": 12,
+          "assembly": "18df59af8\tmov w1,#0x24f"
+        },
+        {
+          "line_1_based": 13,
+          "assembly": "18df59afc\tmov w2,#0x6"
+        },
+        {
+          "line_1_based": 14,
+          "assembly": "18df59b00\tbl 0x18de2d048"
+        },
+        {
+          "line_1_based": 15,
+          "assembly": "18df59b04\tldr x8,[sp, #0x8]"
+        }
+      ]
+    },
+    {
+      "symbol": "+[CAGainMapExclusionLayer _hasRenderLayerSubclass]",
+      "start_vm": "18df59b2c",
+      "end_vm_exclusive": "18df59b34",
+      "generated_instruction_count": 2,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/__CAGainMapExclusionLayer__hasRenderLayerSubclass_-18df59b2c.asm",
+      "assembly_sha256": "8289d431d67b033ea77073e6bd2c5be3382f6519255f82a4984987bfabb4587d",
+      "review_coverage": "not_read_this_followup",
+      "read_line_ranges_1_based_inclusive": [],
+      "read_instruction_count": 0,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "+[CAGainMapExclusionLayer defaultValueForKey:]",
+      "start_vm": "18df59b34",
+      "end_vm_exclusive": "18df59bec",
+      "generated_instruction_count": 46,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/__CAGainMapExclusionLayer_defaultValueForKey__-18df59b34.asm",
+      "assembly_sha256": "f645bf76ca325c33f63c23ecbea484c1cf96c22d2b0f81481608cdb6e4d64c3c",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          46
+        ]
+      ],
+      "read_instruction_count": 46,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "+[CAGainMapExclusionLayer CA_automaticallyNotifiesObservers:]",
+      "start_vm": "18df59bec",
+      "end_vm_exclusive": "18df59c80",
+      "generated_instruction_count": 37,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/__CAGainMapExclusionLayer_CA_automaticallyNotifiesObservers__-18df59bec.asm",
+      "assembly_sha256": "8eebc3ec6b1c2d3303002490985eb0a7906128ad090319c3df28be635b572a25",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          37
+        ]
+      ],
+      "read_instruction_count": 37,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "-[CAGainMapExclusionLayer didChangeValueForKey:]",
+      "start_vm": "18df59c80",
+      "end_vm_exclusive": "18df59d44",
+      "generated_instruction_count": 49,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/-_CAGainMapExclusionLayer_didChangeValueForKey__-18df59c80.asm",
+      "assembly_sha256": "93d01f4cc5106f6b424cc44caa27dfccb1c37ae7fbcf5ed343cb788e43a39994",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          49
+        ]
+      ],
+      "read_instruction_count": 49,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "-[CAGainMapExclusionLayer _renderLayerDefinesProperty:]",
+      "start_vm": "18df59d44",
+      "end_vm_exclusive": "18df59dd8",
+      "generated_instruction_count": 37,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/-_CAGainMapExclusionLayer__renderLayerDefinesProperty__-18df59d44.asm",
+      "assembly_sha256": "bd2fa36336ab9e65bc42816cc7db25dc397bbe35fd8c82796a6770efff9a27e6",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          37
+        ]
+      ],
+      "read_instruction_count": 37,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "-[CAGainMapExclusionLayer _copyRenderLayer:layerFlags:commitFlags:]",
+      "start_vm": "18df59dd8",
+      "end_vm_exclusive": "18df59ff0",
+      "generated_instruction_count": 134,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/-_CAGainMapExclusionLayer__copyRenderLayer_layerFlags_commitFlags__-18df59dd8.asm",
+      "assembly_sha256": "c47eca8a2efe54264efeb572d39956e2e8d0fc6f45ce753fcc4275221ea32b87",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          134
+        ]
+      ],
+      "read_instruction_count": 134,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "-[CAGainMapExclusionLayer exclusionMode]",
+      "start_vm": "18df59ff0",
+      "end_vm_exclusive": "18df5a054",
+      "generated_instruction_count": 25,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/-_CAGainMapExclusionLayer_exclusionMode_-18df59ff0.asm",
+      "assembly_sha256": "2aaad295bc195a8d3f0635c520f3cdede03c38623a1ff97d10f1fc6464c918b2",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          25
+        ]
+      ],
+      "read_instruction_count": 25,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "-[CAGainMapExclusionLayer setExclusionMode:]",
+      "start_vm": "18df5a054",
+      "end_vm_exclusive": "18df5a0b4",
+      "generated_instruction_count": 24,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/-_CAGainMapExclusionLayer_setExclusionMode__-18df5a054.asm",
+      "assembly_sha256": "c047c8a5e6e62b93d49cddeb338d1a2eab64e4ddc9165d680546f17ea281d5b7",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          24
+        ]
+      ],
+      "read_instruction_count": 24,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "-[CAGainMapExclusionLayer bitmapSampleAlphaThreshold]",
+      "start_vm": "18df5a0b4",
+      "end_vm_exclusive": "18df5a118",
+      "generated_instruction_count": 25,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/-_CAGainMapExclusionLayer_bitmapSampleAlphaThreshold_-18df5a0b4.asm",
+      "assembly_sha256": "fcb5a33607f2640cf2b1ba2f451cfc5bb1bca83b729156a0273e62736c3c0379",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          25
+        ]
+      ],
+      "read_instruction_count": 25,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "-[CAGainMapExclusionLayer setBitmapSampleAlphaThreshold:]",
+      "start_vm": "18df5a118",
+      "end_vm_exclusive": "18df5a178",
+      "generated_instruction_count": 24,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/-_CAGainMapExclusionLayer_setBitmapSampleAlphaThreshold__-18df5a118.asm",
+      "assembly_sha256": "94d65531d85b4bcc77796e448c9b31ee3d8ff0f63b56d9cdbd7386397879356f",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          24
+        ]
+      ],
+      "read_instruction_count": 24,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "-[CAGainMapExclusionLayer exclusionBitmapSeed]",
+      "start_vm": "18df5a178",
+      "end_vm_exclusive": "18df5a1dc",
+      "generated_instruction_count": 25,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/-_CAGainMapExclusionLayer_exclusionBitmapSeed_-18df5a178.asm",
+      "assembly_sha256": "0e594c90666728a89af47836fbe0c8cc49ba960c7e052ad54b7c4a812a23ab3f",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          25
+        ]
+      ],
+      "read_instruction_count": 25,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "-[CAGainMapExclusionLayer setExclusionBitmapSeed:]",
+      "start_vm": "18df5a1dc",
+      "end_vm_exclusive": "18df5a23c",
+      "generated_instruction_count": 24,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/-_CAGainMapExclusionLayer_setExclusionBitmapSeed__-18df5a1dc.asm",
+      "assembly_sha256": "e1d13aabf943bd35205d2a464146c0cb726d38070cba27b47236be1694cf326b",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          24
+        ]
+      ],
+      "read_instruction_count": 24,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "__ZN2CAL10build_heapERNSt3__16vectorINS_11GenericRectItEENS0_9allocatorIS3_EEEEj",
+      "start_vm": "18dfb48a4",
+      "end_vm_exclusive": "18dfb49fc",
+      "generated_instruction_count": 86,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/__ZN2CAL10build_heapERNSt3__16vectorINS_11GenericRectItEENS0_9allocatorIS3_-18dfb48a4.asm",
+      "assembly_sha256": "50d7b966360372495bcef0e543c1af29135e2633826442cede9be293d6244e0e",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          86
+        ]
+      ],
+      "read_instruction_count": 86,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "__ZN2CAL15intersects_heapINS_15PillIntersectorEEEbRKNSt3__16vectorINS_11GenericRectItEENS2_9allocatorIS5_EEEEjRKT_RNS_4Vec2IfEE",
+      "start_vm": "18dfb49fc",
+      "end_vm_exclusive": "18dfb4be8",
+      "generated_instruction_count": 123,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/__ZN2CAL15intersects_heapINS_15PillIntersectorEEEbRKNSt3__16vectorINS_11Gen-18dfb49fc.asm",
+      "assembly_sha256": "df021acace8cd2c90f5e3ed5ad819bb5a5b19e7baf4414c813757b8bf4f40278",
+      "review_coverage": "not_read_this_followup",
+      "read_line_ranges_1_based_inclusive": [],
+      "read_instruction_count": 0,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "__ZN2CAL15intersects_heapINS_27RoundedRectangleIntersectorEEEbRKNSt3__16vectorINS_11GenericRectItEENS2_9allocatorIS5_EEEEjRKT_RNS_4Vec2IfEE",
+      "start_vm": "18dfb4be8",
+      "end_vm_exclusive": "18dfb4ed8",
+      "generated_instruction_count": 188,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/__ZN2CAL15intersects_heapINS_27RoundedRectangleIntersectorEEEbRKNSt3__16vec-18dfb4be8.asm",
+      "assembly_sha256": "109fb114b767911ab6b8b8fa75478cda2867c75827cd7bb2028bd8261a6f817e",
+      "review_coverage": "not_read_this_followup",
+      "read_line_ranges_1_based_inclusive": [],
+      "read_instruction_count": 0,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "__ZN2CAL15intersects_heapINS_17CircleIntersectorEEEbRKNSt3__16vectorINS_11GenericRectItEENS2_9allocatorIS5_EEEEjRKT_RNS_4Vec2IfEE",
+      "start_vm": "18dfb4ed8",
+      "end_vm_exclusive": "18dfb4fcc",
+      "generated_instruction_count": 61,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/__ZN2CAL15intersects_heapINS_17CircleIntersectorEEEbRKNSt3__16vectorINS_11G-18dfb4ed8.asm",
+      "assembly_sha256": "d43839d180a4bc891f69f71173583b3fdabeab4de54c4f9dc21774e847404fbd",
+      "review_coverage": "not_read_this_followup",
+      "read_line_ranges_1_based_inclusive": [],
+      "read_instruction_count": 0,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "__ZN2CAL15intersects_heapINS_15RectIntersectorEEEbRKNSt3__16vectorINS_11GenericRectItEENS2_9allocatorIS5_EEEEjRKT_RNS_4Vec2IfEE",
+      "start_vm": "18dfb4fcc",
+      "end_vm_exclusive": "18dfb512c",
+      "generated_instruction_count": 88,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/__ZN2CAL15intersects_heapINS_15RectIntersectorEEEbRKNSt3__16vectorINS_11Gen-18dfb4fcc.asm",
+      "assembly_sha256": "4a365bb7ae8359415bc63e6875248df49bb0b36329159219620fb0bbc89e55aa",
+      "review_coverage": "not_read_this_followup",
+      "read_line_ranges_1_based_inclusive": [],
+      "read_instruction_count": 0,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "_CAContentIntersectorCreate",
+      "start_vm": "18dfb512c",
+      "end_vm_exclusive": "18dfb5160",
+      "generated_instruction_count": 13,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/_CAContentIntersectorCreate-18dfb512c.asm",
+      "assembly_sha256": "98fa4b355cb9cd91adabf39c517c25a84e343d78eaff93cad14c5a3ba99ee074",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          13
+        ]
+      ],
+      "read_instruction_count": 13,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "_CAContentIntersectorDestroy",
+      "start_vm": "18dfb5160",
+      "end_vm_exclusive": "18dfb51bc",
+      "generated_instruction_count": 23,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/_CAContentIntersectorDestroy-18dfb5160.asm",
+      "assembly_sha256": "5f2b47b5551db10025ed497676da5eef037b6e305cece9dd4a4203acc3708358",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          23
+        ]
+      ],
+      "read_instruction_count": 23,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "_CAContentIntersectorBuildAccelerationStructure",
+      "start_vm": "18dfb51bc",
+      "end_vm_exclusive": "18dfb5870",
+      "generated_instruction_count": 429,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/_CAContentIntersectorBuildAccelerationStructure-18dfb51bc.asm",
+      "assembly_sha256": "9fb62b814983668cc90b32d5a4fc979352ae2a12f464db241c11faa963d5899b",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          429
+        ]
+      ],
+      "read_instruction_count": 429,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "_CAContentIntersectorIntersectsLayer",
+      "start_vm": "18dfb5870",
+      "end_vm_exclusive": "18dfb5a94",
+      "generated_instruction_count": 137,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/_CAContentIntersectorIntersectsLayer-18dfb5870.asm",
+      "assembly_sha256": "99b44e8612111944ee543a95950e28306e1eeccdda123be80e52ae19df2d3847",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          137
+        ]
+      ],
+      "read_instruction_count": 137,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "_CAContentIntersectorRectCountForLevel",
+      "start_vm": "18dfb5a94",
+      "end_vm_exclusive": "18dfb5b08",
+      "generated_instruction_count": 29,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/_CAContentIntersectorRectCountForLevel-18dfb5a94.asm",
+      "assembly_sha256": "b183d93ced9892861ee195ef699d9a714cf8999362bbd8f771dbd7380740d092",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          29
+        ]
+      ],
+      "read_instruction_count": 29,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "_CAContentIntersectorCopyRectsForLevel",
+      "start_vm": "18dfb5b08",
+      "end_vm_exclusive": "18dfb5bc4",
+      "generated_instruction_count": 47,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/_CAContentIntersectorCopyRectsForLevel-18dfb5b08.asm",
+      "assembly_sha256": "3f88bb7298be2419bb950cf47b7bf0af9be9d094981f1fdc834774a9e127b8e0",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          47
+        ]
+      ],
+      "read_instruction_count": 47,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "_CAContentIntersectorGetTopLevelRect",
+      "start_vm": "18dfb5bc4",
+      "end_vm_exclusive": "18dfb5c0c",
+      "generated_instruction_count": 18,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/_CAContentIntersectorGetTopLevelRect-18dfb5bc4.asm",
+      "assembly_sha256": "1498bf56505a99c82a3e427dd931d18b81dc16052b5460148fb3303fbe5fc6b3",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          18
+        ]
+      ],
+      "read_instruction_count": 18,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "_CAContentIntersectorCopySerializedData",
+      "start_vm": "18dfb5c0c",
+      "end_vm_exclusive": "18dfb5cec",
+      "generated_instruction_count": 56,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/_CAContentIntersectorCopySerializedData-18dfb5c0c.asm",
+      "assembly_sha256": "fc3e474478a280ff057456fd64cf6d636743e6c82119343539c6c58412de1000",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          56
+        ]
+      ],
+      "read_instruction_count": 56,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "_CAContentIntersectorCreateWithSerializedData",
+      "start_vm": "18dfb5cec",
+      "end_vm_exclusive": "18dfb5e0c",
+      "generated_instruction_count": 72,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/_CAContentIntersectorCreateWithSerializedData-18dfb5cec.asm",
+      "assembly_sha256": "7d80728f5b165fe29e8885fb75f46155d2b5d0d2a5f88f9fbf5ff64928af9508",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          72
+        ]
+      ],
+      "read_instruction_count": 72,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "__ZN2CA6Render6Update18add_gain_map_layerEPKNS0_5LayerERNS_9TransformEb",
+      "start_vm": "18e016220",
+      "end_vm_exclusive": "18e0163a4",
+      "generated_instruction_count": 97,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/__ZN2CA6Render6Update18add_gain_map_layerEPKNS0_5LayerERNS_9TransformEb-18e016220.asm",
+      "assembly_sha256": "036d1cf01e6f702baf51c5ee707eb14d4daed06de903a90be8732cb02e6374d4",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          97
+        ]
+      ],
+      "read_instruction_count": 97,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "__ZN2CA6Render6Update28add_gain_map_exclusion_layerEPKNS0_5LayerERNS_9TransformE",
+      "start_vm": "18e0163a4",
+      "end_vm_exclusive": "18e0164b0",
+      "generated_instruction_count": 67,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/__ZN2CA6Render6Update28add_gain_map_exclusion_layerEPKNS0_5LayerERNS_9Trans-18e0163a4.asm",
+      "assembly_sha256": "428a5acf153e768611523c9bd29225965dda2103151d0c1366732385a9399d7d",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          67
+        ]
+      ],
+      "read_instruction_count": 67,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "_CARenderUpdateCopyGainMaps",
+      "start_vm": "18e0200d0",
+      "end_vm_exclusive": "18e0200d8",
+      "generated_instruction_count": 2,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/_CARenderUpdateCopyGainMaps-18e0200d0.asm",
+      "assembly_sha256": "ef7e95810977150157fdd65e65ee1e052779d1a6bb24107e68c05a3ea32c6536",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          2
+        ]
+      ],
+      "read_instruction_count": 2,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "_CARenderUpdateCopyGainMapsWithOptions",
+      "start_vm": "18e0200d8",
+      "end_vm_exclusive": "18e020504",
+      "generated_instruction_count": 267,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/_CARenderUpdateCopyGainMapsWithOptions-18e0200d8.asm",
+      "assembly_sha256": "3861318d3d6847e26121d6b5fec5b2429c4824a69496bc2c7814716733e37ba8",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          267
+        ]
+      ],
+      "read_instruction_count": 267,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "_CARenderUpdateFlushGainMaps",
+      "start_vm": "18e020504",
+      "end_vm_exclusive": "18e020524",
+      "generated_instruction_count": 8,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/_CARenderUpdateFlushGainMaps-18e020504.asm",
+      "assembly_sha256": "88e0e7eafbf764755d4808b9148d2335a05f0bc4223655216bb28c3a01fb3453",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          8
+        ]
+      ],
+      "read_instruction_count": 8,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "_CARenderUpdateGetGainMapIntersectionWithContent",
+      "start_vm": "18e020524",
+      "end_vm_exclusive": "18e020544",
+      "generated_instruction_count": 8,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/_CARenderUpdateGetGainMapIntersectionWithContent-18e020524.asm",
+      "assembly_sha256": "a197ad19c7ea90bbfb88d4c84314bdb8d967a53c4349965367ebeae0e01ed5cd",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          8
+        ]
+      ],
+      "read_instruction_count": 8,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "__ZL28gainmap_content_intersectionPN2CA6Render6UpdateEP17CGAffineTransformP20CAContentIntersectorP7CGPointP18CAGainMapLayerInfo",
+      "start_vm": "18e020544",
+      "end_vm_exclusive": "18e0207ac",
+      "generated_instruction_count": 154,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/__ZL28gainmap_content_intersectionPN2CA6Render6UpdateEP17CGAffineTransformP-18e020544.asm",
+      "assembly_sha256": "b354af341a686b342689c32c38dbcf28046c4a6f562a7b552ee177acfbc34d51",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          154
+        ]
+      ],
+      "read_instruction_count": 154,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "_CARenderUpdateGetGainMapIntersectionWithContentInfo",
+      "start_vm": "18e0207ac",
+      "end_vm_exclusive": "18e0207d0",
+      "generated_instruction_count": 9,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/_CARenderUpdateGetGainMapIntersectionWithContentInfo-18e0207ac.asm",
+      "assembly_sha256": "531f8f5268bf1f9991bc41f45bb594d4fc1bac03036386a324f6bb8f5a27f30d",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          9
+        ]
+      ],
+      "read_instruction_count": 9,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "_CARenderUpdateGetGainMapLayerCount",
+      "start_vm": "18e0207d0",
+      "end_vm_exclusive": "18e0207ec",
+      "generated_instruction_count": 7,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/_CARenderUpdateGetGainMapLayerCount-18e0207d0.asm",
+      "assembly_sha256": "fc522fff4d7b954f72d7dc2729b967913f222f52f68f110fa4c9bb2835528a10",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          7
+        ]
+      ],
+      "read_instruction_count": 7,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "_CARenderUpdateGainMapLayerInfoCreate",
+      "start_vm": "18e0207ec",
+      "end_vm_exclusive": "18e02088c",
+      "generated_instruction_count": 40,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/_CARenderUpdateGainMapLayerInfoCreate-18e0207ec.asm",
+      "assembly_sha256": "28c7d82882ee01d3396731a6c8e24667f290547d672dadae7bdee969961608d1",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          40
+        ]
+      ],
+      "read_instruction_count": 40,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "_CARenderUpdateGainMapLayerInfoDestroy",
+      "start_vm": "18e02088c",
+      "end_vm_exclusive": "18e0208d0",
+      "generated_instruction_count": 17,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/_CARenderUpdateGainMapLayerInfoDestroy-18e02088c.asm",
+      "assembly_sha256": "6fbcc00ec7ceb1107f6e4362398648b6c626f9c5c0224d9903f994b8e9629727",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          17
+        ]
+      ],
+      "read_instruction_count": 17,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "_CARenderUpdateCopyGainMapInfoFromUpdate",
+      "start_vm": "18e0208d0",
+      "end_vm_exclusive": "18e020978",
+      "generated_instruction_count": 42,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/_CARenderUpdateCopyGainMapInfoFromUpdate-18e0208d0.asm",
+      "assembly_sha256": "40e1680641e6e2f96402b67a25035127654f3f4293c625711c4d78b0e811cbe2",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          42
+        ]
+      ],
+      "read_instruction_count": 42,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "__ZL21gainmap_layer_to_infoPN2CA6Render6Update12GainMapLayerEP18CAGainMapLayerInfo",
+      "start_vm": "18e020978",
+      "end_vm_exclusive": "18e020a68",
+      "generated_instruction_count": 60,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/__ZL21gainmap_layer_to_infoPN2CA6Render6Update12GainMapLayerEP18CAGainMapLa-18e020978.asm",
+      "assembly_sha256": "dc7a9f9c03be0c0b03429c0783919ef106ad1a84ee540e82039875b5bc243f91",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          60
+        ]
+      ],
+      "read_instruction_count": 60,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "__ZNK2CA6Render12GainMapLayer4showEP15x_stream_structjj",
+      "start_vm": "18e19dca4",
+      "end_vm_exclusive": "18e19df18",
+      "generated_instruction_count": 157,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/__ZNK2CA6Render12GainMapLayer4showEP15x_stream_structjj-18e19dca4.asm",
+      "assembly_sha256": "5bacb7441474f763000c83652661fab5761be398113e5d0bd748828805d82719",
+      "review_coverage": "not_read_this_followup",
+      "read_line_ranges_1_based_inclusive": [],
+      "read_instruction_count": 0,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "__ZNK2CA6Render12GainMapLayer14has_backgroundEPKNS0_5LayerERb",
+      "start_vm": "18e19df18",
+      "end_vm_exclusive": "18e19df20",
+      "generated_instruction_count": 2,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/__ZNK2CA6Render12GainMapLayer14has_backgroundEPKNS0_5LayerERb-18e19df18.asm",
+      "assembly_sha256": "efde0835d38c53ad78c8fcb40579fe6269e04050b41f158d002601cf11ddb7fd",
+      "review_coverage": "not_read_this_followup",
+      "read_line_ranges_1_based_inclusive": [],
+      "read_instruction_count": 0,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "__ZNK2CA6Render12GainMapLayer18bounds_are_visibleEv",
+      "start_vm": "18e19df20",
+      "end_vm_exclusive": "18e19dfb4",
+      "generated_instruction_count": 37,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/__ZNK2CA6Render12GainMapLayer18bounds_are_visibleEv-18e19df20.asm",
+      "assembly_sha256": "0032eab205683cf85013c77194f8d272125bf27f5450a83cdc3ae12952fa93ad",
+      "review_coverage": "not_read_this_followup",
+      "read_line_ranges_1_based_inclusive": [],
+      "read_instruction_count": 0,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "__ZNK2CA6Render12GainMapLayer10get_boundsEPKNS0_5LayerERNS_4RectEPS5_",
+      "start_vm": "18e19dfb4",
+      "end_vm_exclusive": "18e19e07c",
+      "generated_instruction_count": 50,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/__ZNK2CA6Render12GainMapLayer10get_boundsEPKNS0_5LayerERNS_4RectEPS5_-18e19dfb4.asm",
+      "assembly_sha256": "c09924d6f3a70f09fb3fb8fc7f6efe552f6be37e70d855a6480c92287f632c42",
+      "review_coverage": "not_read_this_followup",
+      "read_line_ranges_1_based_inclusive": [],
+      "read_instruction_count": 0,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "__ZNK2CA6Render12GainMapLayer12get_propertyEmPKjmPdPS4_",
+      "start_vm": "18e19e07c",
+      "end_vm_exclusive": "18e19e0e0",
+      "generated_instruction_count": 25,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/__ZNK2CA6Render12GainMapLayer12get_propertyEmPKjmPdPS4_-18e19e07c.asm",
+      "assembly_sha256": "c253143a99a5973c90f3b3460f500dbd48eaa016baec56f171e89bcd18fe8bb8",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          25
+        ]
+      ],
+      "read_instruction_count": 25,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "__ZN2CA6Render12GainMapLayer12set_propertyEmPKjbmPKd",
+      "start_vm": "18e19e0e0",
+      "end_vm_exclusive": "18e19e138",
+      "generated_instruction_count": 22,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/__ZN2CA6Render12GainMapLayer12set_propertyEmPKjbmPKd-18e19e0e0.asm",
+      "assembly_sha256": "dfea58739d62b967bef6ad711f4f52c66e085ee33f3666d39ddcb7925d4f66d2",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          22
+        ]
+      ],
+      "read_instruction_count": 22,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "__ZNK2CA6Render12GainMapLayer6encodeEPNS0_7EncoderE",
+      "start_vm": "18e19e138",
+      "end_vm_exclusive": "18e19e1e0",
+      "generated_instruction_count": 42,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/__ZNK2CA6Render12GainMapLayer6encodeEPNS0_7EncoderE-18e19e138.asm",
+      "assembly_sha256": "cb2470f05e2d3161b111cdfe873cd83145b3eb1cc3dd728bbd4fd82304de6cc2",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          42
+        ]
+      ],
+      "read_instruction_count": 42,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "__ZN2CA6Render12GainMapLayerC1EPNS0_7DecoderE",
+      "start_vm": "18e19e1e0",
+      "end_vm_exclusive": "18e19e2a4",
+      "generated_instruction_count": 49,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/__ZN2CA6Render12GainMapLayerC1EPNS0_7DecoderE-18e19e1e0.asm",
+      "assembly_sha256": "95fe284cf8b518dca9d80bb4d5cb21e78fd1855dc16a7a9823255aeae793c582",
+      "review_coverage": "whole_bounded_assembly_body_read",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          49
+        ]
+      ],
+      "read_instruction_count": 49,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "__ZNK2CA6Render21GainMapExclusionLayer4copyEv",
+      "start_vm": "18e19e2a4",
+      "end_vm_exclusive": "18e19e37c",
+      "generated_instruction_count": 54,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/__ZNK2CA6Render21GainMapExclusionLayer4copyEv-18e19e2a4.asm",
+      "assembly_sha256": "ef2a2f26c379de2e98b2b18904cc426213a996da02b3b840c958a38f933fa039",
+      "review_coverage": "not_read_this_followup",
+      "read_line_ranges_1_based_inclusive": [],
+      "read_instruction_count": 0,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "__ZNK2CA6Render21GainMapExclusionLayer14has_backgroundEPKNS0_5LayerERb",
+      "start_vm": "18e19e37c",
+      "end_vm_exclusive": "18e19e388",
+      "generated_instruction_count": 3,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/__ZNK2CA6Render21GainMapExclusionLayer14has_backgroundEPKNS0_5LayerERb-18e19e37c.asm",
+      "assembly_sha256": "5db69ecfb0ca27efd2449e1df719e00e041ca7d369157806f8b2b61e21311de7",
+      "review_coverage": "not_read_this_followup",
+      "read_line_ranges_1_based_inclusive": [],
+      "read_instruction_count": 0,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "__ZNK2CA6Render21GainMapExclusionLayer4showEP15x_stream_structjj",
+      "start_vm": "18e19e388",
+      "end_vm_exclusive": "18e19e4fc",
+      "generated_instruction_count": 93,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/__ZNK2CA6Render21GainMapExclusionLayer4showEP15x_stream_structjj-18e19e388.asm",
+      "assembly_sha256": "1fe9137bdec03fea0806694f5abd4e64cf8c6c0581e0b2e75a32de3c890d7384",
+      "review_coverage": "not_read_this_followup",
+      "read_line_ranges_1_based_inclusive": [],
+      "read_instruction_count": 0,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "__ZNK2CA6Render21GainMapExclusionLayer10get_boundsEPKNS0_5LayerERNS_4RectEPS5_",
+      "start_vm": "18e19e4fc",
+      "end_vm_exclusive": "18e19e57c",
+      "generated_instruction_count": 32,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/__ZNK2CA6Render21GainMapExclusionLayer10get_boundsEPKNS0_5LayerERNS_4RectEP-18e19e4fc.asm",
+      "assembly_sha256": "72c2def595b45030e75a09bda37bd83aa58579e957679b011cd8bcf320259757",
+      "review_coverage": "not_read_this_followup",
+      "read_line_ranges_1_based_inclusive": [],
+      "read_instruction_count": 0,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "__ZNK2CA6Render21GainMapExclusionLayer6encodeEPNS0_7EncoderE",
+      "start_vm": "18e19e57c",
+      "end_vm_exclusive": "18e19e654",
+      "generated_instruction_count": 54,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/__ZNK2CA6Render21GainMapExclusionLayer6encodeEPNS0_7EncoderE-18e19e57c.asm",
+      "assembly_sha256": "03ae6c901b34a7b6a33518dd525992e6dec5160d2171da6f9446789c1ce41b2a",
+      "review_coverage": "not_read_this_followup",
+      "read_line_ranges_1_based_inclusive": [],
+      "read_instruction_count": 0,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "__ZN2CA6Render21GainMapExclusionLayerC1EPNS0_7DecoderE",
+      "start_vm": "18e19e654",
+      "end_vm_exclusive": "18e19e724",
+      "generated_instruction_count": 52,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/__ZN2CA6Render21GainMapExclusionLayerC1EPNS0_7DecoderE-18e19e654.asm",
+      "assembly_sha256": "c7991b4b295c2c6edbd69c54960d4be078cb19b5dc0e425eeaeb338117f7bd1d",
+      "review_coverage": "not_read_this_followup",
+      "read_line_ranges_1_based_inclusive": [],
+      "read_instruction_count": 0,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "__ZN2CA6Render12GainMapLayerD1Ev",
+      "start_vm": "18e19e724",
+      "end_vm_exclusive": "18e19e784",
+      "generated_instruction_count": 24,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/__ZN2CA6Render12GainMapLayerD1Ev-18e19e724.asm",
+      "assembly_sha256": "802fcadb2e2af89448b54e5bb8c190c0dae5f41a669b002719a9db47f31c344c",
+      "review_coverage": "not_read_this_followup",
+      "read_line_ranges_1_based_inclusive": [],
+      "read_instruction_count": 0,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "__ZN2CA6Render12GainMapLayerD0Ev",
+      "start_vm": "18e19e784",
+      "end_vm_exclusive": "18e19e830",
+      "generated_instruction_count": 43,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/__ZN2CA6Render12GainMapLayerD0Ev-18e19e784.asm",
+      "assembly_sha256": "5aa565b95710c50ef609b95d04a27e41d65b3c34db87af9e9d909340ba69b39f",
+      "review_coverage": "not_read_this_followup",
+      "read_line_ranges_1_based_inclusive": [],
+      "read_instruction_count": 0,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "__ZNK2CA6Render12GainMapLayer4copyEv",
+      "start_vm": "18e19e830",
+      "end_vm_exclusive": "18e19e914",
+      "generated_instruction_count": 57,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/__ZNK2CA6Render12GainMapLayer4copyEv-18e19e830.asm",
+      "assembly_sha256": "3c1361884f54ce2dad77320fab6ac7a407bf1217c583751209b9a5a24175faa6",
+      "review_coverage": "not_read_this_followup",
+      "read_line_ranges_1_based_inclusive": [],
+      "read_instruction_count": 0,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "__ZNK2CA6Render12GainMapLayer14visit_subclassERKNS0_20LayerSubclassVisitorE",
+      "start_vm": "18e19e914",
+      "end_vm_exclusive": "18e19e93c",
+      "generated_instruction_count": 10,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/__ZNK2CA6Render12GainMapLayer14visit_subclassERKNS0_20LayerSubclassVisitorE-18e19e914.asm",
+      "assembly_sha256": "989419651e0d48cdf4000c082fe16872c859942fc366b6cfa9b36c5e3e5d04cb",
+      "review_coverage": "not_read_this_followup",
+      "read_line_ranges_1_based_inclusive": [],
+      "read_instruction_count": 0,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "__ZN2CA6Render21GainMapExclusionLayerD1Ev",
+      "start_vm": "18e19e93c",
+      "end_vm_exclusive": "18e19e99c",
+      "generated_instruction_count": 24,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/__ZN2CA6Render21GainMapExclusionLayerD1Ev-18e19e93c.asm",
+      "assembly_sha256": "e9923429e538a48341935db1ea9312a2c27bb7ddeee040919c2ecf89a2a95fb1",
+      "review_coverage": "not_read_this_followup",
+      "read_line_ranges_1_based_inclusive": [],
+      "read_instruction_count": 0,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "__ZN2CA6Render21GainMapExclusionLayerD0Ev",
+      "start_vm": "18e19e99c",
+      "end_vm_exclusive": "18e19ea48",
+      "generated_instruction_count": 43,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/__ZN2CA6Render21GainMapExclusionLayerD0Ev-18e19e99c.asm",
+      "assembly_sha256": "598005d08d1c97728be623a2d06a9e67b5335b35dc2496f23e7de30d88252e36",
+      "review_coverage": "not_read_this_followup",
+      "read_line_ranges_1_based_inclusive": [],
+      "read_instruction_count": 0,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "__ZNK2CA6Render21GainMapExclusionLayer14visit_subclassERKNS0_20LayerSubclassVisitorE",
+      "start_vm": "18e19ea48",
+      "end_vm_exclusive": "18e19ea4c",
+      "generated_instruction_count": 1,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/__ZNK2CA6Render21GainMapExclusionLayer14visit_subclassERKNS0_20LayerSubclas-18e19ea48.asm",
+      "assembly_sha256": "2302acad2473924169abc81d93f79f6c2253148c7caa345572db6982f3b7e878",
+      "review_coverage": "not_read_this_followup",
+      "read_line_ranges_1_based_inclusive": [],
+      "read_instruction_count": 0,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "__ZN2CA12WindowServer12IOMFBDisplay13swap_gain_mapEPKNS_6Render6UpdateE",
+      "start_vm": "18e1f4f74",
+      "end_vm_exclusive": "18e1fa158",
+      "generated_instruction_count": 5241,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/__ZN2CA12WindowServer12IOMFBDisplay13swap_gain_mapEPKNS_6Render6UpdateE-18e1f4f74.asm",
+      "assembly_sha256": "4db329f65b6adbba8462f84d5a44c1121f2638bccaef27be829c68ce0ba739da",
+      "review_coverage": "partial_named_path_ranges_read_full_body_unreviewed",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          1,
+          120
+        ],
+        [
+          205,
+          222
+        ],
+        [
+          1748,
+          1763
+        ],
+        [
+          4470,
+          4510
+        ],
+        [
+          4840,
+          4905
+        ]
+      ],
+      "read_instruction_count": 261,
+      "selected_evidence": [
+        {
+          "line_1_based": 1,
+          "assembly": "18e1f4f74\tpacibsp"
+        },
+        {
+          "line_1_based": 2,
+          "assembly": "18e1f4f78\tstp d15,d14,[sp, #-0xa0]!"
+        },
+        {
+          "line_1_based": 3,
+          "assembly": "18e1f4f7c\tstp d13,d12,[sp, #0x10]"
+        },
+        {
+          "line_1_based": 4,
+          "assembly": "18e1f4f80\tstp d11,d10,[sp, #0x20]"
+        },
+        {
+          "line_1_based": 5,
+          "assembly": "18e1f4f84\tstp d9,d8,[sp, #0x30]"
+        },
+        {
+          "line_1_based": 6,
+          "assembly": "18e1f4f88\tstp x28,x27,[sp, #0x40]"
+        },
+        {
+          "line_1_based": 7,
+          "assembly": "18e1f4f8c\tstp x26,x25,[sp, #0x50]"
+        },
+        {
+          "line_1_based": 8,
+          "assembly": "18e1f4f90\tstp x24,x23,[sp, #0x60]"
+        },
+        {
+          "line_1_based": 9,
+          "assembly": "18e1f4f94\tstp x22,x21,[sp, #0x70]"
+        },
+        {
+          "line_1_based": 10,
+          "assembly": "18e1f4f98\tstp x20,x19,[sp, #0x80]"
+        },
+        {
+          "line_1_based": 11,
+          "assembly": "18e1f4f9c\tstp x29,x30,[sp, #0x90]"
+        },
+        {
+          "line_1_based": 12,
+          "assembly": "18e1f4fa0\tadd x29,sp,#0x90"
+        },
+        {
+          "line_1_based": 13,
+          "assembly": "18e1f4fa4\tsub sp,sp,#0x950"
+        },
+        {
+          "line_1_based": 14,
+          "assembly": "18e1f4fa8\tmov x22,x1"
+        },
+        {
+          "line_1_based": 15,
+          "assembly": "18e1f4fac\tadrp x8,0x1e01cb000"
+        },
+        {
+          "line_1_based": 16,
+          "assembly": "18e1f4fb0\tldr x8,[x8, #0xd68]"
+        },
+        {
+          "line_1_based": 17,
+          "assembly": "18e1f4fb4\tldr x8,[x8]"
+        },
+        {
+          "line_1_based": 18,
+          "assembly": "18e1f4fb8\tstur x8,[x29, #-0xa8]"
+        },
+        {
+          "line_1_based": 19,
+          "assembly": "18e1f4fbc\tadrp x19,0x1eb690000"
+        },
+        {
+          "line_1_based": 20,
+          "assembly": "18e1f4fc0\tldr x8,[x19, #0x9b8]"
+        },
+        {
+          "line_1_based": 21,
+          "assembly": "18e1f4fc4\tcmn x8,#0x1"
+        },
+        {
+          "line_1_based": 22,
+          "assembly": "18e1f4fc8\tstr x0,[sp, #0x78]"
+        },
+        {
+          "line_1_based": 23,
+          "assembly": "18e1f4fcc\tb.ne 0x18e1f52b0"
+        },
+        {
+          "line_1_based": 24,
+          "assembly": "18e1f4fd0\tmov x9,x0"
+        },
+        {
+          "line_1_based": 25,
+          "assembly": "18e1f4fd4\tadrp x20,0x1eb690000"
+        },
+        {
+          "line_1_based": 26,
+          "assembly": "18e1f4fd8\tldrb w8,[x20, #0x9c0]"
+        },
+        {
+          "line_1_based": 27,
+          "assembly": "18e1f4fdc\tcmp w8,#0x1"
+        },
+        {
+          "line_1_based": 28,
+          "assembly": "18e1f4fe0\tb.ne 0x18e1f9bb4"
+        },
+        {
+          "line_1_based": 29,
+          "assembly": "18e1f4fe4\tldr x24,[x22, #0x530]"
+        },
+        {
+          "line_1_based": 30,
+          "assembly": "18e1f4fe8\tadrp x28,0x1ed9f8000"
+        },
+        {
+          "line_1_based": 31,
+          "assembly": "18e1f4fec\tldrb w8,[x28, #0x627]"
+        },
+        {
+          "line_1_based": 32,
+          "assembly": "18e1f4ff0\tcmp w8,#0x1"
+        },
+        {
+          "line_1_based": 33,
+          "assembly": "18e1f4ff4\tstr x22,[sp, #0x90]"
+        },
+        {
+          "line_1_based": 34,
+          "assembly": "18e1f4ff8\tb.eq 0x18e1f52cc"
+        },
+        {
+          "line_1_based": 35,
+          "assembly": "18e1f4ffc\tldr x27,[x9, #0x6538]"
+        },
+        {
+          "line_1_based": 36,
+          "assembly": "18e1f5000\tadrp x8,0x1eb68e000"
+        },
+        {
+          "line_1_based": 37,
+          "assembly": "18e1f5004\tldr x8,[x8, #0x288]"
+        },
+        {
+          "line_1_based": 38,
+          "assembly": "18e1f5008\tcmn x8,#0x1"
+        },
+        {
+          "line_1_based": 39,
+          "assembly": "18e1f500c\tb.ne 0x18e1f54f0"
+        },
+        {
+          "line_1_based": 40,
+          "assembly": "18e1f5010\tadrp x8,0x1eb690000"
+        },
+        {
+          "line_1_based": 41,
+          "assembly": "18e1f5014\tldrb w8,[x8, #0xb30]"
+        },
+        {
+          "line_1_based": 42,
+          "assembly": "18e1f5018\tcmp w8,#0x1"
+        },
+        {
+          "line_1_based": 43,
+          "assembly": "18e1f501c\tb.ne 0x18e1f5048"
+        },
+        {
+          "line_1_based": 44,
+          "assembly": "18e1f5020\tldr x8,[x19, #0x9b8]"
+        },
+        {
+          "line_1_based": 45,
+          "assembly": "18e1f5024\tcmn x8,#0x1"
+        },
+        {
+          "line_1_based": 46,
+          "assembly": "18e1f5028\tb.ne 0x18e1f9d90"
+        },
+        {
+          "line_1_based": 47,
+          "assembly": "18e1f502c\tldrb w8,[x20, #0x9c0]"
+        },
+        {
+          "line_1_based": 48,
+          "assembly": "18e1f5030\tcmp w8,#0x1"
+        },
+        {
+          "line_1_based": 49,
+          "assembly": "18e1f5034\tb.ne 0x18e1f5048"
+        },
+        {
+          "line_1_based": 50,
+          "assembly": "18e1f5038\tldr x8,[x9, #0x6538]"
+        },
+        {
+          "line_1_based": 51,
+          "assembly": "18e1f503c\tcbz x8,0x18e1f51e8"
+        },
+        {
+          "line_1_based": 52,
+          "assembly": "18e1f5040\tldrb w20,[x8, #0x1d1]"
+        },
+        {
+          "line_1_based": 53,
+          "assembly": "18e1f5044\tb 0x18e1f504c"
+        },
+        {
+          "line_1_based": 54,
+          "assembly": "18e1f5048\tmov w20,#0x0"
+        },
+        {
+          "line_1_based": 55,
+          "assembly": "18e1f504c\tadd x0,sp,#0x200"
+        },
+        {
+          "line_1_based": 56,
+          "assembly": "18e1f5050\tmov w1,#0x700"
+        },
+        {
+          "line_1_based": 57,
+          "assembly": "18e1f5054\tbl 0x1900f5c30"
+        },
+        {
+          "line_1_based": 58,
+          "assembly": "18e1f5058\tadrp x19,0x1ed9f8000"
+        },
+        {
+          "line_1_based": 59,
+          "assembly": "18e1f505c\tldrb w8,[x19, #0x598]"
+        },
+        {
+          "line_1_based": 60,
+          "assembly": "18e1f5060\tmov w0,#0x1"
+        },
+        {
+          "line_1_based": 61,
+          "assembly": "18e1f5064\tcbz x24,0x18e1f509c"
+        },
+        {
+          "line_1_based": 62,
+          "assembly": "18e1f5068\tldr x14,[sp, #0x78]"
+        },
+        {
+          "line_1_based": 63,
+          "assembly": "18e1f506c\ttbnz w8,#0x0,0x18e1f50a0"
+        },
+        {
+          "line_1_based": 64,
+          "assembly": "18e1f5070\tldr x16,[x14]"
+        },
+        {
+          "line_1_based": 65,
+          "assembly": "18e1f5074\tmov x17,x14"
+        },
+        {
+          "line_1_based": 66,
+          "assembly": "18e1f5078\tmovk x17,#0x27e3, LSL #48"
+        },
+        {
+          "line_1_based": 67,
+          "assembly": "18e1f507c\tautda x16,x17"
+        },
+        {
+          "line_1_based": 68,
+          "assembly": "18e1f5080\tldr x8,[x16, #0x68]!"
+        },
+        {
+          "line_1_based": 69,
+          "assembly": "18e1f5084\tmov x0,x14"
+        },
+        {
+          "line_1_based": 70,
+          "assembly": "18e1f5088\tmovk x16,#0xa738, LSL #48"
+        },
+        {
+          "line_1_based": 71,
+          "assembly": "18e1f508c\tblraa x8,x16"
+        },
+        {
+          "line_1_based": 72,
+          "assembly": "18e1f5090\tldr x14,[sp, #0x78]"
+        },
+        {
+          "line_1_based": 73,
+          "assembly": "18e1f5094\tldrb w8,[x19, #0x598]"
+        },
+        {
+          "line_1_based": 74,
+          "assembly": "18e1f5098\tb 0x18e1f50a0"
+        },
+        {
+          "line_1_based": 75,
+          "assembly": "18e1f509c\tldr x14,[sp, #0x78]"
+        },
+        {
+          "line_1_based": 76,
+          "assembly": "18e1f50a0\tadd x23,x14,#0x6, LSL #12"
+        },
+        {
+          "line_1_based": 77,
+          "assembly": "18e1f50a4\ttbnz w8,#0x0,0x18e1f550c"
+        },
+        {
+          "line_1_based": 78,
+          "assembly": "18e1f50a8\tadrp x8,0x1ed9f8000"
+        },
+        {
+          "line_1_based": 79,
+          "assembly": "18e1f50ac\tldrb w8,[x8, #0x597]"
+        },
+        {
+          "line_1_based": 80,
+          "assembly": "18e1f50b0\ttbnz w8,#0x0,0x18e1f550c"
+        },
+        {
+          "line_1_based": 81,
+          "assembly": "18e1f50b4\tcbz w0,0x18e1f5514"
+        },
+        {
+          "line_1_based": 82,
+          "assembly": "18e1f50b8\tldrb w19,[x22, #0x540]"
+        },
+        {
+          "line_1_based": 83,
+          "assembly": "18e1f50bc\tand w8,w19,#0x2"
+        },
+        {
+          "line_1_based": 84,
+          "assembly": "18e1f50c0\torr w8,w20,w8, LSR #0x1"
+        },
+        {
+          "line_1_based": 85,
+          "assembly": "18e1f50c4\ttbz w8,#0x0,0x18e1f5178"
+        },
+        {
+          "line_1_based": 86,
+          "assembly": "18e1f50c8\tldr w9,[x23, #0xf18]"
+        },
+        {
+          "line_1_based": 87,
+          "assembly": "18e1f50cc\tcmp x9,#0x0"
+        },
+        {
+          "line_1_based": 88,
+          "assembly": "18e1f50d0\tcset w8,eq"
+        },
+        {
+          "line_1_based": 89,
+          "assembly": "18e1f50d4\tand w8,w20,w8"
+        },
+        {
+          "line_1_based": 90,
+          "assembly": "18e1f50d8\tcmp w8,#0x1"
+        },
+        {
+          "line_1_based": 91,
+          "assembly": "18e1f50dc\tb.ne 0x18e1f51a0"
+        },
+        {
+          "line_1_based": 92,
+          "assembly": "18e1f50e0\tldr x8,[x22, #0x518]"
+        },
+        {
+          "line_1_based": 93,
+          "assembly": "18e1f50e4\tldr x9,[x22, #0x520]"
+        },
+        {
+          "line_1_based": 94,
+          "assembly": "18e1f50e8\tcmp x8,x9"
+        },
+        {
+          "line_1_based": 95,
+          "assembly": "18e1f50ec\tb.eq 0x18e1f5158"
+        },
+        {
+          "line_1_based": 96,
+          "assembly": "18e1f50f0\tadrp x8,0x1eb68e000"
+        },
+        {
+          "line_1_based": 97,
+          "assembly": "18e1f50f4\tldr x8,[x8, #0x248]"
+        },
+        {
+          "line_1_based": 98,
+          "assembly": "18e1f50f8\tcmn x8,#0x1"
+        },
+        {
+          "line_1_based": 99,
+          "assembly": "18e1f50fc\tb.ne 0x18e1fa098"
+        },
+        {
+          "line_1_based": 100,
+          "assembly": "18e1f5100\tadrp x8,0x1eb68e000"
+        },
+        {
+          "line_1_based": 101,
+          "assembly": "18e1f5104\tldr x21,[x8, #0x250]"
+        },
+        {
+          "line_1_based": 102,
+          "assembly": "18e1f5108\tmov x0,x21"
+        },
+        {
+          "line_1_based": 103,
+          "assembly": "18e1f510c\tmov w1,#0x0"
+        },
+        {
+          "line_1_based": 104,
+          "assembly": "18e1f5110\tbl 0x1900f60c0"
+        },
+        {
+          "line_1_based": 105,
+          "assembly": "18e1f5114\tldr x14,[sp, #0x78]"
+        },
+        {
+          "line_1_based": 106,
+          "assembly": "18e1f5118\tcbz w0,0x18e1f5158"
+        },
+        {
+          "line_1_based": 107,
+          "assembly": "18e1f511c\tldr w8,[x23, #0xef8]"
+        },
+        {
+          "line_1_based": 108,
+          "assembly": "18e1f5120\tadrp x9,0x18e25d000"
+        },
+        {
+          "line_1_based": 109,
+          "assembly": "18e1f5124\tldr d0,[x9, #0xa20]"
+        },
+        {
+          "line_1_based": 110,
+          "assembly": "18e1f5128\tstr s0,[sp, #0x140]"
+        },
+        {
+          "line_1_based": 111,
+          "assembly": "18e1f512c\tstr w8,[sp, #0x144]"
+        },
+        {
+          "line_1_based": 112,
+          "assembly": "18e1f5130\tadrp x0,0x18de24000"
+        },
+        {
+          "line_1_based": 113,
+          "assembly": "18e1f5134\tadd x0,x0,#0x0"
+        },
+        {
+          "line_1_based": 114,
+          "assembly": "18e1f5138\tadrp x3,0x18e2a7000"
+        },
+        {
+          "line_1_based": 115,
+          "assembly": "18e1f513c\tadd x3,x3,#0x5d6"
+        },
+        {
+          "line_1_based": 116,
+          "assembly": "18e1f5140\tadd x4,sp,#0x140"
+        },
+        {
+          "line_1_based": 117,
+          "assembly": "18e1f5144\tmov x1,x21"
+        },
+        {
+          "line_1_based": 118,
+          "assembly": "18e1f5148\tmov w2,#0x0"
+        },
+        {
+          "line_1_based": 119,
+          "assembly": "18e1f514c\tmov w5,#0x8"
+        },
+        {
+          "line_1_based": 120,
+          "assembly": "18e1f5150\tbl 0x1900f5b70"
+        },
+        {
+          "line_1_based": 205,
+          "assembly": "18e1f52a4\tfmov s0,0x3f800000"
+        },
+        {
+          "line_1_based": 206,
+          "assembly": "18e1f52a8\tbl 0x18e140b48"
+        },
+        {
+          "line_1_based": 207,
+          "assembly": "18e1f52ac\tb 0x18e1f9bac"
+        },
+        {
+          "line_1_based": 208,
+          "assembly": "18e1f52b0\tadrp x0,0x1eb690000"
+        },
+        {
+          "line_1_based": 209,
+          "assembly": "18e1f52b4\tadd x0,x0,#0x9b8"
+        },
+        {
+          "line_1_based": 210,
+          "assembly": "18e1f52b8\tadrp x1,0x1e2cf7000"
+        },
+        {
+          "line_1_based": 211,
+          "assembly": "18e1f52bc\tadd x1,x1,#0x1e8"
+        },
+        {
+          "line_1_based": 212,
+          "assembly": "18e1f52c0\tbl 0x190108470"
+        },
+        {
+          "line_1_based": 213,
+          "assembly": "18e1f52c4\tldr x9,[sp, #0x78]"
+        },
+        {
+          "line_1_based": 214,
+          "assembly": "18e1f52c8\tb 0x18e1f4fd4"
+        },
+        {
+          "line_1_based": 215,
+          "assembly": "18e1f52cc\tcbz x24,0x18e1f9d24"
+        },
+        {
+          "line_1_based": 216,
+          "assembly": "18e1f52d0\tmov w25,#0x0"
+        },
+        {
+          "line_1_based": 217,
+          "assembly": "18e1f52d4\tadrp x8,0x18e25e000"
+        },
+        {
+          "line_1_based": 218,
+          "assembly": "18e1f52d8\tldr d0,[x8, #0xb10]"
+        },
+        {
+          "line_1_based": 219,
+          "assembly": "18e1f52dc\tstr q0,[sp, #0x120]"
+        },
+        {
+          "line_1_based": 220,
+          "assembly": "18e1f52e0\tmov w26,#0x400"
+        },
+        {
+          "line_1_based": 221,
+          "assembly": "18e1f52e4\tmov w22,#0x800"
+        },
+        {
+          "line_1_based": 222,
+          "assembly": "18e1f52e8\tmovi v8.2D,#0x0"
+        },
+        {
+          "line_1_based": 1748,
+          "assembly": "18e1f6ac0\tstr w8,[sp, #0x28]"
+        },
+        {
+          "line_1_based": 1749,
+          "assembly": "18e1f6ac4\tscvtf d0,w8"
+        },
+        {
+          "line_1_based": 1750,
+          "assembly": "18e1f6ac8\tmov w22,v2.S[0x1]"
+        },
+        {
+          "line_1_based": 1751,
+          "assembly": "18e1f6acc\tscvtf d1,w22"
+        },
+        {
+          "line_1_based": 1752,
+          "assembly": "18e1f6ad0\tldr w8,[sp, #0x30]"
+        },
+        {
+          "line_1_based": 1753,
+          "assembly": "18e1f6ad4\tscvtf d2,w8"
+        },
+        {
+          "line_1_based": 1754,
+          "assembly": "18e1f6ad8\tscvtf d3,w24"
+        },
+        {
+          "line_1_based": 1755,
+          "assembly": "18e1f6adc\tadd x1,sp,#0x130"
+        },
+        {
+          "line_1_based": 1756,
+          "assembly": "18e1f6ae0\tbl 0x190119d00"
+        },
+        {
+          "line_1_based": 1757,
+          "assembly": "18e1f6ae4\tstr xzr,[sp, #0x1f8]"
+        },
+        {
+          "line_1_based": 1758,
+          "assembly": "18e1f6ae8\tmovi v0.2D,#0x0"
+        },
+        {
+          "line_1_based": 1759,
+          "assembly": "18e1f6aec\tstur q0,[x23, #0x48]"
+        },
+        {
+          "line_1_based": 1760,
+          "assembly": "18e1f6af0\tstur q0,[x23, #0x38]"
+        },
+        {
+          "line_1_based": 1761,
+          "assembly": "18e1f6af4\tstur q0,[x23, #0x28]"
+        },
+        {
+          "line_1_based": 1762,
+          "assembly": "18e1f6af8\tstur q0,[x23, #0x18]"
+        },
+        {
+          "line_1_based": 1763,
+          "assembly": "18e1f6afc\tldr x12,[sp, #0x78]"
+        },
+        {
+          "line_1_based": 4470,
+          "assembly": "18e1f9548\tstp s13,s12,[x29, #-0xc0]"
+        },
+        {
+          "line_1_based": 4471,
+          "assembly": "18e1f954c\tldr x0,[sp, #0x130]"
+        },
+        {
+          "line_1_based": 4472,
+          "assembly": "18e1f9550\tstur s11,[x29, #-0xb8]"
+        },
+        {
+          "line_1_based": 4473,
+          "assembly": "18e1f9554\tsub x2,x29,#0xc0"
+        },
+        {
+          "line_1_based": 4474,
+          "assembly": "18e1f9558\tbl 0x190119d20"
+        },
+        {
+          "line_1_based": 4475,
+          "assembly": "18e1f955c\tadd w22,w22,#0x1"
+        },
+        {
+          "line_1_based": 4476,
+          "assembly": "18e1f9560\tldr w8,[sp, #0x2c]"
+        },
+        {
+          "line_1_based": 4477,
+          "assembly": "18e1f9564\tcmp w22,w8"
+        },
+        {
+          "line_1_based": 4478,
+          "assembly": "18e1f9568\tb.ne 0x18e1f8ca8"
+        },
+        {
+          "line_1_based": 4479,
+          "assembly": "18e1f956c\tb 0x18e1f9b58"
+        },
+        {
+          "line_1_based": 4480,
+          "assembly": "18e1f9570\tcbz w19,0x18e1f95a0"
+        },
+        {
+          "line_1_based": 4481,
+          "assembly": "18e1f9574\tadd x0,sp,#0x1a0"
+        },
+        {
+          "line_1_based": 4482,
+          "assembly": "18e1f9578\tadd x1,sp,#0x130"
+        },
+        {
+          "line_1_based": 4483,
+          "assembly": "18e1f957c\tadd x2,sp,#0x130"
+        },
+        {
+          "line_1_based": 4484,
+          "assembly": "18e1f9580\tbl 0x18e1fa8ec"
+        },
+        {
+          "line_1_based": 4485,
+          "assembly": "18e1f9584\tb 0x18e1f9b58"
+        },
+        {
+          "line_1_based": 4486,
+          "assembly": "18e1f9588\tcbz w19,0x18e1f95a0"
+        },
+        {
+          "line_1_based": 4487,
+          "assembly": "18e1f958c\tadd x0,sp,#0x1a0"
+        },
+        {
+          "line_1_based": 4488,
+          "assembly": "18e1f9590\tadd x1,sp,#0x130"
+        },
+        {
+          "line_1_based": 4489,
+          "assembly": "18e1f9594\tadd x2,sp,#0x130"
+        },
+        {
+          "line_1_based": 4490,
+          "assembly": "18e1f9598\tbl 0x18e1fb298"
+        },
+        {
+          "line_1_based": 4491,
+          "assembly": "18e1f959c\tb 0x18e1f9b58"
+        },
+        {
+          "line_1_based": 4492,
+          "assembly": "18e1f95a0\tldr w8,[sp, #0x2c]"
+        },
+        {
+          "line_1_based": 4493,
+          "assembly": "18e1f95a4\tcmp w22,w8"
+        },
+        {
+          "line_1_based": 4494,
+          "assembly": "18e1f95a8\tb.ge 0x18e1f9b58"
+        },
+        {
+          "line_1_based": 4495,
+          "assembly": "18e1f95ac\tldr x19,[sp, #0x1c0]"
+        },
+        {
+          "line_1_based": 4496,
+          "assembly": "18e1f95b0\tldr w21,[sp, #0x1b8]"
+        },
+        {
+          "line_1_based": 4497,
+          "assembly": "18e1f95b4\tadd x23,sp,#0x200"
+        },
+        {
+          "line_1_based": 4498,
+          "assembly": "18e1f95b8\tmovi d8,#0x0"
+        },
+        {
+          "line_1_based": 4499,
+          "assembly": "18e1f95bc\tmovi v9.2D,#0x0"
+        },
+        {
+          "line_1_based": 4500,
+          "assembly": "18e1f95c0\tadrp x24,0x18e25f000"
+        },
+        {
+          "line_1_based": 4501,
+          "assembly": "18e1f95c4\tfmov s10,0x3f800000"
+        },
+        {
+          "line_1_based": 4502,
+          "assembly": "18e1f95c8\tmov w26,#0x3c"
+        },
+        {
+          "line_1_based": 4503,
+          "assembly": "18e1f95cc\tmov w27,#0x7fffffff"
+        },
+        {
+          "line_1_based": 4504,
+          "assembly": "18e1f95d0\tldr x0,[sp, #0x130]"
+        },
+        {
+          "line_1_based": 4505,
+          "assembly": "18e1f95d4\tbl 0x190119d40"
+        },
+        {
+          "line_1_based": 4506,
+          "assembly": "18e1f95d8\tldr w8,[sp, #0x30]"
+        },
+        {
+          "line_1_based": 4507,
+          "assembly": "18e1f95dc\tcmp w8,#0x1"
+        },
+        {
+          "line_1_based": 4508,
+          "assembly": "18e1f95e0\tb.lt 0x18e1f9b28"
+        },
+        {
+          "line_1_based": 4509,
+          "assembly": "18e1f95e4\tmov w1,#0x0"
+        },
+        {
+          "line_1_based": 4510,
+          "assembly": "18e1f95e8\tscvtf s0,w22"
+        },
+        {
+          "line_1_based": 4840,
+          "assembly": "18e1f9b10\tadd w28,w8,w28"
+        },
+        {
+          "line_1_based": 4841,
+          "assembly": "18e1f9b14\tcmp w28,w20"
+        },
+        {
+          "line_1_based": 4842,
+          "assembly": "18e1f9b18\tmov v0.16B,v12.16B"
+        },
+        {
+          "line_1_based": 4843,
+          "assembly": "18e1f9b1c\tmov v1.16B,v11.16B"
+        },
+        {
+          "line_1_based": 4844,
+          "assembly": "18e1f9b20\tb.ge 0x18e1f9b34"
+        },
+        {
+          "line_1_based": 4845,
+          "assembly": "18e1f9b24\tb 0x18e1f9610"
+        },
+        {
+          "line_1_based": 4846,
+          "assembly": "18e1f9b28\tmov w1,#0x0"
+        },
+        {
+          "line_1_based": 4847,
+          "assembly": "18e1f9b2c\tfmov s11,0xbf800000"
+        },
+        {
+          "line_1_based": 4848,
+          "assembly": "18e1f9b30\tfmov s12,0xbf800000"
+        },
+        {
+          "line_1_based": 4849,
+          "assembly": "18e1f9b34\tstp s12,s11,[x29, #-0xc0]"
+        },
+        {
+          "line_1_based": 4850,
+          "assembly": "18e1f9b38\tldr x0,[sp, #0x130]"
+        },
+        {
+          "line_1_based": 4851,
+          "assembly": "18e1f9b3c\tstur s12,[x29, #-0xb8]"
+        },
+        {
+          "line_1_based": 4852,
+          "assembly": "18e1f9b40\tsub x2,x29,#0xc0"
+        },
+        {
+          "line_1_based": 4853,
+          "assembly": "18e1f9b44\tbl 0x190119d20"
+        },
+        {
+          "line_1_based": 4854,
+          "assembly": "18e1f9b48\tadd w22,w22,#0x1"
+        },
+        {
+          "line_1_based": 4855,
+          "assembly": "18e1f9b4c\tldr w8,[sp, #0x2c]"
+        },
+        {
+          "line_1_based": 4856,
+          "assembly": "18e1f9b50\tcmp w22,w8"
+        },
+        {
+          "line_1_based": 4857,
+          "assembly": "18e1f9b54\tb.ne 0x18e1f95d0"
+        },
+        {
+          "line_1_based": 4858,
+          "assembly": "18e1f9b58\tldr x19,[sp, #0x78]"
+        },
+        {
+          "line_1_based": 4859,
+          "assembly": "18e1f9b5c\tldr x0,[x19, #0x64f8]"
+        },
+        {
+          "line_1_based": 4860,
+          "assembly": "18e1f9b60\tldr x1,[sp, #0x130]"
+        },
+        {
+          "line_1_based": 4861,
+          "assembly": "18e1f9b64\tbl 0x190119d30"
+        },
+        {
+          "line_1_based": 4862,
+          "assembly": "18e1f9b68\tmov x20,x0"
+        },
+        {
+          "line_1_based": 4863,
+          "assembly": "18e1f9b6c\tldr x0,[x19, #0x64f8]"
+        },
+        {
+          "line_1_based": 4864,
+          "assembly": "18e1f9b70\tmov x1,x20"
+        },
+        {
+          "line_1_based": 4865,
+          "assembly": "18e1f9b74\tbl 0x19011a1d0"
+        },
+        {
+          "line_1_based": 4866,
+          "assembly": "18e1f9b78\tcbz x20,0x18e1f9b88"
+        },
+        {
+          "line_1_based": 4867,
+          "assembly": "18e1f9b7c\tldr x0,[x19, #0x64f8]"
+        },
+        {
+          "line_1_based": 4868,
+          "assembly": "18e1f9b80\tmov x1,x20"
+        },
+        {
+          "line_1_based": 4869,
+          "assembly": "18e1f9b84\tbl 0x190119d50"
+        },
+        {
+          "line_1_based": 4870,
+          "assembly": "18e1f9b88\tldr x0,[sp, #0x130]"
+        },
+        {
+          "line_1_based": 4871,
+          "assembly": "18e1f9b8c\tbl 0x190119d10"
+        },
+        {
+          "line_1_based": 4872,
+          "assembly": "18e1f9b90\tldr x27,[sp]"
+        },
+        {
+          "line_1_based": 4873,
+          "assembly": "18e1f9b94\tldr x0,[sp, #0x168]"
+        },
+        {
+          "line_1_based": 4874,
+          "assembly": "18e1f9b98\tcbz x0,0x18e1f9ba0"
+        },
+        {
+          "line_1_based": 4875,
+          "assembly": "18e1f9b9c\tbl 0x18e2156f4"
+        },
+        {
+          "line_1_based": 4876,
+          "assembly": "18e1f9ba0\tldr x0,[sp, #0x158]"
+        },
+        {
+          "line_1_based": 4877,
+          "assembly": "18e1f9ba4\tcbz x0,0x18e1f9bac"
+        },
+        {
+          "line_1_based": 4878,
+          "assembly": "18e1f9ba8\tbl 0x18e2156f4"
+        },
+        {
+          "line_1_based": 4879,
+          "assembly": "18e1f9bac\tcbz x27,0x18e1f9bb4"
+        },
+        {
+          "line_1_based": 4880,
+          "assembly": "18e1f9bb0\tstrb wzr,[x27, #0x1d1]"
+        },
+        {
+          "line_1_based": 4881,
+          "assembly": "18e1f9bb4\tldur x8,[x29, #-0xa8]"
+        },
+        {
+          "line_1_based": 4882,
+          "assembly": "18e1f9bb8\tadrp x9,0x1e01cb000"
+        },
+        {
+          "line_1_based": 4883,
+          "assembly": "18e1f9bbc\tldr x9,[x9, #0xd68]"
+        },
+        {
+          "line_1_based": 4884,
+          "assembly": "18e1f9bc0\tldr x9,[x9]"
+        },
+        {
+          "line_1_based": 4885,
+          "assembly": "18e1f9bc4\tcmp x9,x8"
+        },
+        {
+          "line_1_based": 4886,
+          "assembly": "18e1f9bc8\tb.ne 0x18e1fa10c"
+        },
+        {
+          "line_1_based": 4887,
+          "assembly": "18e1f9bcc\tadd sp,sp,#0x950"
+        },
+        {
+          "line_1_based": 4888,
+          "assembly": "18e1f9bd0\tldp x29,x30,[sp, #0x90]"
+        },
+        {
+          "line_1_based": 4889,
+          "assembly": "18e1f9bd4\tldp x20,x19,[sp, #0x80]"
+        },
+        {
+          "line_1_based": 4890,
+          "assembly": "18e1f9bd8\tldp x22,x21,[sp, #0x70]"
+        },
+        {
+          "line_1_based": 4891,
+          "assembly": "18e1f9bdc\tldp x24,x23,[sp, #0x60]"
+        },
+        {
+          "line_1_based": 4892,
+          "assembly": "18e1f9be0\tldp x26,x25,[sp, #0x50]"
+        },
+        {
+          "line_1_based": 4893,
+          "assembly": "18e1f9be4\tldp x28,x27,[sp, #0x40]"
+        },
+        {
+          "line_1_based": 4894,
+          "assembly": "18e1f9be8\tldp d9,d8,[sp, #0x30]"
+        },
+        {
+          "line_1_based": 4895,
+          "assembly": "18e1f9bec\tldp d11,d10,[sp, #0x20]"
+        },
+        {
+          "line_1_based": 4896,
+          "assembly": "18e1f9bf0\tldp d13,d12,[sp, #0x10]"
+        },
+        {
+          "line_1_based": 4897,
+          "assembly": "18e1f9bf4\tldp d15,d14,[sp], #0xa0"
+        },
+        {
+          "line_1_based": 4898,
+          "assembly": "18e1f9bf8\tretab"
+        },
+        {
+          "line_1_based": 4899,
+          "assembly": "18e1f9bfc\tadrp x0,0x18e28b000"
+        },
+        {
+          "line_1_based": 4900,
+          "assembly": "18e1f9c00\tadd x0,x0,#0x2ac"
+        },
+        {
+          "line_1_based": 4901,
+          "assembly": "18e1f9c04\tadrp x1,0x18e28b000"
+        },
+        {
+          "line_1_based": 4902,
+          "assembly": "18e1f9c08\tadd x1,x1,#0x2c7"
+        },
+        {
+          "line_1_based": 4903,
+          "assembly": "18e1f9c0c\tadrp x3,0x18e28b000"
+        },
+        {
+          "line_1_based": 4904,
+          "assembly": "18e1f9c10\tadd x3,x3,#0x2dc"
+        },
+        {
+          "line_1_based": 4905,
+          "assembly": "18e1f9c14\tmov w2,#0x182"
+        }
+      ]
+    },
+    {
+      "symbol": "__ZN2CA16GainMapGenerator3runILb1ELb0ELb0ELb1EZNS_12WindowServer12IOMFBDisplay13swap_gain_mapEPKNS_6Render6UpdateEE3$_0ZNS3_13swap_gain_mapES7_E3$_1EEvT3_T4_",
+      "start_vm": "18e1fa8ec",
+      "end_vm_exclusive": "18e1fb298",
+      "generated_instruction_count": 619,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/__ZN2CA16GainMapGenerator3runILb1ELb0ELb0ELb1EZNS_12WindowServer12IOMFBDisp-18e1fa8ec.asm",
+      "assembly_sha256": "1aff8da747aa9cbb4871327922ae97e2ab7d46af3441e50aca480f00be74624a",
+      "review_coverage": "call_and_branch_neighborhood_sample_full_body_unreviewed",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          34,
+          34
+        ],
+        [
+          35,
+          35
+        ],
+        [
+          36,
+          36
+        ],
+        [
+          37,
+          37
+        ],
+        [
+          49,
+          49
+        ],
+        [
+          50,
+          50
+        ],
+        [
+          51,
+          51
+        ],
+        [
+          52,
+          52
+        ],
+        [
+          56,
+          56
+        ],
+        [
+          57,
+          57
+        ],
+        [
+          58,
+          58
+        ],
+        [
+          59,
+          59
+        ],
+        [
+          141,
+          141
+        ],
+        [
+          142,
+          142
+        ],
+        [
+          143,
+          143
+        ],
+        [
+          144,
+          144
+        ],
+        [
+          173,
+          173
+        ],
+        [
+          174,
+          174
+        ],
+        [
+          175,
+          175
+        ],
+        [
+          176,
+          176
+        ],
+        [
+          204,
+          204
+        ],
+        [
+          205,
+          205
+        ],
+        [
+          206,
+          206
+        ],
+        [
+          207,
+          207
+        ],
+        [
+          223,
+          223
+        ],
+        [
+          224,
+          224
+        ],
+        [
+          225,
+          225
+        ],
+        [
+          226,
+          226
+        ],
+        [
+          247,
+          247
+        ],
+        [
+          248,
+          248
+        ],
+        [
+          249,
+          249
+        ],
+        [
+          250,
+          250
+        ],
+        [
+          271,
+          271
+        ],
+        [
+          272,
+          272
+        ],
+        [
+          273,
+          273
+        ],
+        [
+          274,
+          274
+        ],
+        [
+          295,
+          295
+        ],
+        [
+          296,
+          296
+        ],
+        [
+          297,
+          297
+        ],
+        [
+          298,
+          298
+        ],
+        [
+          304,
+          304
+        ],
+        [
+          305,
+          305
+        ],
+        [
+          306,
+          306
+        ],
+        [
+          307,
+          307
+        ],
+        [
+          315,
+          315
+        ],
+        [
+          316,
+          316
+        ],
+        [
+          317,
+          317
+        ],
+        [
+          318,
+          318
+        ],
+        [
+          324,
+          324
+        ],
+        [
+          325,
+          325
+        ],
+        [
+          326,
+          326
+        ],
+        [
+          327,
+          327
+        ],
+        [
+          335,
+          335
+        ],
+        [
+          336,
+          336
+        ],
+        [
+          337,
+          337
+        ],
+        [
+          338,
+          338
+        ],
+        [
+          344,
+          344
+        ],
+        [
+          345,
+          345
+        ],
+        [
+          346,
+          346
+        ],
+        [
+          347,
+          347
+        ],
+        [
+          355,
+          355
+        ],
+        [
+          356,
+          356
+        ],
+        [
+          357,
+          357
+        ],
+        [
+          358,
+          358
+        ],
+        [
+          359,
+          359
+        ],
+        [
+          360,
+          360
+        ],
+        [
+          361,
+          361
+        ],
+        [
+          362,
+          362
+        ],
+        [
+          363,
+          363
+        ],
+        [
+          364,
+          364
+        ],
+        [
+          365,
+          365
+        ],
+        [
+          366,
+          366
+        ],
+        [
+          367,
+          367
+        ],
+        [
+          405,
+          405
+        ],
+        [
+          406,
+          406
+        ],
+        [
+          407,
+          407
+        ],
+        [
+          408,
+          408
+        ],
+        [
+          409,
+          409
+        ],
+        [
+          410,
+          410
+        ],
+        [
+          411,
+          411
+        ],
+        [
+          412,
+          412
+        ],
+        [
+          450,
+          450
+        ],
+        [
+          451,
+          451
+        ],
+        [
+          452,
+          452
+        ],
+        [
+          453,
+          453
+        ],
+        [
+          454,
+          454
+        ],
+        [
+          455,
+          455
+        ],
+        [
+          456,
+          456
+        ],
+        [
+          457,
+          457
+        ],
+        [
+          509,
+          509
+        ],
+        [
+          510,
+          510
+        ],
+        [
+          511,
+          511
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          513,
+          513
+        ],
+        [
+          514,
+          514
+        ],
+        [
+          515,
+          515
+        ],
+        [
+          516,
+          516
+        ],
+        [
+          519,
+          519
+        ],
+        [
+          520,
+          520
+        ],
+        [
+          521,
+          521
+        ],
+        [
+          522,
+          522
+        ],
+        [
+          525,
+          525
+        ],
+        [
+          526,
+          526
+        ],
+        [
+          527,
+          527
+        ],
+        [
+          528,
+          528
+        ],
+        [
+          531,
+          531
+        ],
+        [
+          532,
+          532
+        ],
+        [
+          533,
+          533
+        ],
+        [
+          534,
+          534
+        ],
+        [
+          538,
+          538
+        ],
+        [
+          539,
+          539
+        ],
+        [
+          540,
+          540
+        ],
+        [
+          541,
+          541
+        ],
+        [
+          568,
+          568
+        ],
+        [
+          569,
+          569
+        ],
+        [
+          570,
+          570
+        ],
+        [
+          571,
+          571
+        ],
+        [
+          572,
+          572
+        ],
+        [
+          573,
+          573
+        ],
+        [
+          584,
+          584
+        ],
+        [
+          585,
+          585
+        ],
+        [
+          586,
+          586
+        ],
+        [
+          587,
+          587
+        ],
+        [
+          593,
+          593
+        ],
+        [
+          594,
+          594
+        ],
+        [
+          595,
+          595
+        ],
+        [
+          596,
+          596
+        ],
+        [
+          617,
+          617
+        ],
+        [
+          618,
+          618
+        ],
+        [
+          619,
+          619
+        ]
+      ],
+      "read_instruction_count": 130,
+      "selected_evidence": []
+    },
+    {
+      "symbol": "__ZN2CA16GainMapGenerator3runILb1ELb0ELb0ELb0EZNS_12WindowServer12IOMFBDisplay13swap_gain_mapEPKNS_6Render6UpdateEE3$_0ZNS3_13swap_gain_mapES7_E3$_1EEvT3_T4_",
+      "start_vm": "18e1fb298",
+      "end_vm_exclusive": "18e1fbb2c",
+      "generated_instruction_count": 549,
+      "generated_status": "complete",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-QuartzCore/__ZN2CA16GainMapGenerator3runILb1ELb0ELb0ELb0EZNS_12WindowServer12IOMFBDisp-18e1fb298.asm",
+      "assembly_sha256": "34acc6a1ac6284adf732c93ab71002f11c437be7445188c98bdfa8517a989872",
+      "review_coverage": "call_and_branch_neighborhood_sample_full_body_unreviewed",
+      "read_line_ranges_1_based_inclusive": [
+        [
+          30,
+          30
+        ],
+        [
+          31,
+          31
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          33,
+          33
+        ],
+        [
+          100,
+          100
+        ],
+        [
+          101,
+          101
+        ],
+        [
+          102,
+          102
+        ],
+        [
+          103,
+          103
+        ],
+        [
+          132,
+          132
+        ],
+        [
+          133,
+          133
+        ],
+        [
+          134,
+          134
+        ],
+        [
+          135,
+          135
+        ],
+        [
+          163,
+          163
+        ],
+        [
+          164,
+          164
+        ],
+        [
+          165,
+          165
+        ],
+        [
+          166,
+          166
+        ],
+        [
+          182,
+          182
+        ],
+        [
+          183,
+          183
+        ],
+        [
+          184,
+          184
+        ],
+        [
+          185,
+          185
+        ],
+        [
+          206,
+          206
+        ],
+        [
+          207,
+          207
+        ],
+        [
+          208,
+          208
+        ],
+        [
+          209,
+          209
+        ],
+        [
+          230,
+          230
+        ],
+        [
+          231,
+          231
+        ],
+        [
+          232,
+          232
+        ],
+        [
+          233,
+          233
+        ],
+        [
+          254,
+          254
+        ],
+        [
+          255,
+          255
+        ],
+        [
+          256,
+          256
+        ],
+        [
+          257,
+          257
+        ],
+        [
+          263,
+          263
+        ],
+        [
+          264,
+          264
+        ],
+        [
+          265,
+          265
+        ],
+        [
+          266,
+          266
+        ],
+        [
+          274,
+          274
+        ],
+        [
+          275,
+          275
+        ],
+        [
+          276,
+          276
+        ],
+        [
+          277,
+          277
+        ],
+        [
+          283,
+          283
+        ],
+        [
+          284,
+          284
+        ],
+        [
+          285,
+          285
+        ],
+        [
+          286,
+          286
+        ],
+        [
+          294,
+          294
+        ],
+        [
+          295,
+          295
+        ],
+        [
+          296,
+          296
+        ],
+        [
+          297,
+          297
+        ],
+        [
+          303,
+          303
+        ],
+        [
+          304,
+          304
+        ],
+        [
+          305,
+          305
+        ],
+        [
+          306,
+          306
+        ],
+        [
+          314,
+          314
+        ],
+        [
+          315,
+          315
+        ],
+        [
+          316,
+          316
+        ],
+        [
+          317,
+          317
+        ],
+        [
+          318,
+          318
+        ],
+        [
+          319,
+          319
+        ],
+        [
+          320,
+          320
+        ],
+        [
+          321,
+          321
+        ],
+        [
+          322,
+          322
+        ],
+        [
+          323,
+          323
+        ],
+        [
+          324,
+          324
+        ],
+        [
+          325,
+          325
+        ],
+        [
+          326,
+          326
+        ],
+        [
+          362,
+          362
+        ],
+        [
+          363,
+          363
+        ],
+        [
+          364,
+          364
+        ],
+        [
+          365,
+          365
+        ],
+        [
+          366,
+          366
+        ],
+        [
+          367,
+          367
+        ],
+        [
+          368,
+          368
+        ],
+        [
+          369,
+          369
+        ],
+        [
+          405,
+          405
+        ],
+        [
+          406,
+          406
+        ],
+        [
+          407,
+          407
+        ],
+        [
+          408,
+          408
+        ],
+        [
+          409,
+          409
+        ],
+        [
+          410,
+          410
+        ],
+        [
+          411,
+          411
+        ],
+        [
+          412,
+          412
+        ],
+        [
+          462,
+          462
+        ],
+        [
+          463,
+          463
+        ],
+        [
+          464,
+          464
+        ],
+        [
+          465,
+          465
+        ],
+        [
+          466,
+          466
+        ],
+        [
+          467,
+          467
+        ],
+        [
+          468,
+          468
+        ],
+        [
+          469,
+          469
+        ],
+        [
+          472,
+          472
+        ],
+        [
+          473,
+          473
+        ],
+        [
+          474,
+          474
+        ],
+        [
+          475,
+          475
+        ],
+        [
+          478,
+          478
+        ],
+        [
+          479,
+          479
+        ],
+        [
+          480,
+          480
+        ],
+        [
+          481,
+          481
+        ],
+        [
+          484,
+          484
+        ],
+        [
+          485,
+          485
+        ],
+        [
+          486,
+          486
+        ],
+        [
+          487,
+          487
+        ],
+        [
+          497,
+          497
+        ],
+        [
+          498,
+          498
+        ],
+        [
+          499,
+          499
+        ],
+        [
+          500,
+          500
+        ],
+        [
+          502,
+          502
+        ],
+        [
+          503,
+          503
+        ],
+        [
+          504,
+          504
+        ],
+        [
+          505,
+          505
+        ],
+        [
+          515,
+          515
+        ],
+        [
+          516,
+          516
+        ],
+        [
+          517,
+          517
+        ],
+        [
+          518,
+          518
+        ],
+        [
+          524,
+          524
+        ],
+        [
+          525,
+          525
+        ],
+        [
+          526,
+          526
+        ],
+        [
+          527,
+          527
+        ],
+        [
+          547,
+          547
+        ],
+        [
+          548,
+          548
+        ],
+        [
+          549,
+          549
+        ]
+      ],
+      "read_instruction_count": 120,
+      "selected_evidence": []
+    }
+  ],
+  "cursor_samples": [
+    {
+      "start_vm": "18277a81c",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-SkyLight/__ZN17WSCACursorManager22update_exclusion_layerEv-18277a81c.asm",
+      "assembly_sha256": "0aa002bec7f1cd01b193465432e1753a87ed244fd5cb22186f63aac3d0b061ca",
+      "review_coverage": "call_and_branch_neighborhood_sample_full_body_unreviewed",
+      "generated_instruction_count": 275,
+      "read_line_numbers_1_based": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        77,
+        78,
+        79,
+        80,
+        82,
+        83,
+        84,
+        85,
+        87,
+        88,
+        89,
+        90,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        111,
+        112,
+        113,
+        114,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        144,
+        145,
+        146,
+        147,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        199,
+        200,
+        201,
+        202,
+        226,
+        227,
+        228,
+        229,
+        232,
+        233,
+        234,
+        235,
+        236,
+        237,
+        238,
+        239,
+        240,
+        241,
+        242,
+        243,
+        246,
+        247,
+        248,
+        249,
+        255,
+        256,
+        257,
+        258,
+        272,
+        273,
+        274,
+        275
+      ],
+      "supporting_c_read": "only lines matching gain-map/intersector/centerhud identifiers; C is nonauthoritative"
+    },
+    {
+      "start_vm": "18277afcc",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-SkyLight/__ZN17WSCACursorManager30centerhud_intersection_changedERK28WSCACursorInter-18277afcc.asm",
+      "assembly_sha256": "aef3b64bfb8604ae3ab73fef872817ceb2966ec26aa23c8ece0fb2b89c5a435c",
+      "review_coverage": "call_and_branch_neighborhood_sample_full_body_unreviewed",
+      "generated_instruction_count": 888,
+      "read_line_numbers_1_based": [
+        51,
+        52,
+        53,
+        54,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        103,
+        104,
+        105,
+        106,
+        131,
+        132,
+        133,
+        134,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        163,
+        164,
+        165,
+        166,
+        171,
+        172,
+        173,
+        174,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        184,
+        185,
+        186,
+        187,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230,
+        231,
+        237,
+        238,
+        239,
+        240,
+        243,
+        244,
+        245,
+        246,
+        247,
+        248,
+        249,
+        250,
+        264,
+        265,
+        266,
+        267,
+        271,
+        272,
+        273,
+        274,
+        277,
+        278,
+        279,
+        280,
+        283,
+        284,
+        285,
+        286,
+        289,
+        290,
+        291,
+        292,
+        295,
+        296,
+        297,
+        298,
+        301,
+        302,
+        303,
+        304,
+        307,
+        308,
+        309,
+        310,
+        313,
+        314,
+        315,
+        316,
+        329,
+        330,
+        331,
+        332,
+        335,
+        336,
+        337,
+        338,
+        341,
+        342,
+        343,
+        344,
+        353,
+        354,
+        355,
+        356,
+        395,
+        396,
+        397,
+        398,
+        399,
+        400,
+        401,
+        402,
+        403,
+        404,
+        405,
+        406,
+        407,
+        433,
+        434,
+        435,
+        436,
+        441,
+        442,
+        443,
+        444,
+        445,
+        446,
+        447,
+        448,
+        449,
+        450,
+        451,
+        452,
+        453,
+        481,
+        482,
+        483,
+        484,
+        486,
+        487,
+        488,
+        489,
+        491,
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500,
+        501,
+        502,
+        503,
+        504,
+        505,
+        506,
+        508,
+        509,
+        510,
+        511,
+        512,
+        513,
+        514,
+        534,
+        535,
+        536,
+        537,
+        556,
+        557,
+        558,
+        559,
+        626,
+        627,
+        628,
+        629,
+        630,
+        631,
+        632,
+        633,
+        634,
+        635,
+        636,
+        637,
+        638,
+        639,
+        643,
+        644,
+        645,
+        646,
+        651,
+        652,
+        653,
+        654,
+        658,
+        659,
+        660,
+        661,
+        668,
+        669,
+        670,
+        671,
+        672,
+        673,
+        674,
+        675,
+        676,
+        677,
+        678,
+        680,
+        681,
+        682,
+        683,
+        684,
+        685,
+        686,
+        687,
+        690,
+        691,
+        692,
+        693,
+        702,
+        703,
+        704,
+        705,
+        707,
+        708,
+        709,
+        710,
+        711,
+        712,
+        713,
+        714,
+        715,
+        716,
+        717,
+        718,
+        719,
+        720,
+        721,
+        722,
+        723,
+        724,
+        741,
+        742,
+        743,
+        744,
+        752,
+        753,
+        754,
+        755,
+        756,
+        757,
+        758,
+        759,
+        760,
+        761,
+        762,
+        763,
+        764,
+        765,
+        766,
+        767,
+        768,
+        769,
+        770,
+        771,
+        772,
+        774,
+        775,
+        776,
+        777,
+        781,
+        782,
+        783,
+        784,
+        786,
+        787,
+        788,
+        789,
+        790,
+        791,
+        792,
+        793,
+        794,
+        795,
+        814,
+        815,
+        816,
+        817,
+        818,
+        819,
+        848,
+        849,
+        850,
+        851,
+        852,
+        853,
+        854,
+        855,
+        856,
+        857,
+        858,
+        859,
+        860,
+        861,
+        862,
+        863,
+        864,
+        865,
+        866,
+        867,
+        868,
+        869,
+        870,
+        871,
+        872,
+        873,
+        874,
+        875,
+        876,
+        877,
+        878,
+        879,
+        880,
+        881,
+        882,
+        883,
+        884,
+        885,
+        886,
+        887,
+        888
+      ],
+      "supporting_c_read": "only lines matching gain-map/intersector/centerhud identifiers; C is nonauthoritative"
+    },
+    {
+      "start_vm": "18277c138",
+      "assembly_path": "/private/tmp/peer/20261104-macos-update-api-changes/sol/expanded/out/26C5035r-SkyLight/_WSCACursorTestCenterHUDIntersection-18277c138.asm",
+      "assembly_sha256": "380b65008ffc2a99f059c59bb181340e15575c31b58cb5d88a02a8aa59bc2612",
+      "review_coverage": "call_and_branch_neighborhood_sample_full_body_unreviewed",
+      "generated_instruction_count": 361,
+      "read_line_numbers_1_based": [
+        24,
+        25,
+        26,
+        27,
+        40,
+        41,
+        42,
+        43,
+        46,
+        47,
+        48,
+        49,
+        86,
+        87,
+        88,
+        89,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        123,
+        124,
+        125,
+        126,
+        129,
+        130,
+        131,
+        132,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        211,
+        212,
+        213,
+        214,
+        216,
+        217,
+        218,
+        219,
+        230,
+        231,
+        232,
+        233,
+        234,
+        235,
+        236,
+        237,
+        238,
+        239,
+        240,
+        241,
+        242,
+        248,
+        249,
+        250,
+        251,
+        258,
+        259,
+        260,
+        261,
+        264,
+        265,
+        266,
+        267,
+        271,
+        272,
+        273,
+        274,
+        278,
+        279,
+        280,
+        281,
+        283,
+        284,
+        285,
+        286,
+        287,
+        288,
+        289,
+        290,
+        291,
+        292,
+        293,
+        294,
+        295,
+        296,
+        299,
+        300,
+        301,
+        302,
+        325,
+        326,
+        327,
+        328,
+        329,
+        331,
+        332,
+        333,
+        334,
+        335,
+        336,
+        337,
+        338,
+        339,
+        340,
+        343,
+        344,
+        345,
+        346,
+        347,
+        348,
+        350,
+        351,
+        352,
+        353,
+        354,
+        355,
+        357,
+        358,
+        359,
+        360,
+        361
+      ],
+      "supporting_c_read": "only lines matching gain-map/intersector/centerhud identifiers; C is nonauthoritative"
+    }
+  ],
+  "new_import_proofs": {
+    "resolver_path": "/Users/barut/SharedMemory/tasks/20261104-macos-update-api-changes/evidence/sol/host-cache/resolve-islands.py",
+    "resolver_sha256": "cd12860d51b32eca31994be31678dfef759ed6398346191ca874025a1a0fff06",
+    "installed_preserved_map_sha256": "dd82ebb7156cd555fbc7bd5d4b90ae6b3e7cfdf4067707d50be7097712cb2b01",
+    "records": [
+      {
+        "stub_address": 6712040704,
+        "stub_source": {
+          "source_file": {
+            "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.04",
+            "cache_uuid": "a6006830-f9e7-3750-952c-48b83e9ef648",
+            "header_sha256": "dab5fcf22f91db5e1954ad730f99e99ecbf2d7b56fdf8203aa7c19608210672c",
+            "file_size": 245760,
+            "mapping_offset": 568,
+            "mapping_count": 1,
+            "mapping_with_slide_offset": 624,
+            "mapping_with_slide_count": 1
+          },
+          "mapping": {
+            "address": 6711869440,
+            "size": 229376,
+            "file_offset": 0,
+            "slide_info_file_offset": 0,
+            "slide_info_file_size": 0,
+            "flags": 8,
+            "max_protection": 5,
+            "initial_protection": 5,
+            "index": 0
+          },
+          "vm_address": 6712040704,
+          "file_offset": 171264,
+          "size": 16
+        },
+        "stub_bytes_hex": "91fc289031c21791300240f9110a1fd7",
+        "instructions": [
+          "ADRP X17, slot@PAGE",
+          "ADD X17, X17, slot@PAGEOFF",
+          "LDR X16, [X17]",
+          "BRAA X16, X17"
+        ],
+        "slot_address": 8087311856,
+        "slot_source": {
+          "source_file": {
+            "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.25.dylddata",
+            "cache_uuid": "c191e072-a699-3796-8f02-d65cf6be4e1a",
+            "header_sha256": "906d6633c73691bcdad073ebec868cd775a46686f89f849f26ddea953fca0cb1",
+            "file_size": 220381184,
+            "mapping_offset": 568,
+            "mapping_count": 7,
+            "mapping_with_slide_offset": 960,
+            "mapping_with_slide_count": 7
+          },
+          "mapping": {
+            "address": 8086913024,
+            "size": 118112256,
+            "file_offset": 32440320,
+            "slide_info_file_offset": 219918568,
+            "slide_info_file_size": 14442,
+            "flags": 5,
+            "max_protection": 3,
+            "initial_protection": 1,
+            "index": 2
+          },
+          "vm_address": 8087311856,
+          "file_offset": 32839152,
+          "size": 8
+        },
+        "slot_bytes_hex": "18e0ed3500001480",
+        "slot_raw_u64": 9229001537293770776,
+        "slide": {
+          "version": 5,
+          "page_size": 16384,
+          "page_starts_count": 7209,
+          "value_add": 6442450944,
+          "slide_info_file_offset": 219918568,
+          "page_index": 24,
+          "page_start_entry_file_offset": 219918640,
+          "page_start": 0,
+          "page_file_offset": 32833536,
+          "slot_page_offset": 5616,
+          "chain_node_count": 2048,
+          "slot_is_chain_member": true
+        },
+        "auth_metadata": {
+          "runtime_offset_34": 904781848,
+          "diversity": 0,
+          "address_diversity": 1,
+          "key_is_data": 0,
+          "next_stride_8": 1,
+          "authenticated": 1
+        },
+        "unslid_target": 7347232792,
+        "runtime_pac_authenticated": false,
+        "target_image": {
+          "image": {
+            "path": "/System/Library/PrivateFrameworks/IOMobileFramebuffer.framework/Versions/A/IOMobileFramebuffer",
+            "path_line": 3693,
+            "text_line": 3694,
+            "base": 7347027968,
+            "end": 7347321768
+          },
+          "mach_o_uuid": "6c5cada8-314d-35a1-a861-d45563c0cbea",
+          "header_source": {
+            "source_file": {
+              "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.13",
+              "cache_uuid": "bd37f1cc-2f4d-36ac-a2f1-2138c7c69897",
+              "header_sha256": "220faae95fa912dc797ca97304885933f8c90cc06a5a8ee45559b6756efc0dfc",
+              "file_size": 131301376,
+              "mapping_offset": 568,
+              "mapping_count": 1,
+              "mapping_with_slide_offset": 624,
+              "mapping_with_slide_count": 1
+            },
+            "mapping": {
+              "address": 7251951616,
+              "size": 131039232,
+              "file_offset": 0,
+              "slide_info_file_offset": 0,
+              "slide_info_file_size": 0,
+              "flags": 0,
+              "max_protection": 5,
+              "initial_protection": 5,
+              "index": 0
+            },
+            "vm_address": 7347027968,
+            "file_offset": 95076352,
+            "size": 32
+          },
+          "export_trie_source": {
+            "source_file": {
+              "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.81.dyldlinkedit",
+              "cache_uuid": "bd16d42a-7581-3082-bb8d-d85f62dba117",
+              "header_sha256": "23dc8db3850e41dc22f288173f551a133bd437c8d126eb147fd694ce577e6aa9",
+              "file_size": 1704968192,
+              "mapping_offset": 568,
+              "mapping_count": 2,
+              "mapping_with_slide_offset": 680,
+              "mapping_with_slide_count": 2
+            },
+            "mapping": {
+              "address": 12459802624,
+              "size": 1701625856,
+              "file_offset": 16384,
+              "slide_info_file_offset": 0,
+              "slide_info_file_size": 0,
+              "flags": 0,
+              "max_protection": 1,
+              "initial_protection": 1,
+              "index": 1
+            },
+            "vm_address": 12742644784,
+            "file_offset": 282858544,
+            "size": 5616
+          },
+          "export_trie_sha256": "751feef890d4873e1c603b341ced1298cf6b30ce824c1fe1d6c299dba24e70d1",
+          "export_command_file_offset": 282858544,
+          "export_command_size": 5616
+        },
+        "actual_exports": [
+          {
+            "name": "_IOMFBGainEncoderCreate",
+            "flags": 0,
+            "offset": 204824,
+            "target": 7347232792,
+            "terminal_offset_in_trie": 363
+          }
+        ],
+        "captured_uuid_lines": [
+          1685
+        ],
+        "retained_raw_export_candidates": [
+          {
+            "line": 829100,
+            "raw_text": "        0x00032018  _IOMFBGainEncoderCreate",
+            "block": {
+              "header": "/System/Library/PrivateFrameworks/IOMobileFramebuffer.framework/Versions/A/IOMobileFramebuffer [arm64e]:",
+              "header_line": 829079,
+              "global_block_number": 420,
+              "occurrence_of_path": 1,
+              "sha256": "fe68aaefa7a230f15f012792dead827ae7551b6b95422e72760ac366f75369ab"
+            },
+            "name": "_IOMFBGainEncoderCreate",
+            "offset": 204824,
+            "matches_actual_cached_image_trie": true
+          }
+        ]
+      },
+      {
+        "stub_address": 6712040720,
+        "stub_source": {
+          "source_file": {
+            "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.04",
+            "cache_uuid": "a6006830-f9e7-3750-952c-48b83e9ef648",
+            "header_sha256": "dab5fcf22f91db5e1954ad730f99e99ecbf2d7b56fdf8203aa7c19608210672c",
+            "file_size": 245760,
+            "mapping_offset": 568,
+            "mapping_count": 1,
+            "mapping_with_slide_offset": 624,
+            "mapping_with_slide_count": 1
+          },
+          "mapping": {
+            "address": 6711869440,
+            "size": 229376,
+            "file_offset": 0,
+            "slide_info_file_offset": 0,
+            "slide_info_file_size": 0,
+            "flags": 8,
+            "max_protection": 5,
+            "initial_protection": 5,
+            "index": 0
+          },
+          "vm_address": 6712040720,
+          "file_offset": 171280,
+          "size": 16
+        },
+        "stub_bytes_hex": "91fc289031e21791300240f9110a1fd7",
+        "instructions": [
+          "ADRP X17, slot@PAGE",
+          "ADD X17, X17, slot@PAGEOFF",
+          "LDR X16, [X17]",
+          "BRAA X16, X17"
+        ],
+        "slot_address": 8087311864,
+        "slot_source": {
+          "source_file": {
+            "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.25.dylddata",
+            "cache_uuid": "c191e072-a699-3796-8f02-d65cf6be4e1a",
+            "header_sha256": "906d6633c73691bcdad073ebec868cd775a46686f89f849f26ddea953fca0cb1",
+            "file_size": 220381184,
+            "mapping_offset": 568,
+            "mapping_count": 7,
+            "mapping_with_slide_offset": 960,
+            "mapping_with_slide_count": 7
+          },
+          "mapping": {
+            "address": 8086913024,
+            "size": 118112256,
+            "file_offset": 32440320,
+            "slide_info_file_offset": 219918568,
+            "slide_info_file_size": 14442,
+            "flags": 5,
+            "max_protection": 3,
+            "initial_protection": 1,
+            "index": 2
+          },
+          "vm_address": 8087311864,
+          "file_offset": 32839160,
+          "size": 8
+        },
+        "slot_bytes_hex": "8ce0ed3500001480",
+        "slot_raw_u64": 9229001537293770892,
+        "slide": {
+          "version": 5,
+          "page_size": 16384,
+          "page_starts_count": 7209,
+          "value_add": 6442450944,
+          "slide_info_file_offset": 219918568,
+          "page_index": 24,
+          "page_start_entry_file_offset": 219918640,
+          "page_start": 0,
+          "page_file_offset": 32833536,
+          "slot_page_offset": 5624,
+          "chain_node_count": 2048,
+          "slot_is_chain_member": true
+        },
+        "auth_metadata": {
+          "runtime_offset_34": 904781964,
+          "diversity": 0,
+          "address_diversity": 1,
+          "key_is_data": 0,
+          "next_stride_8": 1,
+          "authenticated": 1
+        },
+        "unslid_target": 7347232908,
+        "runtime_pac_authenticated": false,
+        "target_image": {
+          "image": {
+            "path": "/System/Library/PrivateFrameworks/IOMobileFramebuffer.framework/Versions/A/IOMobileFramebuffer",
+            "path_line": 3693,
+            "text_line": 3694,
+            "base": 7347027968,
+            "end": 7347321768
+          },
+          "mach_o_uuid": "6c5cada8-314d-35a1-a861-d45563c0cbea",
+          "header_source": {
+            "source_file": {
+              "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.13",
+              "cache_uuid": "bd37f1cc-2f4d-36ac-a2f1-2138c7c69897",
+              "header_sha256": "220faae95fa912dc797ca97304885933f8c90cc06a5a8ee45559b6756efc0dfc",
+              "file_size": 131301376,
+              "mapping_offset": 568,
+              "mapping_count": 1,
+              "mapping_with_slide_offset": 624,
+              "mapping_with_slide_count": 1
+            },
+            "mapping": {
+              "address": 7251951616,
+              "size": 131039232,
+              "file_offset": 0,
+              "slide_info_file_offset": 0,
+              "slide_info_file_size": 0,
+              "flags": 0,
+              "max_protection": 5,
+              "initial_protection": 5,
+              "index": 0
+            },
+            "vm_address": 7347027968,
+            "file_offset": 95076352,
+            "size": 32
+          },
+          "export_trie_source": {
+            "source_file": {
+              "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.81.dyldlinkedit",
+              "cache_uuid": "bd16d42a-7581-3082-bb8d-d85f62dba117",
+              "header_sha256": "23dc8db3850e41dc22f288173f551a133bd437c8d126eb147fd694ce577e6aa9",
+              "file_size": 1704968192,
+              "mapping_offset": 568,
+              "mapping_count": 2,
+              "mapping_with_slide_offset": 680,
+              "mapping_with_slide_count": 2
+            },
+            "mapping": {
+              "address": 12459802624,
+              "size": 1701625856,
+              "file_offset": 16384,
+              "slide_info_file_offset": 0,
+              "slide_info_file_size": 0,
+              "flags": 0,
+              "max_protection": 1,
+              "initial_protection": 1,
+              "index": 1
+            },
+            "vm_address": 12742644784,
+            "file_offset": 282858544,
+            "size": 5616
+          },
+          "export_trie_sha256": "751feef890d4873e1c603b341ced1298cf6b30ce824c1fe1d6c299dba24e70d1",
+          "export_command_file_offset": 282858544,
+          "export_command_size": 5616
+        },
+        "actual_exports": [
+          {
+            "name": "_IOMFBGainEncoderDestroy",
+            "flags": 0,
+            "offset": 204940,
+            "target": 7347232908,
+            "terminal_offset_in_trie": 369
+          }
+        ],
+        "captured_uuid_lines": [
+          1685
+        ],
+        "retained_raw_export_candidates": [
+          {
+            "line": 829101,
+            "raw_text": "        0x0003208C  _IOMFBGainEncoderDestroy",
+            "block": {
+              "header": "/System/Library/PrivateFrameworks/IOMobileFramebuffer.framework/Versions/A/IOMobileFramebuffer [arm64e]:",
+              "header_line": 829079,
+              "global_block_number": 420,
+              "occurrence_of_path": 1,
+              "sha256": "fe68aaefa7a230f15f012792dead827ae7551b6b95422e72760ac366f75369ab"
+            },
+            "name": "_IOMFBGainEncoderDestroy",
+            "offset": 204940,
+            "matches_actual_cached_image_trie": true
+          }
+        ]
+      },
+      {
+        "stub_address": 6712040736,
+        "stub_source": {
+          "source_file": {
+            "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.04",
+            "cache_uuid": "a6006830-f9e7-3750-952c-48b83e9ef648",
+            "header_sha256": "dab5fcf22f91db5e1954ad730f99e99ecbf2d7b56fdf8203aa7c19608210672c",
+            "file_size": 245760,
+            "mapping_offset": 568,
+            "mapping_count": 1,
+            "mapping_with_slide_offset": 624,
+            "mapping_with_slide_count": 1
+          },
+          "mapping": {
+            "address": 6711869440,
+            "size": 229376,
+            "file_offset": 0,
+            "slide_info_file_offset": 0,
+            "slide_info_file_size": 0,
+            "flags": 8,
+            "max_protection": 5,
+            "initial_protection": 5,
+            "index": 0
+          },
+          "vm_address": 6712040736,
+          "file_offset": 171296,
+          "size": 16
+        },
+        "stub_bytes_hex": "91fc289031021891300240f9110a1fd7",
+        "instructions": [
+          "ADRP X17, slot@PAGE",
+          "ADD X17, X17, slot@PAGEOFF",
+          "LDR X16, [X17]",
+          "BRAA X16, X17"
+        ],
+        "slot_address": 8087311872,
+        "slot_source": {
+          "source_file": {
+            "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.25.dylddata",
+            "cache_uuid": "c191e072-a699-3796-8f02-d65cf6be4e1a",
+            "header_sha256": "906d6633c73691bcdad073ebec868cd775a46686f89f849f26ddea953fca0cb1",
+            "file_size": 220381184,
+            "mapping_offset": 568,
+            "mapping_count": 7,
+            "mapping_with_slide_offset": 960,
+            "mapping_with_slide_count": 7
+          },
+          "mapping": {
+            "address": 8086913024,
+            "size": 118112256,
+            "file_offset": 32440320,
+            "slide_info_file_offset": 219918568,
+            "slide_info_file_size": 14442,
+            "flags": 5,
+            "max_protection": 3,
+            "initial_protection": 1,
+            "index": 2
+          },
+          "vm_address": 8087311872,
+          "file_offset": 32839168,
+          "size": 8
+        },
+        "slot_bytes_hex": "08e1ed3500001480",
+        "slot_raw_u64": 9229001537293771016,
+        "slide": {
+          "version": 5,
+          "page_size": 16384,
+          "page_starts_count": 7209,
+          "value_add": 6442450944,
+          "slide_info_file_offset": 219918568,
+          "page_index": 24,
+          "page_start_entry_file_offset": 219918640,
+          "page_start": 0,
+          "page_file_offset": 32833536,
+          "slot_page_offset": 5632,
+          "chain_node_count": 2048,
+          "slot_is_chain_member": true
+        },
+        "auth_metadata": {
+          "runtime_offset_34": 904782088,
+          "diversity": 0,
+          "address_diversity": 1,
+          "key_is_data": 0,
+          "next_stride_8": 1,
+          "authenticated": 1
+        },
+        "unslid_target": 7347233032,
+        "runtime_pac_authenticated": false,
+        "target_image": {
+          "image": {
+            "path": "/System/Library/PrivateFrameworks/IOMobileFramebuffer.framework/Versions/A/IOMobileFramebuffer",
+            "path_line": 3693,
+            "text_line": 3694,
+            "base": 7347027968,
+            "end": 7347321768
+          },
+          "mach_o_uuid": "6c5cada8-314d-35a1-a861-d45563c0cbea",
+          "header_source": {
+            "source_file": {
+              "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.13",
+              "cache_uuid": "bd37f1cc-2f4d-36ac-a2f1-2138c7c69897",
+              "header_sha256": "220faae95fa912dc797ca97304885933f8c90cc06a5a8ee45559b6756efc0dfc",
+              "file_size": 131301376,
+              "mapping_offset": 568,
+              "mapping_count": 1,
+              "mapping_with_slide_offset": 624,
+              "mapping_with_slide_count": 1
+            },
+            "mapping": {
+              "address": 7251951616,
+              "size": 131039232,
+              "file_offset": 0,
+              "slide_info_file_offset": 0,
+              "slide_info_file_size": 0,
+              "flags": 0,
+              "max_protection": 5,
+              "initial_protection": 5,
+              "index": 0
+            },
+            "vm_address": 7347027968,
+            "file_offset": 95076352,
+            "size": 32
+          },
+          "export_trie_source": {
+            "source_file": {
+              "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.81.dyldlinkedit",
+              "cache_uuid": "bd16d42a-7581-3082-bb8d-d85f62dba117",
+              "header_sha256": "23dc8db3850e41dc22f288173f551a133bd437c8d126eb147fd694ce577e6aa9",
+              "file_size": 1704968192,
+              "mapping_offset": 568,
+              "mapping_count": 2,
+              "mapping_with_slide_offset": 680,
+              "mapping_with_slide_count": 2
+            },
+            "mapping": {
+              "address": 12459802624,
+              "size": 1701625856,
+              "file_offset": 16384,
+              "slide_info_file_offset": 0,
+              "slide_info_file_size": 0,
+              "flags": 0,
+              "max_protection": 1,
+              "initial_protection": 1,
+              "index": 1
+            },
+            "vm_address": 12742644784,
+            "file_offset": 282858544,
+            "size": 5616
+          },
+          "export_trie_sha256": "751feef890d4873e1c603b341ced1298cf6b30ce824c1fe1d6c299dba24e70d1",
+          "export_command_file_offset": 282858544,
+          "export_command_size": 5616
+        },
+        "actual_exports": [
+          {
+            "name": "_IOMFBGainEncoderEmitRun",
+            "flags": 0,
+            "offset": 205064,
+            "target": 7347233032,
+            "terminal_offset_in_trie": 414
+          }
+        ],
+        "captured_uuid_lines": [
+          1685
+        ],
+        "retained_raw_export_candidates": [
+          {
+            "line": 829104,
+            "raw_text": "        0x00032108  _IOMFBGainEncoderEmitRun",
+            "block": {
+              "header": "/System/Library/PrivateFrameworks/IOMobileFramebuffer.framework/Versions/A/IOMobileFramebuffer [arm64e]:",
+              "header_line": 829079,
+              "global_block_number": 420,
+              "occurrence_of_path": 1,
+              "sha256": "fe68aaefa7a230f15f012792dead827ae7551b6b95422e72760ac366f75369ab"
+            },
+            "name": "_IOMFBGainEncoderEmitRun",
+            "offset": 205064,
+            "matches_actual_cached_image_trie": true
+          }
+        ]
+      },
+      {
+        "stub_address": 6712040752,
+        "stub_source": {
+          "source_file": {
+            "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.04",
+            "cache_uuid": "a6006830-f9e7-3750-952c-48b83e9ef648",
+            "header_sha256": "dab5fcf22f91db5e1954ad730f99e99ecbf2d7b56fdf8203aa7c19608210672c",
+            "file_size": 245760,
+            "mapping_offset": 568,
+            "mapping_count": 1,
+            "mapping_with_slide_offset": 624,
+            "mapping_with_slide_count": 1
+          },
+          "mapping": {
+            "address": 6711869440,
+            "size": 229376,
+            "file_offset": 0,
+            "slide_info_file_offset": 0,
+            "slide_info_file_size": 0,
+            "flags": 8,
+            "max_protection": 5,
+            "initial_protection": 5,
+            "index": 0
+          },
+          "vm_address": 6712040752,
+          "file_offset": 171312,
+          "size": 16
+        },
+        "stub_bytes_hex": "91fc289031221891300240f9110a1fd7",
+        "instructions": [
+          "ADRP X17, slot@PAGE",
+          "ADD X17, X17, slot@PAGEOFF",
+          "LDR X16, [X17]",
+          "BRAA X16, X17"
+        ],
+        "slot_address": 8087311880,
+        "slot_source": {
+          "source_file": {
+            "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.25.dylddata",
+            "cache_uuid": "c191e072-a699-3796-8f02-d65cf6be4e1a",
+            "header_sha256": "906d6633c73691bcdad073ebec868cd775a46686f89f849f26ddea953fca0cb1",
+            "file_size": 220381184,
+            "mapping_offset": 568,
+            "mapping_count": 7,
+            "mapping_with_slide_offset": 960,
+            "mapping_with_slide_count": 7
+          },
+          "mapping": {
+            "address": 8086913024,
+            "size": 118112256,
+            "file_offset": 32440320,
+            "slide_info_file_offset": 219918568,
+            "slide_info_file_size": 14442,
+            "flags": 5,
+            "max_protection": 3,
+            "initial_protection": 1,
+            "index": 2
+          },
+          "vm_address": 8087311880,
+          "file_offset": 32839176,
+          "size": 8
+        },
+        "slot_bytes_hex": "64e1ed3500001480",
+        "slot_raw_u64": 9229001537293771108,
+        "slide": {
+          "version": 5,
+          "page_size": 16384,
+          "page_starts_count": 7209,
+          "value_add": 6442450944,
+          "slide_info_file_offset": 219918568,
+          "page_index": 24,
+          "page_start_entry_file_offset": 219918640,
+          "page_start": 0,
+          "page_file_offset": 32833536,
+          "slot_page_offset": 5640,
+          "chain_node_count": 2048,
+          "slot_is_chain_member": true
+        },
+        "auth_metadata": {
+          "runtime_offset_34": 904782180,
+          "diversity": 0,
+          "address_diversity": 1,
+          "key_is_data": 0,
+          "next_stride_8": 1,
+          "authenticated": 1
+        },
+        "unslid_target": 7347233124,
+        "runtime_pac_authenticated": false,
+        "target_image": {
+          "image": {
+            "path": "/System/Library/PrivateFrameworks/IOMobileFramebuffer.framework/Versions/A/IOMobileFramebuffer",
+            "path_line": 3693,
+            "text_line": 3694,
+            "base": 7347027968,
+            "end": 7347321768
+          },
+          "mach_o_uuid": "6c5cada8-314d-35a1-a861-d45563c0cbea",
+          "header_source": {
+            "source_file": {
+              "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.13",
+              "cache_uuid": "bd37f1cc-2f4d-36ac-a2f1-2138c7c69897",
+              "header_sha256": "220faae95fa912dc797ca97304885933f8c90cc06a5a8ee45559b6756efc0dfc",
+              "file_size": 131301376,
+              "mapping_offset": 568,
+              "mapping_count": 1,
+              "mapping_with_slide_offset": 624,
+              "mapping_with_slide_count": 1
+            },
+            "mapping": {
+              "address": 7251951616,
+              "size": 131039232,
+              "file_offset": 0,
+              "slide_info_file_offset": 0,
+              "slide_info_file_size": 0,
+              "flags": 0,
+              "max_protection": 5,
+              "initial_protection": 5,
+              "index": 0
+            },
+            "vm_address": 7347027968,
+            "file_offset": 95076352,
+            "size": 32
+          },
+          "export_trie_source": {
+            "source_file": {
+              "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.81.dyldlinkedit",
+              "cache_uuid": "bd16d42a-7581-3082-bb8d-d85f62dba117",
+              "header_sha256": "23dc8db3850e41dc22f288173f551a133bd437c8d126eb147fd694ce577e6aa9",
+              "file_size": 1704968192,
+              "mapping_offset": 568,
+              "mapping_count": 2,
+              "mapping_with_slide_offset": 680,
+              "mapping_with_slide_count": 2
+            },
+            "mapping": {
+              "address": 12459802624,
+              "size": 1701625856,
+              "file_offset": 16384,
+              "slide_info_file_offset": 0,
+              "slide_info_file_size": 0,
+              "flags": 0,
+              "max_protection": 1,
+              "initial_protection": 1,
+              "index": 1
+            },
+            "vm_address": 12742644784,
+            "file_offset": 282858544,
+            "size": 5616
+          },
+          "export_trie_sha256": "751feef890d4873e1c603b341ced1298cf6b30ce824c1fe1d6c299dba24e70d1",
+          "export_command_file_offset": 282858544,
+          "export_command_size": 5616
+        },
+        "actual_exports": [
+          {
+            "name": "_IOMFBGainEncoderFinishEncoding",
+            "flags": 0,
+            "offset": 205156,
+            "target": 7347233124,
+            "terminal_offset_in_trie": 440
+          }
+        ],
+        "captured_uuid_lines": [
+          1685
+        ],
+        "retained_raw_export_candidates": [
+          {
+            "line": 829105,
+            "raw_text": "        0x00032164  _IOMFBGainEncoderFinishEncoding",
+            "block": {
+              "header": "/System/Library/PrivateFrameworks/IOMobileFramebuffer.framework/Versions/A/IOMobileFramebuffer [arm64e]:",
+              "header_line": 829079,
+              "global_block_number": 420,
+              "occurrence_of_path": 1,
+              "sha256": "fe68aaefa7a230f15f012792dead827ae7551b6b95422e72760ac366f75369ab"
+            },
+            "name": "_IOMFBGainEncoderFinishEncoding",
+            "offset": 205156,
+            "matches_actual_cached_image_trie": true
+          }
+        ]
+      },
+      {
+        "stub_address": 6712040768,
+        "stub_source": {
+          "source_file": {
+            "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.04",
+            "cache_uuid": "a6006830-f9e7-3750-952c-48b83e9ef648",
+            "header_sha256": "dab5fcf22f91db5e1954ad730f99e99ecbf2d7b56fdf8203aa7c19608210672c",
+            "file_size": 245760,
+            "mapping_offset": 568,
+            "mapping_count": 1,
+            "mapping_with_slide_offset": 624,
+            "mapping_with_slide_count": 1
+          },
+          "mapping": {
+            "address": 6711869440,
+            "size": 229376,
+            "file_offset": 0,
+            "slide_info_file_offset": 0,
+            "slide_info_file_size": 0,
+            "flags": 8,
+            "max_protection": 5,
+            "initial_protection": 5,
+            "index": 0
+          },
+          "vm_address": 6712040768,
+          "file_offset": 171328,
+          "size": 16
+        },
+        "stub_bytes_hex": "91fc289031421891300240f9110a1fd7",
+        "instructions": [
+          "ADRP X17, slot@PAGE",
+          "ADD X17, X17, slot@PAGEOFF",
+          "LDR X16, [X17]",
+          "BRAA X16, X17"
+        ],
+        "slot_address": 8087311888,
+        "slot_source": {
+          "source_file": {
+            "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.25.dylddata",
+            "cache_uuid": "c191e072-a699-3796-8f02-d65cf6be4e1a",
+            "header_sha256": "906d6633c73691bcdad073ebec868cd775a46686f89f849f26ddea953fca0cb1",
+            "file_size": 220381184,
+            "mapping_offset": 568,
+            "mapping_count": 7,
+            "mapping_with_slide_offset": 960,
+            "mapping_with_slide_count": 7
+          },
+          "mapping": {
+            "address": 8086913024,
+            "size": 118112256,
+            "file_offset": 32440320,
+            "slide_info_file_offset": 219918568,
+            "slide_info_file_size": 14442,
+            "flags": 5,
+            "max_protection": 3,
+            "initial_protection": 1,
+            "index": 2
+          },
+          "vm_address": 8087311888,
+          "file_offset": 32839184,
+          "size": 8
+        },
+        "slot_bytes_hex": "90e0ed3500001480",
+        "slot_raw_u64": 9229001537293770896,
+        "slide": {
+          "version": 5,
+          "page_size": 16384,
+          "page_starts_count": 7209,
+          "value_add": 6442450944,
+          "slide_info_file_offset": 219918568,
+          "page_index": 24,
+          "page_start_entry_file_offset": 219918640,
+          "page_start": 0,
+          "page_file_offset": 32833536,
+          "slot_page_offset": 5648,
+          "chain_node_count": 2048,
+          "slot_is_chain_member": true
+        },
+        "auth_metadata": {
+          "runtime_offset_34": 904781968,
+          "diversity": 0,
+          "address_diversity": 1,
+          "key_is_data": 0,
+          "next_stride_8": 1,
+          "authenticated": 1
+        },
+        "unslid_target": 7347232912,
+        "runtime_pac_authenticated": false,
+        "target_image": {
+          "image": {
+            "path": "/System/Library/PrivateFrameworks/IOMobileFramebuffer.framework/Versions/A/IOMobileFramebuffer",
+            "path_line": 3693,
+            "text_line": 3694,
+            "base": 7347027968,
+            "end": 7347321768
+          },
+          "mach_o_uuid": "6c5cada8-314d-35a1-a861-d45563c0cbea",
+          "header_source": {
+            "source_file": {
+              "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.13",
+              "cache_uuid": "bd37f1cc-2f4d-36ac-a2f1-2138c7c69897",
+              "header_sha256": "220faae95fa912dc797ca97304885933f8c90cc06a5a8ee45559b6756efc0dfc",
+              "file_size": 131301376,
+              "mapping_offset": 568,
+              "mapping_count": 1,
+              "mapping_with_slide_offset": 624,
+              "mapping_with_slide_count": 1
+            },
+            "mapping": {
+              "address": 7251951616,
+              "size": 131039232,
+              "file_offset": 0,
+              "slide_info_file_offset": 0,
+              "slide_info_file_size": 0,
+              "flags": 0,
+              "max_protection": 5,
+              "initial_protection": 5,
+              "index": 0
+            },
+            "vm_address": 7347027968,
+            "file_offset": 95076352,
+            "size": 32
+          },
+          "export_trie_source": {
+            "source_file": {
+              "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.81.dyldlinkedit",
+              "cache_uuid": "bd16d42a-7581-3082-bb8d-d85f62dba117",
+              "header_sha256": "23dc8db3850e41dc22f288173f551a133bd437c8d126eb147fd694ce577e6aa9",
+              "file_size": 1704968192,
+              "mapping_offset": 568,
+              "mapping_count": 2,
+              "mapping_with_slide_offset": 680,
+              "mapping_with_slide_count": 2
+            },
+            "mapping": {
+              "address": 12459802624,
+              "size": 1701625856,
+              "file_offset": 16384,
+              "slide_info_file_offset": 0,
+              "slide_info_file_size": 0,
+              "flags": 0,
+              "max_protection": 1,
+              "initial_protection": 1,
+              "index": 1
+            },
+            "vm_address": 12742644784,
+            "file_offset": 282858544,
+            "size": 5616
+          },
+          "export_trie_sha256": "751feef890d4873e1c603b341ced1298cf6b30ce824c1fe1d6c299dba24e70d1",
+          "export_command_file_offset": 282858544,
+          "export_command_size": 5616
+        },
+        "actual_exports": [
+          {
+            "name": "_IOMFBGainEncoderStartRow",
+            "flags": 0,
+            "offset": 204944,
+            "target": 7347232912,
+            "terminal_offset_in_trie": 452
+          }
+        ],
+        "captured_uuid_lines": [
+          1685
+        ],
+        "retained_raw_export_candidates": [
+          {
+            "line": 829107,
+            "raw_text": "        0x00032090  _IOMFBGainEncoderStartRow",
+            "block": {
+              "header": "/System/Library/PrivateFrameworks/IOMobileFramebuffer.framework/Versions/A/IOMobileFramebuffer [arm64e]:",
+              "header_line": 829079,
+              "global_block_number": 420,
+              "occurrence_of_path": 1,
+              "sha256": "fe68aaefa7a230f15f012792dead827ae7551b6b95422e72760ac366f75369ab"
+            },
+            "name": "_IOMFBGainEncoderStartRow",
+            "offset": 204944,
+            "matches_actual_cached_image_trie": true
+          }
+        ]
+      },
+      {
+        "stub_address": 6712040784,
+        "stub_source": {
+          "source_file": {
+            "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.04",
+            "cache_uuid": "a6006830-f9e7-3750-952c-48b83e9ef648",
+            "header_sha256": "dab5fcf22f91db5e1954ad730f99e99ecbf2d7b56fdf8203aa7c19608210672c",
+            "file_size": 245760,
+            "mapping_offset": 568,
+            "mapping_count": 1,
+            "mapping_with_slide_offset": 624,
+            "mapping_with_slide_count": 1
+          },
+          "mapping": {
+            "address": 6711869440,
+            "size": 229376,
+            "file_offset": 0,
+            "slide_info_file_offset": 0,
+            "slide_info_file_size": 0,
+            "flags": 8,
+            "max_protection": 5,
+            "initial_protection": 5,
+            "index": 0
+          },
+          "vm_address": 6712040784,
+          "file_offset": 171344,
+          "size": 16
+        },
+        "stub_bytes_hex": "91fc289031621891300240f9110a1fd7",
+        "instructions": [
+          "ADRP X17, slot@PAGE",
+          "ADD X17, X17, slot@PAGEOFF",
+          "LDR X16, [X17]",
+          "BRAA X16, X17"
+        ],
+        "slot_address": 8087311896,
+        "slot_source": {
+          "source_file": {
+            "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.25.dylddata",
+            "cache_uuid": "c191e072-a699-3796-8f02-d65cf6be4e1a",
+            "header_sha256": "906d6633c73691bcdad073ebec868cd775a46686f89f849f26ddea953fca0cb1",
+            "file_size": 220381184,
+            "mapping_offset": 568,
+            "mapping_count": 7,
+            "mapping_with_slide_offset": 960,
+            "mapping_with_slide_count": 7
+          },
+          "mapping": {
+            "address": 8086913024,
+            "size": 118112256,
+            "file_offset": 32440320,
+            "slide_info_file_offset": 219918568,
+            "slide_info_file_size": 14442,
+            "flags": 5,
+            "max_protection": 3,
+            "initial_protection": 1,
+            "index": 2
+          },
+          "vm_address": 8087311896,
+          "file_offset": 32839192,
+          "size": 8
+        },
+        "slot_bytes_hex": "38e4ed3500001480",
+        "slot_raw_u64": 9229001537293771832,
+        "slide": {
+          "version": 5,
+          "page_size": 16384,
+          "page_starts_count": 7209,
+          "value_add": 6442450944,
+          "slide_info_file_offset": 219918568,
+          "page_index": 24,
+          "page_start_entry_file_offset": 219918640,
+          "page_start": 0,
+          "page_file_offset": 32833536,
+          "slot_page_offset": 5656,
+          "chain_node_count": 2048,
+          "slot_is_chain_member": true
+        },
+        "auth_metadata": {
+          "runtime_offset_34": 904782904,
+          "diversity": 0,
+          "address_diversity": 1,
+          "key_is_data": 0,
+          "next_stride_8": 1,
+          "authenticated": 1
+        },
+        "unslid_target": 7347233848,
+        "runtime_pac_authenticated": false,
+        "target_image": {
+          "image": {
+            "path": "/System/Library/PrivateFrameworks/IOMobileFramebuffer.framework/Versions/A/IOMobileFramebuffer",
+            "path_line": 3693,
+            "text_line": 3694,
+            "base": 7347027968,
+            "end": 7347321768
+          },
+          "mach_o_uuid": "6c5cada8-314d-35a1-a861-d45563c0cbea",
+          "header_source": {
+            "source_file": {
+              "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.13",
+              "cache_uuid": "bd37f1cc-2f4d-36ac-a2f1-2138c7c69897",
+              "header_sha256": "220faae95fa912dc797ca97304885933f8c90cc06a5a8ee45559b6756efc0dfc",
+              "file_size": 131301376,
+              "mapping_offset": 568,
+              "mapping_count": 1,
+              "mapping_with_slide_offset": 624,
+              "mapping_with_slide_count": 1
+            },
+            "mapping": {
+              "address": 7251951616,
+              "size": 131039232,
+              "file_offset": 0,
+              "slide_info_file_offset": 0,
+              "slide_info_file_size": 0,
+              "flags": 0,
+              "max_protection": 5,
+              "initial_protection": 5,
+              "index": 0
+            },
+            "vm_address": 7347027968,
+            "file_offset": 95076352,
+            "size": 32
+          },
+          "export_trie_source": {
+            "source_file": {
+              "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.81.dyldlinkedit",
+              "cache_uuid": "bd16d42a-7581-3082-bb8d-d85f62dba117",
+              "header_sha256": "23dc8db3850e41dc22f288173f551a133bd437c8d126eb147fd694ce577e6aa9",
+              "file_size": 1704968192,
+              "mapping_offset": 568,
+              "mapping_count": 2,
+              "mapping_with_slide_offset": 680,
+              "mapping_with_slide_count": 2
+            },
+            "mapping": {
+              "address": 12459802624,
+              "size": 1701625856,
+              "file_offset": 16384,
+              "slide_info_file_offset": 0,
+              "slide_info_file_size": 0,
+              "flags": 0,
+              "max_protection": 1,
+              "initial_protection": 1,
+              "index": 1
+            },
+            "vm_address": 12742644784,
+            "file_offset": 282858544,
+            "size": 5616
+          },
+          "export_trie_sha256": "751feef890d4873e1c603b341ced1298cf6b30ce824c1fe1d6c299dba24e70d1",
+          "export_command_file_offset": 282858544,
+          "export_command_size": 5616
+        },
+        "actual_exports": [
+          {
+            "name": "_IOMFBGainMapRelease",
+            "flags": 0,
+            "offset": 205880,
+            "target": 7347233848,
+            "terminal_offset_in_trie": 566
+          }
+        ],
+        "captured_uuid_lines": [
+          1685
+        ],
+        "retained_raw_export_candidates": [
+          {
+            "line": 829110,
+            "raw_text": "        0x00032438  _IOMFBGainMapRelease",
+            "block": {
+              "header": "/System/Library/PrivateFrameworks/IOMobileFramebuffer.framework/Versions/A/IOMobileFramebuffer [arm64e]:",
+              "header_line": 829079,
+              "global_block_number": 420,
+              "occurrence_of_path": 1,
+              "sha256": "fe68aaefa7a230f15f012792dead827ae7551b6b95422e72760ac366f75369ab"
+            },
+            "name": "_IOMFBGainMapRelease",
+            "offset": 205880,
+            "matches_actual_cached_image_trie": true
+          }
+        ]
+      },
+      {
+        "stub_address": 6712035472,
+        "stub_source": {
+          "source_file": {
+            "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.04",
+            "cache_uuid": "a6006830-f9e7-3750-952c-48b83e9ef648",
+            "header_sha256": "dab5fcf22f91db5e1954ad730f99e99ecbf2d7b56fdf8203aa7c19608210672c",
+            "file_size": 245760,
+            "mapping_offset": 568,
+            "mapping_count": 1,
+            "mapping_with_slide_offset": 624,
+            "mapping_with_slide_count": 1
+          },
+          "mapping": {
+            "address": 6711869440,
+            "size": 229376,
+            "file_offset": 0,
+            "slide_info_file_offset": 0,
+            "slide_info_file_size": 0,
+            "flags": 8,
+            "max_protection": 5,
+            "initial_protection": 5,
+            "index": 0
+          },
+          "vm_address": 6712035472,
+          "file_offset": 166032,
+          "size": 16
+        },
+        "stub_bytes_hex": "91f9289031421f91300240f9110a1fd7",
+        "instructions": [
+          "ADRP X17, slot@PAGE",
+          "ADD X17, X17, slot@PAGEOFF",
+          "LDR X16, [X17]",
+          "BRAA X16, X17"
+        ],
+        "slot_address": 8086915024,
+        "slot_source": {
+          "source_file": {
+            "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.25.dylddata",
+            "cache_uuid": "c191e072-a699-3796-8f02-d65cf6be4e1a",
+            "header_sha256": "906d6633c73691bcdad073ebec868cd775a46686f89f849f26ddea953fca0cb1",
+            "file_size": 220381184,
+            "mapping_offset": 568,
+            "mapping_count": 7,
+            "mapping_with_slide_offset": 960,
+            "mapping_with_slide_count": 7
+          },
+          "mapping": {
+            "address": 8086913024,
+            "size": 118112256,
+            "file_offset": 32440320,
+            "slide_info_file_offset": 219918568,
+            "slide_info_file_size": 14442,
+            "flags": 5,
+            "max_protection": 3,
+            "initial_protection": 1,
+            "index": 2
+          },
+          "vm_address": 8086915024,
+          "file_offset": 32442320,
+          "size": 8
+        },
+        "slot_bytes_hex": "44d5601300001480",
+        "slot_raw_u64": 9229001536714102084,
+        "slide": {
+          "version": 5,
+          "page_size": 16384,
+          "page_starts_count": 7209,
+          "value_add": 6442450944,
+          "slide_info_file_offset": 219918568,
+          "page_index": 0,
+          "page_start_entry_file_offset": 219918592,
+          "page_start": 0,
+          "page_file_offset": 32440320,
+          "slot_page_offset": 2000,
+          "chain_node_count": 2048,
+          "slot_is_chain_member": true
+        },
+        "auth_metadata": {
+          "runtime_offset_34": 325113156,
+          "diversity": 0,
+          "address_diversity": 1,
+          "key_is_data": 0,
+          "next_stride_8": 1,
+          "authenticated": 1
+        },
+        "unslid_target": 6767564100,
+        "runtime_pac_authenticated": false,
+        "target_image": {
+          "image": {
+            "path": "/System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vImage.framework/Versions/A/vImage",
+            "path_line": 1452,
+            "text_line": 1453,
+            "base": 6767108096,
+            "end": 6771456156
+          },
+          "mach_o_uuid": "fa1c43ec-3d3c-3308-a255-dff2ea7c3a59",
+          "header_source": {
+            "source_file": {
+              "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.05",
+              "cache_uuid": "a50d3d66-11d2-3c72-8623-cb00e0b53c10",
+              "header_sha256": "a1f9227d492ae6a6667c43b060ef88f303e5960c85a5f110e1d29f80827ffede",
+              "file_size": 131301376,
+              "mapping_offset": 568,
+              "mapping_count": 1,
+              "mapping_with_slide_offset": 624,
+              "mapping_with_slide_count": 1
+            },
+            "mapping": {
+              "address": 6715080704,
+              "size": 131039232,
+              "file_offset": 0,
+              "slide_info_file_offset": 0,
+              "slide_info_file_size": 0,
+              "flags": 0,
+              "max_protection": 5,
+              "initial_protection": 5,
+              "index": 0
+            },
+            "vm_address": 6767108096,
+            "file_offset": 52027392,
+            "size": 32
+          },
+          "export_trie_source": {
+            "source_file": {
+              "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.81.dyldlinkedit",
+              "cache_uuid": "bd16d42a-7581-3082-bb8d-d85f62dba117",
+              "header_sha256": "23dc8db3850e41dc22f288173f551a133bd437c8d126eb147fd694ce577e6aa9",
+              "file_size": 1704968192,
+              "mapping_offset": 568,
+              "mapping_count": 2,
+              "mapping_with_slide_offset": 680,
+              "mapping_with_slide_count": 2
+            },
+            "mapping": {
+              "address": 12459802624,
+              "size": 1701625856,
+              "file_offset": 16384,
+              "slide_info_file_offset": 0,
+              "slide_info_file_size": 0,
+              "flags": 0,
+              "max_protection": 1,
+              "initial_protection": 1,
+              "index": 1
+            },
+            "vm_address": 12727747472,
+            "file_offset": 267961232,
+            "size": 16960
+          },
+          "export_trie_sha256": "c961f8e2848edceba6388af2c8b254f5eda6b2aba4cd291adb573102258173d0",
+          "export_command_file_offset": 267961232,
+          "export_command_size": 16960
+        },
+        "actual_exports": [
+          {
+            "name": "_vImageExtractChannel_ARGB8888",
+            "flags": 0,
+            "offset": 456004,
+            "target": 6767564100,
+            "terminal_offset_in_trie": 9350
+          }
+        ],
+        "captured_uuid_lines": [
+          79
+        ],
+        "retained_raw_export_candidates": [
+          {
+            "line": 350685,
+            "raw_text": "        0x0006F544  _vImageExtractChannel_ARGB8888",
+            "block": {
+              "header": "/System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vImage.framework/Versions/A/vImage [arm64e]:",
+              "header_line": 350259,
+              "global_block_number": 161,
+              "occurrence_of_path": 1,
+              "sha256": "af177d58eb402c9788355be5893c0bd2650a70be7b047dd4f7a7c7900667c957"
+            },
+            "name": "_vImageExtractChannel_ARGB8888",
+            "offset": 456004,
+            "matches_actual_cached_image_trie": true
+          }
+        ]
+      },
+      {
+        "stub_address": 6712044880,
+        "stub_source": {
+          "source_file": {
+            "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.04",
+            "cache_uuid": "a6006830-f9e7-3750-952c-48b83e9ef648",
+            "header_sha256": "dab5fcf22f91db5e1954ad730f99e99ecbf2d7b56fdf8203aa7c19608210672c",
+            "file_size": 245760,
+            "mapping_offset": 568,
+            "mapping_count": 1,
+            "mapping_with_slide_offset": 624,
+            "mapping_with_slide_count": 1
+          },
+          "mapping": {
+            "address": 6711869440,
+            "size": 229376,
+            "file_offset": 0,
+            "slide_info_file_offset": 0,
+            "slide_info_file_size": 0,
+            "flags": 8,
+            "max_protection": 5,
+            "initial_protection": 5,
+            "index": 0
+          },
+          "vm_address": 6712044880,
+          "file_offset": 175440,
+          "size": 16
+        },
+        "stub_bytes_hex": "71f928d031a22191300240f9110a1fd7",
+        "instructions": [
+          "ADRP X17, slot@PAGE",
+          "ADD X17, X17, slot@PAGEOFF",
+          "LDR X16, [X17]",
+          "BRAA X16, X17"
+        ],
+        "slot_address": 8086915176,
+        "slot_source": {
+          "source_file": {
+            "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.25.dylddata",
+            "cache_uuid": "c191e072-a699-3796-8f02-d65cf6be4e1a",
+            "header_sha256": "906d6633c73691bcdad073ebec868cd775a46686f89f849f26ddea953fca0cb1",
+            "file_size": 220381184,
+            "mapping_offset": 568,
+            "mapping_count": 7,
+            "mapping_with_slide_offset": 960,
+            "mapping_with_slide_count": 7
+          },
+          "mapping": {
+            "address": 8086913024,
+            "size": 118112256,
+            "file_offset": 32440320,
+            "slide_info_file_offset": 219918568,
+            "slide_info_file_size": 14442,
+            "flags": 5,
+            "max_protection": 3,
+            "initial_protection": 1,
+            "index": 2
+          },
+          "vm_address": 8086915176,
+          "file_offset": 32442472,
+          "size": 8
+        },
+        "slot_bytes_hex": "10c16c1300001480",
+        "slot_raw_u64": 9229001536714883344,
+        "slide": {
+          "version": 5,
+          "page_size": 16384,
+          "page_starts_count": 7209,
+          "value_add": 6442450944,
+          "slide_info_file_offset": 219918568,
+          "page_index": 0,
+          "page_start_entry_file_offset": 219918592,
+          "page_start": 0,
+          "page_file_offset": 32440320,
+          "slot_page_offset": 2152,
+          "chain_node_count": 2048,
+          "slot_is_chain_member": true
+        },
+        "auth_metadata": {
+          "runtime_offset_34": 325894416,
+          "diversity": 0,
+          "address_diversity": 1,
+          "key_is_data": 0,
+          "next_stride_8": 1,
+          "authenticated": 1
+        },
+        "unslid_target": 6768345360,
+        "runtime_pac_authenticated": false,
+        "target_image": {
+          "image": {
+            "path": "/System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vImage.framework/Versions/A/vImage",
+            "path_line": 1452,
+            "text_line": 1453,
+            "base": 6767108096,
+            "end": 6771456156
+          },
+          "mach_o_uuid": "fa1c43ec-3d3c-3308-a255-dff2ea7c3a59",
+          "header_source": {
+            "source_file": {
+              "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.05",
+              "cache_uuid": "a50d3d66-11d2-3c72-8623-cb00e0b53c10",
+              "header_sha256": "a1f9227d492ae6a6667c43b060ef88f303e5960c85a5f110e1d29f80827ffede",
+              "file_size": 131301376,
+              "mapping_offset": 568,
+              "mapping_count": 1,
+              "mapping_with_slide_offset": 624,
+              "mapping_with_slide_count": 1
+            },
+            "mapping": {
+              "address": 6715080704,
+              "size": 131039232,
+              "file_offset": 0,
+              "slide_info_file_offset": 0,
+              "slide_info_file_size": 0,
+              "flags": 0,
+              "max_protection": 5,
+              "initial_protection": 5,
+              "index": 0
+            },
+            "vm_address": 6767108096,
+            "file_offset": 52027392,
+            "size": 32
+          },
+          "export_trie_source": {
+            "source_file": {
+              "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.81.dyldlinkedit",
+              "cache_uuid": "bd16d42a-7581-3082-bb8d-d85f62dba117",
+              "header_sha256": "23dc8db3850e41dc22f288173f551a133bd437c8d126eb147fd694ce577e6aa9",
+              "file_size": 1704968192,
+              "mapping_offset": 568,
+              "mapping_count": 2,
+              "mapping_with_slide_offset": 680,
+              "mapping_with_slide_count": 2
+            },
+            "mapping": {
+              "address": 12459802624,
+              "size": 1701625856,
+              "file_offset": 16384,
+              "slide_info_file_offset": 0,
+              "slide_info_file_size": 0,
+              "flags": 0,
+              "max_protection": 1,
+              "initial_protection": 1,
+              "index": 1
+            },
+            "vm_address": 12727747472,
+            "file_offset": 267961232,
+            "size": 16960
+          },
+          "export_trie_sha256": "c961f8e2848edceba6388af2c8b254f5eda6b2aba4cd291adb573102258173d0",
+          "export_command_file_offset": 267961232,
+          "export_command_size": 16960
+        },
+        "actual_exports": [
+          {
+            "name": "_vImageHistogramCalculation_Planar8",
+            "flags": 0,
+            "offset": 1237264,
+            "target": 6768345360,
+            "terminal_offset_in_trie": 11086
+          }
+        ],
+        "captured_uuid_lines": [
+          79
+        ],
+        "retained_raw_export_candidates": [
+          {
+            "line": 350752,
+            "raw_text": "        0x0012E110  _vImageHistogramCalculation_Planar8",
+            "block": {
+              "header": "/System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vImage.framework/Versions/A/vImage [arm64e]:",
+              "header_line": 350259,
+              "global_block_number": 161,
+              "occurrence_of_path": 1,
+              "sha256": "af177d58eb402c9788355be5893c0bd2650a70be7b047dd4f7a7c7900667c957"
+            },
+            "name": "_vImageHistogramCalculation_Planar8",
+            "offset": 1237264,
+            "matches_actual_cached_image_trie": true
+          }
+        ]
+      },
+      {
+        "stub_address": 6712041936,
+        "stub_source": {
+          "source_file": {
+            "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.04",
+            "cache_uuid": "a6006830-f9e7-3750-952c-48b83e9ef648",
+            "header_sha256": "dab5fcf22f91db5e1954ad730f99e99ecbf2d7b56fdf8203aa7c19608210672c",
+            "file_size": 245760,
+            "mapping_offset": 568,
+            "mapping_count": 1,
+            "mapping_with_slide_offset": 624,
+            "mapping_with_slide_count": 1
+          },
+          "mapping": {
+            "address": 6711869440,
+            "size": 229376,
+            "file_offset": 0,
+            "slide_info_file_offset": 0,
+            "slide_info_file_size": 0,
+            "flags": 8,
+            "max_protection": 5,
+            "initial_protection": 5,
+            "index": 0
+          },
+          "vm_address": 6712041936,
+          "file_offset": 172496,
+          "size": 16
+        },
+        "stub_bytes_hex": "71fc28f031e22191300240f9110a1fd7",
+        "instructions": [
+          "ADRP X17, slot@PAGE",
+          "ADD X17, X17, slot@PAGEOFF",
+          "LDR X16, [X17]",
+          "BRAA X16, X17"
+        ],
+        "slot_address": 8087312504,
+        "slot_source": {
+          "source_file": {
+            "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.25.dylddata",
+            "cache_uuid": "c191e072-a699-3796-8f02-d65cf6be4e1a",
+            "header_sha256": "906d6633c73691bcdad073ebec868cd775a46686f89f849f26ddea953fca0cb1",
+            "file_size": 220381184,
+            "mapping_offset": 568,
+            "mapping_count": 7,
+            "mapping_with_slide_offset": 960,
+            "mapping_with_slide_count": 7
+          },
+          "mapping": {
+            "address": 8086913024,
+            "size": 118112256,
+            "file_offset": 32440320,
+            "slide_info_file_offset": 219918568,
+            "slide_info_file_size": 14442,
+            "flags": 5,
+            "max_protection": 3,
+            "initial_protection": 1,
+            "index": 2
+          },
+          "vm_address": 8087312504,
+          "file_offset": 32839800,
+          "size": 8
+        },
+        "slot_bytes_hex": "a8e4ed3500001480",
+        "slot_raw_u64": 9229001537293771944,
+        "slide": {
+          "version": 5,
+          "page_size": 16384,
+          "page_starts_count": 7209,
+          "value_add": 6442450944,
+          "slide_info_file_offset": 219918568,
+          "page_index": 24,
+          "page_start_entry_file_offset": 219918640,
+          "page_start": 0,
+          "page_file_offset": 32833536,
+          "slot_page_offset": 6264,
+          "chain_node_count": 2048,
+          "slot_is_chain_member": true
+        },
+        "auth_metadata": {
+          "runtime_offset_34": 904783016,
+          "diversity": 0,
+          "address_diversity": 1,
+          "key_is_data": 0,
+          "next_stride_8": 1,
+          "authenticated": 1
+        },
+        "unslid_target": 7347233960,
+        "runtime_pac_authenticated": false,
+        "target_image": {
+          "image": {
+            "path": "/System/Library/PrivateFrameworks/IOMobileFramebuffer.framework/Versions/A/IOMobileFramebuffer",
+            "path_line": 3693,
+            "text_line": 3694,
+            "base": 7347027968,
+            "end": 7347321768
+          },
+          "mach_o_uuid": "6c5cada8-314d-35a1-a861-d45563c0cbea",
+          "header_source": {
+            "source_file": {
+              "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.13",
+              "cache_uuid": "bd37f1cc-2f4d-36ac-a2f1-2138c7c69897",
+              "header_sha256": "220faae95fa912dc797ca97304885933f8c90cc06a5a8ee45559b6756efc0dfc",
+              "file_size": 131301376,
+              "mapping_offset": 568,
+              "mapping_count": 1,
+              "mapping_with_slide_offset": 624,
+              "mapping_with_slide_count": 1
+            },
+            "mapping": {
+              "address": 7251951616,
+              "size": 131039232,
+              "file_offset": 0,
+              "slide_info_file_offset": 0,
+              "slide_info_file_size": 0,
+              "flags": 0,
+              "max_protection": 5,
+              "initial_protection": 5,
+              "index": 0
+            },
+            "vm_address": 7347027968,
+            "file_offset": 95076352,
+            "size": 32
+          },
+          "export_trie_source": {
+            "source_file": {
+              "path": "/System/Volumes/Preboot/Cryptexes/OS/System/Library/dyld/dyld_shared_cache_arm64e.81.dyldlinkedit",
+              "cache_uuid": "bd16d42a-7581-3082-bb8d-d85f62dba117",
+              "header_sha256": "23dc8db3850e41dc22f288173f551a133bd437c8d126eb147fd694ce577e6aa9",
+              "file_size": 1704968192,
+              "mapping_offset": 568,
+              "mapping_count": 2,
+              "mapping_with_slide_offset": 680,
+              "mapping_with_slide_count": 2
+            },
+            "mapping": {
+              "address": 12459802624,
+              "size": 1701625856,
+              "file_offset": 16384,
+              "slide_info_file_offset": 0,
+              "slide_info_file_size": 0,
+              "flags": 0,
+              "max_protection": 1,
+              "initial_protection": 1,
+              "index": 1
+            },
+            "vm_address": 12742644784,
+            "file_offset": 282858544,
+            "size": 5616
+          },
+          "export_trie_sha256": "751feef890d4873e1c603b341ced1298cf6b30ce824c1fe1d6c299dba24e70d1",
+          "export_command_file_offset": 282858544,
+          "export_command_size": 5616
+        },
+        "actual_exports": [
+          {
+            "name": "_IOMobileFramebufferSwapSetGainMap",
+            "flags": 0,
+            "offset": 205992,
+            "target": 7347233960,
+            "terminal_offset_in_trie": 4440
+          }
+        ],
+        "captured_uuid_lines": [
+          1685
+        ],
+        "retained_raw_export_candidates": [
+          {
+            "line": 829286,
+            "raw_text": "        0x000324A8  _IOMobileFramebufferSwapSetGainMap",
+            "block": {
+              "header": "/System/Library/PrivateFrameworks/IOMobileFramebuffer.framework/Versions/A/IOMobileFramebuffer [arm64e]:",
+              "header_line": 829079,
+              "global_block_number": 420,
+              "occurrence_of_path": 1,
+              "sha256": "fe68aaefa7a230f15f012792dead827ae7551b6b95422e72760ac366f75369ab"
+            },
+            "name": "_IOMobileFramebufferSwapSetGainMap",
+            "offset": 205992,
+            "matches_actual_cached_image_trie": true
+          }
+        ]
+      }
+    ]
+  },
+  "summary": {
+    "old_generated_bodies": 9,
+    "new_generated_bodies": 81,
+    "new_whole_assembly_bodies_read": 47,
+    "new_partial_or_sample_bodies_read": 11
+  },
+  "script_sha256": "5ec8f8056f1634922dc402bcb6a3d5a80c5ace39daa876723ea93bdb4c48dd73"
+}

@@ -1,0 +1,570 @@
+image: QuartzCore
+old: __ZN2CA3OGL2SW21uneven_circle_samplerILb0ELb1EEEvPKNS1_11SamplerDataEjPjj @ 0x18defbd2c size 1016
+new: __ZN2CA3OGL2SW21uneven_circle_samplerILb0ELb1EEEvPKNS1_11SamplerDataEjPjj @ 0x18df00d2c size 1016
+kind: data-layout token_delta: 12
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -68,8 +68,8 @@
+ 1e3b2100
+ 1e28cf68
+-bd4ad12a
+-bd4ad54b
++bd4b512a
++bd4b554b
+ 1f0b290a
+-bd4ad96b
++bd4b596b
+ 1f082d4a
+ ["LOAD", 3175088139, ["CONST", "__const", "cf4ea2bf"]]
+@@ -116,8 +116,8 @@
+ 1e3b2100
+ 1e28cf68
+-bd4ad12a
+-bd4ad54b
++bd4b512a
++bd4b554b
+ 1f0b290a
+-bd4ad96b
++bd4b596b
+ 1f082d4a
+ ["LOAD", 3175088139, ["CONST", "__const", "cf4ea2bf"]]
+@@ -165,8 +165,8 @@
+ 1e3b23e0
+ 1e3fcf7f
+-bd4ad129
+-bd4ad54a
++bd4b5129
++bd4b554a
+ 1f0a27e9
+-bd4ad96a
++bd4b596a
+ 1f1f2929
+ ["LOAD", 3175088138, ["CONST", "__const", "cf4ea2bf"]]
+@@ -211,8 +211,8 @@
+ 1e3b23c0
+ 1e3ecf7e
+-bd4ad128
+-bd4ad549
++bd4b5128
++bd4b5549
+ 1f0923c8
+-bd4ad969
++bd4b5969
+ 1f1e2508
+ ["LOAD", 3175088137, ["CONST", "__const", "cf4ea2bf"]]
+
+== 26B5112a disassembly (extracted Binaries/QuartzCore) ==
+000000018defbd2c <__ZN2CA3OGL2SW21uneven_circle_samplerILb0ELb1EEEvPKNS1_11SamplerDataEjPjj>:
+18defbd2c:     	ldr	w9, [x0, #0x8]
+18defbd30:     	ldr	x10, [x0, #0x68]
+18defbd34:     	add	x11, x9, x9, lsl #1
+18defbd38:     	add	x8, x10, x11, lsl #4
+18defbd3c:     	cbz	w1, 0x18defc120 <__ZN2CA3OGL2SW21uneven_circle_samplerILb0ELb1EEEvPKNS1_11SamplerDataEjPjj+0x3f4>
+18defbd40:     	stp	d11, d10, [sp, #-0x20]!
+18defbd44:     	stp	d9, d8, [sp, #0x10]
+18defbd48:     	lsl	w9, w9, #1
+18defbd4c:     	ldp	x11, x10, [x0, #0x10]
+18defbd50:     	add	x10, x10, #0x20
+18defbd54:     	ubfiz	x12, x9, #2, #32
+18defbd58:     	ldp	x14, x13, [x0, #0x20]
+18defbd5c:     	add	x13, x13, #0x20
+18defbd60:     	ldr	d0, [x13, x12]
+18defbd64:     	ldp	d1, d2, [x8]
+18defbd68:     	ldr	d3, [x10, x12]
+18defbd6c:     	ldp	d4, d5, [x8, #0x10]
+18defbd70:     	fmov.2s	v6, #1.00000000
+18defbd74:     	fdiv.2s	v7, v6, v1
+18defbd78:     	fdiv.2s	v16, v6, v2
+18defbd7c:     	fdiv.2s	v17, v6, v4
+18defbd80:     	fdiv.2s	v18, v6, v5
+18defbd84:     	add	x8, x14, #0x20
+18defbd88:     	lsl	x9, x9, #2
+18defbd8c:     	ldr	d19, [x8, x9]
+18defbd90:     	add	x8, x11, #0x20
+18defbd94:     	ldr	d20, [x8, x9]
+18defbd98:     	fabs.2s	v21, v3
+18defbd9c:     	mov	s22, v4[1]
+18defbda0:     	mov	s23, v2[1]
+18defbda4:     	mov	s24, v1[1]
+18defbda8:     	fmov.2s	v25, #-1.00000000
+18defbdac:     	movi	d26, #0000000000000000
+18defbdb0:     	fmov	s27, #1.00000000
+18defbdb4:     	mov	w8, #0x1010101          ; =16843009
+18defbdb8:     	adrp	x9, 0x18e113000 <_hash.asso_values+0x1994>
+18defbdbc:     	adrp	x10, 0x18e113000 <_hash.asso_values+0x1994>
+18defbdc0:     	adrp	x11, 0x18e113000 <_hash.asso_values+0x1994>
+18defbdc4:     	adrp	x12, 0x18e113000 <_hash.asso_values+0x1994>
+18defbdc8:     	adrp	x13, 0x18e113000 <_hash.asso_values+0x1994>
+18defbdcc:     	fmov	s28, #0.50000000
+18defbdd0:     	mov	w14, #0x437f0000        ; =1132396544
+18defbdd4:     	mov	w15, #0xff              ; =255
+18defbdd8:     	fabs.2s	v29, v19
+18defbddc:     	fadd.2s	v29, v29, v21
+18defbde0:     	fsub.2s	v30, v6, v20
+18defbde4:     	fmul.2s	v31, v29, v7
+18defbde8:     	fminnm	s31, s1, s31
+18defbdec:     	zip2.2s	v8, v29, v7
+18defbdf0:     	fmul.s	s8, s8, v8[1]
+18defbdf4:     	fminnm	s8, s24, s8
+18defbdf8:     	fcmp	s31, s8
+18defbdfc:     	fcsel	s31, s31, s8, gt
+18defbe00:     	mov.16b	v8, v20
+18defbe04:     	mov.s	v8[1], v30[1]
+18defbe08:     	mov.16b	v9, v25
+18defbe0c:     	fmla.2s	v9, v7, v8
+18defbe10:     	fminnm.2s	v8, v9, v26
+18defbe14:     	fmul.2s	v9, v8, v8
+18defbe18:     	faddp.2s	s9, v9
+18defbe1c:     	fsub	s10, s27, s31
+18defbe20:     	fcmp	s9, s10
+18defbe24:     	b.pl	0x18defbe30 <__ZN2CA3OGL2SW21uneven_circle_samplerILb0ELb1EEEvPKNS1_11SamplerDataEjPjj+0x104>
+18defbe28:     	mov	w16, #0xff              ; =255
+18defbe2c:     	b	0x18defbeac <__ZN2CA3OGL2SW21uneven_circle_samplerILb0ELb1EEEvPKNS1_11SamplerDataEjPjj+0x180>
+18defbe30:     	mov	s10, v8[1]
+18defbe34:     	fabs	s10, s10
+18defbe38:     	fabs	s8, s8
+18defbe3c:     	fsqrt	s9, s9
+18defbe40:     	fmaxnm	s11, s8, s10
+18defbe44:     	fminnm	s8, s8, s10
+18defbe48:     	fdiv	s8, s8, s11
+18defbe4c:     	fcmp	s8, s27
+18defbe50:     	fcsel	s8, s27, s8, gt
+18defbe54:     	ldr	s10, [x9, #0xad0]
+18defbe58:     	ldr	s11, [x10, #0xad4]
+18defbe5c:     	fmadd	s10, s8, s11, s10
+18defbe60:     	ldr	s11, [x11, #0xad8]
+18defbe64:     	fmadd	s10, s10, s8, s11
+18defbe68:     	ldr	s11, [x12, #0xadc]
+18defbe6c:     	fmadd	s10, s10, s8, s11
+18defbe70:     	ldr	s11, [x13, #0xae0]
+18defbe74:     	fmadd	s10, s10, s8, s11
+18defbe78:     	fmul	s8, s8, s8
+18defbe7c:     	fmadd	s8, s8, s10, s27
+18defbe80:     	fdiv	s8, s27, s8
+18defbe84:     	fnmsub	s9, s31, s28, s9
+18defbe88:     	fadd	s8, s9, s8
+18defbe8c:     	fmov	s9, w14
+18defbe90:     	fmul	s8, s8, s9
+18defbe94:     	fdiv	s31, s8, s31
+18defbe98:     	fadd	s31, s31, s28
+18defbe9c:     	fcvtzs	w16, s31
+18defbea0:     	bic	w16, w16, w16, asr #31
+18defbea4:     	cmp	w16, #0xff
+18defbea8:     	csel	w16, w16, w15, lt
+18defbeac:     	mov.16b	v31, v25
+18defbeb0:     	fmla.2s	v31, v16, v30
+18defbeb4:     	fminnm.2s	v8, v31, v26
+18defbeb8:     	fmul.2s	v31, v29, v16
+18defbebc:     	fminnm	s31, s2, s31
+18defbec0:     	zip2.2s	v9, v29, v16
+18defbec4:     	fmul.s	s9, s9, v9[1]
+18defbec8:     	fminnm	s9, s23, s9
+18defbecc:     	fcmp	s31, s9
+18defbed0:     	fcsel	s31, s31, s9, gt
+18defbed4:     	fmul.2s	v9, v8, v8
+18defbed8:     	faddp.2s	s9, v9
+18defbedc:     	fsub	s10, s27, s31
+18defbee0:     	fcmp	s9, s10
+18defbee4:     	b.pl	0x18defbef0 <__ZN2CA3OGL2SW21uneven_circle_samplerILb0ELb1EEEvPKNS1_11SamplerDataEjPjj+0x1c4>
+18defbee8:     	mov	w17, #0xff              ; =255
+18defbeec:     	b	0x18defbf6c <__ZN2CA3OGL2SW21uneven_circle_samplerILb0ELb1EEEvPKNS1_11SamplerDataEjPjj+0x240>
+18defbef0:     	mov	s10, v8[1]
+18defbef4:     	fabs	s10, s10
+18defbef8:     	fabs	s8, s8
+18defbefc:     	fsqrt	s9, s9
+18defbf00:     	fmaxnm	s11, s8, s10
+18defbf04:     	fminnm	s8, s8, s10
+18defbf08:     	fdiv	s8, s8, s11
+18defbf0c:     	fcmp	s8, s27
+18defbf10:     	fcsel	s8, s27, s8, gt
+18defbf14:     	ldr	s10, [x9, #0xad0]
+18defbf18:     	ldr	s11, [x10, #0xad4]
+18defbf1c:     	fmadd	s10, s8, s11, s10
+18defbf20:     	ldr	s11, [x11, #0xad8]
+18defbf24:     	fmadd	s10, s10, s8, s11
+18defbf28:     	ldr	s11, [x12, #0xadc]
+18defbf2c:     	fmadd	s10, s10, s8, s11
+18defbf30:     	ldr	s11, [x13, #0xae0]
+18defbf34:     	fmadd	s10, s10, s8, s11
+18defbf38:     	fmul	s8, s8, s8
+18defbf3c:     	fmadd	s8, s8, s10, s27
+18defbf40:     	fdiv	s8, s27, s8
+18defbf44:     	fnmsub	s9, s31, s28, s9
+18defbf48:     	fadd	s8, s9, s8
+18defbf4c:     	fmov	s9, w14
+18defbf50:     	fmul	s8, s8, s9
+18defbf54:     	fdiv	s31, s8, s31
+18defbf58:     	fadd	s31, s31, s28
+18defbf5c:     	fcvtzs	w17, s31
+18defbf60:     	bic	w17, w17, w17, asr #31
+18defbf64:     	cmp	w17, #0xff
+18defbf68:     	csel	w17, w17, w15, lt
+18defbf6c:     	mov.s	v30[1], v20[1]
+18defbf70:     	mov.16b	v31, v25
+18defbf74:     	fmla.2s	v31, v17, v30
+18defbf78:     	fminnm.2s	v31, v31, v26
+18defbf7c:     	fmul.2s	v30, v29, v17
+18defbf80:     	fminnm	s30, s4, s30
+18defbf84:     	zip2.2s	v8, v29, v17
+18defbf88:     	fmul.s	s8, s8, v8[1]
+18defbf8c:     	fminnm	s8, s22, s8
+18defbf90:     	fcmp	s30, s8
+18defbf94:     	fcsel	s30, s30, s8, gt
+18defbf98:     	fmul.2s	v8, v31, v31
+18defbf9c:     	faddp.2s	s8, v8
+18defbfa0:     	fsub	s9, s27, s30
+18defbfa4:     	fcmp	s8, s9
+18defbfa8:     	b.pl	0x18defbfb4 <__ZN2CA3OGL2SW21uneven_circle_samplerILb0ELb1EEEvPKNS1_11SamplerDataEjPjj+0x288>
+18defbfac:     	mov	w0, #0xff               ; =255
+18defbfb0:     	b	0x18defc030 <__ZN2CA3OGL2SW21uneven_circle_samplerILb0ELb1EEEvPKNS1_11SamplerDataEjPjj+0x304>
+18defbfb4:     	mov	s9, v31[1]
+18defbfb8:     	fabs	s9, s9
+18defbfbc:     	fabs	s31, s31
+18defbfc0:     	fsqrt	s8, s8
+18defbfc4:     	fmaxnm	s10, s31, s9
+18defbfc8:     	fminnm	s31, s31, s9
+18defbfcc:     	fdiv	s31, s31, s10
+18defbfd0:     	fcmp	s31, s27
+18defbfd4:     	fcsel	s31, s27, s31, gt
+18defbfd8:     	ldr	s9, [x9, #0xad0]
+18defbfdc:     	ldr	s10, [x10, #0xad4]
+18defbfe0:     	fmadd	s9, s31, s10, s9
+18defbfe4:     	ldr	s10, [x11, #0xad8]
+18defbfe8:     	fmadd	s9, s9, s31, s10
+18defbfec:     	ldr	s10, [x12, #0xadc]
+18defbff0:     	fmadd	s9, s9, s31, s10
+18defbff4:     	ldr	s10, [x13, #0xae0]
+18defbff8:     	fmadd	s9, s9, s31, s10
+18defbffc:     	fmul	s31, s31, s31
+18defc000:     	fmadd	s31, s31, s9, s27
+18defc004:     	fdiv	s31, s27, s31
+18defc008:     	fnmsub	s8, s30, s28, s8
+18defc00c:     	fadd	s31, s8, s31
+18defc010:     	fmov	s8, w14
+18defc014:     	fmul	s31, s31, s8
+18defc018:     	fdiv	s30, s31, s30
+18defc01c:     	fadd	s30, s30, s28
+18defc020:     	fcvtzs	w0, s30
+18defc024:     	bic	w0, w0, w0, asr #31
+18defc028:     	cmp	w0, #0xff
+18defc02c:     	csel	w0, w0, w15, lt
+18defc030:     	mov.16b	v30, v25
+18defc034:     	fmla.2s	v30, v18, v20
+18defc038:     	fminnm.2s	v30, v30, v26
+18defc03c:     	fmul.2s	v29, v29, v18
+18defc040:     	fminnm.2s	v29, v5, v29
+18defc044:     	mov	s31, v29[1]
+18defc048:     	fcmp	s29, s31
+18defc04c:     	fcsel	s29, s29, s31, gt
+18defc050:     	fmul.2s	v31, v30, v30
+18defc054:     	faddp.2s	s31, v31
+18defc058:     	fsub	s8, s27, s29
+18defc05c:     	fcmp	s31, s8
+18defc060:     	b.pl	0x18defc06c <__ZN2CA3OGL2SW21uneven_circle_samplerILb0ELb1EEEvPKNS1_11SamplerDataEjPjj+0x340>
+18defc064:     	mov	w3, #0xff               ; =255
+18defc068:     	b	0x18defc0e8 <__ZN2CA3OGL2SW21uneven_circle_samplerILb0ELb1EEEvPKNS1_11SamplerDataEjPjj+0x3bc>
+18defc06c:     	mov	s8, v30[1]
+18defc070:     	fabs	s8, s8
+18defc074:     	fabs	s30, s30
+18defc078:     	fsqrt	s31, s31
+18defc07c:     	fmaxnm	s9, s30, s8
+18defc080:     	fminnm	s30, s30, s8
+18defc084:     	fdiv	s30, s30, s9
+18defc088:     	fcmp	s30, s27
+18defc08c:     	fcsel	s30, s27, s30, gt
+18defc090:     	ldr	s8, [x9, #0xad0]
+18defc094:     	ldr	s9, [x10, #0xad4]
+18defc098:     	fmadd	s8, s30, s9, s8
+18defc09c:     	ldr	s9, [x11, #0xad8]
+18defc0a0:     	fmadd	s8, s8, s30, s9
+18defc0a4:     	ldr	s9, [x12, #0xadc]
+18defc0a8:     	fmadd	s8, s8, s30, s9
+18defc0ac:     	ldr	s9, [x13, #0xae0]
+18defc0b0:     	fmadd	s8, s8, s30, s9
+18defc0b4:     	fmul	s30, s30, s30
+18defc0b8:     	fmadd	s30, s30, s8, s27
+18defc0bc:     	fdiv	s30, s27, s30
+18defc0c0:     	fnmsub	s31, s29, s28, s31
+18defc0c4:     	fadd	s30, s31, s30
+18defc0c8:     	fmov	s31, w14
+18defc0cc:     	fmul	s30, s30, s31
+18defc0d0:     	fdiv	s29, s30, s29
+18defc0d4:     	fadd	s29, s29, s28
+18defc0d8:     	fcvtzs	w3, s29
+18defc0dc:     	bic	w3, w3, w3, asr #31
+18defc0e0:     	cmp	w3, #0xff
+18defc0e4:     	csel	w3, w3, w15, lt
+18defc0e8:     	cmp	w16, w17
+18defc0ec:     	csel	w16, w16, w17, lo
+18defc0f0:     	cmp	w0, w3
+18defc0f4:     	csel	w17, w0, w3, lo
+18defc0f8:     	cmp	w16, w17
+18defc0fc:     	csel	w16, w16, w17, lo
+18defc100:     	mul	w16, w16, w8
+18defc104:     	fadd.2s	v20, v20, v3
+18defc108:     	fadd.2s	v19, v19, v0
+18defc10c:     	str	w16, [x2], #0x4
+18defc110:     	sub	w1, w1, #0x1
+18defc114:     	cbnz	w1, 0x18defbdd8 <__ZN2CA3OGL2SW21uneven_circle_samplerILb0ELb1EEEvPKNS1_11SamplerDataEjPjj+0xac>
+18defc118:     	ldp	d9, d8, [sp, #0x10]
+18defc11c:     	ldp	d11, d10, [sp], #0x20
+18defc120:     	ret
+
+== 26B118 disassembly (extracted Binaries/QuartzCore) ==
+000000018df00d2c <__ZN2CA3OGL2SW21uneven_circle_samplerILb0ELb1EEEvPKNS1_11SamplerDataEjPjj>:
+18df00d2c:     	ldr	w9, [x0, #0x8]
+18df00d30:     	ldr	x10, [x0, #0x68]
+18df00d34:     	add	x11, x9, x9, lsl #1
+18df00d38:     	add	x8, x10, x11, lsl #4
+18df00d3c:     	cbz	w1, 0x18df01120 <__ZN2CA3OGL2SW21uneven_circle_samplerILb0ELb1EEEvPKNS1_11SamplerDataEjPjj+0x3f4>
+18df00d40:     	stp	d11, d10, [sp, #-0x20]!
+18df00d44:     	stp	d9, d8, [sp, #0x10]
+18df00d48:     	lsl	w9, w9, #1
+18df00d4c:     	ldp	x11, x10, [x0, #0x10]
+18df00d50:     	add	x10, x10, #0x20
+18df00d54:     	ubfiz	x12, x9, #2, #32
+18df00d58:     	ldp	x14, x13, [x0, #0x20]
+18df00d5c:     	add	x13, x13, #0x20
+18df00d60:     	ldr	d0, [x13, x12]
+18df00d64:     	ldp	d1, d2, [x8]
+18df00d68:     	ldr	d3, [x10, x12]
+18df00d6c:     	ldp	d4, d5, [x8, #0x10]
+18df00d70:     	fmov.2s	v6, #1.00000000
+18df00d74:     	fdiv.2s	v7, v6, v1
+18df00d78:     	fdiv.2s	v16, v6, v2
+18df00d7c:     	fdiv.2s	v17, v6, v4
+18df00d80:     	fdiv.2s	v18, v6, v5
+18df00d84:     	add	x8, x14, #0x20
+18df00d88:     	lsl	x9, x9, #2
+18df00d8c:     	ldr	d19, [x8, x9]
+18df00d90:     	add	x8, x11, #0x20
+18df00d94:     	ldr	d20, [x8, x9]
+18df00d98:     	fabs.2s	v21, v3
+18df00d9c:     	mov	s22, v4[1]
+18df00da0:     	mov	s23, v2[1]
+18df00da4:     	mov	s24, v1[1]
+18df00da8:     	fmov.2s	v25, #-1.00000000
+18df00dac:     	movi	d26, #0000000000000000
+18df00db0:     	fmov	s27, #1.00000000
+18df00db4:     	mov	w8, #0x1010101          ; =16843009
+18df00db8:     	adrp	x9, 0x18e118000 <_hash.asso_values+0x1914>
+18df00dbc:     	adrp	x10, 0x18e118000 <_hash.asso_values+0x1914>
+18df00dc0:     	adrp	x11, 0x18e118000 <_hash.asso_values+0x1914>
+18df00dc4:     	adrp	x12, 0x18e118000 <_hash.asso_values+0x1914>
+18df00dc8:     	adrp	x13, 0x18e118000 <_hash.asso_values+0x1914>
+18df00dcc:     	fmov	s28, #0.50000000
+18df00dd0:     	mov	w14, #0x437f0000        ; =1132396544
+18df00dd4:     	mov	w15, #0xff              ; =255
+18df00dd8:     	fabs.2s	v29, v19
+18df00ddc:     	fadd.2s	v29, v29, v21
+18df00de0:     	fsub.2s	v30, v6, v20
+18df00de4:     	fmul.2s	v31, v29, v7
+18df00de8:     	fminnm	s31, s1, s31
+18df00dec:     	zip2.2s	v8, v29, v7
+18df00df0:     	fmul.s	s8, s8, v8[1]
+18df00df4:     	fminnm	s8, s24, s8
+18df00df8:     	fcmp	s31, s8
+18df00dfc:     	fcsel	s31, s31, s8, gt
+18df00e00:     	mov.16b	v8, v20
+18df00e04:     	mov.s	v8[1], v30[1]
+18df00e08:     	mov.16b	v9, v25
+18df00e0c:     	fmla.2s	v9, v7, v8
+18df00e10:     	fminnm.2s	v8, v9, v26
+18df00e14:     	fmul.2s	v9, v8, v8
+18df00e18:     	faddp.2s	s9, v9
+18df00e1c:     	fsub	s10, s27, s31
+18df00e20:     	fcmp	s9, s10
+18df00e24:     	b.pl	0x18df00e30 <__ZN2CA3OGL2SW21uneven_circle_samplerILb0ELb1EEEvPKNS1_11SamplerDataEjPjj+0x104>
+18df00e28:     	mov	w16, #0xff              ; =255
+18df00e2c:     	b	0x18df00eac <__ZN2CA3OGL2SW21uneven_circle_samplerILb0ELb1EEEvPKNS1_11SamplerDataEjPjj+0x180>
+18df00e30:     	mov	s10, v8[1]
+18df00e34:     	fabs	s10, s10
+18df00e38:     	fabs	s8, s8
+18df00e3c:     	fsqrt	s9, s9
+18df00e40:     	fmaxnm	s11, s8, s10
+18df00e44:     	fminnm	s8, s8, s10
+18df00e48:     	fdiv	s8, s8, s11
+18df00e4c:     	fcmp	s8, s27
+18df00e50:     	fcsel	s8, s27, s8, gt
+18df00e54:     	ldr	s10, [x9, #0xb50]
+18df00e58:     	ldr	s11, [x10, #0xb54]
+18df00e5c:     	fmadd	s10, s8, s11, s10
+18df00e60:     	ldr	s11, [x11, #0xb58]
+18df00e64:     	fmadd	s10, s10, s8, s11
+18df00e68:     	ldr	s11, [x12, #0xb5c]
+18df00e6c:     	fmadd	s10, s10, s8, s11
+18df00e70:     	ldr	s11, [x13, #0xb60]
+18df00e74:     	fmadd	s10, s10, s8, s11
+18df00e78:     	fmul	s8, s8, s8
+18df00e7c:     	fmadd	s8, s8, s10, s27
+18df00e80:     	fdiv	s8, s27, s8
+18df00e84:     	fnmsub	s9, s31, s28, s9
+18df00e88:     	fadd	s8, s9, s8
+18df00e8c:     	fmov	s9, w14
+18df00e90:     	fmul	s8, s8, s9
+18df00e94:     	fdiv	s31, s8, s31
+18df00e98:     	fadd	s31, s31, s28
+18df00e9c:     	fcvtzs	w16, s31
+18df00ea0:     	bic	w16, w16, w16, asr #31
+18df00ea4:     	cmp	w16, #0xff
+18df00ea8:     	csel	w16, w16, w15, lt
+18df00eac:     	mov.16b	v31, v25
+18df00eb0:     	fmla.2s	v31, v16, v30
+18df00eb4:     	fminnm.2s	v8, v31, v26
+18df00eb8:     	fmul.2s	v31, v29, v16
+18df00ebc:     	fminnm	s31, s2, s31
+18df00ec0:     	zip2.2s	v9, v29, v16
+18df00ec4:     	fmul.s	s9, s9, v9[1]
+18df00ec8:     	fminnm	s9, s23, s9
+18df00ecc:     	fcmp	s31, s9
+18df00ed0:     	fcsel	s31, s31, s9, gt
+18df00ed4:     	fmul.2s	v9, v8, v8
+18df00ed8:     	faddp.2s	s9, v9
+18df00edc:     	fsub	s10, s27, s31
+18df00ee0:     	fcmp	s9, s10
+18df00ee4:     	b.pl	0x18df00ef0 <__ZN2CA3OGL2SW21uneven_circle_samplerILb0ELb1EEEvPKNS1_11SamplerDataEjPjj+0x1c4>
+18df00ee8:     	mov	w17, #0xff              ; =255
+18df00eec:     	b	0x18df00f6c <__ZN2CA3OGL2SW21uneven_circle_samplerILb0ELb1EEEvPKNS1_11SamplerDataEjPjj+0x240>
+18df00ef0:     	mov	s10, v8[1]
+18df00ef4:     	fabs	s10, s10
+18df00ef8:     	fabs	s8, s8
+18df00efc:     	fsqrt	s9, s9
+18df00f00:     	fmaxnm	s11, s8, s10
+18df00f04:     	fminnm	s8, s8, s10
+18df00f08:     	fdiv	s8, s8, s11
+18df00f0c:     	fcmp	s8, s27
+18df00f10:     	fcsel	s8, s27, s8, gt
+18df00f14:     	ldr	s10, [x9, #0xb50]
+18df00f18:     	ldr	s11, [x10, #0xb54]
+18df00f1c:     	fmadd	s10, s8, s11, s10
+18df00f20:     	ldr	s11, [x11, #0xb58]
+18df00f24:     	fmadd	s10, s10, s8, s11
+18df00f28:     	ldr	s11, [x12, #0xb5c]
+18df00f2c:     	fmadd	s10, s10, s8, s11
+18df00f30:     	ldr	s11, [x13, #0xb60]
+18df00f34:     	fmadd	s10, s10, s8, s11
+18df00f38:     	fmul	s8, s8, s8
+18df00f3c:     	fmadd	s8, s8, s10, s27
+18df00f40:     	fdiv	s8, s27, s8
+18df00f44:     	fnmsub	s9, s31, s28, s9
+18df00f48:     	fadd	s8, s9, s8
+18df00f4c:     	fmov	s9, w14
+18df00f50:     	fmul	s8, s8, s9
+18df00f54:     	fdiv	s31, s8, s31
+18df00f58:     	fadd	s31, s31, s28
+18df00f5c:     	fcvtzs	w17, s31
+18df00f60:     	bic	w17, w17, w17, asr #31
+18df00f64:     	cmp	w17, #0xff
+18df00f68:     	csel	w17, w17, w15, lt
+18df00f6c:     	mov.s	v30[1], v20[1]
+18df00f70:     	mov.16b	v31, v25
+18df00f74:     	fmla.2s	v31, v17, v30
+18df00f78:     	fminnm.2s	v31, v31, v26
+18df00f7c:     	fmul.2s	v30, v29, v17
+18df00f80:     	fminnm	s30, s4, s30
+18df00f84:     	zip2.2s	v8, v29, v17
+18df00f88:     	fmul.s	s8, s8, v8[1]
+18df00f8c:     	fminnm	s8, s22, s8
+18df00f90:     	fcmp	s30, s8
+18df00f94:     	fcsel	s30, s30, s8, gt
+18df00f98:     	fmul.2s	v8, v31, v31
+18df00f9c:     	faddp.2s	s8, v8
+18df00fa0:     	fsub	s9, s27, s30
+18df00fa4:     	fcmp	s8, s9
+18df00fa8:     	b.pl	0x18df00fb4 <__ZN2CA3OGL2SW21uneven_circle_samplerILb0ELb1EEEvPKNS1_11SamplerDataEjPjj+0x288>
+18df00fac:     	mov	w0, #0xff               ; =255
+18df00fb0:     	b	0x18df01030 <__ZN2CA3OGL2SW21uneven_circle_samplerILb0ELb1EEEvPKNS1_11SamplerDataEjPjj+0x304>
+18df00fb4:     	mov	s9, v31[1]
+18df00fb8:     	fabs	s9, s9
+18df00fbc:     	fabs	s31, s31
+18df00fc0:     	fsqrt	s8, s8
+18df00fc4:     	fmaxnm	s10, s31, s9
+18df00fc8:     	fminnm	s31, s31, s9
+18df00fcc:     	fdiv	s31, s31, s10
+18df00fd0:     	fcmp	s31, s27
+18df00fd4:     	fcsel	s31, s27, s31, gt
+18df00fd8:     	ldr	s9, [x9, #0xb50]
+18df00fdc:     	ldr	s10, [x10, #0xb54]
+18df00fe0:     	fmadd	s9, s31, s10, s9
+18df00fe4:     	ldr	s10, [x11, #0xb58]
+18df00fe8:     	fmadd	s9, s9, s31, s10
+18df00fec:     	ldr	s10, [x12, #0xb5c]
+18df00ff0:     	fmadd	s9, s9, s31, s10
+18df00ff4:     	ldr	s10, [x13, #0xb60]
+18df00ff8:     	fmadd	s9, s9, s31, s10
+18df00ffc:     	fmul	s31, s31, s31
+18df01000:     	fmadd	s31, s31, s9, s27
+18df01004:     	fdiv	s31, s27, s31
+18df01008:     	fnmsub	s8, s30, s28, s8
+18df0100c:     	fadd	s31, s8, s31
+18df01010:     	fmov	s8, w14
+18df01014:     	fmul	s31, s31, s8
+18df01018:     	fdiv	s30, s31, s30
+18df0101c:     	fadd	s30, s30, s28
+18df01020:     	fcvtzs	w0, s30
+18df01024:     	bic	w0, w0, w0, asr #31
+18df01028:     	cmp	w0, #0xff
+18df0102c:     	csel	w0, w0, w15, lt
+18df01030:     	mov.16b	v30, v25
+18df01034:     	fmla.2s	v30, v18, v20
+18df01038:     	fminnm.2s	v30, v30, v26
+18df0103c:     	fmul.2s	v29, v29, v18
+18df01040:     	fminnm.2s	v29, v5, v29
+18df01044:     	mov	s31, v29[1]
+18df01048:     	fcmp	s29, s31
+18df0104c:     	fcsel	s29, s29, s31, gt
+18df01050:     	fmul.2s	v31, v30, v30
+18df01054:     	faddp.2s	s31, v31
+18df01058:     	fsub	s8, s27, s29
+18df0105c:     	fcmp	s31, s8
+18df01060:     	b.pl	0x18df0106c <__ZN2CA3OGL2SW21uneven_circle_samplerILb0ELb1EEEvPKNS1_11SamplerDataEjPjj+0x340>
+18df01064:     	mov	w3, #0xff               ; =255
+18df01068:     	b	0x18df010e8 <__ZN2CA3OGL2SW21uneven_circle_samplerILb0ELb1EEEvPKNS1_11SamplerDataEjPjj+0x3bc>
+18df0106c:     	mov	s8, v30[1]
+18df01070:     	fabs	s8, s8
+18df01074:     	fabs	s30, s30
+18df01078:     	fsqrt	s31, s31
+18df0107c:     	fmaxnm	s9, s30, s8
+18df01080:     	fminnm	s30, s30, s8
+18df01084:     	fdiv	s30, s30, s9
+18df01088:     	fcmp	s30, s27
+18df0108c:     	fcsel	s30, s27, s30, gt
+18df01090:     	ldr	s8, [x9, #0xb50]
+18df01094:     	ldr	s9, [x10, #0xb54]
+18df01098:     	fmadd	s8, s30, s9, s8
+18df0109c:     	ldr	s9, [x11, #0xb58]
+18df010a0:     	fmadd	s8, s8, s30, s9
+18df010a4:     	ldr	s9, [x12, #0xb5c]
+18df010a8:     	fmadd	s8, s8, s30, s9
+18df010ac:     	ldr	s9, [x13, #0xb60]
+18df010b0:     	fmadd	s8, s8, s30, s9
+18df010b4:     	fmul	s30, s30, s30
+18df010b8:     	fmadd	s30, s30, s8, s27
+18df010bc:     	fdiv	s30, s27, s30
+18df010c0:     	fnmsub	s31, s29, s28, s31
+18df010c4:     	fadd	s30, s31, s30
+18df010c8:     	fmov	s31, w14
+18df010cc:     	fmul	s30, s30, s31
+18df010d0:     	fdiv	s29, s30, s29
+18df010d4:     	fadd	s29, s29, s28
+18df010d8:     	fcvtzs	w3, s29
+18df010dc:     	bic	w3, w3, w3, asr #31
+18df010e0:     	cmp	w3, #0xff
+18df010e4:     	csel	w3, w3, w15, lt
+18df010e8:     	cmp	w16, w17
+18df010ec:     	csel	w16, w16, w17, lo
+18df010f0:     	cmp	w0, w3
+18df010f4:     	csel	w17, w0, w3, lo
+18df010f8:     	cmp	w16, w17
+18df010fc:     	csel	w16, w16, w17, lo
+18df01100:     	mul	w16, w16, w8
+18df01104:     	fadd.2s	v20, v20, v3
+18df01108:     	fadd.2s	v19, v19, v0
+18df0110c:     	str	w16, [x2], #0x4
+18df01110:     	sub	w1, w1, #0x1
+18df01114:     	cbnz	w1, 0x18df00dd8 <__ZN2CA3OGL2SW21uneven_circle_samplerILb0ELb1EEEvPKNS1_11SamplerDataEjPjj+0xac>
+18df01118:     	ldp	d9, d8, [sp, #0x10]
+18df0111c:     	ldp	d11, d10, [sp], #0x20
+18df01120:     	ret

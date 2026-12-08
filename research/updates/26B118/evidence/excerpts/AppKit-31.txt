@@ -1,0 +1,66 @@
+image: AppKit
+old: -[NSToolbarFullScreenContentView .cxx_destruct] @ 0x18af95ac8 size 76
+new: -[NSToolbarFullScreenContentView .cxx_destruct] @ 0x18ae98fd0 size 88
+kind: code token_delta: 4
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -5,6 +5,9 @@
+ aa0003f3
+ ["ADDR", 2432696340, ["DATA", "__DATA_DIRTY", "__objc_ivar", "__MergedGlobals", 0]]
++["LOAD", 3112173576, ["DATA", "__DATA_DIRTY", "__objc_ivar", "__MergedGlobals", 8]]
++8b080000
++["BL", ["UNRESOLVED"]]
+ ["LOAD", 3112173576, ["DATA", "__DATA_DIRTY", "__objc_ivar", "__MergedGlobals", 4]]
+-8b080000
++8b080260
+ ["BL", ["UNRESOLVED"]]
+ ["LOAD", 3112173576, ["DATA", "__DATA_DIRTY", "__objc_ivar", "__MergedGlobals", 0]]
+
+== 26B5112a disassembly (extracted Binaries/AppKit) ==
+000000018af95ac8 <-[NSToolbarFullScreenContentView .cxx_destruct]>:
+18af95ac8:     	pacibsp
+18af95acc:     	stp	x20, x19, [sp, #-0x20]!
+18af95ad0:     	stp	x29, x30, [sp, #0x10]
+18af95ad4:     	add	x29, sp, #0x10
+18af95ad8:     	mov	x19, x0
+18af95adc:     	adrp	x20, 0x1ed8c9000 <__MergedGlobals+0x8>
+18af95ae0:     	add	x20, x20, #0x73c
+18af95ae4:     	ldrsw	x8, [x20, #0x4]
+18af95ae8:     	add	x0, x0, x8
+18af95aec:     	bl	0x19010cd40 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456ef40>
+18af95af0:     	ldrsw	x8, [x20]
+18af95af4:     	add	x0, x19, x8
+18af95af8:     	ldp	x29, x30, [sp, #0x10]
+18af95afc:     	ldp	x20, x19, [sp], #0x20
+18af95b00:     	autibsp
+18af95b04:     	eor	x16, x30, x30, lsl #1
+18af95b08:     	tbz	x16, #0x3e, 0x18af95b10 <-[NSToolbarFullScreenContentView .cxx_destruct]+0x48>
+18af95b0c:     	brk	#0xc471
+18af95b10:     	b	0x19010cd40 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456ef40>
+
+== 26B118 disassembly (extracted Binaries/AppKit) ==
+000000018ae98fd0 <-[NSToolbarFullScreenContentView .cxx_destruct]>:
+18ae98fd0:     	pacibsp
+18ae98fd4:     	stp	x20, x19, [sp, #-0x20]!
+18ae98fd8:     	stp	x29, x30, [sp, #0x10]
+18ae98fdc:     	add	x29, sp, #0x10
+18ae98fe0:     	mov	x19, x0
+18ae98fe4:     	adrp	x20, 0x1ed8d1000 <__MergedGlobals+0x10>
+18ae98fe8:     	add	x20, x20, #0xe4
+18ae98fec:     	ldrsw	x8, [x20, #0x8]
+18ae98ff0:     	add	x0, x0, x8
+18ae98ff4:     	bl	0x19010cd50 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569a50>
+18ae98ff8:     	ldrsw	x8, [x20, #0x4]
+18ae98ffc:     	add	x0, x19, x8
+18ae99000:     	bl	0x19010cd50 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569a50>
+18ae99004:     	ldrsw	x8, [x20]
+18ae99008:     	add	x0, x19, x8
+18ae9900c:     	ldp	x29, x30, [sp, #0x10]
+18ae99010:     	ldp	x20, x19, [sp], #0x20
+18ae99014:     	autibsp
+18ae99018:     	eor	x16, x30, x30, lsl #1
+18ae9901c:     	tbz	x16, #0x3e, 0x18ae99024 <-[NSToolbarFullScreenContentView .cxx_destruct]+0x54>
+18ae99020:     	brk	#0xc471
+18ae99024:     	b	0x19010cd50 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569a50>

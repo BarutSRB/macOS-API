@@ -1,0 +1,602 @@
+
+/Users/barut/macOS-API-Research/snapshots/27.2-26B123-arm64e/Binaries/SkyLight:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+0000000182761530 <_SLEventGetIntegerValueField>:
+182761530: d503237f    	pacibsp
+182761534: a9bf7bfd    	stp	x29, x30, [sp, #-0x10]!
+182761538: 910003fd    	mov	x29, sp
+18276153c: b4002500    	cbz	x0, 0x1827619dc <_SLEventGetIntegerValueField+0x4ac>
+182761540: f9400c08    	ldr	x8, [x0, #0x18]
+182761544: b40024c8    	cbz	x8, 0x1827619dc <_SLEventGetIntegerValueField+0x4ac>
+182761548: b9401009    	ldr	w9, [x0, #0x10]
+18276154c: 52928a6a    	mov	w10, #0x9453            ; =37971
+182761550: 72b5bc8a    	movk	w10, #0xade4, lsl #16
+182761554: 6b0a013f    	cmp	w9, w10
+182761558: 54002421    	b.ne	0x1827619dc <_SLEventGetIntegerValueField+0x4ac>
+18276155c: 7101503f    	cmp	w1, #0x54
+182761560: 5400020c    	b.gt	0x1827615a0 <_SLEventGetIntegerValueField+0x70>
+182761564: 51009c30    	sub	w16, w1, #0x27
+182761568: 7100521f    	cmp	w16, #0x14
+18276156c: 54000d88    	b.hi	0x18276171c <_SLEventGetIntegerValueField+0x1ec>
+182761570: d2800000    	mov	x0, #0x0                ; =0
+182761574: f100521f    	cmp	x16, #0x14
+182761578: 9a9f9210    	csel	x16, x16, xzr, ls
+18276157c: d0fffa31    	adrp	x17, 0x1826a7000 <_displayConfigFinalizedProc+0x1e24>
+182761580: 913bd231    	add	x17, x17, #0xef4
+182761584: b8b07a30    	ldrsw	x16, [x17, x16, lsl #2]
+182761588: 10000011    	adr	x17, 0x182761588 <_SLEventGetIntegerValueField+0x58>
+18276158c: 8b100230    	add	x16, x17, x16
+182761590: d61f0200    	br	x16
+182761594: 294ea109    	ldp	w9, w8, [x8, #0x74]
+182761598: aa098100    	orr	x0, x8, x9, lsl #32
+18276159c: 1400019e    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+1827615a0: 7101a03f    	cmp	w1, #0x68
+1827615a4: 540001ad    	b.le	0x1827615d8 <_SLEventGetIntegerValueField+0xa8>
+1827615a8: 7102303f    	cmp	w1, #0x8c
+1827615ac: 540003ad    	b.le	0x182761620 <_SLEventGetIntegerValueField+0xf0>
+1827615b0: 7102943f    	cmp	w1, #0xa5
+1827615b4: 5400046c    	b.gt	0x182761640 <_SLEventGetIntegerValueField+0x110>
+1827615b8: 7102343f    	cmp	w1, #0x8d
+1827615bc: 540009c0    	b.eq	0x1827616f4 <_SLEventGetIntegerValueField+0x1c4>
+1827615c0: 7102483f    	cmp	w1, #0x92
+1827615c4: 54000ac1    	b.ne	0x18276171c <_SLEventGetIntegerValueField+0x1ec>
+1827615c8: f9407108    	ldr	x8, [x8, #0xe0]
+1827615cc: b40020a8    	cbz	x8, 0x1827619e0 <_SLEventGetIntegerValueField+0x4b0>
+1827615d0: b9401100    	ldr	w0, [x8, #0x10]
+1827615d4: 14000190    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+1827615d8: 7101943f    	cmp	w1, #0x65
+1827615dc: 5400012c    	b.gt	0x182761600 <_SLEventGetIntegerValueField+0xd0>
+1827615e0: 7101543f    	cmp	w1, #0x55
+1827615e4: 54000800    	b.eq	0x1827616e4 <_SLEventGetIntegerValueField+0x1b4>
+1827615e8: 71015c3f    	cmp	w1, #0x57
+1827615ec: 54000740    	b.eq	0x1827616d4 <_SLEventGetIntegerValueField+0x1a4>
+1827615f0: 7101943f    	cmp	w1, #0x65
+1827615f4: 54000941    	b.ne	0x18276171c <_SLEventGetIntegerValueField+0x1ec>
+1827615f8: b9405500    	ldr	w0, [x8, #0x54]
+1827615fc: 14000186    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761600: 7101983f    	cmp	w1, #0x66
+182761604: 54000740    	b.eq	0x1827616ec <_SLEventGetIntegerValueField+0x1bc>
+182761608: 71019c3f    	cmp	w1, #0x67
+18276160c: 54000680    	b.eq	0x1827616dc <_SLEventGetIntegerValueField+0x1ac>
+182761610: 7101a03f    	cmp	w1, #0x68
+182761614: 54000841    	b.ne	0x18276171c <_SLEventGetIntegerValueField+0x1ec>
+182761618: 39419d00    	ldrb	w0, [x8, #0x67]
+18276161c: 1400017e    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761620: 7101a43f    	cmp	w1, #0x69
+182761624: 54000780    	b.eq	0x182761714 <_SLEventGetIntegerValueField+0x1e4>
+182761628: 7101a83f    	cmp	w1, #0x6a
+18276162c: 54000700    	b.eq	0x18276170c <_SLEventGetIntegerValueField+0x1dc>
+182761630: 7101ac3f    	cmp	w1, #0x6b
+182761634: 54000741    	b.ne	0x18276171c <_SLEventGetIntegerValueField+0x1ec>
+182761638: 7941b500    	ldrh	w0, [x8, #0xda]
+18276163c: 14000176    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761640: 7102983f    	cmp	w1, #0xa6
+182761644: 540005c0    	b.eq	0x1827616fc <_SLEventGetIntegerValueField+0x1cc>
+182761648: 7102a43f    	cmp	w1, #0xa9
+18276164c: 54000681    	b.ne	0x18276171c <_SLEventGetIntegerValueField+0x1ec>
+182761650: f9407109    	ldr	x9, [x8, #0xe0]
+182761654: 9100e12a    	add	x10, x9, #0x38
+182761658: 9100c108    	add	x8, x8, #0x30
+18276165c: f100013f    	cmp	x9, #0x0
+182761660: 9a8a0108    	csel	x8, x8, x10, eq
+182761664: f9400100    	ldr	x0, [x8]
+182761668: 1400016b    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+18276166c: b9404100    	ldr	w0, [x8, #0x40]
+182761670: 14000169    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761674: b9400500    	ldr	w0, [x8, #0x4]
+182761678: 14000167    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+18276167c: b9405100    	ldr	w0, [x8, #0x50]
+182761680: 14000165    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761684: b9404d00    	ldr	w0, [x8, #0x4c]
+182761688: 14000163    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+18276168c: b9403d00    	ldr	w0, [x8, #0x3c]
+182761690: 14000161    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761694: b9807100    	ldrsw	x0, [x8, #0x70]
+182761698: 1400015f    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+18276169c: b9406100    	ldr	w0, [x8, #0x60]
+1827616a0: 1400015d    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+1827616a4: 79400500    	ldrh	w0, [x8, #0x2]
+1827616a8: 1400015b    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+1827616ac: f9402d00    	ldr	x0, [x8, #0x58]
+1827616b0: 14000159    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+1827616b4: 79400100    	ldrh	w0, [x8]
+1827616b8: 14000157    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+1827616bc: f9401900    	ldr	x0, [x8, #0x30]
+1827616c0: 14000155    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+1827616c4: b9403900    	ldr	w0, [x8, #0x38]
+1827616c8: 14000153    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+1827616cc: b9400900    	ldr	w0, [x8, #0x8]
+1827616d0: 14000151    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+1827616d4: f9403500    	ldr	x0, [x8, #0x68]
+1827616d8: 1400014f    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+1827616dc: 39419900    	ldrb	w0, [x8, #0x66]
+1827616e0: 1400014d    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+1827616e4: b9407d00    	ldr	w0, [x8, #0x7c]
+1827616e8: 1400014b    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+1827616ec: 7940c900    	ldrh	w0, [x8, #0x64]
+1827616f0: 14000149    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+1827616f4: b940e900    	ldr	w0, [x8, #0xe8]
+1827616f8: 14000147    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+1827616fc: f9407108    	ldr	x8, [x8, #0xe0]
+182761700: b4001708    	cbz	x8, 0x1827619e0 <_SLEventGetIntegerValueField+0x4b0>
+182761704: f9402100    	ldr	x0, [x8, #0x40]
+182761708: 14000143    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+18276170c: 7941b100    	ldrh	w0, [x8, #0xd8]
+182761710: 14000141    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761714: b9408100    	ldr	w0, [x8, #0x80]
+182761718: 1400013f    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+18276171c: d2800000    	mov	x0, #0x0                ; =0
+182761720: b9400909    	ldr	w9, [x8, #0x8]
+182761724: 51000530    	sub	w16, w9, #0x1
+182761728: 71007a1f    	cmp	w16, #0x1e
+18276172c: 54002748    	b.hi	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761730: f1007a1f    	cmp	x16, #0x1e
+182761734: 9a9f9210    	csel	x16, x16, xzr, ls
+182761738: d0fffa31    	adrp	x17, 0x1826a7000 <_displayConfigFinalizedProc+0x1e24>
+18276173c: 913d2231    	add	x17, x17, #0xf48
+182761740: b8b07a30    	ldrsw	x16, [x17, x16, lsl #2]
+182761744: 10000011    	adr	x17, 0x182761744 <_SLEventGetIntegerValueField+0x214>
+182761748: 8b100230    	add	x16, x17, x16
+18276174c: d61f0200    	br	x16
+182761750: 39424909    	ldrb	w9, [x8, #0x92]
+182761754: 7100093f    	cmp	w9, #0x2
+182761758: 54000360    	b.eq	0x1827617c4 <_SLEventGetIntegerValueField+0x294>
+18276175c: 7100053f    	cmp	w9, #0x1
+182761760: 54000521    	b.ne	0x182761804 <_SLEventGetIntegerValueField+0x2d4>
+182761764: d2800000    	mov	x0, #0x0                ; =0
+182761768: 7101603f    	cmp	w1, #0x58
+18276176c: 54000e0c    	b.gt	0x18276192c <_SLEventGetIntegerValueField+0x3fc>
+182761770: 71006c3f    	cmp	w1, #0x1b
+182761774: 54002508    	b.hi	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761778: 2a0103f0    	mov	w16, w1
+18276177c: f1006e1f    	cmp	x16, #0x1b
+182761780: 9a9f9210    	csel	x16, x16, xzr, ls
+182761784: f0fffa31    	adrp	x17, 0x1826a8000 <_displayConfigFinalizedProc+0x2e24>
+182761788: 91054231    	add	x17, x17, #0x150
+18276178c: b8b07a30    	ldrsw	x16, [x17, x16, lsl #2]
+182761790: 10000011    	adr	x17, 0x182761790 <_SLEventGetIntegerValueField+0x260>
+182761794: 8b100230    	add	x16, x17, x16
+182761798: d61f0200    	br	x16
+18276179c: 79414900    	ldrh	w0, [x8, #0xa4]
+1827617a0: 1400011d    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+1827617a4: 51025429    	sub	w9, w1, #0x95
+1827617a8: 71003d3f    	cmp	w9, #0xf
+1827617ac: 54001042    	b.hs	0x1827619b4 <_SLEventGetIntegerValueField+0x484>
+1827617b0: aa0803e0    	mov	x0, x8
+1827617b4: aa0903e1    	mov	x1, x9
+1827617b8: 97fe40f5    	bl	0x1826f1b8c <_SLSEventRecordGetCompoundInt>
+1827617bc: 93407c00    	sxtw	x0, w0
+1827617c0: 14000115    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+1827617c4: d2800000    	mov	x0, #0x0                ; =0
+1827617c8: 7101603f    	cmp	w1, #0x58
+1827617cc: 54000b0c    	b.gt	0x18276192c <_SLEventGetIntegerValueField+0x3fc>
+1827617d0: 7100983f    	cmp	w1, #0x26
+1827617d4: 54002208    	b.hi	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+1827617d8: 2a0103f0    	mov	w16, w1
+1827617dc: f1009a1f    	cmp	x16, #0x26
+1827617e0: 9a9f9210    	csel	x16, x16, xzr, ls
+1827617e4: f0fffa31    	adrp	x17, 0x1826a8000 <_displayConfigFinalizedProc+0x2e24>
+1827617e8: 9102d231    	add	x17, x17, #0xb4
+1827617ec: b8b07a30    	ldrsw	x16, [x17, x16, lsl #2]
+1827617f0: 10000011    	adr	x17, 0x1827617f0 <_SLEventGetIntegerValueField+0x2c0>
+1827617f4: 8b100230    	add	x16, x17, x16
+1827617f8: d61f0200    	br	x16
+1827617fc: aa0903e0    	mov	x0, x9
+182761800: 14000105    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761804: 7100183f    	cmp	w1, #0x6
+182761808: 54000a0d    	b.le	0x182761948 <_SLEventGetIntegerValueField+0x418>
+18276180c: 71016c3f    	cmp	w1, #0x5b
+182761810: 5400134c    	b.gt	0x182761a78 <_SLEventGetIntegerValueField+0x548>
+182761814: 7101643f    	cmp	w1, #0x59
+182761818: 54001d4c    	b.gt	0x182761bc0 <_SLEventGetIntegerValueField+0x690>
+18276181c: aa0903e0    	mov	x0, x9
+182761820: 71001c3f    	cmp	w1, #0x7
+182761824: 54001f80    	b.eq	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761828: d2800000    	mov	x0, #0x0                ; =0
+18276182c: 7101643f    	cmp	w1, #0x59
+182761830: 54001f21    	b.ne	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761834: 140000d9    	b	0x182761b98 <_SLEventGetIntegerValueField+0x668>
+182761838: 51010030    	sub	w16, w1, #0x40
+18276183c: 71002e1f    	cmp	w16, #0xb
+182761840: 54000d08    	b.hi	0x1827619e0 <_SLEventGetIntegerValueField+0x4b0>
+182761844: f1002e1f    	cmp	x16, #0xb
+182761848: 9a9f9210    	csel	x16, x16, xzr, ls
+18276184c: f0fffa31    	adrp	x17, 0x1826a8000 <_displayConfigFinalizedProc+0x2e24>
+182761850: 91021231    	add	x17, x17, #0x84
+182761854: b8b07a30    	ldrsw	x16, [x17, x16, lsl #2]
+182761858: 10000011    	adr	x17, 0x182761858 <_SLEventGetIntegerValueField+0x328>
+18276185c: 8b100230    	add	x16, x17, x16
+182761860: d61f0200    	br	x16
+182761864: 79411100    	ldrh	w0, [x8, #0x88]
+182761868: 140000eb    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+18276186c: d2800000    	mov	x0, #0x0                ; =0
+182761870: 5101b830    	sub	w16, w1, #0x6e
+182761874: 71008a1f    	cmp	w16, #0x22
+182761878: 54001d68    	b.hi	0x182761c24 <_SLEventGetIntegerValueField+0x6f4>
+18276187c: f1008a1f    	cmp	x16, #0x22
+182761880: 9a9f9210    	csel	x16, x16, xzr, ls
+182761884: d0fffa31    	adrp	x17, 0x1826a7000 <_displayConfigFinalizedProc+0x1e24>
+182761888: 913f1231    	add	x17, x17, #0xfc4
+18276188c: b8b07a30    	ldrsw	x16, [x17, x16, lsl #2]
+182761890: 10000011    	adr	x17, 0x182761890 <_SLEventGetIntegerValueField+0x360>
+182761894: 8b100230    	add	x16, x17, x16
+182761898: d61f0200    	br	x16
+18276189c: b9408900    	ldr	w0, [x8, #0x88]
+1827618a0: 140000dd    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+1827618a4: d2800000    	mov	x0, #0x0                ; =0
+1827618a8: 7100f43f    	cmp	w1, #0x3d
+1827618ac: 5400064c    	b.gt	0x182761974 <_SLEventGetIntegerValueField+0x444>
+1827618b0: 7100f03f    	cmp	w1, #0x3c
+1827618b4: 54001620    	b.eq	0x182761b78 <_SLEventGetIntegerValueField+0x648>
+1827618b8: 7100f43f    	cmp	w1, #0x3d
+1827618bc: 54001ac1    	b.ne	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+1827618c0: f9405100    	ldr	x0, [x8, #0xa0]
+1827618c4: 140000d4    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+1827618c8: d2800000    	mov	x0, #0x0                ; =0
+1827618cc: 7101343f    	cmp	w1, #0x4d
+1827618d0: 540005ed    	b.le	0x18276198c <_SLEventGetIntegerValueField+0x45c>
+1827618d4: 7101403f    	cmp	w1, #0x50
+1827618d8: 54000e2c    	b.gt	0x182761a9c <_SLEventGetIntegerValueField+0x56c>
+1827618dc: 7101383f    	cmp	w1, #0x4e
+1827618e0: 54002060    	b.eq	0x182761cec <_SLEventGetIntegerValueField+0x7bc>
+1827618e4: 71013c3f    	cmp	w1, #0x4f
+1827618e8: 54000420    	b.eq	0x18276196c <_SLEventGetIntegerValueField+0x43c>
+1827618ec: 7101403f    	cmp	w1, #0x50
+1827618f0: 54001921    	b.ne	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+1827618f4: 39425d00    	ldrb	w0, [x8, #0x97]
+1827618f8: 140000c7    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+1827618fc: d2800000    	mov	x0, #0x0                ; =0
+182761900: 71017c3f    	cmp	w1, #0x5f
+182761904: 540008cc    	b.gt	0x182761a1c <_SLEventGetIntegerValueField+0x4ec>
+182761908: 71015c3f    	cmp	w1, #0x57
+18276190c: 540010cc    	b.gt	0x182761b24 <_SLEventGetIntegerValueField+0x5f4>
+182761910: 7100303f    	cmp	w1, #0xc
+182761914: 54001b2c    	b.gt	0x182761c78 <_SLEventGetIntegerValueField+0x748>
+182761918: 71002c3f    	cmp	w1, #0xb
+18276191c: 54002420    	b.eq	0x182761da0 <_SLEventGetIntegerValueField+0x870>
+182761920: 7100303f    	cmp	w1, #0xc
+182761924: 540012a0    	b.eq	0x182761b78 <_SLEventGetIntegerValueField+0x648>
+182761928: 140000bb    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+18276192c: 71016c3f    	cmp	w1, #0x5b
+182761930: 54000c6d    	b.le	0x182761abc <_SLEventGetIntegerValueField+0x58c>
+182761934: 7102a43f    	cmp	w1, #0xa9
+182761938: 54000f0c    	b.gt	0x182761b18 <_SLEventGetIntegerValueField+0x5e8>
+18276193c: 7101703f    	cmp	w1, #0x5c
+182761940: 54000a61    	b.ne	0x182761a8c <_SLEventGetIntegerValueField+0x55c>
+182761944: 14000093    	b	0x182761b90 <_SLEventGetIntegerValueField+0x660>
+182761948: 7100083f    	cmp	w1, #0x2
+18276194c: 54000c6d    	b.le	0x182761ad8 <_SLEventGetIntegerValueField+0x5a8>
+182761950: 7100103f    	cmp	w1, #0x4
+182761954: 5400126c    	b.gt	0x182761ba0 <_SLEventGetIntegerValueField+0x670>
+182761958: 71000c3f    	cmp	w1, #0x3
+18276195c: 54001160    	b.eq	0x182761b88 <_SLEventGetIntegerValueField+0x658>
+182761960: d2800000    	mov	x0, #0x0                ; =0
+182761964: 7100103f    	cmp	w1, #0x4
+182761968: 54001561    	b.ne	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+18276196c: 79812900    	ldrsh	x0, [x8, #0x94]
+182761970: 140000a9    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761974: 7100f83f    	cmp	w1, #0x3e
+182761978: 54000ac0    	b.eq	0x182761ad0 <_SLEventGetIntegerValueField+0x5a0>
+18276197c: 7100fc3f    	cmp	w1, #0x3f
+182761980: 540014a1    	b.ne	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761984: b9409500    	ldr	w0, [x8, #0x94]
+182761988: 140000a3    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+18276198c: 7100243f    	cmp	w1, #0x9
+182761990: 54000b4d    	b.le	0x182761af8 <_SLEventGetIntegerValueField+0x5c8>
+182761994: 7100283f    	cmp	w1, #0xa
+182761998: 54001420    	b.eq	0x182761c1c <_SLEventGetIntegerValueField+0x6ec>
+18276199c: 7101303f    	cmp	w1, #0x4c
+1827619a0: 54001640    	b.eq	0x182761c68 <_SLEventGetIntegerValueField+0x738>
+1827619a4: 7101343f    	cmp	w1, #0x4d
+1827619a8: 54001361    	b.ne	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+1827619ac: 79411d00    	ldrh	w0, [x8, #0x8e]
+1827619b0: 14000099    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+1827619b4: d2800000    	mov	x0, #0x0                ; =0
+1827619b8: 71018c3f    	cmp	w1, #0x63
+1827619bc: 54000d6d    	b.le	0x182761b68 <_SLEventGetIntegerValueField+0x638>
+1827619c0: 7101903f    	cmp	w1, #0x64
+1827619c4: 54001b00    	b.eq	0x182761d24 <_SLEventGetIntegerValueField+0x7f4>
+1827619c8: 7101e43f    	cmp	w1, #0x79
+1827619cc: 54001420    	b.eq	0x182761c50 <_SLEventGetIntegerValueField+0x720>
+1827619d0: 7101e83f    	cmp	w1, #0x7a
+1827619d4: 54001201    	b.ne	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+1827619d8: 140000a2    	b	0x182761c60 <_SLEventGetIntegerValueField+0x730>
+1827619dc: 97fffb38    	bl	0x1827606bc <___SLSLogInvalidEvent>
+1827619e0: d2800000    	mov	x0, #0x0                ; =0
+1827619e4: 1400008c    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+1827619e8: 51003c30    	sub	w16, w1, #0xf
+1827619ec: 7100321f    	cmp	w16, #0xc
+1827619f0: 54ffff88    	b.hi	0x1827619e0 <_SLEventGetIntegerValueField+0x4b0>
+1827619f4: f100321f    	cmp	x16, #0xc
+1827619f8: 9a9f9210    	csel	x16, x16, xzr, ls
+1827619fc: f0fffa31    	adrp	x17, 0x1826a8000 <_displayConfigFinalizedProc+0x2e24>
+182761a00: 91014231    	add	x17, x17, #0x50
+182761a04: b8b07a30    	ldrsw	x16, [x17, x16, lsl #2]
+182761a08: 10000011    	adr	x17, 0x182761a08 <_SLEventGetIntegerValueField+0x4d8>
+182761a0c: 8b100230    	add	x16, x17, x16
+182761a10: d61f0200    	br	x16
+182761a14: b9808900    	ldrsw	x0, [x8, #0x88]
+182761a18: 1400007f    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761a1c: 71018c3f    	cmp	w1, #0x63
+182761a20: 5400092c    	b.gt	0x182761b44 <_SLEventGetIntegerValueField+0x614>
+182761a24: 7101843f    	cmp	w1, #0x61
+182761a28: 5400136c    	b.gt	0x182761c94 <_SLEventGetIntegerValueField+0x764>
+182761a2c: 7101803f    	cmp	w1, #0x60
+182761a30: 54000a80    	b.eq	0x182761b80 <_SLEventGetIntegerValueField+0x650>
+182761a34: 7101843f    	cmp	w1, #0x61
+182761a38: 54000ee1    	b.ne	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761a3c: b980a100    	ldrsw	x0, [x8, #0xa0]
+182761a40: 14000075    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761a44: 51007030    	sub	w16, w1, #0x1c
+182761a48: 71002a1f    	cmp	w16, #0xa
+182761a4c: 54fffca8    	b.hi	0x1827619e0 <_SLEventGetIntegerValueField+0x4b0>
+182761a50: f1002a1f    	cmp	x16, #0xa
+182761a54: 9a9f9210    	csel	x16, x16, xzr, ls
+182761a58: f0fffa31    	adrp	x17, 0x1826a8000 <_displayConfigFinalizedProc+0x2e24>
+182761a5c: 91070231    	add	x17, x17, #0x1c0
+182761a60: b8b07a30    	ldrsw	x16, [x17, x16, lsl #2]
+182761a64: 10000011    	adr	x17, 0x182761a64 <_SLEventGetIntegerValueField+0x534>
+182761a68: 8b100230    	add	x16, x17, x16
+182761a6c: d61f0200    	br	x16
+182761a70: 79411100    	ldrh	w0, [x8, #0x88]
+182761a74: 14000068    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761a78: 7102a43f    	cmp	w1, #0xa9
+182761a7c: 54000b4c    	b.gt	0x182761be4 <_SLEventGetIntegerValueField+0x6b4>
+182761a80: 7101703f    	cmp	w1, #0x5c
+182761a84: 54000860    	b.eq	0x182761b90 <_SLEventGetIntegerValueField+0x660>
+182761a88: d2800000    	mov	x0, #0x0                ; =0
+182761a8c: 7101b03f    	cmp	w1, #0x6c
+182761a90: 54000c21    	b.ne	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761a94: b940c500    	ldr	w0, [x8, #0xc4]
+182761a98: 1400005f    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761a9c: 7101443f    	cmp	w1, #0x51
+182761aa0: 54000cc0    	b.eq	0x182761c38 <_SLEventGetIntegerValueField+0x708>
+182761aa4: 7101fc3f    	cmp	w1, #0x7f
+182761aa8: 54000e40    	b.eq	0x182761c70 <_SLEventGetIntegerValueField+0x740>
+182761aac: 7102003f    	cmp	w1, #0x80
+182761ab0: 54000b21    	b.ne	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761ab4: b940a100    	ldr	w0, [x8, #0xa0]
+182761ab8: 14000057    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761abc: 7101643f    	cmp	w1, #0x59
+182761ac0: 540006c0    	b.eq	0x182761b98 <_SLEventGetIntegerValueField+0x668>
+182761ac4: 7101683f    	cmp	w1, #0x5a
+182761ac8: 54000821    	b.ne	0x182761bcc <_SLEventGetIntegerValueField+0x69c>
+182761acc: 14000044    	b	0x182761bdc <_SLEventGetIntegerValueField+0x6ac>
+182761ad0: f9404d00    	ldr	x0, [x8, #0x98]
+182761ad4: 14000050    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761ad8: 34000501    	cbz	w1, 0x182761b78 <_SLEventGetIntegerValueField+0x648>
+182761adc: 7100043f    	cmp	w1, #0x1
+182761ae0: 54000180    	b.eq	0x182761b10 <_SLEventGetIntegerValueField+0x5e0>
+182761ae4: d2800000    	mov	x0, #0x0                ; =0
+182761ae8: 7100083f    	cmp	w1, #0x2
+182761aec: 54000941    	b.ne	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761af0: 39424100    	ldrb	w0, [x8, #0x90]
+182761af4: 14000048    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761af8: 7100203f    	cmp	w1, #0x8
+182761afc: 540003e0    	b.eq	0x182761b78 <_SLEventGetIntegerValueField+0x648>
+182761b00: 7100243f    	cmp	w1, #0x9
+182761b04: 54000881    	b.ne	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761b08: 79412100    	ldrh	w0, [x8, #0x90]
+182761b0c: 14000042    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761b10: b9808d00    	ldrsw	x0, [x8, #0x8c]
+182761b14: 14000040    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761b18: 7102a83f    	cmp	w1, #0xaa
+182761b1c: 540006a1    	b.ne	0x182761bf0 <_SLEventGetIntegerValueField+0x6c0>
+182761b20: 1400003a    	b	0x182761c08 <_SLEventGetIntegerValueField+0x6d8>
+182761b24: 7101743f    	cmp	w1, #0x5d
+182761b28: 54000c6c    	b.gt	0x182761cb4 <_SLEventGetIntegerValueField+0x784>
+182761b2c: 7101603f    	cmp	w1, #0x58
+182761b30: 540013c0    	b.eq	0x182761da8 <_SLEventGetIntegerValueField+0x878>
+182761b34: 7101743f    	cmp	w1, #0x5d
+182761b38: 540006e1    	b.ne	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761b3c: b9809100    	ldrsw	x0, [x8, #0x90]
+182761b40: 14000035    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761b44: 7102203f    	cmp	w1, #0x88
+182761b48: 54000c6c    	b.gt	0x182761cd4 <_SLEventGetIntegerValueField+0x7a4>
+182761b4c: 7101903f    	cmp	w1, #0x64
+182761b50: 540007c0    	b.eq	0x182761c48 <_SLEventGetIntegerValueField+0x718>
+182761b54: 7101ec3f    	cmp	w1, #0x7b
+182761b58: 540005e1    	b.ne	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761b5c: b940b508    	ldr	w8, [x8, #0xb4]
+182761b60: 92400d00    	and	x0, x8, #0xf
+182761b64: 1400002c    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761b68: 71014c3f    	cmp	w1, #0x53
+182761b6c: 54000060    	b.eq	0x182761b78 <_SLEventGetIntegerValueField+0x648>
+182761b70: 71018c3f    	cmp	w1, #0x63
+182761b74: 54000501    	b.ne	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761b78: 79811500    	ldrsh	x0, [x8, #0x8a]
+182761b7c: 14000026    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761b80: b9809d00    	ldrsw	x0, [x8, #0x9c]
+182761b84: 14000024    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761b88: 39824500    	ldrsb	x0, [x8, #0x91]
+182761b8c: 14000022    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761b90: b940c100    	ldr	w0, [x8, #0xc0]
+182761b94: 14000020    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761b98: 39422100    	ldrb	w0, [x8, #0x88]
+182761b9c: 1400001e    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761ba0: 7100143f    	cmp	w1, #0x5
+182761ba4: 540000a0    	b.eq	0x182761bb8 <_SLEventGetIntegerValueField+0x688>
+182761ba8: d2800000    	mov	x0, #0x0                ; =0
+182761bac: 7100183f    	cmp	w1, #0x6
+182761bb0: 54000321    	b.ne	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761bb4: 14000035    	b	0x182761c88 <_SLEventGetIntegerValueField+0x758>
+182761bb8: 79812d00    	ldrsh	x0, [x8, #0x96]
+182761bbc: 14000016    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761bc0: 7101683f    	cmp	w1, #0x5a
+182761bc4: 540000c0    	b.eq	0x182761bdc <_SLEventGetIntegerValueField+0x6ac>
+182761bc8: d2800000    	mov	x0, #0x0                ; =0
+182761bcc: 71016c3f    	cmp	w1, #0x5b
+182761bd0: 54000221    	b.ne	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761bd4: b940bd00    	ldr	w0, [x8, #0xbc]
+182761bd8: 1400000f    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761bdc: 39422500    	ldrb	w0, [x8, #0x89]
+182761be0: 1400000d    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761be4: 7102a83f    	cmp	w1, #0xaa
+182761be8: 54000100    	b.eq	0x182761c08 <_SLEventGetIntegerValueField+0x6d8>
+182761bec: d2800000    	mov	x0, #0x0                ; =0
+182761bf0: 7102ac3f    	cmp	w1, #0xab
+182761bf4: 54000101    	b.ne	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761bf8: f9407108    	ldr	x8, [x8, #0xe0]
+182761bfc: b4ffef28    	cbz	x8, 0x1827619e0 <_SLEventGetIntegerValueField+0x4b0>
+182761c00: b9804d00    	ldrsw	x0, [x8, #0x4c]
+182761c04: 14000004    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761c08: f9407108    	ldr	x8, [x8, #0xe0]
+182761c0c: b4ffeea8    	cbz	x8, 0x1827619e0 <_SLEventGetIntegerValueField+0x4b0>
+182761c10: b9804900    	ldrsw	x0, [x8, #0x48]
+182761c14: a8c17bfd    	ldp	x29, x30, [sp], #0x10
+182761c18: d65f0fff    	retab
+182761c1c: b9409900    	ldr	w0, [x8, #0x98]
+182761c20: 17fffffd    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761c24: 7102903f    	cmp	w1, #0xa4
+182761c28: 54000080    	b.eq	0x182761c38 <_SLEventGetIntegerValueField+0x708>
+182761c2c: 7102943f    	cmp	w1, #0xa5
+182761c30: 540003a0    	b.eq	0x182761ca4 <_SLEventGetIntegerValueField+0x774>
+182761c34: 17fffff8    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761c38: b940a500    	ldr	w0, [x8, #0xa4]
+182761c3c: 17fffff6    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761c40: 79414100    	ldrh	w0, [x8, #0xa0]
+182761c44: 17fffff4    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761c48: b980ad00    	ldrsw	x0, [x8, #0xac]
+182761c4c: 17fffff2    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761c50: 79413100    	ldrh	w0, [x8, #0x98]
+182761c54: 17fffff0    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761c58: b940b100    	ldr	w0, [x8, #0xb0]
+182761c5c: 17ffffee    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761c60: 79813500    	ldrsh	x0, [x8, #0x9a]
+182761c64: 17ffffec    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761c68: 79411900    	ldrh	w0, [x8, #0x8c]
+182761c6c: 17ffffea    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761c70: b9409d00    	ldr	w0, [x8, #0x9c]
+182761c74: 17ffffe8    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761c78: 7100343f    	cmp	w1, #0xd
+182761c7c: 540009c0    	b.eq	0x182761db4 <_SLEventGetIntegerValueField+0x884>
+182761c80: 7100383f    	cmp	w1, #0xe
+182761c84: 54fffc81    	b.ne	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761c88: b940b908    	ldr	w8, [x8, #0xb8]
+182761c8c: 92400100    	and	x0, x8, #0x1
+182761c90: 17ffffe1    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761c94: 7101883f    	cmp	w1, #0x62
+182761c98: 540000a0    	b.eq	0x182761cac <_SLEventGetIntegerValueField+0x77c>
+182761c9c: 71018c3f    	cmp	w1, #0x63
+182761ca0: 54fffba1    	b.ne	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761ca4: b940a900    	ldr	w0, [x8, #0xa8]
+182761ca8: 17ffffdb    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761cac: b980a500    	ldrsw	x0, [x8, #0xa4]
+182761cb0: 17ffffd9    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761cb4: 7101783f    	cmp	w1, #0x5e
+182761cb8: 540000a0    	b.eq	0x182761ccc <_SLEventGetIntegerValueField+0x79c>
+182761cbc: 71017c3f    	cmp	w1, #0x5f
+182761cc0: 54fffaa1    	b.ne	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761cc4: b9809900    	ldrsw	x0, [x8, #0x98]
+182761cc8: 17ffffd3    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761ccc: b9809500    	ldrsw	x0, [x8, #0x94]
+182761cd0: 17ffffd1    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761cd4: 7102243f    	cmp	w1, #0x89
+182761cd8: 54000720    	b.eq	0x182761dbc <_SLEventGetIntegerValueField+0x88c>
+182761cdc: 7102b43f    	cmp	w1, #0xad
+182761ce0: 54fff9a1    	b.ne	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761ce4: b940b500    	ldr	w0, [x8, #0xb4]
+182761ce8: 17ffffcb    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761cec: 79812500    	ldrsh	x0, [x8, #0x92]
+182761cf0: 17ffffc9    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761cf4: b980b100    	ldrsw	x0, [x8, #0xb0]
+182761cf8: 17ffffc7    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761cfc: b9408d00    	ldr	w0, [x8, #0x8c]
+182761d00: 17ffffc5    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761d04: b980a900    	ldrsw	x0, [x8, #0xa8]
+182761d08: 17ffffc3    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761d0c: 79411500    	ldrh	w0, [x8, #0x8a]
+182761d10: 17ffffc1    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761d14: b9409100    	ldr	w0, [x8, #0x90]
+182761d18: 17ffffbf    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761d1c: 79413900    	ldrh	w0, [x8, #0x9c]
+182761d20: 17ffffbd    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761d24: f9404900    	ldr	x0, [x8, #0x90]
+182761d28: 17ffffbb    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761d2c: bd40a500    	ldr	s0, [x8, #0xa4]
+182761d30: 9e380000    	fcvtzs	x0, s0
+182761d34: 17ffffb8    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761d38: b940c900    	ldr	w0, [x8, #0xc8]
+182761d3c: 17ffffb6    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761d40: 39425500    	ldrb	w0, [x8, #0x95]
+182761d44: 17ffffb4    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761d48: 39428900    	ldrb	w0, [x8, #0xa2]
+182761d4c: 17ffffb2    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761d50: b940cd00    	ldr	w0, [x8, #0xcc]
+182761d54: 17ffffb0    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761d58: 39425100    	ldrb	w0, [x8, #0x94]
+182761d5c: 17ffffae    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761d60: 39425900    	ldrb	w0, [x8, #0x96]
+182761d64: 17ffffac    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761d68: b940ad00    	ldr	w0, [x8, #0xac]
+182761d6c: 17ffffaa    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761d70: 79414500    	ldrh	w0, [x8, #0xa2]
+182761d74: 17ffffa8    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761d78: 3942d500    	ldrb	w0, [x8, #0xb5]
+182761d7c: 17ffffa6    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761d80: 79413d00    	ldrh	w0, [x8, #0x9e]
+182761d84: 17ffffa4    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761d88: f9405500    	ldr	x0, [x8, #0xa8]
+182761d8c: 17ffffa2    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761d90: 79413500    	ldrh	w0, [x8, #0x9a]
+182761d94: 17ffffa0    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761d98: 3942d100    	ldrb	w0, [x8, #0xb4]
+182761d9c: 17ffff9e    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761da0: 79811100    	ldrsh	x0, [x8, #0x88]
+182761da4: 17ffff9c    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761da8: b940b908    	ldr	w8, [x8, #0xb8]
+182761dac: d3410500    	ubfx	x0, x8, #1, #1
+182761db0: 17ffff99    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761db4: 79811900    	ldrsh	x0, [x8, #0x8c]
+182761db8: 17ffff97    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761dbc: b940b908    	ldr	w8, [x8, #0xb8]
+182761dc0: d3420900    	ubfx	x0, x8, #2, #1
+182761dc4: 17ffff94    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761dc8: 79816d00    	ldrsh	x0, [x8, #0xb6]
+182761dcc: 17ffff92    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761dd0: 79816900    	ldrsh	x0, [x8, #0xb4]
+182761dd4: 17ffff90    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761dd8: 79414d00    	ldrh	w0, [x8, #0xa6]
+182761ddc: 17ffff8e    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761de0: 79815500    	ldrsh	x0, [x8, #0xaa]
+182761de4: 17ffff8c    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761de8: 79815d00    	ldrsh	x0, [x8, #0xae]
+182761dec: 17ffff8a    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761df0: 79816500    	ldrsh	x0, [x8, #0xb2]
+182761df4: 17ffff88    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761df8: 79415900    	ldrh	w0, [x8, #0xac]
+182761dfc: 17ffff86    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761e00: 79815100    	ldrsh	x0, [x8, #0xa8]
+182761e04: 17ffff84    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761e08: 79416100    	ldrh	w0, [x8, #0xb0]
+182761e0c: 17ffff82    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761e10: 79412100    	ldrh	w0, [x8, #0x90]
+182761e14: 17ffff80    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761e18: 39429100    	ldrb	w0, [x8, #0xa4]
+182761e1c: 17ffff7e    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761e20: 79411900    	ldrh	w0, [x8, #0x8c]
+182761e24: 17ffff7c    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761e28: 79411d00    	ldrh	w0, [x8, #0x8e]
+182761e2c: 17ffff7a    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761e30: 79411500    	ldrh	w0, [x8, #0x8a]
+182761e34: 17ffff78    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761e38: 79412500    	ldrh	w0, [x8, #0x92]
+182761e3c: 17ffff76    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761e40: 39429500    	ldrb	w0, [x8, #0xa5]
+182761e44: 17ffff74    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761e48: 79814900    	ldrsh	x0, [x8, #0xa4]
+182761e4c: 17ffff72    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761e50: 79814d00    	ldrsh	x0, [x8, #0xa6]
+182761e54: 17ffff70    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761e58: 79813d00    	ldrsh	x0, [x8, #0x9e]
+182761e5c: 17ffff6e    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761e60: 79412d00    	ldrh	w0, [x8, #0x96]
+182761e64: 17ffff6c    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761e68: 79412900    	ldrh	w0, [x8, #0x94]
+182761e6c: 17ffff6a    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761e70: 79814500    	ldrsh	x0, [x8, #0xa2]
+182761e74: 17ffff68    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>
+182761e78: 79813100    	ldrsh	x0, [x8, #0x98]
+182761e7c: 17ffff66    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>

@@ -1,0 +1,56 @@
+
+/Users/barut/macOS-API-Research/snapshots/27.2-26B123-arm64e/Binaries/AppKit:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+000000018b030dec <-[NSWindow(NSWindowResizing) _hitTestForLeftMouseDownEvent:]>:
+18b030dec: d503237f    	pacibsp
+18b030df0: a9bd57f6    	stp	x22, x21, [sp, #-0x30]!
+18b030df4: a9014ff4    	stp	x20, x19, [sp, #0x10]
+18b030df8: a9027bfd    	stp	x29, x30, [sp, #0x20]
+18b030dfc: 910083fd    	add	x29, sp, #0x20
+18b030e00: aa0203f4    	mov	x20, x2
+18b030e04: aa0003f3    	mov	x19, x0
+18b030e08: aa0203e0    	mov	x0, x2
+18b030e0c: 95405b09    	bl	0x190047a30 [clickCount] <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a4730>
+18b030e10: f100081f    	cmp	x0, #0x2
+18b030e14: 54000121    	b.ne	0x18b030e38 <-[NSWindow(NSWindowResizing) _hitTestForLeftMouseDownEvent:]+0x4c>
+18b030e18: d0301f48    	adrp	x8, 0x1eb41a000 <_OBJC_IVAR_$_NSTableOverlappingColumnClipHelper._isClipping>
+18b030e1c: 91361108    	add	x8, x8, #0xd84
+18b030e20: b9800108    	ldrsw	x8, [x8]
+18b030e24: 8b080268    	add	x8, x19, x8
+18b030e28: f9400108    	ldr	x8, [x8]
+18b030e2c: f100011f    	cmp	x8, #0x0
+18b030e30: 1a9f07f5    	cset	w21, ne
+18b030e34: 14000002    	b	0x18b030e3c <-[NSWindow(NSWindowResizing) _hitTestForLeftMouseDownEvent:]+0x50>
+18b030e38: 52800015    	mov	w21, #0x0               ; =0
+18b030e3c: aa1403e0    	mov	x0, x20
+18b030e40: 9540c668    	bl	0x1900627e0 [locationInWindow] <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44bf4e0>
+18b030e44: aa1303e0    	mov	x0, x19
+18b030e48: 52800002    	mov	w2, #0x0                ; =0
+18b030e4c: 953fdeb9    	bl	0x190028930 [_resizeDirectionForMouseLocation:forTouch:] <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4485630>
+18b030e50: b100041f    	cmn	x0, #0x1
+18b030e54: 54000080    	b.eq	0x18b030e64 <-[NSWindow(NSWindowResizing) _hitTestForLeftMouseDownEvent:]+0x78>
+18b030e58: d0301f48    	adrp	x8, 0x1eb41a000 <_OBJC_IVAR_$_NSTableOverlappingColumnClipHelper._isClipping>
+18b030e5c: 91357108    	add	x8, x8, #0xd5c
+18b030e60: 14000004    	b	0x18b030e70 <-[NSWindow(NSWindowResizing) _hitTestForLeftMouseDownEvent:]+0x84>
+18b030e64: 34000155    	cbz	w21, 0x18b030e8c <-[NSWindow(NSWindowResizing) _hitTestForLeftMouseDownEvent:]+0xa0>
+18b030e68: d0301f48    	adrp	x8, 0x1eb41a000 <_OBJC_IVAR_$_NSTableOverlappingColumnClipHelper._isClipping>
+18b030e6c: 91361108    	add	x8, x8, #0xd84
+18b030e70: b9800108    	ldrsw	x8, [x8]
+18b030e74: 8b080268    	add	x8, x19, x8
+18b030e78: f9400100    	ldr	x0, [x8]
+18b030e7c: a9427bfd    	ldp	x29, x30, [sp, #0x20]
+18b030e80: a9414ff4    	ldp	x20, x19, [sp, #0x10]
+18b030e84: a8c357f6    	ldp	x22, x21, [sp], #0x30
+18b030e88: d65f0fff    	retab
+18b030e8c: aa1303e0    	mov	x0, x19
+18b030e90: aa1403e1    	mov	x1, x20
+18b030e94: a9427bfd    	ldp	x29, x30, [sp, #0x20]
+18b030e98: a9414ff4    	ldp	x20, x19, [sp, #0x10]
+18b030e9c: a8c357f6    	ldp	x22, x21, [sp], #0x30
+18b030ea0: d50323ff    	autibsp
+18b030ea4: ca1e07d0    	eor	x16, x30, x30, lsl #1
+18b030ea8: b6f00050    	tbz	x16, #0x3e, 0x18b030eb0 <-[NSWindow(NSWindowResizing) _hitTestForLeftMouseDownEvent:]+0xc4>
+18b030eac: d4388e20    	brk	#0xc471
+18b030eb0: 17f7100a    	b	0x18adf4ed8 <-[NSWindow _hitTestForCursorEvent:]>

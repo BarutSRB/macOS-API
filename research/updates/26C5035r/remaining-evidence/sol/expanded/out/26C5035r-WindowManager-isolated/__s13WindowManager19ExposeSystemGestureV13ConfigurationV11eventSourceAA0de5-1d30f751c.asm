@@ -1,0 +1,8 @@
+1d30f751c	mov x1,x20
+1d30f7520	adrp x16,0x1d30e8000
+1d30f7524	add x16,x16,#0x734
+1d30f7528	mov x17,x0
+1d30f752c	movk x17,#0xf45, LSL #48
+1d30f7530	pacia x16,x17
+1d30f7534	mov x0,x16
+1d30f7538	ret

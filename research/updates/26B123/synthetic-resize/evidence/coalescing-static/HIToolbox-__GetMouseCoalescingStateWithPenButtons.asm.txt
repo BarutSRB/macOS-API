@@ -1,0 +1,35 @@
+
+/Users/barut/macOS-API-Research/snapshots/27.2-26B123-arm64e/Binaries/HIToolbox:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+000000018f08c0e8 <__GetMouseCoalescingStateWithPenButtons>:
+18f08c0e8: d503237f    	pacibsp
+18f08c0ec: a9bd57f6    	stp	x22, x21, [sp, #-0x30]!
+18f08c0f0: a9014ff4    	stp	x20, x19, [sp, #0x10]
+18f08c0f4: a9027bfd    	stp	x29, x30, [sp, #0x20]
+18f08c0f8: 910083fd    	add	x29, sp, #0x20
+18f08c0fc: aa0003f4    	mov	x20, x0
+18f08c100: b02f4588    	adrp	x8, 0x1ed93d000 <__MergedGlobals+0xb8>
+18f08c104: 394e4508    	ldrb	w8, [x8, #0x391]
+18f08c108: 7100011f    	cmp	w8, #0x0
+18f08c10c: 1a9f17f3    	cset	w19, eq
+18f08c110: 52800000    	mov	w0, #0x0                ; =0
+18f08c114: 97f9d1a2    	bl	0x18ef0079c <__ZL22AcquireCoalescingStackh>
+18f08c118: b4000180    	cbz	x0, 0x18f08c148 <__GetMouseCoalescingStateWithPenButtons+0x60>
+18f08c11c: aa0003f5    	mov	x21, x0
+18f08c120: 9441aff8    	bl	0x1900f8100 <_objc_msgSend$zone+0xfbb4e0>
+18f08c124: f1000401    	subs	x1, x0, #0x1
+18f08c128: 540000eb    	b.lt	0x18f08c144 <__GetMouseCoalescingStateWithPenButtons+0x5c>
+18f08c12c: aa1503e0    	mov	x0, x21
+18f08c130: 9441affc    	bl	0x1900f8120 <_objc_msgSend$zone+0xfbb500>
+18f08c134: 39401813    	ldrb	w19, [x0, #0x6]
+18f08c138: b4000074    	cbz	x20, 0x18f08c144 <__GetMouseCoalescingStateWithPenButtons+0x5c>
+18f08c13c: 79400808    	ldrh	w8, [x0, #0x4]
+18f08c140: 79000288    	strh	w8, [x20]
+18f08c144: 97f9d1b2    	bl	0x18ef0080c <__ZL22ReleaseCoalescingStackv>
+18f08c148: aa1303e0    	mov	x0, x19
+18f08c14c: a9427bfd    	ldp	x29, x30, [sp, #0x20]
+18f08c150: a9414ff4    	ldp	x20, x19, [sp, #0x10]
+18f08c154: a8c357f6    	ldp	x22, x21, [sp], #0x30
+18f08c158: d65f0fff    	retab

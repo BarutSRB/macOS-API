@@ -1,0 +1,418 @@
+image: QuartzCore
+old: __XContextRecorderRemoveContext @ 0x18e0ebda8 size 552
+new: __XContextRecorderRemoveContext @ 0x18e0f0dd4 size 644
+kind: code token_delta: 42
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -1,20 +1,25 @@
+ d503237f
+-a9bd57f6
+-a9014ff4
+-a9027bfd
+-910083fd
++d10183ff
++a90357f6
++a9044ff4
++a9057bfd
++910143fd
+ aa0103f3
++["LOAD", 4181721096, ["UNRESOLVED"]]
++f9400108
++f90017e8
+ b9400008
+-37f80168
++37f80188
+ b9400408
+ 7100911f
+-54000101
+-b9402408
+-35000088
+-b9402808
+-7100811f
+-540001a2
++54000121
++aa0003e8
++b8424d09
++35000089
++b9400509
++7100813f
++54000282
+ 12802688
+-["B", ["SELF", 76]]
++["B", ["SELF", 100]]
+ 128025e8
+ b9002268
+@@ -22,9 +27,24 @@
+ f9400108
+ f9000e68
+-a9427bfd
+-a9414ff4
+-a8c357f6
++f94017e8
++["LOAD", 4181721097, ["UNRESOLVED"]]
++f9400129
++eb08013f
++54000fa1
++a9457bfd
++a9444ff4
++a94357f6
++910183ff
+ d65f0fff
+ b9402015
++3cc14100
++3cc24101
++ad0007e0
++910003e0
++["BL", ["FN", "__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t", 0]]
++37400080
++52880028
++72bf6528
++["B", ["SELF", 100]]
+ ["LOAD", 4181721096, ["DATA", "__DATA", "__bss", "__ZZN2CA6Render15ContextRecorder15shared_recorderEvE4once", 0]]
+ b100051f
+@@ -66,5 +86,5 @@
+ eb09011f
+ 9a8a310a
+-["B", ["SELF", 288]]
++["B", ["SELF", 376]]
+ 8a08018a
+ f840828b
+@@ -84,5 +104,5 @@
+ eb0901bf
+ 9a8e31ad
+-["B", ["SELF", 360]]
++["B", ["SELF", 448]]
+ 8a0c01ad
+ eb0a01bf
+@@ -97,5 +117,5 @@
+ eb0901bf
+ 9a8e31ad
+-["B", ["SELF", 412]]
++["B", ["SELF", 500]]
+ 8a0c01ad
+ eb0a01bf
+@@ -111,5 +131,5 @@
+ eb0901df
+ 9a8c31c9
+-["B", ["SELF", 468]]
++["B", ["SELF", 556]]
+ 8a0c01c9
+ eb0a013f
+@@ -127,7 +147,8 @@
+ ["BL", ["UNRESOLVED"]]
+ 52800008
+-["B", ["SELF", 76]]
++["B", ["SELF", 100]]
+ ["ADDR", 2432696320, ["DATA", "__DATA", "__bss", "__ZZN2CA6Render15ContextRecorder15shared_recorderEvE4once", 0]]
+ ["ADDR", 2432696321, ["DATA", "__AUTH_CONST", "__const", "___block_literal_global.6662", 0]]
+ ["BL", ["UNRESOLVED"]]
+-["B", ["SELF", 132]]
++["B", ["SELF", 220]]
++["BL", ["UNRESOLVED"]]
+
+== 26B5112a disassembly (extracted Binaries/QuartzCore) ==
+000000018e0ebda8 <__XContextRecorderRemoveContext>:
+18e0ebda8:     	pacibsp
+18e0ebdac:     	stp	x22, x21, [sp, #-0x30]!
+18e0ebdb0:     	stp	x20, x19, [sp, #0x10]
+18e0ebdb4:     	stp	x29, x30, [sp, #0x20]
+18e0ebdb8:     	add	x29, sp, #0x20
+18e0ebdbc:     	mov	x19, x1
+18e0ebdc0:     	ldr	w8, [x0]
+18e0ebdc4:     	tbnz	w8, #0x1f, 0x18e0ebdf0 <__XContextRecorderRemoveContext+0x48>
+18e0ebdc8:     	ldr	w8, [x0, #0x4]
+18e0ebdcc:     	cmp	w8, #0x24
+18e0ebdd0:     	b.ne	0x18e0ebdf0 <__XContextRecorderRemoveContext+0x48>
+18e0ebdd4:     	ldr	w8, [x0, #0x24]
+18e0ebdd8:     	cbnz	w8, 0x18e0ebde8 <__XContextRecorderRemoveContext+0x40>
+18e0ebddc:     	ldr	w8, [x0, #0x28]
+18e0ebde0:     	cmp	w8, #0x20
+18e0ebde4:     	b.hs	0x18e0ebe18 <__XContextRecorderRemoveContext+0x70>
+18e0ebde8:     	mov	w8, #-0x135             ; =-309
+18e0ebdec:     	b	0x18e0ebdf4 <__XContextRecorderRemoveContext+0x4c>
+18e0ebdf0:     	mov	w8, #-0x130             ; =-304
+18e0ebdf4:     	str	w8, [x19, #0x20]
+18e0ebdf8:     	adrp	x8, 0x1e01c8000 <_objc_msgSend$zoom+0x520528a0>
+18e0ebdfc:     	ldr	x8, [x8, #0xab0]
+18e0ebe00:     	ldr	x8, [x8]
+18e0ebe04:     	str	x8, [x19, #0x18]
+18e0ebe08:     	ldp	x29, x30, [sp, #0x20]
+18e0ebe0c:     	ldp	x20, x19, [sp, #0x10]
+18e0ebe10:     	ldp	x22, x21, [sp], #0x30
+18e0ebe14:     	retab
+18e0ebe18:     	ldr	w21, [x0, #0x20]
+18e0ebe1c:     	adrp	x8, 0x1eb5fd000 <__ZZ15CAViewGetTypeIDE4type>
+18e0ebe20:     	ldr	x8, [x8, #0x158]
+18e0ebe24:     	cmn	x8, #0x1
+18e0ebe28:     	b.ne	0x18e0ebfb8 <__XContextRecorderRemoveContext+0x210>
+18e0ebe2c:     	adrp	x8, 0x1eb5fd000 <__ZZ15CAViewGetTypeIDE4type>
+18e0ebe30:     	ldr	x20, [x8, #0x150]
+18e0ebe34:     	mov	x0, x20
+18e0ebe38:     	bl	0x19010d0a0 <_objc_msgSend$zoom+0x1f97940>
+18e0ebe3c:     	mov	x0, x21
+18e0ebe40:     	bl	0x18dd65c70 <__ZN2CA6Render7Context13context_by_idEj>
+18e0ebe44:     	cbz	x0, 0x18e0ebe88 <__XContextRecorderRemoveContext+0xe0>
+18e0ebe48:     	mov	x22, x0
+18e0ebe4c:     	mov	x1, #0x0                ; =0
+18e0ebe50:     	bl	0x18de8ba04 <__ZN2CA6Render7Context14set_serializerEPNS0_10SerializerE>
+18e0ebe54:     	add	x8, x22, #0x8
+18e0ebe58:     	mov	w9, #-0x1               ; =-1
+18e0ebe5c:     	ldaddal	w9, w8, [x8]
+18e0ebe60:     	cmp	w8, #0x1
+18e0ebe64:     	b.ne	0x18e0ebe88 <__XContextRecorderRemoveContext+0xe0>
+18e0ebe68:     	ldr	x16, [x22]
+18e0ebe6c:     	mov	x17, x22
+18e0ebe70:     	movk	x17, #0x660e, lsl #48
+18e0ebe74:     	autda	x16, x17
+18e0ebe78:     	ldr	x8, [x16, #0x10]!
+18e0ebe7c:     	mov	x0, x22
+18e0ebe80:     	movk	x16, #0xb986, lsl #48
+18e0ebe84:     	blraa	x8, x16
+18e0ebe88:     	add	x0, x20, #0x8
+18e0ebe8c:     	mov	x1, x21
+18e0ebe90:     	bl	0x18de13af0 <__ZNSt3__112__hash_tableIjNS_4hashIjEENS_8equal_toIjEENS_9allocatorIjEEE4findIjEENS_15__hash_iteratorIPNS_11__hash_nodeIjPvEEEERKT_>
+18e0ebe94:     	cbz	x0, 0x18e0ebfa8 <__XContextRecorderRemoveContext+0x200>
+18e0ebe98:     	mov	x1, x0
+18e0ebe9c:     	ldr	x9, [x20, #0x10]
+18e0ebea0:     	ldr	x8, [x0, #0x8]
+18e0ebea4:     	sub	x12, x9, #0x1
+18e0ebea8:     	tst	x9, x12
+18e0ebeac:     	b.eq	0x18e0ebec4 <__XContextRecorderRemoveContext+0x11c>
+18e0ebeb0:     	udiv	x10, x8, x9
+18e0ebeb4:     	msub	x10, x10, x9, x8
+18e0ebeb8:     	cmp	x8, x9
+18e0ebebc:     	csel	x10, x8, x10, lo
+18e0ebec0:     	b	0x18e0ebec8 <__XContextRecorderRemoveContext+0x120>
+18e0ebec4:     	and	x10, x12, x8
+18e0ebec8:     	ldur	x11, [x20, #0x8]
+18e0ebecc:     	ldr	x13, [x11, x10, lsl #3]
+18e0ebed0:     	mov	x8, x13
+18e0ebed4:     	ldr	x13, [x13]
+18e0ebed8:     	cmp	x13, x1
+18e0ebedc:     	b.ne	0x18e0ebed0 <__XContextRecorderRemoveContext+0x128>
+18e0ebee0:     	add	x13, x20, #0x18
+18e0ebee4:     	cmp	x8, x13
+18e0ebee8:     	b.eq	0x18e0ebf18 <__XContextRecorderRemoveContext+0x170>
+18e0ebeec:     	ldr	x13, [x8, #0x8]
+18e0ebef0:     	tst	x9, x12
+18e0ebef4:     	b.eq	0x18e0ebf0c <__XContextRecorderRemoveContext+0x164>
+18e0ebef8:     	udiv	x14, x13, x9
+18e0ebefc:     	msub	x14, x14, x9, x13
+18e0ebf00:     	cmp	x13, x9
+18e0ebf04:     	csel	x13, x13, x14, lo
+18e0ebf08:     	b	0x18e0ebf10 <__XContextRecorderRemoveContext+0x168>
+18e0ebf0c:     	and	x13, x13, x12
+18e0ebf10:     	cmp	x13, x10
+18e0ebf14:     	b.eq	0x18e0ebf50 <__XContextRecorderRemoveContext+0x1a8>
+18e0ebf18:     	ldr	x13, [x1]
+18e0ebf1c:     	cbz	x13, 0x18e0ebf4c <__XContextRecorderRemoveContext+0x1a4>
+18e0ebf20:     	ldr	x13, [x13, #0x8]
+18e0ebf24:     	tst	x9, x12
+18e0ebf28:     	b.eq	0x18e0ebf40 <__XContextRecorderRemoveContext+0x198>
+18e0ebf2c:     	udiv	x14, x13, x9
+18e0ebf30:     	msub	x14, x14, x9, x13
+18e0ebf34:     	cmp	x13, x9
+18e0ebf38:     	csel	x13, x13, x14, lo
+18e0ebf3c:     	b	0x18e0ebf44 <__XContextRecorderRemoveContext+0x19c>
+18e0ebf40:     	and	x13, x13, x12
+18e0ebf44:     	cmp	x13, x10
+18e0ebf48:     	b.eq	0x18e0ebf50 <__XContextRecorderRemoveContext+0x1a8>
+18e0ebf4c:     	str	xzr, [x11, x10, lsl #3]
+18e0ebf50:     	ldr	x13, [x1]
+18e0ebf54:     	cbz	x13, 0x18e0ebf8c <__XContextRecorderRemoveContext+0x1e4>
+18e0ebf58:     	ldr	x14, [x13, #0x8]
+18e0ebf5c:     	tst	x9, x12
+18e0ebf60:     	b.eq	0x18e0ebf78 <__XContextRecorderRemoveContext+0x1d0>
+18e0ebf64:     	udiv	x12, x14, x9
+18e0ebf68:     	msub	x12, x12, x9, x14
+18e0ebf6c:     	cmp	x14, x9
+18e0ebf70:     	csel	x9, x14, x12, lo
+18e0ebf74:     	b	0x18e0ebf7c <__XContextRecorderRemoveContext+0x1d4>
+18e0ebf78:     	and	x9, x14, x12
+18e0ebf7c:     	cmp	x9, x10
+18e0ebf80:     	b.eq	0x18e0ebf8c <__XContextRecorderRemoveContext+0x1e4>
+18e0ebf84:     	str	x8, [x11, x9, lsl #3]
+18e0ebf88:     	ldr	x13, [x1]
+18e0ebf8c:     	str	x13, [x8]
+18e0ebf90:     	str	xzr, [x1]
+18e0ebf94:     	ldr	x8, [x20, #0x20]
+18e0ebf98:     	sub	x8, x8, #0x1
+18e0ebf9c:     	str	x8, [x20, #0x20]
+18e0ebfa0:     	mov	w0, #0x1                ; =1
+18e0ebfa4:     	bl	0x18de9eb84 <__ZNSt3__122__hash_node_destructorINS_9allocatorINS_11__hash_nodeINS_17__hash_value_typeIjNS_10unique_ptrIN2CA6Render8RecorderENS_14default_deleteIS7_EEEEEEPvEEEEEclB9nqn220106EPSD_>
+18e0ebfa8:     	mov	x0, x20
+18e0ebfac:     	bl	0x19010d0c0 <_objc_msgSend$zoom+0x1f97960>
+18e0ebfb0:     	mov	w8, #0x0                ; =0
+18e0ebfb4:     	b	0x18e0ebdf4 <__XContextRecorderRemoveContext+0x4c>
+18e0ebfb8:     	adrp	x0, 0x1eb5fd000 <__ZZ15CAViewGetTypeIDE4type>
+18e0ebfbc:     	add	x0, x0, #0x158
+18e0ebfc0:     	adrp	x1, 0x1e2d04000 <_CASCARenderServices_subsystem+0xd68>
+18e0ebfc4:     	add	x1, x1, #0xa60
+18e0ebfc8:     	bl	0x19010c420 <_objc_msgSend$zoom+0x1f96cc0>
+18e0ebfcc:     	b	0x18e0ebe2c <__XContextRecorderRemoveContext+0x84>
+
+== 26B118 disassembly (extracted Binaries/QuartzCore) ==
+000000018e0f0dd4 <__XContextRecorderRemoveContext>:
+18e0f0dd4:     	pacibsp
+18e0f0dd8:     	sub	sp, sp, #0x60
+18e0f0ddc:     	stp	x22, x21, [sp, #0x30]
+18e0f0de0:     	stp	x20, x19, [sp, #0x40]
+18e0f0de4:     	stp	x29, x30, [sp, #0x50]
+18e0f0de8:     	add	x29, sp, #0x50
+18e0f0dec:     	mov	x19, x1
+18e0f0df0:     	adrp	x8, 0x1e01c4000 <_objc_msgSend$zoom+0x52049820>
+18e0f0df4:     	ldr	x8, [x8, #0x920]
+18e0f0df8:     	ldr	x8, [x8]
+18e0f0dfc:     	str	x8, [sp, #0x28]
+18e0f0e00:     	ldr	w8, [x0]
+18e0f0e04:     	tbnz	w8, #0x1f, 0x18e0f0e34 <__XContextRecorderRemoveContext+0x60>
+18e0f0e08:     	ldr	w8, [x0, #0x4]
+18e0f0e0c:     	cmp	w8, #0x24
+18e0f0e10:     	b.ne	0x18e0f0e34 <__XContextRecorderRemoveContext+0x60>
+18e0f0e14:     	mov	x8, x0
+18e0f0e18:     	ldr	w9, [x8, #0x24]!
+18e0f0e1c:     	cbnz	w9, 0x18e0f0e2c <__XContextRecorderRemoveContext+0x58>
+18e0f0e20:     	ldr	w9, [x8, #0x4]
+18e0f0e24:     	cmp	w9, #0x20
+18e0f0e28:     	b.hs	0x18e0f0e78 <__XContextRecorderRemoveContext+0xa4>
+18e0f0e2c:     	mov	w8, #-0x135             ; =-309
+18e0f0e30:     	b	0x18e0f0e38 <__XContextRecorderRemoveContext+0x64>
+18e0f0e34:     	mov	w8, #-0x130             ; =-304
+18e0f0e38:     	str	w8, [x19, #0x20]
+18e0f0e3c:     	adrp	x8, 0x1e01c4000 <_objc_msgSend$zoom+0x52049820>
+18e0f0e40:     	ldr	x8, [x8, #0xb28]
+18e0f0e44:     	ldr	x8, [x8]
+18e0f0e48:     	str	x8, [x19, #0x18]
+18e0f0e4c:     	ldr	x8, [sp, #0x28]
+18e0f0e50:     	adrp	x9, 0x1e01c4000 <_objc_msgSend$zoom+0x52049820>
+18e0f0e54:     	ldr	x9, [x9, #0x920]
+18e0f0e58:     	ldr	x9, [x9]
+18e0f0e5c:     	cmp	x9, x8
+18e0f0e60:     	b.ne	0x18e0f1054 <__XContextRecorderRemoveContext+0x280>
+18e0f0e64:     	ldp	x29, x30, [sp, #0x50]
+18e0f0e68:     	ldp	x20, x19, [sp, #0x40]
+18e0f0e6c:     	ldp	x22, x21, [sp, #0x30]
+18e0f0e70:     	add	sp, sp, #0x60
+18e0f0e74:     	retab
+18e0f0e78:     	ldr	w21, [x0, #0x20]
+18e0f0e7c:     	ldur	q0, [x8, #0x14]
+18e0f0e80:     	ldur	q1, [x8, #0x24]
+18e0f0e84:     	stp	q0, q1, [sp]
+18e0f0e88:     	mov	x0, sp
+18e0f0e8c:     	bl	0x18df39450 <__ZN2CA6Render6Server24audit_token_cache_lookupERK13audit_token_t>
+18e0f0e90:     	tbnz	w0, #0x8, 0x18e0f0ea0 <__XContextRecorderRemoveContext+0xcc>
+18e0f0e94:     	mov	w8, #0x4001             ; =16385
+18e0f0e98:     	movk	w8, #0xfb29, lsl #16
+18e0f0e9c:     	b	0x18e0f0e38 <__XContextRecorderRemoveContext+0x64>
+18e0f0ea0:     	adrp	x8, 0x1eb601000 <__ZZ20get_setters_for_typeIN2CA6Render15SpringAnimationEERKDavE15spring_anim_map+0x10>
+18e0f0ea4:     	ldr	x8, [x8, #0x358]
+18e0f0ea8:     	cmn	x8, #0x1
+18e0f0eac:     	b.ne	0x18e0f103c <__XContextRecorderRemoveContext+0x268>
+18e0f0eb0:     	adrp	x8, 0x1eb601000 <__ZZ20get_setters_for_typeIN2CA6Render15SpringAnimationEERKDavE15spring_anim_map+0x10>
+18e0f0eb4:     	ldr	x20, [x8, #0x350]
+18e0f0eb8:     	mov	x0, x20
+18e0f0ebc:     	bl	0x19010d0b0 <_objc_msgSend$zoom+0x1f928d0>
+18e0f0ec0:     	mov	x0, x21
+18e0f0ec4:     	bl	0x18dd6ac70 <__ZN2CA6Render7Context13context_by_idEj>
+18e0f0ec8:     	cbz	x0, 0x18e0f0f0c <__XContextRecorderRemoveContext+0x138>
+18e0f0ecc:     	mov	x22, x0
+18e0f0ed0:     	mov	x1, #0x0                ; =0
+18e0f0ed4:     	bl	0x18de90a04 <__ZN2CA6Render7Context14set_serializerEPNS0_10SerializerE>
+18e0f0ed8:     	add	x8, x22, #0x8
+18e0f0edc:     	mov	w9, #-0x1               ; =-1
+18e0f0ee0:     	ldaddal	w9, w8, [x8]
+18e0f0ee4:     	cmp	w8, #0x1
+18e0f0ee8:     	b.ne	0x18e0f0f0c <__XContextRecorderRemoveContext+0x138>
+18e0f0eec:     	ldr	x16, [x22]
+18e0f0ef0:     	mov	x17, x22
+18e0f0ef4:     	movk	x17, #0x660e, lsl #48
+18e0f0ef8:     	autda	x16, x17
+18e0f0efc:     	ldr	x8, [x16, #0x10]!
+18e0f0f00:     	mov	x0, x22
+18e0f0f04:     	movk	x16, #0xb986, lsl #48
+18e0f0f08:     	blraa	x8, x16
+18e0f0f0c:     	add	x0, x20, #0x8
+18e0f0f10:     	mov	x1, x21
+18e0f0f14:     	bl	0x18de18af0 <__ZNSt3__112__hash_tableIjNS_4hashIjEENS_8equal_toIjEENS_9allocatorIjEEE4findIjEENS_15__hash_iteratorIPNS_11__hash_nodeIjPvEEEERKT_>
+18e0f0f18:     	cbz	x0, 0x18e0f102c <__XContextRecorderRemoveContext+0x258>
+18e0f0f1c:     	mov	x1, x0
+18e0f0f20:     	ldr	x9, [x20, #0x10]
+18e0f0f24:     	ldr	x8, [x0, #0x8]
+18e0f0f28:     	sub	x12, x9, #0x1
+18e0f0f2c:     	tst	x9, x12
+18e0f0f30:     	b.eq	0x18e0f0f48 <__XContextRecorderRemoveContext+0x174>
+18e0f0f34:     	udiv	x10, x8, x9
+18e0f0f38:     	msub	x10, x10, x9, x8
+18e0f0f3c:     	cmp	x8, x9
+18e0f0f40:     	csel	x10, x8, x10, lo
+18e0f0f44:     	b	0x18e0f0f4c <__XContextRecorderRemoveContext+0x178>
+18e0f0f48:     	and	x10, x12, x8
+18e0f0f4c:     	ldur	x11, [x20, #0x8]
+18e0f0f50:     	ldr	x13, [x11, x10, lsl #3]
+18e0f0f54:     	mov	x8, x13
+18e0f0f58:     	ldr	x13, [x13]
+18e0f0f5c:     	cmp	x13, x1
+18e0f0f60:     	b.ne	0x18e0f0f54 <__XContextRecorderRemoveContext+0x180>
+18e0f0f64:     	add	x13, x20, #0x18
+18e0f0f68:     	cmp	x8, x13
+18e0f0f6c:     	b.eq	0x18e0f0f9c <__XContextRecorderRemoveContext+0x1c8>
+18e0f0f70:     	ldr	x13, [x8, #0x8]
+18e0f0f74:     	tst	x9, x12
+18e0f0f78:     	b.eq	0x18e0f0f90 <__XContextRecorderRemoveContext+0x1bc>
+18e0f0f7c:     	udiv	x14, x13, x9
+18e0f0f80:     	msub	x14, x14, x9, x13
+18e0f0f84:     	cmp	x13, x9
+18e0f0f88:     	csel	x13, x13, x14, lo
+18e0f0f8c:     	b	0x18e0f0f94 <__XContextRecorderRemoveContext+0x1c0>
+18e0f0f90:     	and	x13, x13, x12
+18e0f0f94:     	cmp	x13, x10
+18e0f0f98:     	b.eq	0x18e0f0fd4 <__XContextRecorderRemoveContext+0x200>
+18e0f0f9c:     	ldr	x13, [x1]
+18e0f0fa0:     	cbz	x13, 0x18e0f0fd0 <__XContextRecorderRemoveContext+0x1fc>
+18e0f0fa4:     	ldr	x13, [x13, #0x8]
+18e0f0fa8:     	tst	x9, x12
+18e0f0fac:     	b.eq	0x18e0f0fc4 <__XContextRecorderRemoveContext+0x1f0>
+18e0f0fb0:     	udiv	x14, x13, x9
+18e0f0fb4:     	msub	x14, x14, x9, x13
+18e0f0fb8:     	cmp	x13, x9
+18e0f0fbc:     	csel	x13, x13, x14, lo
+18e0f0fc0:     	b	0x18e0f0fc8 <__XContextRecorderRemoveContext+0x1f4>
+18e0f0fc4:     	and	x13, x13, x12
+18e0f0fc8:     	cmp	x13, x10
+18e0f0fcc:     	b.eq	0x18e0f0fd4 <__XContextRecorderRemoveContext+0x200>
+18e0f0fd0:     	str	xzr, [x11, x10, lsl #3]
+18e0f0fd4:     	ldr	x13, [x1]
+18e0f0fd8:     	cbz	x13, 0x18e0f1010 <__XContextRecorderRemoveContext+0x23c>
+18e0f0fdc:     	ldr	x14, [x13, #0x8]
+18e0f0fe0:     	tst	x9, x12
+18e0f0fe4:     	b.eq	0x18e0f0ffc <__XContextRecorderRemoveContext+0x228>
+18e0f0fe8:     	udiv	x12, x14, x9
+18e0f0fec:     	msub	x12, x12, x9, x14
+18e0f0ff0:     	cmp	x14, x9
+18e0f0ff4:     	csel	x9, x14, x12, lo
+18e0f0ff8:     	b	0x18e0f1000 <__XContextRecorderRemoveContext+0x22c>
+18e0f0ffc:     	and	x9, x14, x12
+18e0f1000:     	cmp	x9, x10
+18e0f1004:     	b.eq	0x18e0f1010 <__XContextRecorderRemoveContext+0x23c>
+18e0f1008:     	str	x8, [x11, x9, lsl #3]
+18e0f100c:     	ldr	x13, [x1]
+18e0f1010:     	str	x13, [x8]
+18e0f1014:     	str	xzr, [x1]
+18e0f1018:     	ldr	x8, [x20, #0x20]
+18e0f101c:     	sub	x8, x8, #0x1
+18e0f1020:     	str	x8, [x20, #0x20]
+18e0f1024:     	mov	w0, #0x1                ; =1
+18e0f1028:     	bl	0x18dea3b84 <__ZNSt3__122__hash_node_destructorINS_9allocatorINS_11__hash_nodeINS_17__hash_value_typeIjNS_10unique_ptrIN2CA6Render8RecorderENS_14default_deleteIS7_EEEEEEPvEEEEEclB9nqn220106EPSD_>
+18e0f102c:     	mov	x0, x20
+18e0f1030:     	bl	0x19010d0d0 <_objc_msgSend$zoom+0x1f928f0>
+18e0f1034:     	mov	w8, #0x0                ; =0
+18e0f1038:     	b	0x18e0f0e38 <__XContextRecorderRemoveContext+0x64>
+18e0f103c:     	adrp	x0, 0x1eb601000 <__ZZ20get_setters_for_typeIN2CA6Render15SpringAnimationEERKDavE15spring_anim_map+0x10>
+18e0f1040:     	add	x0, x0, #0x358
+18e0f1044:     	adrp	x1, 0x1e2cfc000 <_CACCARenderClient_subsystem+0x200>
+18e0f1048:     	add	x1, x1, #0x6d0
+18e0f104c:     	bl	0x19010c430 <_objc_msgSend$zoom+0x1f91c50>
+18e0f1050:     	b	0x18e0f0eb0 <__XContextRecorderRemoveContext+0xdc>
+18e0f1054:     	bl	0x1900f9ac0 <_objc_msgSend$zoom+0x1f7f2e0>

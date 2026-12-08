@@ -1,0 +1,475 @@
+#!/usr/bin/env python3
+
+import argparse
+import gzip
+import hashlib
+import json
+import re
+import sys
+import uuid
+from pathlib import Path
+
+from archive_current import current_summary, query_current, rebuild_current
+from archive_diff import compare_snapshots, load_snapshot, text_lines
+from archive_knowledge import knowledge_stamp, query_knowledge
+from archive_store import _atomic_json, hydration_changes, inventory_tree, record_hydrated_snapshot, utc_now, verify_snapshot
+
+
+ROOT = Path(__file__).resolve().parent.parent
+
+
+def snapshots(root):
+    result = []
+    for path in sorted((root / "snapshots").iterdir()):
+        if path.is_dir() and not path.name.startswith("."):
+            _, manifest = load_snapshot(root, path.name)
+            result.append(manifest)
+    return sorted(result, key=lambda item: (item.get("order", 0), item["id"]))
+
+
+def comparisons(root):
+    result = []
+    for path in sorted((root / "changes").iterdir()):
+        if not path.is_dir() or path.name.startswith("."):
+            continue
+        with (path / "summary.json").open() as stream:
+            summary = json.load(stream)
+        summary["path"] = str(path.relative_to(root))
+        result.append(summary)
+    return result
+
+
+def research_context(root, relative):
+    metadata = root / "research" / "metadata.json"
+    if metadata.is_file():
+        entries = json.loads(metadata.read_text())
+        if relative in entries:
+            return entries[relative]
+    if relative in ("research/private-apis/privateapi.md", "research/private-apis/workingapi.md"):
+        return {"topic": "Private API catalog and historical empirical verification",
+                "builds": ["26A428"], "platform_context": "macOS 27.0, arm64e; stated 2026-09-13",
+                "evidence_status": "historical source claims; consult workingapi corrections"}
+    if relative in ("research/spaces/ARCHITECTURE.md", "research/spaces/GESTURE_INTAKE.md", "research/spaces/OMNIWM_VERTICAL_ADAPTATION.md", "research/spaces/SPACES_TRANSITION_APIS.md"):
+        return {"topic": "Spaces transitions, gestures and compositor reverse engineering",
+                "builds": [], "platform_context": "Mixed stated macOS 14/15 and 27.2 contexts; exact build unspecified",
+                "evidence_status": "historical source claims; verify per document and artifact"}
+    if relative == "research/README.md":
+        return {"topic": "Archive research guide", "builds": [], "platform_context": "archive guidance",
+                "evidence_status": "operating instructions"}
+    return {"topic": "Unclassified research", "builds": [], "platform_context": "not yet recorded",
+            "evidence_status": "unclassified; inspect source and add research/metadata.json context"}
+
+
+def research_entries(root):
+    entries = []
+    for path in sorted((root / "research").rglob("*")):
+        if path.is_file() and not path.is_symlink() and path.suffix.lower() in (".md", ".txt", ".c", ".m", ".h", ".swift", ".json", ".s"):
+            relative = str(path.relative_to(root))
+            if relative not in ("research/metadata.json", "research/original-inventory.json"):
+                entries.append({"path": relative, **research_context(root, relative)})
+    return entries
+
+
+def rebuild_index(root, refresh_current=True):
+    captured = snapshots(root)
+    compared = comparisons(root)
+    current = ensure_current(root, captured) if refresh_current else current_summary(root)
+    catalog = {"schema_version": 1, "snapshots": captured, "comparisons": compared,
+               "current": current, "research": research_entries(root)}
+    catalog_path = root / "catalog.json"
+    temporary = root / ".catalog.json.tmp"
+    temporary.write_text(json.dumps(catalog, indent=2) + "\n")
+    temporary.replace(catalog_path)
+    lines = ["# macOS Runtime API Timeline", "",
+             "Start with the [current inventory](current/README.md) for the active API list. This timeline is retained as supporting capture history.", "",
+             "Build order follows the archive's recorded capture sequence. Dates are capture dates, not release dates. Additions and removals are observations between captured builds, not proof of the precise introduction/removal release.", "",
+             "| Snapshot | Captured (UTC) | Cache exports | Objective-C coverage |", "|---|---|---|---|"]
+    positions = {manifest["id"]: number for number, manifest in enumerate(captured)}
+    for manifest in captured:
+        objc_count = sum(key.startswith("objc/") and info["status"] == "captured" for key, info in manifest["datasets"].items())
+        lines.append("| [{}](snapshots/{}/manifest.json) | {} | {} | {} libraries |".format(
+            manifest["id"], manifest["id"], manifest.get("captured_at") or "unknown",
+            manifest["datasets"].get("cache_exports", {}).get("status", "not_captured"), objc_count))
+    lines += ["", "## Captured transitions", ""]
+    for report in sorted(compared, key=lambda item: (positions.get(item["to"], -1), positions.get(item["from"], -1))):
+        lines += ["### [{} → {}]({}/README.md)".format(report["from"], report["to"], report["path"]), "",
+                  "| Evidence | Added | Removed | Changed |", "|---|---:|---:|---:|"]
+        for kind, label in (("export", "Exported symbols"), ("objc", "Objective-C declarations"),
+                            ("library", "Library UUID sets"), ("string", "Supporting strings"),
+                            ("internal_function", "Internal function names")):
+            sections = [section for section in report["sections"] if section["kind"] == kind]
+            if kind == "export" and not any(section["dataset"] == "cache_exports" and section["comparison_status"] == "compared" for section in sections):
+                label = "Focused SkyLight/WindowManager symbols"
+            if not sections or not any(section["comparison_status"] == "compared" for section in sections):
+                counts = ["not captured"] * 3
+            else:
+                counts = [str(report["totals"].get(kind + ":" + change, 0)) for change in ("added", "removed", "changed")]
+            lines.append("| {} | {} | {} | {} |".format(label, *counts))
+        missing = [section["dataset"] for section in report["sections"] if section["comparison_status"] != "compared"]
+        lines += [""]
+        if missing:
+            lines += ["Not comparable: {}. See the report for each build's coverage.".format(", ".join(missing)), ""]
+    lines += ["## Research", "", "[Topic and historical context index](research/README.md)", "",
+              "[AI operating instructions](AGENTS.md) · [Machine-readable catalog](catalog.json) · [Migration receipt](migration.json)"]
+    temporary = root / ".TIMELINE.md.tmp"
+    temporary.write_text("\n".join(lines) + "\n")
+    temporary.replace(root / "TIMELINE.md")
+    return catalog
+
+
+def current_matches(root, summary, captured):
+    if not summary or not captured:
+        return False
+    if len({item["architecture"] for item in captured}) != 1:
+        return False
+    latest = captured[-1]
+    manifest = root / "snapshots" / latest["id"] / "manifest.json"
+    return (summary["snapshot"] == latest["id"] and
+            summary["manifest_sha256"] == hashlib.sha256(manifest.read_bytes()).hexdigest() and
+            summary.get("knowledge", {}).get("input_stamp") == knowledge_stamp(root))
+
+
+def ensure_current(root, captured):
+    summary = current_summary(root)
+    if not captured:
+        if summary:
+            raise ValueError("Current inventory has no matching source snapshots")
+        return None
+    if not current_matches(root, summary, captured):
+        summary = rebuild_current(root, captured)
+    return summary
+
+
+def require_current(root):
+    summary = current_summary(root)
+    if not current_matches(root, summary, snapshots(root)):
+        raise ValueError("Current inventory is missing or stale; run ./tools/api-history index")
+    return summary
+
+
+def print_current(summary):
+    if not summary:
+        print("No captured baseline; current inventory is unavailable.")
+        return
+    print("Current inventory: {} ({} records)".format(summary["snapshot"], summary["record_count"]))
+    for kind, count in sorted(summary["counts"].items()):
+        print("  {}: {}".format(kind, count))
+    knowledge = summary["knowledge"]
+    print("Research: {} findings; {} APIs; {} source assets; {} text sections".format(
+        knowledge["finding_count"], knowledge["api_count"], knowledge["source_count"], knowledge["section_count"]))
+    print("Researched API categories: " + ", ".join("{} {}".format(knowledge["category_counts"].get(category, 0), category) for category in ("public", "private", "restricted", "unknown")))
+    print("Database: {}".format(summary["database"]))
+    print("Guide and coverage: current/README.md")
+
+
+def match_filter(value, selected):
+    return selected is None or selected.casefold() in value.casefold()
+
+
+def build_matches(manifest, selected):
+    return selected is None or selected.casefold() in manifest["id"].casefold()
+
+
+def query_results(root, args):
+    needle = args.query.casefold()
+    captured = snapshots(root)
+    order = {item["id"]: index for index, item in enumerate(captured)}
+    for report in sorted(comparisons(root), key=lambda item: order.get(item["to"], -1)):
+        if args.build and not any(args.build.casefold() in value.casefold() for value in (report["from"], report["to"])):
+            continue
+        with gzip.open(root / report["path"] / "changes.jsonl.gz", "rt", encoding="utf-8") as stream:
+            for line in stream:
+                event = json.loads(line)
+                searchable = " ".join([event["item"], event["framework"]] + (event["before"] or []) + (event["after"] or []))
+                if needle in searchable.casefold() and match_filter(event["framework"], args.framework):
+                    yield {"result_type": "change", **event}
+    yield from query_research(root, args)
+    seen = set()
+    for manifest in captured:
+        if not build_matches(manifest, args.build):
+            continue
+        for key, dataset in sorted(manifest["datasets"].items()):
+            supported = key in ("cache_exports", "cache_images", "skylight_exports", "windowmanager_exports", "skylight_functions") or key.startswith(("objc/", "strings/"))
+            if dataset["status"] != "captured" or not supported:
+                continue
+            relative = Path("snapshots") / manifest["id"] / dataset["path"]
+            path = root / relative
+            for number, line in text_lines(path):
+                if needle not in line.casefold():
+                    continue
+                context = key + " " + line
+                if not match_filter(context, args.framework):
+                    continue
+                if key == "cache_exports":
+                    identity = ("export", *line.split("\t")[:2])
+                elif key in ("skylight_exports", "windowmanager_exports"):
+                    symbol = re.match(r"^\s+(?:0x[0-9A-Fa-f]+|\[re-export\])\s+(\S+)", line)
+                    if not symbol:
+                        continue
+                    name = "SkyLight" if key == "skylight_exports" else "WindowManager"
+                    library = "/System/Library/PrivateFrameworks/{}.framework/Versions/A/{}".format(name, name)
+                    identity = ("export", library, symbol.group(1))
+                else:
+                    identity = (key, line.strip())
+                kind = ("export" if key.endswith("exports") else "library" if key == "cache_images" else
+                        "objc" if key.startswith("objc/") else "string" if key.startswith("strings/") else "internal_function")
+                first = identity not in seen
+                seen.add(identity)
+                yield {"result_type": "snapshot_evidence", "snapshot": manifest["id"], "dataset": key, "kind": kind,
+                       "path": str(relative), "line": number, "text": line[:1000],
+                       "observation": "first observed in the searched archive coverage" if first else "also observed"}
+
+
+def query_research(root, args):
+    needle = args.query.casefold()
+    for entry in research_entries(root):
+        if args.build and not any(args.build.casefold() in build.casefold() for build in entry["builds"]):
+            continue
+        for number, line in text_lines(root / entry["path"]):
+            if needle in line.casefold() and (match_filter(line, args.framework) or (args.framework and match_filter(entry["path"], args.framework))):
+                yield {"result_type": "research", "path": entry["path"], "line": number,
+                       "text": line[:1000], **{key: entry[key] for key in ("platform_context", "evidence_status")}}
+
+
+def search_results(root, args):
+    if args.history or args.build:
+        for event in query_results(root, args):
+            if not args.kind or event.get("kind") == args.kind:
+                yield event
+    else:
+        require_current(root)
+        category = getattr(args, "category", None)
+        tested_build = getattr(args, "tested_build", None)
+        research_only = getattr(args, "research", False) or tested_build is not None
+        if not args.kind:
+            yield from query_knowledge(root, args.query, args.framework, category, tested_build, include_sources=False)
+        if not research_only:
+            yield from query_current(root, args.query, args.framework, args.kind, category)
+        if not args.kind and not tested_build:
+            yield from query_knowledge(root, args.query, args.framework, category, tested_build, include_findings=False)
+
+
+def print_search(root, args):
+    iterator = iter(search_results(root, args))
+    count = 0
+    for count in range(args.limit):
+        event = next(iterator, None)
+        if event is None:
+            break
+        if args.json:
+            print(json.dumps(event, ensure_ascii=True))
+        elif event["result_type"] == "change":
+            text = "{} → {}: {} {} [{}]".format(event["from"], event["to"], event["change"], event["item"], event["framework"])
+            print(text.encode("utf-8", errors="backslashreplace").decode("utf-8"))
+            for source in event["evidence"]:
+                print("  {}:{}".format(source["path"], source["line_start"]))
+        elif event["result_type"] == "current_api":
+            text = "{} [{}; {}; {}] {}".format(event["item"], event["framework"], event["kind"], event["category"], " | ".join(event["values"]))
+            print(text.encode("utf-8", errors="backslashreplace").decode("utf-8"))
+            print("  {}:{} [{}]".format(event["path"], event["line"], event["snapshot"]))
+        elif event["result_type"] == "research_finding":
+            text = "{} [{}; {}]\n  {}".format(event["title"], event["category"], event["status"], event["summary"])
+            print(text.encode("utf-8", errors="backslashreplace").decode("utf-8"))
+            for signature in event.get("signatures", []):
+                text = "  {}: {}".format(signature["status"], signature["text"])
+                print(text.encode("utf-8", errors="backslashreplace").decode("utf-8"))
+            for context in event.get("tested_contexts", []):
+                print("  Context: {} [{}]".format(context.get("build") or "unknown build", context.get("scope", "")))
+            for source in event["evidence"]:
+                print("  {}:{}".format(source["path"], source["line_start"]))
+        elif event["result_type"] == "research_source":
+            context = event["stated_context"].get("platform_context", "unknown context")
+            text = "{}:{} [source text; {}] {}".format(event["path"], event["line"], context, event["text"])
+            print(text.encode("utf-8", errors="backslashreplace").decode("utf-8"))
+        else:
+            context = event.get("snapshot", event.get("platform_context", ""))
+            text = "{}:{} [{}] {}".format(event["path"], event["line"], context, event["text"])
+            print(text.encode("utf-8", errors="backslashreplace").decode("utf-8"))
+    else:
+        print("Result limit reached; narrow --framework/--build or raise --limit.", file=sys.stderr)
+    if hasattr(iterator, "close"):
+        iterator.close()
+
+
+def print_status(root):
+    captured_snapshots = snapshots(root)
+    completed_reports = comparisons(root)
+    summary = current_summary(root)
+    if current_matches(root, summary, captured_snapshots):
+        print_current(summary)
+    else:
+        print("Current inventory missing or stale; run ./tools/api-history index")
+    for manifest in captured_snapshots:
+        info = manifest["integrity"]
+        captured = sum(data["status"] == "captured" for data in manifest["datasets"].values())
+        print("{}: {} datasets; {} files; {} hashed; {} cloud placeholders; {} pre-existing broken links".format(
+            manifest["id"], captured, info["regular_files"], info.get("hashed_regular_files", info.get("hashed_small_files", 0)),
+            info["dataless_files"], len(info["broken_symlinks"])))
+    print("{} completed comparisons".format(len(completed_reports)))
+    for position, manifest in enumerate(captured_snapshots):
+        previous = next((item for item in reversed(captured_snapshots[:position]) if item["architecture"] == manifest["architecture"]), None)
+        if previous and not any(report["to"] == manifest["id"] for report in completed_reports):
+            print("comparison pending: {} → {}".format(previous["id"], manifest["id"]))
+    for folder in (".staging", "failed-captures"):
+        path = root / folder
+        if path.exists():
+            for item in sorted(path.iterdir()):
+                if item.is_dir():
+                    print("{}: {}".format(folder, item.name))
+    for path in sorted((root / "changes").glob(".comparison-*")):
+        print("incomplete comparison: {}".format(path.name))
+
+
+def original_research_inventory(root):
+    baseline = root / "research/original-inventory.json"
+    if baseline.is_file():
+        return json.loads(baseline.read_text())
+    receipt_path = root / "migration.json"
+    if not receipt_path.is_file():
+        return []
+    entries = []
+    for move in json.loads(receipt_path.read_text())["moves"]:
+        if move["kind"] == "snapshot":
+            continue
+        prefix = "private-apis" if move["kind"] == "note" else "spaces"
+        for entry in json.loads((root / move["after_inventory"]).read_text()):
+            entries.append({**entry, "path": prefix + "/" + entry["path"]})
+    return entries
+
+
+def register_hydrated_research(root):
+    expected = original_research_inventory(root)
+    if not expected:
+        return 0
+    updated, transitions = hydration_changes(expected, inventory_tree(root / "research"), allow_new=True)
+    if transitions:
+        receipt = root / "hydration-receipts" / ("research-" + uuid.uuid4().hex + ".json")
+        receipt.parent.mkdir(exist_ok=True)
+        _atomic_json(receipt, {"schema_version": 1, "recorded_at": utc_now(),
+                              "previous_inventory": expected, "transitions": transitions,
+                              "method": "Establish first hashes for formerly dataless migrated research; original migration receipts remain unchanged"})
+        _atomic_json(root / "research/original-inventory.json", updated)
+    return len(transitions)
+
+
+def verify_archive(root):
+    errors, pending = [], 0
+    for manifest in snapshots(root):
+        failures, notes = verify_snapshot(root / "snapshots" / manifest["id"])
+        errors.extend(manifest["id"] + ": " + failure for failure in failures)
+        pending += notes.get("dataless_files", 0) + notes.get("hash_read_failures", 0)
+        print("{}: {} integrity errors; {} unreadable/placeholders; {} metadata provenance differences".format(
+            manifest["id"], len(failures), notes.get("dataless_files", 0) + notes.get("hash_read_failures", 0), len(notes.get("metadata_drift", []))))
+    snapshot_ids = {manifest["id"] for manifest in snapshots(root)}
+    expected_research = original_research_inventory(root)
+    if expected_research:
+        actual_by_path = {entry["path"]: entry for entry in inventory_tree(root / "research")}
+        for previous in expected_research:
+            relative = previous["path"]
+            current = actual_by_path.get(relative)
+            if current is None:
+                errors.append("Missing research evidence: " + relative)
+                continue
+            for field in ("type", "mode", "size", "mtime_ns", "target", "sha256"):
+                if previous.get(field) is not None and previous.get(field) != current.get(field):
+                    if field == "sha256" and not current.get("sha256"):
+                        pending += 1
+                    else:
+                        errors.append("Changed research {}: {}".format(field, relative))
+            if current.get("hash_status") in ("skipped_dataless", "failed"):
+                pending += 1
+    for report in comparisons(root):
+        if report["from"] not in snapshot_ids or report["to"] not in snapshot_ids:
+            errors.append("Comparison references unknown snapshot: " + report["path"])
+        for name in ("README.md", "changes.jsonl.gz", "summary.json"):
+            if not (root / report["path"] / name).is_file():
+                errors.append("Missing comparison output: " + report["path"] + "/" + name)
+    for error in errors:
+        print(error, file=sys.stderr)
+    print("{} archive integrity errors. {} source files retain limited content verification.".format(len(errors), pending))
+    return 1 if errors else 0
+
+
+def main():
+    parser = argparse.ArgumentParser(description="Search the current macOS API inventory and compare explicit update captures")
+    parser.add_argument("--root", type=Path, default=ROOT, help=argparse.SUPPRESS)
+    commands = parser.add_subparsers(dest="command", required=True)
+    capture = commands.add_parser("capture", help="Capture an update, compare it and refresh the current inventory")
+    capture.add_argument("--previous")
+    compare = commands.add_parser("compare", help="Regenerate a comparison without changing original evidence")
+    compare.add_argument("old")
+    compare.add_argument("new")
+    current = commands.add_parser("current", help="Show the current baseline and inventory coverage")
+    current.add_argument("--rebuild", action="store_true", help="Rebuild the database from the latest complete capture")
+    search = commands.add_parser("search", help="Search current APIs and supporting research using a literal substring")
+    search.add_argument("query")
+    search.add_argument("--framework")
+    search.add_argument("--build")
+    search.add_argument("--history", action="store_true", help="Search historical changes and captures; implied by --build")
+    search.add_argument("--kind", choices=("export", "objc", "library", "string", "internal_function"))
+    search.add_argument("--research", action="store_true", help="Search consolidated findings and source text only")
+    search.add_argument("--category", choices=("restricted", "private", "public", "unknown"))
+    search.add_argument("--tested-build", help="Search research by its recorded test context, without arrival dates")
+    search.add_argument("--limit", type=int, default=30)
+    search.add_argument("--json", action="store_true")
+    verify = commands.add_parser("verify")
+    verify.add_argument("--record-hydrated", action="store_true", help="Register first hashes for newly readable cloud originals, retaining prior inventories; reject other changes")
+    for command in ("status", "index"):
+        commands.add_parser(command)
+    args = parser.parse_args()
+    root = args.root.resolve()
+    try:
+        if args.command == "capture":
+            from archive_capture import capture_archive
+            captured = snapshots(root)
+            new_id = capture_archive(root, args.previous)
+            _, new = load_snapshot(root, new_id)
+            previous = args.previous or next((item["id"] for item in reversed(captured) if item["architecture"] == new["architecture"]), None)
+            try:
+                if previous:
+                    summary = compare_snapshots(root, previous, new_id)
+                    print("Compared {} → {}".format(summary["from"], summary["to"]))
+            except (Exception, KeyboardInterrupt):
+                rebuild_index(root, refresh_current=False)
+                raise
+            rebuild_index(root)
+            print("Captured " + new_id)
+        elif args.command == "compare":
+            summary = compare_snapshots(root, args.old, args.new)
+            rebuild_index(root)
+            print("Compared {} → {}".format(summary["from"], summary["to"]))
+        elif args.command == "search":
+            if not args.query or args.limit <= 0:
+                raise ValueError("Supply a nonempty query and a positive result limit")
+            if (args.history or args.build) and (args.research or args.category or args.tested_build):
+                raise ValueError("Use --research/--category/--tested-build with current search, not --history/--build")
+            if args.kind and (args.research or args.tested_build):
+                raise ValueError("--kind selects captured evidence; omit it when searching research")
+            print_search(root, args)
+        elif args.command == "current":
+            if args.rebuild:
+                rebuild_current(root, snapshots(root))
+                rebuild_index(root)
+            print_current(require_current(root))
+        elif args.command == "status":
+            print_status(root)
+        elif args.command == "verify":
+            if args.record_hydrated:
+                for manifest in snapshots(root):
+                    result = record_hydrated_snapshot(root / "snapshots" / manifest["id"], root / "hydration-receipts")
+                    print("{}: registered {} hydrated files".format(manifest["id"], result["transitioned_files"]))
+                print("Research: registered {} hydrated files".format(register_hydrated_research(root)))
+                rebuild_index(root)
+            return verify_archive(root)
+        else:
+            catalog = rebuild_index(root)
+            print("Indexed {} snapshots and {} comparisons".format(len(catalog["snapshots"]), len(catalog["comparisons"])))
+            print_current(catalog["current"])
+        return 0
+    except (OSError, ValueError, RuntimeError, KeyError) as error:
+        print("Error: {}".format(error), file=sys.stderr)
+        return 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,10 @@
+192a1029c	pacibsp
+192a102a0	stp x29,x30,[sp, #-0x10]!
+192a102a4	mov x29,sp
+192a102a8	adrp x0,0x192a46000
+192a102ac	add x0,x0,#0x908
+192a102b0	adrp x1,0x192a46000
+192a102b4	add x1,x1,#0x90c
+192a102b8	bl 0x1981055b0
+192a102bc	ldp x29,x30,[sp], #0x10
+192a102c0	retab

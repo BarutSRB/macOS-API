@@ -1,0 +1,218 @@
+image: HIToolbox
+old: __OpenSubmenuFromItemWithOptions @ 0x18f0a68f4 size 344
+new: __OpenSubmenuFromItemWithOptions @ 0x18f0ac720 size 344
+kind: data-layout token_delta: 5
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -31,5 +31,5 @@
+ ["BL", ["FN", "_GetFirstData", 0]]
+ aa0003f6
+-f9417f00
++f9428700
+ f94003e1
+ 52800022
+@@ -49,8 +49,8 @@
+ eb01011f
+ 54000100
+-f9417f00
++f9428700
+ 52800022
+ ["BL", ["FN", "__Z14SetCurrentMenuP14MenuSelectDataP8MenuDatah", 0]]
+-f9417f00
++f9428700
+ 52800001
+ d2800002
+@@ -62,5 +62,5 @@
+ f94003e0
+ ["BL", ["FN", "__Z19_HIMenuSetSelectionP8MenuDatatt", 0]]
+-f9417f00
++f9428700
+ 721d029f
+ 1a9f17e3
+@@ -69,5 +69,5 @@
+ ["BL", ["FN", "__Z20OpenAndSelectSubmenuP14MenuSelectDataP8MenuDatath", 0]]
+ aa0003f3
+-f9417f00
++f9428700
+ aa1503e1
+ ["BL", ["FN", "__ZL10RestoreMTDP14MenuSelectDataP12MenuTreeData", 0]]
+
+== 26B5112a disassembly (extracted Binaries/HIToolbox) ==
+000000018f0a68f4 <__OpenSubmenuFromItemWithOptions>:
+18f0a68f4:     	pacibsp
+18f0a68f8:     	sub	sp, sp, #0x50
+18f0a68fc:     	stp	x24, x23, [sp, #0x10]
+18f0a6900:     	stp	x22, x21, [sp, #0x20]
+18f0a6904:     	stp	x20, x19, [sp, #0x30]
+18f0a6908:     	stp	x29, x30, [sp, #0x40]
+18f0a690c:     	add	x29, sp, #0x40
+18f0a6910:     	mov	x20, x4
+18f0a6914:     	mov	x19, x3
+18f0a6918:     	mov	x21, x2
+18f0a691c:     	mov	x22, x1
+18f0a6920:     	strh	w1, [sp, #0xe]
+18f0a6924:     	bl	0x18ef4b4ec <__Z11GetMenuDataP13OpaqueMenuRef>
+18f0a6928:     	str	x0, [sp]
+18f0a692c:     	cbz	x0, 0x18f0a6a3c <__OpenSubmenuFromItemWithOptions+0x148>
+18f0a6930:     	cbz	w22, 0x18f0a6a34 <__OpenSubmenuFromItemWithOptions+0x140>
+18f0a6934:     	bl	0x18ef4921c <_OUTLINED_FUNCTION_18>
+18f0a6938:     	mov	w2, #0x1                ; =1
+18f0a693c:     	bl	0x18ef3f0ec <__Z21ResolveLinkedMenuItemPP8MenuDataPth>
+18f0a6940:     	cbz	w0, 0x18f0a6a34 <__OpenSubmenuFromItemWithOptions+0x140>
+18f0a6944:     	mov	x0, x21
+18f0a6948:     	bl	0x18ef4b4ec <__Z11GetMenuDataP13OpaqueMenuRef>
+18f0a694c:     	cbz	x0, 0x18f0a6a3c <__OpenSubmenuFromItemWithOptions+0x148>
+18f0a6950:     	bl	0x18ef49228 <_OUTLINED_FUNCTION_19>
+18f0a6954:     	cbz	x8, 0x18f0a6a34 <__OpenSubmenuFromItemWithOptions+0x140>
+18f0a6958:     	mov	x21, x0
+18f0a695c:     	bl	0x18ef4921c <_OUTLINED_FUNCTION_18>
+18f0a6960:     	mov	w2, #0x0                ; =0
+18f0a6964:     	bl	0x18ef3f874 <__Z23UnresolveLinkedMenuItemPP8MenuDataPth>
+18f0a6968:     	mov	x0, x21
+18f0a696c:     	bl	0x18ef55d30 <_GetFirstData>
+18f0a6970:     	mov	x22, x0
+18f0a6974:     	ldr	x0, [x24, #0x2f8]
+18f0a6978:     	ldr	x1, [sp]
+18f0a697c:     	mov	w2, #0x1                ; =1
+18f0a6980:     	bl	0x18ef41934 <__ZL9EnsureMTDP14MenuSelectDataP8MenuDatah>
+18f0a6984:     	mov	x21, x0
+18f0a6988:     	ldr	x0, [sp]
+18f0a698c:     	bl	0x18ef3fda0 <__Z11FindMBEntryP8MenuData>
+18f0a6990:     	cbz	x0, 0x18f0a6a44 <__OpenSubmenuFromItemWithOptions+0x150>
+18f0a6994:     	mov	x23, x0
+18f0a6998:     	bl	0x18ef41f50 <__CountOpenMenus>
+18f0a699c:     	sub	x0, x0, #0x1
+18f0a69a0:     	bl	0x18ef41ee4 <__Z11FindMBEntrym>
+18f0a69a4:     	ldr	x8, [x0, #0x20]
+18f0a69a8:     	cmp	x8, x22
+18f0a69ac:     	b.eq	0x18f0a69d8 <__OpenSubmenuFromItemWithOptions+0xe4>
+18f0a69b0:     	ldr	x1, [sp]
+18f0a69b4:     	cmp	x8, x1
+18f0a69b8:     	b.eq	0x18f0a69d8 <__OpenSubmenuFromItemWithOptions+0xe4>
+18f0a69bc:     	ldr	x0, [x24, #0x2f8]
+18f0a69c0:     	mov	w2, #0x1                ; =1
+18f0a69c4:     	bl	0x18ef3fc20 <__Z14SetCurrentMenuP14MenuSelectDataP8MenuDatah>
+18f0a69c8:     	ldr	x0, [x24, #0x2f8]
+18f0a69cc:     	mov	w1, #0x0                ; =0
+18f0a69d0:     	mov	x2, #0x0                ; =0
+18f0a69d4:     	bl	0x18ef41f94 <__ZL15RestoreSomeBitsP14MenuSelectDatahP9__CFArray>
+18f0a69d8:     	ldrh	w8, [x23, #0x18]
+18f0a69dc:     	ldrh	w2, [sp, #0xe]
+18f0a69e0:     	cmp	w8, w2
+18f0a69e4:     	b.eq	0x18f0a69f0 <__OpenSubmenuFromItemWithOptions+0xfc>
+18f0a69e8:     	ldr	x0, [sp]
+18f0a69ec:     	bl	0x18ef41a10 <__Z19_HIMenuSetSelectionP8MenuDatatt>
+18f0a69f0:     	ldr	x0, [x24, #0x2f8]
+18f0a69f4:     	tst	w20, #0x8
+18f0a69f8:     	cset	w3, eq
+18f0a69fc:     	mov	x1, x22
+18f0a6a00:     	mov	x2, x19
+18f0a6a04:     	bl	0x18ef41e48 <__Z20OpenAndSelectSubmenuP14MenuSelectDataP8MenuDatath>
+18f0a6a08:     	mov	x19, x0
+18f0a6a0c:     	ldr	x0, [x24, #0x2f8]
+18f0a6a10:     	mov	x1, x21
+18f0a6a14:     	bl	0x18ef41ddc <__ZL10RestoreMTDP14MenuSelectDataP12MenuTreeData>
+18f0a6a18:     	mov	x0, x19
+18f0a6a1c:     	ldp	x29, x30, [sp, #0x40]
+18f0a6a20:     	ldp	x20, x19, [sp, #0x30]
+18f0a6a24:     	ldp	x22, x21, [sp, #0x20]
+18f0a6a28:     	ldp	x24, x23, [sp, #0x10]
+18f0a6a2c:     	add	sp, sp, #0x50
+18f0a6a30:     	retab
+18f0a6a34:     	mov	w19, #-0x32             ; =-50
+18f0a6a38:     	b	0x18f0a6a18 <__OpenSubmenuFromItemWithOptions+0x124>
+18f0a6a3c:     	mov	w19, #-0x15f7           ; =-5623
+18f0a6a40:     	b	0x18f0a6a18 <__OpenSubmenuFromItemWithOptions+0x124>
+18f0a6a44:     	mov	w19, #-0x15f4           ; =-5620
+18f0a6a48:     	b	0x18f0a6a0c <__OpenSubmenuFromItemWithOptions+0x118>
+
+== 26B118 disassembly (extracted Binaries/HIToolbox) ==
+000000018f0ac720 <__OpenSubmenuFromItemWithOptions>:
+18f0ac720:     	pacibsp
+18f0ac724:     	sub	sp, sp, #0x50
+18f0ac728:     	stp	x24, x23, [sp, #0x10]
+18f0ac72c:     	stp	x22, x21, [sp, #0x20]
+18f0ac730:     	stp	x20, x19, [sp, #0x30]
+18f0ac734:     	stp	x29, x30, [sp, #0x40]
+18f0ac738:     	add	x29, sp, #0x40
+18f0ac73c:     	mov	x20, x4
+18f0ac740:     	mov	x19, x3
+18f0ac744:     	mov	x21, x2
+18f0ac748:     	mov	x22, x1
+18f0ac74c:     	strh	w1, [sp, #0xe]
+18f0ac750:     	bl	0x18ef504ec <__Z11GetMenuDataP13OpaqueMenuRef>
+18f0ac754:     	str	x0, [sp]
+18f0ac758:     	cbz	x0, 0x18f0ac868 <__OpenSubmenuFromItemWithOptions+0x148>
+18f0ac75c:     	cbz	w22, 0x18f0ac860 <__OpenSubmenuFromItemWithOptions+0x140>
+18f0ac760:     	bl	0x18ef4e21c <_OUTLINED_FUNCTION_18>
+18f0ac764:     	mov	w2, #0x1                ; =1
+18f0ac768:     	bl	0x18ef440ec <__Z21ResolveLinkedMenuItemPP8MenuDataPth>
+18f0ac76c:     	cbz	w0, 0x18f0ac860 <__OpenSubmenuFromItemWithOptions+0x140>
+18f0ac770:     	mov	x0, x21
+18f0ac774:     	bl	0x18ef504ec <__Z11GetMenuDataP13OpaqueMenuRef>
+18f0ac778:     	cbz	x0, 0x18f0ac868 <__OpenSubmenuFromItemWithOptions+0x148>
+18f0ac77c:     	bl	0x18ef4e228 <_OUTLINED_FUNCTION_19>
+18f0ac780:     	cbz	x8, 0x18f0ac860 <__OpenSubmenuFromItemWithOptions+0x140>
+18f0ac784:     	mov	x21, x0
+18f0ac788:     	bl	0x18ef4e21c <_OUTLINED_FUNCTION_18>
+18f0ac78c:     	mov	w2, #0x0                ; =0
+18f0ac790:     	bl	0x18ef44874 <__Z23UnresolveLinkedMenuItemPP8MenuDataPth>
+18f0ac794:     	mov	x0, x21
+18f0ac798:     	bl	0x18ef5ad30 <_GetFirstData>
+18f0ac79c:     	mov	x22, x0
+18f0ac7a0:     	ldr	x0, [x24, #0x508]
+18f0ac7a4:     	ldr	x1, [sp]
+18f0ac7a8:     	mov	w2, #0x1                ; =1
+18f0ac7ac:     	bl	0x18ef46934 <__ZL9EnsureMTDP14MenuSelectDataP8MenuDatah>
+18f0ac7b0:     	mov	x21, x0
+18f0ac7b4:     	ldr	x0, [sp]
+18f0ac7b8:     	bl	0x18ef44da0 <__Z11FindMBEntryP8MenuData>
+18f0ac7bc:     	cbz	x0, 0x18f0ac870 <__OpenSubmenuFromItemWithOptions+0x150>
+18f0ac7c0:     	mov	x23, x0
+18f0ac7c4:     	bl	0x18ef46f50 <__CountOpenMenus>
+18f0ac7c8:     	sub	x0, x0, #0x1
+18f0ac7cc:     	bl	0x18ef46ee4 <__Z11FindMBEntrym>
+18f0ac7d0:     	ldr	x8, [x0, #0x20]
+18f0ac7d4:     	cmp	x8, x22
+18f0ac7d8:     	b.eq	0x18f0ac804 <__OpenSubmenuFromItemWithOptions+0xe4>
+18f0ac7dc:     	ldr	x1, [sp]
+18f0ac7e0:     	cmp	x8, x1
+18f0ac7e4:     	b.eq	0x18f0ac804 <__OpenSubmenuFromItemWithOptions+0xe4>
+18f0ac7e8:     	ldr	x0, [x24, #0x508]
+18f0ac7ec:     	mov	w2, #0x1                ; =1
+18f0ac7f0:     	bl	0x18ef44c20 <__Z14SetCurrentMenuP14MenuSelectDataP8MenuDatah>
+18f0ac7f4:     	ldr	x0, [x24, #0x508]
+18f0ac7f8:     	mov	w1, #0x0                ; =0
+18f0ac7fc:     	mov	x2, #0x0                ; =0
+18f0ac800:     	bl	0x18ef46f94 <__ZL15RestoreSomeBitsP14MenuSelectDatahP9__CFArray>
+18f0ac804:     	ldrh	w8, [x23, #0x18]
+18f0ac808:     	ldrh	w2, [sp, #0xe]
+18f0ac80c:     	cmp	w8, w2
+18f0ac810:     	b.eq	0x18f0ac81c <__OpenSubmenuFromItemWithOptions+0xfc>
+18f0ac814:     	ldr	x0, [sp]
+18f0ac818:     	bl	0x18ef46a10 <__Z19_HIMenuSetSelectionP8MenuDatatt>
+18f0ac81c:     	ldr	x0, [x24, #0x508]
+18f0ac820:     	tst	w20, #0x8
+18f0ac824:     	cset	w3, eq
+18f0ac828:     	mov	x1, x22
+18f0ac82c:     	mov	x2, x19
+18f0ac830:     	bl	0x18ef46e48 <__Z20OpenAndSelectSubmenuP14MenuSelectDataP8MenuDatath>
+18f0ac834:     	mov	x19, x0
+18f0ac838:     	ldr	x0, [x24, #0x508]
+18f0ac83c:     	mov	x1, x21
+18f0ac840:     	bl	0x18ef46ddc <__ZL10RestoreMTDP14MenuSelectDataP12MenuTreeData>
+18f0ac844:     	mov	x0, x19
+18f0ac848:     	ldp	x29, x30, [sp, #0x40]
+18f0ac84c:     	ldp	x20, x19, [sp, #0x30]
+18f0ac850:     	ldp	x22, x21, [sp, #0x20]
+18f0ac854:     	ldp	x24, x23, [sp, #0x10]
+18f0ac858:     	add	sp, sp, #0x50
+18f0ac85c:     	retab
+18f0ac860:     	mov	w19, #-0x32             ; =-50
+18f0ac864:     	b	0x18f0ac844 <__OpenSubmenuFromItemWithOptions+0x124>
+18f0ac868:     	mov	w19, #-0x15f7           ; =-5623
+18f0ac86c:     	b	0x18f0ac844 <__OpenSubmenuFromItemWithOptions+0x124>
+18f0ac870:     	mov	w19, #-0x15f4           ; =-5620
+18f0ac874:     	b	0x18f0ac838 <__OpenSubmenuFromItemWithOptions+0x118>

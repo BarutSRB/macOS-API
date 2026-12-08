@@ -1,0 +1,26 @@
+Complete macOS 27.2 26B5101f -> 26B5112a export triage
+
+Exports: 16122; unique (library,symbol) identities: 16122; added: 15042; removed: 1080; libraries: 251
+
+Counts are symbol identities, not counts of independent APIs.
+All 366 selected Objective-C declaration differences retained in objc-selected-index.json.
+Families are lexical triage from names/owners, not proof of behavior or external authorization.
+
+app_content_documents_web_media_UI: +339 / -135
+assistant_AI_search_intents: +2222 / -391
+camera_audio_video_media: +95 / -21
+communications_contacts: +772 / -155
+device_location_findmy: +338 / -0
+device_network_services_diagnostics: +88 / -0
+home_accessory_automation: +9697 / -49
+in_process_UI_animation_shell_display: +448 / -129
+remote_screen_device_metadata: +36 / -6
+security_family_policy_accounts: +738 / -173
+windowing_input_accessibility: +269 / -21
+
+Highest-priority hypotheses: WindowManagement constraint discovery; native resize-anchor/size-only animation contract.
+No confirmed below-minimum override or faster native frame-submission capability emerges from declaration presence alone.
+Direct primitives absent from added/removed export delta: SkyLight/SLS, CoreDisplay, QuartzCore.
+New CoreGraphics exports are PDF/ICC helpers; new HIServices/HIToolbox exports concern drag tracking/slide-back.
+Home/accessory, Siri/assistant/AI search, app-content, policy/account, camera/media and communications changes have no observed direct external-window mutation role in this bounded scan.
+Read candidates.json for explicit observations, hypotheses, evidence paths and unresolved authority.

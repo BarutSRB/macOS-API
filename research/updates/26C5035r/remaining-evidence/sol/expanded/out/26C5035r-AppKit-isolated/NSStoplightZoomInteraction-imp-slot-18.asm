@@ -1,0 +1,36 @@
+18b52c124	pacibsp
+18b52c128	stp x24,x23,[sp, #-0x40]!
+18b52c12c	stp x22,x21,[sp, #0x10]
+18b52c130	stp x20,x19,[sp, #0x20]
+18b52c134	stp x29,x30,[sp, #0x30]
+18b52c138	add x29,sp,#0x30
+18b52c13c	mov x19,x3
+18b52c140	mov x20,x2
+18b52c144	mov x21,x0
+18b52c148	mov x0,x2
+18b52c14c	bl 0x190108f20
+18b52c150	mov x22,x0
+18b52c154	mov x0,x19
+18b52c158	bl 0x190108f20
+18b52c15c	mov x23,x0
+18b52c160	mov x0,x21
+18b52c164	bl 0x190108f20
+18b52c168	mov x21,x0
+18b52c16c	mov x0,x20
+18b52c170	mov x1,x19
+18b52c174	mov x20,x21
+18b52c178	bl 0x18b52c060
+18b52c17c	mov x0,x22
+18b52c180	bl 0x190108f10
+18b52c184	mov x0,x23
+18b52c188	bl 0x190108f10
+18b52c18c	mov x0,x21
+18b52c190	ldp x29,x30,[sp, #0x30]
+18b52c194	ldp x20,x19,[sp, #0x20]
+18b52c198	ldp x22,x21,[sp, #0x10]
+18b52c19c	ldp x24,x23,[sp], #0x40
+18b52c1a0	autibsp
+18b52c1a4	eor x16,x30,x30, LSL #0x1
+18b52c1a8	tbz x16,#0x3e,0x18b52c1b0
+18b52c1ac	brk #0xc471
+18b52c1b0	b 0x190108f10

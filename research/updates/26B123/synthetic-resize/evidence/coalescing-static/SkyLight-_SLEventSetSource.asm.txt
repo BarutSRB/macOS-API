@@ -1,0 +1,32 @@
+
+/Users/barut/macOS-API-Research/snapshots/27.2-26B123-arm64e/Binaries/SkyLight:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+0000000182760f30 <_SLEventSetSource>:
+182760f30: b40002a0    	cbz	x0, 0x182760f84 <_SLEventSetSource+0x54>
+182760f34: f9400c08    	ldr	x8, [x0, #0x18]
+182760f38: b4000268    	cbz	x8, 0x182760f84 <_SLEventSetSource+0x54>
+182760f3c: b9401009    	ldr	w9, [x0, #0x10]
+182760f40: 52928a6a    	mov	w10, #0x9453            ; =37971
+182760f44: 72b5bc8a    	movk	w10, #0xade4, lsl #16
+182760f48: 6b0a013f    	cmp	w9, w10
+182760f4c: 540001c1    	b.ne	0x182760f84 <_SLEventSetSource+0x54>
+182760f50: b40001c1    	cbz	x1, 0x182760f88 <_SLEventSetSource+0x58>
+182760f54: b9401029    	ldr	w9, [x1, #0x10]
+182760f58: 5298a52a    	mov	w10, #0xc529            ; =50473
+182760f5c: 72ab690a    	movk	w10, #0x5b48, lsl #16
+182760f60: 6b0a013f    	cmp	w9, w10
+182760f64: 54000161    	b.ne	0x182760f90 <_SLEventSetSource+0x60>
+182760f68: 3cc18020    	ldur	q0, [x1, #0x18]
+182760f6c: 3cc28021    	ldur	q1, [x1, #0x28]
+182760f70: f9401c29    	ldr	x9, [x1, #0x38]
+182760f74: f9003509    	str	x9, [x8, #0x68]
+182760f78: 3c858101    	stur	q1, [x8, #0x58]
+182760f7c: 3c848100    	stur	q0, [x8, #0x48]
+182760f80: d65f03c0    	ret
+182760f84: 17fffdce    	b	0x1827606bc <___SLSLogInvalidEvent>
+182760f88: d2800000    	mov	x0, #0x0                ; =0
+182760f8c: 17ff0848    	b	0x1827230ac <___SLSLogInvalidEventSource>
+182760f90: aa0103e0    	mov	x0, x1
+182760f94: 17ff0846    	b	0x1827230ac <___SLSLogInvalidEventSource>

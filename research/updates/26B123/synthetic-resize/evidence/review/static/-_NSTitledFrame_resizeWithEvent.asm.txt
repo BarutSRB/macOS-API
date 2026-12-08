@@ -1,0 +1,31 @@
+
+/Users/barut/macOS-API-Research/snapshots/27.2-26B123-arm64e/Binaries/AppKit:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+000000018a6caae8 <-[NSTitledFrame resizeWithEvent:]>:
+18a6caae8: d503237f    	pacibsp
+18a6caaec: a9be4ff4    	stp	x20, x19, [sp, #-0x20]!
+18a6caaf0: a9017bfd    	stp	x29, x30, [sp, #0x10]
+18a6caaf4: 910043fd    	add	x29, sp, #0x10
+18a6caaf8: aa0203f3    	mov	x19, x2
+18a6caafc: aa0003f4    	mov	x20, x0
+18a6cab00: aa0203e0    	mov	x0, x2
+18a6cab04: 956666c3    	bl	0x190064610 [modifierFlags] <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c1310>
+18a6cab08: 90306a88    	adrp	x8, 0x1eb41a000 <_OBJC_IVAR_$_NSTableOverlappingColumnClipHelper._isClipping>
+18a6cab0c: b9853d08    	ldrsw	x8, [x8, #0x53c]
+18a6cab10: 8b080288    	add	x8, x20, x8
+18a6cab14: f9000100    	str	x0, [x8]
+18a6cab18: 90306a88    	adrp	x8, 0x1eb41a000 <_OBJC_IVAR_$_NSTableOverlappingColumnClipHelper._isClipping>
+18a6cab1c: 912ed108    	add	x8, x8, #0xbb4
+18a6cab20: b9800108    	ldrsw	x8, [x8]
+18a6cab24: 8b080288    	add	x8, x20, x8
+18a6cab28: f9400100    	ldr	x0, [x8]
+18a6cab2c: aa1303e2    	mov	x2, x19
+18a6cab30: a9417bfd    	ldp	x29, x30, [sp, #0x10]
+18a6cab34: a8c24ff4    	ldp	x20, x19, [sp], #0x20
+18a6cab38: d50323ff    	autibsp
+18a6cab3c: ca1e07d0    	eor	x16, x30, x30, lsl #1
+18a6cab40: b6f00050    	tbz	x16, #0x3e, 0x18a6cab48 <-[NSTitledFrame resizeWithEvent:]+0x60>
+18a6cab44: d4388e20    	brk	#0xc471
+18a6cab48: 156577ca    	b	0x190028a70 [_resizeWithEvent:] <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4485770>

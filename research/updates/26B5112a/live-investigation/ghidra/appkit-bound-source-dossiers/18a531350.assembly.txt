@@ -1,0 +1,29 @@
+18a531350: pacibsp
+18a531354: sub sp,sp,#0x30
+18a531358: stp x29,x30,[sp, #0x20]
+18a53135c: add x29,sp,#0x20
+18a531360: adrp x8,0x1eb422000
+18a531364: ldrsw x8,[x8, #0xe08]
+18a531368: add x8,x0,x8
+18a53136c: ldr x8,[x8]
+18a531370: ldrb w8,[x8, #0xfa]
+18a531374: tbnz w8,#0x6,0x18a53139c
+18a531378: stp xzr,xzr,[sp]
+18a53137c: stp xzr,xzr,[sp, #0x10]
+18a531380: mov x2,sp
+18a531384: add x3,sp,#0x10
+18a531388: bl 0x190015cd0
+18a53138c: ldp d0,d1,[sp, #0x10]
+18a531390: ldp x29,x30,[sp, #0x20]
+18a531394: add sp,sp,#0x30
+18a531398: retab
+18a53139c: adrp x8,0x1f58f5000
+18a5313a0: add x1,x8,#0x30a
+18a5313a4: bl 0x19010cda0
+18a5313a8: ldp x29,x30,[sp, #0x20]
+18a5313ac: add sp,sp,#0x30
+18a5313b0: autibsp
+18a5313b4: eor x16,x30,x30, LSL #0x1
+18a5313b8: tbz x16,#0x3e,0x18a5313c0
+18a5313bc: brk #0xc471
+18a5313c0: b 0x190084260

@@ -1,0 +1,213 @@
+(lldb) target create /Users/barut/Desktop/macOS-API-Research/snapshots/27.2-26B5112a-arm64e/Binaries/SkyLight
+Current executable set to '/Users/barut/Desktop/macOS-API-Research/snapshots/27.2-26B5112a-arm64e/Binaries/SkyLight' (arm64e).
+(lldb) disassemble --start-address 0x1829b598c --count 115
+SkyLight`SLSGetWindowTransformAtPlacement:
+SkyLight[0x1829b598c] <+0>:   pacibsp 
+SkyLight[0x1829b5990] <+4>:   sub    sp, sp, #0x80
+SkyLight[0x1829b5994] <+8>:   stp    x26, x25, [sp, #0x30]
+SkyLight[0x1829b5998] <+12>:  stp    x24, x23, [sp, #0x40]
+SkyLight[0x1829b599c] <+16>:  stp    x22, x21, [sp, #0x50]
+SkyLight[0x1829b59a0] <+20>:  stp    x20, x19, [sp, #0x60]
+SkyLight[0x1829b59a4] <+24>:  stp    x29, x30, [sp, #0x70]
+SkyLight[0x1829b59a8] <+28>:  add    x29, sp, #0x70
+SkyLight[0x1829b59ac] <+32>:  mov    x20, x4
+SkyLight[0x1829b59b0] <+36>:  mov    x21, x3
+SkyLight[0x1829b59b4] <+40>:  mov    x22, x2
+SkyLight[0x1829b59b8] <+44>:  mov    x23, x1
+SkyLight[0x1829b59bc] <+48>:  mov    x24, x0
+SkyLight[0x1829b59c0] <+52>:  adrp   x8, 382995
+SkyLight[0x1829b59c4] <+56>:  ldr    x8, [x8, #0x8a8]
+SkyLight[0x1829b59c8] <+60>:  ldr    x8, [x8]
+SkyLight[0x1829b59cc] <+64>:  str    x8, [sp, #0x28]
+SkyLight[0x1829b59d0] <+68>:  bl     0x188076e60
+SkyLight[0x1829b59d4] <+72>:  mov    x19, x0
+SkyLight[0x1829b59d8] <+76>:  cmp    w22, #0x0
+SkyLight[0x1829b59dc] <+80>:  mov    w8, #0x11                 ; =17 
+SkyLight[0x1829b59e0] <+84>:  csinc  w25, w8, wzr, eq
+SkyLight[0x1829b59e4] <+88>:  bl     0x1829c81e4               ; SLSMainConnection
+SkyLight[0x1829b59e8] <+92>:  mov    x1, x23
+SkyLight[0x1829b59ec] <+96>:  mov    w2, #0x1                  ; =1 
+SkyLight[0x1829b59f0] <+100>: bl     0x182996a38               ; CGSWindowGetMappedImpl
+SkyLight[0x1829b59f4] <+104>: mov    x1, x25
+SkyLight[0x1829b59f8] <+108>: bl     0x1829971cc               ; CGSWindowSynchronizeSLSCATransaction
+SkyLight[0x1829b59fc] <+112>: mov    x8, #-0x1                 ; =-1 
+SkyLight[0x1829b5a00] <+116>: stp    x8, x8, [sp, #0x18]
+SkyLight[0x1829b5a04] <+120>: str    x8, [sp, #0x10]
+SkyLight[0x1829b5a08] <+124>: mov    x0, x24
+SkyLight[0x1829b5a0c] <+128>: bl     0x1826974b0               ; CGSGetConnectionPortById
+SkyLight[0x1829b5a10] <+132>: add    x8, sp, #0xc
+SkyLight[0x1829b5a14] <+136>: cmp    x21, #0x0
+SkyLight[0x1829b5a18] <+140>: csel   x3, x8, x21, eq
+SkyLight[0x1829b5a1c] <+144>: add    x4, sp, #0x10
+SkyLight[0x1829b5a20] <+148>: mov    x1, x23
+SkyLight[0x1829b5a24] <+152>: mov    x2, x22
+SkyLight[0x1829b5a28] <+156>: bl     0x1826a188c               ; _CGSGetWindowTransform
+SkyLight[0x1829b5a2c] <+160>: cbz    w0, 0x1829b5a38           ; <+172>
+SkyLight[0x1829b5a30] <+164>: mov    w21, #0x3e8               ; =1000 
+SkyLight[0x1829b5a34] <+168>: b      0x1829b5a58               ; <+204>
+SkyLight[0x1829b5a38] <+172>: mov    w21, #0x0                 ; =0 
+SkyLight[0x1829b5a3c] <+176>: ldp    d0, d1, [sp, #0x10]
+SkyLight[0x1829b5a40] <+180>: fcvtl  v0.2d, v0.2s
+SkyLight[0x1829b5a44] <+184>: fcvtl  v1.2d, v1.2s
+SkyLight[0x1829b5a48] <+188>: stp    q0, q1, [x20]
+SkyLight[0x1829b5a4c] <+192>: ldr    d0, [sp, #0x20]
+SkyLight[0x1829b5a50] <+196>: fcvtl  v0.2d, v0.2s
+SkyLight[0x1829b5a54] <+200>: str    q0, [x20, #0x20]
+SkyLight[0x1829b5a58] <+204>: mov    x0, x19
+SkyLight[0x1829b5a5c] <+208>: bl     0x188076e50
+SkyLight[0x1829b5a60] <+212>: ldr    x8, [sp, #0x28]
+SkyLight[0x1829b5a64] <+216>: adrp   x9, 382995
+SkyLight[0x1829b5a68] <+220>: ldr    x9, [x9, #0x8a8]
+SkyLight[0x1829b5a6c] <+224>: ldr    x9, [x9]
+SkyLight[0x1829b5a70] <+228>: cmp    x9, x8
+SkyLight[0x1829b5a74] <+232>: b.ne   0x1829b5a98               ; <+268>
+SkyLight[0x1829b5a78] <+236>: mov    x0, x21
+SkyLight[0x1829b5a7c] <+240>: ldp    x29, x30, [sp, #0x70]
+SkyLight[0x1829b5a80] <+244>: ldp    x20, x19, [sp, #0x60]
+SkyLight[0x1829b5a84] <+248>: ldp    x22, x21, [sp, #0x50]
+SkyLight[0x1829b5a88] <+252>: ldp    x24, x23, [sp, #0x40]
+SkyLight[0x1829b5a8c] <+256>: ldp    x26, x25, [sp, #0x30]
+SkyLight[0x1829b5a90] <+260>: add    sp, sp, #0x80
+SkyLight[0x1829b5a94] <+264>: retab  
+SkyLight[0x1829b5a98] <+268>: bl     0x18806c140
+
+SkyLight`SLSWindowListSetLockedBounds:
+SkyLight[0x1829b5a9c] <+0>:   pacibsp 
+SkyLight[0x1829b5aa0] <+4>:   stp    d13, d12, [sp, #-0x80]!
+SkyLight[0x1829b5aa4] <+8>:   stp    d11, d10, [sp, #0x10]
+SkyLight[0x1829b5aa8] <+12>:  stp    d9, d8, [sp, #0x20]
+SkyLight[0x1829b5aac] <+16>:  stp    x26, x25, [sp, #0x30]
+SkyLight[0x1829b5ab0] <+20>:  stp    x24, x23, [sp, #0x40]
+SkyLight[0x1829b5ab4] <+24>:  stp    x22, x21, [sp, #0x50]
+SkyLight[0x1829b5ab8] <+28>:  stp    x20, x19, [sp, #0x60]
+SkyLight[0x1829b5abc] <+32>:  stp    x29, x30, [sp, #0x70]
+SkyLight[0x1829b5ac0] <+36>:  add    x29, sp, #0x70
+SkyLight[0x1829b5ac4] <+40>:  mov    x21, x3
+SkyLight[0x1829b5ac8] <+44>:  mov    x23, x2
+SkyLight[0x1829b5acc] <+48>:  mov    x20, x1
+SkyLight[0x1829b5ad0] <+52>:  mov    x22, x0
+SkyLight[0x1829b5ad4] <+56>:  ubfiz  x0, x21, #5, #32
+SkyLight[0x1829b5ad8] <+60>:  mov    x1, #0xb150               ; =45392 
+SkyLight[0x1829b5adc] <+64>:  movk   x1, #0xe0ea, lsl #16
+SkyLight[0x1829b5ae0] <+68>:  movk   x1, #0x40, lsl #32
+SkyLight[0x1829b5ae4] <+72>:  movk   x1, #0x100, lsl #48
+SkyLight[0x1829b5ae8] <+76>:  bl     0x18806c4f0
+SkyLight[0x1829b5aec] <+80>:  mov    x19, x0
+SkyLight[0x1829b5af0] <+84>:  cbz    w21, 0x1829b5ba0          ; <+260>
+SkyLight[0x1829b5af4] <+88>:  mov    x24, #0x0                 ; =0 
+SkyLight[0x1829b5af8] <+92>:  mov    w25, w21
+SkyLight[0x1829b5afc] <+96>:  movi.2d v12, #0000000000000000
+SkyLight[0x1829b5b00] <+100>: mov    x8, #0x7ff0000000000000   ; =9218868437227405312 
+SkyLight[0x1829b5b04] <+104>: fmov   d13, x8
+SkyLight[0x1829b5b08] <+108>: add    x26, x19, x24, lsl #5
+SkyLight[0x1829b5b0c] <+112>: add    x8, x23, x24, lsl #5
+SkyLight[0x1829b5b10] <+116>: ldp    d8, d9, [x8]
+SkyLight[0x1829b5b14] <+120>: ldp    d10, d11, [x8, #0x10]
+SkyLight[0x1829b5b18] <+124>: mov.16b v0, v8
+SkyLight[0x1829b5b1c] <+128>: mov.16b v1, v9
+SkyLight[0x1829b5b20] <+132>: mov.16b v2, v10
+SkyLight[0x1829b5b24] <+136>: mov.16b v3, v11
+SkyLight[0x1829b5b28] <+140>: bl     0x18807eea0
+SkyLight[0x1829b5b2c] <+144>: tbz    w0, #0x0, 0x1829b5b48     ; <+172>
+SkyLight[0x1829b5b30] <+148>: mov    x8, #0x7ff0000000000000   ; =9218868437227405312 
+SkyLight[0x1829b5b34] <+152>: fmov   d0, x8
+SkyLight[0x1829b5b38] <+156>: mov.16b v3, v0
+SkyLight[0x1829b5b3c] <+160>: movi.2d v1, #0000000000000000
+SkyLight[0x1829b5b40] <+164>: movi.2d v2, #0000000000000000
+SkyLight[0x1829b5b44] <+168>: b      0x1829b5b70               ; <+212>
+SkyLight[0x1829b5b48] <+172>: mov.16b v0, v8
+SkyLight[0x1829b5b4c] <+176>: mov.16b v1, v9
+SkyLight[0x1829b5b50] <+180>: mov.16b v2, v10
+SkyLight[0x1829b5b54] <+184>: mov.16b v3, v11
+(lldb) disassemble --start-address 0x1829b5584 --count 88
+SkyLight`SLSSetWindowTransformAtPlacement:
+SkyLight[0x1829b5584] <+0>:   pacibsp 
+SkyLight[0x1829b5588] <+4>:   sub    sp, sp, #0x90
+SkyLight[0x1829b558c] <+8>:   stp    x24, x23, [sp, #0x50]
+SkyLight[0x1829b5590] <+12>:  stp    x22, x21, [sp, #0x60]
+SkyLight[0x1829b5594] <+16>:  stp    x20, x19, [sp, #0x70]
+SkyLight[0x1829b5598] <+20>:  stp    x29, x30, [sp, #0x80]
+SkyLight[0x1829b559c] <+24>:  add    x29, sp, #0x80
+SkyLight[0x1829b55a0] <+28>:  mov    x23, x4
+SkyLight[0x1829b55a4] <+32>:  mov    x20, x3
+SkyLight[0x1829b55a8] <+36>:  mov    x22, x2
+SkyLight[0x1829b55ac] <+40>:  mov    x21, x1
+SkyLight[0x1829b55b0] <+44>:  mov    x24, x0
+SkyLight[0x1829b55b4] <+48>:  adrp   x8, 382995
+SkyLight[0x1829b55b8] <+52>:  ldr    x8, [x8, #0x8a8]
+SkyLight[0x1829b55bc] <+56>:  ldr    x8, [x8]
+SkyLight[0x1829b55c0] <+60>:  stur   x8, [x29, #-0x38]
+SkyLight[0x1829b55c4] <+64>:  bl     0x188076e60
+SkyLight[0x1829b55c8] <+68>:  mov    x19, x0
+SkyLight[0x1829b55cc] <+72>:  mov    x0, x23
+SkyLight[0x1829b55d0] <+76>:  bl     0x18269e3d0               ; transform_is_valid
+SkyLight[0x1829b55d4] <+80>:  cbz    w0, 0x1829b568c           ; <+264>
+SkyLight[0x1829b55d8] <+84>:  bl     0x1829c81e4               ; SLSMainConnection
+SkyLight[0x1829b55dc] <+88>:  mov    x1, x21
+SkyLight[0x1829b55e0] <+92>:  mov    w2, #0x0                  ; =0 
+SkyLight[0x1829b55e4] <+96>:  bl     0x182996a38               ; CGSWindowGetMappedImpl
+SkyLight[0x1829b55e8] <+100>: cbz    x0, 0x1829b5604           ; <+128>
+SkyLight[0x1829b55ec] <+104>: mov    w8, #0x1                  ; =1 
+SkyLight[0x1829b55f0] <+108>: strb   w8, [x0, #0xda]
+SkyLight[0x1829b55f4] <+112>: cmp    w22, #0x0
+SkyLight[0x1829b55f8] <+116>: mov    w8, #0x11                 ; =17 
+SkyLight[0x1829b55fc] <+120>: csinc  w1, w8, wzr, eq
+SkyLight[0x1829b5600] <+124>: bl     0x1829971cc               ; CGSWindowSynchronizeSLSCATransaction
+SkyLight[0x1829b5604] <+128>: mov    x0, x24
+SkyLight[0x1829b5608] <+132>: bl     0x1826974b0               ; CGSGetConnectionPortById
+SkyLight[0x1829b560c] <+136>: mov    x8, #0x13                 ; =19 
+SkyLight[0x1829b5610] <+140>: movk   x8, #0xaaaa, lsl #32
+SkyLight[0x1829b5614] <+144>: movk   x8, #0xaaaa, lsl #48
+SkyLight[0x1829b5618] <+148>: ldp    q1, q0, [x23]
+SkyLight[0x1829b561c] <+152>: fcvtn  v1.2s, v1.2d
+SkyLight[0x1829b5620] <+156>: fcvtn2 v1.4s, v0.2d
+SkyLight[0x1829b5624] <+160>: ldr    q0, [x23, #0x20]
+SkyLight[0x1829b5628] <+164>: fcvtn  v0.2s, v0.2d
+SkyLight[0x1829b562c] <+168>: str    x8, [sp]
+SkyLight[0x1829b5630] <+172>: adrp   x8, 382995
+SkyLight[0x1829b5634] <+176>: ldr    x8, [x8, #0xab0]
+SkyLight[0x1829b5638] <+180>: ldr    x8, [x8]
+SkyLight[0x1829b563c] <+184>: str    x8, [sp, #0x18]
+SkyLight[0x1829b5640] <+188>: stp    w22, w20, [sp, #0x20]
+SkyLight[0x1829b5644] <+192>: str    w21, [sp, #0x28]
+SkyLight[0x1829b5648] <+196>: stur   q1, [sp, #0x2c]
+SkyLight[0x1829b564c] <+200>: stur   d0, [sp, #0x3c]
+SkyLight[0x1829b5650] <+204>: mov    w8, #0x7551               ; =30033 
+SkyLight[0x1829b5654] <+208>: stp    wzr, w8, [sp, #0x10]
+SkyLight[0x1829b5658] <+212>: stp    w0, wzr, [sp, #0x8]
+SkyLight[0x1829b565c] <+216>: mov    x0, sp
+SkyLight[0x1829b5660] <+220>: bl     0x188078e50
+SkyLight[0x1829b5664] <+224>: mov    x0, sp
+SkyLight[0x1829b5668] <+228>: mov    w1, #0x1                  ; =1 
+SkyLight[0x1829b566c] <+232>: mov    w2, #0x44                 ; =68 
+SkyLight[0x1829b5670] <+236>: mov    w3, #0x0                  ; =0 
+SkyLight[0x1829b5674] <+240>: mov    w4, #0x0                  ; =0 
+SkyLight[0x1829b5678] <+244>: mov    w5, #0x0                  ; =0 
+SkyLight[0x1829b567c] <+248>: mov    w6, #0x0                  ; =0 
+SkyLight[0x1829b5680] <+252>: bl     0x188076b60
+SkyLight[0x1829b5684] <+256>: mov    x20, x0
+SkyLight[0x1829b5688] <+260>: b      0x1829b5690               ; <+268>
+SkyLight[0x1829b568c] <+264>: mov    w20, #0x3e8               ; =1000 
+SkyLight[0x1829b5690] <+268>: mov    x0, x19
+SkyLight[0x1829b5694] <+272>: bl     0x188076e50
+SkyLight[0x1829b5698] <+276>: ldur   x8, [x29, #-0x38]
+SkyLight[0x1829b569c] <+280>: adrp   x9, 382995
+SkyLight[0x1829b56a0] <+284>: ldr    x9, [x9, #0x8a8]
+SkyLight[0x1829b56a4] <+288>: ldr    x9, [x9]
+SkyLight[0x1829b56a8] <+292>: cmp    x9, x8
+SkyLight[0x1829b56ac] <+296>: b.ne   0x1829b56cc               ; <+328>
+SkyLight[0x1829b56b0] <+300>: mov    x0, x20
+SkyLight[0x1829b56b4] <+304>: ldp    x29, x30, [sp, #0x80]
+SkyLight[0x1829b56b8] <+308>: ldp    x20, x19, [sp, #0x70]
+SkyLight[0x1829b56bc] <+312>: ldp    x22, x21, [sp, #0x60]
+SkyLight[0x1829b56c0] <+316>: ldp    x24, x23, [sp, #0x50]
+SkyLight[0x1829b56c4] <+320>: add    sp, sp, #0x90
+SkyLight[0x1829b56c8] <+324>: retab  
+SkyLight[0x1829b56cc] <+328>: bl     0x18806c140
+
+SkyLight`SLSSetWindowTransformsAtPlacement:
+SkyLight[0x1829b56d0] <+0>:   pacibsp 
+SkyLight[0x1829b56d4] <+4>:   sub    sp, sp, #0xd0
+SkyLight[0x1829b56d8] <+8>:   stp    x28, x27, [sp, #0x70]
+SkyLight[0x1829b56dc] <+12>:  stp    x26, x25, [sp, #0x80]
+SkyLight[0x1829b56e0] <+16>:  stp    x24, x23, [sp, #0x90]

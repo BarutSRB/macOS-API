@@ -1,0 +1,289 @@
+image: AppKit
+old: -[NSTableView _dragSelectUpdateToRow:column:modifierFlags:] @ 0x18ac19080 size 468
+new: -[NSTableView _dragSelectUpdateToRow:column:modifierFlags:] @ 0x18ac07a28 size 492
+kind: code token_delta: 12
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -62,6 +62,6 @@
+ 52a00248
+ ea0802bf
+-540003e1
+-360003c0
++540004a1
++36000480
+ aa1303e0
+ aa1403e2
+@@ -81,15 +81,21 @@
+ aa1403e2
+ ["BL", ["UNRESOLVED"]]
+-["B", ["SELF", 428]]
++["B", ["SELF", 452]]
+ aa1303e0
+ aa1403e2
+ aa1503e3
+ ["BL", ["UNRESOLVED"]]
+-["B", ["SELF", 428]]
+-370001a0
++["B", ["SELF", 452]]
++b100069f
++1a9f1408
++37000228
+ aa1303e0
+ aa1403e2
+ ["BL", ["UNRESOLVED"]]
+-["B", ["SELF", 428]]
++340001a0
++aa1303e0
++aa1403e2
++["BL", ["UNRESOLVED"]]
++["B", ["SELF", 452]]
+ ["LOAD", 3112173576, ["DATA", "__DATA_DIRTY", "__objc_ivar", "__MergedGlobals", 20]]
+ 8b080268
+
+== 26B5112a disassembly (extracted Binaries/AppKit) ==
+000000018ac19080 <-[NSTableView _dragSelectUpdateToRow:column:modifierFlags:]>:
+18ac19080:     	pacibsp
+18ac19084:     	stp	x24, x23, [sp, #-0x40]!
+18ac19088:     	stp	x22, x21, [sp, #0x10]
+18ac1908c:     	stp	x20, x19, [sp, #0x20]
+18ac19090:     	stp	x29, x30, [sp, #0x30]
+18ac19094:     	add	x29, sp, #0x30
+18ac19098:     	mov	x20, x2
+18ac1909c:     	adrp	x8, 0x1ed8c8000 <__MergedGlobals+0x10>
+18ac190a0:     	ldrsw	x23, [x8, #0x154]
+18ac190a4:     	add	x8, x0, x23
+18ac190a8:     	ldr	x2, [x8]
+18ac190ac:     	cmp	x20, x2
+18ac190b0:     	b.eq	0x18ac190cc <-[NSTableView _dragSelectUpdateToRow:column:modifierFlags:]+0x4c>
+18ac190b4:     	mov	x21, x4
+18ac190b8:     	mov	x22, x3
+18ac190bc:     	mov	x19, x0
+18ac190c0:     	cmn	x20, #0x1
+18ac190c4:     	b.ne	0x18ac190e0 <-[NSTableView _dragSelectUpdateToRow:column:modifierFlags:]+0x60>
+18ac190c8:     	cbnz	x2, 0x18ac190e0 <-[NSTableView _dragSelectUpdateToRow:column:modifierFlags:]+0x60>
+18ac190cc:     	ldp	x29, x30, [sp, #0x30]
+18ac190d0:     	ldp	x20, x19, [sp, #0x20]
+18ac190d4:     	ldp	x22, x21, [sp, #0x10]
+18ac190d8:     	ldp	x24, x23, [sp], #0x40
+18ac190dc:     	retab
+18ac190e0:     	cmn	x20, #0x1
+18ac190e4:     	b.ne	0x18ac19144 <-[NSTableView _dragSelectUpdateToRow:column:modifierFlags:]+0xc4>
+18ac190e8:     	cmn	x2, #0x1
+18ac190ec:     	b.eq	0x18ac19144 <-[NSTableView _dragSelectUpdateToRow:column:modifierFlags:]+0xc4>
+18ac190f0:     	mov	x0, x19
+18ac190f4:     	bl	0x19005f9d0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c1bd0>
+18ac190f8:     	cbz	w0, 0x18ac19144 <-[NSTableView _dragSelectUpdateToRow:column:modifierFlags:]+0xc4>
+18ac190fc:     	adrp	x8, 0x1ed8c8000 <__MergedGlobals+0x10>
+18ac19100:     	ldrsw	x8, [x8, #0x158]
+18ac19104:     	add	x8, x19, x8
+18ac19108:     	ldrb	w8, [x8]
+18ac1910c:     	cmp	w8, #0x1
+18ac19110:     	b.ne	0x18ac19144 <-[NSTableView _dragSelectUpdateToRow:column:modifierFlags:]+0xc4>
+18ac19114:     	ldr	x2, [x19, x23]
+18ac19118:     	mov	x0, x19
+18ac1911c:     	bl	0x19003b490 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x449d690>
+18ac19120:     	mov	x8, #-0x1               ; =-1
+18ac19124:     	str	x8, [x19, x23]
+18ac19128:     	adrp	x8, 0x1eb422000 <_OBJC_IVAR_$_NSWritingToolsCoordinator._grammarAnimationItems>
+18ac1912c:     	ldrsw	x8, [x8, #0xf4]
+18ac19130:     	add	x8, x19, x8
+18ac19134:     	ldr	x9, [x8, #0x8]
+18ac19138:     	orr	x9, x9, #0x8000000000000
+18ac1913c:     	str	x9, [x8, #0x8]
+18ac19140:     	b	0x18ac190cc <-[NSTableView _dragSelectUpdateToRow:column:modifierFlags:]+0x4c>
+18ac19144:     	str	x20, [x19, x23]
+18ac19148:     	mov	x0, x19
+18ac1914c:     	mov	x2, x20
+18ac19150:     	mov	x3, x22
+18ac19154:     	bl	0x19001cbc0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x447edc0>
+18ac19158:     	adrp	x8, 0x1eb422000 <_OBJC_IVAR_$_NSWritingToolsCoordinator._grammarAnimationItems>
+18ac1915c:     	ldrsw	x8, [x8, #0xf4]
+18ac19160:     	add	x8, x19, x8
+18ac19164:     	ldrb	w8, [x8, #0xe]
+18ac19168:     	tbnz	w8, #0x3, 0x18ac191e4 <-[NSTableView _dragSelectUpdateToRow:column:modifierFlags:]+0x164>
+18ac1916c:     	adrp	x8, 0x1eb422000 <_OBJC_IVAR_$_NSWritingToolsCoordinator._grammarAnimationItems>
+18ac19170:     	ldrsw	x22, [x8, #0x10c]
+18ac19174:     	add	x8, x19, x22
+18ac19178:     	ldrb	w8, [x8, #0x3]
+18ac1917c:     	tbz	w8, #0x3, 0x18ac19198 <-[NSTableView _dragSelectUpdateToRow:column:modifierFlags:]+0x118>
+18ac19180:     	mov	x0, x19
+18ac19184:     	bl	0x19003b7d0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x449d9d0>
+18ac19188:     	mov	w8, #0x120000           ; =1179648
+18ac1918c:     	tst	x21, x8
+18ac19190:     	b.ne	0x18ac1920c <-[NSTableView _dragSelectUpdateToRow:column:modifierFlags:]+0x18c>
+18ac19194:     	tbz	w0, #0x0, 0x18ac1920c <-[NSTableView _dragSelectUpdateToRow:column:modifierFlags:]+0x18c>
+18ac19198:     	mov	x0, x19
+18ac1919c:     	mov	x2, x20
+18ac191a0:     	bl	0x19005f9d0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c1bd0>
+18ac191a4:     	add	x8, x19, x22
+18ac191a8:     	ldrb	w8, [x8, #0x3]
+18ac191ac:     	tbz	w8, #0x4, 0x18ac191f8 <-[NSTableView _dragSelectUpdateToRow:column:modifierFlags:]+0x178>
+18ac191b0:     	ubfx	x8, x21, #20, #1
+18ac191b4:     	and	w8, w8, w0
+18ac191b8:     	cmp	w8, #0x1
+18ac191bc:     	b.ne	0x18ac191f8 <-[NSTableView _dragSelectUpdateToRow:column:modifierFlags:]+0x178>
+18ac191c0:     	adrp	x8, 0x1eb422000 <_OBJC_IVAR_$_NSWritingToolsCoordinator._grammarAnimationItems>
+18ac191c4:     	ldrsw	x8, [x8, #0xf8]
+18ac191c8:     	add	x8, x19, x8
+18ac191cc:     	ldr	x0, [x8]
+18ac191d0:     	bl	0x18a6be094 <-[NSTableRowData cancelDelayMakeFirstResponder]>
+18ac191d4:     	mov	x0, x19
+18ac191d8:     	mov	x2, x20
+18ac191dc:     	bl	0x19003b490 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x449d690>
+18ac191e0:     	b	0x18ac1922c <-[NSTableView _dragSelectUpdateToRow:column:modifierFlags:]+0x1ac>
+18ac191e4:     	mov	x0, x19
+18ac191e8:     	mov	x2, x20
+18ac191ec:     	mov	x3, x21
+18ac191f0:     	bl	0x1900109d0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4472bd0>
+18ac191f4:     	b	0x18ac1922c <-[NSTableView _dragSelectUpdateToRow:column:modifierFlags:]+0x1ac>
+18ac191f8:     	tbnz	w0, #0x0, 0x18ac1922c <-[NSTableView _dragSelectUpdateToRow:column:modifierFlags:]+0x1ac>
+18ac191fc:     	mov	x0, x19
+18ac19200:     	mov	x2, x20
+18ac19204:     	bl	0x19003b5f0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x449d7f0>
+18ac19208:     	b	0x18ac1922c <-[NSTableView _dragSelectUpdateToRow:column:modifierFlags:]+0x1ac>
+18ac1920c:     	adrp	x8, 0x1ed8c8000 <__MergedGlobals+0x10>
+18ac19210:     	ldrsw	x8, [x8, #0x150]
+18ac19214:     	add	x8, x19, x8
+18ac19218:     	ldr	x3, [x8]
+18ac1921c:     	mov	x0, x19
+18ac19220:     	mov	x2, x20
+18ac19224:     	mov	x4, x21
+18ac19228:     	bl	0x1900139e0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4475be0>
+18ac1922c:     	mov	x0, x19
+18ac19230:     	ldp	x29, x30, [sp, #0x30]
+18ac19234:     	ldp	x20, x19, [sp, #0x20]
+18ac19238:     	ldp	x22, x21, [sp, #0x10]
+18ac1923c:     	ldp	x24, x23, [sp], #0x40
+18ac19240:     	autibsp
+18ac19244:     	eor	x16, x30, x30, lsl #1
+18ac19248:     	tbz	x16, #0x3e, 0x18ac19250 <-[NSTableView _dragSelectUpdateToRow:column:modifierFlags:]+0x1d0>
+18ac1924c:     	brk	#0xc471
+18ac19250:     	b	0x190028450 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x448a650>
+
+== 26B118 disassembly (extracted Binaries/AppKit) ==
+000000018ac07a28 <-[NSTableView _dragSelectUpdateToRow:column:modifierFlags:]>:
+18ac07a28:     	pacibsp
+18ac07a2c:     	stp	x24, x23, [sp, #-0x40]!
+18ac07a30:     	stp	x22, x21, [sp, #0x10]
+18ac07a34:     	stp	x20, x19, [sp, #0x20]
+18ac07a38:     	stp	x29, x30, [sp, #0x30]
+18ac07a3c:     	add	x29, sp, #0x30
+18ac07a40:     	mov	x20, x2
+18ac07a44:     	adrp	x8, 0x1ed8d0000 <__MergedGlobals+0xc>
+18ac07a48:     	ldrsw	x23, [x8, #0xac]
+18ac07a4c:     	add	x8, x0, x23
+18ac07a50:     	ldr	x2, [x8]
+18ac07a54:     	cmp	x20, x2
+18ac07a58:     	b.eq	0x18ac07a74 <-[NSTableView _dragSelectUpdateToRow:column:modifierFlags:]+0x4c>
+18ac07a5c:     	mov	x21, x4
+18ac07a60:     	mov	x22, x3
+18ac07a64:     	mov	x19, x0
+18ac07a68:     	cmn	x20, #0x1
+18ac07a6c:     	b.ne	0x18ac07a88 <-[NSTableView _dragSelectUpdateToRow:column:modifierFlags:]+0x60>
+18ac07a70:     	cbnz	x2, 0x18ac07a88 <-[NSTableView _dragSelectUpdateToRow:column:modifierFlags:]+0x60>
+18ac07a74:     	ldp	x29, x30, [sp, #0x30]
+18ac07a78:     	ldp	x20, x19, [sp, #0x20]
+18ac07a7c:     	ldp	x22, x21, [sp, #0x10]
+18ac07a80:     	ldp	x24, x23, [sp], #0x40
+18ac07a84:     	retab
+18ac07a88:     	cmn	x20, #0x1
+18ac07a8c:     	b.ne	0x18ac07aec <-[NSTableView _dragSelectUpdateToRow:column:modifierFlags:]+0xc4>
+18ac07a90:     	cmn	x2, #0x1
+18ac07a94:     	b.eq	0x18ac07aec <-[NSTableView _dragSelectUpdateToRow:column:modifierFlags:]+0xc4>
+18ac07a98:     	mov	x0, x19
+18ac07a9c:     	bl	0x19005fa00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44bc700>
+18ac07aa0:     	cbz	w0, 0x18ac07aec <-[NSTableView _dragSelectUpdateToRow:column:modifierFlags:]+0xc4>
+18ac07aa4:     	adrp	x8, 0x1ed8d0000 <__MergedGlobals+0xc>
+18ac07aa8:     	ldrsw	x8, [x8, #0xb0]
+18ac07aac:     	add	x8, x19, x8
+18ac07ab0:     	ldrb	w8, [x8]
+18ac07ab4:     	cmp	w8, #0x1
+18ac07ab8:     	b.ne	0x18ac07aec <-[NSTableView _dragSelectUpdateToRow:column:modifierFlags:]+0xc4>
+18ac07abc:     	ldr	x2, [x19, x23]
+18ac07ac0:     	mov	x0, x19
+18ac07ac4:     	bl	0x19003b4a0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44981a0>
+18ac07ac8:     	mov	x8, #-0x1               ; =-1
+18ac07acc:     	str	x8, [x19, x23]
+18ac07ad0:     	adrp	x8, 0x1eb426000 <_OBJC_IVAR_$_NSTableOverlappingColumnClipHelper._isClipping>
+18ac07ad4:     	ldrsw	x8, [x8, #0x4]
+18ac07ad8:     	add	x8, x19, x8
+18ac07adc:     	ldr	x9, [x8, #0x8]
+18ac07ae0:     	orr	x9, x9, #0x8000000000000
+18ac07ae4:     	str	x9, [x8, #0x8]
+18ac07ae8:     	b	0x18ac07a74 <-[NSTableView _dragSelectUpdateToRow:column:modifierFlags:]+0x4c>
+18ac07aec:     	str	x20, [x19, x23]
+18ac07af0:     	mov	x0, x19
+18ac07af4:     	mov	x2, x20
+18ac07af8:     	mov	x3, x22
+18ac07afc:     	bl	0x19001cbd0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44798d0>
+18ac07b00:     	adrp	x8, 0x1eb426000 <_OBJC_IVAR_$_NSTableOverlappingColumnClipHelper._isClipping>
+18ac07b04:     	ldrsw	x8, [x8, #0x4]
+18ac07b08:     	add	x8, x19, x8
+18ac07b0c:     	ldrb	w8, [x8, #0xe]
+18ac07b10:     	tbnz	w8, #0x3, 0x18ac07b8c <-[NSTableView _dragSelectUpdateToRow:column:modifierFlags:]+0x164>
+18ac07b14:     	adrp	x8, 0x1eb426000 <_OBJC_IVAR_$_NSTableOverlappingColumnClipHelper._isClipping>
+18ac07b18:     	ldrsw	x22, [x8, #0x1c]
+18ac07b1c:     	add	x8, x19, x22
+18ac07b20:     	ldrb	w8, [x8, #0x3]
+18ac07b24:     	tbz	w8, #0x3, 0x18ac07b40 <-[NSTableView _dragSelectUpdateToRow:column:modifierFlags:]+0x118>
+18ac07b28:     	mov	x0, x19
+18ac07b2c:     	bl	0x19003b7e0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44984e0>
+18ac07b30:     	mov	w8, #0x120000           ; =1179648
+18ac07b34:     	tst	x21, x8
+18ac07b38:     	b.ne	0x18ac07bcc <-[NSTableView _dragSelectUpdateToRow:column:modifierFlags:]+0x1a4>
+18ac07b3c:     	tbz	w0, #0x0, 0x18ac07bcc <-[NSTableView _dragSelectUpdateToRow:column:modifierFlags:]+0x1a4>
+18ac07b40:     	mov	x0, x19
+18ac07b44:     	mov	x2, x20
+18ac07b48:     	bl	0x19005fa00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44bc700>
+18ac07b4c:     	add	x8, x19, x22
+18ac07b50:     	ldrb	w8, [x8, #0x3]
+18ac07b54:     	tbz	w8, #0x4, 0x18ac07ba0 <-[NSTableView _dragSelectUpdateToRow:column:modifierFlags:]+0x178>
+18ac07b58:     	ubfx	x8, x21, #20, #1
+18ac07b5c:     	and	w8, w8, w0
+18ac07b60:     	cmp	w8, #0x1
+18ac07b64:     	b.ne	0x18ac07ba0 <-[NSTableView _dragSelectUpdateToRow:column:modifierFlags:]+0x178>
+18ac07b68:     	adrp	x8, 0x1eb426000 <_OBJC_IVAR_$_NSTableOverlappingColumnClipHelper._isClipping>
+18ac07b6c:     	ldrsw	x8, [x8, #0x8]
+18ac07b70:     	add	x8, x19, x8
+18ac07b74:     	ldr	x0, [x8]
+18ac07b78:     	bl	0x18a6be164 <-[NSTableRowData cancelDelayMakeFirstResponder]>
+18ac07b7c:     	mov	x0, x19
+18ac07b80:     	mov	x2, x20
+18ac07b84:     	bl	0x19003b4a0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44981a0>
+18ac07b88:     	b	0x18ac07bec <-[NSTableView _dragSelectUpdateToRow:column:modifierFlags:]+0x1c4>
+18ac07b8c:     	mov	x0, x19
+18ac07b90:     	mov	x2, x20
+18ac07b94:     	mov	x3, x21
+18ac07b98:     	bl	0x1900109e0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x446d6e0>
+18ac07b9c:     	b	0x18ac07bec <-[NSTableView _dragSelectUpdateToRow:column:modifierFlags:]+0x1c4>
+18ac07ba0:     	cmn	x20, #0x1
+18ac07ba4:     	csinc	w8, w0, wzr, ne
+18ac07ba8:     	tbnz	w8, #0x0, 0x18ac07bec <-[NSTableView _dragSelectUpdateToRow:column:modifierFlags:]+0x1c4>
+18ac07bac:     	mov	x0, x19
+18ac07bb0:     	mov	x2, x20
+18ac07bb4:     	bl	0x19003b440 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4498140>
+18ac07bb8:     	cbz	w0, 0x18ac07bec <-[NSTableView _dragSelectUpdateToRow:column:modifierFlags:]+0x1c4>
+18ac07bbc:     	mov	x0, x19
+18ac07bc0:     	mov	x2, x20
+18ac07bc4:     	bl	0x19003b600 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4498300>
+18ac07bc8:     	b	0x18ac07bec <-[NSTableView _dragSelectUpdateToRow:column:modifierFlags:]+0x1c4>
+18ac07bcc:     	adrp	x8, 0x1ed8d0000 <__MergedGlobals+0xc>
+18ac07bd0:     	ldrsw	x8, [x8, #0xa8]
+18ac07bd4:     	add	x8, x19, x8
+18ac07bd8:     	ldr	x3, [x8]
+18ac07bdc:     	mov	x0, x19
+18ac07be0:     	mov	x2, x20
+18ac07be4:     	mov	x4, x21
+18ac07be8:     	bl	0x190013a00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4470700>
+18ac07bec:     	mov	x0, x19
+18ac07bf0:     	ldp	x29, x30, [sp, #0x30]
+18ac07bf4:     	ldp	x20, x19, [sp, #0x20]
+18ac07bf8:     	ldp	x22, x21, [sp, #0x10]
+18ac07bfc:     	ldp	x24, x23, [sp], #0x40
+18ac07c00:     	autibsp
+18ac07c04:     	eor	x16, x30, x30, lsl #1
+18ac07c08:     	tbz	x16, #0x3e, 0x18ac07c10 <-[NSTableView _dragSelectUpdateToRow:column:modifierFlags:]+0x1e8>
+18ac07c0c:     	brk	#0xc471
+18ac07c10:     	b	0x190028470 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4485170>

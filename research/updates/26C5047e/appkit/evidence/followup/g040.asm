@@ -1,0 +1,19 @@
+18b274a60	adrp x8,0x1ed9c4000
+18b274a64	ldr x0,[x8, #0x5e0]
+18b274a68	cbz x0,0x18b274a74
+18b274a6c	mov x1,#0x0
+18b274a70	ret
+18b274a74	pacibsp
+18b274a78	stp x29,x30,[sp, #-0x10]!
+18b274a7c	mov x29,sp
+18b274a80	adrp x8,0x1e0790000
+18b274a84	ldr x0,[x8, #0x788]
+18b274a88	bl 0x190108f90
+18b274a8c	bl 0x190109a10
+18b274a90	adrp x8,0x1ed9c4000
+18b274a94	add x8,x8,#0x5e0
+18b274a98	stlr x0,[x8]
+18b274a9c	ldp x29,x30,[sp], #0x10
+18b274aa0	autibsp
+18b274aa4	mov x1,#0x0
+18b274aa8	ret

@@ -1,0 +1,42 @@
+image: HIToolbox
+old: ___CoreDragBeginFlockingAnimation.cold.2 @ 0x18f0e1e3c size 44
+new: ___CoreDragBeginFlockingAnimation.cold.2 @ 0x18f0e7c68 size 44
+kind: constant token_delta: 1
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -5,4 +5,4 @@
+ ["ADDR", 2432696321, ["STR", "CoreDragAnimations.m"]]
+ ["ADDR", 2432696323, ["STR", "sublayers.count > 1 || flockStyle == kCoreDragFormationSpringLoading"]]
+-5280b642
++5280be82
+ ["BL", ["UNRESOLVED"]]
+
+== 26B5112a disassembly (extracted Binaries/HIToolbox) ==
+000000018f0e1e3c <___CoreDragBeginFlockingAnimation.cold.2>:
+18f0e1e3c:     	pacibsp
+18f0e1e40:     	stp	x29, x30, [sp, #-0x10]!
+18f0e1e44:     	mov	x29, sp
+18f0e1e48:     	adrp	x0, 0x18f123000 <_ShowHideProcess+0x15a2d1f16>
+18f0e1e4c:     	add	x0, x0, #0x8f3
+18f0e1e50:     	adrp	x1, 0x18f123000 <_ShowHideProcess+0x15a2d1f16>
+18f0e1e54:     	add	x1, x1, #0x914
+18f0e1e58:     	adrp	x3, 0x18f123000 <_ShowHideProcess+0x15a2d1f16>
+18f0e1e5c:     	add	x3, x3, #0x93d
+18f0e1e60:     	mov	w2, #0x5b2              ; =1458
+18f0e1e64:     	bl	0x19010bce0 <_objc_msgSend$zone+0xfd5520>
+
+== 26B118 disassembly (extracted Binaries/HIToolbox) ==
+000000018f0e7c68 <___CoreDragBeginFlockingAnimation.cold.2>:
+18f0e7c68:     	pacibsp
+18f0e7c6c:     	stp	x29, x30, [sp, #-0x10]!
+18f0e7c70:     	mov	x29, sp
+18f0e7c74:     	adrp	x0, 0x18f129000 <_ShowHideProcess+0x15a182e65>
+18f0e7c78:     	add	x0, x0, #0x7db
+18f0e7c7c:     	adrp	x1, 0x18f129000 <_ShowHideProcess+0x15a182e65>
+18f0e7c80:     	add	x1, x1, #0x7fc
+18f0e7c84:     	adrp	x3, 0x18f129000 <_ShowHideProcess+0x15a182e65>
+18f0e7c88:     	add	x3, x3, #0x825
+18f0e7c8c:     	mov	w2, #0x5f4              ; =1524
+18f0e7c90:     	bl	0x19010bcf0 <_objc_msgSend$zone+0xfcf0d0>

@@ -1,0 +1,73 @@
+18a680244	pacibsp
+18a680248	stp d11,d10,[sp, #-0x50]!
+18a68024c	stp d9,d8,[sp, #0x10]
+18a680250	stp x22,x21,[sp, #0x20]
+18a680254	stp x20,x19,[sp, #0x30]
+18a680258	stp x29,x30,[sp, #0x40]
+18a68025c	add x29,sp,#0x40
+18a680260	mov x19,x0
+18a680264	adrp x8,0x1eb4ae000
+18a680268	ldrsw x8,[x8, #0x6a0]
+18a68026c	add x20,x0,x8
+18a680270	stp d0,d1,[x20]
+18a680274	stp d2,d3,[x20, #0x10]
+18a680278	adrp x8,0x1eb4ae000
+18a68027c	ldrsw x8,[x8, #0x67c]
+18a680280	add x9,x0,x8
+18a680284	adrp x21,0x1eb4ae000
+18a680288	ldr w8,[x21, #0x69c]
+18a68028c	ldrb w9,[x9]
+18a680290	tbnz w9,#0x1,0x18a6802fc
+18a680294	ldr x0,[x19, w8, SXTW #0x0]
+18a680298	cbz x0,0x18a6802e8
+18a68029c	mov v8.16B,v3.16B
+18a6802a0	mov v9.16B,v2.16B
+18a6802a4	mov v10.16B,v1.16B
+18a6802a8	mov v11.16B,v0.16B
+18a6802ac	bl 0x1900457e0
+18a6802b0	mov v4.16B,v0.16B
+18a6802b4	mov v5.16B,v1.16B
+18a6802b8	mov v6.16B,v2.16B
+18a6802bc	mov v7.16B,v3.16B
+18a6802c0	mov v0.16B,v11.16B
+18a6802c4	mov v1.16B,v10.16B
+18a6802c8	mov v2.16B,v9.16B
+18a6802cc	mov v3.16B,v8.16B
+18a6802d0	bl 0x190104e10
+18a6802d4	cmp w0,#0x0
+18a6802d8	mov w8,#0x12
+18a6802dc	csel x9,x8,xzr,ne
+18a6802e0	ldr w8,[x21, #0x69c]
+18a6802e4	b 0x18a6802ec
+18a6802e8	mov x9,#0x0
+18a6802ec	adrp x10,0x1eb4ae000
+18a6802f0	ldrsw x10,[x10, #0x6a4]
+18a6802f4	add x10,x19,x10
+18a6802f8	str x9,[x10]
+18a6802fc	adrp x9,0x1eb4ae000
+18a680300	ldrsw x9,[x9, #0x6ac]
+18a680304	add x9,x19,x9
+18a680308	ldp q1,q0,[x20]
+18a68030c	stp q1,q0,[x9]
+18a680310	adrp x9,0x1eb4ae000
+18a680314	ldrsw x9,[x9, #0x6b0]
+18a680318	add x20,x19,x9
+18a68031c	ldr x0,[x19, w8, SXTW #0x0]
+18a680320	bl 0x1900457e0
+18a680324	stp d0,d1,[x20]
+18a680328	stp d2,d3,[x20, #0x10]
+18a68032c	adrp x8,0x1e0171000
+18a680330	ldr x8,[x8, #0x970]
+18a680334	ldp d0,d1,[x8]
+18a680338	ldp d2,d3,[x8, #0x10]
+18a68033c	mov x0,x19
+18a680340	ldp x29,x30,[sp, #0x40]
+18a680344	ldp x20,x19,[sp, #0x30]
+18a680348	ldp x22,x21,[sp, #0x20]
+18a68034c	ldp d9,d8,[sp, #0x10]
+18a680350	ldp d11,d10,[sp], #0x50
+18a680354	autibsp
+18a680358	eor x16,x30,x30, LSL #0x1
+18a68035c	tbz x16,#0x3e,0x18a680364
+18a680360	brk #0xc471
+18a680364	b 0x18a67f138

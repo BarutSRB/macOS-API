@@ -1,0 +1,84 @@
+image: AppKit
+old: -[NSToolbarFullScreenContentView gestureRecognizer:shouldRecognizeSimultaneouslyWithGestureRecognizer:] @ 0x18af9596c size 56
+new: -[NSToolbarFullScreenContentView gestureRecognizer:shouldRecognizeSimultaneouslyWithGestureRecognizer:] @ 0x18ae98c98 size 96
+kind: code token_delta: 18
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -1,13 +1,23 @@
+ d503237f
+-a9be4ff4
+-a9017bfd
+-910043fd
+-aa0203f3
+-["LOAD", 3112173576, ["DATA", "__DATA_DIRTY", "__objc_ivar", "__MergedGlobals", 4]]
+-8b080000
++a9bd57f6
++a9014ff4
++a9027bfd
++910083fd
++aa0303f3
++aa0203f5
++aa0003f4
++["LOAD", 3112173590, ["DATA", "__DATA_DIRTY", "__objc_ivar", "__MergedGlobals", 4]]
++8b160000
++["BL", ["UNRESOLVED"]]
++eb0002bf
++540000c0
++8b160280
+ ["BL", ["UNRESOLVED"]]
+ eb00027f
+ 1a9f17e0
+-a9417bfd
+-a8c24ff4
++["B", ["SELF", 80]]
++52800020
++a9427bfd
++a9414ff4
++a8c357f6
+ d65f0fff
+
+== 26B5112a disassembly (extracted Binaries/AppKit) ==
+000000018af9596c <-[NSToolbarFullScreenContentView gestureRecognizer:shouldRecognizeSimultaneouslyWithGestureRecognizer:]>:
+18af9596c:     	pacibsp
+18af95970:     	stp	x20, x19, [sp, #-0x20]!
+18af95974:     	stp	x29, x30, [sp, #0x10]
+18af95978:     	add	x29, sp, #0x10
+18af9597c:     	mov	x19, x2
+18af95980:     	adrp	x8, 0x1ed8c9000 <__MergedGlobals+0x8>
+18af95984:     	ldrsw	x8, [x8, #0x740]
+18af95988:     	add	x0, x0, x8
+18af9598c:     	bl	0x19010cdf0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456eff0>
+18af95990:     	cmp	x19, x0
+18af95994:     	cset	w0, eq
+18af95998:     	ldp	x29, x30, [sp, #0x10]
+18af9599c:     	ldp	x20, x19, [sp], #0x20
+18af959a0:     	retab
+
+== 26B118 disassembly (extracted Binaries/AppKit) ==
+000000018ae98c98 <-[NSToolbarFullScreenContentView gestureRecognizer:shouldRecognizeSimultaneouslyWithGestureRecognizer:]>:
+18ae98c98:     	pacibsp
+18ae98c9c:     	stp	x22, x21, [sp, #-0x30]!
+18ae98ca0:     	stp	x20, x19, [sp, #0x10]
+18ae98ca4:     	stp	x29, x30, [sp, #0x20]
+18ae98ca8:     	add	x29, sp, #0x20
+18ae98cac:     	mov	x19, x3
+18ae98cb0:     	mov	x21, x2
+18ae98cb4:     	mov	x20, x0
+18ae98cb8:     	adrp	x8, 0x1ed8d1000 <__MergedGlobals+0x10>
+18ae98cbc:     	ldrsw	x22, [x8, #0xe8]
+18ae98cc0:     	add	x0, x0, x22
+18ae98cc4:     	bl	0x19010ce00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569b00>
+18ae98cc8:     	cmp	x21, x0
+18ae98ccc:     	b.eq	0x18ae98ce4 <-[NSToolbarFullScreenContentView gestureRecognizer:shouldRecognizeSimultaneouslyWithGestureRecognizer:]+0x4c>
+18ae98cd0:     	add	x0, x20, x22
+18ae98cd4:     	bl	0x19010ce00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569b00>
+18ae98cd8:     	cmp	x19, x0
+18ae98cdc:     	cset	w0, eq
+18ae98ce0:     	b	0x18ae98ce8 <-[NSToolbarFullScreenContentView gestureRecognizer:shouldRecognizeSimultaneouslyWithGestureRecognizer:]+0x50>
+18ae98ce4:     	mov	w0, #0x1                ; =1
+18ae98ce8:     	ldp	x29, x30, [sp, #0x20]
+18ae98cec:     	ldp	x20, x19, [sp, #0x10]
+18ae98cf0:     	ldp	x22, x21, [sp], #0x30
+18ae98cf4:     	retab

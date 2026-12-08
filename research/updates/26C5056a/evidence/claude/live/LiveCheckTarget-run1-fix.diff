@@ -1,0 +1,12 @@
+4a5
+> #include <fcntl.h>
+87,89c88,92
+<         [[NSFileManager defaultManager] createFileAtPath:path contents:nil attributes:nil];
+<         gLog = [NSFileHandle fileHandleForWritingAtPath:path];
+<         [gLog seekToEndOfFile];
+---
+>         // Append to the orchestrator's pre-created file (same inode); create it only if missing. Run 1 used
+>         // createFileAtPath:, which replaced the file the orchestrator was already following.
+>         int fd = open(path.fileSystemRepresentation, O_WRONLY | O_APPEND | O_CREAT, 0644);
+>         if (fd < 0) return 3;
+>         gLog = [[NSFileHandle alloc] initWithFileDescriptor:fd closeOnDealloc:YES];

@@ -1,0 +1,120 @@
+[
+  {
+    "status": "static_analysis",
+    "apis": [],
+    "signatures": [],
+    "tested_contexts": [],
+    "analyzed_contexts": [
+      {
+        "build": "26B118",
+        "version": "27.2",
+        "architecture": "arm64e",
+        "sip": "enabled",
+        "scope": "Static comparison of archived capture; SIP state is capture-host context, no operation revalidated"
+      },
+      {
+        "build": "26B123",
+        "version": "27.2",
+        "architecture": "arm64e",
+        "sip": "enabled",
+        "scope": "Static comparison of archived capture; SIP state is capture-host context, no operation revalidated"
+      }
+    ],
+    "probe_results": [],
+    "supersedes": [],
+    "id": "update-26b118-26b123-captured-surface-and-focused-code",
+    "title": "26B118 to 26B123: unchanged captured API surface and focused implementation comparison",
+    "finding_type": "update_comparison",
+    "summary": "The 26B123 arm64e capture has zero export, selected Objective-C, supporting string or SkyLight function-name changes against 26B118, with 98 library UUID changes. fndiff pairs 192433 functions across ten images with zero code/constant candidates and 21 data-layout candidates (36 offset words). Independent aligned-word/remap analysis predicted these exact residuals. Ghidra 12.2 reads paired WindowManagement consistently (786 keys each, two raw hash normalization artifacts) and decompiles three local controls. REA portable parsing retains identical 89 WindowManager.app load records. No substantive window-management implementation change or new capability is established within this coverage.",
+    "restrictions": [
+      "Old shared-slot contents and external callee identities remain unresolved; consistent relocation is not semantic equivalence.",
+      "Ghidra control covers WindowManagement and none of the 21 residual functions in the other images.",
+      "No behavior, compatibility, timing or visual test was performed; classifications are unchanged."
+    ],
+    "evidence": [
+      {
+        "path": "research/updates/26B123/README.md",
+        "line_start": 7,
+        "line_end": 20,
+        "role": "static_update_analysis"
+      },
+      {
+        "path": "research/updates/26B123/README.md",
+        "line_start": 21,
+        "line_end": 41,
+        "role": "static_update_analysis"
+      },
+      {
+        "path": "research/updates/26B123/README.md",
+        "line_start": 42,
+        "line_end": 53,
+        "role": "static_update_analysis"
+      },
+      {
+        "path": "research/updates/26B123/evidence/claude/REPORT.md",
+        "line_start": 1,
+        "line_end": 65,
+        "role": "independent_static_analysis_corrected"
+      },
+      {
+        "path": "research/updates/26B123/evidence/claude/GHIDRA-DEPENDENCY-REVIEW.md",
+        "line_start": 1,
+        "line_end": 24,
+        "role": "independent_ghidra_and_dependency_review"
+      }
+    ]
+  },
+  {
+    "status": "static_analysis",
+    "apis": [],
+    "signatures": [],
+    "tested_contexts": [],
+    "analyzed_contexts": [
+      {
+        "build": "26B118",
+        "version": "27.2",
+        "architecture": "arm64e",
+        "sip": "enabled",
+        "scope": "Static comparison of archived capture; SIP state is capture-host context, no operation revalidated"
+      },
+      {
+        "build": "26B123",
+        "version": "27.2",
+        "architecture": "arm64e",
+        "sip": "enabled",
+        "scope": "Static comparison of archived capture; SIP state is capture-host context, no operation revalidated"
+      }
+    ],
+    "probe_results": [],
+    "supersedes": [],
+    "id": "update-26b118-26b123-rebuilt-media-dependency-limits",
+    "title": "26B118 to 26B123: rebuilt MediaRemote and CoreMedia evidence and OmniWM dependency limits",
+    "finding_type": "update_dependency_analysis",
+    "summary": "MediaRemote text shrinks 1,220 bytes and three text-export intervals change size; these intervals can contain unexported functions and are not leading named-function body sizes. Six MediaRemote entry points used by inspected OmniWM source retain export offsets and intervals. CoreMedia has a new UUID with equal text size and 5,937 text-export offsets. Installed OmniWM directly loads changed CoreMedia and libswiftCoreMedia; MediaRemote is observed only in the inspected source helper, with no reference found in the installed bundle. Installed artifacts and source hashes are distinct. Old full binaries for these 98 rebuilt images do not exist in the archive; no behavioral change can be attributed from interval data.",
+    "restrictions": [
+      "No old full binary or mediaremoted capture; equal exports/offsets/intervals do not establish byte or behavioral equality.",
+      "libswiftCoreMedia implementation changes remain unlocalized.",
+      "Source inspection at ea87db9d plus recorded dirty files is distinct from the installed app; no launch or runtime test."
+    ],
+    "evidence": [
+      {
+        "path": "research/updates/26B123/README.md",
+        "line_start": 54,
+        "line_end": 63,
+        "role": "static_update_analysis"
+      },
+      {
+        "path": "research/updates/26B123/evidence/claude/REPORT.md",
+        "line_start": 1,
+        "line_end": 65,
+        "role": "corrected_export_interval_analysis"
+      },
+      {
+        "path": "research/updates/26B123/evidence/claude/GHIDRA-DEPENDENCY-REVIEW.md",
+        "line_start": 1,
+        "line_end": 24,
+        "role": "installed_dependency_cross_check"
+      }
+    ]
+  }
+]

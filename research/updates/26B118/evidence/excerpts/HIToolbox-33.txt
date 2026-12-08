@@ -1,0 +1,421 @@
+image: HIToolbox
+old: _UpdateInputSourceArrayBundleIDsSyrah @ 0x18f090fb0 size 800
+new: _UpdateInputSourceArrayBundleIDsSyrah @ 0x18f096ddc size 800
+kind: data-layout token_delta: 1
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -19,5 +19,5 @@
+ ["BL", ["UNRESOLVED"]]
+ ["BL", ["FN", "_OUTLINED_FUNCTION_38#dup3", 0]]
+-f9426108
++f9426908
+ ["LOAD", 4181721097, ["UNRESOLVED"]]
+ 9a880133
+
+== 26B5112a disassembly (extracted Binaries/HIToolbox) ==
+000000018f090fb0 <_UpdateInputSourceArrayBundleIDsSyrah>:
+18f090fb0:     	pacibsp
+18f090fb4:     	sub	sp, sp, #0xa0
+18f090fb8:     	stp	x28, x27, [sp, #0x40]
+18f090fbc:     	stp	x26, x25, [sp, #0x50]
+18f090fc0:     	stp	x24, x23, [sp, #0x60]
+18f090fc4:     	stp	x22, x21, [sp, #0x70]
+18f090fc8:     	stp	x20, x19, [sp, #0x80]
+18f090fcc:     	stp	x29, x30, [sp, #0x90]
+18f090fd0:     	add	x29, sp, #0x90
+18f090fd4:     	mov	x25, x1
+18f090fd8:     	mov	x23, x0
+18f090fdc:     	adrp	x21, 0x1eb676000 <__ZZ23HIMenuBarShowPartBoundsvE5sOnce>
+18f090fe0:     	ldr	x8, [x21, #0x508]
+18f090fe4:     	bl	0x18ef16888 <_OUTLINED_FUNCTION_6>
+18f090fe8:     	ldr	x20, [x9]
+18f090fec:     	cmp	x8, #0x0
+18f090ff0:     	csel	x0, x20, x8, eq
+18f090ff4:     	bl	0x18ef168a0 <_OUTLINED_FUNCTION_8>
+18f090ff8:     	ldr	x1, [x8]
+18f090ffc:     	bl	0x190103110 <_objc_msgSend$zone+0xfcc950>
+18f091000:     	bl	0x18ef16a9c <_OUTLINED_FUNCTION_38>
+18f091004:     	ldr	x8, [x8, #0x4c0]
+18f091008:     	adrp	x9, 0x1e0160000 <_objc_msgSend$zone+0x51029840>
+18f09100c:     	ldr	x9, [x9, #0x498]
+18f091010:     	csel	x19, x9, x8, eq
+18f091014:     	bl	0x18ef96594 <_HLTBGetBundleIDName>
+18f091018:     	cbz	x0, 0x18f091288 <_UpdateInputSourceArrayBundleIDsSyrah+0x2d8>
+18f09101c:     	mov	x22, x0
+18f091020:     	ldr	x24, [x19]
+18f091024:     	bl	0x18ef16b04 <_OUTLINED_FUNCTION_46>
+18f091028:     	csel	x2, x20, x8, eq
+18f09102c:     	bl	0x18ef16abc <_OUTLINED_FUNCTION_40>
+18f091030:     	mov	x3, x24
+18f091034:     	bl	0x190103550 <_objc_msgSend$zone+0xfccd90>
+18f091038:     	cbz	x0, 0x18f091288 <_UpdateInputSourceArrayBundleIDsSyrah+0x2d8>
+18f09103c:     	mov	x19, x0
+18f091040:     	bl	0x1900f8290 <_objc_msgSend$zone+0xfc1ad0>
+18f091044:     	mov	x21, x0
+18f091048:     	bl	0x1900f8110 <_objc_msgSend$zone+0xfc1950>
+18f09104c:     	cmp	x21, x0
+18f091050:     	b.ne	0x18f091290 <_UpdateInputSourceArrayBundleIDsSyrah+0x2e0>
+18f091054:     	str	x24, [sp, #0x18]
+18f091058:     	mov	x0, x19
+18f09105c:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfc1940>
+18f091060:     	mov	x21, x0
+18f091064:     	bl	0x18ef168ec <_OUTLINED_FUNCTION_13>
+18f091068:     	str	x0, [sp, #0x28]
+18f09106c:     	mov	x1, x21
+18f091070:     	mov	x2, x19
+18f091074:     	bl	0x1900f80f0 <_objc_msgSend$zone+0xfc1930>
+18f091078:     	cbz	x0, 0x18f091290 <_UpdateInputSourceArrayBundleIDsSyrah+0x2e0>
+18f09107c:     	mov	x24, x0
+18f091080:     	cmp	x21, #0x1
+18f091084:     	b.lt	0x18f091298 <_UpdateInputSourceArrayBundleIDsSyrah+0x2e8>
+18f091088:     	str	w25, [sp, #0x24]
+18f09108c:     	str	x23, [sp, #0x10]
+18f091090:     	mov	w25, #0x0               ; =0
+18f091094:     	add	x23, x21, #0x1
+18f091098:     	sub	x27, x23, #0x2
+18f09109c:     	mov	x0, x24
+18f0910a0:     	mov	x1, x27
+18f0910a4:     	bl	0x1900f8120 <_objc_msgSend$zone+0xfc1960>
+18f0910a8:     	cbz	x0, 0x18f091258 <_UpdateInputSourceArrayBundleIDsSyrah+0x2a8>
+18f0910ac:     	mov	x21, x0
+18f0910b0:     	bl	0x1900f8290 <_objc_msgSend$zone+0xfc1ad0>
+18f0910b4:     	mov	x26, x0
+18f0910b8:     	bl	0x1900f8230 <_objc_msgSend$zone+0xfc1a70>
+18f0910bc:     	cmp	x26, x0
+18f0910c0:     	b.ne	0x18f091258 <_UpdateInputSourceArrayBundleIDsSyrah+0x2a8>
+18f0910c4:     	mov	x0, x21
+18f0910c8:     	bl	0x1900f8210 <_objc_msgSend$zone+0xfc1a50>
+18f0910cc:     	mov	x1, x0
+18f0910d0:     	ldr	x0, [sp, #0x28]
+18f0910d4:     	mov	x2, x21
+18f0910d8:     	bl	0x1900f8200 <_objc_msgSend$zone+0xfc1a40>
+18f0910dc:     	cbz	x0, 0x18f091258 <_UpdateInputSourceArrayBundleIDsSyrah+0x2a8>
+18f0910e0:     	mov	x28, x0
+18f0910e4:     	str	xzr, [sp, #0x38]
+18f0910e8:     	add	x2, sp, #0x38
+18f0910ec:     	bl	0x18ef1693c <_OUTLINED_FUNCTION_18>
+18f0910f0:     	bl	0x1900f8250 <_objc_msgSend$zone+0xfc1a90>
+18f0910f4:     	cbz	w0, 0x18f091250 <_UpdateInputSourceArrayBundleIDsSyrah+0x2a0>
+18f0910f8:     	ldr	x8, [sp, #0x38]
+18f0910fc:     	cbz	x8, 0x18f091250 <_UpdateInputSourceArrayBundleIDsSyrah+0x2a0>
+18f091100:     	str	xzr, [sp, #0x30]
+18f091104:     	add	x2, sp, #0x30
+18f091108:     	bl	0x18ef168b8 <_OUTLINED_FUNCTION_10>
+18f09110c:     	bl	0x1900f8250 <_objc_msgSend$zone+0xfc1a90>
+18f091110:     	cbz	w0, 0x18f091250 <_UpdateInputSourceArrayBundleIDsSyrah+0x2a0>
+18f091114:     	ldr	x1, [sp, #0x30]
+18f091118:     	cbz	x1, 0x18f091250 <_UpdateInputSourceArrayBundleIDsSyrah+0x2a0>
+18f09111c:     	ldr	x0, [sp, #0x38]
+18f091120:     	bl	0x18ef16744 <_FindInputMethodModeIDMappingSyrah>
+18f091124:     	cbz	x0, 0x18f091250 <_UpdateInputSourceArrayBundleIDsSyrah+0x2a0>
+18f091128:     	mov	x26, x0
+18f09112c:     	ldr	x2, [x0, #0x10]
+18f091130:     	mov	x0, x28
+18f091134:     	bl	0x18ef1693c <_OUTLINED_FUNCTION_18>
+18f091138:     	bl	0x1900f8280 <_objc_msgSend$zone+0xfc1ac0>
+18f09113c:     	ldr	x2, [x26, #0x18]
+18f091140:     	bl	0x18ef168b8 <_OUTLINED_FUNCTION_10>
+18f091144:     	bl	0x1900f8280 <_objc_msgSend$zone+0xfc1ac0>
+18f091148:     	mov	x0, x24
+18f09114c:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfc1940>
+18f091150:     	bl	0x18ef16970 <_OUTLINED_FUNCTION_22>
+18f091154:     	mov	x3, x28
+18f091158:     	bl	0x1900f80b0 <_objc_msgSend$zone+0xfc18f0>
+18f09115c:     	mov	x25, x0
+18f091160:     	ldr	w8, [sp, #0x24]
+18f091164:     	cbz	w8, 0x18f0911e4 <_UpdateInputSourceArrayBundleIDsSyrah+0x234>
+18f091168:     	ldr	x1, [x26]
+18f09116c:     	bl	0x18ef16924 <_OUTLINED_FUNCTION_16>
+18f091170:     	mov	x2, #0x0                ; =0
+18f091174:     	bl	0x18ef1b378 <_islCreateInputSourcePrefsDescriptor_Compatibility>
+18f091178:     	cbz	x0, 0x18f0911e4 <_UpdateInputSourceArrayBundleIDsSyrah+0x234>
+18f09117c:     	mov	x21, x0
+18f091180:     	mov	x0, x24
+18f091184:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfc1940>
+18f091188:     	bl	0x18ef16970 <_OUTLINED_FUNCTION_22>
+18f09118c:     	mov	x3, x21
+18f091190:     	bl	0x1900f80b0 <_objc_msgSend$zone+0xfc18f0>
+18f091194:     	str	w25, [sp, #0xc]
+18f091198:     	cbz	w0, 0x18f0911f0 <_UpdateInputSourceArrayBundleIDsSyrah+0x240>
+18f09119c:     	ldr	x1, [x26, #0x10]
+18f0911a0:     	bl	0x18ef16924 <_OUTLINED_FUNCTION_16>
+18f0911a4:     	mov	x2, #0x0                ; =0
+18f0911a8:     	bl	0x18ef1b378 <_islCreateInputSourcePrefsDescriptor_Compatibility>
+18f0911ac:     	mov	x26, x0
+18f0911b0:     	cbz	x0, 0x18f0911f4 <_UpdateInputSourceArrayBundleIDsSyrah+0x244>
+18f0911b4:     	mov	x0, x21
+18f0911b8:     	mov	x1, x26
+18f0911bc:     	bl	0x190103110 <_objc_msgSend$zone+0xfcc950>
+18f0911c0:     	cbnz	w0, 0x18f0911f4 <_UpdateInputSourceArrayBundleIDsSyrah+0x244>
+18f0911c4:     	mov	x0, x24
+18f0911c8:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfc1940>
+18f0911cc:     	bl	0x18ef16970 <_OUTLINED_FUNCTION_22>
+18f0911d0:     	mov	x3, x26
+18f0911d4:     	bl	0x1900f80b0 <_objc_msgSend$zone+0xfc18f0>
+18f0911d8:     	cmp	w0, #0x0
+18f0911dc:     	cset	w25, ne
+18f0911e0:     	b	0x18f0911f8 <_UpdateInputSourceArrayBundleIDsSyrah+0x248>
+18f0911e4:     	mov	x26, #0x0               ; =0
+18f0911e8:     	mov	w21, #0x1               ; =1
+18f0911ec:     	b	0x18f091208 <_UpdateInputSourceArrayBundleIDsSyrah+0x258>
+18f0911f0:     	mov	x26, #0x0               ; =0
+18f0911f4:     	mov	w25, #0x1               ; =1
+18f0911f8:     	mov	x0, x21
+18f0911fc:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfc1bb0>
+18f091200:     	mov	x21, x25
+18f091204:     	ldr	w25, [sp, #0xc]
+18f091208:     	mov	x0, x24
+18f09120c:     	mov	x1, x27
+18f091210:     	cbz	w25, 0x18f091220 <_UpdateInputSourceArrayBundleIDsSyrah+0x270>
+18f091214:     	bl	0x1900f8130 <_objc_msgSend$zone+0xfc1970>
+18f091218:     	mov	w25, #0x1               ; =1
+18f09121c:     	b	0x18f091250 <_UpdateInputSourceArrayBundleIDsSyrah+0x2a0>
+18f091220:     	mov	x2, x28
+18f091224:     	bl	0x1900f8140 <_objc_msgSend$zone+0xfc1980>
+18f091228:     	mov	w25, #0x1               ; =1
+18f09122c:     	ldr	w8, [sp, #0x24]
+18f091230:     	cbz	w8, 0x18f091250 <_UpdateInputSourceArrayBundleIDsSyrah+0x2a0>
+18f091234:     	cbz	x26, 0x18f091250 <_UpdateInputSourceArrayBundleIDsSyrah+0x2a0>
+18f091238:     	tbnz	w21, #0x0, 0x18f091248 <_UpdateInputSourceArrayBundleIDsSyrah+0x298>
+18f09123c:     	mov	x0, x24
+18f091240:     	mov	x1, x26
+18f091244:     	bl	0x1900f8090 <_objc_msgSend$zone+0xfc18d0>
+18f091248:     	mov	x0, x26
+18f09124c:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfc1bb0>
+18f091250:     	mov	x0, x28
+18f091254:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfc1bb0>
+18f091258:     	sub	x23, x23, #0x1
+18f09125c:     	cmp	x23, #0x1
+18f091260:     	b.hi	0x18f091098 <_UpdateInputSourceArrayBundleIDsSyrah+0xe8>
+18f091264:     	cbz	w25, 0x18f09129c <_UpdateInputSourceArrayBundleIDsSyrah+0x2ec>
+18f091268:     	bl	0x18ef168e0 <_OUTLINED_FUNCTION_12>
+18f09126c:     	cmp	x8, #0x0
+18f091270:     	csel	x3, x20, x8, eq
+18f091274:     	ldp	x0, x4, [sp, #0x10]
+18f091278:     	mov	x1, x24
+18f09127c:     	mov	x2, x22
+18f091280:     	bl	0x18ef16a48 <_OUTLINED_FUNCTION_35>
+18f091284:     	b	0x18f09129c <_UpdateInputSourceArrayBundleIDsSyrah+0x2ec>
+18f091288:     	mov	w25, #0x0               ; =0
+18f09128c:     	b	0x18f0912ac <_UpdateInputSourceArrayBundleIDsSyrah+0x2fc>
+18f091290:     	mov	w25, #0x0               ; =0
+18f091294:     	b	0x18f0912a4 <_UpdateInputSourceArrayBundleIDsSyrah+0x2f4>
+18f091298:     	mov	w25, #0x0               ; =0
+18f09129c:     	mov	x0, x24
+18f0912a0:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfc1bb0>
+18f0912a4:     	mov	x0, x19
+18f0912a8:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfc1bb0>
+18f0912ac:     	and	w0, w25, #0xff
+18f0912b0:     	ldp	x29, x30, [sp, #0x90]
+18f0912b4:     	ldp	x20, x19, [sp, #0x80]
+18f0912b8:     	ldp	x22, x21, [sp, #0x70]
+18f0912bc:     	ldp	x24, x23, [sp, #0x60]
+18f0912c0:     	ldp	x26, x25, [sp, #0x50]
+18f0912c4:     	ldp	x28, x27, [sp, #0x40]
+18f0912c8:     	add	sp, sp, #0xa0
+18f0912cc:     	retab
+
+== 26B118 disassembly (extracted Binaries/HIToolbox) ==
+000000018f096ddc <_UpdateInputSourceArrayBundleIDsSyrah>:
+18f096ddc:     	pacibsp
+18f096de0:     	sub	sp, sp, #0xa0
+18f096de4:     	stp	x28, x27, [sp, #0x40]
+18f096de8:     	stp	x26, x25, [sp, #0x50]
+18f096dec:     	stp	x24, x23, [sp, #0x60]
+18f096df0:     	stp	x22, x21, [sp, #0x70]
+18f096df4:     	stp	x20, x19, [sp, #0x80]
+18f096df8:     	stp	x29, x30, [sp, #0x90]
+18f096dfc:     	add	x29, sp, #0x90
+18f096e00:     	mov	x25, x1
+18f096e04:     	mov	x23, x0
+18f096e08:     	adrp	x21, 0x1eb67a000 <__ZZN18HIStandardMenuView15GetCmdKeyStringEjhiE8sFnCache+0x38>
+18f096e0c:     	ldr	x8, [x21, #0x718]
+18f096e10:     	bl	0x18ef1b888 <_OUTLINED_FUNCTION_6>
+18f096e14:     	ldr	x20, [x9]
+18f096e18:     	cmp	x8, #0x0
+18f096e1c:     	csel	x0, x20, x8, eq
+18f096e20:     	bl	0x18ef1b8a0 <_OUTLINED_FUNCTION_8>
+18f096e24:     	ldr	x1, [x8]
+18f096e28:     	bl	0x190103120 <_objc_msgSend$zone+0xfc6500>
+18f096e2c:     	bl	0x18ef1ba9c <_OUTLINED_FUNCTION_38>
+18f096e30:     	ldr	x8, [x8, #0x4d0]
+18f096e34:     	adrp	x9, 0x1e015c000 <_objc_msgSend$zone+0x5101f3e0>
+18f096e38:     	ldr	x9, [x9, #0x4b0]
+18f096e3c:     	csel	x19, x9, x8, eq
+18f096e40:     	bl	0x18ef9b594 <_HLTBGetBundleIDName>
+18f096e44:     	cbz	x0, 0x18f0970b4 <_UpdateInputSourceArrayBundleIDsSyrah+0x2d8>
+18f096e48:     	mov	x22, x0
+18f096e4c:     	ldr	x24, [x19]
+18f096e50:     	bl	0x18ef1bb04 <_OUTLINED_FUNCTION_46>
+18f096e54:     	csel	x2, x20, x8, eq
+18f096e58:     	bl	0x18ef1babc <_OUTLINED_FUNCTION_40>
+18f096e5c:     	mov	x3, x24
+18f096e60:     	bl	0x190103560 <_objc_msgSend$zone+0xfc6940>
+18f096e64:     	cbz	x0, 0x18f0970b4 <_UpdateInputSourceArrayBundleIDsSyrah+0x2d8>
+18f096e68:     	mov	x19, x0
+18f096e6c:     	bl	0x1900f8290 <_objc_msgSend$zone+0xfbb670>
+18f096e70:     	mov	x21, x0
+18f096e74:     	bl	0x1900f8110 <_objc_msgSend$zone+0xfbb4f0>
+18f096e78:     	cmp	x21, x0
+18f096e7c:     	b.ne	0x18f0970bc <_UpdateInputSourceArrayBundleIDsSyrah+0x2e0>
+18f096e80:     	str	x24, [sp, #0x18]
+18f096e84:     	mov	x0, x19
+18f096e88:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfbb4e0>
+18f096e8c:     	mov	x21, x0
+18f096e90:     	bl	0x18ef1b8ec <_OUTLINED_FUNCTION_13>
+18f096e94:     	str	x0, [sp, #0x28]
+18f096e98:     	mov	x1, x21
+18f096e9c:     	mov	x2, x19
+18f096ea0:     	bl	0x1900f80f0 <_objc_msgSend$zone+0xfbb4d0>
+18f096ea4:     	cbz	x0, 0x18f0970bc <_UpdateInputSourceArrayBundleIDsSyrah+0x2e0>
+18f096ea8:     	mov	x24, x0
+18f096eac:     	cmp	x21, #0x1
+18f096eb0:     	b.lt	0x18f0970c4 <_UpdateInputSourceArrayBundleIDsSyrah+0x2e8>
+18f096eb4:     	str	w25, [sp, #0x24]
+18f096eb8:     	str	x23, [sp, #0x10]
+18f096ebc:     	mov	w25, #0x0               ; =0
+18f096ec0:     	add	x23, x21, #0x1
+18f096ec4:     	sub	x27, x23, #0x2
+18f096ec8:     	mov	x0, x24
+18f096ecc:     	mov	x1, x27
+18f096ed0:     	bl	0x1900f8120 <_objc_msgSend$zone+0xfbb500>
+18f096ed4:     	cbz	x0, 0x18f097084 <_UpdateInputSourceArrayBundleIDsSyrah+0x2a8>
+18f096ed8:     	mov	x21, x0
+18f096edc:     	bl	0x1900f8290 <_objc_msgSend$zone+0xfbb670>
+18f096ee0:     	mov	x26, x0
+18f096ee4:     	bl	0x1900f8230 <_objc_msgSend$zone+0xfbb610>
+18f096ee8:     	cmp	x26, x0
+18f096eec:     	b.ne	0x18f097084 <_UpdateInputSourceArrayBundleIDsSyrah+0x2a8>
+18f096ef0:     	mov	x0, x21
+18f096ef4:     	bl	0x1900f8210 <_objc_msgSend$zone+0xfbb5f0>
+18f096ef8:     	mov	x1, x0
+18f096efc:     	ldr	x0, [sp, #0x28]
+18f096f00:     	mov	x2, x21
+18f096f04:     	bl	0x1900f8200 <_objc_msgSend$zone+0xfbb5e0>
+18f096f08:     	cbz	x0, 0x18f097084 <_UpdateInputSourceArrayBundleIDsSyrah+0x2a8>
+18f096f0c:     	mov	x28, x0
+18f096f10:     	str	xzr, [sp, #0x38]
+18f096f14:     	add	x2, sp, #0x38
+18f096f18:     	bl	0x18ef1b93c <_OUTLINED_FUNCTION_18>
+18f096f1c:     	bl	0x1900f8250 <_objc_msgSend$zone+0xfbb630>
+18f096f20:     	cbz	w0, 0x18f09707c <_UpdateInputSourceArrayBundleIDsSyrah+0x2a0>
+18f096f24:     	ldr	x8, [sp, #0x38]
+18f096f28:     	cbz	x8, 0x18f09707c <_UpdateInputSourceArrayBundleIDsSyrah+0x2a0>
+18f096f2c:     	str	xzr, [sp, #0x30]
+18f096f30:     	add	x2, sp, #0x30
+18f096f34:     	bl	0x18ef1b8b8 <_OUTLINED_FUNCTION_10>
+18f096f38:     	bl	0x1900f8250 <_objc_msgSend$zone+0xfbb630>
+18f096f3c:     	cbz	w0, 0x18f09707c <_UpdateInputSourceArrayBundleIDsSyrah+0x2a0>
+18f096f40:     	ldr	x1, [sp, #0x30]
+18f096f44:     	cbz	x1, 0x18f09707c <_UpdateInputSourceArrayBundleIDsSyrah+0x2a0>
+18f096f48:     	ldr	x0, [sp, #0x38]
+18f096f4c:     	bl	0x18ef1b744 <_FindInputMethodModeIDMappingSyrah>
+18f096f50:     	cbz	x0, 0x18f09707c <_UpdateInputSourceArrayBundleIDsSyrah+0x2a0>
+18f096f54:     	mov	x26, x0
+18f096f58:     	ldr	x2, [x0, #0x10]
+18f096f5c:     	mov	x0, x28
+18f096f60:     	bl	0x18ef1b93c <_OUTLINED_FUNCTION_18>
+18f096f64:     	bl	0x1900f8280 <_objc_msgSend$zone+0xfbb660>
+18f096f68:     	ldr	x2, [x26, #0x18]
+18f096f6c:     	bl	0x18ef1b8b8 <_OUTLINED_FUNCTION_10>
+18f096f70:     	bl	0x1900f8280 <_objc_msgSend$zone+0xfbb660>
+18f096f74:     	mov	x0, x24
+18f096f78:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfbb4e0>
+18f096f7c:     	bl	0x18ef1b970 <_OUTLINED_FUNCTION_22>
+18f096f80:     	mov	x3, x28
+18f096f84:     	bl	0x1900f80b0 <_objc_msgSend$zone+0xfbb490>
+18f096f88:     	mov	x25, x0
+18f096f8c:     	ldr	w8, [sp, #0x24]
+18f096f90:     	cbz	w8, 0x18f097010 <_UpdateInputSourceArrayBundleIDsSyrah+0x234>
+18f096f94:     	ldr	x1, [x26]
+18f096f98:     	bl	0x18ef1b924 <_OUTLINED_FUNCTION_16>
+18f096f9c:     	mov	x2, #0x0                ; =0
+18f096fa0:     	bl	0x18ef20378 <_islCreateInputSourcePrefsDescriptor_Compatibility>
+18f096fa4:     	cbz	x0, 0x18f097010 <_UpdateInputSourceArrayBundleIDsSyrah+0x234>
+18f096fa8:     	mov	x21, x0
+18f096fac:     	mov	x0, x24
+18f096fb0:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfbb4e0>
+18f096fb4:     	bl	0x18ef1b970 <_OUTLINED_FUNCTION_22>
+18f096fb8:     	mov	x3, x21
+18f096fbc:     	bl	0x1900f80b0 <_objc_msgSend$zone+0xfbb490>
+18f096fc0:     	str	w25, [sp, #0xc]
+18f096fc4:     	cbz	w0, 0x18f09701c <_UpdateInputSourceArrayBundleIDsSyrah+0x240>
+18f096fc8:     	ldr	x1, [x26, #0x10]
+18f096fcc:     	bl	0x18ef1b924 <_OUTLINED_FUNCTION_16>
+18f096fd0:     	mov	x2, #0x0                ; =0
+18f096fd4:     	bl	0x18ef20378 <_islCreateInputSourcePrefsDescriptor_Compatibility>
+18f096fd8:     	mov	x26, x0
+18f096fdc:     	cbz	x0, 0x18f097020 <_UpdateInputSourceArrayBundleIDsSyrah+0x244>
+18f096fe0:     	mov	x0, x21
+18f096fe4:     	mov	x1, x26
+18f096fe8:     	bl	0x190103120 <_objc_msgSend$zone+0xfc6500>
+18f096fec:     	cbnz	w0, 0x18f097020 <_UpdateInputSourceArrayBundleIDsSyrah+0x244>
+18f096ff0:     	mov	x0, x24
+18f096ff4:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfbb4e0>
+18f096ff8:     	bl	0x18ef1b970 <_OUTLINED_FUNCTION_22>
+18f096ffc:     	mov	x3, x26
+18f097000:     	bl	0x1900f80b0 <_objc_msgSend$zone+0xfbb490>
+18f097004:     	cmp	w0, #0x0
+18f097008:     	cset	w25, ne
+18f09700c:     	b	0x18f097024 <_UpdateInputSourceArrayBundleIDsSyrah+0x248>
+18f097010:     	mov	x26, #0x0               ; =0
+18f097014:     	mov	w21, #0x1               ; =1
+18f097018:     	b	0x18f097034 <_UpdateInputSourceArrayBundleIDsSyrah+0x258>
+18f09701c:     	mov	x26, #0x0               ; =0
+18f097020:     	mov	w25, #0x1               ; =1
+18f097024:     	mov	x0, x21
+18f097028:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfbb750>
+18f09702c:     	mov	x21, x25
+18f097030:     	ldr	w25, [sp, #0xc]
+18f097034:     	mov	x0, x24
+18f097038:     	mov	x1, x27
+18f09703c:     	cbz	w25, 0x18f09704c <_UpdateInputSourceArrayBundleIDsSyrah+0x270>
+18f097040:     	bl	0x1900f8130 <_objc_msgSend$zone+0xfbb510>
+18f097044:     	mov	w25, #0x1               ; =1
+18f097048:     	b	0x18f09707c <_UpdateInputSourceArrayBundleIDsSyrah+0x2a0>
+18f09704c:     	mov	x2, x28
+18f097050:     	bl	0x1900f8140 <_objc_msgSend$zone+0xfbb520>
+18f097054:     	mov	w25, #0x1               ; =1
+18f097058:     	ldr	w8, [sp, #0x24]
+18f09705c:     	cbz	w8, 0x18f09707c <_UpdateInputSourceArrayBundleIDsSyrah+0x2a0>
+18f097060:     	cbz	x26, 0x18f09707c <_UpdateInputSourceArrayBundleIDsSyrah+0x2a0>
+18f097064:     	tbnz	w21, #0x0, 0x18f097074 <_UpdateInputSourceArrayBundleIDsSyrah+0x298>
+18f097068:     	mov	x0, x24
+18f09706c:     	mov	x1, x26
+18f097070:     	bl	0x1900f8090 <_objc_msgSend$zone+0xfbb470>
+18f097074:     	mov	x0, x26
+18f097078:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfbb750>
+18f09707c:     	mov	x0, x28
+18f097080:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfbb750>
+18f097084:     	sub	x23, x23, #0x1
+18f097088:     	cmp	x23, #0x1
+18f09708c:     	b.hi	0x18f096ec4 <_UpdateInputSourceArrayBundleIDsSyrah+0xe8>
+18f097090:     	cbz	w25, 0x18f0970c8 <_UpdateInputSourceArrayBundleIDsSyrah+0x2ec>
+18f097094:     	bl	0x18ef1b8e0 <_OUTLINED_FUNCTION_12>
+18f097098:     	cmp	x8, #0x0
+18f09709c:     	csel	x3, x20, x8, eq
+18f0970a0:     	ldp	x0, x4, [sp, #0x10]
+18f0970a4:     	mov	x1, x24
+18f0970a8:     	mov	x2, x22
+18f0970ac:     	bl	0x18ef1ba48 <_OUTLINED_FUNCTION_35>
+18f0970b0:     	b	0x18f0970c8 <_UpdateInputSourceArrayBundleIDsSyrah+0x2ec>
+18f0970b4:     	mov	w25, #0x0               ; =0
+18f0970b8:     	b	0x18f0970d8 <_UpdateInputSourceArrayBundleIDsSyrah+0x2fc>
+18f0970bc:     	mov	w25, #0x0               ; =0
+18f0970c0:     	b	0x18f0970d0 <_UpdateInputSourceArrayBundleIDsSyrah+0x2f4>
+18f0970c4:     	mov	w25, #0x0               ; =0
+18f0970c8:     	mov	x0, x24
+18f0970cc:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfbb750>
+18f0970d0:     	mov	x0, x19
+18f0970d4:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfbb750>
+18f0970d8:     	and	w0, w25, #0xff
+18f0970dc:     	ldp	x29, x30, [sp, #0x90]
+18f0970e0:     	ldp	x20, x19, [sp, #0x80]
+18f0970e4:     	ldp	x22, x21, [sp, #0x70]
+18f0970e8:     	ldp	x24, x23, [sp, #0x60]
+18f0970ec:     	ldp	x26, x25, [sp, #0x50]
+18f0970f0:     	ldp	x28, x27, [sp, #0x40]
+18f0970f4:     	add	sp, sp, #0xa0
+18f0970f8:     	retab

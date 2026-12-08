@@ -1,0 +1,28 @@
+
+/Users/barut/macOS-API-Research/snapshots/27.2-26B123-arm64e/Binaries/SkyLight:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+00000001827614ac <_SLEventGetUnflippedWindowLocation>:
+1827614ac: b40001a0    	cbz	x0, 0x1827614e0 <_SLEventGetUnflippedWindowLocation+0x34>
+1827614b0: f9400c08    	ldr	x8, [x0, #0x18]
+1827614b4: b4000168    	cbz	x8, 0x1827614e0 <_SLEventGetUnflippedWindowLocation+0x34>
+1827614b8: b9401009    	ldr	w9, [x0, #0x10]
+1827614bc: 52928a6a    	mov	w10, #0x9453            ; =37971
+1827614c0: 72b5bc8a    	movk	w10, #0xade4, lsl #16
+1827614c4: 6b0a013f    	cmp	w9, w10
+1827614c8: 540000c1    	b.ne	0x1827614e0 <_SLEventGetUnflippedWindowLocation+0x34>
+1827614cc: aa0803e0    	mov	x0, x8
+1827614d0: ca1e07d0    	eor	x16, x30, x30, lsl #1
+1827614d4: b6f00050    	tbz	x16, #0x3e, 0x1827614dc <_SLEventGetUnflippedWindowLocation+0x30>
+1827614d8: d4388e20    	brk	#0xc471
+1827614dc: 17fe4051    	b	0x1826f1620 <_SLSGetUnflippedWindowEventLocation>
+1827614e0: d503237f    	pacibsp
+1827614e4: a9bf7bfd    	stp	x29, x30, [sp, #-0x10]!
+1827614e8: 910003fd    	mov	x29, sp
+1827614ec: 97fffc74    	bl	0x1827606bc <___SLSLogInvalidEvent>
+1827614f0: f02ed008    	adrp	x8, 0x1e0164000 <_objc_msgSend$zeroingContainer+0x5d465760>
+1827614f4: f946e108    	ldr	x8, [x8, #0xdc0]
+1827614f8: 6d400500    	ldp	d0, d1, [x8]
+1827614fc: a8c17bfd    	ldp	x29, x30, [sp], #0x10
+182761500: d65f0fff    	retab

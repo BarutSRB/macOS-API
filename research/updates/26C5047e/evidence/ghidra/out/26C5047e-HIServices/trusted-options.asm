@@ -1,0 +1,773 @@
+1929faef8	pacibsp
+1929faefc	stp x28,x27,[sp, #-0x60]!
+1929faf00	stp x26,x25,[sp, #0x10]
+1929faf04	stp x24,x23,[sp, #0x20]
+1929faf08	stp x22,x21,[sp, #0x30]
+1929faf0c	stp x20,x19,[sp, #0x40]
+1929faf10	stp x29,x30,[sp, #0x50]
+1929faf14	add x29,sp,#0x50
+1929faf18	sub sp,sp,#0x5d0
+1929faf1c	adrp x8,0x1e01eb000
+1929faf20	ldr x8,[x8, #0x5c8]
+1929faf24	ldr x8,[x8]
+1929faf28	stur x8,[x29, #-0x68]
+1929faf2c	cbz x0,0x1929fb300
+1929faf30	mov x21,x0
+1929faf34	add x22,sp,#0x1a0
+1929faf38	bl 0x198102b60
+1929faf3c	mov x19,x0
+1929faf40	bl 0x198105ec0
+1929faf44	cmp x19,x0
+1929faf48	b.ne 0x1929fb1c4
+1929faf4c	bl 0x192a1029c
+1929faf50	cbz w0,0x1929fb1c4
+1929faf54	adrp x1,0x1e32c2000
+1929faf58	add x1,x1,#0x880
+1929faf5c	mov x0,x21
+1929faf60	bl 0x198102b40
+1929faf64	strh wzr,[sp, #0x4a]
+1929faf68	add x1,sp,#0x4b
+1929faf6c	add x2,sp,#0x4a
+1929faf70	bl 0x192a1006c
+1929faf74	cbz x0,0x1929fb1c4
+1929faf78	mov x19,x0
+1929faf7c	add x24,sp,#0xa0
+1929faf80	adrp x8,0x1eb958000
+1929faf84	ldr x1,[x8, #0xba0]
+1929faf88	mov x0,x21
+1929faf8c	bl 0x198102b40
+1929faf90	bl 0x192a0ffb4
+1929faf94	mov x25,x0
+1929faf98	ldrb w8,[sp, #0x4a]
+1929faf9c	cbz w8,0x1929fb348
+1929fafa0	bl 0x192a03988
+1929fafa4	mov x1,#0x0
+1929fafa8	mov w2,#0x0
+1929fafac	bl 0x192a03558
+1929fafb0	mov x20,x0
+1929fafb4	mov w1,#0x0
+1929fafb8	bl 0x192a0ffa4
+1929fafbc	cbz w0,0x1929fb0b8
+1929fafc0	adrp x2,0x192a45000
+1929fafc4	add x2,x2,#0x7a6
+1929fafc8	mov x0,#0x0
+1929fafcc	mov w1,#0x2
+1929fafd0	mov x3,#0x0
+1929fafd4	bl 0x192a04590
+1929fafd8	adrp x0,0x1e32c2000
+1929fafdc	add x0,x0,#0x8c0
+1929fafe0	adrp x1,0x1e32c2000
+1929fafe4	add x1,x1,#0x8e0
+1929fafe8	mov x2,#0x0
+1929fafec	bl 0x198107bb0
+1929faff0	cbz w0,0x1929fb0b8
+1929faff4	adrp x8,0x1eb95b000
+1929faff8	ldr x8,[x8, #0x108]
+1929faffc	cmn x8,#0x1
+1929fb000	b.ne 0x1929fbad4
+1929fb004	adrp x8,0x1eb95b000
+1929fb008	ldr x21,[x8, #0x100]
+1929fb00c	mov x0,x21
+1929fb010	mov w1,#0x0
+1929fb014	bl 0x1981048b0
+1929fb018	cbz w0,0x1929fb09c
+1929fb01c	bl 0x198104560
+1929fb020	mov x23,x0
+1929fb024	bl 0x198104560
+1929fb028	bl 0x19810de90
+1929fb02c	adrp x8,0x192a43000
+1929fb030	ldr d0,[x8, #0x9a0]
+1929fb034	str s0,[x24, #0x100]
+1929fb038	str w23,[x24, #0x104]
+1929fb03c	mov w8,#0x400
+1929fb040	strh w8,[sp, #0x1a8]
+1929fb044	stur w0,[x22, #0xa]
+1929fb048	mov w9,#0x820
+1929fb04c	strh w9,[sp, #0x1ae]
+1929fb050	adrp x10,0x192a44000
+1929fb054	add x10,x10,#0xe55
+1929fb058	str x10,[x22, #0x10]
+1929fb05c	strh w8,[sp, #0x1b8]
+1929fb060	mov w8,#0xe84
+1929fb064	stur w8,[x22, #0x1a]
+1929fb068	strh w9,[sp, #0x1be]
+1929fb06c	adrp x8,0x192a45000
+1929fb070	add x8,x8,#0x7c9
+1929fb074	str x8,[x22, #0x20]
+1929fb078	adrp x0,0x1929df000
+1929fb07c	add x0,x0,#0x0
+1929fb080	adrp x3,0x192a4b000
+1929fb084	add x3,x3,#0xb9f
+1929fb088	add x4,sp,#0x1a0
+1929fb08c	mov x1,x21
+1929fb090	mov w2,#0x0
+1929fb094	mov w5,#0x28
+1929fb098	bl 0x198104360
+1929fb09c	adrp x0,0x1e32c2000
+1929fb0a0	add x0,x0,#0x900
+1929fb0a4	adrp x1,0x1e32c2000
+1929fb0a8	add x1,x1,#0x8e0
+1929fb0ac	mov x2,#0x0
+1929fb0b0	bl 0x198107bb0
+1929fb0b4	cbnz w0,0x1929fbb08
+1929fb0b8	cbz w25,0x1929fb93c
+1929fb0bc	cbnz w20,0x1929fb93c
+1929fb0c0	adrp x2,0x192a45000
+1929fb0c4	add x2,x2,#0x7a6
+1929fb0c8	adrp x3,0x1e32c0000
+1929fb0cc	add x3,x3,#0x770
+1929fb0d0	mov x0,#0x0
+1929fb0d4	mov w1,#0x1
+1929fb0d8	bl 0x192a04590
+1929fb0dc	adrp x0,0x1e32c2000
+1929fb0e0	add x0,x0,#0x8c0
+1929fb0e4	adrp x1,0x1e32c2000
+1929fb0e8	add x1,x1,#0x8e0
+1929fb0ec	mov x2,#0x0
+1929fb0f0	bl 0x198107bb0
+1929fb0f4	cbz w0,0x1929fb1bc
+1929fb0f8	adrp x8,0x1eb95b000
+1929fb0fc	ldr x8,[x8, #0x108]
+1929fb100	cmn x8,#0x1
+1929fb104	b.ne 0x1929fbadc
+1929fb108	adrp x8,0x1eb95b000
+1929fb10c	ldr x20,[x8, #0x100]
+1929fb110	mov x0,x20
+1929fb114	mov w1,#0x0
+1929fb118	bl 0x1981048b0
+1929fb11c	cbz w0,0x1929fb1a0
+1929fb120	bl 0x198104560
+1929fb124	mov x21,x0
+1929fb128	bl 0x198104560
+1929fb12c	bl 0x19810de90
+1929fb130	adrp x8,0x192a43000
+1929fb134	ldr d0,[x8, #0x9a0]
+1929fb138	str s0,[x22]
+1929fb13c	str w21,[x22, #0x4]
+1929fb140	mov w8,#0x400
+1929fb144	strh w8,[sp, #0x1a8]
+1929fb148	stur w0,[x22, #0xa]
+1929fb14c	mov w9,#0x820
+1929fb150	strh w9,[sp, #0x1ae]
+1929fb154	adrp x10,0x192a44000
+1929fb158	add x10,x10,#0xe55
+1929fb15c	str x10,[x22, #0x10]
+1929fb160	strh w8,[sp, #0x1b8]
+1929fb164	mov w8,#0xe8b
+1929fb168	stur w8,[x22, #0x1a]
+1929fb16c	strh w9,[sp, #0x1be]
+1929fb170	adrp x8,0x192a45000
+1929fb174	add x8,x8,#0x7c9
+1929fb178	str x8,[x22, #0x20]
+1929fb17c	adrp x0,0x1929df000
+1929fb180	add x0,x0,#0x0
+1929fb184	adrp x3,0x192a4b000
+1929fb188	add x3,x3,#0xb9f
+1929fb18c	add x4,sp,#0x1a0
+1929fb190	mov x1,x20
+1929fb194	mov w2,#0x0
+1929fb198	mov w5,#0x28
+1929fb19c	bl 0x198104360
+1929fb1a0	adrp x0,0x1e32c2000
+1929fb1a4	add x0,x0,#0x900
+1929fb1a8	adrp x1,0x1e32c2000
+1929fb1ac	add x1,x1,#0x8e0
+1929fb1b0	mov x2,#0x0
+1929fb1b4	bl 0x198107bb0
+1929fb1b8	cbnz w0,0x1929fbb08
+1929fb1bc	mov w20,#0x0
+1929fb1c0	b 0x1929fb93c
+1929fb1c4	bl 0x1929fbb10
+1929fb1c8	mov x20,x0
+1929fb1cc	cbnz w0,0x1929fb944
+1929fb1d0	mov x0,x21
+1929fb1d4	bl 0x198102b60
+1929fb1d8	mov x19,x0
+1929fb1dc	bl 0x198105ec0
+1929fb1e0	cmp x19,x0
+1929fb1e4	b.ne 0x1929fb2f8
+1929fb1e8	adrp x8,0x1eb958000
+1929fb1ec	ldr x1,[x8, #0xba0]
+1929fb1f0	mov x0,x21
+1929fb1f4	bl 0x198102b40
+1929fb1f8	bl 0x192a0ffb4
+1929fb1fc	cbz w0,0x1929fb2f8
+1929fb200	adrp x2,0x192a44000
+1929fb204	add x2,x2,#0xe15
+1929fb208	mov x0,#0x0
+1929fb20c	mov w1,#0x1
+1929fb210	mov x3,#0x0
+1929fb214	bl 0x192a04590
+1929fb218	adrp x0,0x1e32c2000
+1929fb21c	add x0,x0,#0x8c0
+1929fb220	adrp x1,0x1e32c2000
+1929fb224	add x1,x1,#0x8e0
+1929fb228	mov x2,#0x0
+1929fb22c	bl 0x198107bb0
+1929fb230	cbz w0,0x1929fb2f8
+1929fb234	adrp x8,0x1eb95b000
+1929fb238	ldr x8,[x8, #0x108]
+1929fb23c	cmn x8,#0x1
+1929fb240	b.ne 0x1929fbacc
+1929fb244	adrp x8,0x1eb95b000
+1929fb248	ldr x19,[x8, #0x100]
+1929fb24c	mov x0,x19
+1929fb250	mov w1,#0x0
+1929fb254	bl 0x1981048b0
+1929fb258	cbz w0,0x1929fb2dc
+1929fb25c	bl 0x198104560
+1929fb260	mov x20,x0
+1929fb264	bl 0x198104560
+1929fb268	bl 0x19810de90
+1929fb26c	adrp x8,0x192a43000
+1929fb270	ldr d0,[x8, #0x9a0]
+1929fb274	str s0,[x22]
+1929fb278	str w20,[x22, #0x4]
+1929fb27c	mov w8,#0x400
+1929fb280	strh w8,[sp, #0x1a8]
+1929fb284	stur w0,[x22, #0xa]
+1929fb288	mov w9,#0x820
+1929fb28c	strh w9,[sp, #0x1ae]
+1929fb290	adrp x10,0x192a44000
+1929fb294	add x10,x10,#0xe55
+1929fb298	str x10,[x22, #0x10]
+1929fb29c	strh w8,[sp, #0x1b8]
+1929fb2a0	mov w8,#0xc5
+1929fb2a4	stur w8,[x22, #0x1a]
+1929fb2a8	strh w9,[sp, #0x1be]
+1929fb2ac	adrp x8,0x192a44000
+1929fb2b0	add x8,x8,#0xf11
+1929fb2b4	str x8,[x22, #0x20]
+1929fb2b8	adrp x0,0x1929df000
+1929fb2bc	add x0,x0,#0x0
+1929fb2c0	adrp x3,0x192a4b000
+1929fb2c4	add x3,x3,#0xb9f
+1929fb2c8	add x4,sp,#0x1a0
+1929fb2cc	mov x1,x19
+1929fb2d0	mov w2,#0x0
+1929fb2d4	mov w5,#0x28
+1929fb2d8	bl 0x198104360
+1929fb2dc	adrp x0,0x1e32c2000
+1929fb2e0	add x0,x0,#0x900
+1929fb2e4	adrp x1,0x1e32c2000
+1929fb2e8	add x1,x1,#0x8e0
+1929fb2ec	mov x2,#0x0
+1929fb2f0	bl 0x198107bb0
+1929fb2f4	cbnz w0,0x1929fbb08
+1929fb2f8	mov w20,#0x0
+1929fb2fc	b 0x1929fb944
+1929fb300	ldur x8,[x29, #-0x68]
+1929fb304	adrp x9,0x1e01eb000
+1929fb308	ldr x9,[x9, #0x5c8]
+1929fb30c	ldr x9,[x9]
+1929fb310	cmp x9,x8
+1929fb314	b.ne 0x1929fbafc
+1929fb318	add sp,sp,#0x5d0
+1929fb31c	ldp x29,x30,[sp, #0x50]
+1929fb320	ldp x20,x19,[sp, #0x40]
+1929fb324	ldp x22,x21,[sp, #0x30]
+1929fb328	ldp x24,x23,[sp, #0x20]
+1929fb32c	ldp x26,x25,[sp, #0x10]
+1929fb330	ldp x28,x27,[sp], #0x60
+1929fb334	autibsp
+1929fb338	eor x16,x30,x30, LSL #0x1
+1929fb33c	tbz x16,#0x3e,0x1929fb344
+1929fb340	brk #0xc471
+1929fb344	b 0x1929fbb10
+1929fb348	ldrb w20,[sp, #0x4b]
+1929fb34c	bl 0x192a03988
+1929fb350	mov x1,#0x0
+1929fb354	mov w2,#0x0
+1929fb358	bl 0x192a03558
+1929fb35c	cbz w0,0x1929fb368
+1929fb360	mov w20,#0x1
+1929fb364	b 0x1929fb93c
+1929fb368	str w25,[sp, #0x2c]
+1929fb36c	cmp w20,#0x0
+1929fb370	cset w20,eq
+1929fb374	adrp x8,0x1e0183000
+1929fb378	ldr x8,[x8, #0xd18]
+1929fb37c	ldr x0,[x8]
+1929fb380	adrp x2,0x1e0184000
+1929fb384	ldr x2,[x2, #0x2c0]
+1929fb388	str x0,[sp, #0x20]
+1929fb38c	mov x1,#0x0
+1929fb390	bl 0x198102ad0
+1929fb394	mov x28,x0
+1929fb398	mov x0,x19
+1929fb39c	bl 0x198105e10
+1929fb3a0	cmp x0,#0x1
+1929fb3a4	mov x22,x28
+1929fb3a8	b.lt 0x1929fb47c
+1929fb3ac	mov x24,#0x0
+1929fb3b0	adrp x8,0x192a43000
+1929fb3b4	ldr d0,[x8, #0x9a8]
+1929fb3b8	str q0,[sp, #0x30]
+1929fb3bc	mov w21,#0x822
+1929fb3c0	adrp x25,0x1929df000
+1929fb3c4	add x25,x25,#0x0
+1929fb3c8	adrp x26,0x192a4b000
+1929fb3cc	add x26,x26,#0xd16
+1929fb3d0	mov x0,x19
+1929fb3d4	mov x1,x24
+1929fb3d8	bl 0x198105e40
+1929fb3dc	mov x27,x0
+1929fb3e0	bl 0x192a064f0
+1929fb3e4	mov x28,x0
+1929fb3e8	bl 0x192a10504
+1929fb3ec	mov x23,x0
+1929fb3f0	mov w1,#0x1
+1929fb3f4	bl 0x1981048b0
+1929fb3f8	cbz w0,0x1929fb43c
+1929fb3fc	mov x0,x28
+1929fb400	bl 0x192a0fdd4
+1929fb404	bl 0x192a10720
+1929fb408	add x8,sp,#0x1a0
+1929fb40c	ldr q0,[sp, #0x30]
+1929fb410	str s0,[x8]
+1929fb414	stur x27,[x8, #0x4]
+1929fb418	strh w21,[sp, #0x1ac]
+1929fb41c	stur x0,[x8, #0xe]
+1929fb420	add x4,sp,#0x1a0
+1929fb424	mov x0,x25
+1929fb428	mov x1,x23
+1929fb42c	mov w2,#0x1
+1929fb430	mov x3,x26
+1929fb434	mov w5,#0x16
+1929fb438	bl 0x198104360
+1929fb43c	mov x0,x28
+1929fb440	bl 0x192a1005c
+1929fb444	cmp w0,#0x0
+1929fb448	csel w20,wzr,w20,eq
+1929fb44c	cmp w28,#0x3
+1929fb450	mov x28,x22
+1929fb454	b.ne 0x1929fb468
+1929fb458	cbz x28,0x1929fb468
+1929fb45c	mov x0,x28
+1929fb460	mov x1,x27
+1929fb464	bl 0x198102ac0
+1929fb468	add x24,x24,#0x1
+1929fb46c	mov x0,x19
+1929fb470	bl 0x198105e10
+1929fb474	cmp x24,x0
+1929fb478	b.lt 0x1929fb3d0
+1929fb47c	and w0,w20,#0xff
+1929fb480	mov w1,#0x0
+1929fb484	bl 0x192a0ffa4
+1929fb488	add x21,sp,#0x1a0
+1929fb48c	cbz w0,0x1929fb588
+1929fb490	adrp x2,0x192a45000
+1929fb494	add x2,x2,#0x69f
+1929fb498	mov x0,#0x0
+1929fb49c	mov w1,#0x2
+1929fb4a0	mov x3,#0x0
+1929fb4a4	bl 0x192a04590
+1929fb4a8	adrp x0,0x1e32c2000
+1929fb4ac	add x0,x0,#0x8c0
+1929fb4b0	adrp x1,0x1e32c2000
+1929fb4b4	add x1,x1,#0x8e0
+1929fb4b8	mov x2,#0x0
+1929fb4bc	bl 0x198107bb0
+1929fb4c0	cbz w0,0x1929fb588
+1929fb4c4	adrp x8,0x1eb95b000
+1929fb4c8	ldr x8,[x8, #0x108]
+1929fb4cc	cmn x8,#0x1
+1929fb4d0	b.ne 0x1929fbae4
+1929fb4d4	adrp x8,0x1eb95b000
+1929fb4d8	ldr x24,[x8, #0x100]
+1929fb4dc	mov x0,x24
+1929fb4e0	mov w1,#0x0
+1929fb4e4	bl 0x1981048b0
+1929fb4e8	cbz w0,0x1929fb56c
+1929fb4ec	bl 0x198104560
+1929fb4f0	mov x23,x0
+1929fb4f4	bl 0x198104560
+1929fb4f8	bl 0x19810de90
+1929fb4fc	adrp x8,0x192a43000
+1929fb500	ldr d0,[x8, #0x9a0]
+1929fb504	str s0,[x21]
+1929fb508	str w23,[x21, #0x4]
+1929fb50c	mov w8,#0x400
+1929fb510	strh w8,[sp, #0x1a8]
+1929fb514	stur w0,[x21, #0xa]
+1929fb518	mov w9,#0x820
+1929fb51c	strh w9,[sp, #0x1ae]
+1929fb520	adrp x10,0x192a44000
+1929fb524	add x10,x10,#0xe55
+1929fb528	str x10,[x21, #0x10]
+1929fb52c	strh w8,[sp, #0x1b8]
+1929fb530	mov w8,#0xe68
+1929fb534	stur w8,[x21, #0x1a]
+1929fb538	strh w9,[sp, #0x1be]
+1929fb53c	adrp x8,0x192a45000
+1929fb540	add x8,x8,#0x6ba
+1929fb544	str x8,[x21, #0x20]
+1929fb548	adrp x0,0x1929df000
+1929fb54c	add x0,x0,#0x0
+1929fb550	adrp x3,0x192a4b000
+1929fb554	add x3,x3,#0xb9f
+1929fb558	add x4,sp,#0x1a0
+1929fb55c	mov x1,x24
+1929fb560	mov w2,#0x0
+1929fb564	mov w5,#0x28
+1929fb568	bl 0x198104360
+1929fb56c	adrp x0,0x1e32c2000
+1929fb570	add x0,x0,#0x900
+1929fb574	adrp x1,0x1e32c2000
+1929fb578	add x1,x1,#0x8e0
+1929fb57c	mov x2,#0x0
+1929fb580	bl 0x198107bb0
+1929fb584	cbnz w0,0x1929fbb08
+1929fb588	cbz x28,0x1929fb59c
+1929fb58c	mov x0,x28
+1929fb590	bl 0x198105e10
+1929fb594	mov x1,x0
+1929fb598	b 0x1929fb5a0
+1929fb59c	mov x1,#0x0
+1929fb5a0	and w2,w20,#0xff
+1929fb5a4	ldr w0,[sp, #0x2c]
+1929fb5a8	bl 0x192a10280
+1929fb5ac	cmp w0,#0x2
+1929fb5b0	b.eq 0x1929fb688
+1929fb5b4	cmp w0,#0x1
+1929fb5b8	b.ne 0x1929fb930
+1929fb5bc	adrp x2,0x192a45000
+1929fb5c0	add x2,x2,#0x69f
+1929fb5c4	mov x0,#0x0
+1929fb5c8	mov w1,#0x1
+1929fb5cc	mov x3,#0x0
+1929fb5d0	bl 0x192a04590
+1929fb5d4	adrp x0,0x1e32c2000
+1929fb5d8	add x0,x0,#0x8c0
+1929fb5dc	adrp x1,0x1e32c2000
+1929fb5e0	add x1,x1,#0x8e0
+1929fb5e4	mov x2,#0x0
+1929fb5e8	bl 0x198107bb0
+1929fb5ec	cbz w0,0x1929fb930
+1929fb5f0	adrp x8,0x1eb95b000
+1929fb5f4	ldr x8,[x8, #0x108]
+1929fb5f8	cmn x8,#0x1
+1929fb5fc	b.ne 0x1929fbaec
+1929fb600	adrp x8,0x1eb95b000
+1929fb604	ldr x24,[x8, #0x100]
+1929fb608	mov x0,x24
+1929fb60c	mov w1,#0x0
+1929fb610	bl 0x1981048b0
+1929fb614	cbz w0,0x1929fb914
+1929fb618	bl 0x198104560
+1929fb61c	mov x23,x0
+1929fb620	bl 0x198104560
+1929fb624	bl 0x19810de90
+1929fb628	adrp x8,0x192a43000
+1929fb62c	ldr d0,[x8, #0x9a0]
+1929fb630	str s0,[x21]
+1929fb634	str w23,[x21, #0x4]
+1929fb638	mov w8,#0x400
+1929fb63c	strh w8,[sp, #0x1a8]
+1929fb640	stur w0,[x21, #0xa]
+1929fb644	mov w9,#0x820
+1929fb648	strh w9,[sp, #0x1ae]
+1929fb64c	adrp x10,0x192a44000
+1929fb650	add x10,x10,#0xe55
+1929fb654	str x10,[x21, #0x10]
+1929fb658	strh w8,[sp, #0x1b8]
+1929fb65c	mov w8,#0xe70
+1929fb660	stur w8,[x21, #0x1a]
+1929fb664	strh w9,[sp, #0x1be]
+1929fb668	adrp x8,0x192a45000
+1929fb66c	add x8,x8,#0x6ba
+1929fb670	str x8,[x21, #0x20]
+1929fb674	adrp x0,0x1929df000
+1929fb678	add x0,x0,#0x0
+1929fb67c	adrp x3,0x192a4b000
+1929fb680	add x3,x3,#0xb9f
+1929fb684	b 0x1929fb900
+1929fb688	bl 0x192a1029c
+1929fb68c	cbz x28,0x1929fb850
+1929fb690	cbz w0,0x1929fb850
+1929fb694	mov x0,x28
+1929fb698	bl 0x198105e10
+1929fb69c	cbz x0,0x1929fb850
+1929fb6a0	movi v0.2D,#0x0
+1929fb6a4	stp q0,q0,[x21, #0x1e0]
+1929fb6a8	stp q0,q0,[x21, #0x1c0]
+1929fb6ac	stp q0,q0,[x21, #0x1a0]
+1929fb6b0	stp q0,q0,[x21, #0x180]
+1929fb6b4	stp q0,q0,[x21, #0x160]
+1929fb6b8	stp q0,q0,[x21, #0x140]
+1929fb6bc	stp q0,q0,[x21, #0x120]
+1929fb6c0	stp q0,q0,[x21, #0x100]
+1929fb6c4	stp q0,q0,[x21, #0xe0]
+1929fb6c8	stp q0,q0,[x21, #0xc0]
+1929fb6cc	stp q0,q0,[x21, #0xa0]
+1929fb6d0	stp q0,q0,[x21, #0x80]
+1929fb6d4	stp q0,q0,[x21, #0x60]
+1929fb6d8	stp q0,q0,[x21, #0x40]
+1929fb6dc	stp q0,q0,[x21, #0x20]
+1929fb6e0	stp q0,q0,[x21]
+1929fb6e4	bl 0x198104560
+1929fb6e8	add x1,sp,#0x1a0
+1929fb6ec	bl 0x192a02b4c
+1929fb6f0	cbz w0,0x1929fb7ac
+1929fb6f4	ldr w8,[x21]
+1929fb6f8	cmp w8,#0x0
+1929fb6fc	b.le 0x1929fb7ac
+1929fb700	movi v0.2D,#0x0
+1929fb704	mov v0.D[0x1],v0.D[0x0]
+1929fb708	str q0,[sp, #0x50]
+1929fb70c	ldr w9,[x21, #0x10]
+1929fb710	stp w8,w9,[sp, #0x5c]
+1929fb714	movi d0,#-0x100000000
+1929fb718	stur d0,[sp, #0x64]
+1929fb71c	str wzr,[sp, #0x6c]
+1929fb720	adrp x8,0x192a43000
+1929fb724	ldr q0,[x8, #0x9e0]
+1929fb728	str q0,[sp, #0x70]
+1929fb72c	adrp x8,0x192a45000
+1929fb730	add x8,x8,#0x69f
+1929fb734	str x8,[sp, #0x80]
+1929fb738	bl 0x192a0f604
+1929fb73c	mov w0,#0x1
+1929fb740	bl 0x192a0628c
+1929fb744	bl 0x192a040dc
+1929fb748	adrp x2,0x1e32c2000
+1929fb74c	add x2,x2,#0xea0
+1929fb750	ldr x0,[sp, #0x20]
+1929fb754	mov x1,x28
+1929fb758	bl 0x19810c800
+1929fb75c	cbz x0,0x1929fb80c
+1929fb760	mov x23,x0
+1929fb764	ldr x8,[x21, #0x8]
+1929fb768	ldr w9,[x21]
+1929fb76c	stp x0,xzr,[sp, #0x10]
+1929fb770	stp x9,x8,[sp]
+1929fb774	adrp x2,0x1e32c2000
+1929fb778	add x2,x2,#0xec0
+1929fb77c	mov x0,#0x0
+1929fb780	mov x1,#0x0
+1929fb784	bl 0x1981064b0
+1929fb788	mov x24,x0
+1929fb78c	mov x0,x23
+1929fb790	bl 0x198102b80
+1929fb794	cbz x24,0x1929fb80c
+1929fb798	ldr w23,[x21]
+1929fb79c	bl 0x192a044a0
+1929fb7a0	tbz w0,#0x0,0x1929fb81c
+1929fb7a4	mov w23,#0x1
+1929fb7a8	b 0x1929fb834
+1929fb7ac	stp xzr,xzr,[sp, #0xa0]
+1929fb7b0	bl 0x198104560
+1929fb7b4	adrp x8,0x1eb95b000
+1929fb7b8	ldr x8,[x8, #0x110]
+1929fb7bc	str w0,[sp, #0xac]
+1929fb7c0	cmn x8,#0x1
+1929fb7c4	b.ne 0x1929fbb00
+1929fb7c8	adrp x8,0x1eb958000
+1929fb7cc	ldr w8,[x8, #0xbac]
+1929fb7d0	str w8,[sp, #0xb0]
+1929fb7d4	movi d0,#-0x100000000
+1929fb7d8	stur d0,[sp, #0xb4]
+1929fb7dc	str wzr,[sp, #0xbc]
+1929fb7e0	adrp x8,0x192a43000
+1929fb7e4	ldr q0,[x8, #0x9e0]
+1929fb7e8	str q0,[sp, #0xc0]
+1929fb7ec	adrp x8,0x192a45000
+1929fb7f0	add x8,x8,#0x69f
+1929fb7f4	add x9,sp,#0xa0
+1929fb7f8	str x8,[x9, #0x30]
+1929fb7fc	add x0,sp,#0xa0
+1929fb800	mov w1,#0x0
+1929fb804	mov w2,#0x4
+1929fb808	b 0x1929fb848
+1929fb80c	add x0,sp,#0x50
+1929fb810	mov w1,#0x0
+1929fb814	mov w2,#0x6
+1929fb818	b 0x1929fb848
+1929fb81c	mov x0,x23
+1929fb820	mov x1,#0x0
+1929fb824	mov w2,#0x0
+1929fb828	bl 0x192a03558
+1929fb82c	cbz w0,0x1929fb980
+1929fb830	mov w23,#0x2
+1929fb834	mov x0,x24
+1929fb838	bl 0x198102b80
+1929fb83c	add x0,sp,#0x50
+1929fb840	mov w1,#0x0
+1929fb844	mov x2,x23
+1929fb848	mov w3,#0x0
+1929fb84c	bl 0x192a03eb4
+1929fb850	adrp x0,0x1e32c2000
+1929fb854	add x0,x0,#0x8c0
+1929fb858	adrp x1,0x1e32c2000
+1929fb85c	add x1,x1,#0x8e0
+1929fb860	mov x2,#0x0
+1929fb864	bl 0x198107bb0
+1929fb868	cbz w0,0x1929fb930
+1929fb86c	adrp x8,0x1eb95b000
+1929fb870	ldr x8,[x8, #0x108]
+1929fb874	cmn x8,#0x1
+1929fb878	b.ne 0x1929fbaf4
+1929fb87c	adrp x8,0x1eb95b000
+1929fb880	ldr x24,[x8, #0x100]
+1929fb884	mov x0,x24
+1929fb888	mov w1,#0x0
+1929fb88c	bl 0x1981048b0
+1929fb890	cbz w0,0x1929fb914
+1929fb894	bl 0x198104560
+1929fb898	mov x23,x0
+1929fb89c	bl 0x198104560
+1929fb8a0	bl 0x19810de90
+1929fb8a4	adrp x8,0x192a43000
+1929fb8a8	ldr d0,[x8, #0x9a0]
+1929fb8ac	str s0,[x21]
+1929fb8b0	str w23,[x21, #0x4]
+1929fb8b4	mov w8,#0x400
+1929fb8b8	strh w8,[sp, #0x1a8]
+1929fb8bc	stur w0,[x21, #0xa]
+1929fb8c0	mov w9,#0x820
+1929fb8c4	strh w9,[sp, #0x1ae]
+1929fb8c8	adrp x10,0x192a44000
+1929fb8cc	add x10,x10,#0xe55
+1929fb8d0	str x10,[x21, #0x10]
+1929fb8d4	strh w8,[sp, #0x1b8]
+1929fb8d8	mov w8,#0xe75
+1929fb8dc	stur w8,[x21, #0x1a]
+1929fb8e0	strh w9,[sp, #0x1be]
+1929fb8e4	adrp x8,0x192a45000
+1929fb8e8	add x8,x8,#0x6ba
+1929fb8ec	str x8,[x21, #0x20]
+1929fb8f0	adrp x0,0x1929df000
+1929fb8f4	add x0,x0,#0x0
+1929fb8f8	adrp x3,0x192a4b000
+1929fb8fc	add x3,x3,#0xb9f
+1929fb900	add x4,sp,#0x1a0
+1929fb904	mov x1,x24
+1929fb908	mov w2,#0x0
+1929fb90c	mov w5,#0x28
+1929fb910	bl 0x198104360
+1929fb914	adrp x0,0x1e32c2000
+1929fb918	add x0,x0,#0x900
+1929fb91c	adrp x1,0x1e32c2000
+1929fb920	add x1,x1,#0x8e0
+1929fb924	mov x2,#0x0
+1929fb928	bl 0x198107bb0
+1929fb92c	cbnz w0,0x1929fbb08
+1929fb930	cbz x28,0x1929fb93c
+1929fb934	mov x0,x28
+1929fb938	bl 0x198102b80
+1929fb93c	mov x0,x19
+1929fb940	bl 0x198102b80
+1929fb944	ldur x8,[x29, #-0x68]
+1929fb948	adrp x9,0x1e01eb000
+1929fb94c	ldr x9,[x9, #0x5c8]
+1929fb950	ldr x9,[x9]
+1929fb954	cmp x9,x8
+1929fb958	b.ne 0x1929fbafc
+1929fb95c	and w0,w20,#0xff
+1929fb960	add sp,sp,#0x5d0
+1929fb964	ldp x29,x30,[sp, #0x50]
+1929fb968	ldp x20,x19,[sp, #0x40]
+1929fb96c	ldp x22,x21,[sp, #0x30]
+1929fb970	ldp x24,x23,[sp, #0x20]
+1929fb974	ldp x26,x25,[sp, #0x10]
+1929fb978	ldp x28,x27,[sp], #0x60
+1929fb97c	retab
+1929fb980	add x25,sp,#0x1a0
+1929fb984	mov x0,x24
+1929fb988	bl 0x198102b80
+1929fb98c	mov x0,#0x0
+1929fb990	mov x1,#0x0
+1929fb994	bl 0x198107540
+1929fb998	mov x24,x0
+1929fb99c	mov x0,x28
+1929fb9a0	bl 0x198105e10
+1929fb9a4	cmp x0,#0x1
+1929fb9a8	b.lt 0x1929fb9f8
+1929fb9ac	mov x23,#0x0
+1929fb9b0	mov x0,x28
+1929fb9b4	mov x1,x23
+1929fb9b8	bl 0x198105e40
+1929fb9bc	add x1,sp,#0xa0
+1929fb9c0	mov w2,#0x100
+1929fb9c4	mov w3,#0x100
+1929fb9c8	movk w3,#0x800, LSL #16
+1929fb9cc	bl 0x198105f40
+1929fb9d0	cbz w0,0x1929fb9e4
+1929fb9d4	add x2,sp,#0xa0
+1929fb9d8	mov x0,x24
+1929fb9dc	mov x1,#-0x1
+1929fb9e0	bl 0x1981099f0
+1929fb9e4	add x23,x23,#0x1
+1929fb9e8	mov x0,x28
+1929fb9ec	bl 0x198105e10
+1929fb9f0	cmp x23,x0
+1929fb9f4	b.lt 0x1929fb9b0
+1929fb9f8	mov x0,x24
+1929fb9fc	bl 0x198105d10
+1929fba00	cbz x0,0x1929fbaa4
+1929fba04	add x21,sp,#0x8f
+1929fba08	add x0,sp,#0x8f
+1929fba0c	bl 0x192a10a44
+1929fba10	str x21,[sp, #0x50]
+1929fba14	ldr w0,[x25]
+1929fba18	add x8,sp,#0x1a0
+1929fba1c	add x9,sp,#0xa0
+1929fba20	adrp x16,0x1e01eb000
+1929fba24	ldr x16,[x16, #0x5a8]
+1929fba28	mov x17,x9
+1929fba2c	movk x17,#0x6ae1, LSL #48
+1929fba30	pacda x16,x17
+1929fba34	str x16,[sp, #0xa0]
+1929fba38	adrp x10,0x192a43000
+1929fba3c	ldr d0,[x10, #0x9b0]
+1929fba40	str d0,[sp, #0xa8]
+1929fba44	add x9,x9,#0x10
+1929fba48	adrp x16,0x192a04000
+1929fba4c	add x16,x16,#0x414
+1929fba50	pacia x16,x9
+1929fba54	adrp x9,0x1e0b30000
+1929fba58	add x9,x9,#0x7a8
+1929fba5c	stp x16,x9,[sp, #0xb0]
+1929fba60	str x24,[sp, #0xc0]
+1929fba64	add x2,x8,#0x14
+1929fba68	add x5,sp,#0x8f
+1929fba6c	add x6,sp,#0x4c
+1929fba70	add x7,sp,#0xa0
+1929fba74	mov x1,x0
+1929fba78	mov x3,#0x0
+1929fba7c	mov w4,#0x1
+1929fba80	bl 0x192a041a8
+1929fba84	mov x2,x0
+1929fba88	cmp w0,#0x0
+1929fba8c	cset w1,eq
+1929fba90	cbz w0,0x1929fba98
+1929fba94	str xzr,[sp, #0x50]
+1929fba98	ldr w3,[sp, #0x4c]
+1929fba9c	add x0,sp,#0x50
+1929fbaa0	b 0x1929fbab4
+1929fbaa4	add x0,sp,#0x50
+1929fbaa8	mov w1,#0x0
+1929fbaac	mov w2,#0x6
+1929fbab0	mov w3,#0x0
+1929fbab4	bl 0x192a03eb4
+1929fbab8	mov x0,x24
+1929fbabc	bl 0x1981076f0
+1929fbac0	mov x28,x22
+1929fbac4	add x21,sp,#0x1a0
+1929fbac8	b 0x1929fb850
+1929fbacc	bl 0x192a36c10
+1929fbad0	b 0x1929fb244
+1929fbad4	bl 0x192a36c10
+1929fbad8	b 0x1929fb004
+1929fbadc	bl 0x192a36c10
+1929fbae0	b 0x1929fb108
+1929fbae4	bl 0x192a36c10
+1929fbae8	b 0x1929fb4d4
+1929fbaec	bl 0x192a36c10
+1929fbaf0	b 0x1929fb600
+1929fbaf4	bl 0x192a36c10
+1929fbaf8	b 0x1929fb87c
+1929fbafc	bl 0x198104320
+1929fbb00	bl 0x192a36c28
+1929fbb04	b 0x1929fb7c8
+1929fbb08	bl 0x1981043c0

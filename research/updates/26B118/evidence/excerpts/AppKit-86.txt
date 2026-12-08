@@ -1,0 +1,200 @@
+image: AppKit
+old: _NSButtonStyleLegacyFrameSize @ 0x18ae642d0 size 344
+new: _NSButtonStyleLegacyFrameSize @ 0x18b0b2540 size 344
+kind: code token_delta: 2
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -6,5 +6,5 @@
+ f1004e1f
+ 9a9f9210
+-["ADDR", 2432696337, ["FN", "-[NSApplication _terminateFromSender:askIfShouldTerminate:saveWindows:]#anon1588", 0]]
++["ADDR", 2432696337, ["FN", "-[NSApplication _terminateFromSender:askIfShouldTerminate:saveWindows:]#anon1615", 0]]
+ b8b07a30
+ ["ADDR", 17, ["SELF", 40]]
+@@ -13,5 +13,5 @@
+ f100143f
+ 54000822
+-["ADDR", 2432696328, ["DATA", "__TEXT", "__const", "_kNSUIPersistenceSignHere", 616]]
++["ADDR", 2432696328, ["DATA", "__TEXT", "__const", "_kNSUIPersistenceSignHere", 3576]]
+ fc617901
+ d65f03c0
+
+== 26B5112a disassembly (extracted Binaries/AppKit) ==
+000000018ae642d0 <_NSButtonStyleLegacyFrameSize>:
+18ae642d0:     	fmov	d0, #-1.00000000
+18ae642d4:     	fmov	d1, #-1.00000000
+18ae642d8:     	cmp	x0, #0x13
+18ae642dc:     	b.hi	0x18ae6440c <_NSButtonStyleLegacyFrameSize+0x13c>
+18ae642e0:     	mov	x16, x0
+18ae642e4:     	cmp	x16, #0x13
+18ae642e8:     	csel	x16, x16, xzr, ls
+18ae642ec:     	adrp	x17, 0x18a733000 <-[NSApplication _terminateFromSender:askIfShouldTerminate:saveWindows:]+0xf74c>
+18ae642f0:     	add	x17, x17, #0xbc4
+18ae642f4:     	ldrsw	x16, [x17, x16, lsl #2]
+18ae642f8:     	adr	x17, 0x18ae642f8 <_NSButtonStyleLegacyFrameSize+0x28>
+18ae642fc:     	add	x16, x17, x16
+18ae64300:     	br	x16
+18ae64304:     	cmp	x1, #0x5
+18ae64308:     	b.hs	0x18ae6440c <_NSButtonStyleLegacyFrameSize+0x13c>
+18ae6430c:     	adrp	x8, 0x18b7eb000 <__NSToolbarGetPaddingMetricsForWindow.expandedBarPadding+0x388>
+18ae64310:     	add	x8, x8, #0x6d0
+18ae64314:     	ldr	d1, [x8, x1, lsl #3]
+18ae64318:     	ret
+18ae6431c:     	fmov	d1, #19.00000000
+18ae64320:     	fmov	d2, #15.00000000
+18ae64324:     	cmp	x1, #0x1
+18ae64328:     	fmov	d3, #17.00000000
+18ae6432c:     	fcsel	d1, d1, d3, ne
+18ae64330:     	cmp	x1, #0x2
+18ae64334:     	fcsel	d1, d2, d1, eq
+18ae64338:     	ret
+18ae6433c:     	cmp	x1, #0x1
+18ae64340:     	fmov	d0, #25.00000000
+18ae64344:     	fmov	d1, #19.00000000
+18ae64348:     	fcsel	d0, d1, d0, eq
+18ae6434c:     	cmp	x1, #0x2
+18ae64350:     	fmov	d1, #17.00000000
+18ae64354:     	fcsel	d0, d1, d0, eq
+18ae64358:     	fmov	d1, #2.00000000
+18ae6435c:     	fadd	d1, d0, d1
+18ae64360:     	cmp	x0, #0x9
+18ae64364:     	fcsel	d1, d1, d0, eq
+18ae64368:     	fmov	d0, #-1.00000000
+18ae6436c:     	fmov	d2, #1.00000000
+18ae64370:     	b	0x18ae64408 <_NSButtonStyleLegacyFrameSize+0x138>
+18ae64374:     	fmov	d0, #25.00000000
+18ae64378:     	fmov	d2, #19.00000000
+18ae6437c:     	cmp	x1, #0x1
+18ae64380:     	fmov	d1, #22.00000000
+18ae64384:     	fcsel	d0, d0, d1, ne
+18ae64388:     	cmp	x1, #0x2
+18ae6438c:     	fcsel	d1, d2, d0, eq
+18ae64390:     	b	0x18ae64408 <_NSButtonStyleLegacyFrameSize+0x138>
+18ae64394:     	cmp	x1, #0x1
+18ae64398:     	fmov	d1, #18.00000000
+18ae6439c:     	fcsel	d1, d1, d0, eq
+18ae643a0:     	ret
+18ae643a4:     	fmov	d0, #31.00000000
+18ae643a8:     	mov	x8, #0x4040000000000000 ; =4629700416936869888
+18ae643ac:     	fmov	d1, x8
+18ae643b0:     	fmov	d2, #22.00000000
+18ae643b4:     	fmov	d3, #21.00000000
+18ae643b8:     	cmp	x1, #0x1
+18ae643bc:     	fmov	d4, #27.00000000
+18ae643c0:     	fmov	d5, #26.00000000
+18ae643c4:     	fcsel	d0, d0, d5, ne
+18ae643c8:     	fcsel	d4, d1, d4, ne
+18ae643cc:     	cmp	x1, #0x2
+18ae643d0:     	fcsel	d1, d3, d0, eq
+18ae643d4:     	fcsel	d0, d2, d4, eq
+18ae643d8:     	ret
+18ae643dc:     	fmov	d0, #23.00000000
+18ae643e0:     	fmov	d1, #24.00000000
+18ae643e4:     	fmov	d2, #17.00000000
+18ae643e8:     	fmov	d3, #18.00000000
+18ae643ec:     	cmp	x1, #0x1
+18ae643f0:     	fmov	d4, #20.00000000
+18ae643f4:     	fmov	d5, #21.00000000
+18ae643f8:     	fcsel	d1, d1, d5, ne
+18ae643fc:     	fcsel	d0, d0, d4, ne
+18ae64400:     	cmp	x1, #0x2
+18ae64404:     	fcsel	d1, d3, d1, eq
+18ae64408:     	fcsel	d0, d2, d0, eq
+18ae6440c:     	ret
+18ae64410:     	fmov	d0, #29.00000000
+18ae64414:     	fmov	d1, #26.00000000
+18ae64418:     	ret
+18ae6441c:     	fmov	d1, #13.00000000
+18ae64420:     	fmov	d0, #13.00000000
+18ae64424:     	ret
+
+== 26B118 disassembly (extracted Binaries/AppKit) ==
+000000018b0b2540 <_NSButtonStyleLegacyFrameSize>:
+18b0b2540:     	fmov	d0, #-1.00000000
+18b0b2544:     	fmov	d1, #-1.00000000
+18b0b2548:     	cmp	x0, #0x13
+18b0b254c:     	b.hi	0x18b0b267c <_NSButtonStyleLegacyFrameSize+0x13c>
+18b0b2550:     	mov	x16, x0
+18b0b2554:     	cmp	x16, #0x13
+18b0b2558:     	csel	x16, x16, xzr, ls
+18b0b255c:     	adrp	x17, 0x18a734000 <-[NSApplication _terminateFromSender:askIfShouldTerminate:saveWindows:]+0x1067c>
+18b0b2560:     	add	x17, x17, #0x294
+18b0b2564:     	ldrsw	x16, [x17, x16, lsl #2]
+18b0b2568:     	adr	x17, 0x18b0b2568 <_NSButtonStyleLegacyFrameSize+0x28>
+18b0b256c:     	add	x16, x17, x16
+18b0b2570:     	br	x16
+18b0b2574:     	cmp	x1, #0x5
+18b0b2578:     	b.hs	0x18b0b267c <_NSButtonStyleLegacyFrameSize+0x13c>
+18b0b257c:     	adrp	x8, 0x18b7f1000 <_kNSUIPersistenceSignHere+0xd58>
+18b0b2580:     	add	x8, x8, #0xa0
+18b0b2584:     	ldr	d1, [x8, x1, lsl #3]
+18b0b2588:     	ret
+18b0b258c:     	fmov	d1, #19.00000000
+18b0b2590:     	fmov	d2, #15.00000000
+18b0b2594:     	cmp	x1, #0x1
+18b0b2598:     	fmov	d3, #17.00000000
+18b0b259c:     	fcsel	d1, d1, d3, ne
+18b0b25a0:     	cmp	x1, #0x2
+18b0b25a4:     	fcsel	d1, d2, d1, eq
+18b0b25a8:     	ret
+18b0b25ac:     	cmp	x1, #0x1
+18b0b25b0:     	fmov	d0, #25.00000000
+18b0b25b4:     	fmov	d1, #19.00000000
+18b0b25b8:     	fcsel	d0, d1, d0, eq
+18b0b25bc:     	cmp	x1, #0x2
+18b0b25c0:     	fmov	d1, #17.00000000
+18b0b25c4:     	fcsel	d0, d1, d0, eq
+18b0b25c8:     	fmov	d1, #2.00000000
+18b0b25cc:     	fadd	d1, d0, d1
+18b0b25d0:     	cmp	x0, #0x9
+18b0b25d4:     	fcsel	d1, d1, d0, eq
+18b0b25d8:     	fmov	d0, #-1.00000000
+18b0b25dc:     	fmov	d2, #1.00000000
+18b0b25e0:     	b	0x18b0b2678 <_NSButtonStyleLegacyFrameSize+0x138>
+18b0b25e4:     	fmov	d0, #25.00000000
+18b0b25e8:     	fmov	d2, #19.00000000
+18b0b25ec:     	cmp	x1, #0x1
+18b0b25f0:     	fmov	d1, #22.00000000
+18b0b25f4:     	fcsel	d0, d0, d1, ne
+18b0b25f8:     	cmp	x1, #0x2
+18b0b25fc:     	fcsel	d1, d2, d0, eq
+18b0b2600:     	b	0x18b0b2678 <_NSButtonStyleLegacyFrameSize+0x138>
+18b0b2604:     	cmp	x1, #0x1
+18b0b2608:     	fmov	d1, #18.00000000
+18b0b260c:     	fcsel	d1, d1, d0, eq
+18b0b2610:     	ret
+18b0b2614:     	fmov	d0, #31.00000000
+18b0b2618:     	mov	x8, #0x4040000000000000 ; =4629700416936869888
+18b0b261c:     	fmov	d1, x8
+18b0b2620:     	fmov	d2, #22.00000000
+18b0b2624:     	fmov	d3, #21.00000000
+18b0b2628:     	cmp	x1, #0x1
+18b0b262c:     	fmov	d4, #27.00000000
+18b0b2630:     	fmov	d5, #26.00000000
+18b0b2634:     	fcsel	d0, d0, d5, ne
+18b0b2638:     	fcsel	d4, d1, d4, ne
+18b0b263c:     	cmp	x1, #0x2
+18b0b2640:     	fcsel	d1, d3, d0, eq
+18b0b2644:     	fcsel	d0, d2, d4, eq
+18b0b2648:     	ret
+18b0b264c:     	fmov	d0, #23.00000000
+18b0b2650:     	fmov	d1, #24.00000000
+18b0b2654:     	fmov	d2, #17.00000000
+18b0b2658:     	fmov	d3, #18.00000000
+18b0b265c:     	cmp	x1, #0x1
+18b0b2660:     	fmov	d4, #20.00000000
+18b0b2664:     	fmov	d5, #21.00000000
+18b0b2668:     	fcsel	d1, d1, d5, ne
+18b0b266c:     	fcsel	d0, d0, d4, ne
+18b0b2670:     	cmp	x1, #0x2
+18b0b2674:     	fcsel	d1, d3, d1, eq
+18b0b2678:     	fcsel	d0, d2, d0, eq
+18b0b267c:     	ret
+18b0b2680:     	fmov	d0, #29.00000000
+18b0b2684:     	fmov	d1, #26.00000000
+18b0b2688:     	ret
+18b0b268c:     	fmov	d1, #13.00000000
+18b0b2690:     	fmov	d0, #13.00000000
+18b0b2694:     	ret

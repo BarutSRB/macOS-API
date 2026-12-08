@@ -1,0 +1,24 @@
+image: AppKit
+old: -[NSDragContextMenuController menuReplaysTouchesAfterAutoDismissal] @ 0x18b162fc8 size 12
+new: -[NSDragContextMenuController menuReplaysTouchesAfterAutoDismissal] @ 0x18b070d78 size 8
+kind: code token_delta: 2
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -1,3 +1,2 @@
+-39422408
+-12000100
++3941c400
+ d65f03c0
+
+== 26B5112a disassembly (extracted Binaries/AppKit) ==
+000000018b162fc8 <-[NSDragContextMenuController menuReplaysTouchesAfterAutoDismissal]>:
+18b162fc8:     	ldrb	w8, [x0, #0x89]
+18b162fcc:     	and	w0, w8, #0x1
+18b162fd0:     	ret
+
+== 26B118 disassembly (extracted Binaries/AppKit) ==
+000000018b070d78 <-[NSDragContextMenuController menuReplaysTouchesAfterAutoDismissal]>:
+18b070d78:     	ldrb	w0, [x0, #0x71]
+18b070d7c:     	ret

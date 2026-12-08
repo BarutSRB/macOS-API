@@ -1,0 +1,242 @@
+
+/Users/barut/macOS-API-Research/snapshots/27.2-26B123-arm64e/Binaries/AppKit:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+000000018a521a64 <-[NSWindow(NSEventRouting) _reallySendEvent:isDelayedEvent:]>:
+18a521a64: d503237f    	pacibsp
+18a521a68: d10103ff    	sub	sp, sp, #0x40
+18a521a6c: a90157f6    	stp	x22, x21, [sp, #0x10]
+18a521a70: a9024ff4    	stp	x20, x19, [sp, #0x20]
+18a521a74: a9037bfd    	stp	x29, x30, [sp, #0x30]
+18a521a78: 9100c3fd    	add	x29, sp, #0x30
+18a521a7c: aa0303f5    	mov	x21, x3
+18a521a80: aa0203f4    	mov	x20, x2
+18a521a84: aa0003f3    	mov	x19, x0
+18a521a88: 34000163    	cbz	w3, 0x18a521ab4 <-[NSWindow(NSEventRouting) _reallySendEvent:isDelayedEvent:]+0x50>
+18a521a8c: aa1303e0    	mov	x0, x19
+18a521a90: 956be554    	bl	0x19001afe0 [_isDeallocating] <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4477ce0>
+18a521a94: 37000380    	tbnz	w0, #0x0, 0x18a521b04 <-[NSWindow(NSEventRouting) _reallySendEvent:isDelayedEvent:]+0xa0>
+18a521a98: b03077c8    	adrp	x8, 0x1eb41a000 <_OBJC_IVAR_$_NSTableOverlappingColumnClipHelper._isClipping>
+18a521a9c: 91353108    	add	x8, x8, #0xd4c
+18a521aa0: b9800108    	ldrsw	x8, [x8]
+18a521aa4: 8b080268    	add	x8, x19, x8
+18a521aa8: f9400108    	ldr	x8, [x8]
+18a521aac: 3943a908    	ldrb	w8, [x8, #0xea]
+18a521ab0: 370802a8    	tbnz	w8, #0x1, 0x18a521b04 <-[NSWindow(NSEventRouting) _reallySendEvent:isDelayedEvent:]+0xa0>
+18a521ab4: aa1403e0    	mov	x0, x20
+18a521ab8: 956da392    	bl	0x19008a900 [type] <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44e7600>
+18a521abc: aa0003f6    	mov	x22, x0
+18a521ac0: aa1303e0    	mov	x0, x19
+18a521ac4: 956fad07    	bl	0x19010cee0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569be0>
+18a521ac8: d10006d0    	sub	x16, x22, #0x1
+18a521acc: f1009e1f    	cmp	x16, #0x27
+18a521ad0: 540016c8    	b.hi	0x18a521da8 <-[NSWindow(NSEventRouting) _reallySendEvent:isDelayedEvent:]+0x344>
+18a521ad4: f1009e1f    	cmp	x16, #0x27
+18a521ad8: 9a9f9210    	csel	x16, x16, xzr, ls
+18a521adc: 90000011    	adrp	x17, 0x18a521000 <__NSSendEventToObservers+0x12c>
+18a521ae0: 91385231    	add	x17, x17, #0xe14
+18a521ae4: b8b07a30    	ldrsw	x16, [x17, x16, lsl #2]
+18a521ae8: 10000011    	adr	x17, 0x18a521ae8 <-[NSWindow(NSEventRouting) _reallySendEvent:isDelayedEvent:]+0x84>
+18a521aec: 8b100230    	add	x16, x17, x16
+18a521af0: d61f0200    	br	x16
+18a521af4: aa1303e0    	mov	x0, x19
+18a521af8: aa1403e2    	mov	x2, x20
+18a521afc: 956c1e79    	bl	0x1900294e0 [_routeEnterExitEvent:] <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44861e0>
+18a521b00: 140000bb    	b	0x18a521dec <-[NSWindow(NSEventRouting) _reallySendEvent:isDelayedEvent:]+0x388>
+18a521b04: a9437bfd    	ldp	x29, x30, [sp, #0x30]
+18a521b08: a9424ff4    	ldp	x20, x19, [sp, #0x20]
+18a521b0c: a94157f6    	ldp	x22, x21, [sp, #0x10]
+18a521b10: 910103ff    	add	sp, sp, #0x40
+18a521b14: d65f0fff    	retab
+18a521b18: 940869b7    	bl	0x18a73c1f4 <_NSEventSuppressBeginEndGesture>
+18a521b1c: 37001680    	tbnz	w0, #0x0, 0x18a521dec <-[NSWindow(NSEventRouting) _reallySendEvent:isDelayedEvent:]+0x388>
+18a521b20: aa1403e0    	mov	x0, x20
+18a521b24: 956da377    	bl	0x19008a900 [type] <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44e7600>
+18a521b28: f1004c1f    	cmp	x0, #0x13
+18a521b2c: 54001481    	b.ne	0x18a521dbc <-[NSWindow(NSEventRouting) _reallySendEvent:isDelayedEvent:]+0x358>
+18a521b30: b02b1288    	adrp	x8, 0x1e0772000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ab961251>
+18a521b34: f9462100    	ldr	x0, [x8, #0xc40]
+18a521b38: aa1403e2    	mov	x2, x20
+18a521b3c: 956ca259    	bl	0x19004a4a0 [contextWithCursorGestureEvent:] <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a71a0>
+18a521b40: aa0003e2    	mov	x2, x0
+18a521b44: aa1303e0    	mov	x0, x19
+18a521b48: 956cd54e    	bl	0x190057080 [hitTestForContext:] <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44b3d80>
+18a521b4c: b03077c8    	adrp	x8, 0x1eb41a000 <_OBJC_IVAR_$_NSTableOverlappingColumnClipHelper._isClipping>
+18a521b50: 91353108    	add	x8, x8, #0xd4c
+18a521b54: b9800108    	ldrsw	x8, [x8]
+18a521b58: 8b080268    	add	x8, x19, x8
+18a521b5c: f9400109    	ldr	x9, [x8]
+18a521b60: f9006d20    	str	x0, [x9, #0xd8]
+18a521b64: f9400108    	ldr	x8, [x8]
+18a521b68: f9406d00    	ldr	x0, [x8, #0xd8]
+18a521b6c: aa1403e2    	mov	x2, x20
+18a521b70: 956c8b94    	bl	0x1900449c0 [beginGestureWithEvent:] <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a16c0>
+18a521b74: 1400009e    	b	0x18a521dec <-[NSWindow(NSEventRouting) _reallySendEvent:isDelayedEvent:]+0x388>
+18a521b78: aa1303e0    	mov	x0, x19
+18a521b7c: aa1403e1    	mov	x1, x20
+18a521b80: 9423423f    	bl	0x18adf247c <__routeMouseCancelledEvent>
+18a521b84: 1400009a    	b	0x18a521dec <-[NSWindow(NSEventRouting) _reallySendEvent:isDelayedEvent:]+0x388>
+18a521b88: aa1303e0    	mov	x0, x19
+18a521b8c: aa1403e1    	mov	x1, x20
+18a521b90: 9423438c    	bl	0x18adf29c0 <__routeKeyDownEvent>
+18a521b94: 14000096    	b	0x18a521dec <-[NSWindow(NSEventRouting) _reallySendEvent:isDelayedEvent:]+0x388>
+18a521b98: aa1303e0    	mov	x0, x19
+18a521b9c: aa1403e1    	mov	x1, x20
+18a521ba0: 94234544    	bl	0x18adf30b0 <__routePressureEvent>
+18a521ba4: 14000092    	b	0x18a521dec <-[NSWindow(NSEventRouting) _reallySendEvent:isDelayedEvent:]+0x388>
+18a521ba8: aa1303e0    	mov	x0, x19
+18a521bac: aa1403e1    	mov	x1, x20
+18a521bb0: 94234202    	bl	0x18adf23b8 <__routeOtherMouseDraggedEvent>
+18a521bb4: 1400008e    	b	0x18a521dec <-[NSWindow(NSEventRouting) _reallySendEvent:isDelayedEvent:]+0x388>
+18a521bb8: aa1303e0    	mov	x0, x19
+18a521bbc: aa1403e1    	mov	x1, x20
+18a521bc0: 942341aa    	bl	0x18adf2268 <__routeLeftMouseDraggedEvent>
+18a521bc4: 1400008a    	b	0x18a521dec <-[NSWindow(NSEventRouting) _reallySendEvent:isDelayedEvent:]+0x388>
+18a521bc8: aa1303e0    	mov	x0, x19
+18a521bcc: aa1403e1    	mov	x1, x20
+18a521bd0: 942341cb    	bl	0x18adf22fc <__routeRightMouseDraggedEvent>
+18a521bd4: 14000086    	b	0x18a521dec <-[NSWindow(NSEventRouting) _reallySendEvent:isDelayedEvent:]+0x388>
+18a521bd8: aa1403e0    	mov	x0, x20
+18a521bdc: 956d91ad    	bl	0x190086290 [subtype] <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44e2f90>
+18a521be0: 7100241f    	cmp	w0, #0x9
+18a521be4: 54001041    	b.ne	0x18a521dec <-[NSWindow(NSEventRouting) _reallySendEvent:isDelayedEvent:]+0x388>
+18a521be8: aa1403e0    	mov	x0, x20
+18a521bec: 956caa29    	bl	0x19004c490 [data1] <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a9190>
+18a521bf0: 528eae08    	mov	w8, #0x7570             ; =30064
+18a521bf4: 72ad8d68    	movk	w8, #0x6c6b, lsl #16
+18a521bf8: eb08001f    	cmp	x0, x8
+18a521bfc: 54000f81    	b.ne	0x18a521dec <-[NSWindow(NSEventRouting) _reallySendEvent:isDelayedEvent:]+0x388>
+18a521c00: aa1303e0    	mov	x0, x19
+18a521c04: aa1403e1    	mov	x1, x20
+18a521c08: 94234444    	bl	0x18adf2d18 <__routeLookupEvent>
+18a521c0c: 14000078    	b	0x18a521dec <-[NSWindow(NSEventRouting) _reallySendEvent:isDelayedEvent:]+0x388>
+18a521c10: aa1303e0    	mov	x0, x19
+18a521c14: aa1403e1    	mov	x1, x20
+18a521c18: aa1503e2    	mov	x2, x21
+18a521c1c: 94233ffb    	bl	0x18adf1c08 <__routeLeftMouseUpEvent>
+18a521c20: 14000073    	b	0x18a521dec <-[NSWindow(NSEventRouting) _reallySendEvent:isDelayedEvent:]+0x388>
+18a521c24: aa1303e0    	mov	x0, x19
+18a521c28: aa1403e1    	mov	x1, x20
+18a521c2c: 9423410b    	bl	0x18adf2058 <__routeOtherMouseUpEvent>
+18a521c30: 1400006f    	b	0x18a521dec <-[NSWindow(NSEventRouting) _reallySendEvent:isDelayedEvent:]+0x388>
+18a521c34: aa1303e0    	mov	x0, x19
+18a521c38: aa1403e1    	mov	x1, x20
+18a521c3c: 942343c9    	bl	0x18adf2b60 <__routeFlagsChangedEvent>
+18a521c40: 1400006b    	b	0x18a521dec <-[NSWindow(NSEventRouting) _reallySendEvent:isDelayedEvent:]+0x388>
+18a521c44: aa1303e0    	mov	x0, x19
+18a521c48: aa1403e1    	mov	x1, x20
+18a521c4c: aa1503e2    	mov	x2, x21
+18a521c50: 942347fb    	bl	0x18adf3c3c <-[NSWindow _handleLeftMouseDownEvent:isDelayedEvent:]>
+18a521c54: 14000066    	b	0x18a521dec <-[NSWindow(NSEventRouting) _reallySendEvent:isDelayedEvent:]+0x388>
+18a521c58: aa1303e0    	mov	x0, x19
+18a521c5c: aa1403e1    	mov	x1, x20
+18a521c60: 94234029    	bl	0x18adf1d04 <__routeRightMouseDownEvent>
+18a521c64: 14000062    	b	0x18a521dec <-[NSWindow(NSEventRouting) _reallySendEvent:isDelayedEvent:]+0x388>
+18a521c68: aa1303e0    	mov	x0, x19
+18a521c6c: aa1403e2    	mov	x2, x20
+18a521c70: 956be100    	bl	0x19001a070 [_internalHandleAppKitDefinedEvent:] <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4476d70>
+18a521c74: 1400005e    	b	0x18a521dec <-[NSWindow(NSEventRouting) _reallySendEvent:isDelayedEvent:]+0x388>
+18a521c78: aa1303e0    	mov	x0, x19
+18a521c7c: aa1403e1    	mov	x1, x20
+18a521c80: 942343a0    	bl	0x18adf2b00 <__routeKeyUpEvent>
+18a521c84: 1400005a    	b	0x18a521dec <-[NSWindow(NSEventRouting) _reallySendEvent:isDelayedEvent:]+0x388>
+18a521c88: aa1303e0    	mov	x0, x19
+18a521c8c: aa1403e1    	mov	x1, x20
+18a521c90: 9423411f    	bl	0x18adf210c <__routeMouseMovedEvent>
+18a521c94: 14000056    	b	0x18a521dec <-[NSWindow(NSEventRouting) _reallySendEvent:isDelayedEvent:]+0x388>
+18a521c98: aa1303e0    	mov	x0, x19
+18a521c9c: aa1403e1    	mov	x1, x20
+18a521ca0: 94234077    	bl	0x18adf1e7c <__routeRightMouseUpEvent>
+18a521ca4: 14000052    	b	0x18a521dec <-[NSWindow(NSEventRouting) _reallySendEvent:isDelayedEvent:]+0x388>
+18a521ca8: aa1303e0    	mov	x0, x19
+18a521cac: aa1403e1    	mov	x1, x20
+18a521cb0: 942342e0    	bl	0x18adf2830 <__routeCursorUpdateEvent>
+18a521cb4: 1400004e    	b	0x18a521dec <-[NSWindow(NSEventRouting) _reallySendEvent:isDelayedEvent:]+0x388>
+18a521cb8: aa1303e0    	mov	x0, x19
+18a521cbc: aa1403e1    	mov	x1, x20
+18a521cc0: 9423458b    	bl	0x18adf32ec <__routeTranslateEvent>
+18a521cc4: 1400004a    	b	0x18a521dec <-[NSWindow(NSEventRouting) _reallySendEvent:isDelayedEvent:]+0x388>
+18a521cc8: aa1303e0    	mov	x0, x19
+18a521ccc: aa1403e1    	mov	x1, x20
+18a521cd0: 94234097    	bl	0x18adf1f2c <__routeOtherMouseDownEvent>
+18a521cd4: 14000046    	b	0x18a521dec <-[NSWindow(NSEventRouting) _reallySendEvent:isDelayedEvent:]+0x388>
+18a521cd8: b03077c8    	adrp	x8, 0x1eb41a000 <_OBJC_IVAR_$_NSTableOverlappingColumnClipHelper._isClipping>
+18a521cdc: 91353108    	add	x8, x8, #0xd4c
+18a521ce0: b9800108    	ldrsw	x8, [x8]
+18a521ce4: 8b080268    	add	x8, x19, x8
+18a521ce8: f9400108    	ldr	x8, [x8]
+18a521cec: f940b500    	ldr	x0, [x8, #0x168]
+18a521cf0: 956ca5e0    	bl	0x19004b470 [count] <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a8170>
+18a521cf4: b40007c0    	cbz	x0, 0x18a521dec <-[NSWindow(NSEventRouting) _reallySendEvent:isDelayedEvent:]+0x388>
+18a521cf8: aa1303e0    	mov	x0, x19
+18a521cfc: aa1403e1    	mov	x1, x20
+18a521d00: 942345ce    	bl	0x18adf3438 <__routeTouchEvent>
+18a521d04: 1400003a    	b	0x18a521dec <-[NSWindow(NSEventRouting) _reallySendEvent:isDelayedEvent:]+0x388>
+18a521d08: aa1303e0    	mov	x0, x19
+18a521d0c: 956cc6c5    	bl	0x190053820 [firstResponder] <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44b0520>
+18a521d10: aa0003e1    	mov	x1, x0
+18a521d14: aa1403e0    	mov	x0, x20
+18a521d18: 942343aa    	bl	0x18adf2bc0 <__firstResponderForEvent>
+18a521d1c: aa1403e2    	mov	x2, x20
+18a521d20: 956d96f4    	bl	0x1900878f0 [tabletPoint:] <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44e45f0>
+18a521d24: 14000032    	b	0x18a521dec <-[NSWindow(NSEventRouting) _reallySendEvent:isDelayedEvent:]+0x388>
+18a521d28: aa1303e0    	mov	x0, x19
+18a521d2c: aa1403e1    	mov	x1, x20
+18a521d30: 94234537    	bl	0x18adf320c <__routeRotateEvent>
+18a521d34: 1400002e    	b	0x18a521dec <-[NSWindow(NSEventRouting) _reallySendEvent:isDelayedEvent:]+0x388>
+18a521d38: aa1303e0    	mov	x0, x19
+18a521d3c: aa1403e1    	mov	x1, x20
+18a521d40: 9423448a    	bl	0x18adf2f68 <__routeMagnifyEvent>
+18a521d44: 1400002a    	b	0x18a521dec <-[NSWindow(NSEventRouting) _reallySendEvent:isDelayedEvent:]+0x388>
+18a521d48: aa1303e0    	mov	x0, x19
+18a521d4c: aa1403e1    	mov	x1, x20
+18a521d50: 942344be    	bl	0x18adf3048 <__routeSmartMagnifyEvent>
+18a521d54: 14000026    	b	0x18a521dec <-[NSWindow(NSEventRouting) _reallySendEvent:isDelayedEvent:]+0x388>
+18a521d58: aa1303e0    	mov	x0, x19
+18a521d5c: aa1403e1    	mov	x1, x20
+18a521d60: 94234242    	bl	0x18adf2668 <__routeScrollWheelEvent>
+18a521d64: 14000022    	b	0x18a521dec <-[NSWindow(NSEventRouting) _reallySendEvent:isDelayedEvent:]+0x388>
+18a521d68: aa1303e0    	mov	x0, x19
+18a521d6c: 956cc6ad    	bl	0x190053820 [firstResponder] <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44b0520>
+18a521d70: aa0003e1    	mov	x1, x0
+18a521d74: aa1403e0    	mov	x0, x20
+18a521d78: 94234392    	bl	0x18adf2bc0 <__firstResponderForEvent>
+18a521d7c: aa1403e2    	mov	x2, x20
+18a521d80: 956d96e0    	bl	0x190087900 [tabletProximity:] <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44e4600>
+18a521d84: 1400001a    	b	0x18a521dec <-[NSWindow(NSEventRouting) _reallySendEvent:isDelayedEvent:]+0x388>
+18a521d88: aa1303e0    	mov	x0, x19
+18a521d8c: aa1403e1    	mov	x1, x20
+18a521d90: 942344ee    	bl	0x18adf3148 <__routeSwipeEvent>
+18a521d94: 14000016    	b	0x18a521dec <-[NSWindow(NSEventRouting) _reallySendEvent:isDelayedEvent:]+0x388>
+18a521d98: aa1303e0    	mov	x0, x19
+18a521d9c: aa1403e1    	mov	x1, x20
+18a521da0: 9423458b    	bl	0x18adf33cc <__routeChangeModeEvent>
+18a521da4: 14000012    	b	0x18a521dec <-[NSWindow(NSEventRouting) _reallySendEvent:isDelayedEvent:]+0x388>
+18a521da8: f90003f4    	str	x20, [sp]
+18a521dac: d02c1da0    	adrp	x0, 0x1e28d7000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1adac6251>
+18a521db0: 913b0000    	add	x0, x0, #0xec0
+18a521db4: 956f9c7f    	bl	0x190108fb0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4565cb0>
+18a521db8: 1400000d    	b	0x18a521dec <-[NSWindow(NSEventRouting) _reallySendEvent:isDelayedEvent:]+0x388>
+18a521dbc: b03077d5    	adrp	x21, 0x1eb41a000 <_OBJC_IVAR_$_NSTableOverlappingColumnClipHelper._isClipping>
+18a521dc0: 913532b5    	add	x21, x21, #0xd4c
+18a521dc4: b98002a8    	ldrsw	x8, [x21]
+18a521dc8: 8b080268    	add	x8, x19, x8
+18a521dcc: f9400108    	ldr	x8, [x8]
+18a521dd0: f9406d00    	ldr	x0, [x8, #0xd8]
+18a521dd4: aa1403e2    	mov	x2, x20
+18a521dd8: 956cbe56    	bl	0x190051730 [endGestureWithEvent:] <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44ae430>
+18a521ddc: b98002a8    	ldrsw	x8, [x21]
+18a521de0: 8b080268    	add	x8, x19, x8
+18a521de4: f9400108    	ldr	x8, [x8]
+18a521de8: f9006d1f    	str	xzr, [x8, #0xd8]
+18a521dec: aa1303e0    	mov	x0, x19
+18a521df0: a9437bfd    	ldp	x29, x30, [sp, #0x30]
+18a521df4: a9424ff4    	ldp	x20, x19, [sp, #0x20]
+18a521df8: a94157f6    	ldp	x22, x21, [sp, #0x10]
+18a521dfc: 910103ff    	add	sp, sp, #0x40
+18a521e00: d50323ff    	autibsp
+18a521e04: ca1e07d0    	eor	x16, x30, x30, lsl #1
+18a521e08: b6f00050    	tbz	x16, #0x3e, 0x18a521e10 <-[NSWindow(NSEventRouting) _reallySendEvent:isDelayedEvent:]+0x3ac>
+18a521e0c: d4388e20    	brk	#0xc471
+18a521e10: 156fac30    	b	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>

@@ -1,0 +1,28 @@
+
+/Users/barut/macOS-API-Research/snapshots/27.2-26B123-arm64e/Binaries/SkyLight:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+0000000182b1b53c <_SLEventPostToPid>:
+182b1b53c: d503237f    	pacibsp
+182b1b540: d10083ff    	sub	sp, sp, #0x20
+182b1b544: a9017bfd    	stp	x29, x30, [sp, #0x10]
+182b1b548: 910043fd    	add	x29, sp, #0x10
+182b1b54c: b02eb588    	adrp	x8, 0x1e01cc000 <_objc_msgSend$zeroingContainer+0x5d4cd760>
+182b1b550: f943f908    	ldr	x8, [x8, #0x7f0]
+182b1b554: f9400108    	ldr	x8, [x8]
+182b1b558: f90007e8    	str	x8, [sp, #0x8]
+182b1b55c: 52800028    	mov	w8, #0x1                ; =1
+182b1b560: 290003e8    	stp	w8, w0, [sp]
+182b1b564: 910003e0    	mov	x0, sp
+182b1b568: 97ffffb1    	bl	0x182b1b42c <_SLEventPostToPSN>
+182b1b56c: f94007e8    	ldr	x8, [sp, #0x8]
+182b1b570: b02eb589    	adrp	x9, 0x1e01cc000 <_objc_msgSend$zeroingContainer+0x5d4cd760>
+182b1b574: f943f929    	ldr	x9, [x9, #0x7f0]
+182b1b578: f9400129    	ldr	x9, [x9]
+182b1b57c: eb08013f    	cmp	x9, x8
+182b1b580: 54000081    	b.ne	0x182b1b590 <_SLEventPostToPid+0x54>
+182b1b584: a9417bfd    	ldp	x29, x30, [sp, #0x10]
+182b1b588: 910083ff    	add	sp, sp, #0x20
+182b1b58c: d65f0fff    	retab
+182b1b590: 955542ec    	bl	0x18806c140 <_objc_msgSend$zeroingContainer+0x536d8a0>

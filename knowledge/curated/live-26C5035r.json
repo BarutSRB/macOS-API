@@ -1,0 +1,548 @@
+[
+  {
+    "id": "live-26c5035r-display-centerhud",
+    "title": "Current display capability and centerHUD client geometry",
+    "finding_type": "probe",
+    "status": "probe_observation",
+    "summary": "Both attached displays returned true from the new SLS gain-map capability query, while all three client centerHUD rectangles were zero on each display.",
+    "apis": [
+      {
+        "name": "SLSDisplaySupportsNonCompositingGainMapMode",
+        "framework": "SkyLight",
+        "kind": "function",
+        "visibility": "private",
+        "sip_requirement": "not_required"
+      },
+      {
+        "name": "-[NSScreen _centerHUDDefaultFrame]",
+        "framework": "AppKit",
+        "kind": "objc_method",
+        "visibility": "unknown",
+        "sip_requirement": "not_required"
+      },
+      {
+        "name": "-[NSScreen _centerHUDHardwareFrame]",
+        "framework": "AppKit",
+        "kind": "objc_method",
+        "visibility": "unknown",
+        "sip_requirement": "not_required"
+      },
+      {
+        "name": "-[NSScreen _centerHUDMinimalObstructionFrame]",
+        "framework": "AppKit",
+        "kind": "objc_method",
+        "visibility": "unknown",
+        "sip_requirement": "not_required"
+      }
+    ],
+    "signatures": [],
+    "tested_contexts": [
+      {
+        "version": "27.3",
+        "build": "26C5035r",
+        "architecture": "arm64 helpers / arm64e system frameworks",
+        "sip": "enabled",
+        "scope": "Explicitly requested current-build tests on disposable processes/local generated data; no normal user-app or settings changes."
+      }
+    ],
+    "analyzed_contexts": [
+      {
+        "version": "27.3",
+        "build": "26C5035r",
+        "architecture": "arm64e",
+        "sip": "enabled",
+        "scope": "matching captured code plus bounded current-consumer/device-gate static reads"
+      }
+    ],
+    "source_contexts": [],
+    "restrictions": [
+      "No extra centerHUD avoidance region observed on these two external displays; no general claim about other hardware or indicator activation.",
+      "Per-display true does not establish the separate QuartzCore device-type hardware gate."
+    ],
+    "probe_results": [
+      {
+        "outcome": "bounded_observation",
+        "scope": "Explicitly requested current-build tests on disposable processes/local generated data; no normal user-app or settings changes.",
+        "detail": "VG27A(display3) and INSIGNIA-TV(display5); SIP-enabled read-only queries."
+      }
+    ],
+    "evidence": [
+      {
+        "path": "research/updates/26C5035r/live-evidence/sol/runs/pilot-02/observations.json",
+        "line_start": 1,
+        "line_end": 205,
+        "role": "live_probe"
+      }
+    ],
+    "supersedes": []
+  },
+  {
+    "id": "live-26c5035r-gainmap-window-submissions",
+    "title": "Gain-map flag submissions from own and separate processes",
+    "finding_type": "probe",
+    "status": "probe_observation",
+    "summary": "Fifteen submissions completed, including six primary foreign attempts against verified HelpTag-role fixture windows; no observed native/CG geometry, visibility, level, opacity or ordinary capture change. Flag acceptance and stored values remain unobserved.",
+    "apis": [
+      {
+        "name": "SLSTransactionSetWindowGainMapFullyOccludesContent",
+        "framework": "SkyLight",
+        "kind": "function",
+        "visibility": "private",
+        "sip_requirement": "unknown"
+      },
+      {
+        "name": "SLSTransactionSetWindowSupportsNonCompositingGainMapMode",
+        "framework": "SkyLight",
+        "kind": "function",
+        "visibility": "private",
+        "sip_requirement": "unknown"
+      }
+    ],
+    "signatures": [
+      {
+        "api": "SLSTransactionSetWindowGainMapFullyOccludesContent",
+        "text": "ABI-equivalent exercised declaration: void (CFTypeRef transaction, uint32_t windowID, bool enabled); no recovered public header or acceptance return.",
+        "status": "observed"
+      },
+      {
+        "api": "SLSTransactionSetWindowSupportsNonCompositingGainMapMode",
+        "text": "ABI-equivalent exercised declaration: void (CFTypeRef transaction, uint32_t windowID, bool enabled); no recovered public header or acceptance return.",
+        "status": "observed"
+      }
+    ],
+    "tested_contexts": [
+      {
+        "version": "27.3",
+        "build": "26C5035r",
+        "architecture": "arm64 helpers / arm64e system frameworks",
+        "sip": "enabled",
+        "scope": "Explicitly requested current-build tests on disposable processes/local generated data; no normal user-app or settings changes."
+      }
+    ],
+    "analyzed_contexts": [
+      {
+        "version": "27.3",
+        "build": "26C5035r",
+        "architecture": "arm64e",
+        "sip": "enabled",
+        "scope": "matching captured code plus bounded current-consumer/device-gate static reads"
+      }
+    ],
+    "source_contexts": [],
+    "restrictions": [
+      "Void submission/commit is not server acceptance. No independent gain-map flag getter.",
+      "Owner gain-map effect was not a positive control, so no foreign ownership denial is isolated.",
+      "AXHelpTag fixtures were excluded by existing OmniWM rules; not ordinary managed-window revalidation.",
+      "Ordinary screenshot is not hardware scanout; closing both disposable windows is concrete cleanup, not a verified final-false restoration."
+    ],
+    "probe_results": [
+      {
+        "outcome": "bounded_observation",
+        "scope": "Explicitly requested current-build tests on disposable processes/local generated data; no normal user-app or settings changes.",
+        "detail": "OwnerPID16544/CID861211 vs controllerPID16545/CID622075; IDs1013/1014; native size and pixel controls pass."
+      }
+    ],
+    "evidence": [
+      {
+        "path": "research/updates/26C5035r/live-evidence/sol/summary.json",
+        "line_start": 1,
+        "line_end": 223,
+        "role": "live_probe"
+      },
+      {
+        "path": "research/updates/26C5035r/live-evidence/sol/runs/windows-04/results.json",
+        "line_start": 1,
+        "line_end": 6594,
+        "role": "live_probe"
+      }
+    ],
+    "supersedes": []
+  },
+  {
+    "id": "live-26c5035r-gainmap-layer-model",
+    "title": "Gain-map layer properties and ordinary capture limits",
+    "finding_type": "probe",
+    "status": "probe_observation",
+    "summary": "Local gain-map and exclusion layer properties roundtrip with SIP enabled; six captured layer configurations shared the plain baseline image. No rendered or performance benefit was demonstrated.",
+    "apis": [
+      {
+        "name": "CAGainMapLayer",
+        "framework": "QuartzCore",
+        "kind": "objc_class",
+        "visibility": "unknown",
+        "sip_requirement": "not_required"
+      },
+      {
+        "name": "CAGainMapExclusionLayer",
+        "framework": "QuartzCore",
+        "kind": "objc_class",
+        "visibility": "unknown",
+        "sip_requirement": "not_required"
+      }
+    ],
+    "signatures": [],
+    "tested_contexts": [
+      {
+        "version": "27.3",
+        "build": "26C5035r",
+        "architecture": "arm64 helpers / arm64e system frameworks",
+        "sip": "enabled",
+        "scope": "Explicitly requested current-build tests on disposable processes/local generated data; no normal user-app or settings changes."
+      }
+    ],
+    "analyzed_contexts": [
+      {
+        "version": "27.3",
+        "build": "26C5035r",
+        "architecture": "arm64e",
+        "sip": "enabled",
+        "scope": "matching captured code plus bounded current-consumer/device-gate static reads"
+      }
+    ],
+    "source_contexts": [],
+    "restrictions": [
+      "Successful model-layer property changes do not establish hardware rendering.",
+      "No speed, energy, HDR or foreign-window capability claim."
+    ],
+    "probe_results": [
+      {
+        "outcome": "bounded_observation",
+        "scope": "Explicitly requested current-build tests on disposable processes/local generated data; no normal user-app or settings changes.",
+        "detail": "Default modes gainBorder/rect; float strength and double threshold validated, Boolean maskability enabled for exclusion comparison."
+      }
+    ],
+    "evidence": [
+      {
+        "path": "research/updates/26C5035r/live-evidence/sol/runs/pilot-02/observations.json",
+        "line_start": 1,
+        "line_end": 205,
+        "role": "live_probe"
+      },
+      {
+        "path": "research/updates/26C5035r/live-evidence/sol/summary.json",
+        "line_start": 1,
+        "line_end": 223,
+        "role": "live_probe"
+      }
+    ],
+    "supersedes": []
+  },
+  {
+    "id": "live-26c5035r-touch-denial",
+    "title": "Accessibility-touch receiver denial and one-way wrapper status",
+    "finding_type": "probe",
+    "status": "probe_observation",
+    "summary": "Ordinary caller private entitlement was absent. The exact current receiver-native layout returned1002 on the denial path; generic NDR validation stayed false because NDR was zero. Exported false/true wrappers each returned transport0, not accepted touch-state change.",
+    "apis": [
+      {
+        "name": "SLSSetAccessibilityTouchEnabled",
+        "framework": "SkyLight",
+        "kind": "function",
+        "visibility": "private",
+        "sip_requirement": "unknown"
+      }
+    ],
+    "signatures": [
+      {
+        "api": "SLSSetAccessibilityTouchEnabled",
+        "text": "ABI-equivalent exercised declaration: int32_t (bool enabled); preserved Mach send transport status only.",
+        "status": "observed"
+      }
+    ],
+    "tested_contexts": [
+      {
+        "version": "27.3",
+        "build": "26C5035r",
+        "architecture": "arm64 helpers / arm64e system frameworks",
+        "sip": "enabled",
+        "scope": "Explicitly requested current-build tests on disposable processes/local generated data; no normal user-app or settings changes."
+      }
+    ],
+    "analyzed_contexts": [
+      {
+        "version": "27.3",
+        "build": "26C5035r",
+        "architecture": "arm64e",
+        "sip": "enabled",
+        "scope": "matching captured code plus bounded current-consumer/device-gate static reads"
+      }
+    ],
+    "source_contexts": [],
+    "restrictions": [
+      "Private com.apple.private.SkyLight.accessibility.ui entitlement is distinct from AX consent.",
+      "No entitlement forgery, SIP change, accepted enablement, state getter or restoration claim.",
+      "Native reply interpretation is exact-build/architecture-specific and not generic MIG validation."
+    ],
+    "probe_results": [
+      {
+        "outcome": "bounded_observation",
+        "scope": "Explicitly requested current-build tests on disposable processes/local generated data; no normal user-app or settings changes.",
+        "detail": "Simple36-byte reply matched request30648+100; native RetCode1002 atoffset32; strict matching_reply false preserved."
+      }
+    ],
+    "evidence": [
+      {
+        "path": "research/updates/26C5035r/live-evidence/sol/runs/touch-03/observations.json",
+        "line_start": 1,
+        "line_end": 27,
+        "role": "live_probe"
+      },
+      {
+        "path": "research/updates/26C5035r/live-evidence/sol/probes/touch-reply-analysis.json",
+        "line_start": 1,
+        "line_end": 37,
+        "role": "live_probe"
+      },
+      {
+        "path": "research/updates/26C5035r/live-evidence/sol/runs/touch-wrapper-01/observations.json",
+        "line_start": 1,
+        "line_end": 21,
+        "role": "live_probe"
+      }
+    ],
+    "supersedes": []
+  },
+  {
+    "id": "live-26c5035r-edge-trait",
+    "title": "Edge-swipe trait construction and bounded system consumer",
+    "finding_type": "probe",
+    "status": "probe_observation",
+    "summary": "The new Swift getter constructs/destroys a real GestureTrait with SIP on. Static WindowManager consumer adds failure-relation matchers for selected show tags; actual gesture arbitration was not executed.",
+    "apis": [
+      {
+        "name": "Gestures.GestureTrait.edgeSwipeSuppression.getter",
+        "framework": "SkyLight",
+        "kind": "function",
+        "visibility": "private",
+        "sip_requirement": "not_required"
+      }
+    ],
+    "signatures": [],
+    "tested_contexts": [
+      {
+        "version": "27.3",
+        "build": "26C5035r",
+        "architecture": "arm64 helpers / arm64e system frameworks",
+        "sip": "enabled",
+        "scope": "Explicitly requested current-build tests on disposable processes/local generated data; no normal user-app or settings changes."
+      }
+    ],
+    "analyzed_contexts": [
+      {
+        "version": "27.3",
+        "build": "26C5035r",
+        "architecture": "arm64e",
+        "sip": "enabled",
+        "scope": "matching captured code plus bounded current-consumer/device-gate static reads"
+      }
+    ],
+    "source_contexts": [],
+    "restrictions": [
+      "Getter returns a nontrivial Swift value indirectly; do not cast to C pointer-returning function.",
+      "Construction is not suppression; no direct foreign window target or global disable command established."
+    ],
+    "probe_results": [
+      {
+        "outcome": "bounded_observation",
+        "scope": "Explicitly requested current-build tests on disposable processes/local generated data; no normal user-app or settings changes.",
+        "detail": "swiftcall metadata response + Swift runtime allocated box, indirect initialization and release; no Swift compiler invocation."
+      }
+    ],
+    "evidence": [
+      {
+        "path": "research/updates/26C5035r/live-evidence/sol/runs/trait-01/observations.json",
+        "line_start": 1,
+        "line_end": 9,
+        "role": "live_probe"
+      },
+      {
+        "path": "research/updates/26C5035r/live-evidence/sol/live-consumer/REPORT.md",
+        "line_start": 1,
+        "line_end": 25,
+        "role": "live_probe"
+      }
+    ],
+    "supersedes": []
+  },
+  {
+    "id": "live-26c5035r-alpha-mask",
+    "title": "Newly functional intersector mask behavior",
+    "finding_type": "probe",
+    "status": "probe_observation",
+    "summary": "Generated empty/filled64x64 alpha masks produced expected inside/outside results and CFData serialization/deserialization parity with SIP enabled. Eight entry points were exercised.",
+    "apis": [
+      {
+        "name": "CAContentIntersectorCreate",
+        "framework": "QuartzCore",
+        "kind": "function",
+        "visibility": "unknown",
+        "sip_requirement": "not_required"
+      },
+      {
+        "name": "CAContentIntersectorDestroy",
+        "framework": "QuartzCore",
+        "kind": "function",
+        "visibility": "unknown",
+        "sip_requirement": "not_required"
+      },
+      {
+        "name": "CAContentIntersectorBuildAccelerationStructure",
+        "framework": "QuartzCore",
+        "kind": "function",
+        "visibility": "unknown",
+        "sip_requirement": "not_required"
+      },
+      {
+        "name": "CAContentIntersectorIntersectsLayer",
+        "framework": "QuartzCore",
+        "kind": "function",
+        "visibility": "unknown",
+        "sip_requirement": "not_required"
+      },
+      {
+        "name": "CAContentIntersectorGetTopLevelRect",
+        "framework": "QuartzCore",
+        "kind": "function",
+        "visibility": "unknown",
+        "sip_requirement": "not_required"
+      },
+      {
+        "name": "CAContentIntersectorRectCountForLevel",
+        "framework": "QuartzCore",
+        "kind": "function",
+        "visibility": "unknown",
+        "sip_requirement": "not_required"
+      },
+      {
+        "name": "CAContentIntersectorCopySerializedData",
+        "framework": "QuartzCore",
+        "kind": "function",
+        "visibility": "unknown",
+        "sip_requirement": "not_required"
+      },
+      {
+        "name": "CAContentIntersectorCreateWithSerializedData",
+        "framework": "QuartzCore",
+        "kind": "function",
+        "visibility": "unknown",
+        "sip_requirement": "not_required"
+      }
+    ],
+    "signatures": [],
+    "tested_contexts": [
+      {
+        "version": "27.3",
+        "build": "26C5035r",
+        "architecture": "arm64 helpers / arm64e system frameworks",
+        "sip": "enabled",
+        "scope": "Explicitly requested current-build tests on disposable processes/local generated data; no normal user-app or settings changes."
+      }
+    ],
+    "analyzed_contexts": [
+      {
+        "version": "27.3",
+        "build": "26C5035r",
+        "architecture": "arm64e",
+        "sip": "enabled",
+        "scope": "matching captured code plus bounded current-consumer/device-gate static reads"
+      }
+    ],
+    "source_contexts": [],
+    "restrictions": [
+      "Local generated bitmap computation, not a foreign-window setter.",
+      "Empty input retains forced1x1 seed rectangle; the inside query excludes it.",
+      "CopyRectsForLevel, malformed buffers, performance and advantages over current OmniWM geometry were not tested."
+    ],
+    "probe_results": [
+      {
+        "outcome": "bounded_observation",
+        "scope": "Explicitly requested current-build tests on disposable processes/local generated data; no normal user-app or settings changes.",
+        "detail": "Filled mask at16,16 size16x16: inside hit/outside miss; empty control inside miss; serial sizes28 and20bytes respectively."
+      }
+    ],
+    "evidence": [
+      {
+        "path": "research/updates/26C5035r/live-evidence/sol/runs/intersector-01/observations.json",
+        "line_start": 1,
+        "line_end": 58,
+        "role": "live_probe"
+      },
+      {
+        "path": "research/updates/26C5035r/live-evidence/sol/runs/intersector-01/inputs/IntersectorProbe.m",
+        "line_start": 1,
+        "line_end": 72,
+        "role": "live_probe"
+      }
+    ],
+    "supersedes": []
+  },
+  {
+    "id": "live-26c5035r-device-predicate",
+    "title": "Gain-map device-type prerequisite distinct from display support",
+    "finding_type": "probe",
+    "status": "probe_observation",
+    "summary": "Ordinary-process MGIsDeviceOneOfType returnedfalse for the exact four identifiers used by QuartzCore hardware gain-map initialization, despite two true SLS display capability values.",
+    "apis": [
+      {
+        "name": "MGIsDeviceOneOfType",
+        "framework": "MobileGestalt",
+        "kind": "function",
+        "visibility": "unknown",
+        "sip_requirement": "not_required"
+      }
+    ],
+    "signatures": [],
+    "tested_contexts": [
+      {
+        "version": "27.3",
+        "build": "26C5035r",
+        "architecture": "arm64 helpers / arm64e system frameworks",
+        "sip": "enabled",
+        "scope": "Explicitly requested current-build tests on disposable processes/local generated data; no normal user-app or settings changes."
+      }
+    ],
+    "analyzed_contexts": [
+      {
+        "version": "27.3",
+        "build": "26C5035r",
+        "architecture": "arm64e",
+        "sip": "enabled",
+        "scope": "matching captured code plus bounded current-consumer/device-gate static reads"
+      }
+    ],
+    "source_contexts": [],
+    "restrictions": [
+      "WindowServer cached flag was not read; no gate was forced or bypassed.",
+      "Model names corresponding to the four opaque20-byte identifiers remain unknown.",
+      "This is supporting hardware-gate observation, not an assertion that MGIsDeviceOneOfType was newly added by the update."
+    ],
+    "probe_results": [
+      {
+        "outcome": "bounded_observation",
+        "scope": "Explicitly requested current-build tests on disposable processes/local generated data; no normal user-app or settings changes.",
+        "detail": "True variadic bridge: fixed first pointer; three stack pointer arguments plus null terminator."
+      }
+    ],
+    "evidence": [
+      {
+        "path": "research/updates/26C5035r/live-evidence/sol/runs/hardware-01/observations.json",
+        "line_start": 1,
+        "line_end": 10,
+        "role": "live_probe"
+      },
+      {
+        "path": "research/updates/26C5035r/live-evidence/sol/live-consumer/hw-report.md",
+        "line_start": 1,
+        "line_end": 11,
+        "role": "live_probe"
+      },
+      {
+        "path": "research/updates/26C5035r/live-evidence/sol/live-consumer/hw-identifiers.json",
+        "line_start": 1,
+        "line_end": 139,
+        "role": "live_probe"
+      }
+    ],
+    "supersedes": []
+  }
+]

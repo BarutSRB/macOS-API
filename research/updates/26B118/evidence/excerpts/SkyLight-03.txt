@@ -1,0 +1,1483 @@
+image: SkyLight
+old: _MeshTransformPoint @ 0x182851bc4 size 2868
+new: _MeshTransformPoint @ 0x182851bc4 size 2868
+kind: data-layout token_delta: 5
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -177,5 +177,5 @@
+ ["LOAD", 4248829968, ["CONST", "__const", "f168e388b5f8e43e"]]
+ 1e7020a0
+-fd41fe25
++fd420e25
+ 1e664ca5
+ 1e6518e5
+@@ -249,5 +249,5 @@
+ 1e22c021
+ 7100013f
+-fd41fe22
++fd420e22
+ 1e611c41
+ 1e611800
+@@ -282,5 +282,5 @@
+ 1e22c021
+ 7100013f
+-fd41fe22
++fd420e22
+ 1e611c41
+ 1e611800
+@@ -318,5 +318,5 @@
+ 1e22c021
+ 7100013f
+-fd41fe22
++fd420e22
+ 1e611c41
+ 1e611800
+@@ -396,5 +396,5 @@
+ 1e22c021
+ 7100013f
+-fd41fe22
++fd420e22
+ 1e611c41
+ 1e611800
+
+== 26B5112a disassembly (extracted Binaries/SkyLight) ==
+0000000182851bc4 <_MeshTransformPoint>:
+182851bc4:     	pacibsp
+182851bc8:     	sub	sp, sp, #0x1b0
+182851bcc:     	stp	d15, d14, [sp, #0x110]
+182851bd0:     	stp	d13, d12, [sp, #0x120]
+182851bd4:     	stp	d11, d10, [sp, #0x130]
+182851bd8:     	stp	d9, d8, [sp, #0x140]
+182851bdc:     	stp	x28, x27, [sp, #0x150]
+182851be0:     	stp	x26, x25, [sp, #0x160]
+182851be4:     	stp	x24, x23, [sp, #0x170]
+182851be8:     	stp	x22, x21, [sp, #0x180]
+182851bec:     	stp	x20, x19, [sp, #0x190]
+182851bf0:     	stp	x29, x30, [sp, #0x1a0]
+182851bf4:     	add	x29, sp, #0x1a0
+182851bf8:     	adrp	x8, 0x1e01c8000 <_objc_msgSend$zeroingContainer+0x5d4c9780>
+182851bfc:     	ldr	x8, [x8, #0x8a8]
+182851c00:     	ldr	x8, [x8]
+182851c04:     	stur	x8, [x29, #-0xa0]
+182851c08:     	movi.2d	v2, #0xffffffffffffffff
+182851c0c:     	stp	q2, q2, [sp, #0xa0]
+182851c10:     	adrp	x8, 0x1e0160000 <_objc_msgSend$zeroingContainer+0x5d461780>
+182851c14:     	ldr	x8, [x8, #0xdb0]
+182851c18:     	ldp	d18, d19, [x8]
+182851c1c:     	movi	d2, #0xffffffffffffffff
+182851c20:     	str	d2, [sp, #0x98]
+182851c24:     	str	wzr, [sp, #0x94]
+182851c28:     	ldr	s2, [x0, #0xc]
+182851c2c:     	fcvt	d23, s2
+182851c30:     	fcmp	d0, d23
+182851c34:     	b.pl	0x182851c40 <_MeshTransformPoint+0x7c>
+182851c38:     	fsub	d20, d0, d23
+182851c3c:     	b	0x182851c5c <_MeshTransformPoint+0x98>
+182851c40:     	ldr	s2, [x0, #0x14]
+182851c44:     	fcvt	d2, s2
+182851c48:     	movi.2d	v3, #0000000000000000
+182851c4c:     	fcmp	d0, d2
+182851c50:     	fsub	d4, d0, d2
+182851c54:     	fcsel	d20, d3, d4, le
+182851c58:     	fcsel	d23, d0, d2, le
+182851c5c:     	ldr	s0, [x0, #0x10]
+182851c60:     	fcvt	d9, s0
+182851c64:     	fcmp	d1, d9
+182851c68:     	b.mi	0x182851c7c <_MeshTransformPoint+0xb8>
+182851c6c:     	ldr	s0, [x0, #0x18]
+182851c70:     	fcvt	d9, s0
+182851c74:     	fcmp	d1, d9
+182851c78:     	b.le	0x182851c84 <_MeshTransformPoint+0xc0>
+182851c7c:     	fsub	d21, d1, d9
+182851c80:     	b	0x182851c8c <_MeshTransformPoint+0xc8>
+182851c84:     	movi.2d	v21, #0000000000000000
+182851c88:     	mov.16b	v9, v1
+182851c8c:     	ldr	w20, [x0]
+182851c90:     	cmp	w20, #0x1
+182851c94:     	b.lt	0x182852508 <_MeshTransformPoint+0x944>
+182851c98:     	mov	x21, #0x0               ; =0
+182851c9c:     	mov	w19, #0x0               ; =0
+182851ca0:     	add	x22, x0, #0x20
+182851ca4:     	fcmp	d20, #0.0
+182851ca8:     	cset	w8, eq
+182851cac:     	fcmp	d21, #0.0
+182851cb0:     	csinc	w12, w8, wzr, ne
+182851cb4:     	add	x13, x0, #0x30
+182851cb8:     	add	x14, x0, #0x50
+182851cbc:     	add	x15, x0, #0x40
+182851cc0:     	movi.2d	v0, #0000000000000000
+182851cc4:     	sub	x27, x29, #0xc0
+182851cc8:     	fmov	s24, #1.00000000
+182851ccc:     	adrp	x28, 0x182c2b000 <_type_layout_string 7PKGCore24WindowInteractionSessionC11OutputEventO23CommitDragMovementStateV+0x30>
+182851cd0:     	adrp	x17, 0x182c2b000 <_type_layout_string 7PKGCore24WindowInteractionSessionC11OutputEventO23CommitDragMovementStateV+0x30>
+182851cd4:     	mov	w0, #0x7f7fffff         ; =2139095039
+182851cd8:     	sub	x24, x29, #0xb0
+182851cdc:     	add	x1, sp, #0x98
+182851ce0:     	add	x2, sp, #0xa0
+182851ce4:     	add	x25, sp, #0xd0
+182851ce8:     	add	x26, sp, #0xc0
+182851cec:     	movi.2d	v22, #0000000000000000
+182851cf0:     	add	x8, x21, x21, lsl #3
+182851cf4:     	add	x23, x22, x8, lsl #5
+182851cf8:     	ldp	s11, s12, [x23, #0x20]
+182851cfc:     	fcvt	d5, s11
+182851d00:     	fcvt	d1, s12
+182851d04:     	ldp	s14, s10, [x23, #0x28]
+182851d08:     	fcvt	d2, s14
+182851d0c:     	fcvt	d6, s10
+182851d10:     	fcmp	s11, s12
+182851d14:     	fcsel	d3, d1, d5, gt
+182851d18:     	fcmp	d3, d2
+182851d1c:     	fcsel	d3, d2, d3, gt
+182851d20:     	fcmp	d3, d6
+182851d24:     	fcsel	d3, d6, d3, gt
+182851d28:     	fcmp	d23, d3
+182851d2c:     	b.mi	0x18285240c <_MeshTransformPoint+0x848>
+182851d30:     	ldp	s8, s13, [x23, #0x30]
+182851d34:     	fcvt	d7, s8
+182851d38:     	fcvt	d16, s13
+182851d3c:     	ldp	s25, s15, [x23, #0x38]
+182851d40:     	fcvt	d3, s25
+182851d44:     	fcvt	d4, s15
+182851d48:     	fcmp	s8, s13
+182851d4c:     	fcsel	d17, d16, d7, gt
+182851d50:     	fcmp	d17, d3
+182851d54:     	fcsel	d17, d3, d17, gt
+182851d58:     	fcmp	d17, d4
+182851d5c:     	fcsel	d17, d4, d17, gt
+182851d60:     	fcmp	d9, d17
+182851d64:     	b.mi	0x18285240c <_MeshTransformPoint+0x848>
+182851d68:     	fcmp	s11, s12
+182851d6c:     	fcsel	d5, d1, d5, mi
+182851d70:     	fcmp	d5, d2
+182851d74:     	fcsel	d5, d2, d5, mi
+182851d78:     	fcmp	d5, d6
+182851d7c:     	fcsel	d5, d6, d5, mi
+182851d80:     	fcmp	d23, d5
+182851d84:     	b.gt	0x18285240c <_MeshTransformPoint+0x848>
+182851d88:     	fcmp	s8, s13
+182851d8c:     	fcsel	d5, d16, d7, mi
+182851d90:     	fcmp	d5, d3
+182851d94:     	fcsel	d5, d3, d5, mi
+182851d98:     	fcmp	d5, d4
+182851d9c:     	fcsel	d5, d4, d5, mi
+182851da0:     	fcmp	d9, d5
+182851da4:     	b.gt	0x18285240c <_MeshTransformPoint+0x848>
+182851da8:     	add	x9, x13, x8, lsl #5
+182851dac:     	add	x10, x22, x8, lsl #5
+182851db0:     	add	x11, x14, x8, lsl #5
+182851db4:     	add	x8, x15, x8, lsl #5
+182851db8:     	ldr	q6, [x8]
+182851dbc:     	ldr	q5, [x11]
+182851dc0:     	stp	q5, q6, [x29, #-0xc0]
+182851dc4:     	ldr	q6, [x10]
+182851dc8:     	ldr	q5, [x9]
+182851dcc:     	stp	q5, q6, [sp, #0xc0]
+182851dd0:     	cmp	w20, #0x1
+182851dd4:     	b.eq	0x182851e34 <_MeshTransformPoint+0x270>
+182851dd8:     	mov	x8, #0x0                ; =0
+182851ddc:     	mov	w9, #0x1                ; =1
+182851de0:     	ldr	s5, [x27, x8, lsl #2]
+182851de4:     	fcvt	d6, s5
+182851de8:     	fsub	d6, d9, d6
+182851dec:     	ubfiz	x9, x9, #2, #32
+182851df0:     	ldr	s7, [x24, x9]
+182851df4:     	ldr	s16, [x24, x8, lsl #2]
+182851df8:     	fsub	s7, s7, s16
+182851dfc:     	fcvt	d7, s7
+182851e00:     	fcvt	d16, s16
+182851e04:     	fsub	d16, d23, d16
+182851e08:     	ldr	s17, [x27, x9]
+182851e0c:     	fsub	s5, s17, s5
+182851e10:     	fcvt	d5, s5
+182851e14:     	fnmul	d5, d5, d16
+182851e18:     	fmadd	d5, d6, d7, d5
+182851e1c:     	fcmp	d5, #0.0
+182851e20:     	b.mi	0x18285240c <_MeshTransformPoint+0x848>
+182851e24:     	eor	x9, x8, #0x2
+182851e28:     	add	x8, x8, #0x1
+182851e2c:     	cmp	x8, #0x4
+182851e30:     	b.ne	0x182851de0 <_MeshTransformPoint+0x21c>
+182851e34:     	mov	x8, #0x0                ; =0
+182851e38:     	mov	x9, #0x0                ; =0
+182851e3c:     	add	w10, w8, #0x1
+182851e40:     	and	x10, x10, #0x3
+182851e44:     	ldr	s5, [x27, x10, lsl #2]
+182851e48:     	ldr	s6, [x27, x8, lsl #2]
+182851e4c:     	fcmp	s5, s6
+182851e50:     	b.eq	0x182851ef8 <_MeshTransformPoint+0x334>
+182851e54:     	fcmp	s6, s5
+182851e58:     	fcsel	s7, s6, s5, mi
+182851e5c:     	fcvt	d7, s7
+182851e60:     	fcmp	d9, d7
+182851e64:     	b.lt	0x182851ef8 <_MeshTransformPoint+0x334>
+182851e68:     	fcmp	s6, s5
+182851e6c:     	fcsel	s7, s5, s6, mi
+182851e70:     	fcvt	d7, s7
+182851e74:     	fcmp	d9, d7
+182851e78:     	b.hi	0x182851ef8 <_MeshTransformPoint+0x334>
+182851e7c:     	fcvt	d7, s6
+182851e80:     	fsub	d7, d9, d7
+182851e84:     	fsub	s16, s5, s6
+182851e88:     	fabd	s5, s5, s6
+182851e8c:     	fcvt	d5, s5
+182851e90:     	fcvt	d6, s16
+182851e94:     	ldr	d16, [x28, #0x9f8]
+182851e98:     	fcmp	d5, d16
+182851e9c:     	ldr	d5, [x17, #0x3f8]
+182851ea0:     	fcsel	d5, d5, d6, mi
+182851ea4:     	fdiv	d5, d7, d5
+182851ea8:     	fcvt	s5, d5
+182851eac:     	ldr	s6, [x24, x8, lsl #2]
+182851eb0:     	fsub	s7, s24, s5
+182851eb4:     	ldr	s16, [x24, x10, lsl #2]
+182851eb8:     	fmul	s16, s16, s5
+182851ebc:     	fmadd	s6, s6, s7, s16
+182851ec0:     	str	s6, [x1, x9, lsl #2]
+182851ec4:     	add	x11, x2, x9, lsl #4
+182851ec8:     	add	x9, x9, #0x1
+182851ecc:     	ldr	s6, [x25, x8, lsl #2]
+182851ed0:     	ldr	s16, [x25, x10, lsl #2]
+182851ed4:     	fmul	s16, s16, s5
+182851ed8:     	fmadd	s6, s6, s7, s16
+182851edc:     	fcvt	d6, s6
+182851ee0:     	ldr	s16, [x26, x8, lsl #2]
+182851ee4:     	ldr	s17, [x26, x10, lsl #2]
+182851ee8:     	fmul	s5, s17, s5
+182851eec:     	fmadd	s5, s16, s7, s5
+182851ef0:     	fcvt	d5, s5
+182851ef4:     	stp	d6, d5, [x11]
+182851ef8:     	cmp	x8, #0x2
+182851efc:     	b.hi	0x182851f0c <_MeshTransformPoint+0x348>
+182851f00:     	add	x8, x8, #0x1
+182851f04:     	cmp	w9, #0x2
+182851f08:     	b.lt	0x182851e3c <_MeshTransformPoint+0x278>
+182851f0c:     	cmp	w9, #0x1
+182851f10:     	b.lt	0x18285240c <_MeshTransformPoint+0x848>
+182851f14:     	ldp	s6, s5, [sp, #0x98]
+182851f18:     	fmov	s0, #0.50000000
+182851f1c:     	fcmp	s5, s6
+182851f20:     	b.eq	0x182851f3c <_MeshTransformPoint+0x378>
+182851f24:     	fcvt	d0, s6
+182851f28:     	fsub	d0, d23, d0
+182851f2c:     	fsub	s5, s5, s6
+182851f30:     	fcvt	d5, s5
+182851f34:     	fdiv	d0, d0, d5
+182851f38:     	fcvt	s0, d0
+182851f3c:     	fsub	s5, s24, s0
+182851f40:     	fcvt	d5, s5
+182851f44:     	fcvt	d0, s0
+182851f48:     	ldp	d6, d7, [sp, #0xb0]
+182851f4c:     	fmul	d6, d6, d0
+182851f50:     	ldp	d16, d17, [sp, #0xa0]
+182851f54:     	fmadd	d6, d16, d5, d6
+182851f58:     	fmul	d0, d7, d0
+182851f5c:     	fmadd	d0, d17, d5, d0
+182851f60:     	cbz	w12, 0x182852558 <_MeshTransformPoint+0x994>
+182851f64:     	fcmp	d21, #0.0
+182851f68:     	stp	d0, d6, [sp, #0x78]
+182851f6c:     	stp	d21, d20, [sp, #0x68]
+182851f70:     	str	s22, [sp, #0x64]
+182851f74:     	str	d23, [sp, #0x58]
+182851f78:     	str	w12, [sp, #0x54]
+182851f7c:     	stp	x14, x13, [sp, #0x40]
+182851f80:     	str	x15, [sp, #0x38]
+182851f84:     	b.ne	0x18285200c <_MeshTransformPoint+0x448>
+182851f88:     	fcmp	d20, #0.0
+182851f8c:     	b.le	0x1828520a4 <_MeshTransformPoint+0x4e0>
+182851f90:     	fsub	d0, d9, d3
+182851f94:     	fcmp	s13, s25
+182851f98:     	cset	w8, eq
+182851f9c:     	fsub	s1, s13, s25
+182851fa0:     	fabd	s2, s13, s25
+182851fa4:     	fcvt	d2, s2
+182851fa8:     	ldr	d3, [x28, #0x9f8]
+182851fac:     	fcmp	d2, d3
+182851fb0:     	csinc	w9, w8, wzr, pl
+182851fb4:     	fcvt	d1, s1
+182851fb8:     	cmp	w9, #0x0
+182851fbc:     	ldr	d2, [x17, #0x3f8]
+182851fc0:     	fcsel	d1, d2, d1, ne
+182851fc4:     	fdiv	d0, d0, d1
+182851fc8:     	str	d0, [sp, #0x30]
+182851fcc:     	ldp	s4, s5, [x23]
+182851fd0:     	ldp	s1, s0, [x23, #0x8]
+182851fd4:     	stp	s1, s0, [sp, #0x20]
+182851fd8:     	fsub	s0, s5, s1
+182851fdc:     	fabd	s1, s25, s13
+182851fe0:     	fcvt	d1, s1
+182851fe4:     	fcmp	d1, d3
+182851fe8:     	ldp	s3, s6, [x23, #0x10]
+182851fec:     	ldp	s2, s1, [x23, #0x18]
+182851ff0:     	str	s1, [sp, #0x28]
+182851ff4:     	str	s2, [sp, #0x1c]
+182851ff8:     	fsub	s1, s6, s2
+182851ffc:     	fmul	s1, s1, s1
+182852000:     	fmadd	s0, s0, s0, s1
+182852004:     	fsub	s1, s25, s13
+182852008:     	b	0x18285211c <_MeshTransformPoint+0x558>
+18285200c:     	str	s25, [sp, #0x18]
+182852010:     	b.le	0x1828521dc <_MeshTransformPoint+0x618>
+182852014:     	fsub	d0, d23, d2
+182852018:     	fcmp	s10, s14
+18285201c:     	cset	w8, eq
+182852020:     	fsub	s1, s10, s14
+182852024:     	fabd	s2, s10, s14
+182852028:     	fcvt	d2, s2
+18285202c:     	ldr	d3, [x28, #0x9f8]
+182852030:     	fcmp	d2, d3
+182852034:     	csinc	w9, w8, wzr, pl
+182852038:     	fcvt	d1, s1
+18285203c:     	cmp	w9, #0x0
+182852040:     	ldr	d2, [x17, #0x3f8]
+182852044:     	fcsel	d1, d2, d1, ne
+182852048:     	fdiv	d0, d0, d1
+18285204c:     	str	d0, [sp, #0x30]
+182852050:     	ldp	s0, s7, [x23, #0x8]
+182852054:     	str	s0, [sp, #0x24]
+182852058:     	fsub	s0, s7, s0
+18285205c:     	ldp	s11, s5, [x23, #0x18]
+182852060:     	fsub	s1, s5, s11
+182852064:     	fmul	s1, s1, s1
+182852068:     	fmadd	s0, s0, s0, s1
+18285206c:     	fsqrt	s0, s0
+182852070:     	fsub	s1, s14, s10
+182852074:     	fabd	s2, s14, s10
+182852078:     	fcvt	d2, s2
+18285207c:     	fcmp	d2, d3
+182852080:     	csinc	w8, w8, wzr, pl
+182852084:     	cmp	w8, #0x0
+182852088:     	fmov	s2, w0
+18285208c:     	fcsel	s1, s2, s1, ne
+182852090:     	fdiv	s2, s0, s1
+182852094:     	ldp	s4, s10, [x23, #0x10]
+182852098:     	ldp	s6, s0, [x23]
+18285209c:     	stp	s0, s2, [sp, #0x28]
+1828520a0:     	b	0x18285226c <_MeshTransformPoint+0x6a8>
+1828520a4:     	fsub	d0, d9, d4
+1828520a8:     	fcmp	s8, s15
+1828520ac:     	cset	w8, eq
+1828520b0:     	fsub	s1, s8, s15
+1828520b4:     	fabd	s2, s8, s15
+1828520b8:     	fcvt	d2, s2
+1828520bc:     	ldr	d3, [x28, #0x9f8]
+1828520c0:     	fcmp	d2, d3
+1828520c4:     	csinc	w9, w8, wzr, pl
+1828520c8:     	fcvt	d1, s1
+1828520cc:     	cmp	w9, #0x0
+1828520d0:     	ldr	d2, [x17, #0x3f8]
+1828520d4:     	fcsel	d1, d2, d1, ne
+1828520d8:     	fdiv	d0, d0, d1
+1828520dc:     	str	d0, [sp, #0x30]
+1828520e0:     	ldp	s4, s5, [x23]
+1828520e4:     	ldp	s1, s0, [x23, #0x8]
+1828520e8:     	stp	s1, s0, [sp, #0x20]
+1828520ec:     	fsub	s0, s4, s0
+1828520f0:     	fabd	s1, s15, s8
+1828520f4:     	fcvt	d1, s1
+1828520f8:     	fcmp	d1, d3
+1828520fc:     	ldp	s3, s6, [x23, #0x10]
+182852100:     	ldp	s2, s1, [x23, #0x18]
+182852104:     	str	s2, [sp, #0x1c]
+182852108:     	str	s1, [sp, #0x28]
+18285210c:     	fsub	s1, s3, s1
+182852110:     	fmul	s1, s1, s1
+182852114:     	fmadd	s0, s0, s0, s1
+182852118:     	fsub	s1, s15, s8
+18285211c:     	csinc	w8, w8, wzr, pl
+182852120:     	cmp	w8, #0x0
+182852124:     	fmov	s2, w0
+182852128:     	fcsel	s1, s2, s1, ne
+18285212c:     	fsqrt	s0, s0
+182852130:     	fdiv	s0, s0, s1
+182852134:     	str	s0, [sp, #0x2c]
+182852138:     	mov	w23, #0x7f7fffff        ; =2139095039
+18285213c:     	stp	s5, s4, [sp, #0xc]
+182852140:     	stp	s6, s3, [sp, #0x14]
+182852144:     	fsub	s0, s6, s3
+182852148:     	fsub	s1, s5, s4
+18285214c:     	bl	0x18807b510 <_objc_msgSend$zeroingContainer+0x537cc90>
+182852150:     	ldp	s13, s8, [sp, #0x1c]
+182852154:     	ldp	s15, s1, [sp, #0x24]
+182852158:     	fsub	s2, s13, s1
+18285215c:     	str	s0, [sp, #0x90]
+182852160:     	fsub	s1, s8, s15
+182852164:     	mov.16b	v0, v2
+182852168:     	bl	0x18807b510 <_objc_msgSend$zeroingContainer+0x537cc90>
+18285216c:     	ldp	s2, s1, [sp, #0xc]
+182852170:     	fsub	s1, s1, s2
+182852174:     	str	s0, [sp, #0x8c]
+182852178:     	ldp	s2, s0, [sp, #0x14]
+18285217c:     	fsub	s0, s0, s2
+182852180:     	fmul	s0, s0, s0
+182852184:     	fmadd	s0, s1, s1, s0
+182852188:     	fsqrt	s0, s0
+18285218c:     	fabd	s1, s12, s11
+182852190:     	fcvt	d1, s1
+182852194:     	ldr	d2, [x28, #0x9f8]
+182852198:     	fcmp	d1, d2
+18285219c:     	fccmp	s12, s11, #0x4, pl
+1828521a0:     	fsub	s1, s12, s11
+1828521a4:     	fmov	s2, w23
+1828521a8:     	fcsel	s1, s2, s1, eq
+1828521ac:     	fdiv	s1, s0, s1
+1828521b0:     	fsub	s0, s15, s8
+1828521b4:     	mov.16b	v8, v1
+1828521b8:     	ldr	s1, [sp, #0x28]
+1828521bc:     	fsub	s1, s1, s13
+1828521c0:     	fmul	s1, s1, s1
+1828521c4:     	fmadd	s0, s0, s0, s1
+1828521c8:     	fsqrt	s0, s0
+1828521cc:     	fcmp	s14, s10
+1828521d0:     	cset	w8, eq
+1828521d4:     	fsub	s1, s14, s10
+1828521d8:     	b	0x18285230c <_MeshTransformPoint+0x748>
+1828521dc:     	fsub	d0, d23, d1
+1828521e0:     	fcmp	s11, s12
+1828521e4:     	cset	w8, eq
+1828521e8:     	fsub	s1, s11, s12
+1828521ec:     	fabd	s2, s11, s12
+1828521f0:     	fcvt	d2, s2
+1828521f4:     	ldr	d3, [x28, #0x9f8]
+1828521f8:     	fcmp	d2, d3
+1828521fc:     	csinc	w9, w8, wzr, pl
+182852200:     	fcvt	d1, s1
+182852204:     	cmp	w9, #0x0
+182852208:     	ldr	d2, [x17, #0x3f8]
+18285220c:     	fcsel	d1, d2, d1, ne
+182852210:     	fdiv	d0, d0, d1
+182852214:     	str	d0, [sp, #0x30]
+182852218:     	ldp	s6, s0, [x23]
+18285221c:     	str	s0, [sp, #0x28]
+182852220:     	fsub	s0, s6, s0
+182852224:     	ldp	s4, s10, [x23, #0x10]
+182852228:     	fsub	s1, s4, s10
+18285222c:     	fmul	s1, s1, s1
+182852230:     	fmadd	s0, s0, s0, s1
+182852234:     	fsqrt	s0, s0
+182852238:     	fsub	s1, s12, s11
+18285223c:     	fabd	s2, s12, s11
+182852240:     	fcvt	d2, s2
+182852244:     	fcmp	d2, d3
+182852248:     	csinc	w8, w8, wzr, pl
+18285224c:     	cmp	w8, #0x0
+182852250:     	fmov	s2, w0
+182852254:     	fcsel	s1, s2, s1, ne
+182852258:     	fdiv	s0, s0, s1
+18285225c:     	str	s0, [sp, #0x2c]
+182852260:     	ldp	s11, s5, [x23, #0x18]
+182852264:     	ldp	s0, s7, [x23, #0x8]
+182852268:     	str	s0, [sp, #0x24]
+18285226c:     	mov	w23, #0x7f7fffff        ; =2139095039
+182852270:     	stp	s5, s4, [sp, #0x10]
+182852274:     	stp	s11, s10, [sp, #0x1c]
+182852278:     	fsub	s0, s5, s4
+18285227c:     	fsub	s1, s7, s6
+182852280:     	mov.16b	v12, v6
+182852284:     	mov.16b	v14, v7
+182852288:     	bl	0x18807b510 <_objc_msgSend$zeroingContainer+0x537cc90>
+18285228c:     	fsub	s2, s11, s10
+182852290:     	str	s0, [sp, #0x90]
+182852294:     	ldp	s11, s10, [sp, #0x24]
+182852298:     	fsub	s1, s11, s10
+18285229c:     	mov.16b	v0, v2
+1828522a0:     	bl	0x18807b510 <_objc_msgSend$zeroingContainer+0x537cc90>
+1828522a4:     	fsub	s1, s12, s14
+1828522a8:     	str	s0, [sp, #0x8c]
+1828522ac:     	ldp	s2, s0, [sp, #0x10]
+1828522b0:     	fsub	s0, s0, s2
+1828522b4:     	fmul	s0, s0, s0
+1828522b8:     	fmadd	s0, s1, s1, s0
+1828522bc:     	fsqrt	s0, s0
+1828522c0:     	fabd	s1, s15, s8
+1828522c4:     	fcvt	d1, s1
+1828522c8:     	ldr	d2, [x28, #0x9f8]
+1828522cc:     	fcmp	d1, d2
+1828522d0:     	fccmp	s15, s8, #0x4, pl
+1828522d4:     	fsub	s1, s15, s8
+1828522d8:     	fmov	s2, w23
+1828522dc:     	fcsel	s1, s2, s1, eq
+1828522e0:     	fdiv	s8, s0, s1
+1828522e4:     	fsub	s0, s10, s11
+1828522e8:     	ldp	s2, s1, [sp, #0x1c]
+1828522ec:     	fsub	s1, s1, s2
+1828522f0:     	fmul	s1, s1, s1
+1828522f4:     	fmadd	s0, s0, s0, s1
+1828522f8:     	fsqrt	s0, s0
+1828522fc:     	ldr	s1, [sp, #0x18]
+182852300:     	fcmp	s1, s13
+182852304:     	cset	w8, eq
+182852308:     	fsub	s1, s1, s13
+18285230c:     	mov	w9, #0x7f7fffff         ; =2139095039
+182852310:     	ldr	d4, [sp, #0x30]
+182852314:     	ldr	s13, [sp, #0x2c]
+182852318:     	fabs	s2, s1
+18285231c:     	fcvt	d2, s2
+182852320:     	ldr	d3, [x28, #0x9f8]
+182852324:     	fcmp	d2, d3
+182852328:     	csinc	w8, w8, wzr, pl
+18285232c:     	cmp	w8, #0x0
+182852330:     	fmov	s2, w9
+182852334:     	fcsel	s1, s2, s1, ne
+182852338:     	fdiv	s10, s0, s1
+18285233c:     	fcvt	s11, d4
+182852340:     	add	x0, sp, #0x90
+182852344:     	add	x1, sp, #0x8c
+182852348:     	bl	0x1828526f8 <_recontextualizeAngles>
+18285234c:     	fmov	s1, #1.00000000
+182852350:     	fsub	s12, s1, s11
+182852354:     	ldp	s1, s0, [sp, #0x8c]
+182852358:     	fmul	s1, s12, s1
+18285235c:     	fmadd	s0, s11, s0, s1
+182852360:     	str	s0, [sp, #0x90]
+182852364:     	add	x0, sp, #0x90
+182852368:     	add	x1, sp, #0x94
+18285236c:     	bl	0x1828526f8 <_recontextualizeAngles>
+182852370:     	fmov	s24, #1.00000000
+182852374:     	ldp	s0, s1, [sp, #0x90]
+182852378:     	fadd	s0, s0, s1
+18285237c:     	str	s0, [sp, #0x94]
+182852380:     	fmul	s1, s8, s11
+182852384:     	fmadd	s1, s12, s10, s1
+182852388:     	fcmp	s1, s24
+18285238c:     	fccmp	s13, s24, #0x0, mi
+182852390:     	b.mi	0x1828523cc <_MeshTransformPoint+0x808>
+182852394:     	fcmp	s1, s24
+182852398:     	ldp	d19, d18, [sp, #0x78]
+18285239c:     	ldp	d21, d20, [sp, #0x68]
+1828523a0:     	ldr	s22, [sp, #0x64]
+1828523a4:     	ldr	d23, [sp, #0x58]
+1828523a8:     	ldr	w12, [sp, #0x54]
+1828523ac:     	ldp	x14, x13, [sp, #0x40]
+1828523b0:     	ldr	x15, [sp, #0x38]
+1828523b4:     	adrp	x17, 0x182c2b000 <_type_layout_string 7PKGCore24WindowInteractionSessionC11OutputEventO23CommitDragMovementStateV+0x30>
+1828523b8:     	add	x1, sp, #0x98
+1828523bc:     	add	x2, sp, #0xa0
+1828523c0:     	b.mi	0x182852400 <_MeshTransformPoint+0x83c>
+1828523c4:     	fminnm	s1, s13, s24
+1828523c8:     	b	0x182852400 <_MeshTransformPoint+0x83c>
+1828523cc:     	fmov	s2, #0.50000000
+1828523d0:     	fmul	s1, s1, s2
+1828523d4:     	fmadd	s1, s13, s2, s1
+1828523d8:     	ldp	d19, d18, [sp, #0x78]
+1828523dc:     	ldp	d21, d20, [sp, #0x68]
+1828523e0:     	ldr	s22, [sp, #0x64]
+1828523e4:     	ldr	d23, [sp, #0x58]
+1828523e8:     	ldr	w12, [sp, #0x54]
+1828523ec:     	ldp	x14, x13, [sp, #0x40]
+1828523f0:     	ldr	x15, [sp, #0x38]
+1828523f4:     	adrp	x17, 0x182c2b000 <_type_layout_string 7PKGCore24WindowInteractionSessionC11OutputEventO23CommitDragMovementStateV+0x30>
+1828523f8:     	add	x1, sp, #0x98
+1828523fc:     	add	x2, sp, #0xa0
+182852400:     	add	w19, w19, #0x1
+182852404:     	fadd	s22, s22, s1
+182852408:     	mov	w0, #0x7f7fffff         ; =2139095039
+18285240c:     	add	x21, x21, #0x1
+182852410:     	cmp	x21, x20
+182852414:     	b.ne	0x182851cf0 <_MeshTransformPoint+0x12c>
+182852418:     	cbz	w19, 0x182852508 <_MeshTransformPoint+0x944>
+18285241c:     	scvtf	s2, w19
+182852420:     	fdiv	s1, s22, s2
+182852424:     	fcmp	s22, #0.0
+182852428:     	fmov	s3, #1.00000000
+18285242c:     	fcsel	s1, s3, s1, eq
+182852430:     	fcmp	d20, #0.0
+182852434:     	b.eq	0x182852454 <_MeshTransformPoint+0x890>
+182852438:     	fcmp	d21, #0.0
+18285243c:     	b.eq	0x182852454 <_MeshTransformPoint+0x890>
+182852440:     	fmul	d3, d21, d21
+182852444:     	fmadd	d3, d20, d20, d3
+182852448:     	fcvt	s3, d3
+18285244c:     	fsqrt	s8, s3
+182852450:     	b	0x182852484 <_MeshTransformPoint+0x8c0>
+182852454:     	fcmp	d20, #0.0
+182852458:     	b.eq	0x18285246c <_MeshTransformPoint+0x8a8>
+18285245c:     	fcmp	d21, #0.0
+182852460:     	b.ne	0x18285246c <_MeshTransformPoint+0x8a8>
+182852464:     	fcvt	s8, d20
+182852468:     	b	0x182852484 <_MeshTransformPoint+0x8c0>
+18285246c:     	fcmp	d21, #0.0
+182852470:     	movi.2d	v3, #0000000000000000
+182852474:     	fccmp	d20, d3, #0x0, ne
+182852478:     	fcvt	s3, d21
+18285247c:     	movi.2d	v4, #0000000000000000
+182852480:     	fcsel	s8, s3, s4, eq
+182852484:     	fcmp	d20, #0.0
+182852488:     	b.ne	0x1828524a0 <_MeshTransformPoint+0x8dc>
+18285248c:     	fcmp	d21, #0.0
+182852490:     	b.ne	0x1828524a0 <_MeshTransformPoint+0x8dc>
+182852494:     	mov.16b	v23, v18
+182852498:     	mov.16b	v9, v19
+18285249c:     	b	0x182852508 <_MeshTransformPoint+0x944>
+1828524a0:     	fdiv	s0, s0, s2
+1828524a4:     	fmov	s2, #1.00000000
+1828524a8:     	mov.16b	v10, v19
+1828524ac:     	mov.16b	v9, v18
+1828524b0:     	fcmp	s1, s2
+1828524b4:     	b.pl	0x1828524ec <_MeshTransformPoint+0x928>
+1828524b8:     	adrp	x8, 0x182c2d000 <_type_layout_string 7PKGCore24WindowInteractionSessionC11OutputEventO24BeginTiledSpaceDragStateV+0x1fa8>
+1828524bc:     	ldr	s2, [x8, #0x8ec]
+1828524c0:     	adrp	x8, 0x182c2d000 <_type_layout_string 7PKGCore24WindowInteractionSessionC11OutputEventO24BeginTiledSpaceDragStateV+0x1fa8>
+1828524c4:     	ldr	s3, [x8, #0x8f0]
+1828524c8:     	fmadd	s2, s1, s3, s2
+1828524cc:     	fsqrt	s2, s2
+1828524d0:     	adrp	x8, 0x182c2d000 <_type_layout_string 7PKGCore24WindowInteractionSessionC11OutputEventO24BeginTiledSpaceDragStateV+0x1fa8>
+1828524d4:     	ldr	s3, [x8, #0x874]
+1828524d8:     	fcmp	s1, s3
+1828524dc:     	fcsel	s1, s2, s1, gt
+1828524e0:     	fcmp	s1, s3
+1828524e4:     	fcsel	s1, s3, s1, mi
+1828524e8:     	fmul	s8, s1, s8
+1828524ec:     	bl	0x18807b430 <_objc_msgSend$zeroingContainer+0x537cbb0>
+1828524f0:     	fmul	s1, s1, s8
+1828524f4:     	fcvt	d1, s1
+1828524f8:     	fmul	s0, s0, s8
+1828524fc:     	fcvt	d0, s0
+182852500:     	fadd	d23, d9, d1
+182852504:     	fadd	d9, d10, d0
+182852508:     	ldur	x8, [x29, #-0xa0]
+18285250c:     	adrp	x9, 0x1e01c8000 <_objc_msgSend$zeroingContainer+0x5d4c9780>
+182852510:     	ldr	x9, [x9, #0x8a8]
+182852514:     	ldr	x9, [x9]
+182852518:     	cmp	x9, x8
+18285251c:     	b.ne	0x1828526f4 <_MeshTransformPoint+0xb30>
+182852520:     	mov.16b	v0, v23
+182852524:     	mov.16b	v1, v9
+182852528:     	ldp	x29, x30, [sp, #0x1a0]
+18285252c:     	ldp	x20, x19, [sp, #0x190]
+182852530:     	ldp	x22, x21, [sp, #0x180]
+182852534:     	ldp	x24, x23, [sp, #0x170]
+182852538:     	ldp	x26, x25, [sp, #0x160]
+18285253c:     	ldp	x28, x27, [sp, #0x150]
+182852540:     	ldp	d9, d8, [sp, #0x140]
+182852544:     	ldp	d11, d10, [sp, #0x130]
+182852548:     	ldp	d13, d12, [sp, #0x120]
+18285254c:     	ldp	d15, d14, [sp, #0x110]
+182852550:     	add	sp, sp, #0x1b0
+182852554:     	retab
+182852558:     	mov.16b	v15, v22
+18285255c:     	mov.16b	v12, v0
+182852560:     	mov.16b	v11, v6
+182852564:     	fdiv	d0, d21, d20
+182852568:     	fabs	d0, d0
+18285256c:     	mov.16b	v13, v20
+182852570:     	mov.16b	v14, v21
+182852574:     	bl	0x18807b4f0 <_objc_msgSend$zeroingContainer+0x537cc70>
+182852578:     	mov.16b	v2, v14
+18285257c:     	fcvt	s0, d0
+182852580:     	fcmp	d13, #0.0
+182852584:     	cset	w8, mi
+182852588:     	fcmp	d14, #0.0
+18285258c:     	csel	w19, wzr, w8, pl
+182852590:     	tbz	w19, #0x0, 0x1828525a0 <_MeshTransformPoint+0x9dc>
+182852594:     	mov	w21, #0x0               ; =0
+182852598:     	mov	w20, #0x0               ; =0
+18285259c:     	b	0x1828525bc <_MeshTransformPoint+0x9f8>
+1828525a0:     	fcmp	d13, #0.0
+1828525a4:     	cset	w8, mi
+1828525a8:     	cset	w9, gt
+1828525ac:     	fcmp	d2, #0.0
+1828525b0:     	csel	w21, wzr, w8, le
+1828525b4:     	bic	w8, w9, w21
+1828525b8:     	csel	w20, wzr, w8, pl
+1828525bc:     	fcvt	d9, s0
+1828525c0:     	adrp	x8, 0x182c2b000 <_type_layout_string 7PKGCore24WindowInteractionSessionC11OutputEventO23CommitDragMovementStateV+0x30>
+1828525c4:     	ldr	d10, [x8, #0xa00]
+1828525c8:     	fcmp	d2, #0.0
+1828525cc:     	b.le	0x1828525e0 <_MeshTransformPoint+0xa1c>
+1828525d0:     	ldp	s0, s1, [x23, #0x18]
+1828525d4:     	fsub	s0, s0, s1
+1828525d8:     	ldp	s1, s2, [x23, #0x8]
+1828525dc:     	b	0x1828525ec <_MeshTransformPoint+0xa28>
+1828525e0:     	ldp	s1, s0, [x23, #0x10]
+1828525e4:     	fsub	s0, s0, s1
+1828525e8:     	ldp	s2, s1, [x23]
+1828525ec:     	fsub	s1, s1, s2
+1828525f0:     	bl	0x18807b510 <_objc_msgSend$zeroingContainer+0x537cc90>
+1828525f4:     	mov.16b	v8, v0
+1828525f8:     	fdiv	d9, d9, d10
+1828525fc:     	str	s0, [sp, #0x8c]
+182852600:     	fcmp	d13, #0.0
+182852604:     	b.le	0x18285261c <_MeshTransformPoint+0xa58>
+182852608:     	ldp	s1, s0, [x23, #0x14]
+18285260c:     	fsub	s0, s0, s1
+182852610:     	ldp	s2, s1, [x23, #0x4]
+182852614:     	fsub	s1, s1, s2
+182852618:     	b	0x182852630 <_MeshTransformPoint+0xa6c>
+18285261c:     	ldr	s0, [x23, #0x1c]
+182852620:     	ldp	s2, s1, [x23, #0xc]
+182852624:     	fsub	s0, s0, s1
+182852628:     	ldr	s1, [x23]
+18285262c:     	fsub	s1, s2, s1
+182852630:     	bl	0x18807b510 <_objc_msgSend$zeroingContainer+0x537cc90>
+182852634:     	fcvt	s9, d9
+182852638:     	str	s0, [sp, #0x90]
+18285263c:     	orr	w8, w21, w20
+182852640:     	adrp	x22, 0x182c2b000 <_type_layout_string 7PKGCore24WindowInteractionSessionC11OutputEventO23CommitDragMovementStateV+0x30>
+182852644:     	cmp	w8, #0x1
+182852648:     	b.ne	0x182852664 <_MeshTransformPoint+0xaa0>
+18285264c:     	fcvt	d0, s0
+182852650:     	ldr	d1, [x22, #0x148]
+182852654:     	fsub	d0, d1, d0
+182852658:     	fcvt	s1, d0
+18285265c:     	fneg	s0, s8
+182852660:     	stp	s0, s1, [sp, #0x8c]
+182852664:     	add	x0, sp, #0x90
+182852668:     	add	x1, sp, #0x8c
+18285266c:     	bl	0x1828526f8 <_recontextualizeAngles>
+182852670:     	ldp	s1, s0, [sp, #0x8c]
+182852674:     	fmov	s2, #1.00000000
+182852678:     	fsub	s2, s2, s9
+18285267c:     	fmul	s1, s2, s1
+182852680:     	fmadd	s0, s0, s9, s1
+182852684:     	cbz	w21, 0x1828526b0 <_MeshTransformPoint+0xaec>
+182852688:     	fcvt	d0, s0
+18285268c:     	ldr	d1, [x22, #0x148]
+182852690:     	fsub	d0, d1, d0
+182852694:     	fcvt	s0, d0
+182852698:     	mov.16b	v18, v11
+18285269c:     	mov.16b	v19, v12
+1828526a0:     	mov.16b	v20, v13
+1828526a4:     	mov.16b	v21, v14
+1828526a8:     	mov.16b	v22, v15
+1828526ac:     	b	0x1828526ec <_MeshTransformPoint+0xb28>
+1828526b0:     	mov.16b	v18, v11
+1828526b4:     	mov.16b	v19, v12
+1828526b8:     	mov.16b	v20, v13
+1828526bc:     	mov.16b	v21, v14
+1828526c0:     	mov.16b	v22, v15
+1828526c4:     	cbz	w19, 0x1828526e0 <_MeshTransformPoint+0xb1c>
+1828526c8:     	fcvt	d0, s0
+1828526cc:     	adrp	x8, 0x182c2b000 <_type_layout_string 7PKGCore24WindowInteractionSessionC11OutputEventO23CommitDragMovementStateV+0x30>
+1828526d0:     	ldr	d1, [x8, #0x280]
+1828526d4:     	fadd	d0, d0, d1
+1828526d8:     	fcvt	s0, d0
+1828526dc:     	b	0x1828526ec <_MeshTransformPoint+0xb28>
+1828526e0:     	fneg	s1, s0
+1828526e4:     	cmp	w20, #0x0
+1828526e8:     	fcsel	s0, s1, s0, ne
+1828526ec:     	mov	w19, #0x1               ; =1
+1828526f0:     	b	0x18285241c <_MeshTransformPoint+0x858>
+1828526f4:     	bl	0x18806c140 <_objc_msgSend$zeroingContainer+0x536d8c0>
+
+== 26B118 disassembly (extracted Binaries/SkyLight) ==
+0000000182851bc4 <_MeshTransformPoint>:
+182851bc4:     	pacibsp
+182851bc8:     	sub	sp, sp, #0x1b0
+182851bcc:     	stp	d15, d14, [sp, #0x110]
+182851bd0:     	stp	d13, d12, [sp, #0x120]
+182851bd4:     	stp	d11, d10, [sp, #0x130]
+182851bd8:     	stp	d9, d8, [sp, #0x140]
+182851bdc:     	stp	x28, x27, [sp, #0x150]
+182851be0:     	stp	x26, x25, [sp, #0x160]
+182851be4:     	stp	x24, x23, [sp, #0x170]
+182851be8:     	stp	x22, x21, [sp, #0x180]
+182851bec:     	stp	x20, x19, [sp, #0x190]
+182851bf0:     	stp	x29, x30, [sp, #0x1a0]
+182851bf4:     	add	x29, sp, #0x1a0
+182851bf8:     	adrp	x8, 0x1e01c4000 <_objc_msgSend$zeroingContainer+0x5d4c5760>
+182851bfc:     	ldr	x8, [x8, #0x920]
+182851c00:     	ldr	x8, [x8]
+182851c04:     	stur	x8, [x29, #-0xa0]
+182851c08:     	movi.2d	v2, #0xffffffffffffffff
+182851c0c:     	stp	q2, q2, [sp, #0xa0]
+182851c10:     	adrp	x8, 0x1e015c000 <_objc_msgSend$zeroingContainer+0x5d45d760>
+182851c14:     	ldr	x8, [x8, #0xdc0]
+182851c18:     	ldp	d18, d19, [x8]
+182851c1c:     	movi	d2, #0xffffffffffffffff
+182851c20:     	str	d2, [sp, #0x98]
+182851c24:     	str	wzr, [sp, #0x94]
+182851c28:     	ldr	s2, [x0, #0xc]
+182851c2c:     	fcvt	d23, s2
+182851c30:     	fcmp	d0, d23
+182851c34:     	b.pl	0x182851c40 <_MeshTransformPoint+0x7c>
+182851c38:     	fsub	d20, d0, d23
+182851c3c:     	b	0x182851c5c <_MeshTransformPoint+0x98>
+182851c40:     	ldr	s2, [x0, #0x14]
+182851c44:     	fcvt	d2, s2
+182851c48:     	movi.2d	v3, #0000000000000000
+182851c4c:     	fcmp	d0, d2
+182851c50:     	fsub	d4, d0, d2
+182851c54:     	fcsel	d20, d3, d4, le
+182851c58:     	fcsel	d23, d0, d2, le
+182851c5c:     	ldr	s0, [x0, #0x10]
+182851c60:     	fcvt	d9, s0
+182851c64:     	fcmp	d1, d9
+182851c68:     	b.mi	0x182851c7c <_MeshTransformPoint+0xb8>
+182851c6c:     	ldr	s0, [x0, #0x18]
+182851c70:     	fcvt	d9, s0
+182851c74:     	fcmp	d1, d9
+182851c78:     	b.le	0x182851c84 <_MeshTransformPoint+0xc0>
+182851c7c:     	fsub	d21, d1, d9
+182851c80:     	b	0x182851c8c <_MeshTransformPoint+0xc8>
+182851c84:     	movi.2d	v21, #0000000000000000
+182851c88:     	mov.16b	v9, v1
+182851c8c:     	ldr	w20, [x0]
+182851c90:     	cmp	w20, #0x1
+182851c94:     	b.lt	0x182852508 <_MeshTransformPoint+0x944>
+182851c98:     	mov	x21, #0x0               ; =0
+182851c9c:     	mov	w19, #0x0               ; =0
+182851ca0:     	add	x22, x0, #0x20
+182851ca4:     	fcmp	d20, #0.0
+182851ca8:     	cset	w8, eq
+182851cac:     	fcmp	d21, #0.0
+182851cb0:     	csinc	w12, w8, wzr, ne
+182851cb4:     	add	x13, x0, #0x30
+182851cb8:     	add	x14, x0, #0x50
+182851cbc:     	add	x15, x0, #0x40
+182851cc0:     	movi.2d	v0, #0000000000000000
+182851cc4:     	sub	x27, x29, #0xc0
+182851cc8:     	fmov	s24, #1.00000000
+182851ccc:     	adrp	x28, 0x182c2b000 <_type_layout_string 7PKGCore24WindowInteractionSessionC11OutputEventO23CommitDragMovementStateV+0x10>
+182851cd0:     	adrp	x17, 0x182c2b000 <_type_layout_string 7PKGCore24WindowInteractionSessionC11OutputEventO23CommitDragMovementStateV+0x10>
+182851cd4:     	mov	w0, #0x7f7fffff         ; =2139095039
+182851cd8:     	sub	x24, x29, #0xb0
+182851cdc:     	add	x1, sp, #0x98
+182851ce0:     	add	x2, sp, #0xa0
+182851ce4:     	add	x25, sp, #0xd0
+182851ce8:     	add	x26, sp, #0xc0
+182851cec:     	movi.2d	v22, #0000000000000000
+182851cf0:     	add	x8, x21, x21, lsl #3
+182851cf4:     	add	x23, x22, x8, lsl #5
+182851cf8:     	ldp	s11, s12, [x23, #0x20]
+182851cfc:     	fcvt	d5, s11
+182851d00:     	fcvt	d1, s12
+182851d04:     	ldp	s14, s10, [x23, #0x28]
+182851d08:     	fcvt	d2, s14
+182851d0c:     	fcvt	d6, s10
+182851d10:     	fcmp	s11, s12
+182851d14:     	fcsel	d3, d1, d5, gt
+182851d18:     	fcmp	d3, d2
+182851d1c:     	fcsel	d3, d2, d3, gt
+182851d20:     	fcmp	d3, d6
+182851d24:     	fcsel	d3, d6, d3, gt
+182851d28:     	fcmp	d23, d3
+182851d2c:     	b.mi	0x18285240c <_MeshTransformPoint+0x848>
+182851d30:     	ldp	s8, s13, [x23, #0x30]
+182851d34:     	fcvt	d7, s8
+182851d38:     	fcvt	d16, s13
+182851d3c:     	ldp	s25, s15, [x23, #0x38]
+182851d40:     	fcvt	d3, s25
+182851d44:     	fcvt	d4, s15
+182851d48:     	fcmp	s8, s13
+182851d4c:     	fcsel	d17, d16, d7, gt
+182851d50:     	fcmp	d17, d3
+182851d54:     	fcsel	d17, d3, d17, gt
+182851d58:     	fcmp	d17, d4
+182851d5c:     	fcsel	d17, d4, d17, gt
+182851d60:     	fcmp	d9, d17
+182851d64:     	b.mi	0x18285240c <_MeshTransformPoint+0x848>
+182851d68:     	fcmp	s11, s12
+182851d6c:     	fcsel	d5, d1, d5, mi
+182851d70:     	fcmp	d5, d2
+182851d74:     	fcsel	d5, d2, d5, mi
+182851d78:     	fcmp	d5, d6
+182851d7c:     	fcsel	d5, d6, d5, mi
+182851d80:     	fcmp	d23, d5
+182851d84:     	b.gt	0x18285240c <_MeshTransformPoint+0x848>
+182851d88:     	fcmp	s8, s13
+182851d8c:     	fcsel	d5, d16, d7, mi
+182851d90:     	fcmp	d5, d3
+182851d94:     	fcsel	d5, d3, d5, mi
+182851d98:     	fcmp	d5, d4
+182851d9c:     	fcsel	d5, d4, d5, mi
+182851da0:     	fcmp	d9, d5
+182851da4:     	b.gt	0x18285240c <_MeshTransformPoint+0x848>
+182851da8:     	add	x9, x13, x8, lsl #5
+182851dac:     	add	x10, x22, x8, lsl #5
+182851db0:     	add	x11, x14, x8, lsl #5
+182851db4:     	add	x8, x15, x8, lsl #5
+182851db8:     	ldr	q6, [x8]
+182851dbc:     	ldr	q5, [x11]
+182851dc0:     	stp	q5, q6, [x29, #-0xc0]
+182851dc4:     	ldr	q6, [x10]
+182851dc8:     	ldr	q5, [x9]
+182851dcc:     	stp	q5, q6, [sp, #0xc0]
+182851dd0:     	cmp	w20, #0x1
+182851dd4:     	b.eq	0x182851e34 <_MeshTransformPoint+0x270>
+182851dd8:     	mov	x8, #0x0                ; =0
+182851ddc:     	mov	w9, #0x1                ; =1
+182851de0:     	ldr	s5, [x27, x8, lsl #2]
+182851de4:     	fcvt	d6, s5
+182851de8:     	fsub	d6, d9, d6
+182851dec:     	ubfiz	x9, x9, #2, #32
+182851df0:     	ldr	s7, [x24, x9]
+182851df4:     	ldr	s16, [x24, x8, lsl #2]
+182851df8:     	fsub	s7, s7, s16
+182851dfc:     	fcvt	d7, s7
+182851e00:     	fcvt	d16, s16
+182851e04:     	fsub	d16, d23, d16
+182851e08:     	ldr	s17, [x27, x9]
+182851e0c:     	fsub	s5, s17, s5
+182851e10:     	fcvt	d5, s5
+182851e14:     	fnmul	d5, d5, d16
+182851e18:     	fmadd	d5, d6, d7, d5
+182851e1c:     	fcmp	d5, #0.0
+182851e20:     	b.mi	0x18285240c <_MeshTransformPoint+0x848>
+182851e24:     	eor	x9, x8, #0x2
+182851e28:     	add	x8, x8, #0x1
+182851e2c:     	cmp	x8, #0x4
+182851e30:     	b.ne	0x182851de0 <_MeshTransformPoint+0x21c>
+182851e34:     	mov	x8, #0x0                ; =0
+182851e38:     	mov	x9, #0x0                ; =0
+182851e3c:     	add	w10, w8, #0x1
+182851e40:     	and	x10, x10, #0x3
+182851e44:     	ldr	s5, [x27, x10, lsl #2]
+182851e48:     	ldr	s6, [x27, x8, lsl #2]
+182851e4c:     	fcmp	s5, s6
+182851e50:     	b.eq	0x182851ef8 <_MeshTransformPoint+0x334>
+182851e54:     	fcmp	s6, s5
+182851e58:     	fcsel	s7, s6, s5, mi
+182851e5c:     	fcvt	d7, s7
+182851e60:     	fcmp	d9, d7
+182851e64:     	b.lt	0x182851ef8 <_MeshTransformPoint+0x334>
+182851e68:     	fcmp	s6, s5
+182851e6c:     	fcsel	s7, s5, s6, mi
+182851e70:     	fcvt	d7, s7
+182851e74:     	fcmp	d9, d7
+182851e78:     	b.hi	0x182851ef8 <_MeshTransformPoint+0x334>
+182851e7c:     	fcvt	d7, s6
+182851e80:     	fsub	d7, d9, d7
+182851e84:     	fsub	s16, s5, s6
+182851e88:     	fabd	s5, s5, s6
+182851e8c:     	fcvt	d5, s5
+182851e90:     	fcvt	d6, s16
+182851e94:     	ldr	d16, [x28, #0xa18]
+182851e98:     	fcmp	d5, d16
+182851e9c:     	ldr	d5, [x17, #0x418]
+182851ea0:     	fcsel	d5, d5, d6, mi
+182851ea4:     	fdiv	d5, d7, d5
+182851ea8:     	fcvt	s5, d5
+182851eac:     	ldr	s6, [x24, x8, lsl #2]
+182851eb0:     	fsub	s7, s24, s5
+182851eb4:     	ldr	s16, [x24, x10, lsl #2]
+182851eb8:     	fmul	s16, s16, s5
+182851ebc:     	fmadd	s6, s6, s7, s16
+182851ec0:     	str	s6, [x1, x9, lsl #2]
+182851ec4:     	add	x11, x2, x9, lsl #4
+182851ec8:     	add	x9, x9, #0x1
+182851ecc:     	ldr	s6, [x25, x8, lsl #2]
+182851ed0:     	ldr	s16, [x25, x10, lsl #2]
+182851ed4:     	fmul	s16, s16, s5
+182851ed8:     	fmadd	s6, s6, s7, s16
+182851edc:     	fcvt	d6, s6
+182851ee0:     	ldr	s16, [x26, x8, lsl #2]
+182851ee4:     	ldr	s17, [x26, x10, lsl #2]
+182851ee8:     	fmul	s5, s17, s5
+182851eec:     	fmadd	s5, s16, s7, s5
+182851ef0:     	fcvt	d5, s5
+182851ef4:     	stp	d6, d5, [x11]
+182851ef8:     	cmp	x8, #0x2
+182851efc:     	b.hi	0x182851f0c <_MeshTransformPoint+0x348>
+182851f00:     	add	x8, x8, #0x1
+182851f04:     	cmp	w9, #0x2
+182851f08:     	b.lt	0x182851e3c <_MeshTransformPoint+0x278>
+182851f0c:     	cmp	w9, #0x1
+182851f10:     	b.lt	0x18285240c <_MeshTransformPoint+0x848>
+182851f14:     	ldp	s6, s5, [sp, #0x98]
+182851f18:     	fmov	s0, #0.50000000
+182851f1c:     	fcmp	s5, s6
+182851f20:     	b.eq	0x182851f3c <_MeshTransformPoint+0x378>
+182851f24:     	fcvt	d0, s6
+182851f28:     	fsub	d0, d23, d0
+182851f2c:     	fsub	s5, s5, s6
+182851f30:     	fcvt	d5, s5
+182851f34:     	fdiv	d0, d0, d5
+182851f38:     	fcvt	s0, d0
+182851f3c:     	fsub	s5, s24, s0
+182851f40:     	fcvt	d5, s5
+182851f44:     	fcvt	d0, s0
+182851f48:     	ldp	d6, d7, [sp, #0xb0]
+182851f4c:     	fmul	d6, d6, d0
+182851f50:     	ldp	d16, d17, [sp, #0xa0]
+182851f54:     	fmadd	d6, d16, d5, d6
+182851f58:     	fmul	d0, d7, d0
+182851f5c:     	fmadd	d0, d17, d5, d0
+182851f60:     	cbz	w12, 0x182852558 <_MeshTransformPoint+0x994>
+182851f64:     	fcmp	d21, #0.0
+182851f68:     	stp	d0, d6, [sp, #0x78]
+182851f6c:     	stp	d21, d20, [sp, #0x68]
+182851f70:     	str	s22, [sp, #0x64]
+182851f74:     	str	d23, [sp, #0x58]
+182851f78:     	str	w12, [sp, #0x54]
+182851f7c:     	stp	x14, x13, [sp, #0x40]
+182851f80:     	str	x15, [sp, #0x38]
+182851f84:     	b.ne	0x18285200c <_MeshTransformPoint+0x448>
+182851f88:     	fcmp	d20, #0.0
+182851f8c:     	b.le	0x1828520a4 <_MeshTransformPoint+0x4e0>
+182851f90:     	fsub	d0, d9, d3
+182851f94:     	fcmp	s13, s25
+182851f98:     	cset	w8, eq
+182851f9c:     	fsub	s1, s13, s25
+182851fa0:     	fabd	s2, s13, s25
+182851fa4:     	fcvt	d2, s2
+182851fa8:     	ldr	d3, [x28, #0xa18]
+182851fac:     	fcmp	d2, d3
+182851fb0:     	csinc	w9, w8, wzr, pl
+182851fb4:     	fcvt	d1, s1
+182851fb8:     	cmp	w9, #0x0
+182851fbc:     	ldr	d2, [x17, #0x418]
+182851fc0:     	fcsel	d1, d2, d1, ne
+182851fc4:     	fdiv	d0, d0, d1
+182851fc8:     	str	d0, [sp, #0x30]
+182851fcc:     	ldp	s4, s5, [x23]
+182851fd0:     	ldp	s1, s0, [x23, #0x8]
+182851fd4:     	stp	s1, s0, [sp, #0x20]
+182851fd8:     	fsub	s0, s5, s1
+182851fdc:     	fabd	s1, s25, s13
+182851fe0:     	fcvt	d1, s1
+182851fe4:     	fcmp	d1, d3
+182851fe8:     	ldp	s3, s6, [x23, #0x10]
+182851fec:     	ldp	s2, s1, [x23, #0x18]
+182851ff0:     	str	s1, [sp, #0x28]
+182851ff4:     	str	s2, [sp, #0x1c]
+182851ff8:     	fsub	s1, s6, s2
+182851ffc:     	fmul	s1, s1, s1
+182852000:     	fmadd	s0, s0, s0, s1
+182852004:     	fsub	s1, s25, s13
+182852008:     	b	0x18285211c <_MeshTransformPoint+0x558>
+18285200c:     	str	s25, [sp, #0x18]
+182852010:     	b.le	0x1828521dc <_MeshTransformPoint+0x618>
+182852014:     	fsub	d0, d23, d2
+182852018:     	fcmp	s10, s14
+18285201c:     	cset	w8, eq
+182852020:     	fsub	s1, s10, s14
+182852024:     	fabd	s2, s10, s14
+182852028:     	fcvt	d2, s2
+18285202c:     	ldr	d3, [x28, #0xa18]
+182852030:     	fcmp	d2, d3
+182852034:     	csinc	w9, w8, wzr, pl
+182852038:     	fcvt	d1, s1
+18285203c:     	cmp	w9, #0x0
+182852040:     	ldr	d2, [x17, #0x418]
+182852044:     	fcsel	d1, d2, d1, ne
+182852048:     	fdiv	d0, d0, d1
+18285204c:     	str	d0, [sp, #0x30]
+182852050:     	ldp	s0, s7, [x23, #0x8]
+182852054:     	str	s0, [sp, #0x24]
+182852058:     	fsub	s0, s7, s0
+18285205c:     	ldp	s11, s5, [x23, #0x18]
+182852060:     	fsub	s1, s5, s11
+182852064:     	fmul	s1, s1, s1
+182852068:     	fmadd	s0, s0, s0, s1
+18285206c:     	fsqrt	s0, s0
+182852070:     	fsub	s1, s14, s10
+182852074:     	fabd	s2, s14, s10
+182852078:     	fcvt	d2, s2
+18285207c:     	fcmp	d2, d3
+182852080:     	csinc	w8, w8, wzr, pl
+182852084:     	cmp	w8, #0x0
+182852088:     	fmov	s2, w0
+18285208c:     	fcsel	s1, s2, s1, ne
+182852090:     	fdiv	s2, s0, s1
+182852094:     	ldp	s4, s10, [x23, #0x10]
+182852098:     	ldp	s6, s0, [x23]
+18285209c:     	stp	s0, s2, [sp, #0x28]
+1828520a0:     	b	0x18285226c <_MeshTransformPoint+0x6a8>
+1828520a4:     	fsub	d0, d9, d4
+1828520a8:     	fcmp	s8, s15
+1828520ac:     	cset	w8, eq
+1828520b0:     	fsub	s1, s8, s15
+1828520b4:     	fabd	s2, s8, s15
+1828520b8:     	fcvt	d2, s2
+1828520bc:     	ldr	d3, [x28, #0xa18]
+1828520c0:     	fcmp	d2, d3
+1828520c4:     	csinc	w9, w8, wzr, pl
+1828520c8:     	fcvt	d1, s1
+1828520cc:     	cmp	w9, #0x0
+1828520d0:     	ldr	d2, [x17, #0x418]
+1828520d4:     	fcsel	d1, d2, d1, ne
+1828520d8:     	fdiv	d0, d0, d1
+1828520dc:     	str	d0, [sp, #0x30]
+1828520e0:     	ldp	s4, s5, [x23]
+1828520e4:     	ldp	s1, s0, [x23, #0x8]
+1828520e8:     	stp	s1, s0, [sp, #0x20]
+1828520ec:     	fsub	s0, s4, s0
+1828520f0:     	fabd	s1, s15, s8
+1828520f4:     	fcvt	d1, s1
+1828520f8:     	fcmp	d1, d3
+1828520fc:     	ldp	s3, s6, [x23, #0x10]
+182852100:     	ldp	s2, s1, [x23, #0x18]
+182852104:     	str	s2, [sp, #0x1c]
+182852108:     	str	s1, [sp, #0x28]
+18285210c:     	fsub	s1, s3, s1
+182852110:     	fmul	s1, s1, s1
+182852114:     	fmadd	s0, s0, s0, s1
+182852118:     	fsub	s1, s15, s8
+18285211c:     	csinc	w8, w8, wzr, pl
+182852120:     	cmp	w8, #0x0
+182852124:     	fmov	s2, w0
+182852128:     	fcsel	s1, s2, s1, ne
+18285212c:     	fsqrt	s0, s0
+182852130:     	fdiv	s0, s0, s1
+182852134:     	str	s0, [sp, #0x2c]
+182852138:     	mov	w23, #0x7f7fffff        ; =2139095039
+18285213c:     	stp	s5, s4, [sp, #0xc]
+182852140:     	stp	s6, s3, [sp, #0x14]
+182852144:     	fsub	s0, s6, s3
+182852148:     	fsub	s1, s5, s4
+18285214c:     	bl	0x18807b510 <_objc_msgSend$zeroingContainer+0x537cc70>
+182852150:     	ldp	s13, s8, [sp, #0x1c]
+182852154:     	ldp	s15, s1, [sp, #0x24]
+182852158:     	fsub	s2, s13, s1
+18285215c:     	str	s0, [sp, #0x90]
+182852160:     	fsub	s1, s8, s15
+182852164:     	mov.16b	v0, v2
+182852168:     	bl	0x18807b510 <_objc_msgSend$zeroingContainer+0x537cc70>
+18285216c:     	ldp	s2, s1, [sp, #0xc]
+182852170:     	fsub	s1, s1, s2
+182852174:     	str	s0, [sp, #0x8c]
+182852178:     	ldp	s2, s0, [sp, #0x14]
+18285217c:     	fsub	s0, s0, s2
+182852180:     	fmul	s0, s0, s0
+182852184:     	fmadd	s0, s1, s1, s0
+182852188:     	fsqrt	s0, s0
+18285218c:     	fabd	s1, s12, s11
+182852190:     	fcvt	d1, s1
+182852194:     	ldr	d2, [x28, #0xa18]
+182852198:     	fcmp	d1, d2
+18285219c:     	fccmp	s12, s11, #0x4, pl
+1828521a0:     	fsub	s1, s12, s11
+1828521a4:     	fmov	s2, w23
+1828521a8:     	fcsel	s1, s2, s1, eq
+1828521ac:     	fdiv	s1, s0, s1
+1828521b0:     	fsub	s0, s15, s8
+1828521b4:     	mov.16b	v8, v1
+1828521b8:     	ldr	s1, [sp, #0x28]
+1828521bc:     	fsub	s1, s1, s13
+1828521c0:     	fmul	s1, s1, s1
+1828521c4:     	fmadd	s0, s0, s0, s1
+1828521c8:     	fsqrt	s0, s0
+1828521cc:     	fcmp	s14, s10
+1828521d0:     	cset	w8, eq
+1828521d4:     	fsub	s1, s14, s10
+1828521d8:     	b	0x18285230c <_MeshTransformPoint+0x748>
+1828521dc:     	fsub	d0, d23, d1
+1828521e0:     	fcmp	s11, s12
+1828521e4:     	cset	w8, eq
+1828521e8:     	fsub	s1, s11, s12
+1828521ec:     	fabd	s2, s11, s12
+1828521f0:     	fcvt	d2, s2
+1828521f4:     	ldr	d3, [x28, #0xa18]
+1828521f8:     	fcmp	d2, d3
+1828521fc:     	csinc	w9, w8, wzr, pl
+182852200:     	fcvt	d1, s1
+182852204:     	cmp	w9, #0x0
+182852208:     	ldr	d2, [x17, #0x418]
+18285220c:     	fcsel	d1, d2, d1, ne
+182852210:     	fdiv	d0, d0, d1
+182852214:     	str	d0, [sp, #0x30]
+182852218:     	ldp	s6, s0, [x23]
+18285221c:     	str	s0, [sp, #0x28]
+182852220:     	fsub	s0, s6, s0
+182852224:     	ldp	s4, s10, [x23, #0x10]
+182852228:     	fsub	s1, s4, s10
+18285222c:     	fmul	s1, s1, s1
+182852230:     	fmadd	s0, s0, s0, s1
+182852234:     	fsqrt	s0, s0
+182852238:     	fsub	s1, s12, s11
+18285223c:     	fabd	s2, s12, s11
+182852240:     	fcvt	d2, s2
+182852244:     	fcmp	d2, d3
+182852248:     	csinc	w8, w8, wzr, pl
+18285224c:     	cmp	w8, #0x0
+182852250:     	fmov	s2, w0
+182852254:     	fcsel	s1, s2, s1, ne
+182852258:     	fdiv	s0, s0, s1
+18285225c:     	str	s0, [sp, #0x2c]
+182852260:     	ldp	s11, s5, [x23, #0x18]
+182852264:     	ldp	s0, s7, [x23, #0x8]
+182852268:     	str	s0, [sp, #0x24]
+18285226c:     	mov	w23, #0x7f7fffff        ; =2139095039
+182852270:     	stp	s5, s4, [sp, #0x10]
+182852274:     	stp	s11, s10, [sp, #0x1c]
+182852278:     	fsub	s0, s5, s4
+18285227c:     	fsub	s1, s7, s6
+182852280:     	mov.16b	v12, v6
+182852284:     	mov.16b	v14, v7
+182852288:     	bl	0x18807b510 <_objc_msgSend$zeroingContainer+0x537cc70>
+18285228c:     	fsub	s2, s11, s10
+182852290:     	str	s0, [sp, #0x90]
+182852294:     	ldp	s11, s10, [sp, #0x24]
+182852298:     	fsub	s1, s11, s10
+18285229c:     	mov.16b	v0, v2
+1828522a0:     	bl	0x18807b510 <_objc_msgSend$zeroingContainer+0x537cc70>
+1828522a4:     	fsub	s1, s12, s14
+1828522a8:     	str	s0, [sp, #0x8c]
+1828522ac:     	ldp	s2, s0, [sp, #0x10]
+1828522b0:     	fsub	s0, s0, s2
+1828522b4:     	fmul	s0, s0, s0
+1828522b8:     	fmadd	s0, s1, s1, s0
+1828522bc:     	fsqrt	s0, s0
+1828522c0:     	fabd	s1, s15, s8
+1828522c4:     	fcvt	d1, s1
+1828522c8:     	ldr	d2, [x28, #0xa18]
+1828522cc:     	fcmp	d1, d2
+1828522d0:     	fccmp	s15, s8, #0x4, pl
+1828522d4:     	fsub	s1, s15, s8
+1828522d8:     	fmov	s2, w23
+1828522dc:     	fcsel	s1, s2, s1, eq
+1828522e0:     	fdiv	s8, s0, s1
+1828522e4:     	fsub	s0, s10, s11
+1828522e8:     	ldp	s2, s1, [sp, #0x1c]
+1828522ec:     	fsub	s1, s1, s2
+1828522f0:     	fmul	s1, s1, s1
+1828522f4:     	fmadd	s0, s0, s0, s1
+1828522f8:     	fsqrt	s0, s0
+1828522fc:     	ldr	s1, [sp, #0x18]
+182852300:     	fcmp	s1, s13
+182852304:     	cset	w8, eq
+182852308:     	fsub	s1, s1, s13
+18285230c:     	mov	w9, #0x7f7fffff         ; =2139095039
+182852310:     	ldr	d4, [sp, #0x30]
+182852314:     	ldr	s13, [sp, #0x2c]
+182852318:     	fabs	s2, s1
+18285231c:     	fcvt	d2, s2
+182852320:     	ldr	d3, [x28, #0xa18]
+182852324:     	fcmp	d2, d3
+182852328:     	csinc	w8, w8, wzr, pl
+18285232c:     	cmp	w8, #0x0
+182852330:     	fmov	s2, w9
+182852334:     	fcsel	s1, s2, s1, ne
+182852338:     	fdiv	s10, s0, s1
+18285233c:     	fcvt	s11, d4
+182852340:     	add	x0, sp, #0x90
+182852344:     	add	x1, sp, #0x8c
+182852348:     	bl	0x1828526f8 <_recontextualizeAngles>
+18285234c:     	fmov	s1, #1.00000000
+182852350:     	fsub	s12, s1, s11
+182852354:     	ldp	s1, s0, [sp, #0x8c]
+182852358:     	fmul	s1, s12, s1
+18285235c:     	fmadd	s0, s11, s0, s1
+182852360:     	str	s0, [sp, #0x90]
+182852364:     	add	x0, sp, #0x90
+182852368:     	add	x1, sp, #0x94
+18285236c:     	bl	0x1828526f8 <_recontextualizeAngles>
+182852370:     	fmov	s24, #1.00000000
+182852374:     	ldp	s0, s1, [sp, #0x90]
+182852378:     	fadd	s0, s0, s1
+18285237c:     	str	s0, [sp, #0x94]
+182852380:     	fmul	s1, s8, s11
+182852384:     	fmadd	s1, s12, s10, s1
+182852388:     	fcmp	s1, s24
+18285238c:     	fccmp	s13, s24, #0x0, mi
+182852390:     	b.mi	0x1828523cc <_MeshTransformPoint+0x808>
+182852394:     	fcmp	s1, s24
+182852398:     	ldp	d19, d18, [sp, #0x78]
+18285239c:     	ldp	d21, d20, [sp, #0x68]
+1828523a0:     	ldr	s22, [sp, #0x64]
+1828523a4:     	ldr	d23, [sp, #0x58]
+1828523a8:     	ldr	w12, [sp, #0x54]
+1828523ac:     	ldp	x14, x13, [sp, #0x40]
+1828523b0:     	ldr	x15, [sp, #0x38]
+1828523b4:     	adrp	x17, 0x182c2b000 <_type_layout_string 7PKGCore24WindowInteractionSessionC11OutputEventO23CommitDragMovementStateV+0x10>
+1828523b8:     	add	x1, sp, #0x98
+1828523bc:     	add	x2, sp, #0xa0
+1828523c0:     	b.mi	0x182852400 <_MeshTransformPoint+0x83c>
+1828523c4:     	fminnm	s1, s13, s24
+1828523c8:     	b	0x182852400 <_MeshTransformPoint+0x83c>
+1828523cc:     	fmov	s2, #0.50000000
+1828523d0:     	fmul	s1, s1, s2
+1828523d4:     	fmadd	s1, s13, s2, s1
+1828523d8:     	ldp	d19, d18, [sp, #0x78]
+1828523dc:     	ldp	d21, d20, [sp, #0x68]
+1828523e0:     	ldr	s22, [sp, #0x64]
+1828523e4:     	ldr	d23, [sp, #0x58]
+1828523e8:     	ldr	w12, [sp, #0x54]
+1828523ec:     	ldp	x14, x13, [sp, #0x40]
+1828523f0:     	ldr	x15, [sp, #0x38]
+1828523f4:     	adrp	x17, 0x182c2b000 <_type_layout_string 7PKGCore24WindowInteractionSessionC11OutputEventO23CommitDragMovementStateV+0x10>
+1828523f8:     	add	x1, sp, #0x98
+1828523fc:     	add	x2, sp, #0xa0
+182852400:     	add	w19, w19, #0x1
+182852404:     	fadd	s22, s22, s1
+182852408:     	mov	w0, #0x7f7fffff         ; =2139095039
+18285240c:     	add	x21, x21, #0x1
+182852410:     	cmp	x21, x20
+182852414:     	b.ne	0x182851cf0 <_MeshTransformPoint+0x12c>
+182852418:     	cbz	w19, 0x182852508 <_MeshTransformPoint+0x944>
+18285241c:     	scvtf	s2, w19
+182852420:     	fdiv	s1, s22, s2
+182852424:     	fcmp	s22, #0.0
+182852428:     	fmov	s3, #1.00000000
+18285242c:     	fcsel	s1, s3, s1, eq
+182852430:     	fcmp	d20, #0.0
+182852434:     	b.eq	0x182852454 <_MeshTransformPoint+0x890>
+182852438:     	fcmp	d21, #0.0
+18285243c:     	b.eq	0x182852454 <_MeshTransformPoint+0x890>
+182852440:     	fmul	d3, d21, d21
+182852444:     	fmadd	d3, d20, d20, d3
+182852448:     	fcvt	s3, d3
+18285244c:     	fsqrt	s8, s3
+182852450:     	b	0x182852484 <_MeshTransformPoint+0x8c0>
+182852454:     	fcmp	d20, #0.0
+182852458:     	b.eq	0x18285246c <_MeshTransformPoint+0x8a8>
+18285245c:     	fcmp	d21, #0.0
+182852460:     	b.ne	0x18285246c <_MeshTransformPoint+0x8a8>
+182852464:     	fcvt	s8, d20
+182852468:     	b	0x182852484 <_MeshTransformPoint+0x8c0>
+18285246c:     	fcmp	d21, #0.0
+182852470:     	movi.2d	v3, #0000000000000000
+182852474:     	fccmp	d20, d3, #0x0, ne
+182852478:     	fcvt	s3, d21
+18285247c:     	movi.2d	v4, #0000000000000000
+182852480:     	fcsel	s8, s3, s4, eq
+182852484:     	fcmp	d20, #0.0
+182852488:     	b.ne	0x1828524a0 <_MeshTransformPoint+0x8dc>
+18285248c:     	fcmp	d21, #0.0
+182852490:     	b.ne	0x1828524a0 <_MeshTransformPoint+0x8dc>
+182852494:     	mov.16b	v23, v18
+182852498:     	mov.16b	v9, v19
+18285249c:     	b	0x182852508 <_MeshTransformPoint+0x944>
+1828524a0:     	fdiv	s0, s0, s2
+1828524a4:     	fmov	s2, #1.00000000
+1828524a8:     	mov.16b	v10, v19
+1828524ac:     	mov.16b	v9, v18
+1828524b0:     	fcmp	s1, s2
+1828524b4:     	b.pl	0x1828524ec <_MeshTransformPoint+0x928>
+1828524b8:     	adrp	x8, 0x182c2d000 <_type_layout_string 7PKGCore24WindowInteractionSessionC11OutputEventO24BeginTiledSpaceDragStateV+0x1f88>
+1828524bc:     	ldr	s2, [x8, #0x90c]
+1828524c0:     	adrp	x8, 0x182c2d000 <_type_layout_string 7PKGCore24WindowInteractionSessionC11OutputEventO24BeginTiledSpaceDragStateV+0x1f88>
+1828524c4:     	ldr	s3, [x8, #0x910]
+1828524c8:     	fmadd	s2, s1, s3, s2
+1828524cc:     	fsqrt	s2, s2
+1828524d0:     	adrp	x8, 0x182c2d000 <_type_layout_string 7PKGCore24WindowInteractionSessionC11OutputEventO24BeginTiledSpaceDragStateV+0x1f88>
+1828524d4:     	ldr	s3, [x8, #0x894]
+1828524d8:     	fcmp	s1, s3
+1828524dc:     	fcsel	s1, s2, s1, gt
+1828524e0:     	fcmp	s1, s3
+1828524e4:     	fcsel	s1, s3, s1, mi
+1828524e8:     	fmul	s8, s1, s8
+1828524ec:     	bl	0x18807b430 <_objc_msgSend$zeroingContainer+0x537cb90>
+1828524f0:     	fmul	s1, s1, s8
+1828524f4:     	fcvt	d1, s1
+1828524f8:     	fmul	s0, s0, s8
+1828524fc:     	fcvt	d0, s0
+182852500:     	fadd	d23, d9, d1
+182852504:     	fadd	d9, d10, d0
+182852508:     	ldur	x8, [x29, #-0xa0]
+18285250c:     	adrp	x9, 0x1e01c4000 <_objc_msgSend$zeroingContainer+0x5d4c5760>
+182852510:     	ldr	x9, [x9, #0x920]
+182852514:     	ldr	x9, [x9]
+182852518:     	cmp	x9, x8
+18285251c:     	b.ne	0x1828526f4 <_MeshTransformPoint+0xb30>
+182852520:     	mov.16b	v0, v23
+182852524:     	mov.16b	v1, v9
+182852528:     	ldp	x29, x30, [sp, #0x1a0]
+18285252c:     	ldp	x20, x19, [sp, #0x190]
+182852530:     	ldp	x22, x21, [sp, #0x180]
+182852534:     	ldp	x24, x23, [sp, #0x170]
+182852538:     	ldp	x26, x25, [sp, #0x160]
+18285253c:     	ldp	x28, x27, [sp, #0x150]
+182852540:     	ldp	d9, d8, [sp, #0x140]
+182852544:     	ldp	d11, d10, [sp, #0x130]
+182852548:     	ldp	d13, d12, [sp, #0x120]
+18285254c:     	ldp	d15, d14, [sp, #0x110]
+182852550:     	add	sp, sp, #0x1b0
+182852554:     	retab
+182852558:     	mov.16b	v15, v22
+18285255c:     	mov.16b	v12, v0
+182852560:     	mov.16b	v11, v6
+182852564:     	fdiv	d0, d21, d20
+182852568:     	fabs	d0, d0
+18285256c:     	mov.16b	v13, v20
+182852570:     	mov.16b	v14, v21
+182852574:     	bl	0x18807b4f0 <_objc_msgSend$zeroingContainer+0x537cc50>
+182852578:     	mov.16b	v2, v14
+18285257c:     	fcvt	s0, d0
+182852580:     	fcmp	d13, #0.0
+182852584:     	cset	w8, mi
+182852588:     	fcmp	d14, #0.0
+18285258c:     	csel	w19, wzr, w8, pl
+182852590:     	tbz	w19, #0x0, 0x1828525a0 <_MeshTransformPoint+0x9dc>
+182852594:     	mov	w21, #0x0               ; =0
+182852598:     	mov	w20, #0x0               ; =0
+18285259c:     	b	0x1828525bc <_MeshTransformPoint+0x9f8>
+1828525a0:     	fcmp	d13, #0.0
+1828525a4:     	cset	w8, mi
+1828525a8:     	cset	w9, gt
+1828525ac:     	fcmp	d2, #0.0
+1828525b0:     	csel	w21, wzr, w8, le
+1828525b4:     	bic	w8, w9, w21
+1828525b8:     	csel	w20, wzr, w8, pl
+1828525bc:     	fcvt	d9, s0
+1828525c0:     	adrp	x8, 0x182c2b000 <_type_layout_string 7PKGCore24WindowInteractionSessionC11OutputEventO23CommitDragMovementStateV+0x10>
+1828525c4:     	ldr	d10, [x8, #0xa20]
+1828525c8:     	fcmp	d2, #0.0
+1828525cc:     	b.le	0x1828525e0 <_MeshTransformPoint+0xa1c>
+1828525d0:     	ldp	s0, s1, [x23, #0x18]
+1828525d4:     	fsub	s0, s0, s1
+1828525d8:     	ldp	s1, s2, [x23, #0x8]
+1828525dc:     	b	0x1828525ec <_MeshTransformPoint+0xa28>
+1828525e0:     	ldp	s1, s0, [x23, #0x10]
+1828525e4:     	fsub	s0, s0, s1
+1828525e8:     	ldp	s2, s1, [x23]
+1828525ec:     	fsub	s1, s1, s2
+1828525f0:     	bl	0x18807b510 <_objc_msgSend$zeroingContainer+0x537cc70>
+1828525f4:     	mov.16b	v8, v0
+1828525f8:     	fdiv	d9, d9, d10
+1828525fc:     	str	s0, [sp, #0x8c]
+182852600:     	fcmp	d13, #0.0
+182852604:     	b.le	0x18285261c <_MeshTransformPoint+0xa58>
+182852608:     	ldp	s1, s0, [x23, #0x14]
+18285260c:     	fsub	s0, s0, s1
+182852610:     	ldp	s2, s1, [x23, #0x4]
+182852614:     	fsub	s1, s1, s2
+182852618:     	b	0x182852630 <_MeshTransformPoint+0xa6c>
+18285261c:     	ldr	s0, [x23, #0x1c]
+182852620:     	ldp	s2, s1, [x23, #0xc]
+182852624:     	fsub	s0, s0, s1
+182852628:     	ldr	s1, [x23]
+18285262c:     	fsub	s1, s2, s1
+182852630:     	bl	0x18807b510 <_objc_msgSend$zeroingContainer+0x537cc70>
+182852634:     	fcvt	s9, d9
+182852638:     	str	s0, [sp, #0x90]
+18285263c:     	orr	w8, w21, w20
+182852640:     	adrp	x22, 0x182c2b000 <_type_layout_string 7PKGCore24WindowInteractionSessionC11OutputEventO23CommitDragMovementStateV+0x10>
+182852644:     	cmp	w8, #0x1
+182852648:     	b.ne	0x182852664 <_MeshTransformPoint+0xaa0>
+18285264c:     	fcvt	d0, s0
+182852650:     	ldr	d1, [x22, #0x168]
+182852654:     	fsub	d0, d1, d0
+182852658:     	fcvt	s1, d0
+18285265c:     	fneg	s0, s8
+182852660:     	stp	s0, s1, [sp, #0x8c]
+182852664:     	add	x0, sp, #0x90
+182852668:     	add	x1, sp, #0x8c
+18285266c:     	bl	0x1828526f8 <_recontextualizeAngles>
+182852670:     	ldp	s1, s0, [sp, #0x8c]
+182852674:     	fmov	s2, #1.00000000
+182852678:     	fsub	s2, s2, s9
+18285267c:     	fmul	s1, s2, s1
+182852680:     	fmadd	s0, s0, s9, s1
+182852684:     	cbz	w21, 0x1828526b0 <_MeshTransformPoint+0xaec>
+182852688:     	fcvt	d0, s0
+18285268c:     	ldr	d1, [x22, #0x168]
+182852690:     	fsub	d0, d1, d0
+182852694:     	fcvt	s0, d0
+182852698:     	mov.16b	v18, v11
+18285269c:     	mov.16b	v19, v12
+1828526a0:     	mov.16b	v20, v13
+1828526a4:     	mov.16b	v21, v14
+1828526a8:     	mov.16b	v22, v15
+1828526ac:     	b	0x1828526ec <_MeshTransformPoint+0xb28>
+1828526b0:     	mov.16b	v18, v11
+1828526b4:     	mov.16b	v19, v12
+1828526b8:     	mov.16b	v20, v13
+1828526bc:     	mov.16b	v21, v14
+1828526c0:     	mov.16b	v22, v15
+1828526c4:     	cbz	w19, 0x1828526e0 <_MeshTransformPoint+0xb1c>
+1828526c8:     	fcvt	d0, s0
+1828526cc:     	adrp	x8, 0x182c2b000 <_type_layout_string 7PKGCore24WindowInteractionSessionC11OutputEventO23CommitDragMovementStateV+0x10>
+1828526d0:     	ldr	d1, [x8, #0x2a0]
+1828526d4:     	fadd	d0, d0, d1
+1828526d8:     	fcvt	s0, d0
+1828526dc:     	b	0x1828526ec <_MeshTransformPoint+0xb28>
+1828526e0:     	fneg	s1, s0
+1828526e4:     	cmp	w20, #0x0
+1828526e8:     	fcsel	s0, s1, s0, ne
+1828526ec:     	mov	w19, #0x1               ; =1
+1828526f0:     	b	0x18285241c <_MeshTransformPoint+0x858>
+1828526f4:     	bl	0x18806c140 <_objc_msgSend$zeroingContainer+0x536d8a0>

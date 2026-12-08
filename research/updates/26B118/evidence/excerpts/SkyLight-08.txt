@@ -1,0 +1,590 @@
+image: SkyLight
+old: ___swift_allocate_value_buffer#anon7 @ 0x182b83904 size 916
+new: ___swift_allocate_value_buffer#anon7 @ 0x182b83934 size 908
+kind: code token_delta: 28
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -10,23 +10,22 @@
+ aa0203f5
+ aa0103f3
+-aa0003f8
++aa0003f9
+ b9403c00
+ ["BL", ["FN", "_CGXWindowByID", 0]]
+ aa0003f6
+-b4001160
+-b9400b08
++b9400b28
+ 7100051f
+ 54000480
+ 7100391f
+ 540004a1
+-79411708
++79411728
+ 71004d1f
+-54001160
++54001140
+ 7100491f
+-54001021
++54001001
+ ["BL", ["FN", "_WSGetCurrentSessionPackageData", 0]]
+-b4001640
++b4001620
+ f9424013
+-b40015d3
++b40015b3
+ aa1303e0
+ ["BL", ["UNRESOLVED"]]
+@@ -46,17 +45,17 @@
+ aa1403e0
+ ["BL", ["UNRESOLVED"]]
+-b4000d33
++b4000d13
+ f9400e74
+ 52800028
+ 381103a8
+-["B", ["SELF", 752]]
+-aa1803e0
++["B", ["SELF", 744]]
++aa1903e0
+ ["BL", ["FN", "___swift_closure_destructor.42#anon2", 0]]
+ 7900b280
++f81083b3
+ d2800000
+ ["BL", ["UNRESOLVED"]]
+ aa0003f7
+-910003e8
+-f81083a8
++910003fc
+ aa0003e9
+ f85f8d28
+@@ -70,5 +69,5 @@
+ 54000040
+ d4388e40
+-aa1003f9
++aa1003f8
+ aa0803f0
+ aa0903f1
+@@ -88,5 +87,5 @@
+ ["ADDR", 2432696321, ["DATA", "__TEXT", "__const", "_type_layout_string 8SkyLight21PKGGestureCoordinatorC18GlobalGestureEntry33_5FAF84B5D8CF4BCF2011F9042EC2F84BLLV", 440]]
+ ["BL", ["FN", "___swift_instantiateConcreteTypeFromMangledNameV2", 0]]
+-910003fc
++910003f3
+ f85f8c10
+ aa0003f1
+@@ -105,7 +104,7 @@
+ 91004280
+ aa1b03e8
+-aa1803e2
++aa1903e2
+ ["BL", ["FN", "___swift_closure_destructor.42#anon3", 0]]
+-aa1903e8
++aa1803e8
+ f8430d09
+ aa1b03e0
+@@ -121,7 +120,7 @@
+ aa1b03e0
+ ["BL", ["FN", "___swift_instantiateConcreteTypeFromMangledNameV2#anon3", 0]]
+-9100039f
+-["B", ["SELF", 608]]
+-aa1903e8
++9100027f
++["B", ["SELF", 604]]
++aa1803e8
+ f8420d09
+ aa1a03e0
+@@ -131,18 +130,17 @@
+ f2e91b11
+ d73f0931
+-9100039f
++9100027f
+ 120002a3
+ aa1a03e0
+ aa1603e1
+-aa1303e2
++f85083a2
+ ["BL", ["FN", "___swift_allocate_value_buffer#anon8", 0]]
+-f8408f28
++f8408f08
+ aa1a03e0
+ aa1703e1
+-aa1903f1
++aa1803f1
+ f2e09f11
+ d73f0911
+-f85083a8
+-9100011f
++9100039f
+ d10143bf
+ a9457bfd
+@@ -191,5 +189,5 @@
+ aa1303e0
+ ["BL", ["UNRESOLVED"]]
+-["B", ["SELF", 616]]
++["B", ["SELF", 608]]
+ d4200020
+ d4200020
+
+== 26B5112a disassembly (extracted Binaries/SkyLight) ==
+0000000182b80084 <___swift_allocate_value_buffer>:
+182b83904:     	pacibsp
+182b83908:     	stp	x28, x27, [sp, #-0x60]!
+182b8390c:     	stp	x26, x25, [sp, #0x10]
+182b83910:     	stp	x24, x23, [sp, #0x20]
+182b83914:     	stp	x22, x21, [sp, #0x30]
+182b83918:     	stp	x20, x19, [sp, #0x40]
+182b8391c:     	stp	x29, x30, [sp, #0x50]
+182b83920:     	add	x29, sp, #0x50
+182b83924:     	sub	sp, sp, #0xb0
+182b83928:     	mov	x21, x2
+182b8392c:     	mov	x19, x1
+182b83930:     	mov	x24, x0
+182b83934:     	ldr	w0, [x0, #0x3c]
+182b83938:     	bl	0x1829f692c <_CGXWindowByID>
+182b8393c:     	mov	x22, x0
+182b83940:     	cbz	x0, 0x182b83b6c <___swift_allocate_value_buffer+0x3ae8>
+182b83944:     	ldr	w8, [x24, #0x8]
+182b83948:     	cmp	w8, #0x1
+182b8394c:     	b.eq	0x182b839dc <___swift_allocate_value_buffer+0x3958>
+182b83950:     	cmp	w8, #0xe
+182b83954:     	b.ne	0x182b839e8 <___swift_allocate_value_buffer+0x3964>
+182b83958:     	ldrh	w8, [x24, #0x8a]
+182b8395c:     	cmp	w8, #0x13
+182b83960:     	b.eq	0x182b83b8c <___swift_allocate_value_buffer+0x3b08>
+182b83964:     	cmp	w8, #0x12
+182b83968:     	b.ne	0x182b83b6c <___swift_allocate_value_buffer+0x3ae8>
+182b8396c:     	bl	0x1828b8188 <_WSGetCurrentSessionPackageData>
+182b83970:     	cbz	x0, 0x182b83c38 <___swift_allocate_value_buffer+0x3bb4>
+182b83974:     	ldr	x19, [x0, #0x480]
+182b83978:     	cbz	x19, 0x182b83c30 <___swift_allocate_value_buffer+0x3bac>
+182b8397c:     	mov	x0, x19
+182b83980:     	bl	0x188077e50 <_objc_msgSend$zeroingContainer+0x53795d0>
+182b83984:     	adrp	x8, 0x1eeae3000 <_OBJC_CLASS_$__TtCC8SkyLight39PKGSystemStatusIndicatorsLayerGenerator10MediaLayer+0x18>
+182b83988:     	add	x0, x8, #0x480
+182b8398c:     	bl	0x18806eab0 <_objc_msgSend$zeroingContainer+0x5370230>
+182b83990:     	mov	x1, x0
+182b83994:     	mov	x0, x19
+182b83998:     	mov	x2, #0x0                ; =0
+182b8399c:     	mov	w3, #0x0                ; =0
+182b839a0:     	mov	w4, #0x0                ; =0
+182b839a4:     	bl	0x188077a40 <_objc_msgSend$zeroingContainer+0x53791c0>
+182b839a8:     	mov	x20, x0
+182b839ac:     	adrp	x8, 0x1eb125000 <__OBJC_PROTOCOL_$_NSObject+0x3b0>
+182b839b0:     	ldr	x8, [x8, #0xde8]
+182b839b4:     	ldr	x19, [x0, x8]
+182b839b8:     	mov	x0, x19
+182b839bc:     	bl	0x188077d10 <_objc_msgSend$zeroingContainer+0x5379490>
+182b839c0:     	mov	x0, x20
+182b839c4:     	bl	0x18806ead0 <_objc_msgSend$zeroingContainer+0x5370250>
+182b839c8:     	cbz	x19, 0x182b83b6c <___swift_allocate_value_buffer+0x3ae8>
+182b839cc:     	ldr	x20, [x19, #0x18]
+182b839d0:     	mov	w8, #0x1                ; =1
+182b839d4:     	sturb	w8, [x29, #-0xf0]
+182b839d8:     	b	0x182b83bf4 <___swift_allocate_value_buffer+0x3b70>
+182b839dc:     	mov	x0, x24
+182b839e0:     	bl	0x182bc5574 <___swift_closure_destructor.42+0xcc>
+182b839e4:     	strh	w0, [x20, #0x58]
+182b839e8:     	mov	x0, #0x0                ; =0
+182b839ec:     	bl	0x18807cc90 <_objc_msgSend$zeroingContainer+0x537e410>
+182b839f0:     	mov	x23, x0
+182b839f4:     	mov	x8, sp
+182b839f8:     	stur	x8, [x29, #-0xf8]
+182b839fc:     	mov	x9, x0
+182b83a00:     	ldr	x8, [x9, #-0x8]!
+182b83a04:     	mov	x16, x8
+182b83a08:     	mov	x17, x9
+182b83a0c:     	movk	x17, #0x2e3f, lsl #48
+182b83a10:     	autda	x16, x17
+182b83a14:     	mov	x17, x16
+182b83a18:     	xpacd	x17
+182b83a1c:     	cmp	x16, x17
+182b83a20:     	b.eq	0x182b83a28 <___swift_allocate_value_buffer+0x39a4>
+182b83a24:     	brk	#0xc472
+182b83a28:     	mov	x25, x16
+182b83a2c:     	mov	x16, x8
+182b83a30:     	mov	x17, x9
+182b83a34:     	movk	x17, #0x2e3f, lsl #48
+182b83a38:     	autda	x16, x17
+182b83a3c:     	ldr	x8, [x16, #0x40]
+182b83a40:     	mov	x9, x8
+182b83a44:     	adrp	x17, 0x1e2121000 <_xpc_uint64_get_value+0x1e2121000>
+182b83a48:     	add	x17, x17, #0xe0
+182b83a4c:     	ldr	x16, [x17]
+182b83a50:     	blraa	x16, x17
+182b83a54:     	mov	x9, sp
+182b83a58:     	add	x8, x8, #0xf
+182b83a5c:     	and	x8, x8, #0xfffffffffffffff0
+182b83a60:     	sub	x26, x9, x8
+182b83a64:     	mov	sp, x26
+182b83a68:     	adrp	x0, 0x1eb125000 <__OBJC_PROTOCOL_$_NSObject+0x3b0>
+182b83a6c:     	add	x0, x0, #0x5d8
+182b83a70:     	adrp	x1, 0x182c26000 <_type_layout_string 8SkyLight22SLSMenuBarAgentManagerC04MenuD7MetricsV0gD0V19ProcessSerialNumber33_3BBBC4E85988A730A1C165FAC3D4F81BLLV+0xa98>
+182b83a74:     	add	x1, x1, #0xb80
+182b83a78:     	bl	0x182b615ac <___swift_instantiateConcreteTypeFromMangledNameV2>
+182b83a7c:     	mov	x28, sp
+182b83a80:     	ldr	x16, [x0, #-0x8]!
+182b83a84:     	mov	x17, x0
+182b83a88:     	movk	x17, #0x2e3f, lsl #48
+182b83a8c:     	autda	x16, x17
+182b83a90:     	ldr	x9, [x16, #0x40]
+182b83a94:     	add	x8, x9, #0xf
+182b83a98:     	and	x8, x8, #0xfffffffffffffff0
+182b83a9c:     	adrp	x17, 0x1e2121000 <_xpc_uint64_get_value+0x1e2121000>
+182b83aa0:     	add	x17, x17, #0xe0
+182b83aa4:     	ldr	x16, [x17]
+182b83aa8:     	blraa	x16, x17
+182b83aac:     	mov	x9, sp
+182b83ab0:     	sub	x27, x9, x8
+182b83ab4:     	mov	sp, x27
+182b83ab8:     	ldrh	w1, [x20, #0x58]
+182b83abc:     	add	x0, x20, #0x10
+182b83ac0:     	mov	x8, x27
+182b83ac4:     	mov	x2, x24
+182b83ac8:     	bl	0x182bc55fc <___swift_closure_destructor.42+0x154>
+182b83acc:     	mov	x8, x25
+182b83ad0:     	ldr	x9, [x8, #0x30]!
+182b83ad4:     	mov	x0, x27
+182b83ad8:     	mov	w1, #0x1                ; =1
+182b83adc:     	mov	x2, x23
+182b83ae0:     	mov	x17, x8
+182b83ae4:     	movk	x17, #0x60f0, lsl #48
+182b83ae8:     	blraa	x9, x17
+182b83aec:     	cmp	w0, #0x1
+182b83af0:     	b.ne	0x182b83b14 <___swift_allocate_value_buffer+0x3a90>
+182b83af4:     	adrp	x1, 0x1eb125000 <__OBJC_PROTOCOL_$_NSObject+0x3b0>
+182b83af8:     	add	x1, x1, #0x5d8
+182b83afc:     	adrp	x2, 0x182c26000 <_type_layout_string 8SkyLight22SLSMenuBarAgentManagerC04MenuD7MetricsV0gD0V19ProcessSerialNumber33_3BBBC4E85988A730A1C165FAC3D4F81BLLV+0xa98>
+182b83b00:     	add	x2, x2, #0xb80
+182b83b04:     	mov	x0, x27
+182b83b08:     	bl	0x182b616d0 <___swift_instantiateConcreteTypeFromMangledNameV2+0x124>
+182b83b0c:     	mov	sp, x28
+182b83b10:     	b	0x182b83b64 <___swift_allocate_value_buffer+0x3ae0>
+182b83b14:     	mov	x8, x25
+182b83b18:     	ldr	x9, [x8, #0x20]!
+182b83b1c:     	mov	x0, x26
+182b83b20:     	mov	x1, x27
+182b83b24:     	mov	x2, x23
+182b83b28:     	mov	x17, x8
+182b83b2c:     	movk	x17, #0x48d8, lsl #48
+182b83b30:     	blraa	x9, x17
+182b83b34:     	mov	sp, x28
+182b83b38:     	and	w3, w21, #0x1
+182b83b3c:     	mov	x0, x26
+182b83b40:     	mov	x1, x22
+182b83b44:     	mov	x2, x19
+182b83b48:     	bl	0x182b83c98 <___swift_allocate_value_buffer+0x3c14>
+182b83b4c:     	ldr	x8, [x25, #0x8]!
+182b83b50:     	mov	x0, x26
+182b83b54:     	mov	x1, x23
+182b83b58:     	mov	x17, x25
+182b83b5c:     	movk	x17, #0x4f8, lsl #48
+182b83b60:     	blraa	x8, x17
+182b83b64:     	ldur	x8, [x29, #-0xf8]
+182b83b68:     	mov	sp, x8
+182b83b6c:     	sub	sp, x29, #0x50
+182b83b70:     	ldp	x29, x30, [sp, #0x50]
+182b83b74:     	ldp	x20, x19, [sp, #0x40]
+182b83b78:     	ldp	x22, x21, [sp, #0x30]
+182b83b7c:     	ldp	x24, x23, [sp, #0x20]
+182b83b80:     	ldp	x26, x25, [sp, #0x10]
+182b83b84:     	ldp	x28, x27, [sp], #0x60
+182b83b88:     	retab
+182b83b8c:     	bl	0x1828b8188 <_WSGetCurrentSessionPackageData>
+182b83b90:     	cbz	x0, 0x182b83c38 <___swift_allocate_value_buffer+0x3bb4>
+182b83b94:     	ldr	x19, [x0, #0x480]
+182b83b98:     	cbz	x19, 0x182b83c34 <___swift_allocate_value_buffer+0x3bb0>
+182b83b9c:     	mov	x0, x19
+182b83ba0:     	bl	0x188077e50 <_objc_msgSend$zeroingContainer+0x53795d0>
+182b83ba4:     	adrp	x8, 0x1eeae3000 <_OBJC_CLASS_$__TtCC8SkyLight39PKGSystemStatusIndicatorsLayerGenerator10MediaLayer+0x18>
+182b83ba8:     	add	x0, x8, #0x480
+182b83bac:     	bl	0x18806eab0 <_objc_msgSend$zeroingContainer+0x5370230>
+182b83bb0:     	mov	x1, x0
+182b83bb4:     	mov	x0, x19
+182b83bb8:     	mov	x2, #0x0                ; =0
+182b83bbc:     	mov	w3, #0x0                ; =0
+182b83bc0:     	mov	w4, #0x0                ; =0
+182b83bc4:     	bl	0x188077a40 <_objc_msgSend$zeroingContainer+0x53791c0>
+182b83bc8:     	mov	x20, x0
+182b83bcc:     	adrp	x8, 0x1eb125000 <__OBJC_PROTOCOL_$_NSObject+0x3b0>
+182b83bd0:     	ldr	x8, [x8, #0xde8]
+182b83bd4:     	ldr	x19, [x0, x8]
+182b83bd8:     	mov	x0, x19
+182b83bdc:     	bl	0x188077d10 <_objc_msgSend$zeroingContainer+0x5379490>
+182b83be0:     	mov	x0, x20
+182b83be4:     	bl	0x18806ead0 <_objc_msgSend$zeroingContainer+0x5370250>
+182b83be8:     	cbz	x19, 0x182b83b6c <___swift_allocate_value_buffer+0x3ae8>
+182b83bec:     	ldr	x20, [x19, #0x18]
+182b83bf0:     	sturb	wzr, [x29, #-0xf0]
+182b83bf4:     	mov	w8, #0x9                ; =9
+182b83bf8:     	sturb	w8, [x29, #-0x60]
+182b83bfc:     	ldr	x16, [x20]
+182b83c00:     	mov	x17, x20
+182b83c04:     	movk	x17, #0x6ae1, lsl #48
+182b83c08:     	autda	x16, x17
+182b83c0c:     	ldr	x8, [x16, #0x98]!
+182b83c10:     	sub	x0, x29, #0xf0
+182b83c14:     	movk	x16, #0x606d, lsl #48
+182b83c18:     	blraa	x8, x16
+182b83c1c:     	sub	x0, x29, #0xf0
+182b83c20:     	bl	0x182b92904 <___swift_closure_destructor+0x38c>
+182b83c24:     	mov	x0, x19
+182b83c28:     	bl	0x188077cf0 <_objc_msgSend$zeroingContainer+0x5379470>
+182b83c2c:     	b	0x182b83b6c <___swift_allocate_value_buffer+0x3ae8>
+182b83c30:     	brk	#0x1
+182b83c34:     	brk	#0x1
+182b83c38:     	adrp	x8, 0x182c4d000 <__ZL22audit_stringQuartzCore.30660+0x16>
+182b83c3c:     	add	x8, x8, #0x420
+182b83c40:     	sub	x8, x8, #0x20
+182b83c44:     	sub	sp, sp, #0x10
+182b83c48:     	str	wzr, [sp, #0x8]
+182b83c4c:     	mov	w9, #0x330              ; =816
+182b83c50:     	str	x9, [sp]
+182b83c54:     	adrp	x0, 0x182c4d000 <__ZL22audit_stringQuartzCore.30660+0x16>
+182b83c58:     	add	x0, x0, #0x36c
+182b83c5c:     	adrp	x5, 0x182c4d000 <__ZL22audit_stringQuartzCore.30660+0x16>
+182b83c60:     	add	x5, x5, #0x3f0
+182b83c64:     	orr	x4, x8, #0x8000000000000000
+182b83c68:     	mov	w1, #0xb                ; =11
+182b83c6c:     	mov	w2, #0x2                ; =2
+182b83c70:     	mov	x3, #0x1d               ; =29
+182b83c74:     	movk	x3, #0xd000, lsl #48
+182b83c78:     	mov	w6, #0x2d               ; =45
+182b83c7c:     	mov	w7, #0x2                ; =2
+182b83c80:     	bl	0x188071340 <_objc_msgSend$zeroingContainer+0x5372ac0>
+182b83c84:     	add	sp, sp, #0x10
+182b83c88:     	brk	#0x1
+182b83c8c:     	brk	#0x1
+182b83c90:     	brk	#0x1
+182b83c94:     	brk	#0x1
+
+== 26B118 disassembly (extracted Binaries/SkyLight) ==
+0000000182b800b4 <___swift_allocate_value_buffer>:
+182b83934:     	pacibsp
+182b83938:     	stp	x28, x27, [sp, #-0x60]!
+182b8393c:     	stp	x26, x25, [sp, #0x10]
+182b83940:     	stp	x24, x23, [sp, #0x20]
+182b83944:     	stp	x22, x21, [sp, #0x30]
+182b83948:     	stp	x20, x19, [sp, #0x40]
+182b8394c:     	stp	x29, x30, [sp, #0x50]
+182b83950:     	add	x29, sp, #0x50
+182b83954:     	sub	sp, sp, #0xb0
+182b83958:     	mov	x21, x2
+182b8395c:     	mov	x19, x1
+182b83960:     	mov	x25, x0
+182b83964:     	ldr	w0, [x0, #0x3c]
+182b83968:     	bl	0x1829f692c <_CGXWindowByID>
+182b8396c:     	mov	x22, x0
+182b83970:     	ldr	w8, [x25, #0x8]
+182b83974:     	cmp	w8, #0x1
+182b83978:     	b.eq	0x182b83a08 <___swift_allocate_value_buffer+0x3954>
+182b8397c:     	cmp	w8, #0xe
+182b83980:     	b.ne	0x182b83a14 <___swift_allocate_value_buffer+0x3960>
+182b83984:     	ldrh	w8, [x25, #0x8a]
+182b83988:     	cmp	w8, #0x13
+182b8398c:     	b.eq	0x182b83bb4 <___swift_allocate_value_buffer+0x3b00>
+182b83990:     	cmp	w8, #0x12
+182b83994:     	b.ne	0x182b83b94 <___swift_allocate_value_buffer+0x3ae0>
+182b83998:     	bl	0x1828b8188 <_WSGetCurrentSessionPackageData>
+182b8399c:     	cbz	x0, 0x182b83c60 <___swift_allocate_value_buffer+0x3bac>
+182b839a0:     	ldr	x19, [x0, #0x480]
+182b839a4:     	cbz	x19, 0x182b83c58 <___swift_allocate_value_buffer+0x3ba4>
+182b839a8:     	mov	x0, x19
+182b839ac:     	bl	0x188077e50 <_objc_msgSend$zeroingContainer+0x53795b0>
+182b839b0:     	adrp	x8, 0x1eeaf3000 <_OBJC_CLASS_$__TtCC8SkyLight39PKGSystemStatusIndicatorsLayerGenerator10MediaLayer+0x18>
+182b839b4:     	add	x0, x8, #0x480
+182b839b8:     	bl	0x18806eab0 <_objc_msgSend$zeroingContainer+0x5370210>
+182b839bc:     	mov	x1, x0
+182b839c0:     	mov	x0, x19
+182b839c4:     	mov	x2, #0x0                ; =0
+182b839c8:     	mov	w3, #0x0                ; =0
+182b839cc:     	mov	w4, #0x0                ; =0
+182b839d0:     	bl	0x188077a40 <_objc_msgSend$zeroingContainer+0x53791a0>
+182b839d4:     	mov	x20, x0
+182b839d8:     	adrp	x8, 0x1eb129000 <__OBJC_PROTOCOL_$_NSObject+0x3b0>
+182b839dc:     	ldr	x8, [x8, #0xde8]
+182b839e0:     	ldr	x19, [x0, x8]
+182b839e4:     	mov	x0, x19
+182b839e8:     	bl	0x188077d10 <_objc_msgSend$zeroingContainer+0x5379470>
+182b839ec:     	mov	x0, x20
+182b839f0:     	bl	0x18806ead0 <_objc_msgSend$zeroingContainer+0x5370230>
+182b839f4:     	cbz	x19, 0x182b83b94 <___swift_allocate_value_buffer+0x3ae0>
+182b839f8:     	ldr	x20, [x19, #0x18]
+182b839fc:     	mov	w8, #0x1                ; =1
+182b83a00:     	sturb	w8, [x29, #-0xf0]
+182b83a04:     	b	0x182b83c1c <___swift_allocate_value_buffer+0x3b68>
+182b83a08:     	mov	x0, x25
+182b83a0c:     	bl	0x182bc55a0 <___swift_closure_destructor.42+0xcc>
+182b83a10:     	strh	w0, [x20, #0x58]
+182b83a14:     	stur	x19, [x29, #-0xf8]
+182b83a18:     	mov	x0, #0x0                ; =0
+182b83a1c:     	bl	0x18807cc90 <_objc_msgSend$zeroingContainer+0x537e3f0>
+182b83a20:     	mov	x23, x0
+182b83a24:     	mov	x28, sp
+182b83a28:     	mov	x9, x0
+182b83a2c:     	ldr	x8, [x9, #-0x8]!
+182b83a30:     	mov	x16, x8
+182b83a34:     	mov	x17, x9
+182b83a38:     	movk	x17, #0x2e3f, lsl #48
+182b83a3c:     	autda	x16, x17
+182b83a40:     	mov	x17, x16
+182b83a44:     	xpacd	x17
+182b83a48:     	cmp	x16, x17
+182b83a4c:     	b.eq	0x182b83a54 <___swift_allocate_value_buffer+0x39a0>
+182b83a50:     	brk	#0xc472
+182b83a54:     	mov	x24, x16
+182b83a58:     	mov	x16, x8
+182b83a5c:     	mov	x17, x9
+182b83a60:     	movk	x17, #0x2e3f, lsl #48
+182b83a64:     	autda	x16, x17
+182b83a68:     	ldr	x8, [x16, #0x40]
+182b83a6c:     	mov	x9, x8
+182b83a70:     	adrp	x17, 0x1e2118000 <_xpc_uint64_get_value+0x1e2118000>
+182b83a74:     	add	x17, x17, #0xbb0
+182b83a78:     	ldr	x16, [x17]
+182b83a7c:     	blraa	x16, x17
+182b83a80:     	mov	x9, sp
+182b83a84:     	add	x8, x8, #0xf
+182b83a88:     	and	x8, x8, #0xfffffffffffffff0
+182b83a8c:     	sub	x26, x9, x8
+182b83a90:     	mov	sp, x26
+182b83a94:     	adrp	x0, 0x1eb129000 <__OBJC_PROTOCOL_$_NSObject+0x3b0>
+182b83a98:     	add	x0, x0, #0x5d8
+182b83a9c:     	adrp	x1, 0x182c26000 <_type_layout_string 8SkyLight22SLSMenuBarAgentManagerC04MenuD7MetricsV0gD0V19ProcessSerialNumber33_3BBBC4E85988A730A1C165FAC3D4F81BLLV+0xa78>
+182b83aa0:     	add	x1, x1, #0xba0
+182b83aa4:     	bl	0x182b615dc <___swift_instantiateConcreteTypeFromMangledNameV2>
+182b83aa8:     	mov	x19, sp
+182b83aac:     	ldr	x16, [x0, #-0x8]!
+182b83ab0:     	mov	x17, x0
+182b83ab4:     	movk	x17, #0x2e3f, lsl #48
+182b83ab8:     	autda	x16, x17
+182b83abc:     	ldr	x9, [x16, #0x40]
+182b83ac0:     	add	x8, x9, #0xf
+182b83ac4:     	and	x8, x8, #0xfffffffffffffff0
+182b83ac8:     	adrp	x17, 0x1e2118000 <_xpc_uint64_get_value+0x1e2118000>
+182b83acc:     	add	x17, x17, #0xbb0
+182b83ad0:     	ldr	x16, [x17]
+182b83ad4:     	blraa	x16, x17
+182b83ad8:     	mov	x9, sp
+182b83adc:     	sub	x27, x9, x8
+182b83ae0:     	mov	sp, x27
+182b83ae4:     	ldrh	w1, [x20, #0x58]
+182b83ae8:     	add	x0, x20, #0x10
+182b83aec:     	mov	x8, x27
+182b83af0:     	mov	x2, x25
+182b83af4:     	bl	0x182bc5628 <___swift_closure_destructor.42+0x154>
+182b83af8:     	mov	x8, x24
+182b83afc:     	ldr	x9, [x8, #0x30]!
+182b83b00:     	mov	x0, x27
+182b83b04:     	mov	w1, #0x1                ; =1
+182b83b08:     	mov	x2, x23
+182b83b0c:     	mov	x17, x8
+182b83b10:     	movk	x17, #0x60f0, lsl #48
+182b83b14:     	blraa	x9, x17
+182b83b18:     	cmp	w0, #0x1
+182b83b1c:     	b.ne	0x182b83b40 <___swift_allocate_value_buffer+0x3a8c>
+182b83b20:     	adrp	x1, 0x1eb129000 <__OBJC_PROTOCOL_$_NSObject+0x3b0>
+182b83b24:     	add	x1, x1, #0x5d8
+182b83b28:     	adrp	x2, 0x182c26000 <_type_layout_string 8SkyLight22SLSMenuBarAgentManagerC04MenuD7MetricsV0gD0V19ProcessSerialNumber33_3BBBC4E85988A730A1C165FAC3D4F81BLLV+0xa78>
+182b83b2c:     	add	x2, x2, #0xba0
+182b83b30:     	mov	x0, x27
+182b83b34:     	bl	0x182b61700 <___swift_instantiateConcreteTypeFromMangledNameV2+0x124>
+182b83b38:     	mov	sp, x19
+182b83b3c:     	b	0x182b83b90 <___swift_allocate_value_buffer+0x3adc>
+182b83b40:     	mov	x8, x24
+182b83b44:     	ldr	x9, [x8, #0x20]!
+182b83b48:     	mov	x0, x26
+182b83b4c:     	mov	x1, x27
+182b83b50:     	mov	x2, x23
+182b83b54:     	mov	x17, x8
+182b83b58:     	movk	x17, #0x48d8, lsl #48
+182b83b5c:     	blraa	x9, x17
+182b83b60:     	mov	sp, x19
+182b83b64:     	and	w3, w21, #0x1
+182b83b68:     	mov	x0, x26
+182b83b6c:     	mov	x1, x22
+182b83b70:     	ldur	x2, [x29, #-0xf8]
+182b83b74:     	bl	0x182b83cc0 <___swift_allocate_value_buffer+0x3c0c>
+182b83b78:     	ldr	x8, [x24, #0x8]!
+182b83b7c:     	mov	x0, x26
+182b83b80:     	mov	x1, x23
+182b83b84:     	mov	x17, x24
+182b83b88:     	movk	x17, #0x4f8, lsl #48
+182b83b8c:     	blraa	x8, x17
+182b83b90:     	mov	sp, x28
+182b83b94:     	sub	sp, x29, #0x50
+182b83b98:     	ldp	x29, x30, [sp, #0x50]
+182b83b9c:     	ldp	x20, x19, [sp, #0x40]
+182b83ba0:     	ldp	x22, x21, [sp, #0x30]
+182b83ba4:     	ldp	x24, x23, [sp, #0x20]
+182b83ba8:     	ldp	x26, x25, [sp, #0x10]
+182b83bac:     	ldp	x28, x27, [sp], #0x60
+182b83bb0:     	retab
+182b83bb4:     	bl	0x1828b8188 <_WSGetCurrentSessionPackageData>
+182b83bb8:     	cbz	x0, 0x182b83c60 <___swift_allocate_value_buffer+0x3bac>
+182b83bbc:     	ldr	x19, [x0, #0x480]
+182b83bc0:     	cbz	x19, 0x182b83c5c <___swift_allocate_value_buffer+0x3ba8>
+182b83bc4:     	mov	x0, x19
+182b83bc8:     	bl	0x188077e50 <_objc_msgSend$zeroingContainer+0x53795b0>
+182b83bcc:     	adrp	x8, 0x1eeaf3000 <_OBJC_CLASS_$__TtCC8SkyLight39PKGSystemStatusIndicatorsLayerGenerator10MediaLayer+0x18>
+182b83bd0:     	add	x0, x8, #0x480
+182b83bd4:     	bl	0x18806eab0 <_objc_msgSend$zeroingContainer+0x5370210>
+182b83bd8:     	mov	x1, x0
+182b83bdc:     	mov	x0, x19
+182b83be0:     	mov	x2, #0x0                ; =0
+182b83be4:     	mov	w3, #0x0                ; =0
+182b83be8:     	mov	w4, #0x0                ; =0
+182b83bec:     	bl	0x188077a40 <_objc_msgSend$zeroingContainer+0x53791a0>
+182b83bf0:     	mov	x20, x0
+182b83bf4:     	adrp	x8, 0x1eb129000 <__OBJC_PROTOCOL_$_NSObject+0x3b0>
+182b83bf8:     	ldr	x8, [x8, #0xde8]
+182b83bfc:     	ldr	x19, [x0, x8]
+182b83c00:     	mov	x0, x19
+182b83c04:     	bl	0x188077d10 <_objc_msgSend$zeroingContainer+0x5379470>
+182b83c08:     	mov	x0, x20
+182b83c0c:     	bl	0x18806ead0 <_objc_msgSend$zeroingContainer+0x5370230>
+182b83c10:     	cbz	x19, 0x182b83b94 <___swift_allocate_value_buffer+0x3ae0>
+182b83c14:     	ldr	x20, [x19, #0x18]
+182b83c18:     	sturb	wzr, [x29, #-0xf0]
+182b83c1c:     	mov	w8, #0x9                ; =9
+182b83c20:     	sturb	w8, [x29, #-0x60]
+182b83c24:     	ldr	x16, [x20]
+182b83c28:     	mov	x17, x20
+182b83c2c:     	movk	x17, #0x6ae1, lsl #48
+182b83c30:     	autda	x16, x17
+182b83c34:     	ldr	x8, [x16, #0x98]!
+182b83c38:     	sub	x0, x29, #0xf0
+182b83c3c:     	movk	x16, #0x606d, lsl #48
+182b83c40:     	blraa	x8, x16
+182b83c44:     	sub	x0, x29, #0xf0
+182b83c48:     	bl	0x182b92930 <___swift_closure_destructor+0x38c>
+182b83c4c:     	mov	x0, x19
+182b83c50:     	bl	0x188077cf0 <_objc_msgSend$zeroingContainer+0x5379450>
+182b83c54:     	b	0x182b83b94 <___swift_allocate_value_buffer+0x3ae0>
+182b83c58:     	brk	#0x1
+182b83c5c:     	brk	#0x1
+182b83c60:     	adrp	x8, 0x182c4d000 <__ZL24audit_stringSensorAccess.30184+0x4c>
+182b83c64:     	add	x8, x8, #0x440
+182b83c68:     	sub	x8, x8, #0x20
+182b83c6c:     	sub	sp, sp, #0x10
+182b83c70:     	str	wzr, [sp, #0x8]
+182b83c74:     	mov	w9, #0x330              ; =816
+182b83c78:     	str	x9, [sp]
+182b83c7c:     	adrp	x0, 0x182c4d000 <__ZL24audit_stringSensorAccess.30184+0x4c>
+182b83c80:     	add	x0, x0, #0x38c
+182b83c84:     	adrp	x5, 0x182c4d000 <__ZL24audit_stringSensorAccess.30184+0x4c>
+182b83c88:     	add	x5, x5, #0x410
+182b83c8c:     	orr	x4, x8, #0x8000000000000000
+182b83c90:     	mov	w1, #0xb                ; =11
+182b83c94:     	mov	w2, #0x2                ; =2
+182b83c98:     	mov	x3, #0x1d               ; =29
+182b83c9c:     	movk	x3, #0xd000, lsl #48
+182b83ca0:     	mov	w6, #0x2d               ; =45
+182b83ca4:     	mov	w7, #0x2                ; =2
+182b83ca8:     	bl	0x188071340 <_objc_msgSend$zeroingContainer+0x5372aa0>
+182b83cac:     	add	sp, sp, #0x10
+182b83cb0:     	brk	#0x1
+182b83cb4:     	brk	#0x1
+182b83cb8:     	brk	#0x1
+182b83cbc:     	brk	#0x1

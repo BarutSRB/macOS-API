@@ -1,0 +1,33 @@
+1d2b05560	pacibsp
+1d2b05564	sub sp,sp,#0x60
+1d2b05568	stp x20,x19,[sp, #0x40]
+1d2b0556c	stp x29,x30,[sp, #0x50]
+1d2b05570	add x29,sp,#0x50
+1d2b05574	bl 0x1d811e240
+1d2b05578	cbz w0,0x1d2b055d0
+1d2b0557c	ldr x0,[x20, #0x10]
+1d2b05580	cbz x0,0x1d2b055a4
+1d2b05584	bl 0x1d80425e0
+1d2b05588	mov x29,x29
+1d2b0558c	bl 0x1d81083b0
+1d2b05590	cbz x0,0x1d2b055ac
+1d2b05594	bl 0x1d2b0f454
+1d2b05598	mov x0,x19
+1d2b0559c	bl 0x1d810a760
+1d2b055a0	b 0x1d2b055b0
+1d2b055a4	bl 0x1d2b0f43c
+1d2b055a8	b 0x1d2b055c8
+1d2b055ac	bl 0x1d2a9dcd4
+1d2b055b0	bl 0x1d2b0f3fc
+1d2b055b4	cbz x8,0x1d2b055c8
+1d2b055b8	bl 0x1d2b0f39c
+1d2b055bc	cbz w0,0x1d2b055d0
+1d2b055c0	ldr d0,[sp]
+1d2b055c4	b 0x1d2b055d4
+1d2b055c8	add x0,sp,#0x20
+1d2b055cc	bl 0x1d2a9ee64
+1d2b055d0	movi v0.2D,#0x0
+1d2b055d4	ldp x29,x30,[sp, #0x50]
+1d2b055d8	ldp x20,x19,[sp, #0x40]
+1d2b055dc	add sp,sp,#0x60
+1d2b055e0	retab

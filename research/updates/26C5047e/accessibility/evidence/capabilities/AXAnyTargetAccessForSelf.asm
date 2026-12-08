@@ -1,0 +1,3 @@
+192a066cc	adrp x0,0x1e32c0000
+192a066d0	add x0,x0,#0x7e0
+192a066d4	b 0x192a0fe3c

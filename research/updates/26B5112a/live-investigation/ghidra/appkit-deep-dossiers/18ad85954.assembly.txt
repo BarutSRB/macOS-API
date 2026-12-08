@@ -1,0 +1,29 @@
+18ad85954: pacibsp
+18ad85958: sub sp,sp,#0x40
+18ad8595c: stp x29,x30,[sp, #0x30]
+18ad85960: add x29,sp,#0x30
+18ad85964: adrp x8,0x1ed8e1000
+18ad85968: ldr x0,[x8, #0xf30]
+18ad8596c: mov x8,sp
+18ad85970: adrp x16,0x1e01c8000
+18ad85974: ldr x16,[x16, #0x888]
+18ad85978: mov x17,x8
+18ad8597c: movk x17,#0x6ae1, LSL #48
+18ad85980: pacda x16,x17
+18ad85984: str x16,[sp]
+18ad85988: adrp x9,0x18b7e8000
+18ad8598c: ldr d0,[x9, #0x6d8]
+18ad85990: str d0,[sp, #0x8]
+18ad85994: add x8,x8,#0x10
+18ad85998: adrp x16,0x18ad85000
+18ad8599c: add x16,x16,#0x9c8
+18ad859a0: pacia x16,x8
+18ad859a4: adrp x8,0x1e2828000
+18ad859a8: add x8,x8,#0x738
+18ad859ac: stp x16,x8,[sp, #0x10]
+18ad859b0: stp x2,x3,[sp, #0x20]
+18ad859b4: mov x2,sp
+18ad859b8: bl 0x190068d40
+18ad859bc: ldp x29,x30,[sp, #0x30]
+18ad859c0: add sp,sp,#0x40
+18ad859c4: retab

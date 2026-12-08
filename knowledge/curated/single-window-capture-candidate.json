@@ -1,0 +1,130 @@
+[
+  {
+    "id": "capture-single-window-lookup-prior26b118-current26b123-candidate",
+    "title": "Private single-window ScreenCaptureKit lookup is a measured prior-build preview-discovery candidate, still unused",
+    "finding_type": "historical_controlled_benchmark_with_current_metadata_and_source_review",
+    "status": "probe_observation",
+    "summary": "Current OmniWM full public ScreenCaptureKit discovery remains reachable on a preview token cache miss. SIP-enabled26B118 warmed lookup tests measured full13.391ms versus private own7.790/foreign7.781ms; paired savings5.648/5.582ms in100/100iterations. Owned fixture capture pixels matched20/20. Metadata-only26B123check confirms selector/encoding, without invocation or current performance test. Candidate only for one eligible ordered-in current-Space window; bulk/shared discovery must stay.",
+    "apis": [
+      {
+        "name": "+[SCShareableContent fetchWindowForWindowID:withCompletionHandler:]",
+        "framework": "ScreenCaptureKit",
+        "kind": "objc_method",
+        "visibility": "private",
+        "sip_requirement": "not_required"
+      },
+      {
+        "name": "+[SCShareableContent getShareableContentExcludingDesktopWindows:onScreenWindowsOnly:completionHandler:]",
+        "framework": "ScreenCaptureKit",
+        "kind": "objc_method",
+        "visibility": "public",
+        "sip_requirement": "not_required"
+      }
+    ],
+    "signatures": [
+      {
+        "api": "+[SCShareableContent fetchWindowForWindowID:withCompletionHandler:]",
+        "text": "Current class-method runtime encoding v28@0:8I16@?20; uint32_t windowID and completion block. Metadata inspected, not invoked on26B123.",
+        "status": "observed_current_metadata"
+      }
+    ],
+    "tested_contexts": [
+      {
+        "version": "27.2",
+        "build": "26B118",
+        "architecture": "arm64 helpers / arm64e frameworks",
+        "sip": "enabled",
+        "scope": "Prior Mac16,9 test with existing ScreenRecordingpermission, no request.100rotated warmed lookup iterations after3warmups; own and foreign SCWindowmetadata, ownedfixture20capturepixelcomparisons. Actual method calls only on this prior build."
+      },
+      {
+        "version": "27.2",
+        "build": "26B123",
+        "architecture": "arm64 Python / arm64e frameworks",
+        "sip": "enabled",
+        "scope": "Metadata-only framework load/publicObjCruntime method lookup and type encoding. No private method invocation,capture,permission request,benchmark or product change."
+      }
+    ],
+    "analyzed_contexts": [
+      {
+        "version": "27.2",
+        "build": "26B123",
+        "scope": "Current main source reachability, cache/coalescing and public ScreenCaptureKit call; no optimization implemented."
+      }
+    ],
+    "restrictions": [
+      "Current26B123methodpresence does not establish current capture operation, permission, latency or visible presentation.",
+      "Private prior lookup only found ordered-in currentSpace windows; ordered-out case failed-3812. Preserve public bulk discovery and shared caches/coalescing.",
+      "Pixel20/20parity was an owned staticfixture, not a foreign-app image comparison. Raw batchsizes1/4/8/16; two-window crossover is inferred.",
+      "Warm API lookup metrics differ from first-ever startup and fullrunningOmniWM latency; no sum-of-medians end-to-end claim."
+    ],
+    "probe_results": [
+      {
+        "operation": "26B118warmed full/private lookup",
+        "outcome": "applied",
+        "iterations": 100,
+        "public_median_ms": 13.391291666666667,
+        "private_own_median_ms": 7.790104166666667,
+        "private_foreign_median_ms": 7.780645833333334,
+        "paired_own_saving_ms": 5.64755,
+        "paired_foreign_saving_ms": 5.58195,
+        "private_faster_iterations": 100
+      },
+      {
+        "operation": "26B118ownedstaticfixturecapture",
+        "outcome": "pixel_identical",
+        "rounds": 20
+      },
+      {
+        "operation": "26B123current methodmetadata",
+        "outcome": "present_encoding_matched",
+        "encoding": "v28@0:8I16@?20",
+        "private_invocation": false
+      }
+    ],
+    "evidence": [
+      {
+        "path": "research/updates/26B123/api-substitutions/README.md",
+        "line_start": 1,
+        "line_end": 27,
+        "role": "bounded_assessment_and_limits"
+      },
+      {
+        "path": "research/updates/26B123/api-substitutions/evidence/26B118-result-warm.json",
+        "line_start": 1,
+        "line_end": 322,
+        "role": "prior_actual_test"
+      },
+      {
+        "path": "research/updates/26B123/api-substitutions/evidence/26B118-interleaved-raw.tsv",
+        "line_start": 1,
+        "line_end": 401,
+        "role": "independently_recomputed_warm_lookup_durations"
+      },
+      {
+        "path": "research/updates/26B123/api-substitutions/evidence/26B118-ledger-excerpts.txt",
+        "line_start": 1,
+        "line_end": 6,
+        "role": "prior_exact_build_and_SIPcontext"
+      },
+      {
+        "path": "research/updates/26B123/api-substitutions/evidence/26B123-metadata-only.json",
+        "line_start": 1,
+        "line_end": 11,
+        "role": "current_presence_not_invocation"
+      },
+      {
+        "path": "research/updates/26B123/api-substitutions/evidence/PreviewCaptureCoordinator.swift",
+        "line_start": 1,
+        "line_end": 164,
+        "role": "current_public_cache_miss_path"
+      },
+      {
+        "path": "research/updates/26B123/api-substitutions/evidence/public-header-excerpt.txt",
+        "line_start": 1,
+        "line_end": 8,
+        "role": "API_specific_public_declaration"
+      }
+    ],
+    "supersedes": []
+  }
+]

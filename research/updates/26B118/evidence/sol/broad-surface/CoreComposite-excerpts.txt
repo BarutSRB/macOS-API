@@ -1,0 +1,20 @@
+Static xcrun dyld_info -disassemble output from current 26B118 arm64e cache; original line numbers retained.
+
+Original CoreComposite.disassembly.txt:152443-152459
+152443: _CCXRTargetGetRenderedOccupancy:
+152444: 0x18E522E78   ldp      q0, q1, [x0, #0x2e0] 
+152445: 0x18E522E7C   stp      q0, q1, [x8, #0x20]  
+152446: 0x18E522E80   ldr      q0, [x0, #0x300]     
+152447: 0x18E522E84   str      q0, [x8, #0x40]      
+152448: 0x18E522E88   ldp      q1, q0, [x0, #0x2c0] 
+152449: 0x18E522E8C   stp      q1, q0, [x8]         
+152450: 0x18E522E90   ret                           
+152451: _CCXRTargetGetFovTanAnglesPtr:
+152452: 0x18E522E94   add      x0, x0, #0x310       
+152453: 0x18E522E98   ret                           
+152454: _CCXRTargetSetProjectionRotationAngle:
+152455: 0x18E522E9C   str      s0, [x0, #0x320]     
+152456: 0x18E522EA0   ret                           
+152457: _CCXRTargetGetProjectionRotationAngle:
+152458: 0x18E522EA4   ldr      s0, [x0, #0x320]     
+152459: 0x18E522EA8   ret                           

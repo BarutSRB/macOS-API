@@ -1,0 +1,457 @@
+[
+  {
+    "id": "synthetic-resize-26b123-external-native-capability-and-completion-benchmark",
+    "title": "External targeted synthetic mouse resize works with SIP on but loses to AX at native completion",
+    "finding_type": "controlled_external_microbenchmark",
+    "status": "probe_observation",
+    "summary": "Normal foreign-process AppKit input dispatch resized the owned target exactly using window association and private CGEventSetWindowLocation. Unpaced startup was unreliable from drag coalescing; two display callbacks passed all strict gates. Across720timed+72warm changes, PID AX/fullgesture/heldstep medians0.553/18.496/3.445ms; private PSN medians0.485/18.735/3.350ms. All samples had exact native/content/draw/CG geometry, real lifecycle, unchanged sentinel and one native setter. No external speed advantage, background/batch support or physical-touch timing is established.",
+    "apis": [
+      {
+        "name": "AXUIElementSetAttributeValue",
+        "framework": "HIServices",
+        "kind": "function",
+        "visibility": "public",
+        "sip_requirement": "not_required"
+      },
+      {
+        "name": "CGEventPostToPid",
+        "framework": "CoreGraphics",
+        "kind": "function",
+        "visibility": "public",
+        "sip_requirement": "not_required"
+      },
+      {
+        "name": "CGEventSetWindowLocation",
+        "framework": "CoreGraphics",
+        "kind": "function",
+        "visibility": "private",
+        "sip_requirement": "not_required"
+      },
+      {
+        "name": "SLEventPostEventToPSN",
+        "framework": "SkyLight",
+        "kind": "function",
+        "visibility": "private",
+        "sip_requirement": "not_required"
+      },
+      {
+        "name": "SLSEventPostEventToPSN",
+        "framework": "SkyLight",
+        "kind": "function",
+        "visibility": "private",
+        "sip_requirement": "not_required"
+      },
+      {
+        "name": "-[NSWindow setFrame:display:]",
+        "framework": "AppKit",
+        "kind": "objc_method",
+        "visibility": "public",
+        "sip_requirement": "not_required"
+      }
+    ],
+    "signatures": [
+      {
+        "api": "CGEventSetWindowLocation",
+        "status": "current_static_and_controlled_probe",
+        "scope": "26B123 runtime lookup + inspected setter + exact external native resize.",
+        "text": "void CGEventSetWindowLocation(CGEventRef event, CGPoint windowLocalPoint);"
+      },
+      {
+        "api": "SLEventPostEventToPSN / SLSEventPostEventToPSN",
+        "status": "corrected_ABI",
+        "scope": "ProcessSerialNumber8-byte aggregate passed by value, not a pointer; live target PSN from GetProcessForPID. Both wrappers submitted events with SIPenabled; full native benchmark used SLEvent variant.",
+        "text": "int32_t fn(CGEventRef event, ProcessSerialNumber target);"
+      }
+    ],
+    "tested_contexts": [
+      {
+        "version": "27.2",
+        "build": "26B123",
+        "architecture": "arm64 standalone helpers / arm64e captured system frameworks",
+        "sip": "enabled",
+        "scope": "Mac16,9; existing AX/input trust, distinct temporary sender/ordinary genuine AppKit target with normal superclass input handling and measurement only. Width620/720,height450, content418; two transports720timed+72warm; active target only. No third-party-window/global input/SIP settings/product changes or physical touchscreen test."
+      }
+    ],
+    "analyzed_contexts": [
+      {
+        "version": "27.2",
+        "build": "26B123",
+        "architecture": "arm64e",
+        "scope": "Selected current AppKit/SkyLight mouse dispatch, event association/coalescing and targeted PSN wrapper ABI; exact bytes/hashes retained."
+      }
+    ],
+    "restrictions": [
+      "Private event-window association is build-specific and exact right-edge points/activation distance are fixture-specific. Existing AX/input permission was already granted; no prompts or bypass.",
+      "Full timing includes both display waits plus native gesture-end; held updates exclude startup/end. Event enqueue is not completion; no display presentation latency measured.",
+      "Native AppKit interaction made target key; active target only. Inactive setup failed before input. No parallel/multiwindow/batch or general app support established.",
+      "SIP-not-required is scoped to tested input submission/native resize; it is not a generic permission bypass. SLSEvent variant touch/marker submission is verified; normal mouse benchmark used SLEvent.",
+      "No target-private resize shortcut, target injection, product build or Swift invocation."
+    ],
+    "probe_results": [
+      {
+        "operation": "PID and private SLEvent native-completion comparison",
+        "outcome": "applied",
+        "timed_samples": 720,
+        "warmup_samples": 72,
+        "all_native_content_draw_CG_and_lifecycle_exact": true,
+        "sentinel_unchanged": true,
+        "native_setters_per_sample": 1
+      },
+      {
+        "operation": "Inactive target setup",
+        "outcome": "inconclusive",
+        "reason": "Fixture deactivate did not establish required inactive/frontmost state; stopped before synthetic input."
+      },
+      {
+        "operation": "Fast unpaced event startup",
+        "outcome": "unreliable",
+        "reason": "Activation/changed drag merging sometimes yielded Begin/End without requested native size; not timed as success."
+      }
+    ],
+    "evidence": [
+      {
+        "path": "research/updates/26B123/synthetic-resize/README.md",
+        "line_start": 1,
+        "line_end": 49,
+        "role": "bounded_result_and_limits"
+      },
+      {
+        "path": "research/updates/26B123/synthetic-resize/evidence/paced-run-01/results.json",
+        "line_start": 1,
+        "line_end": 72581,
+        "role": "complete_PID_native_completion_samples"
+      },
+      {
+        "path": "research/updates/26B123/synthetic-resize/evidence/paced-private-run-01/results.json",
+        "line_start": 1,
+        "line_end": 72581,
+        "role": "complete_private_native_completion_samples"
+      },
+      {
+        "path": "research/updates/26B123/synthetic-resize/evidence/summary-both.json",
+        "line_start": 1,
+        "line_end": 480,
+        "role": "reproducible_completion_statistics"
+      },
+      {
+        "path": "research/updates/26B123/synthetic-resize/evidence/frozen-paced-13/ExternalMouse.m",
+        "line_start": 1,
+        "line_end": 145,
+        "role": "exact_external_native_input_sender"
+      },
+      {
+        "path": "research/updates/26B123/synthetic-resize/evidence/frozen-paced-13/MousePacer.m",
+        "line_start": 1,
+        "line_end": 199,
+        "role": "startup_cadence_cancellation_and_included_waits"
+      },
+      {
+        "path": "research/updates/26B123/synthetic-resize/evidence/frozen-paced-13/EventTransport.m",
+        "line_start": 1,
+        "line_end": 105,
+        "role": "targeted_transports_and_permission_boundary"
+      },
+      {
+        "path": "research/updates/26B123/synthetic-resize/evidence/paced-run-01/context.json",
+        "line_start": 1,
+        "line_end": 34,
+        "role": "tested_OS_SIP_and_exact_inputs"
+      },
+      {
+        "path": "research/updates/26B123/synthetic-resize/evidence/touch-static/alternate-wrapper-abi.md",
+        "line_start": 1,
+        "line_end": 39,
+        "role": "correct_by_value_PSN_ABI"
+      },
+      {
+        "path": "research/updates/26B123/synthetic-resize/evidence/paced-inactive-01/results.json",
+        "line_start": 1,
+        "line_end": 624,
+        "role": "failed_before_input_setup"
+      },
+      {
+        "path": "research/updates/26B123/synthetic-resize/evidence/benchmark-preflight-01/results.json",
+        "line_start": 1,
+        "line_end": 749,
+        "role": "unpaced_rejected_geometry"
+      }
+    ],
+    "supersedes": []
+  },
+  {
+    "id": "synthetic-touch-26b123-valid-construction-no-target-delivery",
+    "title": "Constructed NSDirectTouch survives inspected serialization but three targeted transports did not deliver it",
+    "finding_type": "controlled_delivery_probe",
+    "status": "probe_observation",
+    "summary": "Current private NSTouch properties/phase construction and NSDirectTouch37 sender decoding passed. CG29 field110=59 retained inspected HID payload through public data serialization. Public PID and both by-value PSN wrappers yielded no NSDirectTouch37 delivery/no resize in ordinary target; only marker arrived. Zero private post results did not establish delivery. Later admission/filter reason and viable physical-touch-equivalent transport remain unresolved; failure does not establish SIP-required access.",
+    "apis": [
+      {
+        "name": "-[NSTouch _initWithIdentity:uid:device:view:properties:]",
+        "framework": "AppKit",
+        "kind": "objc_method",
+        "visibility": "private",
+        "sip_requirement": "not_required"
+      },
+      {
+        "name": "+[NSEvent _eventWithTouches:]",
+        "framework": "AppKit",
+        "kind": "objc_method",
+        "visibility": "private",
+        "sip_requirement": "not_required"
+      },
+      {
+        "name": "CGEventCreateData",
+        "framework": "CoreGraphics",
+        "kind": "function",
+        "visibility": "public",
+        "sip_requirement": "not_required"
+      },
+      {
+        "name": "CGEventCreateFromData",
+        "framework": "CoreGraphics",
+        "kind": "function",
+        "visibility": "public",
+        "sip_requirement": "not_required"
+      },
+      {
+        "name": "CGEventPostToPid",
+        "framework": "CoreGraphics",
+        "kind": "function",
+        "visibility": "public",
+        "sip_requirement": "not_required"
+      },
+      {
+        "name": "SLEventPostEventToPSN",
+        "framework": "SkyLight",
+        "kind": "function",
+        "visibility": "private",
+        "sip_requirement": "not_required"
+      },
+      {
+        "name": "SLSEventPostEventToPSN",
+        "framework": "SkyLight",
+        "kind": "function",
+        "visibility": "private",
+        "sip_requirement": "not_required"
+      }
+    ],
+    "signatures": [
+      {
+        "api": "-[NSTouch _initWithIdentity:uid:device:view:properties:]",
+        "status": "runtime_encoding_and_static_layout_verified",
+        "scope": "96-byte by-value properties on26B123; sender only, no receiver dispatch proven.",
+        "text": "@144@0:8@16q24@32@40{?=qqqQq{CGPoint=dd}{CGPoint=dd}ddB}48"
+      }
+    ],
+    "tested_contexts": [
+      {
+        "version": "27.2",
+        "build": "26B123",
+        "architecture": "arm64 standalone helpers / arm64e captured system frameworks",
+        "sip": "enabled",
+        "scope": "Separate ordinary target; existing registered type1 touch-device queried without mutation, phase/coordinate/HID construction checks. CG18 and corrected CG29 candidate posts; public PID and two private PSN transports. No target touch event arrived, so no touch-resize latency measured."
+      }
+    ],
+    "analyzed_contexts": [
+      {
+        "version": "27.2",
+        "build": "26B123",
+        "architecture": "arm64e",
+        "scope": "Current CG18 HID feature gate versus CG29 subtype59 unconditional inspected HID serialization, AppKit direct touch decoder and posting wrapper encoders. No feature flag change."
+      }
+    ],
+    "restrictions": [
+      "Source-local touch construction/roundtrip and public data serialization do not establish private post-transport equivalence or receiver coordinate contact.",
+      "No observed touch delivery, native touch resize, touch latency, generic batching, physical touchscreen or SIP-denial proof.",
+      "Factory CG29 subtype was0 on the tested path; explicit field110=59 fixed sender decoding. This is bounded inspected behavior, not a universal platform bug claim."
+    ],
+    "probe_results": [
+      {
+        "operation": "CG29 touch construction and inspected public serialization",
+        "outcome": "passed",
+        "actual_NS_type": 37,
+        "actual_touch_type": 0,
+        "phases": [
+          1,
+          2,
+          2,
+          8
+        ]
+      },
+      {
+        "operation": "PublicPID,privateSLEvent,privateSLSEvent external touch delivery",
+        "outcome": "not_observed",
+        "private_post_codes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "received_NS_types": [
+          15
+        ],
+        "native_resize": false
+      }
+    ],
+    "evidence": [
+      {
+        "path": "research/updates/26B123/synthetic-resize/README.md",
+        "line_start": 1,
+        "line_end": 49,
+        "role": "construction_delivery_separation"
+      },
+      {
+        "path": "research/updates/26B123/synthetic-resize/evidence/touch-legacy-build-01/results.json",
+        "line_start": 1,
+        "line_end": 2090,
+        "role": "strict_phase_and_inspected_wire_checks"
+      },
+      {
+        "path": "research/updates/26B123/synthetic-resize/evidence/touch-legacy-delivery-01/results.json",
+        "line_start": 1,
+        "line_end": 2328,
+        "role": "PID_delivery_failure_with_marker_control"
+      },
+      {
+        "path": "research/updates/26B123/synthetic-resize/evidence/touch-private-slevent-01/results.json",
+        "line_start": 1,
+        "line_end": 2362,
+        "role": "private_SLEvent_delivery_failure"
+      },
+      {
+        "path": "research/updates/26B123/synthetic-resize/evidence/touch-private-slsevent-01/results.json",
+        "line_start": 1,
+        "line_end": 2362,
+        "role": "private_SLSEvent_delivery_failure"
+      },
+      {
+        "path": "research/updates/26B123/synthetic-resize/evidence/frozen-probes-12/TouchBuilder.m",
+        "line_start": 1,
+        "line_end": 267,
+        "role": "actual_sender_properties_device_and_coordinate_contract"
+      },
+      {
+        "path": "research/updates/26B123/synthetic-resize/evidence/touch-static/POSTING-SERIALIZATION.md",
+        "line_start": 1,
+        "line_end": 34,
+        "role": "feature_gate_encoder_and_decoder_trace"
+      }
+    ],
+    "supersedes": []
+  },
+  {
+    "id": "synthetic-resize-26b123-other-owner-setter-transports",
+    "title": "Conditional AppleEvents owner-bounds route, unsupported AXFrame setter, and inert resize-state stubs",
+    "finding_type": "bounded_alternative_transport_investigation",
+    "status": "probe_observation",
+    "summary": "Current AppKit scripting bounds setter reaches owner setFrame:display:, but no-prompt fixture preflight returned-1744; no scripting read/write/benchmark followed. AXFrame read worked but settable query returned-25205,false. Current SLSSet/GetWindowResizeState bodies are unconditional1006-return stubs, so no guessed live probe was run. No proven new generic asynchronous/batch resize transport emerged in bounded names/selected-code scan.",
+    "apis": [
+      {
+        "name": "AEDeterminePermissionToAutomateTarget",
+        "framework": "AE",
+        "kind": "function",
+        "visibility": "public",
+        "sip_requirement": "unknown"
+      },
+      {
+        "name": "-[NSWindow(NSScripting) setBoundsAsQDRect:]",
+        "framework": "AppKit",
+        "kind": "objc_method",
+        "visibility": "private",
+        "sip_requirement": "unknown"
+      },
+      {
+        "name": "AXUIElementIsAttributeSettable",
+        "framework": "HIServices",
+        "kind": "function",
+        "visibility": "public",
+        "sip_requirement": "not_required"
+      },
+      {
+        "name": "SLSSetWindowResizeState",
+        "framework": "SkyLight",
+        "kind": "function",
+        "visibility": "private",
+        "sip_requirement": "unknown"
+      },
+      {
+        "name": "SLSGetWindowResizeState",
+        "framework": "SkyLight",
+        "kind": "function",
+        "visibility": "private",
+        "sip_requirement": "unknown"
+      }
+    ],
+    "signatures": [],
+    "tested_contexts": [
+      {
+        "version": "27.2",
+        "build": "26B123",
+        "architecture": "arm64 standalone helpers / arm64e captured system frameworks",
+        "sip": "enabled",
+        "scope": "Read-only AXFrame capability and AppleEvents askUserIfNeeded=false permission query on the owned fixture. No AppleEvent/AXFrame write, no consent prompt; stubs analyzed only."
+      }
+    ],
+    "analyzed_contexts": [
+      {
+        "version": "27.2",
+        "build": "26B123",
+        "architecture": "arm64e",
+        "scope": "AppKit setBoundsAsQDRect -> native setter; complete8-byte SLSSet/GetWindowResizeState bodies; bounded current HIServices symbol names. Installed SDK27.0/Finder scripting definition are separate host evidence, not resize test results."
+      }
+    ],
+    "restrictions": [
+      "Scriptable app support, consent and verified scripting-window identity are per-target prerequisites; no new automation permission requested.",
+      "Unsupported AXFrame on this fixture is not universal app support evidence. Static stub bodies/names scan do not prove no undiscovered transport.",
+      "No failure is labeled SIP-required."
+    ],
+    "probe_results": [
+      {
+        "operation": "AXFrame read / IsAttributeSettable",
+        "outcome": "read_succeeded_setter_unsupported",
+        "read_error": 0,
+        "settable_error": -25205,
+        "settable": false
+      },
+      {
+        "operation": "AppleEvents permission preflight without prompting",
+        "outcome": "consent_required",
+        "error": -1744,
+        "read_or_write_attempted": false
+      },
+      {
+        "operation": "SLSSet/GetWindowResizeState static complete bodies",
+        "outcome": "return_1006_without_state_access",
+        "live_probe_attempted": false
+      }
+    ],
+    "evidence": [
+      {
+        "path": "research/updates/26B123/synthetic-resize/README.md",
+        "line_start": 1,
+        "line_end": 49,
+        "role": "bounded_alternatives_outcome"
+      },
+      {
+        "path": "research/updates/26B123/synthetic-resize/evidence/touch-legacy-build-01/results.json",
+        "line_start": 1,
+        "line_end": 2090,
+        "role": "actual_no_prompt_AppleEvents_and_AXFrame_results"
+      },
+      {
+        "path": "research/updates/26B123/synthetic-resize/evidence/alternatives/REPORT.md",
+        "line_start": 1,
+        "line_end": 39,
+        "role": "owner_scripting_setter_and_static_alternatives"
+      },
+      {
+        "path": "research/updates/26B123/synthetic-resize/evidence/alternatives/SLSWindowResizeState.asm.txt",
+        "line_start": 1,
+        "line_end": 12,
+        "role": "complete_current_inert_stubs"
+      }
+    ],
+    "supersedes": []
+  }
+]

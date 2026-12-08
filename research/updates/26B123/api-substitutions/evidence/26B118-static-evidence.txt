@@ -1,0 +1,65 @@
+# ScreenCaptureKit arm64e UUID 085FAFC0-AFE8-392A-A7CA-26C000AC43F6 ; macOS 27.2 26B118
+# runtime IMPs/encodings (./imps)
++[SCShareableContent fetchWindowForWindowID:withCompletionHandler:] enc=v28@0:8I16@?20 imp_unslid=0x1ca203ed0 image=/System/Library/Frameworks/ScreenCaptureKit.framework/Versions/A/ScreenCaptureKit sym=+[SCShareableContent fetchWindowForWindowID:withCompletionHandler:]
++[SCShareableContent getWindowForWindowId:] enc=@20@0:8I16 imp_unslid=0x1ca2047c0 image=/System/Library/Frameworks/ScreenCaptureKit.framework/Versions/A/ScreenCaptureKit sym=+[SCShareableContent getWindowForWindowId:]
++[SCShareableContent getShareableContentExcludingDesktopWindows:onScreenWindowsOnly:completionHandler:] enc=v32@0:8B16B20@?24 imp_unslid=0x1ca2033dc image=/System/Library/Frameworks/ScreenCaptureKit.framework/Versions/A/ScreenCaptureKit sym=+[SCShareableContent getShareableContentExcludingDesktopWindows:onScreenWindowsOnly:completionHandler:]
++[SCShareableContent fetchShareableContentWithOption:windowID:transactionID:completionHandler:] enc=v40@0:8I16I20@24@?32 imp_unslid=0x1ca2036ec image=/System/Library/Frameworks/ScreenCaptureKit.framework/Versions/A/ScreenCaptureKit sym=+[SCShareableContent fetchShareableContentWithOption:windowID:transactionID:completionHandler:]
++[SCShareableContent fetchShareableContentWithOption:windowID:currentProcess:transactionID:completionHandler:] enc=v44@0:8I16I20B24@28@?36 imp_unslid=0x1ca2036fc image=/System/Library/Frameworks/ScreenCaptureKit.framework/Versions/A/ScreenCaptureKit sym=+[SCShareableContent fetchShareableContentWithOption:windowID:currentProcess:transactionID:completionHandler:]
++[SCShareableContent getCurrentProcessShareableContentWithCompletionHandler:] enc=v24@0:8@?16 imp_unslid=0x1ca20330c image=/System/Library/Frameworks/ScreenCaptureKit.framework/Versions/A/ScreenCaptureKit sym=+[SCShareableContent getCurrentProcessShareableContentWithCompletionHandler:]
+-[SCContentFilter initWithWindowId:] enc=@20@0:8I16 imp_unslid=0x1ca205768 image=/System/Library/Frameworks/ScreenCaptureKit.framework/Versions/A/ScreenCaptureKit sym=-[SCContentFilter(SystemUIInitializers) initWithWindowId:]
+-[SCContentFilter initWithDesktopIndependentWindow:] enc=@24@0:8@16 imp_unslid=0x1ca1cfec4 image=/System/Library/Frameworks/ScreenCaptureKit.framework/Versions/A/ScreenCaptureKit sym=-[SCContentFilter initWithDesktopIndependentWindow:]
++[SCScreenshotManager captureImageWithFilter:configuration:completionHandler:] enc=v40@0:8@16@24@?32 imp_unslid=0x1ca1fd7d0 image=/System/Library/Frameworks/ScreenCaptureKit.framework/Versions/A/ScreenCaptureKit sym=+[SCScreenshotManager captureImageWithFilter:configuration:completionHandler:]
+# selector stub resolution (./stubs)
+0x1d0005cf0: sel(add)=shared b->objc_msgSend
+0x1d00626e0: sel(add)=windowWithWindowId: b->objc_msgSend
+0x1d0060e70: sel(add)=initWithDesktopIndependentWindow: b->objc_msgSend
+0x1d0060b50: sel(add)=fetchShareableContentWithOption:windowID:transactionID:completionHandler: b->objc_msgSend
+0x1d0060b40: sel(add)=fetchShareableContentWithOption:windowID:currentProcess:transactionID:withCompletionHandler: b->objc_msgSend
+0x1d0060b60: sel(add)=fetchWindow:withCompletionHandler: b->objc_msgSend
+0x1d00608f0: sel(add)=daemonProxy b->objc_msgSend
+0x1d00626f0: sel(add)=windows b->objc_msgSend
+0x1d00626b0: sel(add)=windowID b->objc_msgSend
+0x1d0060270: sel(add)=_scUserErrorForCode:userInfo: b->objc_msgSend
+0x1d00608b0: sel(add)=createShareableContentWithWindows:displays:applications:withCompletionHandler: b->objc_msgSend
+0x1d00f4360: x16=*1e20f88c0->dispatch_group_create br
+0x1d00f4400: x16=*1e20f8bb8->dispatch_time br
+0x1d00f5ed0: x16=*1e20f88e8->dispatch_group_wait br
+0x1d0060b30: sel(add)=fetchShareableContentWithOption:windowID:currentProcess:transactionID:completionHandler: b->objc_msgSend
+0x1d0000fa0: sel(add)=UUID b->objc_msgSend
+0x1d0000fb0: sel(add)=UUIDString b->objc_msgSend
+0x1d0002d50: sel(add)=hash b->objc_msgSend
+0x1d00ff3c0: x16=*1e20fb430->kdebug_trace br
+0x1d0002310: sel(add)=countByEnumeratingWithState:objects:count: b->objc_msgSend
+0x1d00f46f0: x16=*1e20ef550->objc_storeStrong br
+0x1d00f4370: x16=*1e20f88c8->dispatch_group_enter br
+0x1CA203F68   add      x16, x16, #0x10      ; ___67+[SCShareableContent fetchWindowForWindowID:withCompletionHandler:]_block_invoke
+0x1CA203F74   add      x9, x9, #0xd60       ; ___block_descriptor_52_e8_32bs40r_e40_v24?0"SCShareableContent"8"NSError"16l
+0x1CA203F98   mov      w2, #0x8             
+0x1CA203F9C   mov      x3, x19              
+0x1CA203FA0   mov      x4, #0x0             
+0x1CA203FA4   bl       0x1d0060b50          
+0x1CA204100   bl       0x1d00626b0          
+0x1CA204104   ldr      w8, [x20, #0x30]     
+0x1CA204108   cmp      w0, w8               
+0x1CA20414C   bl       0x1d00f46f0          
+0x1CA204230   mov      x2, #-0xee4          
+0x1CA204238   bl       0x1d0060270          
+0x1CA20425C   ldr      x9, [x8, #0x10]!     
+0x1CA204260   mov      x2, x21              
+0x1CA204264   blraa    x9, x8               
+0x1CA20348C   mov      w2, #0x11            
+0x1CA2034A0   mov      w2, #0x10            
+0x1CA2034BC   bl       0x1d0060b50          
+0x1CA2037C8   add      x8, x8, #0xd30       ; ___block_descriptor_56_e8_32s40bs_e53_v40?0"NSArray"8"NSArray"16"NSArray"24"NSError"32l
+0x1CA203808   bl       0x1d0060b40          
+0x1CA204874   add      x8, x8, #0xd90       ; ___block_descriptor_48_e8_32s40r_e34_v24?0"NSDictionary"8"NSError"16l
+0x1CA20489C   bl       0x1d0060b60          
+0x1CA2048AC   mov      w1, #0xca00          
+0x1CA2048B0   movk     w1, #0x3b9a, lsl #16 
+0x1CA2048C0   bl       0x1d00f5ed0          
+0x1CA205788   ldr      x0, [x8, #0x508]     ; _OBJC_CLASS_$_SCContentSharingSessionManager@got
+0x1CA20578C   bl       0x1d0005cf0          
+0x1CA20579C   bl       0x1d00626e0          
+0x1CA2057BC   bl       0x1d0060e70          
+0x1CA1EB8BC   bl       0x1d00060f0          
+0x1CA1EB918   bl       0x1d0060b20          

@@ -1,0 +1,154 @@
+18e020544	pacibsp
+18e020548	sub sp,sp,#0x1d0
+18e02054c	stp d11,d10,[sp, #0x160]
+18e020550	stp d9,d8,[sp, #0x170]
+18e020554	stp x28,x27,[sp, #0x180]
+18e020558	stp x24,x23,[sp, #0x190]
+18e02055c	stp x22,x21,[sp, #0x1a0]
+18e020560	stp x20,x19,[sp, #0x1b0]
+18e020564	stp x29,x30,[sp, #0x1c0]
+18e020568	add x29,sp,#0x1c0
+18e02056c	mov x19,x4
+18e020570	mov x20,x3
+18e020574	mov x22,x2
+18e020578	mov x21,x0
+18e02057c	adrp x8,0x1e01cb000
+18e020580	ldr x8,[x8, #0xd68]
+18e020584	ldr x8,[x8]
+18e020588	stur x8,[x29, #-0x68]
+18e02058c	str xzr,[sp, #0x150]
+18e020590	ldp d0,d1,[x1]
+18e020594	ldp d2,d3,[x1, #0x10]
+18e020598	ldp d4,d5,[x1, #0x20]
+18e02059c	add x0,sp,#0x20
+18e0205a0	bl 0x18de93f84
+18e0205a4	ldp q0,q1,[sp, #0x60]
+18e0205a8	stp q0,q1,[sp, #0x100]
+18e0205ac	ldp q0,q1,[sp, #0x80]
+18e0205b0	stp q0,q1,[sp, #0x120]
+18e0205b4	ldp q0,q1,[sp, #0x20]
+18e0205b8	stp q0,q1,[sp, #0xc0]
+18e0205bc	ldp q0,q1,[sp, #0x40]
+18e0205c0	stp q0,q1,[sp, #0xe0]
+18e0205c4	ldr q0,[sp, #0xa0]
+18e0205c8	str q0,[sp, #0x140]
+18e0205cc	ldrb w8,[sp, #0xb0]
+18e0205d0	and w8,w8,#0x1f
+18e0205d4	strb w8,[sp, #0x150]
+18e0205d8	cbz x21,0x18e020754
+18e0205dc	adrp x8,0x1ed9f8000
+18e0205e0	ldrb w23,[x8, #0x624]
+18e0205e4	fmov d9,0x3ff0000000000000
+18e0205e8	mov w24,#0x7fe00000
+18e0205ec	fmov d10,0x3fe0000000000000
+18e0205f0	mov x8,x23
+18e0205f4	tbnz w8,#0x0,0x18e020720
+18e0205f8	ldrb w8,[x21, #0xac]
+18e0205fc	cmp w8,#0x1
+18e020600	b.ne 0x18e020710
+18e020604	str xzr,[sp, #0xb0]
+18e020608	ldp q0,q1,[x21, #0x50]
+18e02060c	stp q0,q1,[sp, #0x60]
+18e020610	ldp q0,q1,[x21, #0x70]
+18e020614	stp q0,q1,[sp, #0x80]
+18e020618	ldp q0,q1,[x21, #0x10]
+18e02061c	stp q0,q1,[sp, #0x20]
+18e020620	ldp q0,q1,[x21, #0x30]
+18e020624	stp q0,q1,[sp, #0x40]
+18e020628	ldr q0,[x21, #0x90]
+18e02062c	str q0,[sp, #0xa0]
+18e020630	ldrb w8,[x21, #0xa0]
+18e020634	and w8,w8,#0x1f
+18e020638	strb w8,[sp, #0xb0]
+18e02063c	add x0,sp,#0x20
+18e020640	add x1,sp,#0xc0
+18e020644	bl 0x18deb0b34
+18e020648	ldr x8,[x21, #0x8]
+18e02064c	ldur q0,[x8, #0x48]
+18e020650	ldur q1,[x8, #0x58]
+18e020654	stp q0,q1,[sp]
+18e020658	ldr x9,[x8, #0x88]
+18e02065c	movi v0.2D,#0x0
+18e020660	cbz x9,0x18e020674
+18e020664	ldr s1,[x9, #0x100]
+18e020668	fcmp s1,s1
+18e02066c	b.vs 0x18e020730
+18e020670	mov v0.16B,v1.16B
+18e020674	ldr q2,[sp, #0x20]
+18e020678	ldr q3,[sp, #0x40]
+18e02067c	zip1 v1.2D,v3.2D,v2.2D
+18e020680	fmul v1.2D,v1.2D,v1.2D
+18e020684	zip2 v2.2D,v3.2D,v2.2D
+18e020688	fmla v1.2D,v2.2D,v2.2D
+18e02068c	ldr d2,[sp, #0x98]
+18e020690	fcmp d2,d9
+18e020694	b.eq 0x18e0206a4
+18e020698	fmul d2,d2,d2
+18e02069c	fdiv d2,d9,d2
+18e0206a0	fmul v1.2D,v1.2D,v2.D[0x0]
+18e0206a4	dup d2,v1.D[0x1]
+18e0206a8	fcmp d2,d9
+18e0206ac	cset w8,ne
+18e0206b0	fcmp d1,d9
+18e0206b4	csinc w8,w8,wzr,eq
+18e0206b8	fsqrt d3,d2
+18e0206bc	fsqrt d4,d1
+18e0206c0	cmp w8,#0x0
+18e0206c4	fcsel d1,d4,d1,ne
+18e0206c8	fcsel d2,d3,d2,ne
+18e0206cc	fcmp d2,d1
+18e0206d0	fcsel d1,d2,d1,gt
+18e0206d4	fcvt d0,s0
+18e0206d8	fmul d0,d1,d0
+18e0206dc	fcvt s8,d0
+18e0206e0	add x0,sp,#0x20
+18e0206e4	mov x1,sp
+18e0206e8	bl 0x18de6cad4
+18e0206ec	ldp d0,d1,[sp]
+18e0206f0	ldp d2,d3,[sp, #0x10]
+18e0206f4	mov x0,x22
+18e0206f8	mov v4.16B,v8.16B
+18e0206fc	mov x1,x20
+18e020700	bl 0x18dfb5870
+18e020704	cbnz w0,0x18e02075c
+18e020708	mov x8,x23
+18e02070c	b 0x18e020714
+18e020710	mov w8,#0x0
+18e020714	ldr x21,[x21]
+18e020718	cbnz x21,0x18e0205f4
+18e02071c	b 0x18e020754
+18e020720	ldrb w8,[x21, #0xab]
+18e020724	tbz w8,#0x0,0x18e020604
+18e020728	mov w8,#0x1
+18e02072c	b 0x18e020714
+18e020730	fmov w9,s1
+18e020734	cmp w9,w24
+18e020738	b.ne 0x18e020674
+18e02073c	ldp d0,d1,[x8, #0x58]
+18e020740	fcmp d0,d1
+18e020744	fcsel d0,d0,d1,mi
+18e020748	fmul d0,d0,d10
+18e02074c	fcvt s0,d0
+18e020750	b 0x18e020674
+18e020754	mov w0,#0x0
+18e020758	b 0x18e02076c
+18e02075c	mov x0,x21
+18e020760	mov x1,x19
+18e020764	bl 0x18e020978
+18e020768	mov w0,#0x1
+18e02076c	ldur x8,[x29, #-0x68]
+18e020770	adrp x9,0x1e01cb000
+18e020774	ldr x9,[x9, #0xd68]
+18e020778	ldr x9,[x9]
+18e02077c	cmp x9,x8
+18e020780	b.ne 0x18e0207a8
+18e020784	ldp x29,x30,[sp, #0x1c0]
+18e020788	ldp x20,x19,[sp, #0x1b0]
+18e02078c	ldp x22,x21,[sp, #0x1a0]
+18e020790	ldp x24,x23,[sp, #0x190]
+18e020794	ldp x28,x27,[sp, #0x180]
+18e020798	ldp d9,d8,[sp, #0x170]
+18e02079c	ldp d11,d10,[sp, #0x160]
+18e0207a0	add sp,sp,#0x1d0
+18e0207a4	retab
+18e0207a8	bl 0x1900f5ac0

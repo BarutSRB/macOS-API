@@ -1,0 +1,11 @@
+{
+  "classes": {
+    "identical_interval_bytes": "Exact bytes and length match within the two recorded source intervals. External data/targets and behavior can still differ.",
+    "opcode_register_shape": "Equal interval lengths and one-to-one opcode/register shape. Differing bits are admitted immediate/address/offset operand fields; ADD immediates are not assumed to be addresses. Local direct branch offsets must match. Operand values, target identities, data and behavior can differ.",
+    "unique_generated_shape_pair": "Unpaired generated/anonymous names have a unique opposite-side match by the stated opcode/address-operand shape within that image unpaired set. This is a structural pairing candidate, not proof of the same API/behavior."
+  },
+  "sample_rule": "For each image and mechanical class, choose lexicographically first candidate ID and the candidate with most changed words (ties by ID). Export entry/end and up to five evenly indexed differing-word contexts. The rule is fixed before this classifier first runs; pre-existing individual investigations remain separate seed findings.",
+  "sample_failure_rule": "If a sample contradicts a mechanical class claim, withdraw that class and correct the test before using its counts.",
+  "not_reviewed": "No manual whole-body review or passing stated mechanical comparison. Metadata presence and candidate labels alone are not semantic review.",
+  "source_observations": "All221558 change records remain canonical observations; the focused1931 were independently reconciled by Claude. Source verification is distinct from implementation reading."
+}

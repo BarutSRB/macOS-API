@@ -1,0 +1,144 @@
+
+/Users/barut/macOS-API-Research/snapshots/27.2-26B123-arm64e/Binaries/SkyLight:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+0000000182696da4 <_CGSConnectionByID>:
+182696da4: d503237f    	pacibsp
+182696da8: d101c3ff    	sub	sp, sp, #0x70
+182696dac: a90267fa    	stp	x26, x25, [sp, #0x20]
+182696db0: a9035ff8    	stp	x24, x23, [sp, #0x30]
+182696db4: a90457f6    	stp	x22, x21, [sp, #0x40]
+182696db8: a9054ff4    	stp	x20, x19, [sp, #0x50]
+182696dbc: a9067bfd    	stp	x29, x30, [sp, #0x60]
+182696dc0: 910183fd    	add	x29, sp, #0x60
+182696dc4: d02ed9a8    	adrp	x8, 0x1e01cc000 <_objc_msgSend$zeroingContainer+0x5d4cd760>
+182696dc8: f943f908    	ldr	x8, [x8, #0x7f0]
+182696dcc: f9400108    	ldr	x8, [x8]
+182696dd0: f9000fe8    	str	x8, [sp, #0x18]
+182696dd4: d0358f37    	adrp	x23, 0x1ed87c000 <_gDisplayLock+0x38>
+182696dd8: b94936e8    	ldr	w8, [x23, #0x934]
+182696ddc: 34000c48    	cbz	w8, 0x182696f64 <_CGSConnectionByID+0x1c0>
+182696de0: aa0003f3    	mov	x19, x0
+182696de4: d0358f38    	adrp	x24, 0x1ed87c000 <_gDisplayLock+0x38>
+182696de8: d0358f39    	adrp	x25, 0x1ed87c000 <_gDisplayLock+0x38>
+182696dec: d0358f34    	adrp	x20, 0x1ed87c000 <_gDisplayLock+0x38>
+182696df0: 9125e294    	add	x20, x20, #0x978
+182696df4: 902fde55    	adrp	x21, 0x1e225e000 <___block_descriptor_tmp.15.17682+0x10>
+182696df8: 913202b5    	add	x21, x21, #0xc80
+182696dfc: 34000c53    	cbz	w19, 0x182696f84 <_CGSConnectionByID+0x1e0>
+182696e00: aa1303e0    	mov	x0, x19
+182696e04: 940cc1ed    	bl	0x1829c75b8 <__ZL25CGSGetKnownConnectionByIDj>
+182696e08: b5000340    	cbnz	x0, 0x182696e70 <_CGSConnectionByID+0xcc>
+182696e0c: f944bf08    	ldr	x8, [x24, #0x978]
+182696e10: b100051f    	cmn	x8, #0x1
+182696e14: 54000261    	b.ne	0x182696e60 <_CGSConnectionByID+0xbc>
+182696e18: f944bb36    	ldr	x22, [x25, #0x970]
+182696e1c: aa1603e0    	mov	x0, x22
+182696e20: 9567814c    	bl	0x188077350 <_objc_msgSend$zeroingContainer+0x5378ab0>
+182696e24: 6b00027f    	cmp	w19, w0
+182696e28: 540002c1    	b.ne	0x182696e80 <_CGSConnectionByID+0xdc>
+182696e2c: aa1603e0    	mov	x0, x22
+182696e30: d2800001    	mov	x1, #0x0                ; =0
+182696e34: 956781a3    	bl	0x1880774c0 <_objc_msgSend$zeroingContainer+0x5378c20>
+182696e38: 910053e1    	add	x1, sp, #0x14
+182696e3c: 940cc221    	bl	0x1829c76c0 <_SLSNewConnection>
+182696e40: 35000480    	cbnz	w0, 0x182696ed0 <_CGSConnectionByID+0x12c>
+182696e44: b94017f3    	ldr	w19, [sp, #0x14]
+182696e48: aa1603e0    	mov	x0, x22
+182696e4c: aa1303e1    	mov	x1, x19
+182696e50: 9567819c    	bl	0x1880774c0 <_objc_msgSend$zeroingContainer+0x5378c20>
+182696e54: b94936e8    	ldr	w8, [x23, #0x934]
+182696e58: 35fffd28    	cbnz	w8, 0x182696dfc <_CGSConnectionByID+0x58>
+182696e5c: 14000042    	b	0x182696f64 <_CGSConnectionByID+0x1c0>
+182696e60: aa1403e0    	mov	x0, x20
+182696e64: aa1503e1    	mov	x1, x21
+182696e68: 95677dba    	bl	0x188076550 <_objc_msgSend$zeroingContainer+0x5377cb0>
+182696e6c: 17ffffeb    	b	0x182696e18 <_CGSConnectionByID+0x74>
+182696e70: aa0003f6    	mov	x22, x0
+182696e74: aa1303e0    	mov	x0, x19
+182696e78: 94000055    	bl	0x182696fcc <_CGSConnectionRegistryCheckConnectionID>
+182696e7c: 1400001d    	b	0x182696ef0 <_CGSConnectionByID+0x14c>
+182696e80: aa1303e0    	mov	x0, x19
+182696e84: 94000052    	bl	0x182696fcc <_CGSConnectionRegistryCheckConnectionID>
+182696e88: 940a63d5    	bl	0x18292fddc <_SLSLogBreak>
+182696e8c: d0358f28    	adrp	x8, 0x1ed87c000 <_gDisplayLock+0x38>
+182696e90: f9400914    	ldr	x20, [x8, #0x10]
+182696e94: aa1403e0    	mov	x0, x20
+182696e98: 52800201    	mov	w1, #0x10               ; =16
+182696e9c: 95678081    	bl	0x1880770a0 <_objc_msgSend$zeroingContainer+0x5378800>
+182696ea0: 34000260    	cbz	w0, 0x182696eec <_CGSConnectionByID+0x148>
+182696ea4: b0002ca8    	adrp	x8, 0x182c2b000 <_type_layout_string 7PKGCore24WindowInteractionSessionC11OutputEventO23CommitDragMovementStateV+0x10>
+182696ea8: fd409100    	ldr	d0, [x8, #0x120]
+182696eac: bd0003e0    	str	s0, [sp]
+182696eb0: b90007f3    	str	w19, [sp, #0x4]
+182696eb4: b0ffffe0    	adrp	x0, 0x182693000 <_xpc_uint64_get_value+0x182693000>
+182696eb8: 91000000    	add	x0, x0, #0x0
+182696ebc: d00031a3    	adrp	x3, 0x182ccc000 <_xpc_uint64_get_value+0x182ccc000>
+182696ec0: 91312063    	add	x3, x3, #0xc48
+182696ec4: 910003e4    	mov	x4, sp
+182696ec8: aa1403e1    	mov	x1, x20
+182696ecc: 14000022    	b	0x182696f54 <_CGSConnectionByID+0x1b0>
+182696ed0: 940a63c3    	bl	0x18292fddc <_SLSLogBreak>
+182696ed4: d0358f28    	adrp	x8, 0x1ed87c000 <_gDisplayLock+0x38>
+182696ed8: f9400913    	ldr	x19, [x8, #0x10]
+182696edc: aa1303e0    	mov	x0, x19
+182696ee0: 52800201    	mov	w1, #0x10               ; =16
+182696ee4: 9567806f    	bl	0x1880770a0 <_objc_msgSend$zeroingContainer+0x5378800>
+182696ee8: 35000200    	cbnz	w0, 0x182696f28 <_CGSConnectionByID+0x184>
+182696eec: d2800016    	mov	x22, #0x0               ; =0
+182696ef0: f9400fe8    	ldr	x8, [sp, #0x18]
+182696ef4: d02ed9a9    	adrp	x9, 0x1e01cc000 <_objc_msgSend$zeroingContainer+0x5d4cd760>
+182696ef8: f943f929    	ldr	x9, [x9, #0x7f0]
+182696efc: f9400129    	ldr	x9, [x9]
+182696f00: eb08013f    	cmp	x9, x8
+182696f04: 54000621    	b.ne	0x182696fc8 <_CGSConnectionByID+0x224>
+182696f08: aa1603e0    	mov	x0, x22
+182696f0c: a9467bfd    	ldp	x29, x30, [sp, #0x60]
+182696f10: a9454ff4    	ldp	x20, x19, [sp, #0x50]
+182696f14: a94457f6    	ldp	x22, x21, [sp, #0x40]
+182696f18: a9435ff8    	ldp	x24, x23, [sp, #0x30]
+182696f1c: a94267fa    	ldp	x26, x25, [sp, #0x20]
+182696f20: 9101c3ff    	add	sp, sp, #0x70
+182696f24: d65f0fff    	retab
+182696f28: b94017e8    	ldr	w8, [sp, #0x14]
+182696f2c: b0002ca9    	adrp	x9, 0x182c2b000 <_type_layout_string 7PKGCore24WindowInteractionSessionC11OutputEventO23CommitDragMovementStateV+0x10>
+182696f30: fd409120    	ldr	d0, [x9, #0x120]
+182696f34: bd0003e0    	str	s0, [sp]
+182696f38: b90007e8    	str	w8, [sp, #0x4]
+182696f3c: b0ffffe0    	adrp	x0, 0x182693000 <_xpc_uint64_get_value+0x182693000>
+182696f40: 91000000    	add	x0, x0, #0x0
+182696f44: d00031a3    	adrp	x3, 0x182ccc000 <_xpc_uint64_get_value+0x182ccc000>
+182696f48: 91306863    	add	x3, x3, #0xc1a
+182696f4c: 910003e4    	mov	x4, sp
+182696f50: aa1303e1    	mov	x1, x19
+182696f54: 52800202    	mov	w2, #0x10               ; =16
+182696f58: 52800105    	mov	w5, #0x8                ; =8
+182696f5c: 95677bfd    	bl	0x188075f50 <_objc_msgSend$zeroingContainer+0x53776b0>
+182696f60: 17ffffe3    	b	0x182696eec <_CGSConnectionByID+0x148>
+182696f64: 90002f20    	adrp	x0, 0x182c7a000 <__ZL26hid_usb_apple_2_adb_keymap+0x2cf60>
+182696f68: 912a9c00    	add	x0, x0, #0xaa7
+182696f6c: 90002f21    	adrp	x1, 0x182c7a000 <__ZL26hid_usb_apple_2_adb_keymap+0x2cf60>
+182696f70: 912ae421    	add	x1, x1, #0xab9
+182696f74: 90002f23    	adrp	x3, 0x182c7a000 <__ZL26hid_usb_apple_2_adb_keymap+0x2cf60>
+182696f78: 912b2863    	add	x3, x3, #0xaca
+182696f7c: 52803542    	mov	w2, #0x1aa              ; =426
+182696f80: 95675d38    	bl	0x18806e460 <_objc_msgSend$zeroingContainer+0x536fbc0>
+182696f84: 940a6396    	bl	0x18292fddc <_SLSLogBreak>
+182696f88: d0358f28    	adrp	x8, 0x1ed87c000 <_gDisplayLock+0x38>
+182696f8c: f9400913    	ldr	x19, [x8, #0x10]
+182696f90: aa1303e0    	mov	x0, x19
+182696f94: 52800201    	mov	w1, #0x10               ; =16
+182696f98: 95678042    	bl	0x1880770a0 <_objc_msgSend$zeroingContainer+0x5378800>
+182696f9c: 34fffa80    	cbz	w0, 0x182696eec <_CGSConnectionByID+0x148>
+182696fa0: 790003ff    	strh	wzr, [sp]
+182696fa4: b0ffffe0    	adrp	x0, 0x182693000 <_xpc_uint64_get_value+0x182693000>
+182696fa8: 91000000    	add	x0, x0, #0x0
+182696fac: d00031a3    	adrp	x3, 0x182ccc000 <_xpc_uint64_get_value+0x182ccc000>
+182696fb0: 912fcc63    	add	x3, x3, #0xbf3
+182696fb4: 910003e4    	mov	x4, sp
+182696fb8: aa1303e1    	mov	x1, x19
+182696fbc: 52800202    	mov	w2, #0x10               ; =16
+182696fc0: 52800045    	mov	w5, #0x2                ; =2
+182696fc4: 17ffffe6    	b	0x182696f5c <_CGSConnectionByID+0x1b8>
+182696fc8: 9567545e    	bl	0x18806c140 <_objc_msgSend$zeroingContainer+0x536d8a0>

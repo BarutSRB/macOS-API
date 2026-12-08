@@ -1,0 +1,967 @@
+image: SkyLight
+old: _SLSOrderSurface @ 0x1829b1278 size 1892
+new: _SLSOrderSurface @ 0x1829b1278 size 1892
+kind: data-layout token_delta: 1
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -456,5 +456,5 @@
+ ["B", ["SELF", 1856]]
+ aa0003f3
+-f947db60
++f947ab60
+ ["BL", ["UNRESOLVED"]]
+ ["B", ["SELF", 1876]]
+
+== 26B5112a disassembly (extracted Binaries/SkyLight) ==
+00000001829b1278 <_SLSOrderSurface>:
+1829b1278:     	pacibsp
+1829b127c:     	sub	sp, sp, #0xc0
+1829b1280:     	stp	x28, x27, [sp, #0x60]
+1829b1284:     	stp	x26, x25, [sp, #0x70]
+1829b1288:     	stp	x24, x23, [sp, #0x80]
+1829b128c:     	stp	x22, x21, [sp, #0x90]
+1829b1290:     	stp	x20, x19, [sp, #0xa0]
+1829b1294:     	stp	x29, x30, [sp, #0xb0]
+1829b1298:     	add	x29, sp, #0xb0
+1829b129c:     	mov	x24, x4
+1829b12a0:     	mov	x25, x3
+1829b12a4:     	mov	x23, x2
+1829b12a8:     	mov	x20, x1
+1829b12ac:     	mov	x21, x0
+1829b12b0:     	adrp	x8, 0x1e01c8000 <_objc_msgSend$zeroingContainer+0x5d4c9780>
+1829b12b4:     	ldr	x8, [x8, #0x8a8]
+1829b12b8:     	ldr	x8, [x8]
+1829b12bc:     	str	x8, [sp, #0x58]
+1829b12c0:     	bl	0x188076e60 <_objc_msgSend$zeroingContainer+0x53785e0>
+1829b12c4:     	mov	x19, x0
+1829b12c8:     	mov	x0, x21
+1829b12cc:     	bl	0x1826974b0 <_CGSGetConnectionPortById>
+1829b12d0:     	adrp	x8, 0x182c2b000 <_type_layout_string 7PKGCore24WindowInteractionSessionC11OutputEventO23CommitDragMovementStateV+0x30>
+1829b12d4:     	ldr	d0, [x8, #0x308]
+1829b12d8:     	adrp	x8, 0x1e01c8000 <_objc_msgSend$zeroingContainer+0x5d4c9780>
+1829b12dc:     	ldr	x8, [x8, #0xab0]
+1829b12e0:     	ldr	x8, [x8]
+1829b12e4:     	str	x8, [sp, #0x20]
+1829b12e8:     	stp	w20, w23, [sp, #0x28]
+1829b12ec:     	stp	w25, w24, [sp, #0x30]
+1829b12f0:     	str	d0, [sp, #0x8]
+1829b12f4:     	mov	w8, #0x758f             ; =30095
+1829b12f8:     	stp	wzr, w8, [sp, #0x18]
+1829b12fc:     	stp	w0, wzr, [sp, #0x10]
+1829b1300:     	add	x0, sp, #0x8
+1829b1304:     	bl	0x188078e50 <_objc_msgSend$zeroingContainer+0x537a5d0>
+1829b1308:     	add	x0, sp, #0x8
+1829b130c:     	mov	w1, #0x1                ; =1
+1829b1310:     	mov	w2, #0x30               ; =48
+1829b1314:     	mov	w3, #0x0                ; =0
+1829b1318:     	mov	w4, #0x0                ; =0
+1829b131c:     	mov	w5, #0x0                ; =0
+1829b1320:     	mov	w6, #0x0                ; =0
+1829b1324:     	bl	0x188076b60 <_objc_msgSend$zeroingContainer+0x53782e0>
+1829b1328:     	mov	x21, x0
+1829b132c:     	mov	x0, x20
+1829b1330:     	bl	0x1829b10a0 <_surface_is_shimmable>
+1829b1334:     	cbz	w0, 0x1829b193c <_SLSOrderSurface+0x6c4>
+1829b1338:     	bl	0x1829c81e4 <_SLSMainConnection>
+1829b133c:     	mov	x1, x20
+1829b1340:     	mov	w2, #0x1                ; =1
+1829b1344:     	bl	0x182996a38 <_CGSWindowGetMappedImpl>
+1829b1348:     	mov	x20, x0
+1829b134c:     	ldr	x21, [x0, #0x78]
+1829b1350:     	str	w23, [sp, #0x54]
+1829b1354:     	mov	x0, x21
+1829b1358:     	mov	x1, x23
+1829b135c:     	bl	0x1826ac280 <__ZNSt3__112__hash_tableIjNS_4hashIjEENS_8equal_toIjEENS_9allocatorIjEEE4findIjEENS_15__hash_iteratorIPNS_11__hash_nodeIjPvEEEERKT_>
+1829b1360:     	cbz	x0, 0x1829b13c0 <_SLSOrderSurface+0x148>
+1829b1364:     	add	x2, sp, #0x54
+1829b1368:     	mov	x0, x21
+1829b136c:     	mov	x1, x23
+1829b1370:     	bl	0x1826abc80 <__ZZNSt3__112__hash_tableINS_17__hash_value_typeIj10CGSSurfaceEENS_22__unordered_map_hasherIjNS_4pairIKjS2_EENS_4hashIjEENS_8equal_toIjEEEENS_21__unordered_map_equalIjS7_SB_S9_EENS_9allocatorIS7_EEE16__emplace_uniqueB9nqn220106IJRKNS_21piecewise_construct_tENS_5tupleIJRS6_EEENSM_IJEEEEEENS5_INS_15__hash_iteratorIPNS_11__hash_nodeIS3_PvEEEEbEEDpOT_ENKUlSN_SL_OSO_OSP_E_clESN_SL_S10_S11_>
+1829b1374:     	mov	x22, x0
+1829b1378:     	adrp	x27, 0x1e0175000 <_objc_msgSend$zeroingContainer+0x5d476780>
+1829b137c:     	ldr	x0, [x27, #0xfb0]
+1829b1380:     	bl	0x188017f70 <_objc_msgSend$zeroingContainer+0x53196f0>
+1829b1384:     	ldr	x0, [x27, #0xfb0]
+1829b1388:     	mov	w2, #0x1                ; =1
+1829b138c:     	bl	0x18801bee0 <_objc_msgSend$zeroingContainer+0x531d660>
+1829b1390:     	cmp	w25, #0x0
+1829b1394:     	b.gt	0x1829b13c8 <_SLSOrderSurface+0x150>
+1829b1398:     	cmn	w25, #0x1
+1829b139c:     	b.eq	0x1829b13e8 <_SLSOrderSurface+0x170>
+1829b13a0:     	cbnz	w25, 0x1829b1930 <_SLSOrderSurface+0x6b8>
+1829b13a4:     	ldrb	w8, [x22, #0x59]
+1829b13a8:     	tbnz	w8, #0x0, 0x1829b1930 <_SLSOrderSurface+0x6b8>
+1829b13ac:     	mov	w8, #0x1                ; =1
+1829b13b0:     	strb	w8, [x22, #0x59]
+1829b13b4:     	ldr	x0, [x22, #0x40]
+1829b13b8:     	bl	0x18801b2e0 <_objc_msgSend$zeroingContainer+0x531ca60>
+1829b13bc:     	b	0x1829b1930 <_SLSOrderSurface+0x6b8>
+1829b13c0:     	mov	w21, #0x3e9             ; =1001
+1829b13c4:     	b	0x1829b193c <_SLSOrderSurface+0x6c4>
+1829b13c8:     	cmp	w25, #0x1
+1829b13cc:     	b.eq	0x1829b1408 <_SLSOrderSurface+0x190>
+1829b13d0:     	cmp	w25, #0x2
+1829b13d4:     	b.ne	0x1829b1930 <_SLSOrderSurface+0x6b8>
+1829b13d8:     	ldrb	w8, [x22, #0x59]
+1829b13dc:     	cmp	w8, #0x1
+1829b13e0:     	b.eq	0x1829b15a4 <_SLSOrderSurface+0x32c>
+1829b13e4:     	b	0x1829b1930 <_SLSOrderSurface+0x6b8>
+1829b13e8:     	cbz	w24, 0x1829b1428 <_SLSOrderSurface+0x1b0>
+1829b13ec:     	cmn	w24, #0x1
+1829b13f0:     	b.ne	0x1829b1748 <_SLSOrderSurface+0x4d0>
+1829b13f4:     	ldrb	w8, [x22, #0x58]
+1829b13f8:     	cmp	w8, #0x1
+1829b13fc:     	b.ne	0x1829b1930 <_SLSOrderSurface+0x6b8>
+1829b1400:     	strb	wzr, [x22, #0x58]
+1829b1404:     	b	0x1829b15a8 <_SLSOrderSurface+0x330>
+1829b1408:     	cbz	w24, 0x1829b14d8 <_SLSOrderSurface+0x260>
+1829b140c:     	cmn	w24, #0x1
+1829b1410:     	b.ne	0x1829b1838 <_SLSOrderSurface+0x5c0>
+1829b1414:     	ldrb	w8, [x22, #0x58]
+1829b1418:     	tbnz	w8, #0x0, 0x1829b1930 <_SLSOrderSurface+0x6b8>
+1829b141c:     	mov	w8, #0x1                ; =1
+1829b1420:     	strb	w8, [x22, #0x58]
+1829b1424:     	b	0x1829b15a8 <_SLSOrderSurface+0x330>
+1829b1428:     	add	x0, sp, #0x8
+1829b142c:     	add	x1, x21, #0x28
+1829b1430:     	bl	0x1826abbd8 <__ZNSt3__16vectorIjNS_9allocatorIjEEEC2B9nqn220106ERKS3_>
+1829b1434:     	ldp	x24, x26, [sp, #0x8]
+1829b1438:     	sub	x8, x26, x24
+1829b143c:     	asr	x2, x8, #2
+1829b1440:     	mov	x0, x24
+1829b1444:     	mov	x1, x23
+1829b1448:     	bl	0x1880813e0 <_objc_msgSend$zeroingContainer+0x5382b60>
+1829b144c:     	mov	w25, #0x0               ; =0
+1829b1450:     	cbz	x0, 0x1829b1468 <_SLSOrderSurface+0x1f0>
+1829b1454:     	cmp	x0, x26
+1829b1458:     	b.eq	0x1829b1468 <_SLSOrderSurface+0x1f0>
+1829b145c:     	sub	x8, x0, x24
+1829b1460:     	tst	x8, #0x3fffffffc
+1829b1464:     	cset	w25, eq
+1829b1468:     	cbz	x24, 0x1829b1474 <_SLSOrderSurface+0x1fc>
+1829b146c:     	mov	x0, x24
+1829b1470:     	bl	0x188080870 <_objc_msgSend$zeroingContainer+0x5381ff0>
+1829b1474:     	tbnz	w25, #0x0, 0x1829b14c4 <_SLSOrderSurface+0x24c>
+1829b1478:     	ldp	x0, x1, [x21, #0x28]
+1829b147c:     	add	x2, sp, #0x54
+1829b1480:     	bl	0x1826ab180 <__ZNSt3__16removeB9nqn220106INS_11__wrap_iterIPjEEjEET_S4_S4_RKT0_>
+1829b1484:     	ldp	x1, x8, [x21, #0x28]
+1829b1488:     	subs	x9, x8, x0
+1829b148c:     	b.eq	0x1829b14b8 <_SLSOrderSurface+0x240>
+1829b1490:     	sub	x10, x0, x1
+1829b1494:     	add	x23, x1, x10
+1829b1498:     	add	x1, x23, x9
+1829b149c:     	sub	x24, x8, x1
+1829b14a0:     	mov	x0, x23
+1829b14a4:     	mov	x2, x24
+1829b14a8:     	bl	0x18806c560 <_objc_msgSend$zeroingContainer+0x536dce0>
+1829b14ac:     	add	x8, x23, x24
+1829b14b0:     	str	x8, [x21, #0x30]
+1829b14b4:     	ldr	x1, [x21, #0x28]
+1829b14b8:     	add	x0, x21, #0x28
+1829b14bc:     	add	x2, sp, #0x54
+1829b14c0:     	bl	0x1826ab410 <__ZNSt3__16vectorIjNS_9allocatorIjEEE6insertENS_11__wrap_iterIPKjEERS5_>
+1829b14c4:     	ldrb	w8, [x22, #0x59]
+1829b14c8:     	cmp	w8, #0x1
+1829b14cc:     	b.eq	0x1829b15a4 <_SLSOrderSurface+0x32c>
+1829b14d0:     	eor	w26, w25, #0x1
+1829b14d4:     	b	0x1829b192c <_SLSOrderSurface+0x6b4>
+1829b14d8:     	add	x0, sp, #0x8
+1829b14dc:     	add	x1, x21, #0x28
+1829b14e0:     	bl	0x1826abbd8 <__ZNSt3__16vectorIjNS_9allocatorIjEEEC2B9nqn220106ERKS3_>
+1829b14e4:     	ldp	x24, x26, [sp, #0x8]
+1829b14e8:     	sub	x8, x26, x24
+1829b14ec:     	asr	x2, x8, #2
+1829b14f0:     	mov	x0, x24
+1829b14f4:     	mov	x1, x23
+1829b14f8:     	bl	0x1880813e0 <_objc_msgSend$zeroingContainer+0x5382b60>
+1829b14fc:     	mov	x25, #-0x1              ; =-1
+1829b1500:     	cbz	x0, 0x1829b1514 <_SLSOrderSurface+0x29c>
+1829b1504:     	cmp	x0, x26
+1829b1508:     	b.eq	0x1829b1514 <_SLSOrderSurface+0x29c>
+1829b150c:     	sub	x8, x0, x24
+1829b1510:     	sbfx	x25, x8, #2, #32
+1829b1514:     	ldp	x9, x8, [x21, #0x28]
+1829b1518:     	sub	x8, x8, x9
+1829b151c:     	asr	x8, x8, #2
+1829b1520:     	sub	x28, x8, #0x1
+1829b1524:     	cmp	x28, x25
+1829b1528:     	cset	w26, ne
+1829b152c:     	cbz	x24, 0x1829b1538 <_SLSOrderSurface+0x2c0>
+1829b1530:     	mov	x0, x24
+1829b1534:     	bl	0x188080870 <_objc_msgSend$zeroingContainer+0x5381ff0>
+1829b1538:     	cmp	x28, x25
+1829b153c:     	b.eq	0x1829b1598 <_SLSOrderSurface+0x320>
+1829b1540:     	ldp	x0, x1, [x21, #0x28]
+1829b1544:     	add	x2, sp, #0x54
+1829b1548:     	bl	0x1826ab180 <__ZNSt3__16removeB9nqn220106INS_11__wrap_iterIPjEEjEET_S4_S4_RKT0_>
+1829b154c:     	mov	x8, x0
+1829b1550:     	ldr	x0, [x21, #0x30]
+1829b1554:     	subs	x9, x0, x8
+1829b1558:     	b.eq	0x1829b1584 <_SLSOrderSurface+0x30c>
+1829b155c:     	ldr	x10, [x21, #0x28]
+1829b1560:     	sub	x8, x8, x10
+1829b1564:     	add	x24, x10, x8
+1829b1568:     	add	x1, x24, x9
+1829b156c:     	sub	x25, x0, x1
+1829b1570:     	mov	x0, x24
+1829b1574:     	mov	x2, x25
+1829b1578:     	bl	0x18806c560 <_objc_msgSend$zeroingContainer+0x536dce0>
+1829b157c:     	add	x0, x24, x25
+1829b1580:     	str	x0, [x21, #0x30]
+1829b1584:     	ldr	x8, [x21, #0x38]
+1829b1588:     	cmp	x0, x8
+1829b158c:     	b.hs	0x1829b1980 <_SLSOrderSurface+0x708>
+1829b1590:     	str	w23, [x0], #0x4
+1829b1594:     	str	x0, [x21, #0x30]
+1829b1598:     	ldrb	w8, [x22, #0x59]
+1829b159c:     	cmp	w8, #0x1
+1829b15a0:     	b.ne	0x1829b192c <_SLSOrderSurface+0x6b4>
+1829b15a4:     	strb	wzr, [x22, #0x59]
+1829b15a8:     	ldp	x8, x9, [x21, #0x28]
+1829b15ac:     	cmp	x9, x8
+1829b15b0:     	b.eq	0x1829b1930 <_SLSOrderSurface+0x6b8>
+1829b15b4:     	mov	x9, #0x0                ; =0
+1829b15b8:     	mov	w22, #0x1               ; =1
+1829b15bc:     	add	x2, x8, x9, lsl #2
+1829b15c0:     	ldr	w1, [x2]
+1829b15c4:     	mov	x0, x21
+1829b15c8:     	bl	0x1826abc80 <__ZZNSt3__112__hash_tableINS_17__hash_value_typeIj10CGSSurfaceEENS_22__unordered_map_hasherIjNS_4pairIKjS2_EENS_4hashIjEENS_8equal_toIjEEEENS_21__unordered_map_equalIjS7_SB_S9_EENS_9allocatorIS7_EEE16__emplace_uniqueB9nqn220106IJRKNS_21piecewise_construct_tENS_5tupleIJRS6_EEENSM_IJEEEEEENS5_INS_15__hash_iteratorIPNS_11__hash_nodeIS3_PvEEEEbEEDpOT_ENKUlSN_SL_OSO_OSP_E_clESN_SL_S10_S11_>
+1829b15cc:     	ldr	x8, [x0, #0x40]
+1829b15d0:     	cbnz	x8, 0x1829b15f0 <_SLSOrderSurface+0x378>
+1829b15d4:     	mov	w9, w22
+1829b15d8:     	ldp	x8, x10, [x21, #0x28]
+1829b15dc:     	sub	x10, x10, x8
+1829b15e0:     	add	w22, w22, #0x1
+1829b15e4:     	cmp	x9, x10, asr #2
+1829b15e8:     	b.hs	0x1829b1930 <_SLSOrderSurface+0x6b8>
+1829b15ec:     	b	0x1829b15bc <_SLSOrderSurface+0x344>
+1829b15f0:     	mov	x0, x20
+1829b15f4:     	bl	0x18299728c <_CGSWindowGetSurfaceAboveContext>
+1829b15f8:     	cbz	x0, 0x1829b1930 <_SLSOrderSurface+0x6b8>
+1829b15fc:     	bl	0x18801a190 <_objc_msgSend$zeroingContainer+0x531b910>
+1829b1600:     	mov	x22, x0
+1829b1604:     	ldr	x0, [x27, #0xfb0]
+1829b1608:     	bl	0x188017f70 <_objc_msgSend$zeroingContainer+0x53196f0>
+1829b160c:     	ldr	x0, [x27, #0xfb0]
+1829b1610:     	mov	w2, #0x1                ; =1
+1829b1614:     	bl	0x18801bee0 <_objc_msgSend$zeroingContainer+0x531d660>
+1829b1618:     	ldp	x8, x9, [x21, #0x28]
+1829b161c:     	cmp	x9, x8
+1829b1620:     	b.eq	0x1829b173c <_SLSOrderSurface+0x4c4>
+1829b1624:     	mov	x9, #0x0                ; =0
+1829b1628:     	mov	w28, #0x1               ; =1
+1829b162c:     	adrp	x23, 0x1e2267000 <_xpc_uint64_get_value+0x1e2267000>
+1829b1630:     	add	x23, x23, #0x510
+1829b1634:     	add	x2, x8, x9, lsl #2
+1829b1638:     	ldr	w1, [x2]
+1829b163c:     	mov	x0, x21
+1829b1640:     	bl	0x1826abc80 <__ZZNSt3__112__hash_tableINS_17__hash_value_typeIj10CGSSurfaceEENS_22__unordered_map_hasherIjNS_4pairIKjS2_EENS_4hashIjEENS_8equal_toIjEEEENS_21__unordered_map_equalIjS7_SB_S9_EENS_9allocatorIS7_EEE16__emplace_uniqueB9nqn220106IJRKNS_21piecewise_construct_tENS_5tupleIJRS6_EEENSM_IJEEEEEENS5_INS_15__hash_iteratorIPNS_11__hash_nodeIS3_PvEEEEbEEDpOT_ENKUlSN_SL_OSO_OSP_E_clESN_SL_S10_S11_>
+1829b1644:     	mov	x24, x0
+1829b1648:     	ldrb	w8, [x0, #0x58]
+1829b164c:     	mov	x25, x22
+1829b1650:     	tbnz	w8, #0x0, 0x1829b1708 <_SLSOrderSurface+0x490>
+1829b1654:     	cbz	x20, 0x1829b16fc <_SLSOrderSurface+0x484>
+1829b1658:     	ldr	w0, [x20, #0x24]
+1829b165c:     	bl	0x1829cc124 <_CGSCurrentProcessOwnsConnectionID>
+1829b1660:     	cbz	w0, 0x1829b16fc <_SLSOrderSurface+0x484>
+1829b1664:     	ldr	x0, [x20, #0x58]
+1829b1668:     	cbnz	x0, 0x1829b1700 <_SLSOrderSurface+0x488>
+1829b166c:     	adrp	x8, 0x1e0175000 <_objc_msgSend$zeroingContainer+0x5d476780>
+1829b1670:     	ldr	x0, [x8, #0xd68]
+1829b1674:     	ldr	w2, [x20, #0x14]
+1829b1678:     	mov	x3, #0x0                ; =0
+1829b167c:     	bl	0x188018570 <_objc_msgSend$zeroingContainer+0x5319cf0>
+1829b1680:     	bl	0x18806eae0 <_objc_msgSend$zeroingContainer+0x5370260>
+1829b1684:     	str	x0, [x20, #0x58]
+1829b1688:     	bl	0x1826a0280 <_CGSGetMainConnectionMachPort>
+1829b168c:     	mov	x25, x0
+1829b1690:     	ldr	w26, [x20, #0x10]
+1829b1694:     	ldr	x0, [x20, #0x58]
+1829b1698:     	bl	0x188018560 <_objc_msgSend$zeroingContainer+0x5319ce0>
+1829b169c:     	mov	x2, x0
+1829b16a0:     	mov	x0, x25
+1829b16a4:     	mov	x1, x26
+1829b16a8:     	mov	w3, #0x0                ; =0
+1829b16ac:     	bl	0x182b306f0 <__CGSWindowSetSurfaceContext>
+1829b16b0:     	adrp	x8, 0x1e0175000 <_objc_msgSend$zeroingContainer+0x5d476780>
+1829b16b4:     	ldr	x0, [x8, #0xdd8]
+1829b16b8:     	bl	0x18801a190 <_objc_msgSend$zeroingContainer+0x531b910>
+1829b16bc:     	mov	x25, x0
+1829b16c0:     	mov	x2, x23
+1829b16c4:     	bl	0x1880145d0 <_objc_msgSend$zeroingContainer+0x5315d50>
+1829b16c8:     	movi.2d	v0, #0000000000000000
+1829b16cc:     	movi.2d	v1, #0000000000000000
+1829b16d0:     	mov	x0, x25
+1829b16d4:     	bl	0x18801b990 <_objc_msgSend$zeroingContainer+0x531d110>
+1829b16d8:     	movi.2d	v0, #0000000000000000
+1829b16dc:     	movi.2d	v1, #0000000000000000
+1829b16e0:     	mov	x0, x25
+1829b16e4:     	bl	0x188014920 <_objc_msgSend$zeroingContainer+0x53160a0>
+1829b16e8:     	ldr	x0, [x20, #0x58]
+1829b16ec:     	mov	x2, x25
+1829b16f0:     	bl	0x18801c430 <_objc_msgSend$zeroingContainer+0x531dbb0>
+1829b16f4:     	ldr	x0, [x20, #0x58]
+1829b16f8:     	b	0x1829b1700 <_SLSOrderSurface+0x488>
+1829b16fc:     	mov	x0, #0x0                ; =0
+1829b1700:     	bl	0x18801a190 <_objc_msgSend$zeroingContainer+0x531b910>
+1829b1704:     	mov	x25, x0
+1829b1708:     	ldr	x0, [x24, #0x40]
+1829b170c:     	bl	0x18801b2e0 <_objc_msgSend$zeroingContainer+0x531ca60>
+1829b1710:     	ldrb	w8, [x24, #0x59]
+1829b1714:     	tbnz	w8, #0x0, 0x1829b1724 <_SLSOrderSurface+0x4ac>
+1829b1718:     	ldr	x2, [x24, #0x40]
+1829b171c:     	mov	x0, x25
+1829b1720:     	bl	0x188017b50 <_objc_msgSend$zeroingContainer+0x53192d0>
+1829b1724:     	mov	w9, w28
+1829b1728:     	ldp	x8, x10, [x21, #0x28]
+1829b172c:     	sub	x10, x10, x8
+1829b1730:     	add	w28, w28, #0x1
+1829b1734:     	cmp	x9, x10, asr #2
+1829b1738:     	b.lo	0x1829b1634 <_SLSOrderSurface+0x3bc>
+1829b173c:     	ldr	x0, [x27, #0xfb0]
+1829b1740:     	bl	0x1880183e0 <_objc_msgSend$zeroingContainer+0x5319b60>
+1829b1744:     	b	0x1829b1930 <_SLSOrderSurface+0x6b8>
+1829b1748:     	mov	x0, x21
+1829b174c:     	mov	x1, x24
+1829b1750:     	bl	0x1826ac280 <__ZNSt3__112__hash_tableIjNS_4hashIjEENS_8equal_toIjEENS_9allocatorIjEEE4findIjEENS_15__hash_iteratorIPNS_11__hash_nodeIjPvEEEERKT_>
+1829b1754:     	cbz	x0, 0x1829b1930 <_SLSOrderSurface+0x6b8>
+1829b1758:     	add	x0, sp, #0x8
+1829b175c:     	add	x1, x21, #0x28
+1829b1760:     	bl	0x1826abbd8 <__ZNSt3__16vectorIjNS_9allocatorIjEEEC2B9nqn220106ERKS3_>
+1829b1764:     	ldp	x22, x25, [sp, #0x8]
+1829b1768:     	sub	x8, x25, x22
+1829b176c:     	asr	x2, x8, #2
+1829b1770:     	mov	x0, x22
+1829b1774:     	mov	x1, x23
+1829b1778:     	bl	0x1880813e0 <_objc_msgSend$zeroingContainer+0x5382b60>
+1829b177c:     	mov	w23, #-0x1              ; =-1
+1829b1780:     	cbz	x0, 0x1829b1794 <_SLSOrderSurface+0x51c>
+1829b1784:     	cmp	x0, x25
+1829b1788:     	b.eq	0x1829b1794 <_SLSOrderSurface+0x51c>
+1829b178c:     	sub	x8, x0, x22
+1829b1790:     	lsr	x23, x8, #2
+1829b1794:     	cbz	x22, 0x1829b17a0 <_SLSOrderSurface+0x528>
+1829b1798:     	mov	x0, x22
+1829b179c:     	bl	0x188080870 <_objc_msgSend$zeroingContainer+0x5381ff0>
+1829b17a0:     	add	x0, sp, #0x38
+1829b17a4:     	add	x1, x21, #0x28
+1829b17a8:     	bl	0x1826abbd8 <__ZNSt3__16vectorIjNS_9allocatorIjEEEC2B9nqn220106ERKS3_>
+1829b17ac:     	ldp	x22, x25, [sp, #0x38]
+1829b17b0:     	sub	x8, x25, x22
+1829b17b4:     	asr	x2, x8, #2
+1829b17b8:     	mov	x0, x22
+1829b17bc:     	mov	x1, x24
+1829b17c0:     	bl	0x1880813e0 <_objc_msgSend$zeroingContainer+0x5382b60>
+1829b17c4:     	mov	w24, #-0x1              ; =-1
+1829b17c8:     	cbz	x0, 0x1829b17dc <_SLSOrderSurface+0x564>
+1829b17cc:     	cmp	x0, x25
+1829b17d0:     	b.eq	0x1829b17dc <_SLSOrderSurface+0x564>
+1829b17d4:     	sub	x8, x0, x22
+1829b17d8:     	lsr	x24, x8, #2
+1829b17dc:     	cbz	x22, 0x1829b17e8 <_SLSOrderSurface+0x570>
+1829b17e0:     	mov	x0, x22
+1829b17e4:     	bl	0x188080870 <_objc_msgSend$zeroingContainer+0x5381ff0>
+1829b17e8:     	tbnz	w23, #0x1f, 0x1829b1930 <_SLSOrderSurface+0x6b8>
+1829b17ec:     	sub	w8, w24, #0x1
+1829b17f0:     	cmp	w23, w8
+1829b17f4:     	b.eq	0x1829b1930 <_SLSOrderSurface+0x6b8>
+1829b17f8:     	tbnz	w24, #0x1f, 0x1829b1930 <_SLSOrderSurface+0x6b8>
+1829b17fc:     	ldp	x8, x9, [x21, #0x28]
+1829b1800:     	add	x22, x8, w23, uxtw #2
+1829b1804:     	add	x1, x22, #0x4
+1829b1808:     	sub	x23, x9, x1
+1829b180c:     	mov	x0, x22
+1829b1810:     	mov	x2, x23
+1829b1814:     	bl	0x18806c560 <_objc_msgSend$zeroingContainer+0x536dce0>
+1829b1818:     	add	x8, x22, x23
+1829b181c:     	str	x8, [x21, #0x30]
+1829b1820:     	ldr	x8, [x21, #0x28]
+1829b1824:     	add	x1, x8, w24, uxtw #2
+1829b1828:     	add	x0, x21, #0x28
+1829b182c:     	add	x2, sp, #0x54
+1829b1830:     	bl	0x1826ab410 <__ZNSt3__16vectorIjNS_9allocatorIjEEE6insertENS_11__wrap_iterIPKjEERS5_>
+1829b1834:     	b	0x1829b15a8 <_SLSOrderSurface+0x330>
+1829b1838:     	mov	x0, x21
+1829b183c:     	mov	x1, x24
+1829b1840:     	bl	0x1826ac280 <__ZNSt3__112__hash_tableIjNS_4hashIjEENS_8equal_toIjEENS_9allocatorIjEEE4findIjEENS_15__hash_iteratorIPNS_11__hash_nodeIjPvEEEERKT_>
+1829b1844:     	cbz	x0, 0x1829b1930 <_SLSOrderSurface+0x6b8>
+1829b1848:     	add	x0, sp, #0x8
+1829b184c:     	add	x1, x21, #0x28
+1829b1850:     	bl	0x1826abbd8 <__ZNSt3__16vectorIjNS_9allocatorIjEEEC2B9nqn220106ERKS3_>
+1829b1854:     	ldp	x22, x25, [sp, #0x8]
+1829b1858:     	sub	x8, x25, x22
+1829b185c:     	asr	x2, x8, #2
+1829b1860:     	mov	x0, x22
+1829b1864:     	mov	x1, x23
+1829b1868:     	bl	0x1880813e0 <_objc_msgSend$zeroingContainer+0x5382b60>
+1829b186c:     	mov	w23, #-0x1              ; =-1
+1829b1870:     	cbz	x0, 0x1829b1884 <_SLSOrderSurface+0x60c>
+1829b1874:     	cmp	x0, x25
+1829b1878:     	b.eq	0x1829b1884 <_SLSOrderSurface+0x60c>
+1829b187c:     	sub	x8, x0, x22
+1829b1880:     	lsr	x23, x8, #2
+1829b1884:     	cbz	x22, 0x1829b1890 <_SLSOrderSurface+0x618>
+1829b1888:     	mov	x0, x22
+1829b188c:     	bl	0x188080870 <_objc_msgSend$zeroingContainer+0x5381ff0>
+1829b1890:     	add	x0, sp, #0x38
+1829b1894:     	add	x1, x21, #0x28
+1829b1898:     	bl	0x1826abbd8 <__ZNSt3__16vectorIjNS_9allocatorIjEEEC2B9nqn220106ERKS3_>
+1829b189c:     	ldp	x22, x25, [sp, #0x38]
+1829b18a0:     	sub	x8, x25, x22
+1829b18a4:     	asr	x2, x8, #2
+1829b18a8:     	mov	x0, x22
+1829b18ac:     	mov	x1, x24
+1829b18b0:     	bl	0x1880813e0 <_objc_msgSend$zeroingContainer+0x5382b60>
+1829b18b4:     	mov	w24, #-0x1              ; =-1
+1829b18b8:     	cbz	x0, 0x1829b18cc <_SLSOrderSurface+0x654>
+1829b18bc:     	cmp	x0, x25
+1829b18c0:     	b.eq	0x1829b18cc <_SLSOrderSurface+0x654>
+1829b18c4:     	sub	x8, x0, x22
+1829b18c8:     	lsr	x24, x8, #2
+1829b18cc:     	cbz	x22, 0x1829b18d8 <_SLSOrderSurface+0x660>
+1829b18d0:     	mov	x0, x22
+1829b18d4:     	bl	0x188080870 <_objc_msgSend$zeroingContainer+0x5381ff0>
+1829b18d8:     	tbnz	w23, #0x1f, 0x1829b1930 <_SLSOrderSurface+0x6b8>
+1829b18dc:     	add	w8, w24, #0x1
+1829b18e0:     	cmp	w23, w8
+1829b18e4:     	b.eq	0x1829b1930 <_SLSOrderSurface+0x6b8>
+1829b18e8:     	tbnz	w24, #0x1f, 0x1829b1930 <_SLSOrderSurface+0x6b8>
+1829b18ec:     	ldp	x8, x9, [x21, #0x28]
+1829b18f0:     	add	x22, x8, w23, uxtw #2
+1829b18f4:     	add	x1, x22, #0x4
+1829b18f8:     	sub	x23, x9, x1
+1829b18fc:     	mov	x0, x22
+1829b1900:     	mov	x2, x23
+1829b1904:     	bl	0x18806c560 <_objc_msgSend$zeroingContainer+0x536dce0>
+1829b1908:     	add	x8, x22, x23
+1829b190c:     	str	x8, [x21, #0x30]
+1829b1910:     	ldr	x8, [x21, #0x28]
+1829b1914:     	add	x8, x8, w24, uxtw #2
+1829b1918:     	add	x0, x21, #0x28
+1829b191c:     	add	x1, x8, #0x4
+1829b1920:     	add	x2, sp, #0x54
+1829b1924:     	bl	0x1826ab410 <__ZNSt3__16vectorIjNS_9allocatorIjEEE6insertENS_11__wrap_iterIPKjEERS5_>
+1829b1928:     	b	0x1829b15a8 <_SLSOrderSurface+0x330>
+1829b192c:     	cbnz	w26, 0x1829b15a8 <_SLSOrderSurface+0x330>
+1829b1930:     	ldr	x0, [x27, #0xfb0]
+1829b1934:     	bl	0x1880183e0 <_objc_msgSend$zeroingContainer+0x5319b60>
+1829b1938:     	mov	w21, #0x0               ; =0
+1829b193c:     	mov	x0, x19
+1829b1940:     	bl	0x188076e50 <_objc_msgSend$zeroingContainer+0x53785d0>
+1829b1944:     	ldr	x8, [sp, #0x58]
+1829b1948:     	adrp	x9, 0x1e01c8000 <_objc_msgSend$zeroingContainer+0x5d4c9780>
+1829b194c:     	ldr	x9, [x9, #0x8a8]
+1829b1950:     	ldr	x9, [x9]
+1829b1954:     	cmp	x9, x8
+1829b1958:     	b.ne	0x1829b1990 <_SLSOrderSurface+0x718>
+1829b195c:     	mov	x0, x21
+1829b1960:     	ldp	x29, x30, [sp, #0xb0]
+1829b1964:     	ldp	x20, x19, [sp, #0xa0]
+1829b1968:     	ldp	x22, x21, [sp, #0x90]
+1829b196c:     	ldp	x24, x23, [sp, #0x80]
+1829b1970:     	ldp	x26, x25, [sp, #0x70]
+1829b1974:     	ldp	x28, x27, [sp, #0x60]
+1829b1978:     	add	sp, sp, #0xc0
+1829b197c:     	retab
+1829b1980:     	add	x0, x21, #0x28
+1829b1984:     	add	x1, sp, #0x54
+1829b1988:     	bl	0x1826ab64c <__ZNSt3__16vectorIjNS_9allocatorIjEEE24__emplace_back_slow_pathIJRjEEEPjDpOT_>
+1829b198c:     	b	0x1829b1594 <_SLSOrderSurface+0x31c>
+1829b1990:     	bl	0x18806c140 <_objc_msgSend$zeroingContainer+0x536d8c0>
+1829b1994:     	b	0x1829b19c8 <_SLSOrderSurface+0x750>
+1829b1998:     	b	0x1829b19c8 <_SLSOrderSurface+0x750>
+1829b199c:     	b	0x1829b19c8 <_SLSOrderSurface+0x750>
+1829b19a0:     	b	0x1829b19c8 <_SLSOrderSurface+0x750>
+1829b19a4:     	b	0x1829b19c8 <_SLSOrderSurface+0x750>
+1829b19a8:     	b	0x1829b19c8 <_SLSOrderSurface+0x750>
+1829b19ac:     	b	0x1829b19c8 <_SLSOrderSurface+0x750>
+1829b19b0:     	b	0x1829b19c8 <_SLSOrderSurface+0x750>
+1829b19b4:     	b	0x1829b19b8 <_SLSOrderSurface+0x740>
+1829b19b8:     	mov	x19, x0
+1829b19bc:     	ldr	x0, [x27, #0xfb0]
+1829b19c0:     	bl	0x1880183e0 <_objc_msgSend$zeroingContainer+0x5319b60>
+1829b19c4:     	b	0x1829b19cc <_SLSOrderSurface+0x754>
+1829b19c8:     	mov	x19, x0
+1829b19cc:     	ldr	x0, [x27, #0xfb0]
+1829b19d0:     	bl	0x1880183e0 <_objc_msgSend$zeroingContainer+0x5319b60>
+1829b19d4:     	mov	x0, x19
+1829b19d8:     	bl	0x18806c090 <_objc_msgSend$zeroingContainer+0x536d810>
+
+== 26B118 disassembly (extracted Binaries/SkyLight) ==
+00000001829b1278 <_SLSOrderSurface>:
+1829b1278:     	pacibsp
+1829b127c:     	sub	sp, sp, #0xc0
+1829b1280:     	stp	x28, x27, [sp, #0x60]
+1829b1284:     	stp	x26, x25, [sp, #0x70]
+1829b1288:     	stp	x24, x23, [sp, #0x80]
+1829b128c:     	stp	x22, x21, [sp, #0x90]
+1829b1290:     	stp	x20, x19, [sp, #0xa0]
+1829b1294:     	stp	x29, x30, [sp, #0xb0]
+1829b1298:     	add	x29, sp, #0xb0
+1829b129c:     	mov	x24, x4
+1829b12a0:     	mov	x25, x3
+1829b12a4:     	mov	x23, x2
+1829b12a8:     	mov	x20, x1
+1829b12ac:     	mov	x21, x0
+1829b12b0:     	adrp	x8, 0x1e01c4000 <_objc_msgSend$zeroingContainer+0x5d4c5760>
+1829b12b4:     	ldr	x8, [x8, #0x920]
+1829b12b8:     	ldr	x8, [x8]
+1829b12bc:     	str	x8, [sp, #0x58]
+1829b12c0:     	bl	0x188076e60 <_objc_msgSend$zeroingContainer+0x53785c0>
+1829b12c4:     	mov	x19, x0
+1829b12c8:     	mov	x0, x21
+1829b12cc:     	bl	0x1826974b0 <_CGSGetConnectionPortById>
+1829b12d0:     	adrp	x8, 0x182c2b000 <_type_layout_string 7PKGCore24WindowInteractionSessionC11OutputEventO23CommitDragMovementStateV+0x10>
+1829b12d4:     	ldr	d0, [x8, #0x328]
+1829b12d8:     	adrp	x8, 0x1e01c4000 <_objc_msgSend$zeroingContainer+0x5d4c5760>
+1829b12dc:     	ldr	x8, [x8, #0xb28]
+1829b12e0:     	ldr	x8, [x8]
+1829b12e4:     	str	x8, [sp, #0x20]
+1829b12e8:     	stp	w20, w23, [sp, #0x28]
+1829b12ec:     	stp	w25, w24, [sp, #0x30]
+1829b12f0:     	str	d0, [sp, #0x8]
+1829b12f4:     	mov	w8, #0x758f             ; =30095
+1829b12f8:     	stp	wzr, w8, [sp, #0x18]
+1829b12fc:     	stp	w0, wzr, [sp, #0x10]
+1829b1300:     	add	x0, sp, #0x8
+1829b1304:     	bl	0x188078e50 <_objc_msgSend$zeroingContainer+0x537a5b0>
+1829b1308:     	add	x0, sp, #0x8
+1829b130c:     	mov	w1, #0x1                ; =1
+1829b1310:     	mov	w2, #0x30               ; =48
+1829b1314:     	mov	w3, #0x0                ; =0
+1829b1318:     	mov	w4, #0x0                ; =0
+1829b131c:     	mov	w5, #0x0                ; =0
+1829b1320:     	mov	w6, #0x0                ; =0
+1829b1324:     	bl	0x188076b60 <_objc_msgSend$zeroingContainer+0x53782c0>
+1829b1328:     	mov	x21, x0
+1829b132c:     	mov	x0, x20
+1829b1330:     	bl	0x1829b10a0 <_surface_is_shimmable>
+1829b1334:     	cbz	w0, 0x1829b193c <_SLSOrderSurface+0x6c4>
+1829b1338:     	bl	0x1829c81e4 <_SLSMainConnection>
+1829b133c:     	mov	x1, x20
+1829b1340:     	mov	w2, #0x1                ; =1
+1829b1344:     	bl	0x182996a38 <_CGSWindowGetMappedImpl>
+1829b1348:     	mov	x20, x0
+1829b134c:     	ldr	x21, [x0, #0x78]
+1829b1350:     	str	w23, [sp, #0x54]
+1829b1354:     	mov	x0, x21
+1829b1358:     	mov	x1, x23
+1829b135c:     	bl	0x1826ac280 <__ZNSt3__112__hash_tableIjNS_4hashIjEENS_8equal_toIjEENS_9allocatorIjEEE4findIjEENS_15__hash_iteratorIPNS_11__hash_nodeIjPvEEEERKT_>
+1829b1360:     	cbz	x0, 0x1829b13c0 <_SLSOrderSurface+0x148>
+1829b1364:     	add	x2, sp, #0x54
+1829b1368:     	mov	x0, x21
+1829b136c:     	mov	x1, x23
+1829b1370:     	bl	0x1826abc80 <__ZZNSt3__112__hash_tableINS_17__hash_value_typeIj10CGSSurfaceEENS_22__unordered_map_hasherIjNS_4pairIKjS2_EENS_4hashIjEENS_8equal_toIjEEEENS_21__unordered_map_equalIjS7_SB_S9_EENS_9allocatorIS7_EEE16__emplace_uniqueB9nqn220106IJRKNS_21piecewise_construct_tENS_5tupleIJRS6_EEENSM_IJEEEEEENS5_INS_15__hash_iteratorIPNS_11__hash_nodeIS3_PvEEEEbEEDpOT_ENKUlSN_SL_OSO_OSP_E_clESN_SL_S10_S11_>
+1829b1374:     	mov	x22, x0
+1829b1378:     	adrp	x27, 0x1e0171000 <_objc_msgSend$zeroingContainer+0x5d472760>
+1829b137c:     	ldr	x0, [x27, #0xf50]
+1829b1380:     	bl	0x188017f70 <_objc_msgSend$zeroingContainer+0x53196d0>
+1829b1384:     	ldr	x0, [x27, #0xf50]
+1829b1388:     	mov	w2, #0x1                ; =1
+1829b138c:     	bl	0x18801bee0 <_objc_msgSend$zeroingContainer+0x531d640>
+1829b1390:     	cmp	w25, #0x0
+1829b1394:     	b.gt	0x1829b13c8 <_SLSOrderSurface+0x150>
+1829b1398:     	cmn	w25, #0x1
+1829b139c:     	b.eq	0x1829b13e8 <_SLSOrderSurface+0x170>
+1829b13a0:     	cbnz	w25, 0x1829b1930 <_SLSOrderSurface+0x6b8>
+1829b13a4:     	ldrb	w8, [x22, #0x59]
+1829b13a8:     	tbnz	w8, #0x0, 0x1829b1930 <_SLSOrderSurface+0x6b8>
+1829b13ac:     	mov	w8, #0x1                ; =1
+1829b13b0:     	strb	w8, [x22, #0x59]
+1829b13b4:     	ldr	x0, [x22, #0x40]
+1829b13b8:     	bl	0x18801b2e0 <_objc_msgSend$zeroingContainer+0x531ca40>
+1829b13bc:     	b	0x1829b1930 <_SLSOrderSurface+0x6b8>
+1829b13c0:     	mov	w21, #0x3e9             ; =1001
+1829b13c4:     	b	0x1829b193c <_SLSOrderSurface+0x6c4>
+1829b13c8:     	cmp	w25, #0x1
+1829b13cc:     	b.eq	0x1829b1408 <_SLSOrderSurface+0x190>
+1829b13d0:     	cmp	w25, #0x2
+1829b13d4:     	b.ne	0x1829b1930 <_SLSOrderSurface+0x6b8>
+1829b13d8:     	ldrb	w8, [x22, #0x59]
+1829b13dc:     	cmp	w8, #0x1
+1829b13e0:     	b.eq	0x1829b15a4 <_SLSOrderSurface+0x32c>
+1829b13e4:     	b	0x1829b1930 <_SLSOrderSurface+0x6b8>
+1829b13e8:     	cbz	w24, 0x1829b1428 <_SLSOrderSurface+0x1b0>
+1829b13ec:     	cmn	w24, #0x1
+1829b13f0:     	b.ne	0x1829b1748 <_SLSOrderSurface+0x4d0>
+1829b13f4:     	ldrb	w8, [x22, #0x58]
+1829b13f8:     	cmp	w8, #0x1
+1829b13fc:     	b.ne	0x1829b1930 <_SLSOrderSurface+0x6b8>
+1829b1400:     	strb	wzr, [x22, #0x58]
+1829b1404:     	b	0x1829b15a8 <_SLSOrderSurface+0x330>
+1829b1408:     	cbz	w24, 0x1829b14d8 <_SLSOrderSurface+0x260>
+1829b140c:     	cmn	w24, #0x1
+1829b1410:     	b.ne	0x1829b1838 <_SLSOrderSurface+0x5c0>
+1829b1414:     	ldrb	w8, [x22, #0x58]
+1829b1418:     	tbnz	w8, #0x0, 0x1829b1930 <_SLSOrderSurface+0x6b8>
+1829b141c:     	mov	w8, #0x1                ; =1
+1829b1420:     	strb	w8, [x22, #0x58]
+1829b1424:     	b	0x1829b15a8 <_SLSOrderSurface+0x330>
+1829b1428:     	add	x0, sp, #0x8
+1829b142c:     	add	x1, x21, #0x28
+1829b1430:     	bl	0x1826abbd8 <__ZNSt3__16vectorIjNS_9allocatorIjEEEC2B9nqn220106ERKS3_>
+1829b1434:     	ldp	x24, x26, [sp, #0x8]
+1829b1438:     	sub	x8, x26, x24
+1829b143c:     	asr	x2, x8, #2
+1829b1440:     	mov	x0, x24
+1829b1444:     	mov	x1, x23
+1829b1448:     	bl	0x1880813e0 <_objc_msgSend$zeroingContainer+0x5382b40>
+1829b144c:     	mov	w25, #0x0               ; =0
+1829b1450:     	cbz	x0, 0x1829b1468 <_SLSOrderSurface+0x1f0>
+1829b1454:     	cmp	x0, x26
+1829b1458:     	b.eq	0x1829b1468 <_SLSOrderSurface+0x1f0>
+1829b145c:     	sub	x8, x0, x24
+1829b1460:     	tst	x8, #0x3fffffffc
+1829b1464:     	cset	w25, eq
+1829b1468:     	cbz	x24, 0x1829b1474 <_SLSOrderSurface+0x1fc>
+1829b146c:     	mov	x0, x24
+1829b1470:     	bl	0x188080870 <_objc_msgSend$zeroingContainer+0x5381fd0>
+1829b1474:     	tbnz	w25, #0x0, 0x1829b14c4 <_SLSOrderSurface+0x24c>
+1829b1478:     	ldp	x0, x1, [x21, #0x28]
+1829b147c:     	add	x2, sp, #0x54
+1829b1480:     	bl	0x1826ab180 <__ZNSt3__16removeB9nqn220106INS_11__wrap_iterIPjEEjEET_S4_S4_RKT0_>
+1829b1484:     	ldp	x1, x8, [x21, #0x28]
+1829b1488:     	subs	x9, x8, x0
+1829b148c:     	b.eq	0x1829b14b8 <_SLSOrderSurface+0x240>
+1829b1490:     	sub	x10, x0, x1
+1829b1494:     	add	x23, x1, x10
+1829b1498:     	add	x1, x23, x9
+1829b149c:     	sub	x24, x8, x1
+1829b14a0:     	mov	x0, x23
+1829b14a4:     	mov	x2, x24
+1829b14a8:     	bl	0x18806c560 <_objc_msgSend$zeroingContainer+0x536dcc0>
+1829b14ac:     	add	x8, x23, x24
+1829b14b0:     	str	x8, [x21, #0x30]
+1829b14b4:     	ldr	x1, [x21, #0x28]
+1829b14b8:     	add	x0, x21, #0x28
+1829b14bc:     	add	x2, sp, #0x54
+1829b14c0:     	bl	0x1826ab410 <__ZNSt3__16vectorIjNS_9allocatorIjEEE6insertENS_11__wrap_iterIPKjEERS5_>
+1829b14c4:     	ldrb	w8, [x22, #0x59]
+1829b14c8:     	cmp	w8, #0x1
+1829b14cc:     	b.eq	0x1829b15a4 <_SLSOrderSurface+0x32c>
+1829b14d0:     	eor	w26, w25, #0x1
+1829b14d4:     	b	0x1829b192c <_SLSOrderSurface+0x6b4>
+1829b14d8:     	add	x0, sp, #0x8
+1829b14dc:     	add	x1, x21, #0x28
+1829b14e0:     	bl	0x1826abbd8 <__ZNSt3__16vectorIjNS_9allocatorIjEEEC2B9nqn220106ERKS3_>
+1829b14e4:     	ldp	x24, x26, [sp, #0x8]
+1829b14e8:     	sub	x8, x26, x24
+1829b14ec:     	asr	x2, x8, #2
+1829b14f0:     	mov	x0, x24
+1829b14f4:     	mov	x1, x23
+1829b14f8:     	bl	0x1880813e0 <_objc_msgSend$zeroingContainer+0x5382b40>
+1829b14fc:     	mov	x25, #-0x1              ; =-1
+1829b1500:     	cbz	x0, 0x1829b1514 <_SLSOrderSurface+0x29c>
+1829b1504:     	cmp	x0, x26
+1829b1508:     	b.eq	0x1829b1514 <_SLSOrderSurface+0x29c>
+1829b150c:     	sub	x8, x0, x24
+1829b1510:     	sbfx	x25, x8, #2, #32
+1829b1514:     	ldp	x9, x8, [x21, #0x28]
+1829b1518:     	sub	x8, x8, x9
+1829b151c:     	asr	x8, x8, #2
+1829b1520:     	sub	x28, x8, #0x1
+1829b1524:     	cmp	x28, x25
+1829b1528:     	cset	w26, ne
+1829b152c:     	cbz	x24, 0x1829b1538 <_SLSOrderSurface+0x2c0>
+1829b1530:     	mov	x0, x24
+1829b1534:     	bl	0x188080870 <_objc_msgSend$zeroingContainer+0x5381fd0>
+1829b1538:     	cmp	x28, x25
+1829b153c:     	b.eq	0x1829b1598 <_SLSOrderSurface+0x320>
+1829b1540:     	ldp	x0, x1, [x21, #0x28]
+1829b1544:     	add	x2, sp, #0x54
+1829b1548:     	bl	0x1826ab180 <__ZNSt3__16removeB9nqn220106INS_11__wrap_iterIPjEEjEET_S4_S4_RKT0_>
+1829b154c:     	mov	x8, x0
+1829b1550:     	ldr	x0, [x21, #0x30]
+1829b1554:     	subs	x9, x0, x8
+1829b1558:     	b.eq	0x1829b1584 <_SLSOrderSurface+0x30c>
+1829b155c:     	ldr	x10, [x21, #0x28]
+1829b1560:     	sub	x8, x8, x10
+1829b1564:     	add	x24, x10, x8
+1829b1568:     	add	x1, x24, x9
+1829b156c:     	sub	x25, x0, x1
+1829b1570:     	mov	x0, x24
+1829b1574:     	mov	x2, x25
+1829b1578:     	bl	0x18806c560 <_objc_msgSend$zeroingContainer+0x536dcc0>
+1829b157c:     	add	x0, x24, x25
+1829b1580:     	str	x0, [x21, #0x30]
+1829b1584:     	ldr	x8, [x21, #0x38]
+1829b1588:     	cmp	x0, x8
+1829b158c:     	b.hs	0x1829b1980 <_SLSOrderSurface+0x708>
+1829b1590:     	str	w23, [x0], #0x4
+1829b1594:     	str	x0, [x21, #0x30]
+1829b1598:     	ldrb	w8, [x22, #0x59]
+1829b159c:     	cmp	w8, #0x1
+1829b15a0:     	b.ne	0x1829b192c <_SLSOrderSurface+0x6b4>
+1829b15a4:     	strb	wzr, [x22, #0x59]
+1829b15a8:     	ldp	x8, x9, [x21, #0x28]
+1829b15ac:     	cmp	x9, x8
+1829b15b0:     	b.eq	0x1829b1930 <_SLSOrderSurface+0x6b8>
+1829b15b4:     	mov	x9, #0x0                ; =0
+1829b15b8:     	mov	w22, #0x1               ; =1
+1829b15bc:     	add	x2, x8, x9, lsl #2
+1829b15c0:     	ldr	w1, [x2]
+1829b15c4:     	mov	x0, x21
+1829b15c8:     	bl	0x1826abc80 <__ZZNSt3__112__hash_tableINS_17__hash_value_typeIj10CGSSurfaceEENS_22__unordered_map_hasherIjNS_4pairIKjS2_EENS_4hashIjEENS_8equal_toIjEEEENS_21__unordered_map_equalIjS7_SB_S9_EENS_9allocatorIS7_EEE16__emplace_uniqueB9nqn220106IJRKNS_21piecewise_construct_tENS_5tupleIJRS6_EEENSM_IJEEEEEENS5_INS_15__hash_iteratorIPNS_11__hash_nodeIS3_PvEEEEbEEDpOT_ENKUlSN_SL_OSO_OSP_E_clESN_SL_S10_S11_>
+1829b15cc:     	ldr	x8, [x0, #0x40]
+1829b15d0:     	cbnz	x8, 0x1829b15f0 <_SLSOrderSurface+0x378>
+1829b15d4:     	mov	w9, w22
+1829b15d8:     	ldp	x8, x10, [x21, #0x28]
+1829b15dc:     	sub	x10, x10, x8
+1829b15e0:     	add	w22, w22, #0x1
+1829b15e4:     	cmp	x9, x10, asr #2
+1829b15e8:     	b.hs	0x1829b1930 <_SLSOrderSurface+0x6b8>
+1829b15ec:     	b	0x1829b15bc <_SLSOrderSurface+0x344>
+1829b15f0:     	mov	x0, x20
+1829b15f4:     	bl	0x18299728c <_CGSWindowGetSurfaceAboveContext>
+1829b15f8:     	cbz	x0, 0x1829b1930 <_SLSOrderSurface+0x6b8>
+1829b15fc:     	bl	0x18801a190 <_objc_msgSend$zeroingContainer+0x531b8f0>
+1829b1600:     	mov	x22, x0
+1829b1604:     	ldr	x0, [x27, #0xf50]
+1829b1608:     	bl	0x188017f70 <_objc_msgSend$zeroingContainer+0x53196d0>
+1829b160c:     	ldr	x0, [x27, #0xf50]
+1829b1610:     	mov	w2, #0x1                ; =1
+1829b1614:     	bl	0x18801bee0 <_objc_msgSend$zeroingContainer+0x531d640>
+1829b1618:     	ldp	x8, x9, [x21, #0x28]
+1829b161c:     	cmp	x9, x8
+1829b1620:     	b.eq	0x1829b173c <_SLSOrderSurface+0x4c4>
+1829b1624:     	mov	x9, #0x0                ; =0
+1829b1628:     	mov	w28, #0x1               ; =1
+1829b162c:     	adrp	x23, 0x1e225e000 <_xpc_uint64_get_value+0x1e225e000>
+1829b1630:     	add	x23, x23, #0xfe0
+1829b1634:     	add	x2, x8, x9, lsl #2
+1829b1638:     	ldr	w1, [x2]
+1829b163c:     	mov	x0, x21
+1829b1640:     	bl	0x1826abc80 <__ZZNSt3__112__hash_tableINS_17__hash_value_typeIj10CGSSurfaceEENS_22__unordered_map_hasherIjNS_4pairIKjS2_EENS_4hashIjEENS_8equal_toIjEEEENS_21__unordered_map_equalIjS7_SB_S9_EENS_9allocatorIS7_EEE16__emplace_uniqueB9nqn220106IJRKNS_21piecewise_construct_tENS_5tupleIJRS6_EEENSM_IJEEEEEENS5_INS_15__hash_iteratorIPNS_11__hash_nodeIS3_PvEEEEbEEDpOT_ENKUlSN_SL_OSO_OSP_E_clESN_SL_S10_S11_>
+1829b1644:     	mov	x24, x0
+1829b1648:     	ldrb	w8, [x0, #0x58]
+1829b164c:     	mov	x25, x22
+1829b1650:     	tbnz	w8, #0x0, 0x1829b1708 <_SLSOrderSurface+0x490>
+1829b1654:     	cbz	x20, 0x1829b16fc <_SLSOrderSurface+0x484>
+1829b1658:     	ldr	w0, [x20, #0x24]
+1829b165c:     	bl	0x1829cc124 <_CGSCurrentProcessOwnsConnectionID>
+1829b1660:     	cbz	w0, 0x1829b16fc <_SLSOrderSurface+0x484>
+1829b1664:     	ldr	x0, [x20, #0x58]
+1829b1668:     	cbnz	x0, 0x1829b1700 <_SLSOrderSurface+0x488>
+1829b166c:     	adrp	x8, 0x1e0171000 <_objc_msgSend$zeroingContainer+0x5d472760>
+1829b1670:     	ldr	x0, [x8, #0xd08]
+1829b1674:     	ldr	w2, [x20, #0x14]
+1829b1678:     	mov	x3, #0x0                ; =0
+1829b167c:     	bl	0x188018570 <_objc_msgSend$zeroingContainer+0x5319cd0>
+1829b1680:     	bl	0x18806eae0 <_objc_msgSend$zeroingContainer+0x5370240>
+1829b1684:     	str	x0, [x20, #0x58]
+1829b1688:     	bl	0x1826a0280 <_CGSGetMainConnectionMachPort>
+1829b168c:     	mov	x25, x0
+1829b1690:     	ldr	w26, [x20, #0x10]
+1829b1694:     	ldr	x0, [x20, #0x58]
+1829b1698:     	bl	0x188018560 <_objc_msgSend$zeroingContainer+0x5319cc0>
+1829b169c:     	mov	x2, x0
+1829b16a0:     	mov	x0, x25
+1829b16a4:     	mov	x1, x26
+1829b16a8:     	mov	w3, #0x0                ; =0
+1829b16ac:     	bl	0x182b30720 <__CGSWindowSetSurfaceContext>
+1829b16b0:     	adrp	x8, 0x1e0171000 <_objc_msgSend$zeroingContainer+0x5d472760>
+1829b16b4:     	ldr	x0, [x8, #0xd78]
+1829b16b8:     	bl	0x18801a190 <_objc_msgSend$zeroingContainer+0x531b8f0>
+1829b16bc:     	mov	x25, x0
+1829b16c0:     	mov	x2, x23
+1829b16c4:     	bl	0x1880145d0 <_objc_msgSend$zeroingContainer+0x5315d30>
+1829b16c8:     	movi.2d	v0, #0000000000000000
+1829b16cc:     	movi.2d	v1, #0000000000000000
+1829b16d0:     	mov	x0, x25
+1829b16d4:     	bl	0x18801b990 <_objc_msgSend$zeroingContainer+0x531d0f0>
+1829b16d8:     	movi.2d	v0, #0000000000000000
+1829b16dc:     	movi.2d	v1, #0000000000000000
+1829b16e0:     	mov	x0, x25
+1829b16e4:     	bl	0x188014920 <_objc_msgSend$zeroingContainer+0x5316080>
+1829b16e8:     	ldr	x0, [x20, #0x58]
+1829b16ec:     	mov	x2, x25
+1829b16f0:     	bl	0x18801c430 <_objc_msgSend$zeroingContainer+0x531db90>
+1829b16f4:     	ldr	x0, [x20, #0x58]
+1829b16f8:     	b	0x1829b1700 <_SLSOrderSurface+0x488>
+1829b16fc:     	mov	x0, #0x0                ; =0
+1829b1700:     	bl	0x18801a190 <_objc_msgSend$zeroingContainer+0x531b8f0>
+1829b1704:     	mov	x25, x0
+1829b1708:     	ldr	x0, [x24, #0x40]
+1829b170c:     	bl	0x18801b2e0 <_objc_msgSend$zeroingContainer+0x531ca40>
+1829b1710:     	ldrb	w8, [x24, #0x59]
+1829b1714:     	tbnz	w8, #0x0, 0x1829b1724 <_SLSOrderSurface+0x4ac>
+1829b1718:     	ldr	x2, [x24, #0x40]
+1829b171c:     	mov	x0, x25
+1829b1720:     	bl	0x188017b50 <_objc_msgSend$zeroingContainer+0x53192b0>
+1829b1724:     	mov	w9, w28
+1829b1728:     	ldp	x8, x10, [x21, #0x28]
+1829b172c:     	sub	x10, x10, x8
+1829b1730:     	add	w28, w28, #0x1
+1829b1734:     	cmp	x9, x10, asr #2
+1829b1738:     	b.lo	0x1829b1634 <_SLSOrderSurface+0x3bc>
+1829b173c:     	ldr	x0, [x27, #0xf50]
+1829b1740:     	bl	0x1880183e0 <_objc_msgSend$zeroingContainer+0x5319b40>
+1829b1744:     	b	0x1829b1930 <_SLSOrderSurface+0x6b8>
+1829b1748:     	mov	x0, x21
+1829b174c:     	mov	x1, x24
+1829b1750:     	bl	0x1826ac280 <__ZNSt3__112__hash_tableIjNS_4hashIjEENS_8equal_toIjEENS_9allocatorIjEEE4findIjEENS_15__hash_iteratorIPNS_11__hash_nodeIjPvEEEERKT_>
+1829b1754:     	cbz	x0, 0x1829b1930 <_SLSOrderSurface+0x6b8>
+1829b1758:     	add	x0, sp, #0x8
+1829b175c:     	add	x1, x21, #0x28
+1829b1760:     	bl	0x1826abbd8 <__ZNSt3__16vectorIjNS_9allocatorIjEEEC2B9nqn220106ERKS3_>
+1829b1764:     	ldp	x22, x25, [sp, #0x8]
+1829b1768:     	sub	x8, x25, x22
+1829b176c:     	asr	x2, x8, #2
+1829b1770:     	mov	x0, x22
+1829b1774:     	mov	x1, x23
+1829b1778:     	bl	0x1880813e0 <_objc_msgSend$zeroingContainer+0x5382b40>
+1829b177c:     	mov	w23, #-0x1              ; =-1
+1829b1780:     	cbz	x0, 0x1829b1794 <_SLSOrderSurface+0x51c>
+1829b1784:     	cmp	x0, x25
+1829b1788:     	b.eq	0x1829b1794 <_SLSOrderSurface+0x51c>
+1829b178c:     	sub	x8, x0, x22
+1829b1790:     	lsr	x23, x8, #2
+1829b1794:     	cbz	x22, 0x1829b17a0 <_SLSOrderSurface+0x528>
+1829b1798:     	mov	x0, x22
+1829b179c:     	bl	0x188080870 <_objc_msgSend$zeroingContainer+0x5381fd0>
+1829b17a0:     	add	x0, sp, #0x38
+1829b17a4:     	add	x1, x21, #0x28
+1829b17a8:     	bl	0x1826abbd8 <__ZNSt3__16vectorIjNS_9allocatorIjEEEC2B9nqn220106ERKS3_>
+1829b17ac:     	ldp	x22, x25, [sp, #0x38]
+1829b17b0:     	sub	x8, x25, x22
+1829b17b4:     	asr	x2, x8, #2
+1829b17b8:     	mov	x0, x22
+1829b17bc:     	mov	x1, x24
+1829b17c0:     	bl	0x1880813e0 <_objc_msgSend$zeroingContainer+0x5382b40>
+1829b17c4:     	mov	w24, #-0x1              ; =-1
+1829b17c8:     	cbz	x0, 0x1829b17dc <_SLSOrderSurface+0x564>
+1829b17cc:     	cmp	x0, x25
+1829b17d0:     	b.eq	0x1829b17dc <_SLSOrderSurface+0x564>
+1829b17d4:     	sub	x8, x0, x22
+1829b17d8:     	lsr	x24, x8, #2
+1829b17dc:     	cbz	x22, 0x1829b17e8 <_SLSOrderSurface+0x570>
+1829b17e0:     	mov	x0, x22
+1829b17e4:     	bl	0x188080870 <_objc_msgSend$zeroingContainer+0x5381fd0>
+1829b17e8:     	tbnz	w23, #0x1f, 0x1829b1930 <_SLSOrderSurface+0x6b8>
+1829b17ec:     	sub	w8, w24, #0x1
+1829b17f0:     	cmp	w23, w8
+1829b17f4:     	b.eq	0x1829b1930 <_SLSOrderSurface+0x6b8>
+1829b17f8:     	tbnz	w24, #0x1f, 0x1829b1930 <_SLSOrderSurface+0x6b8>
+1829b17fc:     	ldp	x8, x9, [x21, #0x28]
+1829b1800:     	add	x22, x8, w23, uxtw #2
+1829b1804:     	add	x1, x22, #0x4
+1829b1808:     	sub	x23, x9, x1
+1829b180c:     	mov	x0, x22
+1829b1810:     	mov	x2, x23
+1829b1814:     	bl	0x18806c560 <_objc_msgSend$zeroingContainer+0x536dcc0>
+1829b1818:     	add	x8, x22, x23
+1829b181c:     	str	x8, [x21, #0x30]
+1829b1820:     	ldr	x8, [x21, #0x28]
+1829b1824:     	add	x1, x8, w24, uxtw #2
+1829b1828:     	add	x0, x21, #0x28
+1829b182c:     	add	x2, sp, #0x54
+1829b1830:     	bl	0x1826ab410 <__ZNSt3__16vectorIjNS_9allocatorIjEEE6insertENS_11__wrap_iterIPKjEERS5_>
+1829b1834:     	b	0x1829b15a8 <_SLSOrderSurface+0x330>
+1829b1838:     	mov	x0, x21
+1829b183c:     	mov	x1, x24
+1829b1840:     	bl	0x1826ac280 <__ZNSt3__112__hash_tableIjNS_4hashIjEENS_8equal_toIjEENS_9allocatorIjEEE4findIjEENS_15__hash_iteratorIPNS_11__hash_nodeIjPvEEEERKT_>
+1829b1844:     	cbz	x0, 0x1829b1930 <_SLSOrderSurface+0x6b8>
+1829b1848:     	add	x0, sp, #0x8
+1829b184c:     	add	x1, x21, #0x28
+1829b1850:     	bl	0x1826abbd8 <__ZNSt3__16vectorIjNS_9allocatorIjEEEC2B9nqn220106ERKS3_>
+1829b1854:     	ldp	x22, x25, [sp, #0x8]
+1829b1858:     	sub	x8, x25, x22
+1829b185c:     	asr	x2, x8, #2
+1829b1860:     	mov	x0, x22
+1829b1864:     	mov	x1, x23
+1829b1868:     	bl	0x1880813e0 <_objc_msgSend$zeroingContainer+0x5382b40>
+1829b186c:     	mov	w23, #-0x1              ; =-1
+1829b1870:     	cbz	x0, 0x1829b1884 <_SLSOrderSurface+0x60c>
+1829b1874:     	cmp	x0, x25
+1829b1878:     	b.eq	0x1829b1884 <_SLSOrderSurface+0x60c>
+1829b187c:     	sub	x8, x0, x22
+1829b1880:     	lsr	x23, x8, #2
+1829b1884:     	cbz	x22, 0x1829b1890 <_SLSOrderSurface+0x618>
+1829b1888:     	mov	x0, x22
+1829b188c:     	bl	0x188080870 <_objc_msgSend$zeroingContainer+0x5381fd0>
+1829b1890:     	add	x0, sp, #0x38
+1829b1894:     	add	x1, x21, #0x28
+1829b1898:     	bl	0x1826abbd8 <__ZNSt3__16vectorIjNS_9allocatorIjEEEC2B9nqn220106ERKS3_>
+1829b189c:     	ldp	x22, x25, [sp, #0x38]
+1829b18a0:     	sub	x8, x25, x22
+1829b18a4:     	asr	x2, x8, #2
+1829b18a8:     	mov	x0, x22
+1829b18ac:     	mov	x1, x24
+1829b18b0:     	bl	0x1880813e0 <_objc_msgSend$zeroingContainer+0x5382b40>
+1829b18b4:     	mov	w24, #-0x1              ; =-1
+1829b18b8:     	cbz	x0, 0x1829b18cc <_SLSOrderSurface+0x654>
+1829b18bc:     	cmp	x0, x25
+1829b18c0:     	b.eq	0x1829b18cc <_SLSOrderSurface+0x654>
+1829b18c4:     	sub	x8, x0, x22
+1829b18c8:     	lsr	x24, x8, #2
+1829b18cc:     	cbz	x22, 0x1829b18d8 <_SLSOrderSurface+0x660>
+1829b18d0:     	mov	x0, x22
+1829b18d4:     	bl	0x188080870 <_objc_msgSend$zeroingContainer+0x5381fd0>
+1829b18d8:     	tbnz	w23, #0x1f, 0x1829b1930 <_SLSOrderSurface+0x6b8>
+1829b18dc:     	add	w8, w24, #0x1
+1829b18e0:     	cmp	w23, w8
+1829b18e4:     	b.eq	0x1829b1930 <_SLSOrderSurface+0x6b8>
+1829b18e8:     	tbnz	w24, #0x1f, 0x1829b1930 <_SLSOrderSurface+0x6b8>
+1829b18ec:     	ldp	x8, x9, [x21, #0x28]
+1829b18f0:     	add	x22, x8, w23, uxtw #2
+1829b18f4:     	add	x1, x22, #0x4
+1829b18f8:     	sub	x23, x9, x1
+1829b18fc:     	mov	x0, x22
+1829b1900:     	mov	x2, x23
+1829b1904:     	bl	0x18806c560 <_objc_msgSend$zeroingContainer+0x536dcc0>
+1829b1908:     	add	x8, x22, x23
+1829b190c:     	str	x8, [x21, #0x30]
+1829b1910:     	ldr	x8, [x21, #0x28]
+1829b1914:     	add	x8, x8, w24, uxtw #2
+1829b1918:     	add	x0, x21, #0x28
+1829b191c:     	add	x1, x8, #0x4
+1829b1920:     	add	x2, sp, #0x54
+1829b1924:     	bl	0x1826ab410 <__ZNSt3__16vectorIjNS_9allocatorIjEEE6insertENS_11__wrap_iterIPKjEERS5_>
+1829b1928:     	b	0x1829b15a8 <_SLSOrderSurface+0x330>
+1829b192c:     	cbnz	w26, 0x1829b15a8 <_SLSOrderSurface+0x330>
+1829b1930:     	ldr	x0, [x27, #0xf50]
+1829b1934:     	bl	0x1880183e0 <_objc_msgSend$zeroingContainer+0x5319b40>
+1829b1938:     	mov	w21, #0x0               ; =0
+1829b193c:     	mov	x0, x19
+1829b1940:     	bl	0x188076e50 <_objc_msgSend$zeroingContainer+0x53785b0>
+1829b1944:     	ldr	x8, [sp, #0x58]
+1829b1948:     	adrp	x9, 0x1e01c4000 <_objc_msgSend$zeroingContainer+0x5d4c5760>
+1829b194c:     	ldr	x9, [x9, #0x920]
+1829b1950:     	ldr	x9, [x9]
+1829b1954:     	cmp	x9, x8
+1829b1958:     	b.ne	0x1829b1990 <_SLSOrderSurface+0x718>
+1829b195c:     	mov	x0, x21
+1829b1960:     	ldp	x29, x30, [sp, #0xb0]
+1829b1964:     	ldp	x20, x19, [sp, #0xa0]
+1829b1968:     	ldp	x22, x21, [sp, #0x90]
+1829b196c:     	ldp	x24, x23, [sp, #0x80]
+1829b1970:     	ldp	x26, x25, [sp, #0x70]
+1829b1974:     	ldp	x28, x27, [sp, #0x60]
+1829b1978:     	add	sp, sp, #0xc0
+1829b197c:     	retab
+1829b1980:     	add	x0, x21, #0x28
+1829b1984:     	add	x1, sp, #0x54
+1829b1988:     	bl	0x1826ab64c <__ZNSt3__16vectorIjNS_9allocatorIjEEE24__emplace_back_slow_pathIJRjEEEPjDpOT_>
+1829b198c:     	b	0x1829b1594 <_SLSOrderSurface+0x31c>
+1829b1990:     	bl	0x18806c140 <_objc_msgSend$zeroingContainer+0x536d8a0>
+1829b1994:     	b	0x1829b19c8 <_SLSOrderSurface+0x750>
+1829b1998:     	b	0x1829b19c8 <_SLSOrderSurface+0x750>
+1829b199c:     	b	0x1829b19c8 <_SLSOrderSurface+0x750>
+1829b19a0:     	b	0x1829b19c8 <_SLSOrderSurface+0x750>
+1829b19a4:     	b	0x1829b19c8 <_SLSOrderSurface+0x750>
+1829b19a8:     	b	0x1829b19c8 <_SLSOrderSurface+0x750>
+1829b19ac:     	b	0x1829b19c8 <_SLSOrderSurface+0x750>
+1829b19b0:     	b	0x1829b19c8 <_SLSOrderSurface+0x750>
+1829b19b4:     	b	0x1829b19b8 <_SLSOrderSurface+0x740>
+1829b19b8:     	mov	x19, x0
+1829b19bc:     	ldr	x0, [x27, #0xf50]
+1829b19c0:     	bl	0x1880183e0 <_objc_msgSend$zeroingContainer+0x5319b40>
+1829b19c4:     	b	0x1829b19cc <_SLSOrderSurface+0x754>
+1829b19c8:     	mov	x19, x0
+1829b19cc:     	ldr	x0, [x27, #0xf50]
+1829b19d0:     	bl	0x1880183e0 <_objc_msgSend$zeroingContainer+0x5319b40>
+1829b19d4:     	mov	x0, x19
+1829b19d8:     	bl	0x18806c090 <_objc_msgSend$zeroingContainer+0x536d7f0>

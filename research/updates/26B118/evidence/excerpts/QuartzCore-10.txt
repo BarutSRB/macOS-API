@@ -1,0 +1,1194 @@
+image: QuartzCore
+old: -[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:] @ 0x18e09b47c size 2324
+new: -[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:] @ 0x18e0a047c size 2324
+kind: data-layout token_delta: 3
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -348,8 +348,8 @@
+ ["BL", ["UNRESOLVED"]]
+ f900029f
+-f940d388
++f941d388
+ b100051f
+ 540012c1
+-f940d774
++f941d774
+ aa1403e0
+ 52800201
+@@ -430,5 +430,5 @@
+ 360002b3
+ 54000ac1
+-f940d775
++f941d775
+ aa1503e0
+ 52800201
+
+== 26B5112a disassembly (extracted Binaries/QuartzCore) ==
+000000018e09b47c <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]>:
+18e09b47c:     	pacibsp
+18e09b480:     	sub	sp, sp, #0x180
+18e09b484:     	stp	x28, x27, [sp, #0x120]
+18e09b488:     	stp	x26, x25, [sp, #0x130]
+18e09b48c:     	stp	x24, x23, [sp, #0x140]
+18e09b490:     	stp	x22, x21, [sp, #0x150]
+18e09b494:     	stp	x20, x19, [sp, #0x160]
+18e09b498:     	stp	x29, x30, [sp, #0x170]
+18e09b49c:     	add	x29, sp, #0x170
+18e09b4a0:     	mov	x20, x4
+18e09b4a4:     	mov	x8, x2
+18e09b4a8:     	mov	x19, x0
+18e09b4ac:     	adrp	x9, 0x1e01c8000 <_objc_msgSend$zoom+0x520528a0>
+18e09b4b0:     	ldr	x9, [x9, #0x8a8]
+18e09b4b4:     	ldr	x9, [x9]
+18e09b4b8:     	stur	x9, [x29, #-0x60]
+18e09b4bc:     	adrp	x2, 0x1e2d1f000 <_xpc_uint64_get_value+0x1e2d1f000>
+18e09b4c0:     	add	x2, x2, #0x460
+18e09b4c4:     	mov	x0, x8
+18e09b4c8:     	bl	0x19005e9d0 <_objc_msgSend$zoom+0x1ee9270>
+18e09b4cc:     	cbz	w0, 0x18e09ba90 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x614>
+18e09b4d0:     	adrp	x8, 0x1e016d000 <_objc_msgSend$zoom+0x51ff78a0>
+18e09b4d4:     	ldr	x8, [x8, #0x240]
+18e09b4d8:     	ldr	x2, [x8]
+18e09b4dc:     	mov	x0, x20
+18e09b4e0:     	bl	0x190066620 <_objc_msgSend$zoom+0x1ef0ec0>
+18e09b4e4:     	cbz	x0, 0x18e09ba90 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x614>
+18e09b4e8:     	mov	x22, x0
+18e09b4ec:     	ldr	x8, [x19, #0x8]
+18e09b4f0:     	str	x8, [sp, #0x28]
+18e09b4f4:     	movi.2d	v0, #0000000000000000
+18e09b4f8:     	stp	q0, q0, [x29, #-0xa0]
+18e09b4fc:     	stp	q0, q0, [x29, #-0x80]
+18e09b500:     	sub	x2, x29, #0xa0
+18e09b504:     	add	x3, sp, #0x50
+18e09b508:     	mov	w4, #0x10               ; =16
+18e09b50c:     	bl	0x19004b470 <_objc_msgSend$zoom+0x1ed5d10>
+18e09b510:     	mov	x24, #0x0               ; =0
+18e09b514:     	mov	x25, #0x0               ; =0
+18e09b518:     	mov	x26, #0x0               ; =0
+18e09b51c:     	mov	x28, #0x0               ; =0
+18e09b520:     	mov	x20, x0
+18e09b524:     	cbz	x0, 0x18e09b5bc <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x140>
+18e09b528:     	ldur	x8, [x29, #-0x90]
+18e09b52c:     	ldr	x27, [x8]
+18e09b530:     	mov	x19, #0x0               ; =0
+18e09b534:     	ldur	x8, [x29, #-0x90]
+18e09b538:     	ldr	x8, [x8]
+18e09b53c:     	cmp	x8, x27
+18e09b540:     	b.eq	0x18e09b54c <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0xd0>
+18e09b544:     	mov	x0, x22
+18e09b548:     	bl	0x19010cd70 <_objc_msgSend$zoom+0x1f97610>
+18e09b54c:     	ldur	x8, [x29, #-0x98]
+18e09b550:     	ldr	x21, [x8, x19, lsl #3]
+18e09b554:     	mov	x0, x22
+18e09b558:     	mov	x2, x21
+18e09b55c:     	bl	0x190066620 <_objc_msgSend$zoom+0x1ef0ec0>
+18e09b560:     	mov	x23, x0
+18e09b564:     	bl	0x19008a880 <_objc_msgSend$zoom+0x1f15120>
+18e09b568:     	cmp	w0, #0x1
+18e09b56c:     	b.ne	0x18e09b594 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x118>
+18e09b570:     	cmp	x25, #0x0
+18e09b574:     	csel	x24, x21, x24, eq
+18e09b578:     	csel	x25, x23, x25, eq
+18e09b57c:     	cbnz	x28, 0x18e09b594 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x118>
+18e09b580:     	mov	x0, x23
+18e09b584:     	bl	0x19005dde0 <_objc_msgSend$zoom+0x1ee8680>
+18e09b588:     	cmp	w0, #0x0
+18e09b58c:     	csel	x26, x21, x26, ne
+18e09b590:     	csel	x28, x23, xzr, ne
+18e09b594:     	add	x19, x19, #0x1
+18e09b598:     	subs	x20, x20, #0x1
+18e09b59c:     	b.ne	0x18e09b534 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0xb8>
+18e09b5a0:     	sub	x2, x29, #0xa0
+18e09b5a4:     	add	x3, sp, #0x50
+18e09b5a8:     	mov	x0, x22
+18e09b5ac:     	mov	w4, #0x10               ; =16
+18e09b5b0:     	bl	0x19004b470 <_objc_msgSend$zoom+0x1ed5d10>
+18e09b5b4:     	mov	x20, x0
+18e09b5b8:     	cbnz	x0, 0x18e09b530 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0xb4>
+18e09b5bc:     	cmp	x28, #0x0
+18e09b5c0:     	csel	x20, x25, x28, eq
+18e09b5c4:     	csel	x21, x24, x26, eq
+18e09b5c8:     	ldr	x19, [sp, #0x28]
+18e09b5cc:     	mov	x0, x19
+18e09b5d0:     	bl	0x19010d240 <_objc_msgSend$zoom+0x1f97ae0>
+18e09b5d4:     	ldr	x0, [x19, #0x108]
+18e09b5d8:     	bl	0x19010ced0 <_objc_msgSend$zoom+0x1f97770>
+18e09b5dc:     	mov	x23, x0
+18e09b5e0:     	mov	x0, x19
+18e09b5e4:     	bl	0x19010d250 <_objc_msgSend$zoom+0x1f97af0>
+18e09b5e8:     	cbz	x23, 0x18e09b714 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x298>
+18e09b5ec:     	mov	x0, x22
+18e09b5f0:     	mov	x2, x23
+18e09b5f4:     	bl	0x190066620 <_objc_msgSend$zoom+0x1ef0ec0>
+18e09b5f8:     	cbz	x0, 0x18e09b608 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x18c>
+18e09b5fc:     	mov	x0, x23
+18e09b600:     	bl	0x19010cec0 <_objc_msgSend$zoom+0x1f97760>
+18e09b604:     	b	0x18e09ba90 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x614>
+18e09b608:     	adrp	x19, 0x1eb5fe000 <__ZZ34+[CASDFOutputEffect CA_attributes]E4dict>
+18e09b60c:     	ldr	x8, [x19, #0x1a0]
+18e09b610:     	cmn	x8, #0x1
+18e09b614:     	b.ne	0x18e09bc94 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x818>
+18e09b618:     	adrp	x24, 0x1eb5fe000 <__ZZ34+[CASDFOutputEffect CA_attributes]E4dict>
+18e09b61c:     	ldr	x22, [x24, #0x1a8]
+18e09b620:     	mov	x0, x22
+18e09b624:     	mov	w1, #0x0                ; =0
+18e09b628:     	bl	0x1900fa0c0 <_objc_msgSend$zoom+0x1f84960>
+18e09b62c:     	cbz	w0, 0x18e09b670 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x1f4>
+18e09b630:     	mov	x0, x23
+18e09b634:     	bl	0x1900018b0 <_objc_msgSend$zoom+0x1e8c150>
+18e09b638:     	bl	0x190001890 <_objc_msgSend$zoom+0x1e8c130>
+18e09b63c:     	adrp	x8, 0x18e111000 <_stringpool_contents+0x298c>
+18e09b640:     	ldr	d0, [x8, #0x890]
+18e09b644:     	str	s0, [sp, #0x30]
+18e09b648:     	stur	x0, [sp, #0x34]
+18e09b64c:     	adrp	x0, 0x18dce9000 <_xpc_uint64_get_value+0x18dce9000>
+18e09b650:     	add	x0, x0, #0x0
+18e09b654:     	adrp	x3, 0x18e159000 <_xpc_uint64_get_value+0x18e159000>
+18e09b658:     	add	x3, x3, #0x8c
+18e09b65c:     	add	x4, sp, #0x30
+18e09b660:     	mov	x1, x22
+18e09b664:     	mov	w2, #0x0                ; =0
+18e09b668:     	mov	w5, #0xc                ; =12
+18e09b66c:     	bl	0x1900f9b70 <_objc_msgSend$zoom+0x1f84410>
+18e09b670:     	mov	x0, x23
+18e09b674:     	bl	0x19010cec0 <_objc_msgSend$zoom+0x1f97760>
+18e09b678:     	ldr	x8, [x19, #0x1a0]
+18e09b67c:     	cmn	x8, #0x1
+18e09b680:     	b.ne	0x18e09bcac <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x830>
+18e09b684:     	ldr	x22, [x24, #0x1a8]
+18e09b688:     	mov	x0, x22
+18e09b68c:     	mov	w1, #0x0                ; =0
+18e09b690:     	bl	0x1900fa0c0 <_objc_msgSend$zoom+0x1f84960>
+18e09b694:     	cbz	w0, 0x18e09b6c0 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x244>
+18e09b698:     	strh	wzr, [sp, #0x30]
+18e09b69c:     	adrp	x0, 0x18dce9000 <_xpc_uint64_get_value+0x18dce9000>
+18e09b6a0:     	add	x0, x0, #0x0
+18e09b6a4:     	adrp	x3, 0x18e159000 <_xpc_uint64_get_value+0x18e159000>
+18e09b6a8:     	add	x3, x3, #0x115
+18e09b6ac:     	add	x4, sp, #0x30
+18e09b6b0:     	mov	x1, x22
+18e09b6b4:     	mov	w2, #0x0                ; =0
+18e09b6b8:     	mov	w5, #0x2                ; =2
+18e09b6bc:     	bl	0x1900f9b70 <_objc_msgSend$zoom+0x1f84410>
+18e09b6c0:     	ldr	x19, [sp, #0x28]
+18e09b6c4:     	mov	x0, x19
+18e09b6c8:     	bl	0x18e09c170 <__ZN2CA12WindowServer26DisplayExternalSyncManager18stop_clock_pollingEv>
+18e09b6cc:     	mov	x0, x19
+18e09b6d0:     	bl	0x19010d240 <_objc_msgSend$zoom+0x1f97ae0>
+18e09b6d4:     	mov	x0, x19
+18e09b6d8:     	bl	0x18e09c3ec <__ZN2CA12WindowServer26DisplayExternalSyncManager27release_sync_handles_lockedEv>
+18e09b6dc:     	ldp	x23, x22, [x19, #0x108]
+18e09b6e0:     	stp	xzr, xzr, [x19, #0x108]
+18e09b6e4:     	strh	wzr, [x19, #0x68]
+18e09b6e8:     	str	xzr, [x19, #0x70]
+18e09b6ec:     	mov	x0, x19
+18e09b6f0:     	bl	0x19010d250 <_objc_msgSend$zoom+0x1f97af0>
+18e09b6f4:     	mov	x0, x23
+18e09b6f8:     	bl	0x19010cec0 <_objc_msgSend$zoom+0x1f97760>
+18e09b6fc:     	mov	x0, x22
+18e09b700:     	bl	0x19010cec0 <_objc_msgSend$zoom+0x1f97760>
+18e09b704:     	ldr	x0, [sp, #0x28]
+18e09b708:     	bl	0x18e09c240 <__ZN2CA12WindowServer26DisplayExternalSyncManager12stop_sessionEv>
+18e09b70c:     	mov	w0, #0x0                ; =0
+18e09b710:     	bl	0x18e09cbe0 <__ZN2CA12WindowServer26DisplayExternalSyncManager25trigger_mode_list_rebuildEj>
+18e09b714:     	cbz	x20, 0x18e09ba90 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x614>
+18e09b718:     	adrp	x28, 0x1eb5fe000 <__ZZ34+[CASDFOutputEffect CA_attributes]E4dict>
+18e09b71c:     	ldr	x8, [x28, #0x1a0]
+18e09b720:     	cmn	x8, #0x1
+18e09b724:     	b.ne	0x18e09bc7c <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x800>
+18e09b728:     	adrp	x27, 0x1eb5fe000 <__ZZ34+[CASDFOutputEffect CA_attributes]E4dict>
+18e09b72c:     	ldr	x22, [x27, #0x1a8]
+18e09b730:     	mov	x0, x22
+18e09b734:     	mov	w1, #0x0                ; =0
+18e09b738:     	bl	0x1900fa0c0 <_objc_msgSend$zoom+0x1f84960>
+18e09b73c:     	cbz	w0, 0x18e09b780 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x304>
+18e09b740:     	mov	x0, x21
+18e09b744:     	bl	0x1900018b0 <_objc_msgSend$zoom+0x1e8c150>
+18e09b748:     	bl	0x190001890 <_objc_msgSend$zoom+0x1e8c130>
+18e09b74c:     	adrp	x8, 0x18e111000 <_stringpool_contents+0x298c>
+18e09b750:     	ldr	d0, [x8, #0x890]
+18e09b754:     	str	s0, [sp, #0x30]
+18e09b758:     	stur	x0, [sp, #0x34]
+18e09b75c:     	adrp	x0, 0x18dce9000 <_xpc_uint64_get_value+0x18dce9000>
+18e09b760:     	add	x0, x0, #0x0
+18e09b764:     	adrp	x3, 0x18e159000 <_xpc_uint64_get_value+0x18e159000>
+18e09b768:     	add	x3, x3, #0xa9
+18e09b76c:     	add	x4, sp, #0x30
+18e09b770:     	mov	x1, x22
+18e09b774:     	mov	w2, #0x0                ; =0
+18e09b778:     	mov	w5, #0xc                ; =12
+18e09b77c:     	bl	0x1900f9b70 <_objc_msgSend$zoom+0x1f84410>
+18e09b780:     	mov	x0, x21
+18e09b784:     	bl	0x19004afc0 <_objc_msgSend$zoom+0x1ed5860>
+18e09b788:     	mov	x21, x0
+18e09b78c:     	mov	x0, x20
+18e09b790:     	bl	0x19010ced0 <_objc_msgSend$zoom+0x1f97770>
+18e09b794:     	mov	x20, x0
+18e09b798:     	ldr	x19, [sp, #0x28]
+18e09b79c:     	mov	x0, x19
+18e09b7a0:     	bl	0x19010d240 <_objc_msgSend$zoom+0x1f97ae0>
+18e09b7a4:     	ldp	x23, x22, [x19, #0x108]
+18e09b7a8:     	stp	x21, x20, [x19, #0x108]
+18e09b7ac:     	mov	x0, x19
+18e09b7b0:     	bl	0x19010d250 <_objc_msgSend$zoom+0x1f97af0>
+18e09b7b4:     	mov	x0, x23
+18e09b7b8:     	bl	0x19010cec0 <_objc_msgSend$zoom+0x1f97760>
+18e09b7bc:     	mov	x0, x22
+18e09b7c0:     	bl	0x19010cec0 <_objc_msgSend$zoom+0x1f97760>
+18e09b7c4:     	str	xzr, [sp, #0x48]
+18e09b7c8:     	mov	x0, x20
+18e09b7cc:     	bl	0x19005dde0 <_objc_msgSend$zoom+0x1ee8680>
+18e09b7d0:     	tbnz	w0, #0x0, 0x18e09b7e8 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x36c>
+18e09b7d4:     	add	x3, sp, #0x48
+18e09b7d8:     	mov	x0, x20
+18e09b7dc:     	mov	w2, #0x1                ; =1
+18e09b7e0:     	bl	0x1900bdc80 <_objc_msgSend$zoom+0x1f48520>
+18e09b7e4:     	tbz	w0, #0x0, 0x18e09b998 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x51c>
+18e09b7e8:     	ldr	x19, [sp, #0x28]
+18e09b7ec:     	mov	x0, x19
+18e09b7f0:     	bl	0x19010d240 <_objc_msgSend$zoom+0x1f97ae0>
+18e09b7f4:     	mov	w8, #0x1                ; =1
+18e09b7f8:     	strb	w8, [x19, #0x68]
+18e09b7fc:     	ldrb	w8, [x19, #0x6d]
+18e09b800:     	tbz	w8, #0x0, 0x18e09b818 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x39c>
+18e09b804:     	mov	x0, x19
+18e09b808:     	bl	0x19010d250 <_objc_msgSend$zoom+0x1f97af0>
+18e09b80c:     	mov	x0, x19
+18e09b810:     	bl	0x18e09c51c <__ZN2CA12WindowServer26DisplayExternalSyncManager19start_clock_pollingEv>
+18e09b814:     	b	0x18e09ba90 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x614>
+18e09b818:     	mov	x22, #0x0               ; =0
+18e09b81c:     	add	x25, x19, #0x6b
+18e09b820:     	add	x24, x19, #0xd0
+18e09b824:     	add	x8, x19, #0xe0
+18e09b828:     	str	x8, [sp, #0x20]
+18e09b82c:     	add	x23, x19, #0x80
+18e09b830:     	adrp	x21, 0x1e0814000 <__ZL21debug_option_env_vars+0x3e8>
+18e09b834:     	add	x21, x21, #0xc38
+18e09b838:     	adrp	x8, 0x18e111000 <_stringpool_contents+0x298c>
+18e09b83c:     	ldr	d0, [x8, #0xb10]
+18e09b840:     	str	q0, [sp]
+18e09b844:     	mov	w8, #0x1                ; =1
+18e09b848:     	str	x25, [sp, #0x18]
+18e09b84c:     	mov	x19, x8
+18e09b850:     	ldrb	w8, [x25, x22]
+18e09b854:     	tbnz	w8, #0x0, 0x18e09b880 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x404>
+18e09b858:     	ldr	x20, [x21, x22, lsl #3]
+18e09b85c:     	add	x26, x24, x22, lsl #3
+18e09b860:     	mov	x0, x20
+18e09b864:     	mov	x1, x26
+18e09b868:     	bl	0x19011d880 <_objc_msgSend$zoom+0x1fa8120>
+18e09b86c:     	mov	x25, x0
+18e09b870:     	cbnz	w0, 0x18e09bbc0 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x744>
+18e09b874:     	mov	w8, #0x1                ; =1
+18e09b878:     	ldr	x9, [sp, #0x18]
+18e09b87c:     	strb	w8, [x9, x22]
+18e09b880:     	ldr	x0, [x24, x22, lsl #3]
+18e09b884:     	ldr	x8, [sp, #0x20]
+18e09b888:     	add	x20, x8, x22, lsl #3
+18e09b88c:     	mov	w1, #0x0                ; =0
+18e09b890:     	mov	x2, x20
+18e09b894:     	bl	0x19011d890 <_objc_msgSend$zoom+0x1fa8130>
+18e09b898:     	mov	x25, x0
+18e09b89c:     	cbnz	w0, 0x18e09bb54 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x6d8>
+18e09b8a0:     	ldr	x8, [x20]
+18e09b8a4:     	cbz	x8, 0x18e09bb50 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x6d4>
+18e09b8a8:     	str	w19, [sp, #0x14]
+18e09b8ac:     	mov	x19, x27
+18e09b8b0:     	mov	x28, #0x0               ; =0
+18e09b8b4:     	add	x21, x22, x22, lsl #2
+18e09b8b8:     	adrp	x8, 0x18e10b000 <__ZN2CA3OGLL10noise_dataE+0xb6b>
+18e09b8bc:     	add	x8, x8, #0x908
+18e09b8c0:     	ldr	w25, [x8, x28, lsl #2]
+18e09b8c4:     	ldr	x0, [x24, x22, lsl #3]
+18e09b8c8:     	add	x8, x23, x21, lsl #3
+18e09b8cc:     	add	x27, x8, x28, lsl #3
+18e09b8d0:     	mov	x1, x25
+18e09b8d4:     	mov	x2, x27
+18e09b8d8:     	bl	0x19011d890 <_objc_msgSend$zoom+0x1fa8130>
+18e09b8dc:     	mov	x26, x0
+18e09b8e0:     	cbnz	w0, 0x18e09ba00 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x584>
+18e09b8e4:     	ldr	x8, [x27]
+18e09b8e8:     	cbz	x8, 0x18e09b9fc <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x580>
+18e09b8ec:     	add	x28, x28, #0x1
+18e09b8f0:     	cmp	x28, #0x5
+18e09b8f4:     	b.ne	0x18e09b8b8 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x43c>
+18e09b8f8:     	adrp	x28, 0x1eb5fe000 <__ZZ34+[CASDFOutputEffect CA_attributes]E4dict>
+18e09b8fc:     	ldr	x8, [x28, #0x1a0]
+18e09b900:     	cmn	x8, #0x1
+18e09b904:     	adrp	x21, 0x1e0814000 <__ZL21debug_option_env_vars+0x3e8>
+18e09b908:     	add	x21, x21, #0xc38
+18e09b90c:     	b.ne	0x18e09b980 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x504>
+18e09b910:     	mov	x27, x19
+18e09b914:     	ldr	x25, [sp, #0x18]
+18e09b918:     	ldr	x20, [x19, #0x1a8]
+18e09b91c:     	mov	x0, x20
+18e09b920:     	mov	w1, #0x0                ; =0
+18e09b924:     	bl	0x1900fa0c0 <_objc_msgSend$zoom+0x1f84960>
+18e09b928:     	ldr	w19, [sp, #0x14]
+18e09b92c:     	cbz	w0, 0x18e09b970 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x4f4>
+18e09b930:     	ldr	x8, [x21, x22, lsl #3]
+18e09b934:     	ldr	q0, [sp]
+18e09b938:     	str	s0, [sp, #0x30]
+18e09b93c:     	stur	x22, [sp, #0x34]
+18e09b940:     	mov	w9, #0x820              ; =2080
+18e09b944:     	strh	w9, [sp, #0x3c]
+18e09b948:     	stur	x8, [sp, #0x3e]
+18e09b94c:     	add	x4, sp, #0x30
+18e09b950:     	adrp	x0, 0x18dce9000 <_xpc_uint64_get_value+0x18dce9000>
+18e09b954:     	add	x0, x0, #0x0
+18e09b958:     	mov	x1, x20
+18e09b95c:     	mov	w2, #0x0                ; =0
+18e09b960:     	adrp	x3, 0x18e159000 <_xpc_uint64_get_value+0x18e159000>
+18e09b964:     	add	x3, x3, #0x671
+18e09b968:     	mov	w5, #0x16               ; =22
+18e09b96c:     	bl	0x1900f9b70 <_objc_msgSend$zoom+0x1f84410>
+18e09b970:     	mov	w8, #0x0                ; =0
+18e09b974:     	mov	w22, #0x1               ; =1
+18e09b978:     	tbnz	w19, #0x0, 0x18e09b84c <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x3d0>
+18e09b97c:     	b	0x18e09bc6c <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x7f0>
+18e09b980:     	adrp	x0, 0x1eb5fe000 <__ZZ34+[CASDFOutputEffect CA_attributes]E4dict>
+18e09b984:     	add	x0, x0, #0x1a0
+18e09b988:     	adrp	x1, 0x1e2d06000 <___block_literal_global.37+0x8>
+18e09b98c:     	add	x1, x1, #0x778
+18e09b990:     	bl	0x19010c420 <_objc_msgSend$zoom+0x1f96cc0>
+18e09b994:     	b	0x18e09b910 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x494>
+18e09b998:     	ldr	x8, [x28, #0x1a0]
+18e09b99c:     	cmn	x8, #0x1
+18e09b9a0:     	b.ne	0x18e09bcf4 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x878>
+18e09b9a4:     	ldr	x19, [x27, #0x1a8]
+18e09b9a8:     	mov	x0, x19
+18e09b9ac:     	mov	w1, #0x10               ; =16
+18e09b9b0:     	bl	0x1900fa0c0 <_objc_msgSend$zoom+0x1f84960>
+18e09b9b4:     	cbz	w0, 0x18e09ba90 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x614>
+18e09b9b8:     	ldr	x0, [sp, #0x48]
+18e09b9bc:     	bl	0x190062500 <_objc_msgSend$zoom+0x1eecda0>
+18e09b9c0:     	bl	0x190001890 <_objc_msgSend$zoom+0x1e8c130>
+18e09b9c4:     	adrp	x8, 0x18e111000 <_stringpool_contents+0x298c>
+18e09b9c8:     	ldr	d0, [x8, #0x890]
+18e09b9cc:     	str	s0, [sp, #0x30]
+18e09b9d0:     	stur	x0, [sp, #0x34]
+18e09b9d4:     	adrp	x0, 0x18dce9000 <_xpc_uint64_get_value+0x18dce9000>
+18e09b9d8:     	add	x0, x0, #0x0
+18e09b9dc:     	adrp	x3, 0x18e159000 <_xpc_uint64_get_value+0x18e159000>
+18e09b9e0:     	add	x3, x3, #0xc3
+18e09b9e4:     	add	x4, sp, #0x30
+18e09b9e8:     	mov	x1, x19
+18e09b9ec:     	mov	w2, #0x10               ; =16
+18e09b9f0:     	mov	w5, #0xc                ; =12
+18e09b9f4:     	bl	0x1900f9b50 <_objc_msgSend$zoom+0x1f843f0>
+18e09b9f8:     	b	0x18e09ba90 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x614>
+18e09b9fc:     	mov	w26, #0x0               ; =0
+18e09ba00:     	str	xzr, [x27]
+18e09ba04:     	adrp	x8, 0x1eb5fe000 <__ZZ34+[CASDFOutputEffect CA_attributes]E4dict>
+18e09ba08:     	ldr	x8, [x8, #0x1a0]
+18e09ba0c:     	cmn	x8, #0x1
+18e09ba10:     	b.ne	0x18e09bcdc <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x860>
+18e09ba14:     	mov	x27, x19
+18e09ba18:     	ldr	x24, [x19, #0x1a8]
+18e09ba1c:     	mov	x0, x24
+18e09ba20:     	mov	w1, #0x10               ; =16
+18e09ba24:     	bl	0x1900fa0c0 <_objc_msgSend$zoom+0x1f84960>
+18e09ba28:     	cbnz	w0, 0x18e09baf4 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x678>
+18e09ba2c:     	cbz	x28, 0x18e09ba54 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x5d8>
+18e09ba30:     	mov	x19, #0x0               ; =0
+18e09ba34:     	add	x8, x23, x21, lsl #3
+18e09ba38:     	add	x22, x8, x19, lsl #3
+18e09ba3c:     	ldr	x0, [x22]
+18e09ba40:     	bl	0x19011d8a0 <_objc_msgSend$zoom+0x1fa8140>
+18e09ba44:     	str	xzr, [x22]
+18e09ba48:     	add	x19, x19, #0x1
+18e09ba4c:     	subs	x28, x28, #0x1
+18e09ba50:     	b.ne	0x18e09ba34 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x5b8>
+18e09ba54:     	ldr	x0, [x20]
+18e09ba58:     	bl	0x19011d8a0 <_objc_msgSend$zoom+0x1fa8140>
+18e09ba5c:     	str	xzr, [x20]
+18e09ba60:     	adrp	x28, 0x1eb5fe000 <__ZZ34+[CASDFOutputEffect CA_attributes]E4dict>
+18e09ba64:     	ldr	x8, [x28, #0x1a0]
+18e09ba68:     	cmn	x8, #0x1
+18e09ba6c:     	b.ne	0x18e09bcc4 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x848>
+18e09ba70:     	ldr	x20, [x27, #0x1a8]
+18e09ba74:     	mov	x0, x20
+18e09ba78:     	mov	w1, #0x10               ; =16
+18e09ba7c:     	bl	0x1900fa0c0 <_objc_msgSend$zoom+0x1f84960>
+18e09ba80:     	ldr	x19, [sp, #0x28]
+18e09ba84:     	cbnz	w0, 0x18e09bac8 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x64c>
+18e09ba88:     	mov	x0, x19
+18e09ba8c:     	bl	0x19010d250 <_objc_msgSend$zoom+0x1f97af0>
+18e09ba90:     	ldur	x8, [x29, #-0x60]
+18e09ba94:     	adrp	x9, 0x1e01c8000 <_objc_msgSend$zoom+0x520528a0>
+18e09ba98:     	ldr	x9, [x9, #0x8a8]
+18e09ba9c:     	ldr	x9, [x9]
+18e09baa0:     	cmp	x9, x8
+18e09baa4:     	b.ne	0x18e09bd24 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x8a8>
+18e09baa8:     	ldp	x29, x30, [sp, #0x170]
+18e09baac:     	ldp	x20, x19, [sp, #0x160]
+18e09bab0:     	ldp	x22, x21, [sp, #0x150]
+18e09bab4:     	ldp	x24, x23, [sp, #0x140]
+18e09bab8:     	ldp	x26, x25, [sp, #0x130]
+18e09babc:     	ldp	x28, x27, [sp, #0x120]
+18e09bac0:     	add	sp, sp, #0x180
+18e09bac4:     	retab
+18e09bac8:     	strh	wzr, [sp, #0x30]
+18e09bacc:     	adrp	x0, 0x18dce9000 <_xpc_uint64_get_value+0x18dce9000>
+18e09bad0:     	add	x0, x0, #0x0
+18e09bad4:     	adrp	x3, 0x18e159000 <_xpc_uint64_get_value+0x18e159000>
+18e09bad8:     	add	x3, x3, #0xe6
+18e09badc:     	add	x4, sp, #0x30
+18e09bae0:     	mov	x1, x20
+18e09bae4:     	mov	w2, #0x10               ; =16
+18e09bae8:     	mov	w5, #0x2                ; =2
+18e09baec:     	bl	0x1900f9b50 <_objc_msgSend$zoom+0x1f843f0>
+18e09baf0:     	b	0x18e09ba88 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x60c>
+18e09baf4:     	adrp	x8, 0x1e0814000 <__ZL21debug_option_env_vars+0x3e8>
+18e09baf8:     	add	x8, x8, #0xc38
+18e09bafc:     	ldr	x8, [x8, x22, lsl #3]
+18e09bb00:     	adrp	x9, 0x18e111000 <_stringpool_contents+0x298c>
+18e09bb04:     	ldr	d0, [x9, #0xa80]
+18e09bb08:     	str	s0, [sp, #0x30]
+18e09bb0c:     	stur	x8, [sp, #0x34]
+18e09bb10:     	mov	w8, #0x400              ; =1024
+18e09bb14:     	strh	w8, [sp, #0x3c]
+18e09bb18:     	stur	w25, [sp, #0x3e]
+18e09bb1c:     	strh	w8, [sp, #0x42]
+18e09bb20:     	str	w26, [sp, #0x44]
+18e09bb24:     	adrp	x0, 0x18dce9000 <_xpc_uint64_get_value+0x18dce9000>
+18e09bb28:     	add	x0, x0, #0x0
+18e09bb2c:     	adrp	x3, 0x18e159000 <_xpc_uint64_get_value+0x18e159000>
+18e09bb30:     	add	x3, x3, #0x638
+18e09bb34:     	add	x4, sp, #0x30
+18e09bb38:     	mov	x1, x24
+18e09bb3c:     	mov	w2, #0x10               ; =16
+18e09bb40:     	mov	w5, #0x18               ; =24
+18e09bb44:     	bl	0x1900f9b50 <_objc_msgSend$zoom+0x1f843f0>
+18e09bb48:     	cbnz	x28, 0x18e09ba30 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x5b4>
+18e09bb4c:     	b	0x18e09ba54 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x5d8>
+18e09bb50:     	mov	w25, #0x0               ; =0
+18e09bb54:     	str	xzr, [x20]
+18e09bb58:     	ldr	x8, [x28, #0x1a0]
+18e09bb5c:     	cmn	x8, #0x1
+18e09bb60:     	b.ne	0x18e09bd0c <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x890>
+18e09bb64:     	ldr	x20, [x27, #0x1a8]
+18e09bb68:     	mov	x0, x20
+18e09bb6c:     	mov	w1, #0x10               ; =16
+18e09bb70:     	bl	0x1900fa0c0 <_objc_msgSend$zoom+0x1f84960>
+18e09bb74:     	cbz	w0, 0x18e09ba70 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x5f4>
+18e09bb78:     	ldr	x8, [x21, x22, lsl #3]
+18e09bb7c:     	adrp	x9, 0x18e111000 <_stringpool_contents+0x298c>
+18e09bb80:     	ldr	d0, [x9, #0x8d0]
+18e09bb84:     	str	s0, [sp, #0x30]
+18e09bb88:     	stur	x8, [sp, #0x34]
+18e09bb8c:     	mov	w8, #0x400              ; =1024
+18e09bb90:     	strh	w8, [sp, #0x3c]
+18e09bb94:     	stur	w25, [sp, #0x3e]
+18e09bb98:     	adrp	x0, 0x18dce9000 <_xpc_uint64_get_value+0x18dce9000>
+18e09bb9c:     	add	x0, x0, #0x0
+18e09bba0:     	adrp	x3, 0x18e159000 <_xpc_uint64_get_value+0x18e159000>
+18e09bba4:     	add	x3, x3, #0x605
+18e09bba8:     	add	x4, sp, #0x30
+18e09bbac:     	mov	x1, x20
+18e09bbb0:     	mov	w2, #0x10               ; =16
+18e09bbb4:     	mov	w5, #0x12               ; =18
+18e09bbb8:     	bl	0x1900f9b50 <_objc_msgSend$zoom+0x1f843f0>
+18e09bbbc:     	b	0x18e09ba64 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x5e8>
+18e09bbc0:     	str	xzr, [x26]
+18e09bbc4:     	ldr	x8, [x28, #0x1a0]
+18e09bbc8:     	cmn	x8, #0x1
+18e09bbcc:     	tbz	w19, #0x0, 0x18e09bc20 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x7a4>
+18e09bbd0:     	b.ne	0x18e09bd28 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x8ac>
+18e09bbd4:     	ldr	x21, [x27, #0x1a8]
+18e09bbd8:     	mov	x0, x21
+18e09bbdc:     	mov	w1, #0x10               ; =16
+18e09bbe0:     	bl	0x1900fa0c0 <_objc_msgSend$zoom+0x1f84960>
+18e09bbe4:     	cbz	w0, 0x18e09ba70 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x5f4>
+18e09bbe8:     	adrp	x8, 0x18e111000 <_stringpool_contents+0x298c>
+18e09bbec:     	ldr	d0, [x8, #0x8d0]
+18e09bbf0:     	str	s0, [sp, #0x30]
+18e09bbf4:     	stur	x20, [sp, #0x34]
+18e09bbf8:     	mov	w8, #0x400              ; =1024
+18e09bbfc:     	strh	w8, [sp, #0x3c]
+18e09bc00:     	stur	w25, [sp, #0x3e]
+18e09bc04:     	adrp	x0, 0x18dce9000 <_xpc_uint64_get_value+0x18dce9000>
+18e09bc08:     	add	x0, x0, #0x0
+18e09bc0c:     	adrp	x3, 0x18e159000 <_xpc_uint64_get_value+0x18e159000>
+18e09bc10:     	add	x3, x3, #0x5a1
+18e09bc14:     	add	x4, sp, #0x30
+18e09bc18:     	mov	x1, x21
+18e09bc1c:     	b	0x18e09bbb0 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x734>
+18e09bc20:     	b.ne	0x18e09bd40 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x8c4>
+18e09bc24:     	ldr	x21, [x27, #0x1a8]
+18e09bc28:     	mov	x0, x21
+18e09bc2c:     	mov	w1, #0x0                ; =0
+18e09bc30:     	bl	0x1900fa0c0 <_objc_msgSend$zoom+0x1f84960>
+18e09bc34:     	cbz	w0, 0x18e09bc6c <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x7f0>
+18e09bc38:     	adrp	x8, 0x18e111000 <_stringpool_contents+0x298c>
+18e09bc3c:     	ldr	d0, [x8, #0x890]
+18e09bc40:     	str	s0, [sp, #0x30]
+18e09bc44:     	stur	x20, [sp, #0x34]
+18e09bc48:     	adrp	x0, 0x18dce9000 <_xpc_uint64_get_value+0x18dce9000>
+18e09bc4c:     	add	x0, x0, #0x0
+18e09bc50:     	adrp	x3, 0x18e159000 <_xpc_uint64_get_value+0x18e159000>
+18e09bc54:     	add	x3, x3, #0x5d5
+18e09bc58:     	add	x4, sp, #0x30
+18e09bc5c:     	mov	x1, x21
+18e09bc60:     	mov	w2, #0x0                ; =0
+18e09bc64:     	mov	w5, #0xc                ; =12
+18e09bc68:     	bl	0x1900f9b70 <_objc_msgSend$zoom+0x1f84410>
+18e09bc6c:     	mov	w8, #0x1                ; =1
+18e09bc70:     	ldr	x19, [sp, #0x28]
+18e09bc74:     	strb	w8, [x19, #0x6d]
+18e09bc78:     	b	0x18e09b804 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x388>
+18e09bc7c:     	adrp	x0, 0x1eb5fe000 <__ZZ34+[CASDFOutputEffect CA_attributes]E4dict>
+18e09bc80:     	add	x0, x0, #0x1a0
+18e09bc84:     	adrp	x1, 0x1e2d06000 <___block_literal_global.37+0x8>
+18e09bc88:     	add	x1, x1, #0x778
+18e09bc8c:     	bl	0x19010c420 <_objc_msgSend$zoom+0x1f96cc0>
+18e09bc90:     	b	0x18e09b728 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x2ac>
+18e09bc94:     	adrp	x0, 0x1eb5fe000 <__ZZ34+[CASDFOutputEffect CA_attributes]E4dict>
+18e09bc98:     	add	x0, x0, #0x1a0
+18e09bc9c:     	adrp	x1, 0x1e2d06000 <___block_literal_global.37+0x8>
+18e09bca0:     	add	x1, x1, #0x778
+18e09bca4:     	bl	0x19010c420 <_objc_msgSend$zoom+0x1f96cc0>
+18e09bca8:     	b	0x18e09b618 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x19c>
+18e09bcac:     	adrp	x0, 0x1eb5fe000 <__ZZ34+[CASDFOutputEffect CA_attributes]E4dict>
+18e09bcb0:     	add	x0, x0, #0x1a0
+18e09bcb4:     	adrp	x1, 0x1e2d06000 <___block_literal_global.37+0x8>
+18e09bcb8:     	add	x1, x1, #0x778
+18e09bcbc:     	bl	0x19010c420 <_objc_msgSend$zoom+0x1f96cc0>
+18e09bcc0:     	b	0x18e09b684 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x208>
+18e09bcc4:     	adrp	x0, 0x1eb5fe000 <__ZZ34+[CASDFOutputEffect CA_attributes]E4dict>
+18e09bcc8:     	add	x0, x0, #0x1a0
+18e09bccc:     	adrp	x1, 0x1e2d06000 <___block_literal_global.37+0x8>
+18e09bcd0:     	add	x1, x1, #0x778
+18e09bcd4:     	bl	0x19010c420 <_objc_msgSend$zoom+0x1f96cc0>
+18e09bcd8:     	b	0x18e09ba70 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x5f4>
+18e09bcdc:     	adrp	x0, 0x1eb5fe000 <__ZZ34+[CASDFOutputEffect CA_attributes]E4dict>
+18e09bce0:     	add	x0, x0, #0x1a0
+18e09bce4:     	adrp	x1, 0x1e2d06000 <___block_literal_global.37+0x8>
+18e09bce8:     	add	x1, x1, #0x778
+18e09bcec:     	bl	0x19010c420 <_objc_msgSend$zoom+0x1f96cc0>
+18e09bcf0:     	b	0x18e09ba14 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x598>
+18e09bcf4:     	adrp	x0, 0x1eb5fe000 <__ZZ34+[CASDFOutputEffect CA_attributes]E4dict>
+18e09bcf8:     	add	x0, x0, #0x1a0
+18e09bcfc:     	adrp	x1, 0x1e2d06000 <___block_literal_global.37+0x8>
+18e09bd00:     	add	x1, x1, #0x778
+18e09bd04:     	bl	0x19010c420 <_objc_msgSend$zoom+0x1f96cc0>
+18e09bd08:     	b	0x18e09b9a4 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x528>
+18e09bd0c:     	adrp	x0, 0x1eb5fe000 <__ZZ34+[CASDFOutputEffect CA_attributes]E4dict>
+18e09bd10:     	add	x0, x0, #0x1a0
+18e09bd14:     	adrp	x1, 0x1e2d06000 <___block_literal_global.37+0x8>
+18e09bd18:     	add	x1, x1, #0x778
+18e09bd1c:     	bl	0x19010c420 <_objc_msgSend$zoom+0x1f96cc0>
+18e09bd20:     	b	0x18e09bb64 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x6e8>
+18e09bd24:     	bl	0x1900f9ac0 <_objc_msgSend$zoom+0x1f84360>
+18e09bd28:     	adrp	x0, 0x1eb5fe000 <__ZZ34+[CASDFOutputEffect CA_attributes]E4dict>
+18e09bd2c:     	add	x0, x0, #0x1a0
+18e09bd30:     	adrp	x1, 0x1e2d06000 <___block_literal_global.37+0x8>
+18e09bd34:     	add	x1, x1, #0x778
+18e09bd38:     	bl	0x19010c420 <_objc_msgSend$zoom+0x1f96cc0>
+18e09bd3c:     	b	0x18e09bbd4 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x758>
+18e09bd40:     	adrp	x0, 0x1eb5fe000 <__ZZ34+[CASDFOutputEffect CA_attributes]E4dict>
+18e09bd44:     	add	x0, x0, #0x1a0
+18e09bd48:     	adrp	x1, 0x1e2d06000 <___block_literal_global.37+0x8>
+18e09bd4c:     	add	x1, x1, #0x778
+18e09bd50:     	bl	0x19010c420 <_objc_msgSend$zoom+0x1f96cc0>
+18e09bd54:     	b	0x18e09bc24 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x7a8>
+18e09bd58:     	b	0x18e09bd74 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x8f8>
+18e09bd5c:     	b	0x18e09bd64 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x8e8>
+18e09bd60:     	b	0x18e09bd74 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x8f8>
+18e09bd64:     	mov	x20, x0
+18e09bd68:     	mov	x0, x19
+18e09bd6c:     	b	0x18e09bd7c <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x900>
+18e09bd70:     	b	0x18e09bd74 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x8f8>
+18e09bd74:     	mov	x20, x0
+18e09bd78:     	ldr	x0, [sp, #0x28]
+18e09bd7c:     	bl	0x19010d250 <_objc_msgSend$zoom+0x1f97af0>
+18e09bd80:     	b	0x18e09bd88 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x90c>
+18e09bd84:     	mov	x20, x0
+18e09bd88:     	mov	x0, x20
+18e09bd8c:     	bl	0x1900f84e0 <_objc_msgSend$zoom+0x1f82d80>
+
+== 26B118 disassembly (extracted Binaries/QuartzCore) ==
+000000018e0a047c <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]>:
+18e0a047c:     	pacibsp
+18e0a0480:     	sub	sp, sp, #0x180
+18e0a0484:     	stp	x28, x27, [sp, #0x120]
+18e0a0488:     	stp	x26, x25, [sp, #0x130]
+18e0a048c:     	stp	x24, x23, [sp, #0x140]
+18e0a0490:     	stp	x22, x21, [sp, #0x150]
+18e0a0494:     	stp	x20, x19, [sp, #0x160]
+18e0a0498:     	stp	x29, x30, [sp, #0x170]
+18e0a049c:     	add	x29, sp, #0x170
+18e0a04a0:     	mov	x20, x4
+18e0a04a4:     	mov	x8, x2
+18e0a04a8:     	mov	x19, x0
+18e0a04ac:     	adrp	x9, 0x1e01c4000 <_objc_msgSend$zoom+0x52049820>
+18e0a04b0:     	ldr	x9, [x9, #0x920]
+18e0a04b4:     	ldr	x9, [x9]
+18e0a04b8:     	stur	x9, [x29, #-0x60]
+18e0a04bc:     	adrp	x2, 0x1e2d17000 <_xpc_uint64_get_value+0x1e2d17000>
+18e0a04c0:     	add	x2, x2, #0xd0
+18e0a04c4:     	mov	x0, x8
+18e0a04c8:     	bl	0x19005ea00 <_objc_msgSend$zoom+0x1ee4220>
+18e0a04cc:     	cbz	w0, 0x18e0a0a90 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x614>
+18e0a04d0:     	adrp	x8, 0x1e0169000 <_objc_msgSend$zoom+0x51fee820>
+18e0a04d4:     	ldr	x8, [x8, #0x1e0]
+18e0a04d8:     	ldr	x2, [x8]
+18e0a04dc:     	mov	x0, x20
+18e0a04e0:     	bl	0x190066650 <_objc_msgSend$zoom+0x1eebe70>
+18e0a04e4:     	cbz	x0, 0x18e0a0a90 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x614>
+18e0a04e8:     	mov	x22, x0
+18e0a04ec:     	ldr	x8, [x19, #0x8]
+18e0a04f0:     	str	x8, [sp, #0x28]
+18e0a04f4:     	movi.2d	v0, #0000000000000000
+18e0a04f8:     	stp	q0, q0, [x29, #-0xa0]
+18e0a04fc:     	stp	q0, q0, [x29, #-0x80]
+18e0a0500:     	sub	x2, x29, #0xa0
+18e0a0504:     	add	x3, sp, #0x50
+18e0a0508:     	mov	w4, #0x10               ; =16
+18e0a050c:     	bl	0x19004b480 <_objc_msgSend$zoom+0x1ed0ca0>
+18e0a0510:     	mov	x24, #0x0               ; =0
+18e0a0514:     	mov	x25, #0x0               ; =0
+18e0a0518:     	mov	x26, #0x0               ; =0
+18e0a051c:     	mov	x28, #0x0               ; =0
+18e0a0520:     	mov	x20, x0
+18e0a0524:     	cbz	x0, 0x18e0a05bc <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x140>
+18e0a0528:     	ldur	x8, [x29, #-0x90]
+18e0a052c:     	ldr	x27, [x8]
+18e0a0530:     	mov	x19, #0x0               ; =0
+18e0a0534:     	ldur	x8, [x29, #-0x90]
+18e0a0538:     	ldr	x8, [x8]
+18e0a053c:     	cmp	x8, x27
+18e0a0540:     	b.eq	0x18e0a054c <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0xd0>
+18e0a0544:     	mov	x0, x22
+18e0a0548:     	bl	0x19010cd80 <_objc_msgSend$zoom+0x1f925a0>
+18e0a054c:     	ldur	x8, [x29, #-0x98]
+18e0a0550:     	ldr	x21, [x8, x19, lsl #3]
+18e0a0554:     	mov	x0, x22
+18e0a0558:     	mov	x2, x21
+18e0a055c:     	bl	0x190066650 <_objc_msgSend$zoom+0x1eebe70>
+18e0a0560:     	mov	x23, x0
+18e0a0564:     	bl	0x19008a900 <_objc_msgSend$zoom+0x1f10120>
+18e0a0568:     	cmp	w0, #0x1
+18e0a056c:     	b.ne	0x18e0a0594 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x118>
+18e0a0570:     	cmp	x25, #0x0
+18e0a0574:     	csel	x24, x21, x24, eq
+18e0a0578:     	csel	x25, x23, x25, eq
+18e0a057c:     	cbnz	x28, 0x18e0a0594 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x118>
+18e0a0580:     	mov	x0, x23
+18e0a0584:     	bl	0x19005de10 <_objc_msgSend$zoom+0x1ee3630>
+18e0a0588:     	cmp	w0, #0x0
+18e0a058c:     	csel	x26, x21, x26, ne
+18e0a0590:     	csel	x28, x23, xzr, ne
+18e0a0594:     	add	x19, x19, #0x1
+18e0a0598:     	subs	x20, x20, #0x1
+18e0a059c:     	b.ne	0x18e0a0534 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0xb8>
+18e0a05a0:     	sub	x2, x29, #0xa0
+18e0a05a4:     	add	x3, sp, #0x50
+18e0a05a8:     	mov	x0, x22
+18e0a05ac:     	mov	w4, #0x10               ; =16
+18e0a05b0:     	bl	0x19004b480 <_objc_msgSend$zoom+0x1ed0ca0>
+18e0a05b4:     	mov	x20, x0
+18e0a05b8:     	cbnz	x0, 0x18e0a0530 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0xb4>
+18e0a05bc:     	cmp	x28, #0x0
+18e0a05c0:     	csel	x20, x25, x28, eq
+18e0a05c4:     	csel	x21, x24, x26, eq
+18e0a05c8:     	ldr	x19, [sp, #0x28]
+18e0a05cc:     	mov	x0, x19
+18e0a05d0:     	bl	0x19010d250 <_objc_msgSend$zoom+0x1f92a70>
+18e0a05d4:     	ldr	x0, [x19, #0x108]
+18e0a05d8:     	bl	0x19010cee0 <_objc_msgSend$zoom+0x1f92700>
+18e0a05dc:     	mov	x23, x0
+18e0a05e0:     	mov	x0, x19
+18e0a05e4:     	bl	0x19010d260 <_objc_msgSend$zoom+0x1f92a80>
+18e0a05e8:     	cbz	x23, 0x18e0a0714 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x298>
+18e0a05ec:     	mov	x0, x22
+18e0a05f0:     	mov	x2, x23
+18e0a05f4:     	bl	0x190066650 <_objc_msgSend$zoom+0x1eebe70>
+18e0a05f8:     	cbz	x0, 0x18e0a0608 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x18c>
+18e0a05fc:     	mov	x0, x23
+18e0a0600:     	bl	0x19010ced0 <_objc_msgSend$zoom+0x1f926f0>
+18e0a0604:     	b	0x18e0a0a90 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x614>
+18e0a0608:     	adrp	x19, 0x1eb602000 <__ZL13debug_message+0x58>
+18e0a060c:     	ldr	x8, [x19, #0x3a0]
+18e0a0610:     	cmn	x8, #0x1
+18e0a0614:     	b.ne	0x18e0a0c94 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x818>
+18e0a0618:     	adrp	x24, 0x1eb602000 <__ZL13debug_message+0x58>
+18e0a061c:     	ldr	x22, [x24, #0x3a8]
+18e0a0620:     	mov	x0, x22
+18e0a0624:     	mov	w1, #0x0                ; =0
+18e0a0628:     	bl	0x1900fa0c0 <_objc_msgSend$zoom+0x1f7f8e0>
+18e0a062c:     	cbz	w0, 0x18e0a0670 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x1f4>
+18e0a0630:     	mov	x0, x23
+18e0a0634:     	bl	0x1900018b0 <_objc_msgSend$zoom+0x1e870d0>
+18e0a0638:     	bl	0x190001890 <_objc_msgSend$zoom+0x1e870b0>
+18e0a063c:     	adrp	x8, 0x18e116000 <_stringpool_contents+0x290c>
+18e0a0640:     	ldr	d0, [x8, #0x910]
+18e0a0644:     	str	s0, [sp, #0x30]
+18e0a0648:     	stur	x0, [sp, #0x34]
+18e0a064c:     	adrp	x0, 0x18dcee000 <_xpc_uint64_get_value+0x18dcee000>
+18e0a0650:     	add	x0, x0, #0x0
+18e0a0654:     	adrp	x3, 0x18e15e000 <_xpc_uint64_get_value+0x18e15e000>
+18e0a0658:     	add	x3, x3, #0x10c
+18e0a065c:     	add	x4, sp, #0x30
+18e0a0660:     	mov	x1, x22
+18e0a0664:     	mov	w2, #0x0                ; =0
+18e0a0668:     	mov	w5, #0xc                ; =12
+18e0a066c:     	bl	0x1900f9b70 <_objc_msgSend$zoom+0x1f7f390>
+18e0a0670:     	mov	x0, x23
+18e0a0674:     	bl	0x19010ced0 <_objc_msgSend$zoom+0x1f926f0>
+18e0a0678:     	ldr	x8, [x19, #0x3a0]
+18e0a067c:     	cmn	x8, #0x1
+18e0a0680:     	b.ne	0x18e0a0cac <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x830>
+18e0a0684:     	ldr	x22, [x24, #0x3a8]
+18e0a0688:     	mov	x0, x22
+18e0a068c:     	mov	w1, #0x0                ; =0
+18e0a0690:     	bl	0x1900fa0c0 <_objc_msgSend$zoom+0x1f7f8e0>
+18e0a0694:     	cbz	w0, 0x18e0a06c0 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x244>
+18e0a0698:     	strh	wzr, [sp, #0x30]
+18e0a069c:     	adrp	x0, 0x18dcee000 <_xpc_uint64_get_value+0x18dcee000>
+18e0a06a0:     	add	x0, x0, #0x0
+18e0a06a4:     	adrp	x3, 0x18e15e000 <_xpc_uint64_get_value+0x18e15e000>
+18e0a06a8:     	add	x3, x3, #0x195
+18e0a06ac:     	add	x4, sp, #0x30
+18e0a06b0:     	mov	x1, x22
+18e0a06b4:     	mov	w2, #0x0                ; =0
+18e0a06b8:     	mov	w5, #0x2                ; =2
+18e0a06bc:     	bl	0x1900f9b70 <_objc_msgSend$zoom+0x1f7f390>
+18e0a06c0:     	ldr	x19, [sp, #0x28]
+18e0a06c4:     	mov	x0, x19
+18e0a06c8:     	bl	0x18e0a1170 <__ZN2CA12WindowServer26DisplayExternalSyncManager18stop_clock_pollingEv>
+18e0a06cc:     	mov	x0, x19
+18e0a06d0:     	bl	0x19010d250 <_objc_msgSend$zoom+0x1f92a70>
+18e0a06d4:     	mov	x0, x19
+18e0a06d8:     	bl	0x18e0a13ec <__ZN2CA12WindowServer26DisplayExternalSyncManager27release_sync_handles_lockedEv>
+18e0a06dc:     	ldp	x23, x22, [x19, #0x108]
+18e0a06e0:     	stp	xzr, xzr, [x19, #0x108]
+18e0a06e4:     	strh	wzr, [x19, #0x68]
+18e0a06e8:     	str	xzr, [x19, #0x70]
+18e0a06ec:     	mov	x0, x19
+18e0a06f0:     	bl	0x19010d260 <_objc_msgSend$zoom+0x1f92a80>
+18e0a06f4:     	mov	x0, x23
+18e0a06f8:     	bl	0x19010ced0 <_objc_msgSend$zoom+0x1f926f0>
+18e0a06fc:     	mov	x0, x22
+18e0a0700:     	bl	0x19010ced0 <_objc_msgSend$zoom+0x1f926f0>
+18e0a0704:     	ldr	x0, [sp, #0x28]
+18e0a0708:     	bl	0x18e0a1240 <__ZN2CA12WindowServer26DisplayExternalSyncManager12stop_sessionEv>
+18e0a070c:     	mov	w0, #0x0                ; =0
+18e0a0710:     	bl	0x18e0a1be0 <__ZN2CA12WindowServer26DisplayExternalSyncManager25trigger_mode_list_rebuildEj>
+18e0a0714:     	cbz	x20, 0x18e0a0a90 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x614>
+18e0a0718:     	adrp	x28, 0x1eb602000 <__ZL13debug_message+0x58>
+18e0a071c:     	ldr	x8, [x28, #0x3a0]
+18e0a0720:     	cmn	x8, #0x1
+18e0a0724:     	b.ne	0x18e0a0c7c <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x800>
+18e0a0728:     	adrp	x27, 0x1eb602000 <__ZL13debug_message+0x58>
+18e0a072c:     	ldr	x22, [x27, #0x3a8]
+18e0a0730:     	mov	x0, x22
+18e0a0734:     	mov	w1, #0x0                ; =0
+18e0a0738:     	bl	0x1900fa0c0 <_objc_msgSend$zoom+0x1f7f8e0>
+18e0a073c:     	cbz	w0, 0x18e0a0780 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x304>
+18e0a0740:     	mov	x0, x21
+18e0a0744:     	bl	0x1900018b0 <_objc_msgSend$zoom+0x1e870d0>
+18e0a0748:     	bl	0x190001890 <_objc_msgSend$zoom+0x1e870b0>
+18e0a074c:     	adrp	x8, 0x18e116000 <_stringpool_contents+0x290c>
+18e0a0750:     	ldr	d0, [x8, #0x910]
+18e0a0754:     	str	s0, [sp, #0x30]
+18e0a0758:     	stur	x0, [sp, #0x34]
+18e0a075c:     	adrp	x0, 0x18dcee000 <_xpc_uint64_get_value+0x18dcee000>
+18e0a0760:     	add	x0, x0, #0x0
+18e0a0764:     	adrp	x3, 0x18e15e000 <_xpc_uint64_get_value+0x18e15e000>
+18e0a0768:     	add	x3, x3, #0x129
+18e0a076c:     	add	x4, sp, #0x30
+18e0a0770:     	mov	x1, x22
+18e0a0774:     	mov	w2, #0x0                ; =0
+18e0a0778:     	mov	w5, #0xc                ; =12
+18e0a077c:     	bl	0x1900f9b70 <_objc_msgSend$zoom+0x1f7f390>
+18e0a0780:     	mov	x0, x21
+18e0a0784:     	bl	0x19004afd0 <_objc_msgSend$zoom+0x1ed07f0>
+18e0a0788:     	mov	x21, x0
+18e0a078c:     	mov	x0, x20
+18e0a0790:     	bl	0x19010cee0 <_objc_msgSend$zoom+0x1f92700>
+18e0a0794:     	mov	x20, x0
+18e0a0798:     	ldr	x19, [sp, #0x28]
+18e0a079c:     	mov	x0, x19
+18e0a07a0:     	bl	0x19010d250 <_objc_msgSend$zoom+0x1f92a70>
+18e0a07a4:     	ldp	x23, x22, [x19, #0x108]
+18e0a07a8:     	stp	x21, x20, [x19, #0x108]
+18e0a07ac:     	mov	x0, x19
+18e0a07b0:     	bl	0x19010d260 <_objc_msgSend$zoom+0x1f92a80>
+18e0a07b4:     	mov	x0, x23
+18e0a07b8:     	bl	0x19010ced0 <_objc_msgSend$zoom+0x1f926f0>
+18e0a07bc:     	mov	x0, x22
+18e0a07c0:     	bl	0x19010ced0 <_objc_msgSend$zoom+0x1f926f0>
+18e0a07c4:     	str	xzr, [sp, #0x48]
+18e0a07c8:     	mov	x0, x20
+18e0a07cc:     	bl	0x19005de10 <_objc_msgSend$zoom+0x1ee3630>
+18e0a07d0:     	tbnz	w0, #0x0, 0x18e0a07e8 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x36c>
+18e0a07d4:     	add	x3, sp, #0x48
+18e0a07d8:     	mov	x0, x20
+18e0a07dc:     	mov	w2, #0x1                ; =1
+18e0a07e0:     	bl	0x1900bdd00 <_objc_msgSend$zoom+0x1f43520>
+18e0a07e4:     	tbz	w0, #0x0, 0x18e0a0998 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x51c>
+18e0a07e8:     	ldr	x19, [sp, #0x28]
+18e0a07ec:     	mov	x0, x19
+18e0a07f0:     	bl	0x19010d250 <_objc_msgSend$zoom+0x1f92a70>
+18e0a07f4:     	mov	w8, #0x1                ; =1
+18e0a07f8:     	strb	w8, [x19, #0x68]
+18e0a07fc:     	ldrb	w8, [x19, #0x6d]
+18e0a0800:     	tbz	w8, #0x0, 0x18e0a0818 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x39c>
+18e0a0804:     	mov	x0, x19
+18e0a0808:     	bl	0x19010d260 <_objc_msgSend$zoom+0x1f92a80>
+18e0a080c:     	mov	x0, x19
+18e0a0810:     	bl	0x18e0a151c <__ZN2CA12WindowServer26DisplayExternalSyncManager19start_clock_pollingEv>
+18e0a0814:     	b	0x18e0a0a90 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x614>
+18e0a0818:     	mov	x22, #0x0               ; =0
+18e0a081c:     	add	x25, x19, #0x6b
+18e0a0820:     	add	x24, x19, #0xd0
+18e0a0824:     	add	x8, x19, #0xe0
+18e0a0828:     	str	x8, [sp, #0x20]
+18e0a082c:     	add	x23, x19, #0x80
+18e0a0830:     	adrp	x21, 0x1e0810000 <__ZL21debug_option_env_vars+0x2f8>
+18e0a0834:     	add	x21, x21, #0xd28
+18e0a0838:     	adrp	x8, 0x18e116000 <_stringpool_contents+0x290c>
+18e0a083c:     	ldr	d0, [x8, #0xb90]
+18e0a0840:     	str	q0, [sp]
+18e0a0844:     	mov	w8, #0x1                ; =1
+18e0a0848:     	str	x25, [sp, #0x18]
+18e0a084c:     	mov	x19, x8
+18e0a0850:     	ldrb	w8, [x25, x22]
+18e0a0854:     	tbnz	w8, #0x0, 0x18e0a0880 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x404>
+18e0a0858:     	ldr	x20, [x21, x22, lsl #3]
+18e0a085c:     	add	x26, x24, x22, lsl #3
+18e0a0860:     	mov	x0, x20
+18e0a0864:     	mov	x1, x26
+18e0a0868:     	bl	0x19011d890 <_objc_msgSend$zoom+0x1fa30b0>
+18e0a086c:     	mov	x25, x0
+18e0a0870:     	cbnz	w0, 0x18e0a0bc0 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x744>
+18e0a0874:     	mov	w8, #0x1                ; =1
+18e0a0878:     	ldr	x9, [sp, #0x18]
+18e0a087c:     	strb	w8, [x9, x22]
+18e0a0880:     	ldr	x0, [x24, x22, lsl #3]
+18e0a0884:     	ldr	x8, [sp, #0x20]
+18e0a0888:     	add	x20, x8, x22, lsl #3
+18e0a088c:     	mov	w1, #0x0                ; =0
+18e0a0890:     	mov	x2, x20
+18e0a0894:     	bl	0x19011d8a0 <_objc_msgSend$zoom+0x1fa30c0>
+18e0a0898:     	mov	x25, x0
+18e0a089c:     	cbnz	w0, 0x18e0a0b54 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x6d8>
+18e0a08a0:     	ldr	x8, [x20]
+18e0a08a4:     	cbz	x8, 0x18e0a0b50 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x6d4>
+18e0a08a8:     	str	w19, [sp, #0x14]
+18e0a08ac:     	mov	x19, x27
+18e0a08b0:     	mov	x28, #0x0               ; =0
+18e0a08b4:     	add	x21, x22, x22, lsl #2
+18e0a08b8:     	adrp	x8, 0x18e110000 <__ZN2CA3OGLL10noise_dataE+0xaeb>
+18e0a08bc:     	add	x8, x8, #0x988
+18e0a08c0:     	ldr	w25, [x8, x28, lsl #2]
+18e0a08c4:     	ldr	x0, [x24, x22, lsl #3]
+18e0a08c8:     	add	x8, x23, x21, lsl #3
+18e0a08cc:     	add	x27, x8, x28, lsl #3
+18e0a08d0:     	mov	x1, x25
+18e0a08d4:     	mov	x2, x27
+18e0a08d8:     	bl	0x19011d8a0 <_objc_msgSend$zoom+0x1fa30c0>
+18e0a08dc:     	mov	x26, x0
+18e0a08e0:     	cbnz	w0, 0x18e0a0a00 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x584>
+18e0a08e4:     	ldr	x8, [x27]
+18e0a08e8:     	cbz	x8, 0x18e0a09fc <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x580>
+18e0a08ec:     	add	x28, x28, #0x1
+18e0a08f0:     	cmp	x28, #0x5
+18e0a08f4:     	b.ne	0x18e0a08b8 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x43c>
+18e0a08f8:     	adrp	x28, 0x1eb602000 <__ZL13debug_message+0x58>
+18e0a08fc:     	ldr	x8, [x28, #0x3a0]
+18e0a0900:     	cmn	x8, #0x1
+18e0a0904:     	adrp	x21, 0x1e0810000 <__ZL21debug_option_env_vars+0x2f8>
+18e0a0908:     	add	x21, x21, #0xd28
+18e0a090c:     	b.ne	0x18e0a0980 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x504>
+18e0a0910:     	mov	x27, x19
+18e0a0914:     	ldr	x25, [sp, #0x18]
+18e0a0918:     	ldr	x20, [x19, #0x3a8]
+18e0a091c:     	mov	x0, x20
+18e0a0920:     	mov	w1, #0x0                ; =0
+18e0a0924:     	bl	0x1900fa0c0 <_objc_msgSend$zoom+0x1f7f8e0>
+18e0a0928:     	ldr	w19, [sp, #0x14]
+18e0a092c:     	cbz	w0, 0x18e0a0970 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x4f4>
+18e0a0930:     	ldr	x8, [x21, x22, lsl #3]
+18e0a0934:     	ldr	q0, [sp]
+18e0a0938:     	str	s0, [sp, #0x30]
+18e0a093c:     	stur	x22, [sp, #0x34]
+18e0a0940:     	mov	w9, #0x820              ; =2080
+18e0a0944:     	strh	w9, [sp, #0x3c]
+18e0a0948:     	stur	x8, [sp, #0x3e]
+18e0a094c:     	add	x4, sp, #0x30
+18e0a0950:     	adrp	x0, 0x18dcee000 <_xpc_uint64_get_value+0x18dcee000>
+18e0a0954:     	add	x0, x0, #0x0
+18e0a0958:     	mov	x1, x20
+18e0a095c:     	mov	w2, #0x0                ; =0
+18e0a0960:     	adrp	x3, 0x18e15e000 <_xpc_uint64_get_value+0x18e15e000>
+18e0a0964:     	add	x3, x3, #0x6f1
+18e0a0968:     	mov	w5, #0x16               ; =22
+18e0a096c:     	bl	0x1900f9b70 <_objc_msgSend$zoom+0x1f7f390>
+18e0a0970:     	mov	w8, #0x0                ; =0
+18e0a0974:     	mov	w22, #0x1               ; =1
+18e0a0978:     	tbnz	w19, #0x0, 0x18e0a084c <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x3d0>
+18e0a097c:     	b	0x18e0a0c6c <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x7f0>
+18e0a0980:     	adrp	x0, 0x1eb602000 <__ZL13debug_message+0x58>
+18e0a0984:     	add	x0, x0, #0x3a0
+18e0a0988:     	adrp	x1, 0x1e2cfe000 <__ZL11block_ctors.20010+0xc0>
+18e0a098c:     	add	x1, x1, #0x3e8
+18e0a0990:     	bl	0x19010c430 <_objc_msgSend$zoom+0x1f91c50>
+18e0a0994:     	b	0x18e0a0910 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x494>
+18e0a0998:     	ldr	x8, [x28, #0x3a0]
+18e0a099c:     	cmn	x8, #0x1
+18e0a09a0:     	b.ne	0x18e0a0cf4 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x878>
+18e0a09a4:     	ldr	x19, [x27, #0x3a8]
+18e0a09a8:     	mov	x0, x19
+18e0a09ac:     	mov	w1, #0x10               ; =16
+18e0a09b0:     	bl	0x1900fa0c0 <_objc_msgSend$zoom+0x1f7f8e0>
+18e0a09b4:     	cbz	w0, 0x18e0a0a90 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x614>
+18e0a09b8:     	ldr	x0, [sp, #0x48]
+18e0a09bc:     	bl	0x190062530 <_objc_msgSend$zoom+0x1ee7d50>
+18e0a09c0:     	bl	0x190001890 <_objc_msgSend$zoom+0x1e870b0>
+18e0a09c4:     	adrp	x8, 0x18e116000 <_stringpool_contents+0x290c>
+18e0a09c8:     	ldr	d0, [x8, #0x910]
+18e0a09cc:     	str	s0, [sp, #0x30]
+18e0a09d0:     	stur	x0, [sp, #0x34]
+18e0a09d4:     	adrp	x0, 0x18dcee000 <_xpc_uint64_get_value+0x18dcee000>
+18e0a09d8:     	add	x0, x0, #0x0
+18e0a09dc:     	adrp	x3, 0x18e15e000 <_xpc_uint64_get_value+0x18e15e000>
+18e0a09e0:     	add	x3, x3, #0x143
+18e0a09e4:     	add	x4, sp, #0x30
+18e0a09e8:     	mov	x1, x19
+18e0a09ec:     	mov	w2, #0x10               ; =16
+18e0a09f0:     	mov	w5, #0xc                ; =12
+18e0a09f4:     	bl	0x1900f9b50 <_objc_msgSend$zoom+0x1f7f370>
+18e0a09f8:     	b	0x18e0a0a90 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x614>
+18e0a09fc:     	mov	w26, #0x0               ; =0
+18e0a0a00:     	str	xzr, [x27]
+18e0a0a04:     	adrp	x8, 0x1eb602000 <__ZL13debug_message+0x58>
+18e0a0a08:     	ldr	x8, [x8, #0x3a0]
+18e0a0a0c:     	cmn	x8, #0x1
+18e0a0a10:     	b.ne	0x18e0a0cdc <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x860>
+18e0a0a14:     	mov	x27, x19
+18e0a0a18:     	ldr	x24, [x19, #0x3a8]
+18e0a0a1c:     	mov	x0, x24
+18e0a0a20:     	mov	w1, #0x10               ; =16
+18e0a0a24:     	bl	0x1900fa0c0 <_objc_msgSend$zoom+0x1f7f8e0>
+18e0a0a28:     	cbnz	w0, 0x18e0a0af4 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x678>
+18e0a0a2c:     	cbz	x28, 0x18e0a0a54 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x5d8>
+18e0a0a30:     	mov	x19, #0x0               ; =0
+18e0a0a34:     	add	x8, x23, x21, lsl #3
+18e0a0a38:     	add	x22, x8, x19, lsl #3
+18e0a0a3c:     	ldr	x0, [x22]
+18e0a0a40:     	bl	0x19011d8b0 <_objc_msgSend$zoom+0x1fa30d0>
+18e0a0a44:     	str	xzr, [x22]
+18e0a0a48:     	add	x19, x19, #0x1
+18e0a0a4c:     	subs	x28, x28, #0x1
+18e0a0a50:     	b.ne	0x18e0a0a34 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x5b8>
+18e0a0a54:     	ldr	x0, [x20]
+18e0a0a58:     	bl	0x19011d8b0 <_objc_msgSend$zoom+0x1fa30d0>
+18e0a0a5c:     	str	xzr, [x20]
+18e0a0a60:     	adrp	x28, 0x1eb602000 <__ZL13debug_message+0x58>
+18e0a0a64:     	ldr	x8, [x28, #0x3a0]
+18e0a0a68:     	cmn	x8, #0x1
+18e0a0a6c:     	b.ne	0x18e0a0cc4 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x848>
+18e0a0a70:     	ldr	x20, [x27, #0x3a8]
+18e0a0a74:     	mov	x0, x20
+18e0a0a78:     	mov	w1, #0x10               ; =16
+18e0a0a7c:     	bl	0x1900fa0c0 <_objc_msgSend$zoom+0x1f7f8e0>
+18e0a0a80:     	ldr	x19, [sp, #0x28]
+18e0a0a84:     	cbnz	w0, 0x18e0a0ac8 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x64c>
+18e0a0a88:     	mov	x0, x19
+18e0a0a8c:     	bl	0x19010d260 <_objc_msgSend$zoom+0x1f92a80>
+18e0a0a90:     	ldur	x8, [x29, #-0x60]
+18e0a0a94:     	adrp	x9, 0x1e01c4000 <_objc_msgSend$zoom+0x52049820>
+18e0a0a98:     	ldr	x9, [x9, #0x920]
+18e0a0a9c:     	ldr	x9, [x9]
+18e0a0aa0:     	cmp	x9, x8
+18e0a0aa4:     	b.ne	0x18e0a0d24 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x8a8>
+18e0a0aa8:     	ldp	x29, x30, [sp, #0x170]
+18e0a0aac:     	ldp	x20, x19, [sp, #0x160]
+18e0a0ab0:     	ldp	x22, x21, [sp, #0x150]
+18e0a0ab4:     	ldp	x24, x23, [sp, #0x140]
+18e0a0ab8:     	ldp	x26, x25, [sp, #0x130]
+18e0a0abc:     	ldp	x28, x27, [sp, #0x120]
+18e0a0ac0:     	add	sp, sp, #0x180
+18e0a0ac4:     	retab
+18e0a0ac8:     	strh	wzr, [sp, #0x30]
+18e0a0acc:     	adrp	x0, 0x18dcee000 <_xpc_uint64_get_value+0x18dcee000>
+18e0a0ad0:     	add	x0, x0, #0x0
+18e0a0ad4:     	adrp	x3, 0x18e15e000 <_xpc_uint64_get_value+0x18e15e000>
+18e0a0ad8:     	add	x3, x3, #0x166
+18e0a0adc:     	add	x4, sp, #0x30
+18e0a0ae0:     	mov	x1, x20
+18e0a0ae4:     	mov	w2, #0x10               ; =16
+18e0a0ae8:     	mov	w5, #0x2                ; =2
+18e0a0aec:     	bl	0x1900f9b50 <_objc_msgSend$zoom+0x1f7f370>
+18e0a0af0:     	b	0x18e0a0a88 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x60c>
+18e0a0af4:     	adrp	x8, 0x1e0810000 <__ZL21debug_option_env_vars+0x2f8>
+18e0a0af8:     	add	x8, x8, #0xd28
+18e0a0afc:     	ldr	x8, [x8, x22, lsl #3]
+18e0a0b00:     	adrp	x9, 0x18e116000 <_stringpool_contents+0x290c>
+18e0a0b04:     	ldr	d0, [x9, #0xb00]
+18e0a0b08:     	str	s0, [sp, #0x30]
+18e0a0b0c:     	stur	x8, [sp, #0x34]
+18e0a0b10:     	mov	w8, #0x400              ; =1024
+18e0a0b14:     	strh	w8, [sp, #0x3c]
+18e0a0b18:     	stur	w25, [sp, #0x3e]
+18e0a0b1c:     	strh	w8, [sp, #0x42]
+18e0a0b20:     	str	w26, [sp, #0x44]
+18e0a0b24:     	adrp	x0, 0x18dcee000 <_xpc_uint64_get_value+0x18dcee000>
+18e0a0b28:     	add	x0, x0, #0x0
+18e0a0b2c:     	adrp	x3, 0x18e15e000 <_xpc_uint64_get_value+0x18e15e000>
+18e0a0b30:     	add	x3, x3, #0x6b8
+18e0a0b34:     	add	x4, sp, #0x30
+18e0a0b38:     	mov	x1, x24
+18e0a0b3c:     	mov	w2, #0x10               ; =16
+18e0a0b40:     	mov	w5, #0x18               ; =24
+18e0a0b44:     	bl	0x1900f9b50 <_objc_msgSend$zoom+0x1f7f370>
+18e0a0b48:     	cbnz	x28, 0x18e0a0a30 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x5b4>
+18e0a0b4c:     	b	0x18e0a0a54 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x5d8>
+18e0a0b50:     	mov	w25, #0x0               ; =0
+18e0a0b54:     	str	xzr, [x20]
+18e0a0b58:     	ldr	x8, [x28, #0x3a0]
+18e0a0b5c:     	cmn	x8, #0x1
+18e0a0b60:     	b.ne	0x18e0a0d0c <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x890>
+18e0a0b64:     	ldr	x20, [x27, #0x3a8]
+18e0a0b68:     	mov	x0, x20
+18e0a0b6c:     	mov	w1, #0x10               ; =16
+18e0a0b70:     	bl	0x1900fa0c0 <_objc_msgSend$zoom+0x1f7f8e0>
+18e0a0b74:     	cbz	w0, 0x18e0a0a70 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x5f4>
+18e0a0b78:     	ldr	x8, [x21, x22, lsl #3]
+18e0a0b7c:     	adrp	x9, 0x18e116000 <_stringpool_contents+0x290c>
+18e0a0b80:     	ldr	d0, [x9, #0x950]
+18e0a0b84:     	str	s0, [sp, #0x30]
+18e0a0b88:     	stur	x8, [sp, #0x34]
+18e0a0b8c:     	mov	w8, #0x400              ; =1024
+18e0a0b90:     	strh	w8, [sp, #0x3c]
+18e0a0b94:     	stur	w25, [sp, #0x3e]
+18e0a0b98:     	adrp	x0, 0x18dcee000 <_xpc_uint64_get_value+0x18dcee000>
+18e0a0b9c:     	add	x0, x0, #0x0
+18e0a0ba0:     	adrp	x3, 0x18e15e000 <_xpc_uint64_get_value+0x18e15e000>
+18e0a0ba4:     	add	x3, x3, #0x685
+18e0a0ba8:     	add	x4, sp, #0x30
+18e0a0bac:     	mov	x1, x20
+18e0a0bb0:     	mov	w2, #0x10               ; =16
+18e0a0bb4:     	mov	w5, #0x12               ; =18
+18e0a0bb8:     	bl	0x1900f9b50 <_objc_msgSend$zoom+0x1f7f370>
+18e0a0bbc:     	b	0x18e0a0a64 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x5e8>
+18e0a0bc0:     	str	xzr, [x26]
+18e0a0bc4:     	ldr	x8, [x28, #0x3a0]
+18e0a0bc8:     	cmn	x8, #0x1
+18e0a0bcc:     	tbz	w19, #0x0, 0x18e0a0c20 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x7a4>
+18e0a0bd0:     	b.ne	0x18e0a0d28 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x8ac>
+18e0a0bd4:     	ldr	x21, [x27, #0x3a8]
+18e0a0bd8:     	mov	x0, x21
+18e0a0bdc:     	mov	w1, #0x10               ; =16
+18e0a0be0:     	bl	0x1900fa0c0 <_objc_msgSend$zoom+0x1f7f8e0>
+18e0a0be4:     	cbz	w0, 0x18e0a0a70 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x5f4>
+18e0a0be8:     	adrp	x8, 0x18e116000 <_stringpool_contents+0x290c>
+18e0a0bec:     	ldr	d0, [x8, #0x950]
+18e0a0bf0:     	str	s0, [sp, #0x30]
+18e0a0bf4:     	stur	x20, [sp, #0x34]
+18e0a0bf8:     	mov	w8, #0x400              ; =1024
+18e0a0bfc:     	strh	w8, [sp, #0x3c]
+18e0a0c00:     	stur	w25, [sp, #0x3e]
+18e0a0c04:     	adrp	x0, 0x18dcee000 <_xpc_uint64_get_value+0x18dcee000>
+18e0a0c08:     	add	x0, x0, #0x0
+18e0a0c0c:     	adrp	x3, 0x18e15e000 <_xpc_uint64_get_value+0x18e15e000>
+18e0a0c10:     	add	x3, x3, #0x621
+18e0a0c14:     	add	x4, sp, #0x30
+18e0a0c18:     	mov	x1, x21
+18e0a0c1c:     	b	0x18e0a0bb0 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x734>
+18e0a0c20:     	b.ne	0x18e0a0d40 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x8c4>
+18e0a0c24:     	ldr	x21, [x27, #0x3a8]
+18e0a0c28:     	mov	x0, x21
+18e0a0c2c:     	mov	w1, #0x0                ; =0
+18e0a0c30:     	bl	0x1900fa0c0 <_objc_msgSend$zoom+0x1f7f8e0>
+18e0a0c34:     	cbz	w0, 0x18e0a0c6c <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x7f0>
+18e0a0c38:     	adrp	x8, 0x18e116000 <_stringpool_contents+0x290c>
+18e0a0c3c:     	ldr	d0, [x8, #0x910]
+18e0a0c40:     	str	s0, [sp, #0x30]
+18e0a0c44:     	stur	x20, [sp, #0x34]
+18e0a0c48:     	adrp	x0, 0x18dcee000 <_xpc_uint64_get_value+0x18dcee000>
+18e0a0c4c:     	add	x0, x0, #0x0
+18e0a0c50:     	adrp	x3, 0x18e15e000 <_xpc_uint64_get_value+0x18e15e000>
+18e0a0c54:     	add	x3, x3, #0x655
+18e0a0c58:     	add	x4, sp, #0x30
+18e0a0c5c:     	mov	x1, x21
+18e0a0c60:     	mov	w2, #0x0                ; =0
+18e0a0c64:     	mov	w5, #0xc                ; =12
+18e0a0c68:     	bl	0x1900f9b70 <_objc_msgSend$zoom+0x1f7f390>
+18e0a0c6c:     	mov	w8, #0x1                ; =1
+18e0a0c70:     	ldr	x19, [sp, #0x28]
+18e0a0c74:     	strb	w8, [x19, #0x6d]
+18e0a0c78:     	b	0x18e0a0804 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x388>
+18e0a0c7c:     	adrp	x0, 0x1eb602000 <__ZL13debug_message+0x58>
+18e0a0c80:     	add	x0, x0, #0x3a0
+18e0a0c84:     	adrp	x1, 0x1e2cfe000 <__ZL11block_ctors.20010+0xc0>
+18e0a0c88:     	add	x1, x1, #0x3e8
+18e0a0c8c:     	bl	0x19010c430 <_objc_msgSend$zoom+0x1f91c50>
+18e0a0c90:     	b	0x18e0a0728 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x2ac>
+18e0a0c94:     	adrp	x0, 0x1eb602000 <__ZL13debug_message+0x58>
+18e0a0c98:     	add	x0, x0, #0x3a0
+18e0a0c9c:     	adrp	x1, 0x1e2cfe000 <__ZL11block_ctors.20010+0xc0>
+18e0a0ca0:     	add	x1, x1, #0x3e8
+18e0a0ca4:     	bl	0x19010c430 <_objc_msgSend$zoom+0x1f91c50>
+18e0a0ca8:     	b	0x18e0a0618 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x19c>
+18e0a0cac:     	adrp	x0, 0x1eb602000 <__ZL13debug_message+0x58>
+18e0a0cb0:     	add	x0, x0, #0x3a0
+18e0a0cb4:     	adrp	x1, 0x1e2cfe000 <__ZL11block_ctors.20010+0xc0>
+18e0a0cb8:     	add	x1, x1, #0x3e8
+18e0a0cbc:     	bl	0x19010c430 <_objc_msgSend$zoom+0x1f91c50>
+18e0a0cc0:     	b	0x18e0a0684 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x208>
+18e0a0cc4:     	adrp	x0, 0x1eb602000 <__ZL13debug_message+0x58>
+18e0a0cc8:     	add	x0, x0, #0x3a0
+18e0a0ccc:     	adrp	x1, 0x1e2cfe000 <__ZL11block_ctors.20010+0xc0>
+18e0a0cd0:     	add	x1, x1, #0x3e8
+18e0a0cd4:     	bl	0x19010c430 <_objc_msgSend$zoom+0x1f91c50>
+18e0a0cd8:     	b	0x18e0a0a70 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x5f4>
+18e0a0cdc:     	adrp	x0, 0x1eb602000 <__ZL13debug_message+0x58>
+18e0a0ce0:     	add	x0, x0, #0x3a0
+18e0a0ce4:     	adrp	x1, 0x1e2cfe000 <__ZL11block_ctors.20010+0xc0>
+18e0a0ce8:     	add	x1, x1, #0x3e8
+18e0a0cec:     	bl	0x19010c430 <_objc_msgSend$zoom+0x1f91c50>
+18e0a0cf0:     	b	0x18e0a0a14 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x598>
+18e0a0cf4:     	adrp	x0, 0x1eb602000 <__ZL13debug_message+0x58>
+18e0a0cf8:     	add	x0, x0, #0x3a0
+18e0a0cfc:     	adrp	x1, 0x1e2cfe000 <__ZL11block_ctors.20010+0xc0>
+18e0a0d00:     	add	x1, x1, #0x3e8
+18e0a0d04:     	bl	0x19010c430 <_objc_msgSend$zoom+0x1f91c50>
+18e0a0d08:     	b	0x18e0a09a4 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x528>
+18e0a0d0c:     	adrp	x0, 0x1eb602000 <__ZL13debug_message+0x58>
+18e0a0d10:     	add	x0, x0, #0x3a0
+18e0a0d14:     	adrp	x1, 0x1e2cfe000 <__ZL11block_ctors.20010+0xc0>
+18e0a0d18:     	add	x1, x1, #0x3e8
+18e0a0d1c:     	bl	0x19010c430 <_objc_msgSend$zoom+0x1f91c50>
+18e0a0d20:     	b	0x18e0a0b64 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x6e8>
+18e0a0d24:     	bl	0x1900f9ac0 <_objc_msgSend$zoom+0x1f7f2e0>
+18e0a0d28:     	adrp	x0, 0x1eb602000 <__ZL13debug_message+0x58>
+18e0a0d2c:     	add	x0, x0, #0x3a0
+18e0a0d30:     	adrp	x1, 0x1e2cfe000 <__ZL11block_ctors.20010+0xc0>
+18e0a0d34:     	add	x1, x1, #0x3e8
+18e0a0d38:     	bl	0x19010c430 <_objc_msgSend$zoom+0x1f91c50>
+18e0a0d3c:     	b	0x18e0a0bd4 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x758>
+18e0a0d40:     	adrp	x0, 0x1eb602000 <__ZL13debug_message+0x58>
+18e0a0d44:     	add	x0, x0, #0x3a0
+18e0a0d48:     	adrp	x1, 0x1e2cfe000 <__ZL11block_ctors.20010+0xc0>
+18e0a0d4c:     	add	x1, x1, #0x3e8
+18e0a0d50:     	bl	0x19010c430 <_objc_msgSend$zoom+0x1f91c50>
+18e0a0d54:     	b	0x18e0a0c24 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x7a8>
+18e0a0d58:     	b	0x18e0a0d74 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x8f8>
+18e0a0d5c:     	b	0x18e0a0d64 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x8e8>
+18e0a0d60:     	b	0x18e0a0d74 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x8f8>
+18e0a0d64:     	mov	x20, x0
+18e0a0d68:     	mov	x0, x19
+18e0a0d6c:     	b	0x18e0a0d7c <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x900>
+18e0a0d70:     	b	0x18e0a0d74 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x8f8>
+18e0a0d74:     	mov	x20, x0
+18e0a0d78:     	ldr	x0, [sp, #0x28]
+18e0a0d7c:     	bl	0x19010d260 <_objc_msgSend$zoom+0x1f92a80>
+18e0a0d80:     	b	0x18e0a0d88 <-[DisplayExternalSyncObserver observeValueForKeyPath:ofObject:change:context:]+0x90c>
+18e0a0d84:     	mov	x20, x0
+18e0a0d88:     	mov	x0, x20
+18e0a0d8c:     	bl	0x1900f84e0 <_objc_msgSend$zoom+0x1f7dd00>

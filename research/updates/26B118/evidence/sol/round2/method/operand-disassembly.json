@@ -1,0 +1,38 @@
+[
+  {
+    "command": [
+      "/Users/barut/.swiftly/bin/llvm-objdump",
+      "-d",
+      "--start-address=0x18dcf6088",
+      "--stop-address=0x18dcf60b0",
+      "/Users/barut/Desktop/macOS-API-Research/snapshots/27.2-26B118-arm64e/Binaries/QuartzCore"
+    ],
+    "returncode": 0,
+    "stdout": "\n/Users/barut/Desktop/macOS-API-Research/snapshots/27.2-26B118-arm64e/Binaries/QuartzCore:\tfile format mach-o arm64\n\nDisassembly of section __TEXT,__text:\n\n000000018dcf5f80 <__ZN2CA5Layer5State14fetch_defaultsEPNS_11TransactionEPFvPvj12_CAValueTypeS4_ES4_>:\n18dcf6088: f00020a8    \tadrp\tx8, 0x18e10d000 <__ZN2CA3OGLL32narrow_blur_vertex_shader_sourceE+0x2bf>\n18dcf608c: 91220108    \tadd\tx8, x8, #0x880\n18dcf6090: ad405d14    \tldp\tq20, q23, [x8]\n18dcf6094: ad415915    \tldp\tq21, q22, [x8, #0x20]\n18dcf6098: ad424d10    \tldp\tq16, q19, [x8, #0x40]\n18dcf609c: ad434911    \tldp\tq17, q18, [x8, #0x60]\n18dcf60a0: ad00d7f6    \tstp\tq22, q21, [sp, #0x10]\n18dcf60a4: 4e76e463    \tfcmeq.2d\tv3, v3, v22\n18dcf60a8: 4e75e442    \tfcmeq.2d\tv2, v2, v21\n18dcf60ac: 4e831842    \tuzp1.4s\tv2, v2, v3\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/Users/barut/.swiftly/bin/llvm-objdump",
+      "-d",
+      "--start-address=0x18269d4d8",
+      "--stop-address=0x18269d508",
+      "/Users/barut/Desktop/macOS-API-Research/snapshots/27.2-26B118-arm64e/Binaries/SkyLight"
+    ],
+    "returncode": 0,
+    "stdout": "\n/Users/barut/Desktop/macOS-API-Research/snapshots/27.2-26B118-arm64e/Binaries/SkyLight:\tfile format mach-o arm64\n\nDisassembly of section __TEXT,__text:\n\n000000018269d2b8 <__ZN12_GLOBAL__N_123notify_datagram_handlerEj15CGSDatagramTypePvmS1_>:\n18269d4d8: 36000728    \ttbz\tw8, #0x0, 0x18269d5bc <__ZN12_GLOBAL__N_123notify_datagram_handlerEj15CGSDatagramTypePvmS1_+0x304>\n18269d4dc: b9400698    \tldr\tw24, [x20, #0x4]\n18269d4e0: b0002c88    \tadrp\tx8, 0x182c2e000 <_type_layout_string 7PKGCore24WindowInteractionSessionC11OutputEventO24BeginTiledSpaceDragStateV+0x2f88>\n18269d4e4: 9101a108    \tadd\tx8, x8, #0x68\n18269d4e8: ad460500    \tldp\tq0, q1, [x8, #0xc0]\n18269d4ec: ad0787e0    \tstp\tq0, q1, [sp, #0xf0]\n18269d4f0: ad470500    \tldp\tq0, q1, [x8, #0xe0]\n18269d4f4: ad0887e0    \tstp\tq0, q1, [sp, #0x110]\n18269d4f8: ad440500    \tldp\tq0, q1, [x8, #0x80]\n18269d4fc: ad0587e0    \tstp\tq0, q1, [sp, #0xb0]\n18269d500: ad450500    \tldp\tq0, q1, [x8, #0xa0]\n18269d504: ad0687e0    \tstp\tq0, q1, [sp, #0xd0]\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/Users/barut/.swiftly/bin/llvm-objdump",
+      "-d",
+      "--start-address=0x18df00e40",
+      "--stop-address=0x18df00e80",
+      "/Users/barut/Desktop/macOS-API-Research/snapshots/27.2-26B118-arm64e/Binaries/QuartzCore"
+    ],
+    "returncode": 0,
+    "stdout": "\n/Users/barut/Desktop/macOS-API-Research/snapshots/27.2-26B118-arm64e/Binaries/QuartzCore:\tfile format mach-o arm64\n\nDisassembly of section __TEXT,__text:\n\n000000018df00d2c <__ZN2CA3OGL2SW21uneven_circle_samplerILb0ELb1EEEvPKNS1_11SamplerDataEjPjj>:\n18df00e40: 1e2a690b    \tfmaxnm\ts11, s8, s10\n18df00e44: 1e2a7908    \tfminnm\ts8, s8, s10\n18df00e48: 1e2b1908    \tfdiv\ts8, s8, s11\n18df00e4c: 1e3b2100    \tfcmp\ts8, s27\n18df00e50: 1e28cf68    \tfcsel\ts8, s27, s8, gt\n18df00e54: bd4b512a    \tldr\ts10, [x9, #0xb50]\n18df00e58: bd4b554b    \tldr\ts11, [x10, #0xb54]\n18df00e5c: 1f0b290a    \tfmadd\ts10, s8, s11, s10\n18df00e60: bd4b596b    \tldr\ts11, [x11, #0xb58]\n18df00e64: 1f082d4a    \tfmadd\ts10, s10, s8, s11\n18df00e68: bd4b5d8b    \tldr\ts11, [x12, #0xb5c]\n18df00e6c: 1f082d4a    \tfmadd\ts10, s10, s8, s11\n18df00e70: bd4b61ab    \tldr\ts11, [x13, #0xb60]\n18df00e74: 1f082d4a    \tfmadd\ts10, s10, s8, s11\n18df00e78: 1e280908    \tfmul\ts8, s8, s8\n18df00e7c: 1f0a6d08    \tfmadd\ts8, s8, s10, s27\n",
+    "stderr": ""
+  }
+]

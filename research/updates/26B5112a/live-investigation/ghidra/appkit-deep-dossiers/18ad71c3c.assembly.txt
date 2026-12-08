@@ -1,0 +1,31 @@
+18ad71c3c: pacibsp
+18ad71c40: stp x22,x21,[sp, #-0x30]!
+18ad71c44: stp x20,x19,[sp, #0x10]
+18ad71c48: stp x29,x30,[sp, #0x20]
+18ad71c4c: add x29,sp,#0x20
+18ad71c50: cbz x0,0x18ad71ca8
+18ad71c54: mov x19,x1
+18ad71c58: mov x20,x0
+18ad71c5c: bl 0x190070640
+18ad71c60: mov x21,x0
+18ad71c64: mov x2,#0x0
+18ad71c68: bl 0x190017580
+18ad71c6c: cbz w0,0x18ad71ca8
+18ad71c70: mov x0,x21
+18ad71c74: bl 0x190033550
+18ad71c78: cmp x0,#0x1
+18ad71c7c: b.ne 0x18ad71ca8
+18ad71c80: mov x0,x20
+18ad71c84: mov x1,x19
+18ad71c88: ldp x29,x30,[sp, #0x20]
+18ad71c8c: ldp x20,x19,[sp, #0x10]
+18ad71c90: ldp x22,x21,[sp], #0x30
+18ad71c94: autibsp
+18ad71c98: eor x16,x30,x30, LSL #0x1
+18ad71c9c: tbz x16,#0x3e,0x18ad71ca4
+18ad71ca0: brk #0xc471
+18ad71ca4: b 0x18b6c3338
+18ad71ca8: ldp x29,x30,[sp, #0x20]
+18ad71cac: ldp x20,x19,[sp, #0x10]
+18ad71cb0: ldp x22,x21,[sp], #0x30
+18ad71cb4: retab

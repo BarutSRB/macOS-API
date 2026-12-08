@@ -1,0 +1,23 @@
+182b117ac	pacibsp
+182b117b0	stp x20,x19,[sp, #-0x20]!
+182b117b4	stp x29,x30,[sp, #0x10]
+182b117b8	add x29,sp,#0x10
+182b117bc	cbz x0,0x182b117e8
+182b117c0	mov x19,x0
+182b117c4	bl 0x182b2fea8
+182b117c8	cbz w0,0x182b117d4
+182b117cc	ldrb w8,[x19, #0x88]
+182b117d0	b 0x182b117d8
+182b117d4	mov w8,#0x0
+182b117d8	and w0,w8,#0x1
+182b117dc	ldp x29,x30,[sp, #0x10]
+182b117e0	ldp x20,x19,[sp], #0x20
+182b117e4	retab
+182b117e8	adrp x0,0x182cb1000
+182b117ec	add x0,x0,#0x954
+182b117f0	adrp x1,0x182cb1000
+182b117f4	add x1,x1,#0x74c
+182b117f8	adrp x3,0x182cb1000
+182b117fc	add x3,x3,#0x79f
+182b11800	mov w2,#0xa14
+182b11804	bl 0x18806e460

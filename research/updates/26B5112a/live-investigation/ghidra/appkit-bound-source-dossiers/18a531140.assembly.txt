@@ -1,0 +1,30 @@
+18a531140: pacibsp
+18a531144: stp d9,d8,[sp, #-0x30]!
+18a531148: stp x20,x19,[sp, #0x10]
+18a53114c: stp x29,x30,[sp, #0x20]
+18a531150: add x29,sp,#0x20
+18a531154: mov v9.16B,v3.16B
+18a531158: mov v8.16B,v2.16B
+18a53115c: mov x19,x0
+18a531160: bl 0x190064150
+18a531164: fcmp d0,d8
+18a531168: fcsel d8,d0,d8,mi
+18a53116c: fcmp d1,d9
+18a531170: fcsel d9,d1,d9,mi
+18a531174: mov x0,x19
+18a531178: bl 0x190015740
+18a53117c: cbz x0,0x18a5311a0
+18a531180: mov x19,x0
+18a531184: bl 0x190052980
+18a531188: fcmp d8,d0
+18a53118c: fcsel d8,d0,d8,mi
+18a531190: mov x0,x19
+18a531194: bl 0x190052980
+18a531198: fcmp d9,d1
+18a53119c: fcsel d9,d1,d9,mi
+18a5311a0: mov v0.16B,v8.16B
+18a5311a4: mov v1.16B,v9.16B
+18a5311a8: ldp x29,x30,[sp, #0x20]
+18a5311ac: ldp x20,x19,[sp, #0x10]
+18a5311b0: ldp d9,d8,[sp], #0x30
+18a5311b4: retab

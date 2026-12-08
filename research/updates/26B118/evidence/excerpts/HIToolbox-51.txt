@@ -1,0 +1,76 @@
+image: HIToolbox
+old: -[CDImageData scaleSourceDragComponents:cursorOffset:options:].cold.2 @ 0x18f0e1f30 size 108
+new: -[CDImageData scaleSourceDragComponents:cursorOffset:options:].cold.2 @ 0x18f0e7e60 size 28
+kind: code token_delta: 20
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -1,23 +1,7 @@
+ d503237f
+-d10083ff
+-a9017bfd
+-910043fd
+-["LOAD", 4248829952, ["CONST", "__const", "0201420800000000"]]
+-bd0003e0
+-f80043e0
+-["ADDR", 2432696320, ["UNRESOLVED"]]
+-["ADDR", 2432696323, ["STR", "scale algorithm: %{public}@"]]
+-910003e4
+-52800042
+-52800185
++a9bf7bfd
++910003fd
++["BL", ["FN", "_OUTLINED_FUNCTION_0#dup167", 0]]
+ ["BL", ["UNRESOLVED"]]
+-["LOAD", 4181721096, ["DATA", "__DATA", "__bss", "__ZZL14DragAndDropLogvE5sOnce", 0]]
+-b100051f
+-540000a1
+-52800020
+-a9417bfd
+-910083ff
++a8c17bfd
+ d65f0fff
+-["BL", ["FN", "_OUTLINED_FUNCTION_0#dup167", 0]]
+-52800000
+-["B", ["SELF", 84]]
+
+== 26B5112a disassembly (extracted Binaries/HIToolbox) ==
+000000018f0e1f30 <-[CDImageData scaleSourceDragComponents:cursorOffset:options:].cold.2>:
+18f0e1f30:     	pacibsp
+18f0e1f34:     	sub	sp, sp, #0x20
+18f0e1f38:     	stp	x29, x30, [sp, #0x10]
+18f0e1f3c:     	add	x29, sp, #0x10
+18f0e1f40:     	adrp	x8, 0x18f0f6000 <__ZZL30CopyMenuWindowShadowParametersP10WindowDatahhE15sMenuShadowSpec+0x10>
+18f0e1f44:     	ldr	d0, [x8, #0x318]
+18f0e1f48:     	str	s0, [sp]
+18f0e1f4c:     	stur	x0, [sp, #0x4]
+18f0e1f50:     	adrp	x0, 0x18ee48000 <_ShowHideProcess+0x159ff6f16>
+18f0e1f54:     	add	x0, x0, #0x0
+18f0e1f58:     	adrp	x3, 0x18f124000 <_ShowHideProcess+0x15a2d2f16>
+18f0e1f5c:     	add	x3, x3, #0xcb3
+18f0e1f60:     	mov	x4, sp
+18f0e1f64:     	mov	w2, #0x2                ; =2
+18f0e1f68:     	mov	w5, #0xc                ; =12
+18f0e1f6c:     	bl	0x1900f9b40 <_objc_msgSend$zone+0xfc3380>
+18f0e1f70:     	adrp	x8, 0x1eb677000 <__ZZL17UIOptionsAsStringjE2sz+0x380>
+18f0e1f74:     	ldr	x8, [x8, #0xe98]
+18f0e1f78:     	cmn	x8, #0x1
+18f0e1f7c:     	b.ne	0x18f0e1f90 <-[CDImageData scaleSourceDragComponents:cursorOffset:options:].cold.2+0x60>
+18f0e1f80:     	mov	w0, #0x1                ; =1
+18f0e1f84:     	ldp	x29, x30, [sp, #0x10]
+18f0e1f88:     	add	sp, sp, #0x20
+18f0e1f8c:     	retab
+18f0e1f90:     	bl	0x18f040fc8 <_OUTLINED_FUNCTION_0>
+18f0e1f94:     	mov	w0, #0x0                ; =0
+18f0e1f98:     	b	0x18f0e1f84 <-[CDImageData scaleSourceDragComponents:cursorOffset:options:].cold.2+0x54>
+
+== 26B118 disassembly (extracted Binaries/HIToolbox) ==
+000000018f0e7e60 <-[CDImageData scaleSourceDragComponents:cursorOffset:options:].cold.2>:
+18f0e7e60:     	pacibsp
+18f0e7e64:     	stp	x29, x30, [sp, #-0x10]!
+18f0e7e68:     	mov	x29, sp
+18f0e7e6c:     	bl	0x18f046e00 <_OUTLINED_FUNCTION_0>
+18f0e7e70:     	bl	0x19010c430 <_objc_msgSend$zone+0xfcf810>
+18f0e7e74:     	ldp	x29, x30, [sp], #0x10
+18f0e7e78:     	retab

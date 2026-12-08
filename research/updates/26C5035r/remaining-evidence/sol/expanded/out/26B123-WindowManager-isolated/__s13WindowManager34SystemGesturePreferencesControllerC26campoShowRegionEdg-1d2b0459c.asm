@@ -1,0 +1,33 @@
+1d2b0459c	pacibsp
+1d2b045a0	sub sp,sp,#0x60
+1d2b045a4	stp x20,x19,[sp, #0x40]
+1d2b045a8	stp x29,x30,[sp, #0x50]
+1d2b045ac	add x29,sp,#0x50
+1d2b045b0	bl 0x1d811e240
+1d2b045b4	cbz w0,0x1d2b0460c
+1d2b045b8	ldr x0,[x20, #0x10]
+1d2b045bc	cbz x0,0x1d2b045e0
+1d2b045c0	bl 0x1d8041f40
+1d2b045c4	mov x29,x29
+1d2b045c8	bl 0x1d81083b0
+1d2b045cc	cbz x0,0x1d2b045e8
+1d2b045d0	bl 0x1d2b0f454
+1d2b045d4	mov x0,x19
+1d2b045d8	bl 0x1d810a760
+1d2b045dc	b 0x1d2b045ec
+1d2b045e0	bl 0x1d2b0f43c
+1d2b045e4	b 0x1d2b04604
+1d2b045e8	bl 0x1d2a9dcd4
+1d2b045ec	bl 0x1d2b0f3fc
+1d2b045f0	cbz x8,0x1d2b04604
+1d2b045f4	bl 0x1d2b0f3cc
+1d2b045f8	cbz w0,0x1d2b0460c
+1d2b045fc	ldr d0,[sp]
+1d2b04600	b 0x1d2b04610
+1d2b04604	add x0,sp,#0x20
+1d2b04608	bl 0x1d2a9ee64
+1d2b0460c	bl 0x1d2b0f498
+1d2b04610	ldp x29,x30,[sp, #0x50]
+1d2b04614	ldp x20,x19,[sp, #0x40]
+1d2b04618	add sp,sp,#0x60
+1d2b0461c	retab

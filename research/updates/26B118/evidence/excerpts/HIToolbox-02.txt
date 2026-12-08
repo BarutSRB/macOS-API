@@ -1,0 +1,527 @@
+image: HIToolbox
+old: __ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE @ 0x18eee6318 size 1012
+new: __ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE @ 0x18eeeb318 size 1012
+kind: data-layout token_delta: 1
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -237,5 +237,5 @@
+ ["B", ["SELF", 992]]
+ aa0003f3
+-f900cabf
++f901d2bf
+ ["B", ["SELF", 1004]]
+ aa0003f3
+
+== 26B5112a disassembly (extracted Binaries/HIToolbox) ==
+000000018eee6318 <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE>:
+18eee6318:     	pacibsp
+18eee631c:     	sub	sp, sp, #0x130
+18eee6320:     	stp	x28, x27, [sp, #0xd0]
+18eee6324:     	stp	x26, x25, [sp, #0xe0]
+18eee6328:     	stp	x24, x23, [sp, #0xf0]
+18eee632c:     	stp	x22, x21, [sp, #0x100]
+18eee6330:     	stp	x20, x19, [sp, #0x110]
+18eee6334:     	stp	x29, x30, [sp, #0x120]
+18eee6338:     	add	x29, sp, #0x120
+18eee633c:     	mov	x22, x7
+18eee6340:     	mov	x23, x6
+18eee6344:     	mov	x25, x5
+18eee6348:     	str	w2, [sp, #0x44]
+18eee634c:     	mov	x19, x0
+18eee6350:     	cbz	x4, 0x18eee6378 <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0x60>
+18eee6354:     	ldr	w8, [x19, #0x2c]
+18eee6358:     	ldr	x9, [x19, #0x10]
+18eee635c:     	subs	x20, x8, x9
+18eee6360:     	b.eq	0x18eee63b8 <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0xa0>
+18eee6364:     	mov	x24, x4
+18eee6368:     	mov	x26, x3
+18eee636c:     	tbz	w1, #0x0, 0x18eee63c0 <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0xa8>
+18eee6370:     	mov	w27, #0x0               ; =0
+18eee6374:     	b	0x18eee6454 <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0x13c>
+18eee6378:     	mov	x0, x19
+18eee637c:     	mov	x1, x25
+18eee6380:     	mov	x2, x23
+18eee6384:     	mov	x3, x22
+18eee6388:     	ldp	x29, x30, [sp, #0x120]
+18eee638c:     	ldp	x20, x19, [sp, #0x110]
+18eee6390:     	ldp	x22, x21, [sp, #0x100]
+18eee6394:     	ldp	x24, x23, [sp, #0xf0]
+18eee6398:     	ldp	x26, x25, [sp, #0xe0]
+18eee639c:     	ldp	x28, x27, [sp, #0xd0]
+18eee63a0:     	add	sp, sp, #0x130
+18eee63a4:     	autibsp
+18eee63a8:     	eor	x16, x30, x30, lsl #1
+18eee63ac:     	tbz	x16, #0x3e, 0x18eee63b4 <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0x9c>
+18eee63b0:     	brk	#0xc471
+18eee63b4:     	b	0x18eee5e30 <__ZN10TContainer11RemoveItemsERK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE>
+18eee63b8:     	mov	x26, #0x0               ; =0
+18eee63bc:     	b	0x18eee66b8 <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0x3a0>
+18eee63c0:     	ldr	w8, [sp, #0x44]
+18eee63c4:     	tbnz	w8, #0x0, 0x18eee63f0 <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0xd8>
+18eee63c8:     	lsl	x21, x26, #3
+18eee63cc:     	mov	x0, x21
+18eee63d0:     	bl	0x190124320 <_objc_msgSend$zone+0xfedb60>
+18eee63d4:     	mov	x27, x0
+18eee63d8:     	bl	0x190108c10 <_objc_msgSend$zone+0xfd2450>
+18eee63dc:     	mov	x0, x27
+18eee63e0:     	mov	x1, x24
+18eee63e4:     	mov	x2, x21
+18eee63e8:     	bl	0x1900fa000 <_objc_msgSend$zone+0xfc3840>
+18eee63ec:     	mov	x24, x27
+18eee63f0:     	str	xzr, [sp, #0x48]
+18eee63f4:     	add	x8, sp, #0x80
+18eee63f8:     	adrp	x16, 0x1e2e7d000 <__ZTVZN12HeaderButton5TrackE5PointRK23ExtraUncachedLayoutInfoE19HeaderButtonTracker>
+18eee63fc:     	add	x16, x16, #0xae8
+18eee6400:     	add	x16, x16, #0x10
+18eee6404:     	mov	x17, x8
+18eee6408:     	movk	x17, #0x9443, lsl #48
+18eee640c:     	pacda	x16, x17
+18eee6410:     	str	x16, [sp, #0x80]
+18eee6414:     	adrp	x21, 0x1eb676000 <__ZZ23HIMenuBarShowPartBoundsvE5sOnce>
+18eee6418:     	str	x8, [x21, #0x190]
+18eee641c:     	adrp	x16, 0x18eee5000 <__ZNK10TTableData11ColumnIndexEm+0x7c>
+18eee6420:     	add	x16, x16, #0xc44
+18eee6424:     	paciza	x16
+18eee6428:     	mov	x4, x16
+18eee642c:     	add	x2, sp, #0x48
+18eee6430:     	mov	x0, x24
+18eee6434:     	mov	x1, x26
+18eee6438:     	mov	w3, #0x8                ; =8
+18eee643c:     	bl	0x18eeeebb0 <_stable_sort>
+18eee6440:     	ldr	w8, [sp, #0x44]
+18eee6444:     	eor	w27, w8, #0x1
+18eee6448:     	str	xzr, [x21, #0x190]
+18eee644c:     	mov	w8, #0x1                ; =1
+18eee6450:     	str	w8, [sp, #0x44]
+18eee6454:     	add	x0, sp, #0x80
+18eee6458:     	mov	w1, #0x8                ; =8
+18eee645c:     	bl	0x18eeee70c <__ZN16HIArrayDBAdapterC2Ej>
+18eee6460:     	str	w27, [sp, #0xc]
+18eee6464:     	stp	x22, x25, [sp, #0x18]
+18eee6468:     	str	x23, [sp, #0x10]
+18eee646c:     	str	x26, [sp, #0x30]
+18eee6470:     	cbz	x26, 0x18eee659c <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0x284>
+18eee6474:     	str	xzr, [sp, #0x38]
+18eee6478:     	mov	x27, #0x0               ; =0
+18eee647c:     	mov	x25, #0x0               ; =0
+18eee6480:     	mov	x23, #0x0               ; =0
+18eee6484:     	sub	x8, x26, #0x1
+18eee6488:     	str	x8, [sp, #0x28]
+18eee648c:     	mov	x22, x26
+18eee6490:     	add	x28, x24, x25, lsl #3
+18eee6494:     	ldr	x21, [x28]
+18eee6498:     	stur	x21, [x29, #-0x78]
+18eee649c:     	add	x4, x19, #0x90
+18eee64a0:     	mov	x0, x19
+18eee64a4:     	mov	x1, x21
+18eee64a8:     	mov	x2, x27
+18eee64ac:     	mov	x3, x20
+18eee64b0:     	bl	0x18eee52e0 <__ZNK10TContainer8FindItemEmyyRKNS_24TypeSafeArray_StackIndexE>
+18eee64b4:     	add	x26, x0, x27
+18eee64b8:     	cmp	x26, x20
+18eee64bc:     	b.hs	0x18eee6530 <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0x218>
+18eee64c0:     	ldp	x8, x9, [x19, #0x90]
+18eee64c4:     	ldr	w10, [x19, #0xa0]
+18eee64c8:     	add	w10, w10, w26
+18eee64cc:     	mul	x9, x9, x10
+18eee64d0:     	ldr	x8, [x8, x9]
+18eee64d4:     	stp	x19, x8, [sp, #0x48]
+18eee64d8:     	ldp	x9, x10, [x19, #0x18]
+18eee64dc:     	ldr	w11, [x19, #0x28]
+18eee64e0:     	add	w8, w11, w8
+18eee64e4:     	mul	x10, x10, x8
+18eee64e8:     	add	x8, x9, x10
+18eee64ec:     	ldr	x9, [x8]
+18eee64f0:     	cmp	x9, x21
+18eee64f4:     	b.ne	0x18eee6530 <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0x218>
+18eee64f8:     	ldr	w9, [x8, #0x8]
+18eee64fc:     	orr	w9, w9, #0x200000
+18eee6500:     	str	w9, [x8, #0x8]
+18eee6504:     	add	x0, sp, #0x48
+18eee6508:     	mov	w1, #0x0                ; =0
+18eee650c:     	ldr	x2, [sp, #0x20]
+18eee6510:     	mov	w3, #0x1                ; =1
+18eee6514:     	bl	0x18eee5f14 <__ZN10TContainer11ListItemRef12ItemSelectedE11BinaryStateRK12IClientProxyb>
+18eee6518:     	add	x27, x26, #0x1
+18eee651c:     	add	x25, x25, #0x1
+18eee6520:     	ldr	x8, [sp, #0x38]
+18eee6524:     	add	x8, x8, #0x1
+18eee6528:     	str	x8, [sp, #0x38]
+18eee652c:     	b	0x18eee6588 <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0x270>
+18eee6530:     	ldr	w8, [sp, #0x44]
+18eee6534:     	tbz	w8, #0x0, 0x18eee6570 <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0x258>
+18eee6538:     	lsl	x8, x25, #3
+18eee653c:     	add	x8, x8, #0x8
+18eee6540:     	add	x1, x24, x8
+18eee6544:     	mvn	x8, x25
+18eee6548:     	ldr	x9, [sp, #0x30]
+18eee654c:     	add	x8, x9, x8
+18eee6550:     	lsl	x2, x8, #3
+18eee6554:     	mov	x0, x28
+18eee6558:     	bl	0x1900fa000 <_objc_msgSend$zone+0xfc3840>
+18eee655c:     	ldur	x8, [x29, #-0x78]
+18eee6560:     	ldr	x9, [sp, #0x28]
+18eee6564:     	str	x8, [x24, x9, lsl #3]
+18eee6568:     	sub	x22, x22, #0x1
+18eee656c:     	b	0x18eee6584 <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0x26c>
+18eee6570:     	ldr	w2, [sp, #0x94]
+18eee6574:     	add	x0, sp, #0x80
+18eee6578:     	sub	x3, x29, #0x78
+18eee657c:     	mov	w1, #0x1                ; =1
+18eee6580:     	bl	0x18eeee720 <__ZN16HIArrayDBAdapter11AddElementsEjjPKv>
+18eee6584:     	add	x23, x23, #0x1
+18eee6588:     	cmp	x27, x20
+18eee658c:     	b.hs	0x18eee65a8 <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0x290>
+18eee6590:     	cmp	x25, x22
+18eee6594:     	b.hs	0x18eee65a8 <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0x290>
+18eee6598:     	b	0x18eee6490 <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0x178>
+18eee659c:     	mov	x23, #0x0               ; =0
+18eee65a0:     	mov	x25, #0x0               ; =0
+18eee65a4:     	str	xzr, [sp, #0x38]
+18eee65a8:     	mov	x26, #0x0               ; =0
+18eee65ac:     	ldr	x22, [sp, #0x10]
+18eee65b0:     	cbz	x22, 0x18eee6664 <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0x34c>
+18eee65b4:     	ldp	x8, x9, [sp, #0x30]
+18eee65b8:     	cmp	x9, x8
+18eee65bc:     	ldr	x21, [sp, #0x18]
+18eee65c0:     	ldr	w27, [sp, #0xc]
+18eee65c4:     	b.hs	0x18eee665c <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0x344>
+18eee65c8:     	ldp	x8, x9, [sp, #0x80]
+18eee65cc:     	ldp	w11, w10, [sp, #0x90]
+18eee65d0:     	mul	x9, x9, x11
+18eee65d4:     	add	x11, x8, x9
+18eee65d8:     	cmp	w10, #0x0
+18eee65dc:     	csel	x24, x24, x11, eq
+18eee65e0:     	add	x8, x24, x25, lsl #3
+18eee65e4:     	add	x9, sp, #0x48
+18eee65e8:     	adrp	x16, 0x1e2e7d000 <__ZTVZN12HeaderButton5TrackE5PointRK23ExtraUncachedLayoutInfoE19HeaderButtonTracker>
+18eee65ec:     	add	x16, x16, #0xb10
+18eee65f0:     	add	x16, x16, #0x10
+18eee65f4:     	mov	x17, x9
+18eee65f8:     	movk	x17, #0x55a2, lsl #48
+18eee65fc:     	pacda	x16, x17
+18eee6600:     	stp	x16, xzr, [sp, #0x48]
+18eee6604:     	stp	x23, x8, [sp, #0x58]
+18eee6608:     	ldr	x23, [sp, #0x20]
+18eee660c:     	stp	x22, x23, [sp, #0x68]
+18eee6610:     	str	x21, [sp, #0x78]
+18eee6614:     	sub	x8, x29, #0x78
+18eee6618:     	adrp	x16, 0x1e2e7d000 <__ZTVZN12HeaderButton5TrackE5PointRK23ExtraUncachedLayoutInfoE19HeaderButtonTracker>
+18eee661c:     	add	x16, x16, #0xc30
+18eee6620:     	add	x16, x16, #0x10
+18eee6624:     	mov	x17, x8
+18eee6628:     	movk	x17, #0xdbf5, lsl #48
+18eee662c:     	pacda	x16, x17
+18eee6630:     	stur	x16, [x29, #-0x78]
+18eee6634:     	mov	w8, #0x1                ; =1
+18eee6638:     	sturb	w8, [x29, #-0x70]
+18eee663c:     	stp	x9, x22, [x29, #-0x68]
+18eee6640:     	sub	x2, x29, #0x78
+18eee6644:     	mov	x0, x19
+18eee6648:     	mov	w1, #0x2                ; =2
+18eee664c:     	mov	w3, #0x0                ; =0
+18eee6650:     	bl	0x18eee553c <__ZNK10TContainer11ForEachItemEjRNS_12ItemFunctionEb>
+18eee6654:     	ldr	x26, [sp, #0x50]
+18eee6658:     	b	0x18eee666c <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0x354>
+18eee665c:     	ldr	x23, [sp, #0x20]
+18eee6660:     	b	0x18eee666c <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0x354>
+18eee6664:     	ldp	x21, x23, [sp, #0x18]
+18eee6668:     	ldr	w27, [sp, #0xc]
+18eee666c:     	ldr	x25, [sp, #0x38]
+18eee6670:     	add	x0, sp, #0x80
+18eee6674:     	bl	0x18ef98cc4 <__ZN7HIArrayD2Ev>
+18eee6678:     	cbz	w27, 0x18eee6684 <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0x36c>
+18eee667c:     	mov	x0, x24
+18eee6680:     	bl	0x190123a30 <_objc_msgSend$zone+0xfed270>
+18eee6684:     	cbz	x25, 0x18eee66a4 <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0x38c>
+18eee6688:     	mov	x0, x19
+18eee668c:     	mov	x1, x23
+18eee6690:     	mov	x2, x22
+18eee6694:     	mov	x3, x21
+18eee6698:     	bl	0x18eee6714 <__ZN10TContainer18RemoveFlaggedItemsERK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE>
+18eee669c:     	sub	x20, x20, x25
+18eee66a0:     	add	x26, x0, x26
+18eee66a4:     	ldrb	w8, [x19, #0xc]
+18eee66a8:     	tbnz	w8, #0x0, 0x18eee66b8 <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0x3a0>
+18eee66ac:     	cmp	x20, #0x2
+18eee66b0:     	cset	w8, lo
+18eee66b4:     	strb	w8, [x19, #0xc]
+18eee66b8:     	mov	x0, x26
+18eee66bc:     	ldp	x29, x30, [sp, #0x120]
+18eee66c0:     	ldp	x20, x19, [sp, #0x110]
+18eee66c4:     	ldp	x22, x21, [sp, #0x100]
+18eee66c8:     	ldp	x24, x23, [sp, #0xf0]
+18eee66cc:     	ldp	x26, x25, [sp, #0xe0]
+18eee66d0:     	ldp	x28, x27, [sp, #0xd0]
+18eee66d4:     	add	sp, sp, #0x130
+18eee66d8:     	retab
+18eee66dc:     	b	0x18eee66f8 <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0x3e0>
+18eee66e0:     	mov	x19, x0
+18eee66e4:     	str	xzr, [x21, #0x190]
+18eee66e8:     	b	0x18eee6704 <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0x3ec>
+18eee66ec:     	mov	x19, x0
+18eee66f0:     	b	0x18eee6704 <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0x3ec>
+18eee66f4:     	b	0x18eee66f8 <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0x3e0>
+18eee66f8:     	mov	x19, x0
+18eee66fc:     	add	x0, sp, #0x80
+18eee6700:     	bl	0x18ef98cc4 <__ZN7HIArrayD2Ev>
+18eee6704:     	mov	x0, x19
+18eee6708:     	bl	0x1900f84e0 <_objc_msgSend$zone+0xfc1d20>
+
+== 26B118 disassembly (extracted Binaries/HIToolbox) ==
+000000018eeeb318 <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE>:
+18eeeb318:     	pacibsp
+18eeeb31c:     	sub	sp, sp, #0x130
+18eeeb320:     	stp	x28, x27, [sp, #0xd0]
+18eeeb324:     	stp	x26, x25, [sp, #0xe0]
+18eeeb328:     	stp	x24, x23, [sp, #0xf0]
+18eeeb32c:     	stp	x22, x21, [sp, #0x100]
+18eeeb330:     	stp	x20, x19, [sp, #0x110]
+18eeeb334:     	stp	x29, x30, [sp, #0x120]
+18eeeb338:     	add	x29, sp, #0x120
+18eeeb33c:     	mov	x22, x7
+18eeeb340:     	mov	x23, x6
+18eeeb344:     	mov	x25, x5
+18eeeb348:     	str	w2, [sp, #0x44]
+18eeeb34c:     	mov	x19, x0
+18eeeb350:     	cbz	x4, 0x18eeeb378 <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0x60>
+18eeeb354:     	ldr	w8, [x19, #0x2c]
+18eeeb358:     	ldr	x9, [x19, #0x10]
+18eeeb35c:     	subs	x20, x8, x9
+18eeeb360:     	b.eq	0x18eeeb3b8 <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0xa0>
+18eeeb364:     	mov	x24, x4
+18eeeb368:     	mov	x26, x3
+18eeeb36c:     	tbz	w1, #0x0, 0x18eeeb3c0 <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0xa8>
+18eeeb370:     	mov	w27, #0x0               ; =0
+18eeeb374:     	b	0x18eeeb454 <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0x13c>
+18eeeb378:     	mov	x0, x19
+18eeeb37c:     	mov	x1, x25
+18eeeb380:     	mov	x2, x23
+18eeeb384:     	mov	x3, x22
+18eeeb388:     	ldp	x29, x30, [sp, #0x120]
+18eeeb38c:     	ldp	x20, x19, [sp, #0x110]
+18eeeb390:     	ldp	x22, x21, [sp, #0x100]
+18eeeb394:     	ldp	x24, x23, [sp, #0xf0]
+18eeeb398:     	ldp	x26, x25, [sp, #0xe0]
+18eeeb39c:     	ldp	x28, x27, [sp, #0xd0]
+18eeeb3a0:     	add	sp, sp, #0x130
+18eeeb3a4:     	autibsp
+18eeeb3a8:     	eor	x16, x30, x30, lsl #1
+18eeeb3ac:     	tbz	x16, #0x3e, 0x18eeeb3b4 <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0x9c>
+18eeeb3b0:     	brk	#0xc471
+18eeeb3b4:     	b	0x18eeeae30 <__ZN10TContainer11RemoveItemsERK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE>
+18eeeb3b8:     	mov	x26, #0x0               ; =0
+18eeeb3bc:     	b	0x18eeeb6b8 <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0x3a0>
+18eeeb3c0:     	ldr	w8, [sp, #0x44]
+18eeeb3c4:     	tbnz	w8, #0x0, 0x18eeeb3f0 <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0xd8>
+18eeeb3c8:     	lsl	x21, x26, #3
+18eeeb3cc:     	mov	x0, x21
+18eeeb3d0:     	bl	0x190124330 <_objc_msgSend$zone+0xfe7710>
+18eeeb3d4:     	mov	x27, x0
+18eeeb3d8:     	bl	0x190108c20 <_objc_msgSend$zone+0xfcc000>
+18eeeb3dc:     	mov	x0, x27
+18eeeb3e0:     	mov	x1, x24
+18eeeb3e4:     	mov	x2, x21
+18eeeb3e8:     	bl	0x1900fa000 <_objc_msgSend$zone+0xfbd3e0>
+18eeeb3ec:     	mov	x24, x27
+18eeeb3f0:     	str	xzr, [sp, #0x48]
+18eeeb3f4:     	add	x8, sp, #0x80
+18eeeb3f8:     	adrp	x16, 0x1e2e75000 <__ZTV9TListView+0x2e0>
+18eeeb3fc:     	add	x16, x16, #0x7b8
+18eeeb400:     	add	x16, x16, #0x10
+18eeeb404:     	mov	x17, x8
+18eeeb408:     	movk	x17, #0x9443, lsl #48
+18eeeb40c:     	pacda	x16, x17
+18eeeb410:     	str	x16, [sp, #0x80]
+18eeeb414:     	adrp	x21, 0x1eb67a000 <__ZZN18HIStandardMenuView15GetCmdKeyStringEjhiE8sFnCache+0x38>
+18eeeb418:     	str	x8, [x21, #0x3a0]
+18eeeb41c:     	adrp	x16, 0x18eeea000 <__ZNK10TTableData11ColumnIndexEm+0x7c>
+18eeeb420:     	add	x16, x16, #0xc44
+18eeeb424:     	paciza	x16
+18eeeb428:     	mov	x4, x16
+18eeeb42c:     	add	x2, sp, #0x48
+18eeeb430:     	mov	x0, x24
+18eeeb434:     	mov	x1, x26
+18eeeb438:     	mov	w3, #0x8                ; =8
+18eeeb43c:     	bl	0x18eef3bb0 <_stable_sort>
+18eeeb440:     	ldr	w8, [sp, #0x44]
+18eeeb444:     	eor	w27, w8, #0x1
+18eeeb448:     	str	xzr, [x21, #0x3a0]
+18eeeb44c:     	mov	w8, #0x1                ; =1
+18eeeb450:     	str	w8, [sp, #0x44]
+18eeeb454:     	add	x0, sp, #0x80
+18eeeb458:     	mov	w1, #0x8                ; =8
+18eeeb45c:     	bl	0x18eef370c <__ZN16HIArrayDBAdapterC2Ej>
+18eeeb460:     	str	w27, [sp, #0xc]
+18eeeb464:     	stp	x22, x25, [sp, #0x18]
+18eeeb468:     	str	x23, [sp, #0x10]
+18eeeb46c:     	str	x26, [sp, #0x30]
+18eeeb470:     	cbz	x26, 0x18eeeb59c <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0x284>
+18eeeb474:     	str	xzr, [sp, #0x38]
+18eeeb478:     	mov	x27, #0x0               ; =0
+18eeeb47c:     	mov	x25, #0x0               ; =0
+18eeeb480:     	mov	x23, #0x0               ; =0
+18eeeb484:     	sub	x8, x26, #0x1
+18eeeb488:     	str	x8, [sp, #0x28]
+18eeeb48c:     	mov	x22, x26
+18eeeb490:     	add	x28, x24, x25, lsl #3
+18eeeb494:     	ldr	x21, [x28]
+18eeeb498:     	stur	x21, [x29, #-0x78]
+18eeeb49c:     	add	x4, x19, #0x90
+18eeeb4a0:     	mov	x0, x19
+18eeeb4a4:     	mov	x1, x21
+18eeeb4a8:     	mov	x2, x27
+18eeeb4ac:     	mov	x3, x20
+18eeeb4b0:     	bl	0x18eeea2e0 <__ZNK10TContainer8FindItemEmyyRKNS_24TypeSafeArray_StackIndexE>
+18eeeb4b4:     	add	x26, x0, x27
+18eeeb4b8:     	cmp	x26, x20
+18eeeb4bc:     	b.hs	0x18eeeb530 <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0x218>
+18eeeb4c0:     	ldp	x8, x9, [x19, #0x90]
+18eeeb4c4:     	ldr	w10, [x19, #0xa0]
+18eeeb4c8:     	add	w10, w10, w26
+18eeeb4cc:     	mul	x9, x9, x10
+18eeeb4d0:     	ldr	x8, [x8, x9]
+18eeeb4d4:     	stp	x19, x8, [sp, #0x48]
+18eeeb4d8:     	ldp	x9, x10, [x19, #0x18]
+18eeeb4dc:     	ldr	w11, [x19, #0x28]
+18eeeb4e0:     	add	w8, w11, w8
+18eeeb4e4:     	mul	x10, x10, x8
+18eeeb4e8:     	add	x8, x9, x10
+18eeeb4ec:     	ldr	x9, [x8]
+18eeeb4f0:     	cmp	x9, x21
+18eeeb4f4:     	b.ne	0x18eeeb530 <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0x218>
+18eeeb4f8:     	ldr	w9, [x8, #0x8]
+18eeeb4fc:     	orr	w9, w9, #0x200000
+18eeeb500:     	str	w9, [x8, #0x8]
+18eeeb504:     	add	x0, sp, #0x48
+18eeeb508:     	mov	w1, #0x0                ; =0
+18eeeb50c:     	ldr	x2, [sp, #0x20]
+18eeeb510:     	mov	w3, #0x1                ; =1
+18eeeb514:     	bl	0x18eeeaf14 <__ZN10TContainer11ListItemRef12ItemSelectedE11BinaryStateRK12IClientProxyb>
+18eeeb518:     	add	x27, x26, #0x1
+18eeeb51c:     	add	x25, x25, #0x1
+18eeeb520:     	ldr	x8, [sp, #0x38]
+18eeeb524:     	add	x8, x8, #0x1
+18eeeb528:     	str	x8, [sp, #0x38]
+18eeeb52c:     	b	0x18eeeb588 <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0x270>
+18eeeb530:     	ldr	w8, [sp, #0x44]
+18eeeb534:     	tbz	w8, #0x0, 0x18eeeb570 <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0x258>
+18eeeb538:     	lsl	x8, x25, #3
+18eeeb53c:     	add	x8, x8, #0x8
+18eeeb540:     	add	x1, x24, x8
+18eeeb544:     	mvn	x8, x25
+18eeeb548:     	ldr	x9, [sp, #0x30]
+18eeeb54c:     	add	x8, x9, x8
+18eeeb550:     	lsl	x2, x8, #3
+18eeeb554:     	mov	x0, x28
+18eeeb558:     	bl	0x1900fa000 <_objc_msgSend$zone+0xfbd3e0>
+18eeeb55c:     	ldur	x8, [x29, #-0x78]
+18eeeb560:     	ldr	x9, [sp, #0x28]
+18eeeb564:     	str	x8, [x24, x9, lsl #3]
+18eeeb568:     	sub	x22, x22, #0x1
+18eeeb56c:     	b	0x18eeeb584 <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0x26c>
+18eeeb570:     	ldr	w2, [sp, #0x94]
+18eeeb574:     	add	x0, sp, #0x80
+18eeeb578:     	sub	x3, x29, #0x78
+18eeeb57c:     	mov	w1, #0x1                ; =1
+18eeeb580:     	bl	0x18eef3720 <__ZN16HIArrayDBAdapter11AddElementsEjjPKv>
+18eeeb584:     	add	x23, x23, #0x1
+18eeeb588:     	cmp	x27, x20
+18eeeb58c:     	b.hs	0x18eeeb5a8 <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0x290>
+18eeeb590:     	cmp	x25, x22
+18eeeb594:     	b.hs	0x18eeeb5a8 <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0x290>
+18eeeb598:     	b	0x18eeeb490 <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0x178>
+18eeeb59c:     	mov	x23, #0x0               ; =0
+18eeeb5a0:     	mov	x25, #0x0               ; =0
+18eeeb5a4:     	str	xzr, [sp, #0x38]
+18eeeb5a8:     	mov	x26, #0x0               ; =0
+18eeeb5ac:     	ldr	x22, [sp, #0x10]
+18eeeb5b0:     	cbz	x22, 0x18eeeb664 <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0x34c>
+18eeeb5b4:     	ldp	x8, x9, [sp, #0x30]
+18eeeb5b8:     	cmp	x9, x8
+18eeeb5bc:     	ldr	x21, [sp, #0x18]
+18eeeb5c0:     	ldr	w27, [sp, #0xc]
+18eeeb5c4:     	b.hs	0x18eeeb65c <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0x344>
+18eeeb5c8:     	ldp	x8, x9, [sp, #0x80]
+18eeeb5cc:     	ldp	w11, w10, [sp, #0x90]
+18eeeb5d0:     	mul	x9, x9, x11
+18eeeb5d4:     	add	x11, x8, x9
+18eeeb5d8:     	cmp	w10, #0x0
+18eeeb5dc:     	csel	x24, x24, x11, eq
+18eeeb5e0:     	add	x8, x24, x25, lsl #3
+18eeeb5e4:     	add	x9, sp, #0x48
+18eeeb5e8:     	adrp	x16, 0x1e2e75000 <__ZTV9TListView+0x2e0>
+18eeeb5ec:     	add	x16, x16, #0x7e0
+18eeeb5f0:     	add	x16, x16, #0x10
+18eeeb5f4:     	mov	x17, x9
+18eeeb5f8:     	movk	x17, #0x55a2, lsl #48
+18eeeb5fc:     	pacda	x16, x17
+18eeeb600:     	stp	x16, xzr, [sp, #0x48]
+18eeeb604:     	stp	x23, x8, [sp, #0x58]
+18eeeb608:     	ldr	x23, [sp, #0x20]
+18eeeb60c:     	stp	x22, x23, [sp, #0x68]
+18eeeb610:     	str	x21, [sp, #0x78]
+18eeeb614:     	sub	x8, x29, #0x78
+18eeeb618:     	adrp	x16, 0x1e2e75000 <__ZTV9TListView+0x2e0>
+18eeeb61c:     	add	x16, x16, #0x900
+18eeeb620:     	add	x16, x16, #0x10
+18eeeb624:     	mov	x17, x8
+18eeeb628:     	movk	x17, #0xdbf5, lsl #48
+18eeeb62c:     	pacda	x16, x17
+18eeeb630:     	stur	x16, [x29, #-0x78]
+18eeeb634:     	mov	w8, #0x1                ; =1
+18eeeb638:     	sturb	w8, [x29, #-0x70]
+18eeeb63c:     	stp	x9, x22, [x29, #-0x68]
+18eeeb640:     	sub	x2, x29, #0x78
+18eeeb644:     	mov	x0, x19
+18eeeb648:     	mov	w1, #0x2                ; =2
+18eeeb64c:     	mov	w3, #0x0                ; =0
+18eeeb650:     	bl	0x18eeea53c <__ZNK10TContainer11ForEachItemEjRNS_12ItemFunctionEb>
+18eeeb654:     	ldr	x26, [sp, #0x50]
+18eeeb658:     	b	0x18eeeb66c <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0x354>
+18eeeb65c:     	ldr	x23, [sp, #0x20]
+18eeeb660:     	b	0x18eeeb66c <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0x354>
+18eeeb664:     	ldp	x21, x23, [sp, #0x18]
+18eeeb668:     	ldr	w27, [sp, #0xc]
+18eeeb66c:     	ldr	x25, [sp, #0x38]
+18eeeb670:     	add	x0, sp, #0x80
+18eeeb674:     	bl	0x18ef9dcc4 <__ZN7HIArrayD2Ev>
+18eeeb678:     	cbz	w27, 0x18eeeb684 <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0x36c>
+18eeeb67c:     	mov	x0, x24
+18eeeb680:     	bl	0x190123a40 <_objc_msgSend$zone+0xfe6e20>
+18eeeb684:     	cbz	x25, 0x18eeeb6a4 <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0x38c>
+18eeeb688:     	mov	x0, x19
+18eeeb68c:     	mov	x1, x23
+18eeeb690:     	mov	x2, x22
+18eeeb694:     	mov	x3, x21
+18eeeb698:     	bl	0x18eeeb714 <__ZN10TContainer18RemoveFlaggedItemsERK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE>
+18eeeb69c:     	sub	x20, x20, x25
+18eeeb6a0:     	add	x26, x0, x26
+18eeeb6a4:     	ldrb	w8, [x19, #0xc]
+18eeeb6a8:     	tbnz	w8, #0x0, 0x18eeeb6b8 <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0x3a0>
+18eeeb6ac:     	cmp	x20, #0x2
+18eeeb6b0:     	cset	w8, lo
+18eeeb6b4:     	strb	w8, [x19, #0xc]
+18eeeb6b8:     	mov	x0, x26
+18eeeb6bc:     	ldp	x29, x30, [sp, #0x120]
+18eeeb6c0:     	ldp	x20, x19, [sp, #0x110]
+18eeeb6c4:     	ldp	x22, x21, [sp, #0x100]
+18eeeb6c8:     	ldp	x24, x23, [sp, #0xf0]
+18eeeb6cc:     	ldp	x26, x25, [sp, #0xe0]
+18eeeb6d0:     	ldp	x28, x27, [sp, #0xd0]
+18eeeb6d4:     	add	sp, sp, #0x130
+18eeeb6d8:     	retab
+18eeeb6dc:     	b	0x18eeeb6f8 <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0x3e0>
+18eeeb6e0:     	mov	x19, x0
+18eeeb6e4:     	str	xzr, [x21, #0x3a0]
+18eeeb6e8:     	b	0x18eeeb704 <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0x3ec>
+18eeeb6ec:     	mov	x19, x0
+18eeeb6f0:     	b	0x18eeeb704 <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0x3ec>
+18eeeb6f4:     	b	0x18eeeb6f8 <__ZN10TContainer11RemoveItemsEbbyPKmRK12IClientProxyP14TContainerTreePNS_12ItemRefArrayE+0x3e0>
+18eeeb6f8:     	mov	x19, x0
+18eeeb6fc:     	add	x0, sp, #0x80
+18eeeb700:     	bl	0x18ef9dcc4 <__ZN7HIArrayD2Ev>
+18eeeb704:     	mov	x0, x19
+18eeeb708:     	bl	0x1900f84e0 <_objc_msgSend$zone+0xfbb8c0>

@@ -1,0 +1,36 @@
+sectask_entitlement=null error=null
+baseboard=loaded
+class BSAuditToken present
+method BSAuditToken +tokenForCurrentProcess @16@0:8
+method BSAuditToken +tokenFromAuditToken: @48@0:8{?=[8I]}16
+method BSAuditToken +tokenFromAuditTokenRef: @24@0:8^{?=[8I]}16
+method BSAuditToken +tokenFromXPCConnection: @24@0:8@16
+method BSAuditToken +invalidToken @16@0:8
+method BSAuditToken +tokenFromMachMessage: @24@0:8^{?=IIIIIi}16
+method BSAuditToken +tokenFromNSXPCConnection: @24@0:8@16
+method BSAuditToken +tokenFromXPCMessage: @24@0:8@16
+method BSAuditToken -initWithAuditToken: @48@0:8{?=[8I]}16
+method BSAuditToken -valueForEntitlement: @24@0:8@16
+method BSAuditToken -hasEntitlement: B24@0:8@16
+method BSAuditToken -realToken {?=[8I]}16@0:8
+method BSAuditToken -hasSameProcessAsAuditToken: B24@0:8@16
+class BSProcessHandle present
+method BSProcessHandle +processHandle @16@0:8
+method BSProcessHandle +processHandleForAuditToken: @24@0:8@16
+method BSProcessHandle +processHandleForAuditToken:bundleID: @32@0:8@16@24
+method BSProcessHandle +processHandleForNSXPCConnection: @24@0:8@16
+method BSProcessHandle +processHandleForPID: @20@0:8i16
+method BSProcessHandle +processHandleForPID:bundleID: @28@0:8i16@20
+method BSProcessHandle +processHandleForTaskNameRight: @24@0:8@16
+method BSProcessHandle +processHandleForTaskNameRight:bundleID: @32@0:8@16@24
+method BSProcessHandle +processHandleForXPCConnection: @24@0:8@16
+method BSProcessHandle -valueForEntitlement: @24@0:8@16
+method BSProcessHandle -hasEntitlement: B24@0:8@16
+method BSProcessHandle -auditToken @16@0:8
+class BSServiceConnection present
+method BSServiceConnection +currentContext @16@0:8
+method BSServiceConnection -remoteToken @16@0:8
+method BSServiceConnection -remoteProcess @16@0:8
+method BSServiceConnection -remoteTokenWrapper @16@0:8
+BSAuditToken_hasEntitlement=0
+BSProcessHandle_hasEntitlement=0

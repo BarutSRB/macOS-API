@@ -1,0 +1,132 @@
+
+/Users/barut/macOS-API-Research/snapshots/27.2-26B123-arm64e/Binaries/SkyLight:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+000000018289b698 <_encodeEventRecordForPostTo>:
+18289b698: d503237f    	pacibsp
+18289b69c: a9bc5ff8    	stp	x24, x23, [sp, #-0x40]!
+18289b6a0: a90157f6    	stp	x22, x21, [sp, #0x10]
+18289b6a4: a9024ff4    	stp	x20, x19, [sp, #0x20]
+18289b6a8: a9037bfd    	stp	x29, x30, [sp, #0x30]
+18289b6ac: 9100c3fd    	add	x29, sp, #0x30
+18289b6b0: 52880809    	mov	w9, #0x4040             ; =16448
+18289b6b4: d02fc451    	adrp	x17, 0x1e2125000 <_xpc_uint64_get_value+0x1e2125000>
+18289b6b8: 91080231    	add	x17, x17, #0x200
+18289b6bc: f9400230    	ldr	x16, [x17]
+18289b6c0: d73f0a11    	blraa	x16, x17
+18289b6c4: d14013ff    	sub	sp, sp, #0x4, lsl #12   ; =0x4000
+18289b6c8: d10103ff    	sub	sp, sp, #0x40
+18289b6cc: aa0203f5    	mov	x21, x2
+18289b6d0: aa0103f3    	mov	x19, x1
+18289b6d4: aa0003f4    	mov	x20, x0
+18289b6d8: b02ec988    	adrp	x8, 0x1e01cc000 <_objc_msgSend$zeroingContainer+0x5d4cd760>
+18289b6dc: f943f908    	ldr	x8, [x8, #0x7f0]
+18289b6e0: f9400108    	ldr	x8, [x8]
+18289b6e4: f81c83a8    	stur	x8, [x29, #-0x38]
+18289b6e8: 97f95c51    	bl	0x1826f282c <__ZL19tccPostEventServicev>
+18289b6ec: 97f95c7d    	bl	0x1826f28e0 <__ZN12_GLOBAL__N_113SLSTCCService13requestAccessEv>
+18289b6f0: b94002b6    	ldr	w22, [x21]
+18289b6f4: f94006a8    	ldr	x8, [x21, #0x8]
+18289b6f8: f9400100    	ldr	x0, [x8]
+18289b6fc: 97f7f03b    	bl	0x1826977e8 <_NormalizePSN>
+18289b700: aa0003f5    	mov	x21, x0
+18289b704: 910033f7    	add	x23, sp, #0xc
+18289b708: 910033e0    	add	x0, sp, #0xc
+18289b70c: 52801541    	mov	w1, #0xaa               ; =170
+18289b710: 52880582    	mov	w2, #0x402c             ; =16428
+18289b714: 955f4397    	bl	0x18806c570 <_objc_msgSend$zeroingContainer+0x536dcd0>
+18289b718: b02ec988    	adrp	x8, 0x1e01cc000 <_objc_msgSend$zeroingContainer+0x5d4cd760>
+18289b71c: f944fd08    	ldr	x8, [x8, #0x9f8]
+18289b720: f9400108    	ldr	x8, [x8]
+18289b724: f80243e8    	stur	x8, [sp, #0x24]
+18289b728: f802c3f5    	stur	x21, [sp, #0x2c]
+18289b72c: 7140127f    	cmp	w19, #0x4, lsl #12      ; =0x4000
+18289b730: 54000069    	b.ls	0x18289b73c <_encodeEventRecordForPostTo+0xa4>
+18289b734: 12802653    	mov	w19, #-0x133            ; =-307
+18289b738: 14000047    	b	0x18289b854 <_encodeEventRecordForPostTo+0x1bc>
+18289b73c: 9100b2e0    	add	x0, x23, #0x2c
+18289b740: 92403a62    	and	x2, x19, #0x7fff
+18289b744: aa1403e1    	mov	x1, x20
+18289b748: 52880003    	mov	w3, #0x4000             ; =16384
+18289b74c: 955f6955    	bl	0x188075ca0 <_objc_msgSend$zeroingContainer+0x5377400>
+18289b750: b90037f3    	str	w19, [sp, #0x34]
+18289b754: 11000e68    	add	w8, w19, #0x3
+18289b758: 121e3513    	and	w19, w8, #0xfffc
+18289b75c: 955f9585    	bl	0x188080d70 <_objc_msgSend$zeroingContainer+0x53824d0>
+18289b760: 5282a268    	mov	w8, #0x1513             ; =5395
+18289b764: 290283f6    	stp	w22, w0, [sp, #0x14]
+18289b768: b9000fe8    	str	w8, [sp, #0xc]
+18289b76c: 90001c88    	adrp	x8, 0x182c2b000 <_type_layout_string 7PKGCore24WindowInteractionSessionC11OutputEventO23CommitDragMovementStateV+0x10>
+18289b770: fd458100    	ldr	d0, [x8, #0xb00]
+18289b774: fc01c3e0    	stur	d0, [sp, #0x1c]
+18289b778: 910033e0    	add	x0, sp, #0xc
+18289b77c: 955f75b5    	bl	0x188078e50 <_objc_msgSend$zeroingContainer+0x537a5b0>
+18289b780: b9401be4    	ldr	w4, [sp, #0x18]
+18289b784: 910033e0    	add	x0, sp, #0xc
+18289b788: 1100b262    	add	w2, w19, #0x2c
+18289b78c: 52880061    	mov	w1, #0x4003             ; =16387
+18289b790: 72a00601    	movk	w1, #0x30, lsl #16
+18289b794: 52800583    	mov	w3, #0x2c               ; =44
+18289b798: 52800005    	mov	w5, #0x0                ; =0
+18289b79c: 52800006    	mov	w6, #0x0                ; =0
+18289b7a0: 955f6cf0    	bl	0x188076b60 <_objc_msgSend$zeroingContainer+0x53782c0>
+18289b7a4: aa0003f3    	mov	x19, x0
+18289b7a8: 12802668    	mov	w8, #-0x134             ; =-308
+18289b7ac: b94023e9    	ldr	w9, [sp, #0x20]
+18289b7b0: 71011d3f    	cmp	w9, #0x47
+18289b7b4: 1a800101    	csel	w1, w8, w0, eq
+18289b7b8: 90001f80    	adrp	x0, 0x182c8b000 <__ZL26hid_usb_apple_2_adb_keymap+0x3df60>
+18289b7bc: 91288c00    	add	x0, x0, #0xa23
+18289b7c0: 9404c0aa    	bl	0x1829cba68 <_SLSServerPortCheckError>
+18289b7c4: 529fffc8    	mov	w8, #0xfffe             ; =65534
+18289b7c8: 72bdffe8    	movk	w8, #0xefff, lsl #16
+18289b7cc: 0b080268    	add	w8, w19, w8
+18289b7d0: 7100391f    	cmp	w8, #0xe
+18289b7d4: 540000c8    	b.hi	0x18289b7ec <_encodeEventRecordForPostTo+0x154>
+18289b7d8: 52800029    	mov	w9, #0x1                ; =1
+18289b7dc: 1ac82128    	lsl	w8, w9, w8
+18289b7e0: 52880069    	mov	w9, #0x4003             ; =16387
+18289b7e4: 6a09011f    	tst	w8, w9
+18289b7e8: 54000361    	b.ne	0x18289b854 <_encodeEventRecordForPostTo+0x1bc>
+18289b7ec: 35000253    	cbnz	w19, 0x18289b834 <_encodeEventRecordForPostTo+0x19c>
+18289b7f0: b94023e8    	ldr	w8, [sp, #0x20]
+18289b7f4: 71011d1f    	cmp	w8, #0x47
+18289b7f8: 54000240    	b.eq	0x18289b840 <_encodeEventRecordForPostTo+0x1a8>
+18289b7fc: 528ec189    	mov	w9, #0x760c             ; =30220
+18289b800: 6b09011f    	cmp	w8, w9
+18289b804: 54000221    	b.ne	0x18289b848 <_encodeEventRecordForPostTo+0x1b0>
+18289b808: b9400fe8    	ldr	w8, [sp, #0xc]
+18289b80c: 12802573    	mov	w19, #-0x12c            ; =-300
+18289b810: 37f801e8    	tbnz	w8, #0x1f, 0x18289b84c <_encodeEventRecordForPostTo+0x1b4>
+18289b814: b94013e8    	ldr	w8, [sp, #0x10]
+18289b818: 7100911f    	cmp	w8, #0x24
+18289b81c: 54000181    	b.ne	0x18289b84c <_encodeEventRecordForPostTo+0x1b4>
+18289b820: b94017e8    	ldr	w8, [sp, #0x14]
+18289b824: 35000148    	cbnz	w8, 0x18289b84c <_encodeEventRecordForPostTo+0x1b4>
+18289b828: b9402ff3    	ldr	w19, [sp, #0x2c]
+18289b82c: 35000113    	cbnz	w19, 0x18289b84c <_encodeEventRecordForPostTo+0x1b4>
+18289b830: 14000009    	b	0x18289b854 <_encodeEventRecordForPostTo+0x1bc>
+18289b834: b9401be0    	ldr	w0, [sp, #0x18]
+18289b838: 955f9546    	bl	0x188080d50 <_objc_msgSend$zeroingContainer+0x53824b0>
+18289b83c: 14000006    	b	0x18289b854 <_encodeEventRecordForPostTo+0x1bc>
+18289b840: 12802673    	mov	w19, #-0x134            ; =-308
+18289b844: 14000002    	b	0x18289b84c <_encodeEventRecordForPostTo+0x1b4>
+18289b848: 12802593    	mov	w19, #-0x12d            ; =-301
+18289b84c: 910033e0    	add	x0, sp, #0xc
+18289b850: 955f6cc8    	bl	0x188076b70 <_objc_msgSend$zeroingContainer+0x53782d0>
+18289b854: f85c83a8    	ldur	x8, [x29, #-0x38]
+18289b858: b02ec989    	adrp	x9, 0x1e01cc000 <_objc_msgSend$zeroingContainer+0x5d4cd760>
+18289b85c: f943f929    	ldr	x9, [x9, #0x7f0]
+18289b860: f9400129    	ldr	x9, [x9]
+18289b864: eb08013f    	cmp	x9, x8
+18289b868: 54000121    	b.ne	0x18289b88c <_encodeEventRecordForPostTo+0x1f4>
+18289b86c: aa1303e0    	mov	x0, x19
+18289b870: 914013ff    	add	sp, sp, #0x4, lsl #12   ; =0x4000
+18289b874: 910103ff    	add	sp, sp, #0x40
+18289b878: a9437bfd    	ldp	x29, x30, [sp, #0x30]
+18289b87c: a9424ff4    	ldp	x20, x19, [sp, #0x20]
+18289b880: a94157f6    	ldp	x22, x21, [sp, #0x10]
+18289b884: a8c45ff8    	ldp	x24, x23, [sp], #0x40
+18289b888: d65f0fff    	retab
+18289b88c: 955f422d    	bl	0x18806c140 <_objc_msgSend$zeroingContainer+0x536d8a0>

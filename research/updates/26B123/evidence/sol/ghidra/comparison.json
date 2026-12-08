@@ -1,0 +1,210 @@
+{
+  "builds": [
+    "26B118",
+    "26B123"
+  ],
+  "image": "WindowManagement",
+  "counts": [
+    786,
+    786
+  ],
+  "added": [],
+  "removed": [],
+  "hash_differences": [
+    {
+      "key": "+[WMWindowTransactionAction_actionForOrderingAllWindowsFrontWithFences:]",
+      "before": {
+        "entry": "0x18ee445bc",
+        "key": "+[WMWindowTransactionAction_actionForOrderingAllWindowsFrontWithFences:]",
+        "name": "+[WMWindowTransactionAction_actionForOrderingAllWindowsFrontWithFences:]",
+        "size": 152,
+        "ninsn": 37,
+        "hash": "821b35625c50d8e858b305acac5ff3fc"
+      },
+      "after": {
+        "entry": "0x18ee445bc",
+        "key": "+[WMWindowTransactionAction_actionForOrderingAllWindowsFrontWithFences:]",
+        "name": "+[WMWindowTransactionAction_actionForOrderingAllWindowsFrontWithFences:]",
+        "size": 152,
+        "ninsn": 37,
+        "hash": "904fdd210eb7628ab86c1d711ebb0f77"
+      },
+      "token_diff": [
+        "--- 26B118",
+        "+++ 26B123",
+        "@@ -4,7 +4,7 @@",
+        " stp x29, x30, [sp, #0x20]",
+        " add x29, sp, #0x20",
+        " mov x19, x0",
+        "-ldr x20, [x8] -> D:__got:?",
+        "+ldr x20, [x8, #] -> D:__got:?",
+        " mov x0, x2",
+        " bl -> EXT",
+        " mov x21, x0"
+      ]
+    },
+    {
+      "key": "-[WMXPCWindowTransactionAction_initWithCoder:]",
+      "before": {
+        "entry": "0x18ee46228",
+        "key": "-[WMXPCWindowTransactionAction_initWithCoder:]",
+        "name": "-[WMXPCWindowTransactionAction_initWithCoder:]",
+        "size": 1788,
+        "ninsn": 408,
+        "hash": "b8a0bb723027e0e009b2eacae3ff949f"
+      },
+      "after": {
+        "entry": "0x18ee46228",
+        "key": "-[WMXPCWindowTransactionAction_initWithCoder:]",
+        "name": "-[WMXPCWindowTransactionAction_initWithCoder:]",
+        "size": 1788,
+        "ninsn": 408,
+        "hash": "8d2d3cb99694de48ac9d5874e655f369"
+      },
+      "token_diff": [
+        "--- 26B118",
+        "+++ 26B123",
+        "@@ -319,7 +319,7 @@",
+        " b -> SELF+220",
+        " mov x0, x22",
+        " b -> SELF+892",
+        "-ldr x0, [x8] -> D:__got:?",
+        "+ldr x0, [x8, #] -> D:__got:?",
+        " bl -> EXT",
+        " mov x2, x0",
+        " add x3, x3 -> CFS:?"
+      ]
+    }
+  ],
+  "other_record_differences": [
+    {
+      "key": "-[WMXPCWindowTransactionAction_initWithProposeKeyAndMainWindowRequestType:windowInfo:fences:].cold.1#anon1",
+      "before": {
+        "entry": "0x2e6592d00",
+        "key": "-[WMXPCWindowTransactionAction_initWithProposeKeyAndMainWindowRequestType:windowInfo:fences:].cold.1#anon1",
+        "name": "___stack_chk_fail",
+        "size": 1,
+        "ninsn": 0,
+        "hash": "e3b0c44298fc1c149afbf4c8996fb924"
+      },
+      "after": {
+        "entry": "0x2e658ed00",
+        "key": "-[WMXPCWindowTransactionAction_initWithProposeKeyAndMainWindowRequestType:windowInfo:fences:].cold.1#anon1",
+        "name": "___stack_chk_fail",
+        "size": 1,
+        "ninsn": 0,
+        "hash": "e3b0c44298fc1c149afbf4c8996fb924"
+      }
+    }
+  ],
+  "controls": {
+    "corner-init": {
+      "c": [
+        "--- 26B118",
+        "+++ 26B123",
+        "@@ -8,9 +8,9 @@",
+        "   undefined8 local_40;",
+        "   undefined *puStack_38;",
+        "   ",
+        "-  puStack_38 = PTR_DAT_1e0883e68;",
+        "+  puStack_38 = PTR_DAT_1e088bd28;",
+        "   local_40 = param_5;",
+        "-  lVar1 = func_0x00019010ce60(&local_40,0x1f5225d20);",
+        "+  lVar1 = func_0x00019010ce60(&local_40,0x1f520dd20);",
+        "   if (lVar1 != 0) {",
+        "     *(undefined8 *)(lVar1 + 8) = param_1;",
+        "     *(undefined8 *)(lVar1 + 0x10) = param_2;"
+      ],
+      "asm": [
+        "--- 26B118",
+        "+++ 26B123",
+        "@@ -8,10 +8,10 @@",
+        " 18ee3c4dc\tmov v9.16B,v2.16B",
+        " 18ee3c4e0\tmov v10.16B,v1.16B",
+        " 18ee3c4e4\tmov v11.16B,v0.16B",
+        "-18ee3c4e8\tadrp x8,0x1e0883000",
+        "-18ee3c4ec\tldr x8,[x8, #0xe68]",
+        "+18ee3c4e8\tadrp x8,0x1e088b000",
+        "+18ee3c4ec\tldr x8,[x8, #0xd28]",
+        " 18ee3c4f0\tstp x0,x8,[sp]",
+        "-18ee3c4f4\tadrp x8,0x1f5225000",
+        "+18ee3c4f4\tadrp x8,0x1f520d000",
+        " 18ee3c4f8\tadd x1,x8,#0xd20",
+        " 18ee3c4fc\tmov x0,sp",
+        " 18ee3c500\tbl 0x19010ce60"
+      ],
+      "references.tsv": [
+        "--- 26B118",
+        "+++ 26B123",
+        "@@ -1,8 +1,8 @@",
+        " 18ee3c4c8\tStack[-0x30]\tfalse\tWRITE",
+        " 18ee3c4cc\tStack[-0x20]\tfalse\tWRITE",
+        " 18ee3c4d0\tStack[-0x10]\tfalse\tWRITE",
+        "-18ee3c4ec\t1e0883e68\ttrue\tREAD",
+        "-18ee3c4f0\t1000006ebd0fc8\tfalse\tDATA",
+        "+18ee3c4ec\t1e088bd28\ttrue\tREAD",
+        "+18ee3c4f0\t1000006ebb8fc8\tfalse\tDATA",
+        " 18ee3c4f0\tStack[-0x40]\tfalse\tWRITE",
+        " 18ee3c500\t19010ce60\tfalse\tUNCONDITIONAL_CALL",
+        " 18ee3c504\t18ee3c510\ttrue\tCONDITIONAL_JUMP"
+      ]
+    },
+    "constraints-init": {
+      "c": [
+        "--- 26B118",
+        "+++ 26B123",
+        "@@ -8,9 +8,9 @@",
+        "   undefined8 local_50;",
+        "   undefined *puStack_48;",
+        "   ",
+        "-  puStack_48 = PTR_DAT_1e0883e70;",
+        "+  puStack_48 = PTR_DAT_1e088bd30;",
+        "   local_50 = param_7;",
+        "-  lVar1 = func_0x00019010ce60(&local_50,0x1f5225d20);",
+        "+  lVar1 = func_0x00019010ce60(&local_50,0x1f520dd20);",
+        "   if (lVar1 != 0) {",
+        "     *(undefined8 *)(lVar1 + 8) = param_1;",
+        "     *(undefined8 *)(lVar1 + 0x10) = param_2;"
+      ],
+      "asm": [
+        "--- 26B118",
+        "+++ 26B123",
+        "@@ -11,10 +11,10 @@",
+        " 18ee3c8d0\tmov v11.16B,v2.16B",
+        " 18ee3c8d4\tmov v12.16B,v1.16B",
+        " 18ee3c8d8\tmov v13.16B,v0.16B",
+        "-18ee3c8dc\tadrp x8,0x1e0883000",
+        "-18ee3c8e0\tldr x8,[x8, #0xe70]",
+        "+18ee3c8dc\tadrp x8,0x1e088b000",
+        "+18ee3c8e0\tldr x8,[x8, #0xd30]",
+        " 18ee3c8e4\tstp x0,x8,[sp]",
+        "-18ee3c8e8\tadrp x8,0x1f5225000",
+        "+18ee3c8e8\tadrp x8,0x1f520d000",
+        " 18ee3c8ec\tadd x1,x8,#0xd20",
+        " 18ee3c8f0\tmov x0,sp",
+        " 18ee3c8f4\tbl 0x19010ce60"
+      ],
+      "references.tsv": [
+        "--- 26B118",
+        "+++ 26B123",
+        "@@ -2,8 +2,8 @@",
+        " 18ee3c8b4\tStack[-0x30]\tfalse\tWRITE",
+        " 18ee3c8b8\tStack[-0x20]\tfalse\tWRITE",
+        " 18ee3c8bc\tStack[-0x10]\tfalse\tWRITE",
+        "-18ee3c8e0\t1e0883e70\ttrue\tREAD",
+        "-18ee3c8e4\t1000006ebd1018\tfalse\tDATA",
+        "+18ee3c8e0\t1e088bd30\ttrue\tREAD",
+        "+18ee3c8e4\t1000006ebb9018\tfalse\tDATA",
+        " 18ee3c8e4\tStack[-0x50]\tfalse\tWRITE",
+        " 18ee3c8f4\t19010ce60\tfalse\tUNCONDITIONAL_CALL",
+        " 18ee3c8f8\t18ee3c908\ttrue\tCONDITIONAL_JUMP"
+      ]
+    },
+    "constraints-min": {
+      "c": [],
+      "asm": [],
+      "references.tsv": []
+    }
+  },
+  "limit": "Hashes use coarse unresolved external/data identities. Raw pseudocode and reference addresses are retained; address-only differences are not automatically discarded."
+}

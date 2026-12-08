@@ -1,0 +1,47 @@
+
+/Users/barut/macOS-API-Research/snapshots/27.2-26B123-arm64e/Binaries/SkyLight:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+000000018269a234 <_CGSConnectionGetEventQueue>:
+18269a234: b4000180    	cbz	x0, 0x18269a264 <_CGSConnectionGetEventQueue+0x30>
+18269a238: d503237f    	pacibsp
+18269a23c: a9be4ff4    	stp	x20, x19, [sp, #-0x20]!
+18269a240: a9017bfd    	stp	x29, x30, [sp, #0x10]
+18269a244: 910043fd    	add	x29, sp, #0x10
+18269a248: aa0003f3    	mov	x19, x0
+18269a24c: f9401408    	ldr	x8, [x0, #0x28]
+18269a250: b40000c8    	cbz	x8, 0x18269a268 <_CGSConnectionGetEventQueue+0x34>
+18269a254: f9401660    	ldr	x0, [x19, #0x28]
+18269a258: a9417bfd    	ldp	x29, x30, [sp, #0x10]
+18269a25c: a8c24ff4    	ldp	x20, x19, [sp], #0x20
+18269a260: d50323ff    	autibsp
+18269a264: d65f03c0    	ret
+18269a268: d28247c1    	mov	x1, #0x123e             ; =4670
+18269a26c: f2adbbc1    	movk	x1, #0x6dde, lsl #16
+18269a270: f2c18801    	movk	x1, #0xc40, lsl #32
+18269a274: f2e02101    	movk	x1, #0x108, lsl #48
+18269a278: 52800f00    	mov	w0, #0x78               ; =120
+18269a27c: 95679989    	bl	0x1880808a0 <_objc_msgSend$zeroingContainer+0x5382000>
+18269a280: d2800008    	mov	x8, #0x0                ; =0
+18269a284: 529574e9    	mov	w9, #0xaba7             ; =43943
+18269a288: 72a65549    	movk	w9, #0x32aa, lsl #16
+18269a28c: f900201f    	str	xzr, [x0, #0x40]
+18269a290: f9000009    	str	x9, [x0]
+18269a294: 6f00e400    	movi.2d	v0, #0000000000000000
+18269a298: 3c808000    	stur	q0, [x0, #0x8]
+18269a29c: 3c818000    	stur	q0, [x0, #0x18]
+18269a2a0: 3c828000    	stur	q0, [x0, #0x28]
+18269a2a4: 3c831000    	stur	q0, [x0, #0x31]
+18269a2a8: 52801c09    	mov	w9, #0xe0               ; =224
+18269a2ac: 72a53009    	movk	w9, #0x2980, lsl #16
+18269a2b0: b9004409    	str	w9, [x0, #0x44]
+18269a2b4: 3c848000    	stur	q0, [x0, #0x48]
+18269a2b8: 3c858000    	stur	q0, [x0, #0x58]
+18269a2bc: 3c868000    	stur	q0, [x0, #0x68]
+18269a2c0: 9100a269    	add	x9, x19, #0x28
+18269a2c4: c8a87d20    	cas	x8, x0, [x9]
+18269a2c8: f100011f    	cmp	x8, #0x0
+18269a2cc: 54fffc40    	b.eq	0x18269a254 <_CGSConnectionGetEventQueue+0x20>
+18269a2d0: 9400272f    	bl	0x1826a3f8c <_CGSEventQueueRelease>
+18269a2d4: 17ffffe0    	b	0x18269a254 <_CGSConnectionGetEventQueue+0x20>

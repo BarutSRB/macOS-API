@@ -1,0 +1,36 @@
+{
+  "verdict": "One confirmed driver gate bug; otherwise accepted for bounded target-only private-transport capability after the key is made consistent and frozen sources rechecked",
+  "scope": "Source and retained current-build ABI review only; no build, invocation, posting, or product edit by reviewer",
+  "source_sha256": {
+    "EventTransport.h": "a40c6eae5116253b6bb80e64641b201e91ddb26aeac953d0383d9e0651bd8afc",
+    "EventTransport.m": "f8420d389255fab46803d6f0ed8a43ab6a4ca24a2739fe5eaec7c3fa1428be2e",
+    "BenchController.m": "dd012f4fcc5dd1e1f9dbce953b63c0b5ec98215775236c9f84271c3c2321eb3c",
+    "ExternalMouse.m": "32102fdbece8fd2e52888e64efa23b78ecfa9e5d139fc4596dd6197a3871cebc",
+    "capability.py": "1a10f10e14de80c8accd0ed51d88db937734fe3468ea96bb114ec3d3d2d07ca9",
+    "build.py": "653f70a91146e13b61721d4af5e37adf5a0eaa768483cfe1d0cefcc4f442860f"
+  },
+  "confirmed_finding": {
+    "file": "capability.py",
+    "line": 97,
+    "problem": "Driver tests configured but SelectEventTransport returns selected; all transport capability runs abort before controls or input.",
+    "required_fix": "Use selected consistently."
+  },
+  "confirmed_checks": [
+    "Private wrapper signature CGEventRef, ProcessSerialNumber by value matches x0 validation and x1 8-byte stack store in both current wrappers",
+    "SDK PSN size and field offsets asserted",
+    "Target PID resolved once from exact owned child and previously validated CG owner",
+    "Existing AX trust and CG post-access preflight required before private route; no permission request helper",
+    "Main-thread posting only; encoded target PID cannot conflict with bound target",
+    "Selection frozen after first post",
+    "Raw per-event wrapper statuses retained; zero is not a delivery acknowledgement",
+    "All input posts use bound PID or resolved PSN; no global event posting API",
+    "Driver closes owned fixture and controller, captures cursor and foreground before/after"
+  ],
+  "supersedes_runtime_acceptance": "Earlier source preflight did not prove successful delivery. Parent reports repeated cached public-PID mouse failures from phase coalescing and subtype loss; no performance result from those failed gates is valid. Exact one-off success remains only bounded capability evidence.",
+  "remaining_gates": [
+    "Fix response-key mismatch and freeze/hash exact sources before build",
+    "Require actual target receipt, exact native/content/draw/CG geometry and sentinel parity",
+    "Require native live-resize lifecycle begin/end for full gesture",
+    "No timed benchmark unless capability is reproducible; private API name and zero return do not prove working resize or SIP restriction"
+  ]
+}

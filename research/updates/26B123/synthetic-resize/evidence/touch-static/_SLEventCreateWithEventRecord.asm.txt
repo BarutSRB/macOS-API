@@ -1,0 +1,46 @@
+
+/Users/barut/macOS-API-Research/snapshots/27.2-26B123-arm64e/Binaries/SkyLight:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+0000000182762f84 <_SLEventCreateWithEventRecord>:
+182762f84: d503237f    	pacibsp
+182762f88: a9be4ff4    	stp	x20, x19, [sp, #-0x20]!
+182762f8c: a9017bfd    	stp	x29, x30, [sp, #0x10]
+182762f90: 910043fd    	add	x29, sp, #0x10
+182762f94: 7103e03f    	cmp	w1, #0xf8
+182762f98: 54000361    	b.ne	0x182763004 <_SLEventCreateWithEventRecord+0x80>
+182762f9c: aa0003f3    	mov	x19, x0
+182762fa0: b40002a0    	cbz	x0, 0x182762ff4 <_SLEventCreateWithEventRecord+0x70>
+182762fa4: d28bcf01    	mov	x1, #0x5e78             ; =24184
+182762fa8: f2b51e01    	movk	x1, #0xa8f0, lsl #16
+182762fac: f2c18801    	movk	x1, #0xc40, lsl #32
+182762fb0: f2e021c1    	movk	x1, #0x10e, lsl #48
+182762fb4: 52801f00    	mov	w0, #0xf8               ; =248
+182762fb8: 9564763a    	bl	0x1880808a0 <_objc_msgSend$zeroingContainer+0x5382000>
+182762fbc: aa0003f4    	mov	x20, x0
+182762fc0: aa1303e1    	mov	x1, x19
+182762fc4: 97fce80a    	bl	0x18269cfec <_CGSDeepCopyEventRecord>
+182762fc8: b9405688    	ldr	w8, [x20, #0x54]
+182762fcc: 12196d08    	and	w8, w8, #0xffffff87
+182762fd0: b9005688    	str	w8, [x20, #0x54]
+182762fd4: aa1403e0    	mov	x0, x20
+182762fd8: a9417bfd    	ldp	x29, x30, [sp, #0x10]
+182762fdc: a8c24ff4    	ldp	x20, x19, [sp], #0x20
+182762fe0: d50323ff    	autibsp
+182762fe4: ca1e07d0    	eor	x16, x30, x30, lsl #1
+182762fe8: b6f00050    	tbz	x16, #0x3e, 0x182762ff0 <_SLEventCreateWithEventRecord+0x6c>
+182762fec: d4388e20    	brk	#0xc471
+182762ff0: 17fff621    	b	0x182760874 <__ZL14_SLEventCreateP14SLSEventRecord>
+182762ff4: d2800000    	mov	x0, #0x0                ; =0
+182762ff8: a9417bfd    	ldp	x29, x30, [sp, #0x10]
+182762ffc: a8c24ff4    	ldp	x20, x19, [sp], #0x20
+182763000: d65f0fff    	retab
+182763004: 900027c0    	adrp	x0, 0x182c5b000 <__ZL26hid_usb_apple_2_adb_keymap+0xdf60>
+182763008: 91382000    	add	x0, x0, #0xe08
+18276300c: 900027c1    	adrp	x1, 0x182c5b000 <__ZL26hid_usb_apple_2_adb_keymap+0xdf60>
+182763010: 91389421    	add	x1, x1, #0xe25
+182763014: 900027c3    	adrp	x3, 0x182c5b000 <__ZL26hid_usb_apple_2_adb_keymap+0xdf60>
+182763018: 9138c063    	add	x3, x3, #0xe30
+18276301c: 5280d4c2    	mov	w2, #0x6a6              ; =1702
+182763020: 95642d10    	bl	0x18806e460 <_objc_msgSend$zeroingContainer+0x536fbc0>

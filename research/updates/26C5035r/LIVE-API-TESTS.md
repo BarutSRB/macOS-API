@@ -1,0 +1,34 @@
+# New API changes: live results with SIP enabled
+
+**Result:** the tests established working display queries, local layer properties, a constructible gesture-trait value and useful image-mask intersection code. They did **not** establish a new way for OmniWM to resize, move, hide, keep above, or change the Spaces membership of another app's window.
+
+Test context: **macOS 27.3, build 26C5035r; arm64 executables and arm64e system frameworks; SIP enabled**, 2026-11-04. OmniWM's clean checkout was `42a11f1497b6487f1792b0b3f61a45de59effc7c`. Its source, settings and running application were not changed. Other-app tests used a separate disposable process, not your normal apps. [Exact results](live-evidence/sol/summary.json), lines 1–223, and [test details](live-evidence/README.md) retain the evidence and limits.
+
+## What the changes actually gave us
+
+| Change | What happened in the tests | Value for OmniWM now |
+|---|---|---|
+| New SkyLight gain-map window flags | Fifteen submissions were made, including six primary attempts from a genuinely separate process. Neither target nor sentinel changed its recorded geometry, visibility, level or opacity. Captured target pixels were unchanged. There is no independent flag readback, so acceptance remains unknown. | **No demonstrated new foreign-window control.** A successful submission is insufficient evidence to adopt these calls. |
+| New gain-map layers | The classes exist and their properties can be changed/read back with SIP on. Six layer configurations produced identical ordinary window captures. Both displays report support, but the separate device-type predicate used by QuartzCore's hardware backend returned false. | **No demonstrated rendering or performance benefit on this Mac.** The device result is consistent with a hardware prerequisite being absent; WindowServer's own cached byte and physical scanout were not measured. |
+| Accessibility-touch switch | The ordinary caller lacked Apple's private entitlement. A receiver reply contained native status 1002, matching the audited entitlement-denial path. The exported wrapper returned transport status zero for both Boolean values. | **Unavailable as an ordinary touch-control feature.** Transport success is not permission or an observed touch-state change. Ordinary Accessibility consent is a different permission. |
+| Edge-swipe suppression trait | The new trait value can be constructed and destroyed. Further static tracing found WindowManager installing gesture-failure relations for selected show gestures involving the Dock, menu bar, Control Center, Notification Center, Stage Manager strip and Campo. Actual gesture arbitration was not exercised. | **Potential own-interface gesture integration only; unproven.** The getter supplies a marker, not a command to disable gestures or target another app's window. |
+| centerHUD | All three queried centerHUD rectangles were empty on both attached displays, VG27A and INSIGNIA-TV. | **No useful extra avoidance region here.** It could merit testing on another supported display configuration before changing island placement. |
+| Newly functional content-intersector implementation | A generated 64×64 image with a 16×16 opaque square correctly produced an inside hit and an outside miss. The empty-image control missed; saving/loading the structure preserved the answers. Eight entry points were exercised. | **A working local image-mask tool.** It could support complex shape detection, but no current OmniWM need or advantage over its existing geometry code was demonstrated. It does not accept a foreign window to manipulate. |
+
+The window controls were meaningful: an owner-side width change was observed and restored; a normal color change altered captured pixels and restoring the color reproduced the original pixel hash. Failed earlier calibration attempts are preserved and are not counted as API results. The successful fixture used the `AXHelpTag` accessibility role so OmniWM's existing unconditional exclusion would leave it alone. This limits generalization to ordinary managed application windows.
+
+The touch reply needs a specific qualification: its NDR header was zero, so the generic reply validator **remained false**. A separate 26C5035r interpretation uses the receiver's actual native-word writes; the code leaves NDR unwritten on valid success/denial paths. The original observation and this separate analysis are both retained. [Reply analysis](live-evidence/sol/probes/touch-reply-analysis.json), lines 1–37.
+
+## The downloaded report
+
+The [assessment](live-evidence/sol/report-opportunities/REPORT.md) checks the supplied September report against today's source and SDK. Three ideas remain conditional opportunities: named Siri/Shortcuts actions through App Intents, adaptive corners for OmniWM-owned preview surfaces, and disposable macOS VM test tooling. **These are older platform opportunities, not APIs newly added by this update.**
+
+Two recommendations are already covered: OmniWM uses per-display display links and actual timestamps, and it already samples/adapts foreign-window border corners. The report alone establishes no need for a new scheduler, compatibility abstraction or window engine. No production change is recommended from these API tests alone.
+
+## Review and remaining limits
+
+Claude was contacted through the existing shared session, but its service rejected the new review request with a session-level safeguards error before a technical reply. No retry, replacement Claude session or model change was made. **Claude did not approve this live-test phase.** One independent Codex reviewer checked the callable contracts, probe sources, observation controls and interpretations; factual helpers supplied bounded consumer traces and source/SDK mapping.
+
+The nine new CARenderUpdate gain-map functions were analyzed but not directly exercised with a real render-update object. A real allocator exists, but its opaque context, timestamp and option contracts were not established; a fabricated/default pointer would not be a valid test. [Lifecycle evidence](live-evidence/sol/live-consumer/render-update-lifecycle.md). The new centerHUD privacy-location enum constructor was not executed; the live observations used client geometry queries.
+
+No physical touch input, actual edge-swipe suppression, camera/microphone activation, hardware gain-map scanout, performance, energy or new foreign-window authority was demonstrated. These limits are not evidence that SIP must be disabled. Sources, exact per-run inputs, optimized executables, screenshots, failed diagnostics and hashes are retained in [live evidence](live-evidence/README.md). Final archive checks and review outcomes are retained in the [shared task](../../../../SharedMemory/tasks/20261104-macos-update-api-changes/README.md).

@@ -1,0 +1,235 @@
+image: SkyLight
+old: _SLSBinaryLogDClkDown @ 0x1826fb988 size 428
+new: _SLSBinaryLogDClkDown @ 0x1826fb988 size 428
+kind: data-layout token_delta: 1
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -49,5 +49,5 @@
+ 540006c6
+ 528fffed
+-fd423581
++fd424581
+ 5290000c
+ d2f81c0e
+
+== 26B5112a disassembly (extracted Binaries/SkyLight) ==
+00000001826fb988 <_SLSBinaryLogDClkDown>:
+1826fb988:     	pacibsp
+1826fb98c:     	sub	sp, sp, #0x40
+1826fb990:     	stp	x20, x19, [sp, #0x20]
+1826fb994:     	stp	x29, x30, [sp, #0x30]
+1826fb998:     	add	x29, sp, #0x30
+1826fb99c:     	adrp	x8, 0x1e01c8000 <_objc_msgSend$zeroingContainer+0x5d4c9780>
+1826fb9a0:     	ldr	x8, [x8, #0x8a8]
+1826fb9a4:     	ldr	x8, [x8]
+1826fb9a8:     	str	x8, [sp, #0x18]
+1826fb9ac:     	adrp	x8, 0x1eb12d000 <__ZL16gCIDNamePIDCache+0x2d60>
+1826fb9b0:     	ldrb	w8, [x8, #0x6a4]
+1826fb9b4:     	cmp	w8, #0x1
+1826fb9b8:     	b.ne	0x1826fbaf8 <_SLSBinaryLogDClkDown+0x170>
+1826fb9bc:     	orr	w8, w0, #0x2
+1826fb9c0:     	cmp	w4, #0x0
+1826fb9c4:     	csel	w8, w8, w0, ne
+1826fb9c8:     	orr	w9, w8, #0x4
+1826fb9cc:     	cmp	w5, #0x0
+1826fb9d0:     	csel	w8, w9, w8, ne
+1826fb9d4:     	orr	w9, w8, #0x8
+1826fb9d8:     	cmp	w6, #0x0
+1826fb9dc:     	csel	w8, w9, w8, ne
+1826fb9e0:     	mov	w10, #-0x1              ; =-1
+1826fb9e4:     	cmp	x2, x10
+1826fb9e8:     	csel	x9, x2, x10, lo
+1826fb9ec:     	cmp	x3, x10
+1826fb9f0:     	csel	x10, x3, x10, lo
+1826fb9f4:     	fmov	d2, #10.00000000
+1826fb9f8:     	fmul	d0, d0, d2
+1826fb9fc:     	fcmp	d0, d0
+1826fba00:     	adrp	x12, 0x182c2b000 <_type_layout_string 7PKGCore24WindowInteractionSessionC11OutputEventO23CommitDragMovementStateV+0x30>
+1826fba04:     	b.vs	0x1826fbb24 <_SLSBinaryLogDClkDown+0x19c>
+1826fba08:     	ldr	d3, [x12, #0x468]
+1826fba0c:     	fcmp	d0, d3
+1826fba10:     	b.ge	0x1826fba40 <_SLSBinaryLogDClkDown+0xb8>
+1826fba14:     	mov	x11, #-0x3f20000000000000 ; =-4548635623644200960
+1826fba18:     	fmov	d3, x11
+1826fba1c:     	fcmp	d0, d3
+1826fba20:     	b.ls	0x1826fba48 <_SLSBinaryLogDClkDown+0xc0>
+1826fba24:     	fcmp	d0, #0.0
+1826fba28:     	fmov	d3, #-0.50000000
+1826fba2c:     	fmov	d4, #0.50000000
+1826fba30:     	fcsel	d3, d4, d3, ge
+1826fba34:     	fadd	d0, d0, d3
+1826fba38:     	fcvtzs	w11, d0
+1826fba3c:     	b	0x1826fba4c <_SLSBinaryLogDClkDown+0xc4>
+1826fba40:     	mov	w11, #0x7fff            ; =32767
+1826fba44:     	b	0x1826fba4c <_SLSBinaryLogDClkDown+0xc4>
+1826fba48:     	mov	w11, #0x8000            ; =32768
+1826fba4c:     	fmul	d0, d1, d2
+1826fba50:     	fcmp	d0, d0
+1826fba54:     	b.vs	0x1826fbb2c <_SLSBinaryLogDClkDown+0x1a4>
+1826fba58:     	mov	w13, #0x7fff            ; =32767
+1826fba5c:     	ldr	d1, [x12, #0x468]
+1826fba60:     	mov	w12, #0x8000            ; =32768
+1826fba64:     	mov	x14, #-0x3f20000000000000 ; =-4548635623644200960
+1826fba68:     	fmov	d2, x14
+1826fba6c:     	fcmp	d0, #0.0
+1826fba70:     	fmov	d3, #-0.50000000
+1826fba74:     	fmov	d4, #0.50000000
+1826fba78:     	fcsel	d3, d4, d3, ge
+1826fba7c:     	fadd	d3, d0, d3
+1826fba80:     	fcvtzs	w14, d3
+1826fba84:     	fcmp	d0, d2
+1826fba88:     	csel	w12, w12, w14, ls
+1826fba8c:     	fcmp	d0, d1
+1826fba90:     	csel	w12, w13, w12, ge
+1826fba94:     	mov	w13, #0xa               ; =10
+1826fba98:     	strb	w13, [sp, #0x9]
+1826fba9c:     	strb	w8, [sp, #0xa]
+1826fbaa0:     	strb	w1, [sp, #0xb]
+1826fbaa4:     	stp	w9, w10, [sp, #0xc]
+1826fbaa8:     	sturh	w11, [sp, #0x14]
+1826fbaac:     	sturh	w12, [sp, #0x16]
+1826fbab0:     	adrp	x19, 0x1eb127000 <__ZZL41getHIDDisplayIOReportingActivateSymbolLocvE3ptr.0>
+1826fbab4:     	add	x19, x19, #0x90
+1826fbab8:     	mov	x0, x19
+1826fbabc:     	bl	0x18806ebf0 <_objc_msgSend$zeroingContainer+0x5370370>
+1826fbac0:     	bl	0x188076b50 <_objc_msgSend$zeroingContainer+0x53782d0>
+1826fbac4:     	mov	x20, x0
+1826fbac8:     	str	xzr, [sp]
+1826fbacc:     	mov	x1, sp
+1826fbad0:     	mov	x0, #0x0                ; =0
+1826fbad4:     	bl	0x188080f10 <_objc_msgSend$zeroingContainer+0x5382690>
+1826fbad8:     	ldrh	w3, [sp]
+1826fbadc:     	add	x0, sp, #0x9
+1826fbae0:     	mov	w1, #0xf                ; =15
+1826fbae4:     	mov	x2, x20
+1826fbae8:     	mov	w4, #0x80               ; =128
+1826fbaec:     	bl	0x1826fb7bc <__ZL16batch_add_markerPKhhyth>
+1826fbaf0:     	mov	x0, x19
+1826fbaf4:     	bl	0x18806c600 <_objc_msgSend$zeroingContainer+0x536dd80>
+1826fbaf8:     	ldr	x8, [sp, #0x18]
+1826fbafc:     	adrp	x9, 0x1e01c8000 <_objc_msgSend$zeroingContainer+0x5d4c9780>
+1826fbb00:     	ldr	x9, [x9, #0x8a8]
+1826fbb04:     	ldr	x9, [x9]
+1826fbb08:     	cmp	x9, x8
+1826fbb0c:     	b.ne	0x1826fbb20 <_SLSBinaryLogDClkDown+0x198>
+1826fbb10:     	ldp	x29, x30, [sp, #0x30]
+1826fbb14:     	ldp	x20, x19, [sp, #0x20]
+1826fbb18:     	add	sp, sp, #0x40
+1826fbb1c:     	retab
+1826fbb20:     	bl	0x18806c140 <_objc_msgSend$zeroingContainer+0x536d8c0>
+1826fbb24:     	mov	w11, #0x0               ; =0
+1826fbb28:     	b	0x1826fba4c <_SLSBinaryLogDClkDown+0xc4>
+1826fbb2c:     	mov	w12, #0x0               ; =0
+1826fbb30:     	b	0x1826fba94 <_SLSBinaryLogDClkDown+0x10c>
+
+== 26B118 disassembly (extracted Binaries/SkyLight) ==
+00000001826fb988 <_SLSBinaryLogDClkDown>:
+1826fb988:     	pacibsp
+1826fb98c:     	sub	sp, sp, #0x40
+1826fb990:     	stp	x20, x19, [sp, #0x20]
+1826fb994:     	stp	x29, x30, [sp, #0x30]
+1826fb998:     	add	x29, sp, #0x30
+1826fb99c:     	adrp	x8, 0x1e01c4000 <_objc_msgSend$zeroingContainer+0x5d4c5760>
+1826fb9a0:     	ldr	x8, [x8, #0x920]
+1826fb9a4:     	ldr	x8, [x8]
+1826fb9a8:     	str	x8, [sp, #0x18]
+1826fb9ac:     	adrp	x8, 0x1eb131000 <__ZL16gCIDNamePIDCache+0x2d60>
+1826fb9b0:     	ldrb	w8, [x8, #0x6a4]
+1826fb9b4:     	cmp	w8, #0x1
+1826fb9b8:     	b.ne	0x1826fbaf8 <_SLSBinaryLogDClkDown+0x170>
+1826fb9bc:     	orr	w8, w0, #0x2
+1826fb9c0:     	cmp	w4, #0x0
+1826fb9c4:     	csel	w8, w8, w0, ne
+1826fb9c8:     	orr	w9, w8, #0x4
+1826fb9cc:     	cmp	w5, #0x0
+1826fb9d0:     	csel	w8, w9, w8, ne
+1826fb9d4:     	orr	w9, w8, #0x8
+1826fb9d8:     	cmp	w6, #0x0
+1826fb9dc:     	csel	w8, w9, w8, ne
+1826fb9e0:     	mov	w10, #-0x1              ; =-1
+1826fb9e4:     	cmp	x2, x10
+1826fb9e8:     	csel	x9, x2, x10, lo
+1826fb9ec:     	cmp	x3, x10
+1826fb9f0:     	csel	x10, x3, x10, lo
+1826fb9f4:     	fmov	d2, #10.00000000
+1826fb9f8:     	fmul	d0, d0, d2
+1826fb9fc:     	fcmp	d0, d0
+1826fba00:     	adrp	x12, 0x182c2b000 <_type_layout_string 7PKGCore24WindowInteractionSessionC11OutputEventO23CommitDragMovementStateV+0x10>
+1826fba04:     	b.vs	0x1826fbb24 <_SLSBinaryLogDClkDown+0x19c>
+1826fba08:     	ldr	d3, [x12, #0x488]
+1826fba0c:     	fcmp	d0, d3
+1826fba10:     	b.ge	0x1826fba40 <_SLSBinaryLogDClkDown+0xb8>
+1826fba14:     	mov	x11, #-0x3f20000000000000 ; =-4548635623644200960
+1826fba18:     	fmov	d3, x11
+1826fba1c:     	fcmp	d0, d3
+1826fba20:     	b.ls	0x1826fba48 <_SLSBinaryLogDClkDown+0xc0>
+1826fba24:     	fcmp	d0, #0.0
+1826fba28:     	fmov	d3, #-0.50000000
+1826fba2c:     	fmov	d4, #0.50000000
+1826fba30:     	fcsel	d3, d4, d3, ge
+1826fba34:     	fadd	d0, d0, d3
+1826fba38:     	fcvtzs	w11, d0
+1826fba3c:     	b	0x1826fba4c <_SLSBinaryLogDClkDown+0xc4>
+1826fba40:     	mov	w11, #0x7fff            ; =32767
+1826fba44:     	b	0x1826fba4c <_SLSBinaryLogDClkDown+0xc4>
+1826fba48:     	mov	w11, #0x8000            ; =32768
+1826fba4c:     	fmul	d0, d1, d2
+1826fba50:     	fcmp	d0, d0
+1826fba54:     	b.vs	0x1826fbb2c <_SLSBinaryLogDClkDown+0x1a4>
+1826fba58:     	mov	w13, #0x7fff            ; =32767
+1826fba5c:     	ldr	d1, [x12, #0x488]
+1826fba60:     	mov	w12, #0x8000            ; =32768
+1826fba64:     	mov	x14, #-0x3f20000000000000 ; =-4548635623644200960
+1826fba68:     	fmov	d2, x14
+1826fba6c:     	fcmp	d0, #0.0
+1826fba70:     	fmov	d3, #-0.50000000
+1826fba74:     	fmov	d4, #0.50000000
+1826fba78:     	fcsel	d3, d4, d3, ge
+1826fba7c:     	fadd	d3, d0, d3
+1826fba80:     	fcvtzs	w14, d3
+1826fba84:     	fcmp	d0, d2
+1826fba88:     	csel	w12, w12, w14, ls
+1826fba8c:     	fcmp	d0, d1
+1826fba90:     	csel	w12, w13, w12, ge
+1826fba94:     	mov	w13, #0xa               ; =10
+1826fba98:     	strb	w13, [sp, #0x9]
+1826fba9c:     	strb	w8, [sp, #0xa]
+1826fbaa0:     	strb	w1, [sp, #0xb]
+1826fbaa4:     	stp	w9, w10, [sp, #0xc]
+1826fbaa8:     	sturh	w11, [sp, #0x14]
+1826fbaac:     	sturh	w12, [sp, #0x16]
+1826fbab0:     	adrp	x19, 0x1eb12b000 <__ZZL41getHIDDisplayIOReportingActivateSymbolLocvE3ptr.0>
+1826fbab4:     	add	x19, x19, #0x90
+1826fbab8:     	mov	x0, x19
+1826fbabc:     	bl	0x18806ebf0 <_objc_msgSend$zeroingContainer+0x5370350>
+1826fbac0:     	bl	0x188076b50 <_objc_msgSend$zeroingContainer+0x53782b0>
+1826fbac4:     	mov	x20, x0
+1826fbac8:     	str	xzr, [sp]
+1826fbacc:     	mov	x1, sp
+1826fbad0:     	mov	x0, #0x0                ; =0
+1826fbad4:     	bl	0x188080f10 <_objc_msgSend$zeroingContainer+0x5382670>
+1826fbad8:     	ldrh	w3, [sp]
+1826fbadc:     	add	x0, sp, #0x9
+1826fbae0:     	mov	w1, #0xf                ; =15
+1826fbae4:     	mov	x2, x20
+1826fbae8:     	mov	w4, #0x80               ; =128
+1826fbaec:     	bl	0x1826fb7bc <__ZL16batch_add_markerPKhhyth>
+1826fbaf0:     	mov	x0, x19
+1826fbaf4:     	bl	0x18806c600 <_objc_msgSend$zeroingContainer+0x536dd60>
+1826fbaf8:     	ldr	x8, [sp, #0x18]
+1826fbafc:     	adrp	x9, 0x1e01c4000 <_objc_msgSend$zeroingContainer+0x5d4c5760>
+1826fbb00:     	ldr	x9, [x9, #0x920]
+1826fbb04:     	ldr	x9, [x9]
+1826fbb08:     	cmp	x9, x8
+1826fbb0c:     	b.ne	0x1826fbb20 <_SLSBinaryLogDClkDown+0x198>
+1826fbb10:     	ldp	x29, x30, [sp, #0x30]
+1826fbb14:     	ldp	x20, x19, [sp, #0x20]
+1826fbb18:     	add	sp, sp, #0x40
+1826fbb1c:     	retab
+1826fbb20:     	bl	0x18806c140 <_objc_msgSend$zeroingContainer+0x536d8a0>
+1826fbb24:     	mov	w11, #0x0               ; =0
+1826fbb28:     	b	0x1826fba4c <_SLSBinaryLogDClkDown+0xc4>
+1826fbb2c:     	mov	w12, #0x0               ; =0
+1826fbb30:     	b	0x1826fba94 <_SLSBinaryLogDClkDown+0x10c>

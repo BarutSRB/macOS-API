@@ -1,0 +1,373 @@
+image: SkyLight
+old: _CGSWindowRemoveSurface @ 0x1829983a8 size 704
+new: _CGSWindowRemoveSurface @ 0x1829983a8 size 704
+kind: data-layout token_delta: 1
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -166,5 +166,5 @@
+ aa0003f3
+ b4000077
+-f947dac0
++f947aac0
+ ["BL", ["UNRESOLVED"]]
+ aa1303e0
+
+== 26B5112a disassembly (extracted Binaries/SkyLight) ==
+00000001829983a8 <_CGSWindowRemoveSurface>:
+1829983a8:     	pacibsp
+1829983ac:     	sub	sp, sp, #0x50
+1829983b0:     	stp	x24, x23, [sp, #0x10]
+1829983b4:     	stp	x22, x21, [sp, #0x20]
+1829983b8:     	stp	x20, x19, [sp, #0x30]
+1829983bc:     	stp	x29, x30, [sp, #0x40]
+1829983c0:     	add	x29, sp, #0x40
+1829983c4:     	adrp	x8, 0x1e01c8000 <_objc_msgSend$zeroingContainer+0x5d4c9780>
+1829983c8:     	ldr	x8, [x8, #0x8a8]
+1829983cc:     	ldr	x8, [x8]
+1829983d0:     	str	x8, [sp, #0x8]
+1829983d4:     	cbz	x0, 0x182998614 <_CGSWindowRemoveSurface+0x26c>
+1829983d8:     	mov	x20, x1
+1829983dc:     	ldr	x19, [x0, #0x78]
+1829983e0:     	str	w1, [sp, #0x4]
+1829983e4:     	add	x2, sp, #0x4
+1829983e8:     	mov	x0, x19
+1829983ec:     	bl	0x1826abc80 <__ZZNSt3__112__hash_tableINS_17__hash_value_typeIj10CGSSurfaceEENS_22__unordered_map_hasherIjNS_4pairIKjS2_EENS_4hashIjEENS_8equal_toIjEEEENS_21__unordered_map_equalIjS7_SB_S9_EENS_9allocatorIS7_EEE16__emplace_uniqueB9nqn220106IJRKNS_21piecewise_construct_tENS_5tupleIJRS6_EEENSM_IJEEEEEENS5_INS_15__hash_iteratorIPNS_11__hash_nodeIS3_PvEEEEbEEDpOT_ENKUlSN_SL_OSO_OSP_E_clESN_SL_S10_S11_>
+1829983f0:     	ldr	x23, [x0, #0x40]
+1829983f4:     	adrp	x22, 0x1e0175000 <_objc_msgSend$zeroingContainer+0x5d476780>
+1829983f8:     	cbz	x23, 0x182998410 <_CGSWindowRemoveSurface+0x68>
+1829983fc:     	ldr	x0, [x22, #0xfb0]
+182998400:     	bl	0x188017f70 <_objc_msgSend$zeroingContainer+0x53196f0>
+182998404:     	ldr	x0, [x22, #0xfb0]
+182998408:     	mov	w2, #0x1                ; =1
+18299840c:     	bl	0x18801bee0 <_objc_msgSend$zeroingContainer+0x531d660>
+182998410:     	add	x2, sp, #0x4
+182998414:     	mov	x0, x19
+182998418:     	mov	x1, x20
+18299841c:     	bl	0x1826abc80 <__ZZNSt3__112__hash_tableINS_17__hash_value_typeIj10CGSSurfaceEENS_22__unordered_map_hasherIjNS_4pairIKjS2_EENS_4hashIjEENS_8equal_toIjEEEENS_21__unordered_map_equalIjS7_SB_S9_EENS_9allocatorIS7_EEE16__emplace_uniqueB9nqn220106IJRKNS_21piecewise_construct_tENS_5tupleIJRS6_EEENSM_IJEEEEEENS5_INS_15__hash_iteratorIPNS_11__hash_nodeIS3_PvEEEEbEEDpOT_ENKUlSN_SL_OSO_OSP_E_clESN_SL_S10_S11_>
+182998420:     	ldr	x0, [x0, #0x40]
+182998424:     	bl	0x18801b2e0 <_objc_msgSend$zeroingContainer+0x531ca60>
+182998428:     	add	x2, sp, #0x4
+18299842c:     	mov	x0, x19
+182998430:     	mov	x1, x20
+182998434:     	bl	0x1826abc80 <__ZZNSt3__112__hash_tableINS_17__hash_value_typeIj10CGSSurfaceEENS_22__unordered_map_hasherIjNS_4pairIKjS2_EENS_4hashIjEENS_8equal_toIjEEEENS_21__unordered_map_equalIjS7_SB_S9_EENS_9allocatorIS7_EEE16__emplace_uniqueB9nqn220106IJRKNS_21piecewise_construct_tENS_5tupleIJRS6_EEENSM_IJEEEEEENS5_INS_15__hash_iteratorIPNS_11__hash_nodeIS3_PvEEEEbEEDpOT_ENKUlSN_SL_OSO_OSP_E_clESN_SL_S10_S11_>
+182998438:     	ldr	x0, [x0, #0x40]
+18299843c:     	bl	0x18806ead0 <_objc_msgSend$zeroingContainer+0x5370250>
+182998440:     	adrp	x0, 0x182c8a000 <__ZL26hid_usb_apple_2_adb_keymap+0x3cf80>
+182998444:     	add	x0, x0, #0x7e9
+182998448:     	adrp	x1, 0x182c8a000 <__ZL26hid_usb_apple_2_adb_keymap+0x3cf80>
+18299844c:     	add	x1, x1, #0x7f6
+182998450:     	bl	0x188075f30 <_objc_msgSend$zeroingContainer+0x53776b0>
+182998454:     	cbz	w0, 0x1829984a4 <_CGSWindowRemoveSurface+0xfc>
+182998458:     	add	x2, sp, #0x4
+18299845c:     	mov	x0, x19
+182998460:     	mov	x1, x20
+182998464:     	bl	0x1826abc80 <__ZZNSt3__112__hash_tableINS_17__hash_value_typeIj10CGSSurfaceEENS_22__unordered_map_hasherIjNS_4pairIKjS2_EENS_4hashIjEENS_8equal_toIjEEEENS_21__unordered_map_equalIjS7_SB_S9_EENS_9allocatorIS7_EEE16__emplace_uniqueB9nqn220106IJRKNS_21piecewise_construct_tENS_5tupleIJRS6_EEENSM_IJEEEEEENS5_INS_15__hash_iteratorIPNS_11__hash_nodeIS3_PvEEEEbEEDpOT_ENKUlSN_SL_OSO_OSP_E_clESN_SL_S10_S11_>
+182998468:     	ldr	x8, [x0, #0x60]
+18299846c:     	cbz	x8, 0x1829984a4 <_CGSWindowRemoveSurface+0xfc>
+182998470:     	add	x2, sp, #0x4
+182998474:     	mov	x0, x19
+182998478:     	mov	x1, x20
+18299847c:     	bl	0x1826abc80 <__ZZNSt3__112__hash_tableINS_17__hash_value_typeIj10CGSSurfaceEENS_22__unordered_map_hasherIjNS_4pairIKjS2_EENS_4hashIjEENS_8equal_toIjEEEENS_21__unordered_map_equalIjS7_SB_S9_EENS_9allocatorIS7_EEE16__emplace_uniqueB9nqn220106IJRKNS_21piecewise_construct_tENS_5tupleIJRS6_EEENSM_IJEEEEEENS5_INS_15__hash_iteratorIPNS_11__hash_nodeIS3_PvEEEEbEEDpOT_ENKUlSN_SL_OSO_OSP_E_clESN_SL_S10_S11_>
+182998480:     	ldr	x0, [x0, #0x60]
+182998484:     	cbz	x0, 0x182998490 <_CGSWindowRemoveSurface+0xe8>
+182998488:     	bl	0x18291d254 <__ZN23SLSOpenGLShimmedSurfaceD1Ev>
+18299848c:     	bl	0x188080870 <_objc_msgSend$zeroingContainer+0x5381ff0>
+182998490:     	add	x2, sp, #0x4
+182998494:     	mov	x0, x19
+182998498:     	mov	x1, x20
+18299849c:     	bl	0x1826abc80 <__ZZNSt3__112__hash_tableINS_17__hash_value_typeIj10CGSSurfaceEENS_22__unordered_map_hasherIjNS_4pairIKjS2_EENS_4hashIjEENS_8equal_toIjEEEENS_21__unordered_map_equalIjS7_SB_S9_EENS_9allocatorIS7_EEE16__emplace_uniqueB9nqn220106IJRKNS_21piecewise_construct_tENS_5tupleIJRS6_EEENSM_IJEEEEEENS5_INS_15__hash_iteratorIPNS_11__hash_nodeIS3_PvEEEEbEEDpOT_ENKUlSN_SL_OSO_OSP_E_clESN_SL_S10_S11_>
+1829984a0:     	str	xzr, [x0, #0x60]
+1829984a4:     	bl	0x18269e8f4 <__ZL22get_cacheable_surfacesv>
+1829984a8:     	mov	x1, x20
+1829984ac:     	bl	0x1826ab748 <__ZNSt3__16__treeIjNS_4lessIjEENS_9allocatorIjEEE14__erase_uniqueIjEEmRKT_>
+1829984b0:     	mov	x0, x19
+1829984b4:     	mov	x1, x20
+1829984b8:     	bl	0x1826ac280 <__ZNSt3__112__hash_tableIjNS_4hashIjEENS_8equal_toIjEENS_9allocatorIjEEE4findIjEENS_15__hash_iteratorIPNS_11__hash_nodeIjPvEEEERKT_>
+1829984bc:     	cbz	x0, 0x1829985c8 <_CGSWindowRemoveSurface+0x220>
+1829984c0:     	ldr	x9, [x19, #0x8]
+1829984c4:     	ldr	x8, [x0, #0x8]
+1829984c8:     	sub	x12, x9, #0x1
+1829984cc:     	tst	x9, x12
+1829984d0:     	b.eq	0x1829984e8 <_CGSWindowRemoveSurface+0x140>
+1829984d4:     	udiv	x10, x8, x9
+1829984d8:     	msub	x10, x10, x9, x8
+1829984dc:     	cmp	x8, x9
+1829984e0:     	csel	x10, x8, x10, lo
+1829984e4:     	b	0x1829984ec <_CGSWindowRemoveSurface+0x144>
+1829984e8:     	and	x10, x12, x8
+1829984ec:     	ldr	x11, [x19]
+1829984f0:     	ldr	x13, [x11, x10, lsl #3]
+1829984f4:     	mov	x8, x13
+1829984f8:     	ldr	x13, [x13]
+1829984fc:     	cmp	x13, x0
+182998500:     	b.ne	0x1829984f4 <_CGSWindowRemoveSurface+0x14c>
+182998504:     	add	x13, x19, #0x10
+182998508:     	cmp	x8, x13
+18299850c:     	b.eq	0x18299853c <_CGSWindowRemoveSurface+0x194>
+182998510:     	ldr	x13, [x8, #0x8]
+182998514:     	tst	x9, x12
+182998518:     	b.eq	0x182998530 <_CGSWindowRemoveSurface+0x188>
+18299851c:     	udiv	x14, x13, x9
+182998520:     	msub	x14, x14, x9, x13
+182998524:     	cmp	x13, x9
+182998528:     	csel	x13, x13, x14, lo
+18299852c:     	b	0x182998534 <_CGSWindowRemoveSurface+0x18c>
+182998530:     	and	x13, x13, x12
+182998534:     	cmp	x13, x10
+182998538:     	b.eq	0x182998574 <_CGSWindowRemoveSurface+0x1cc>
+18299853c:     	ldr	x13, [x0]
+182998540:     	cbz	x13, 0x182998570 <_CGSWindowRemoveSurface+0x1c8>
+182998544:     	ldr	x13, [x13, #0x8]
+182998548:     	tst	x9, x12
+18299854c:     	b.eq	0x182998564 <_CGSWindowRemoveSurface+0x1bc>
+182998550:     	udiv	x14, x13, x9
+182998554:     	msub	x14, x14, x9, x13
+182998558:     	cmp	x13, x9
+18299855c:     	csel	x13, x13, x14, lo
+182998560:     	b	0x182998568 <_CGSWindowRemoveSurface+0x1c0>
+182998564:     	and	x13, x13, x12
+182998568:     	cmp	x13, x10
+18299856c:     	b.eq	0x182998574 <_CGSWindowRemoveSurface+0x1cc>
+182998570:     	str	xzr, [x11, x10, lsl #3]
+182998574:     	ldr	x13, [x0]
+182998578:     	cbz	x13, 0x1829985b0 <_CGSWindowRemoveSurface+0x208>
+18299857c:     	ldr	x14, [x13, #0x8]
+182998580:     	tst	x9, x12
+182998584:     	b.eq	0x18299859c <_CGSWindowRemoveSurface+0x1f4>
+182998588:     	udiv	x12, x14, x9
+18299858c:     	msub	x12, x12, x9, x14
+182998590:     	cmp	x14, x9
+182998594:     	csel	x9, x14, x12, lo
+182998598:     	b	0x1829985a0 <_CGSWindowRemoveSurface+0x1f8>
+18299859c:     	and	x9, x14, x12
+1829985a0:     	cmp	x9, x10
+1829985a4:     	b.eq	0x1829985b0 <_CGSWindowRemoveSurface+0x208>
+1829985a8:     	str	x8, [x11, x9, lsl #3]
+1829985ac:     	ldr	x13, [x0]
+1829985b0:     	str	x13, [x8]
+1829985b4:     	str	xzr, [x0]
+1829985b8:     	ldr	x8, [x19, #0x18]
+1829985bc:     	sub	x8, x8, #0x1
+1829985c0:     	str	x8, [x19, #0x18]
+1829985c4:     	bl	0x188080870 <_objc_msgSend$zeroingContainer+0x5381ff0>
+1829985c8:     	ldp	x0, x1, [x19, #0x28]
+1829985cc:     	add	x2, sp, #0x4
+1829985d0:     	bl	0x1826ab180 <__ZNSt3__16removeB9nqn220106INS_11__wrap_iterIPjEEjEET_S4_S4_RKT0_>
+1829985d4:     	ldr	x8, [x19, #0x30]
+1829985d8:     	subs	x9, x8, x0
+1829985dc:     	b.eq	0x182998608 <_CGSWindowRemoveSurface+0x260>
+1829985e0:     	ldr	x10, [x19, #0x28]
+1829985e4:     	sub	x11, x0, x10
+1829985e8:     	add	x20, x10, x11
+1829985ec:     	add	x1, x20, x9
+1829985f0:     	sub	x21, x8, x1
+1829985f4:     	mov	x0, x20
+1829985f8:     	mov	x2, x21
+1829985fc:     	bl	0x18806c560 <_objc_msgSend$zeroingContainer+0x536dce0>
+182998600:     	add	x8, x20, x21
+182998604:     	str	x8, [x19, #0x30]
+182998608:     	cbz	x23, 0x182998614 <_CGSWindowRemoveSurface+0x26c>
+18299860c:     	ldr	x0, [x22, #0xfb0]
+182998610:     	bl	0x1880183e0 <_objc_msgSend$zeroingContainer+0x5319b60>
+182998614:     	ldr	x8, [sp, #0x8]
+182998618:     	adrp	x9, 0x1e01c8000 <_objc_msgSend$zeroingContainer+0x5d4c9780>
+18299861c:     	ldr	x9, [x9, #0x8a8]
+182998620:     	ldr	x9, [x9]
+182998624:     	cmp	x9, x8
+182998628:     	b.ne	0x182998644 <_CGSWindowRemoveSurface+0x29c>
+18299862c:     	ldp	x29, x30, [sp, #0x40]
+182998630:     	ldp	x20, x19, [sp, #0x30]
+182998634:     	ldp	x22, x21, [sp, #0x20]
+182998638:     	ldp	x24, x23, [sp, #0x10]
+18299863c:     	add	sp, sp, #0x50
+182998640:     	retab
+182998644:     	bl	0x18806c140 <_objc_msgSend$zeroingContainer+0x536d8c0>
+182998648:     	mov	x19, x0
+18299864c:     	b	0x182998660 <_CGSWindowRemoveSurface+0x2b8>
+182998650:     	mov	x19, x0
+182998654:     	cbz	x23, 0x182998660 <_CGSWindowRemoveSurface+0x2b8>
+182998658:     	ldr	x0, [x22, #0xfb0]
+18299865c:     	bl	0x1880183e0 <_objc_msgSend$zeroingContainer+0x5319b60>
+182998660:     	mov	x0, x19
+182998664:     	bl	0x18806c090 <_objc_msgSend$zeroingContainer+0x536d810>
+
+== 26B118 disassembly (extracted Binaries/SkyLight) ==
+00000001829983a8 <_CGSWindowRemoveSurface>:
+1829983a8:     	pacibsp
+1829983ac:     	sub	sp, sp, #0x50
+1829983b0:     	stp	x24, x23, [sp, #0x10]
+1829983b4:     	stp	x22, x21, [sp, #0x20]
+1829983b8:     	stp	x20, x19, [sp, #0x30]
+1829983bc:     	stp	x29, x30, [sp, #0x40]
+1829983c0:     	add	x29, sp, #0x40
+1829983c4:     	adrp	x8, 0x1e01c4000 <_objc_msgSend$zeroingContainer+0x5d4c5760>
+1829983c8:     	ldr	x8, [x8, #0x920]
+1829983cc:     	ldr	x8, [x8]
+1829983d0:     	str	x8, [sp, #0x8]
+1829983d4:     	cbz	x0, 0x182998614 <_CGSWindowRemoveSurface+0x26c>
+1829983d8:     	mov	x20, x1
+1829983dc:     	ldr	x19, [x0, #0x78]
+1829983e0:     	str	w1, [sp, #0x4]
+1829983e4:     	add	x2, sp, #0x4
+1829983e8:     	mov	x0, x19
+1829983ec:     	bl	0x1826abc80 <__ZZNSt3__112__hash_tableINS_17__hash_value_typeIj10CGSSurfaceEENS_22__unordered_map_hasherIjNS_4pairIKjS2_EENS_4hashIjEENS_8equal_toIjEEEENS_21__unordered_map_equalIjS7_SB_S9_EENS_9allocatorIS7_EEE16__emplace_uniqueB9nqn220106IJRKNS_21piecewise_construct_tENS_5tupleIJRS6_EEENSM_IJEEEEEENS5_INS_15__hash_iteratorIPNS_11__hash_nodeIS3_PvEEEEbEEDpOT_ENKUlSN_SL_OSO_OSP_E_clESN_SL_S10_S11_>
+1829983f0:     	ldr	x23, [x0, #0x40]
+1829983f4:     	adrp	x22, 0x1e0171000 <_objc_msgSend$zeroingContainer+0x5d472760>
+1829983f8:     	cbz	x23, 0x182998410 <_CGSWindowRemoveSurface+0x68>
+1829983fc:     	ldr	x0, [x22, #0xf50]
+182998400:     	bl	0x188017f70 <_objc_msgSend$zeroingContainer+0x53196d0>
+182998404:     	ldr	x0, [x22, #0xf50]
+182998408:     	mov	w2, #0x1                ; =1
+18299840c:     	bl	0x18801bee0 <_objc_msgSend$zeroingContainer+0x531d640>
+182998410:     	add	x2, sp, #0x4
+182998414:     	mov	x0, x19
+182998418:     	mov	x1, x20
+18299841c:     	bl	0x1826abc80 <__ZZNSt3__112__hash_tableINS_17__hash_value_typeIj10CGSSurfaceEENS_22__unordered_map_hasherIjNS_4pairIKjS2_EENS_4hashIjEENS_8equal_toIjEEEENS_21__unordered_map_equalIjS7_SB_S9_EENS_9allocatorIS7_EEE16__emplace_uniqueB9nqn220106IJRKNS_21piecewise_construct_tENS_5tupleIJRS6_EEENSM_IJEEEEEENS5_INS_15__hash_iteratorIPNS_11__hash_nodeIS3_PvEEEEbEEDpOT_ENKUlSN_SL_OSO_OSP_E_clESN_SL_S10_S11_>
+182998420:     	ldr	x0, [x0, #0x40]
+182998424:     	bl	0x18801b2e0 <_objc_msgSend$zeroingContainer+0x531ca40>
+182998428:     	add	x2, sp, #0x4
+18299842c:     	mov	x0, x19
+182998430:     	mov	x1, x20
+182998434:     	bl	0x1826abc80 <__ZZNSt3__112__hash_tableINS_17__hash_value_typeIj10CGSSurfaceEENS_22__unordered_map_hasherIjNS_4pairIKjS2_EENS_4hashIjEENS_8equal_toIjEEEENS_21__unordered_map_equalIjS7_SB_S9_EENS_9allocatorIS7_EEE16__emplace_uniqueB9nqn220106IJRKNS_21piecewise_construct_tENS_5tupleIJRS6_EEENSM_IJEEEEEENS5_INS_15__hash_iteratorIPNS_11__hash_nodeIS3_PvEEEEbEEDpOT_ENKUlSN_SL_OSO_OSP_E_clESN_SL_S10_S11_>
+182998438:     	ldr	x0, [x0, #0x40]
+18299843c:     	bl	0x18806ead0 <_objc_msgSend$zeroingContainer+0x5370230>
+182998440:     	adrp	x0, 0x182c8a000 <__ZL26hid_usb_apple_2_adb_keymap+0x3cf60>
+182998444:     	add	x0, x0, #0x809
+182998448:     	adrp	x1, 0x182c8a000 <__ZL26hid_usb_apple_2_adb_keymap+0x3cf60>
+18299844c:     	add	x1, x1, #0x816
+182998450:     	bl	0x188075f30 <_objc_msgSend$zeroingContainer+0x5377690>
+182998454:     	cbz	w0, 0x1829984a4 <_CGSWindowRemoveSurface+0xfc>
+182998458:     	add	x2, sp, #0x4
+18299845c:     	mov	x0, x19
+182998460:     	mov	x1, x20
+182998464:     	bl	0x1826abc80 <__ZZNSt3__112__hash_tableINS_17__hash_value_typeIj10CGSSurfaceEENS_22__unordered_map_hasherIjNS_4pairIKjS2_EENS_4hashIjEENS_8equal_toIjEEEENS_21__unordered_map_equalIjS7_SB_S9_EENS_9allocatorIS7_EEE16__emplace_uniqueB9nqn220106IJRKNS_21piecewise_construct_tENS_5tupleIJRS6_EEENSM_IJEEEEEENS5_INS_15__hash_iteratorIPNS_11__hash_nodeIS3_PvEEEEbEEDpOT_ENKUlSN_SL_OSO_OSP_E_clESN_SL_S10_S11_>
+182998468:     	ldr	x8, [x0, #0x60]
+18299846c:     	cbz	x8, 0x1829984a4 <_CGSWindowRemoveSurface+0xfc>
+182998470:     	add	x2, sp, #0x4
+182998474:     	mov	x0, x19
+182998478:     	mov	x1, x20
+18299847c:     	bl	0x1826abc80 <__ZZNSt3__112__hash_tableINS_17__hash_value_typeIj10CGSSurfaceEENS_22__unordered_map_hasherIjNS_4pairIKjS2_EENS_4hashIjEENS_8equal_toIjEEEENS_21__unordered_map_equalIjS7_SB_S9_EENS_9allocatorIS7_EEE16__emplace_uniqueB9nqn220106IJRKNS_21piecewise_construct_tENS_5tupleIJRS6_EEENSM_IJEEEEEENS5_INS_15__hash_iteratorIPNS_11__hash_nodeIS3_PvEEEEbEEDpOT_ENKUlSN_SL_OSO_OSP_E_clESN_SL_S10_S11_>
+182998480:     	ldr	x0, [x0, #0x60]
+182998484:     	cbz	x0, 0x182998490 <_CGSWindowRemoveSurface+0xe8>
+182998488:     	bl	0x18291d254 <__ZN23SLSOpenGLShimmedSurfaceD1Ev>
+18299848c:     	bl	0x188080870 <_objc_msgSend$zeroingContainer+0x5381fd0>
+182998490:     	add	x2, sp, #0x4
+182998494:     	mov	x0, x19
+182998498:     	mov	x1, x20
+18299849c:     	bl	0x1826abc80 <__ZZNSt3__112__hash_tableINS_17__hash_value_typeIj10CGSSurfaceEENS_22__unordered_map_hasherIjNS_4pairIKjS2_EENS_4hashIjEENS_8equal_toIjEEEENS_21__unordered_map_equalIjS7_SB_S9_EENS_9allocatorIS7_EEE16__emplace_uniqueB9nqn220106IJRKNS_21piecewise_construct_tENS_5tupleIJRS6_EEENSM_IJEEEEEENS5_INS_15__hash_iteratorIPNS_11__hash_nodeIS3_PvEEEEbEEDpOT_ENKUlSN_SL_OSO_OSP_E_clESN_SL_S10_S11_>
+1829984a0:     	str	xzr, [x0, #0x60]
+1829984a4:     	bl	0x18269e8f4 <__ZL22get_cacheable_surfacesv>
+1829984a8:     	mov	x1, x20
+1829984ac:     	bl	0x1826ab748 <__ZNSt3__16__treeIjNS_4lessIjEENS_9allocatorIjEEE14__erase_uniqueIjEEmRKT_>
+1829984b0:     	mov	x0, x19
+1829984b4:     	mov	x1, x20
+1829984b8:     	bl	0x1826ac280 <__ZNSt3__112__hash_tableIjNS_4hashIjEENS_8equal_toIjEENS_9allocatorIjEEE4findIjEENS_15__hash_iteratorIPNS_11__hash_nodeIjPvEEEERKT_>
+1829984bc:     	cbz	x0, 0x1829985c8 <_CGSWindowRemoveSurface+0x220>
+1829984c0:     	ldr	x9, [x19, #0x8]
+1829984c4:     	ldr	x8, [x0, #0x8]
+1829984c8:     	sub	x12, x9, #0x1
+1829984cc:     	tst	x9, x12
+1829984d0:     	b.eq	0x1829984e8 <_CGSWindowRemoveSurface+0x140>
+1829984d4:     	udiv	x10, x8, x9
+1829984d8:     	msub	x10, x10, x9, x8
+1829984dc:     	cmp	x8, x9
+1829984e0:     	csel	x10, x8, x10, lo
+1829984e4:     	b	0x1829984ec <_CGSWindowRemoveSurface+0x144>
+1829984e8:     	and	x10, x12, x8
+1829984ec:     	ldr	x11, [x19]
+1829984f0:     	ldr	x13, [x11, x10, lsl #3]
+1829984f4:     	mov	x8, x13
+1829984f8:     	ldr	x13, [x13]
+1829984fc:     	cmp	x13, x0
+182998500:     	b.ne	0x1829984f4 <_CGSWindowRemoveSurface+0x14c>
+182998504:     	add	x13, x19, #0x10
+182998508:     	cmp	x8, x13
+18299850c:     	b.eq	0x18299853c <_CGSWindowRemoveSurface+0x194>
+182998510:     	ldr	x13, [x8, #0x8]
+182998514:     	tst	x9, x12
+182998518:     	b.eq	0x182998530 <_CGSWindowRemoveSurface+0x188>
+18299851c:     	udiv	x14, x13, x9
+182998520:     	msub	x14, x14, x9, x13
+182998524:     	cmp	x13, x9
+182998528:     	csel	x13, x13, x14, lo
+18299852c:     	b	0x182998534 <_CGSWindowRemoveSurface+0x18c>
+182998530:     	and	x13, x13, x12
+182998534:     	cmp	x13, x10
+182998538:     	b.eq	0x182998574 <_CGSWindowRemoveSurface+0x1cc>
+18299853c:     	ldr	x13, [x0]
+182998540:     	cbz	x13, 0x182998570 <_CGSWindowRemoveSurface+0x1c8>
+182998544:     	ldr	x13, [x13, #0x8]
+182998548:     	tst	x9, x12
+18299854c:     	b.eq	0x182998564 <_CGSWindowRemoveSurface+0x1bc>
+182998550:     	udiv	x14, x13, x9
+182998554:     	msub	x14, x14, x9, x13
+182998558:     	cmp	x13, x9
+18299855c:     	csel	x13, x13, x14, lo
+182998560:     	b	0x182998568 <_CGSWindowRemoveSurface+0x1c0>
+182998564:     	and	x13, x13, x12
+182998568:     	cmp	x13, x10
+18299856c:     	b.eq	0x182998574 <_CGSWindowRemoveSurface+0x1cc>
+182998570:     	str	xzr, [x11, x10, lsl #3]
+182998574:     	ldr	x13, [x0]
+182998578:     	cbz	x13, 0x1829985b0 <_CGSWindowRemoveSurface+0x208>
+18299857c:     	ldr	x14, [x13, #0x8]
+182998580:     	tst	x9, x12
+182998584:     	b.eq	0x18299859c <_CGSWindowRemoveSurface+0x1f4>
+182998588:     	udiv	x12, x14, x9
+18299858c:     	msub	x12, x12, x9, x14
+182998590:     	cmp	x14, x9
+182998594:     	csel	x9, x14, x12, lo
+182998598:     	b	0x1829985a0 <_CGSWindowRemoveSurface+0x1f8>
+18299859c:     	and	x9, x14, x12
+1829985a0:     	cmp	x9, x10
+1829985a4:     	b.eq	0x1829985b0 <_CGSWindowRemoveSurface+0x208>
+1829985a8:     	str	x8, [x11, x9, lsl #3]
+1829985ac:     	ldr	x13, [x0]
+1829985b0:     	str	x13, [x8]
+1829985b4:     	str	xzr, [x0]
+1829985b8:     	ldr	x8, [x19, #0x18]
+1829985bc:     	sub	x8, x8, #0x1
+1829985c0:     	str	x8, [x19, #0x18]
+1829985c4:     	bl	0x188080870 <_objc_msgSend$zeroingContainer+0x5381fd0>
+1829985c8:     	ldp	x0, x1, [x19, #0x28]
+1829985cc:     	add	x2, sp, #0x4
+1829985d0:     	bl	0x1826ab180 <__ZNSt3__16removeB9nqn220106INS_11__wrap_iterIPjEEjEET_S4_S4_RKT0_>
+1829985d4:     	ldr	x8, [x19, #0x30]
+1829985d8:     	subs	x9, x8, x0
+1829985dc:     	b.eq	0x182998608 <_CGSWindowRemoveSurface+0x260>
+1829985e0:     	ldr	x10, [x19, #0x28]
+1829985e4:     	sub	x11, x0, x10
+1829985e8:     	add	x20, x10, x11
+1829985ec:     	add	x1, x20, x9
+1829985f0:     	sub	x21, x8, x1
+1829985f4:     	mov	x0, x20
+1829985f8:     	mov	x2, x21
+1829985fc:     	bl	0x18806c560 <_objc_msgSend$zeroingContainer+0x536dcc0>
+182998600:     	add	x8, x20, x21
+182998604:     	str	x8, [x19, #0x30]
+182998608:     	cbz	x23, 0x182998614 <_CGSWindowRemoveSurface+0x26c>
+18299860c:     	ldr	x0, [x22, #0xf50]
+182998610:     	bl	0x1880183e0 <_objc_msgSend$zeroingContainer+0x5319b40>
+182998614:     	ldr	x8, [sp, #0x8]
+182998618:     	adrp	x9, 0x1e01c4000 <_objc_msgSend$zeroingContainer+0x5d4c5760>
+18299861c:     	ldr	x9, [x9, #0x920]
+182998620:     	ldr	x9, [x9]
+182998624:     	cmp	x9, x8
+182998628:     	b.ne	0x182998644 <_CGSWindowRemoveSurface+0x29c>
+18299862c:     	ldp	x29, x30, [sp, #0x40]
+182998630:     	ldp	x20, x19, [sp, #0x30]
+182998634:     	ldp	x22, x21, [sp, #0x20]
+182998638:     	ldp	x24, x23, [sp, #0x10]
+18299863c:     	add	sp, sp, #0x50
+182998640:     	retab
+182998644:     	bl	0x18806c140 <_objc_msgSend$zeroingContainer+0x536d8a0>
+182998648:     	mov	x19, x0
+18299864c:     	b	0x182998660 <_CGSWindowRemoveSurface+0x2b8>
+182998650:     	mov	x19, x0
+182998654:     	cbz	x23, 0x182998660 <_CGSWindowRemoveSurface+0x2b8>
+182998658:     	ldr	x0, [x22, #0xf50]
+18299865c:     	bl	0x1880183e0 <_objc_msgSend$zeroingContainer+0x5319b40>
+182998660:     	mov	x0, x19
+182998664:     	bl	0x18806c090 <_objc_msgSend$zeroingContainer+0x536d7f0>

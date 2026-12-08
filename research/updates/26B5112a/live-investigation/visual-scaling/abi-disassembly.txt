@@ -1,0 +1,99 @@
+(lldb) target create /Users/barut/Desktop/macOS-API-Research/snapshots/27.2-26B5112a-arm64e/Binaries/SkyLight
+Current executable set to '/Users/barut/Desktop/macOS-API-Research/snapshots/27.2-26B5112a-arm64e/Binaries/SkyLight' (arm64e).
+(lldb) disassemble --start-address 0x1829b8b90 --count 26
+SkyLight`SLSSetWindowTransform:
+SkyLight[0x1829b8b90] <+0>:   pacibsp 
+SkyLight[0x1829b8b94] <+4>:   sub    sp, sp, #0x50
+SkyLight[0x1829b8b98] <+8>:   stp    x29, x30, [sp, #0x40]
+SkyLight[0x1829b8b9c] <+12>:  add    x29, sp, #0x40
+SkyLight[0x1829b8ba0] <+16>:  adrp   x8, 382992
+SkyLight[0x1829b8ba4] <+20>:  ldr    x8, [x8, #0x8a8]
+SkyLight[0x1829b8ba8] <+24>:  ldr    x8, [x8]
+SkyLight[0x1829b8bac] <+28>:  stur   x8, [x29, #-0x8]
+SkyLight[0x1829b8bb0] <+32>:  ldp    q0, q1, [x2]
+SkyLight[0x1829b8bb4] <+36>:  stp    q0, q1, [sp]
+SkyLight[0x1829b8bb8] <+40>:  ldr    q0, [x2, #0x20]
+SkyLight[0x1829b8bbc] <+44>:  str    q0, [sp, #0x20]
+SkyLight[0x1829b8bc0] <+48>:  mov    x4, sp
+SkyLight[0x1829b8bc4] <+52>:  mov    w2, #0x0                  ; =0 
+SkyLight[0x1829b8bc8] <+56>:  mov    w3, #0x0                  ; =0 
+SkyLight[0x1829b8bcc] <+60>:  bl     0x1829b5584               ; SLSSetWindowTransformAtPlacement
+SkyLight[0x1829b8bd0] <+64>:  adrp   x8, 382992
+SkyLight[0x1829b8bd4] <+68>:  ldr    x8, [x8, #0x8a8]
+SkyLight[0x1829b8bd8] <+72>:  ldr    x8, [x8]
+SkyLight[0x1829b8bdc] <+76>:  ldur   x9, [x29, #-0x8]
+SkyLight[0x1829b8be0] <+80>:  cmp    x8, x9
+SkyLight[0x1829b8be4] <+84>:  b.ne   0x1829b8bf4               ; <+100>
+SkyLight[0x1829b8be8] <+88>:  ldp    x29, x30, [sp, #0x40]
+SkyLight[0x1829b8bec] <+92>:  add    sp, sp, #0x50
+SkyLight[0x1829b8bf0] <+96>:  retab  
+SkyLight[0x1829b8bf4] <+100>: bl     0x18806c140
+(lldb) disassemble --start-address 0x1829b8bf8 --count 65
+SkyLight`SLSGetWindowTransform:
+SkyLight[0x1829b8bf8] <+0>:   mov    x4, x2
+SkyLight[0x1829b8bfc] <+4>:   mov    w2, #0x0                  ; =0 
+SkyLight[0x1829b8c00] <+8>:   mov    x3, #0x0                  ; =0 
+SkyLight[0x1829b8c04] <+12>:  b      0x1829b598c               ; SLSGetWindowTransformAtPlacement
+
+SkyLight`SLSCopyWindowRoutingRecordsForScreenLocation:
+SkyLight[0x1829b8c08] <+0>:   pacibsp 
+SkyLight[0x1829b8c0c] <+4>:   sub    sp, sp, #0x90
+SkyLight[0x1829b8c10] <+8>:   stp    d9, d8, [sp, #0x50]
+SkyLight[0x1829b8c14] <+12>:  stp    x22, x21, [sp, #0x60]
+SkyLight[0x1829b8c18] <+16>:  stp    x20, x19, [sp, #0x70]
+SkyLight[0x1829b8c1c] <+20>:  stp    x29, x30, [sp, #0x80]
+SkyLight[0x1829b8c20] <+24>:  add    x29, sp, #0x80
+SkyLight[0x1829b8c24] <+28>:  mov.16b v8, v1
+SkyLight[0x1829b8c28] <+32>:  mov.16b v9, v0
+SkyLight[0x1829b8c2c] <+36>:  adrp   x8, 382992
+SkyLight[0x1829b8c30] <+40>:  ldr    x8, [x8, #0x8a8]
+SkyLight[0x1829b8c34] <+44>:  ldr    x8, [x8]
+SkyLight[0x1829b8c38] <+48>:  stur   x8, [x29, #-0x38]
+SkyLight[0x1829b8c3c] <+52>:  bl     0x1826974b0               ; CGSGetConnectionPortById
+SkyLight[0x1829b8c40] <+56>:  mov    x19, x0
+SkyLight[0x1829b8c44] <+60>:  fcvtzs w8, d9
+SkyLight[0x1829b8c48] <+64>:  fcvtzs w9, d8
+SkyLight[0x1829b8c4c] <+68>:  movi.16b v0, #0xaa
+SkyLight[0x1829b8c50] <+72>:  stur   q0, [sp, #0x1c]
+SkyLight[0x1829b8c54] <+76>:  stur   q0, [sp, #0x2c]
+SkyLight[0x1829b8c58] <+80>:  stur   q0, [sp, #0x38]
+SkyLight[0x1829b8c5c] <+84>:  stur   q0, [sp, #0xc]
+SkyLight[0x1829b8c60] <+88>:  adrp   x10, 382992
+SkyLight[0x1829b8c64] <+92>:  ldr    x10, [x10, #0xab0]
+SkyLight[0x1829b8c68] <+96>:  ldr    x10, [x10]
+SkyLight[0x1829b8c6c] <+100>: str    x10, [sp, #0x20]
+SkyLight[0x1829b8c70] <+104>: stp    w8, w9, [sp, #0x28]
+SkyLight[0x1829b8c74] <+108>: bl     0x188080d70
+SkyLight[0x1829b8c78] <+112>: mov    w8, #0x1513               ; =5395 
+SkyLight[0x1829b8c7c] <+116>: stp    w19, w0, [sp, #0x10]
+SkyLight[0x1829b8c80] <+120>: str    w8, [sp, #0x8]
+SkyLight[0x1829b8c84] <+124>: adrp   x8, 628
+SkyLight[0x1829b8c88] <+128>: ldr    d0, [x8, #0x1e0]
+SkyLight[0x1829b8c8c] <+132>: str    d0, [sp, #0x18]
+SkyLight[0x1829b8c90] <+136>: add    x0, sp, #0x8
+SkyLight[0x1829b8c94] <+140>: bl     0x188078e50
+SkyLight[0x1829b8c98] <+144>: ldr    w4, [sp, #0x14]
+SkyLight[0x1829b8c9c] <+148>: add    x0, sp, #0x8
+SkyLight[0x1829b8ca0] <+152>: mov    w1, #0x4003               ; =16387 
+SkyLight[0x1829b8ca4] <+156>: movk   w1, #0x30, lsl #16
+SkyLight[0x1829b8ca8] <+160>: mov    w2, #0x28                 ; =40 
+SkyLight[0x1829b8cac] <+164>: mov    w3, #0x40                 ; =64 
+SkyLight[0x1829b8cb0] <+168>: mov    w5, #0x0                  ; =0 
+SkyLight[0x1829b8cb4] <+172>: mov    w6, #0x0                  ; =0 
+SkyLight[0x1829b8cb8] <+176>: bl     0x188076b60
+SkyLight[0x1829b8cbc] <+180>: mov    x19, x0
+SkyLight[0x1829b8cc0] <+184>: mov    w8, #-0x134               ; =-308 
+SkyLight[0x1829b8cc4] <+188>: ldr    w9, [sp, #0x1c]
+SkyLight[0x1829b8cc8] <+192>: cmp    w9, #0x47
+SkyLight[0x1829b8ccc] <+196>: csel   w1, w8, w0, eq
+SkyLight[0x1829b8cd0] <+200>: adrp   x0, 724
+SkyLight[0x1829b8cd4] <+204>: add    x0, x0, #0x660            ; "WindowRoutingRecordsForScreenLocation"
+SkyLight[0x1829b8cd8] <+208>: bl     0x1829cba68               ; SLSServerPortCheckError
+SkyLight[0x1829b8cdc] <+212>: mov    w8, #0xfffe               ; =65534 
+SkyLight[0x1829b8ce0] <+216>: movk   w8, #0xefff, lsl #16
+SkyLight[0x1829b8ce4] <+220>: add    w8, w19, w8
+SkyLight[0x1829b8ce8] <+224>: cmp    w8, #0xe
+SkyLight[0x1829b8cec] <+228>: mov    w9, #0x1                  ; =1 
+SkyLight[0x1829b8cf0] <+232>: lsl    w8, w9, w8
+SkyLight[0x1829b8cf4] <+236>: mov    w9, #0x4003               ; =16387 
+SkyLight[0x1829b8cf8] <+240>: and    w8, w8, w9

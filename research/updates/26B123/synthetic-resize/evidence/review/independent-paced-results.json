@@ -1,0 +1,588 @@
+{
+  "verdict": "All completed paced samples pass independent geometry/lifecycle/timing/provenance validation; both synthetic transports are slower than their paired AX baseline",
+  "build_architecture": "arm64",
+  "swift": "Not invoked; standalone Objective-C only",
+  "source_sha256": {
+    "build.py": "0a5be581368fa80ef2ef4389ae52c44a440d3a4b9304eeb4cd8f54ff02e6ae19",
+    "benchmark.py": "24728c78d0da57faddb6812aec68185ac39162a39520259598b5433fd65c463a",
+    "EventTransport.m": "a48f8c32fea8e8fd07388e393a815bb8c28ec357399c87badf5795390bbdc366",
+    "BenchController.m": "ede2e7750701ce05cac722f5cb8924328a92dd922d9bc2f2c52152dd24a1adb9",
+    "ExternalMouse.m": "42de2e5bde4df33511c36ca8a2e2cc954dc7a4be655f852428f1a0238f7f39af",
+    "TouchBuilder.m": "f53d63ae0c903b324dd12865ff836b36f6af2956464d6b741f3939954f3e53db",
+    "BenchFixture.m": "c07be379f991a47783bdc3bec0303ea35bdaddc564b8db4c75a9b0da1d0b9331",
+    "TouchSerializationCheck.m": "dc15e6b9039eef785e222ba4f7e401ab18597e92af254a031241d2399a968279",
+    "MousePacer.h": "acb32abd64b96f63128ef0ce963f139150e97c488762560f25bcba4f94e98365",
+    "AppleEventProbe.h": "799f8dd1731ffbba6f6cc3fb331507d0f79948e6cd168fb25b579f66ac7b9b8c",
+    "capability.py": "531069c3a18f68238d54e0495413da366dc5e9a2c73f30470f4c53ab98c8f8bb",
+    "EventTransport.h": "a40c6eae5116253b6bb80e64641b201e91ddb26aeac953d0383d9e0651bd8afc",
+    "MousePacer.m": "167ea69f54ff96e82911720abbe48c03fa79660f25c04f9e48dd20f6a56bc457",
+    "TouchSerializationCheck.h": "b69043ae39ec5435ff99183a53d7a347ef49f15eabe8aaaeb1de5790521f9135",
+    "TouchBuilder.h": "d155e3bda200cf76a7dbc7ccdc221d496525c07a9ebea03e03caf9c45c6f6ac1",
+    "ExternalMouse.h": "b0a6f69f7f7fb046015b790de6f120a4addf8437481bf707ff5997628c5f1eba",
+    "AppleEventProbe.m": "cba5fe24cc9b088dbf74e63daddbf6f00358d79d3fb8758d1b700651dc1193b0",
+    "BenchCommon.h": "b3cb2eb5ad1711b5abb2a34cf9e37d0156336bee8d071ead0234707eeb6096c8"
+  },
+  "binary_sha256": {
+    "BenchFixture": "924e7aa278ff088e2ba43e2cc0a56f9b7a5a7e06c185f9a48cb4cd023715ab41",
+    "BenchController": "3118d543264d33fb6c362a798e001ab5da8a3566cd795b6121f4090ae125abb5"
+  },
+  "runs": {
+    "paced-preflight-01": {
+      "completed": true,
+      "failure": null,
+      "transport": "pid",
+      "verified": {
+        "verified_states": 8,
+        "checked_operations": 6,
+        "paced_requests": 3,
+        "held_sessions": 1
+      },
+      "cleanup": [
+        {
+          "pid": 83477,
+          "requested_quit": true,
+          "exit_code": 0
+        },
+        {
+          "pid": 83478,
+          "requested_quit": true,
+          "exit_code": 0
+        }
+      ],
+      "initial_interaction": {
+        "frontmost_pid": 1663,
+        "cursor": [
+          1898.85546875,
+          1103.8046875
+        ]
+      },
+      "final_interaction": {
+        "frontmost_pid": 1663,
+        "cursor": [
+          1898.85546875,
+          1103.8046875
+        ]
+      },
+      "raw_results_sha256": "52a2f05f22865ed63a727ba9d881b9b9a8471821428954308918e1b22656fc0e"
+    },
+    "paced-inactive-01": {
+      "completed": false,
+      "failure": {
+        "type": "RuntimeError",
+        "message": "Fixture didnotdeactivate"
+      },
+      "transport": "pid",
+      "verified": {
+        "verified_states": 2,
+        "checked_operations": 2
+      },
+      "cleanup": [
+        {
+          "pid": 83507,
+          "requested_quit": true,
+          "exit_code": 0
+        },
+        {
+          "pid": 83508,
+          "requested_quit": true,
+          "exit_code": 0
+        }
+      ],
+      "initial_interaction": {
+        "frontmost_pid": 1663,
+        "cursor": [
+          1898.85546875,
+          1103.8046875
+        ]
+      },
+      "final_interaction": {
+        "frontmost_pid": 1663,
+        "cursor": [
+          1898.85546875,
+          1103.8046875
+        ]
+      },
+      "raw_results_sha256": "7053a69eb02262cf34a507a8a9b26147ad29f0cb67c4a9ea7292a2e1d0cbb6d4"
+    },
+    "paced-run-01": {
+      "completed": true,
+      "failure": null,
+      "transport": "pid",
+      "verified": {
+        "verified_states": 410,
+        "checked_operations": 402,
+        "paced_requests": 138,
+        "held_sessions": 4
+      },
+      "cleanup": [
+        {
+          "pid": 83637,
+          "requested_quit": true,
+          "exit_code": 0
+        },
+        {
+          "pid": 83674,
+          "requested_quit": true,
+          "exit_code": 0
+        }
+      ],
+      "initial_interaction": {
+        "frontmost_pid": 1663,
+        "cursor": [
+          1898.85546875,
+          1103.8046875
+        ]
+      },
+      "final_interaction": {
+        "frontmost_pid": 1663,
+        "cursor": [
+          1898.85546875,
+          1103.8046875
+        ]
+      },
+      "raw_results_sha256": "d1f206b3fc75e52c364992fa8a045b00f5b130fdea24cd383f2d8cbc156c2edb",
+      "routes": {
+        "ax": {
+          "native": {
+            "n": 120,
+            "median_ms": 0.5532916666666666,
+            "p95_ms": 0.6484583333333332,
+            "min_ms": 0.46770833333333334,
+            "max_ms": 0.7214583333333332
+          },
+          "complete": {
+            "n": 120,
+            "median_ms": 0.5532916666666666,
+            "p95_ms": 0.6484583333333332,
+            "min_ms": 0.46770833333333334,
+            "max_ms": 0.7214583333333332
+          },
+          "target_native": {
+            "n": 120,
+            "median_ms": 0.41037499999999255,
+            "p95_ms": 0.4718333333333321,
+            "min_ms": 0.3335416666666679,
+            "max_ms": 0.53475
+          },
+          "harness_verified": {
+            "n": 120,
+            "median_ms": 6.831625,
+            "p95_ms": 7.4415,
+            "min_ms": 5.736041,
+            "max_ms": 7.969292
+          },
+          "submit": {
+            "n": 120,
+            "median_ms": 0.5702291666666667,
+            "p95_ms": 0.66475,
+            "min_ms": 0.48133333333333334,
+            "max_ms": 0.738
+          },
+          "native_call_deltas": {
+            "1": 120
+          },
+          "rounds": {
+            "0": {
+              "n": 40,
+              "median_ms": 0.5700833333333333,
+              "p95_ms": 0.6985833333333332,
+              "min_ms": 0.47004166666666664,
+              "max_ms": 0.7214583333333332
+            },
+            "1": {
+              "n": 40,
+              "median_ms": 0.5319999999999999,
+              "p95_ms": 0.6130833333333332,
+              "min_ms": 0.46770833333333334,
+              "max_ms": 0.6431666666666667
+            },
+            "2": {
+              "n": 40,
+              "median_ms": 0.5620416666666666,
+              "p95_ms": 0.6175833333333333,
+              "min_ms": 0.49329166666666663,
+              "max_ms": 0.66325
+            }
+          }
+        },
+        "mouse_full": {
+          "native": {
+            "n": 120,
+            "median_ms": 18.424833333333332,
+            "p95_ms": 24.776708333333332,
+            "min_ms": 17.431708333333333,
+            "max_ms": 25.537041666666664
+          },
+          "complete": {
+            "n": 120,
+            "median_ms": 18.49575,
+            "p95_ms": 24.872958333333333,
+            "min_ms": 17.498625,
+            "max_ms": 25.646541666666664
+          },
+          "target_native": {
+            "n": 120,
+            "median_ms": 0.47431250000000375,
+            "p95_ms": 0.5277916666666717,
+            "min_ms": 0.4015,
+            "max_ms": 0.5732083333333358
+          },
+          "harness_verified": {
+            "n": 120,
+            "median_ms": 21.1281665,
+            "p95_ms": 32.4715,
+            "min_ms": 19.742875,
+            "max_ms": 32.853417
+          },
+          "submit": {
+            "n": 120,
+            "median_ms": 9.074520833333334,
+            "p95_ms": 15.361791666666665,
+            "min_ms": 8.456791666666666,
+            "max_ms": 15.386333333333333
+          },
+          "native_call_deltas": {
+            "1": 120
+          },
+          "rounds": {
+            "0": {
+              "n": 40,
+              "median_ms": 18.3615,
+              "p95_ms": 24.8965,
+              "min_ms": 17.536166666666663,
+              "max_ms": 25.646541666666664
+            },
+            "1": {
+              "n": 40,
+              "median_ms": 18.605833333333333,
+              "p95_ms": 24.657625,
+              "min_ms": 17.498625,
+              "max_ms": 24.747916666666665
+            },
+            "2": {
+              "n": 40,
+              "median_ms": 18.554875,
+              "p95_ms": 24.948833333333333,
+              "min_ms": 17.75708333333333,
+              "max_ms": 25.050916666666666
+            }
+          }
+        },
+        "mouse_step": {
+          "native": {
+            "n": 120,
+            "median_ms": 3.444583333333333,
+            "p95_ms": 3.869125,
+            "min_ms": 2.3010416666666664,
+            "max_ms": 3.977583333333333
+          },
+          "complete": {
+            "n": 120,
+            "median_ms": 3.444583333333333,
+            "p95_ms": 3.869125,
+            "min_ms": 2.3010416666666664,
+            "max_ms": 3.977583333333333
+          },
+          "target_native": {
+            "n": 120,
+            "median_ms": 0.35908333333333586,
+            "p95_ms": 0.4470833333333284,
+            "min_ms": 0.2745416666666716,
+            "max_ms": 0.48933333333333584
+          },
+          "harness_verified": {
+            "n": 120,
+            "median_ms": 6.8565415000000005,
+            "p95_ms": 7.539625,
+            "min_ms": 5.6255,
+            "max_ms": 7.751958
+          },
+          "submit": {
+            "n": 120,
+            "median_ms": 0.11347916666666666,
+            "p95_ms": 0.133125,
+            "min_ms": 0.098,
+            "max_ms": 0.18791666666666665
+          },
+          "native_call_deltas": {
+            "1": 120
+          },
+          "rounds": {
+            "0": {
+              "n": 40,
+              "median_ms": 3.4044999999999996,
+              "p95_ms": 3.8012916666666663,
+              "min_ms": 2.609875,
+              "max_ms": 3.977583333333333
+            },
+            "1": {
+              "n": 40,
+              "median_ms": 3.517875,
+              "p95_ms": 3.834333333333333,
+              "min_ms": 2.3010416666666664,
+              "max_ms": 3.9300416666666664
+            },
+            "2": {
+              "n": 40,
+              "median_ms": 3.423145833333333,
+              "p95_ms": 3.8815,
+              "min_ms": 2.729458333333333,
+              "max_ms": 3.896833333333333
+            }
+          }
+        }
+      },
+      "median_ratio_to_paired_ax": {
+        "mouse_full": 33.42857142857143,
+        "mouse_step": 6.2256193990511335
+      },
+      "held_startup_native_ms": [
+        18.48708333333333,
+        20.420333333333332,
+        21.480541666666664,
+        20.40445833333333
+      ],
+      "existing_summary_matches_recomputed_statistics": true
+    },
+    "paced-private-run-01": {
+      "completed": true,
+      "failure": null,
+      "transport": "slevent",
+      "verified": {
+        "verified_states": 410,
+        "checked_operations": 402,
+        "paced_requests": 138,
+        "held_sessions": 4
+      },
+      "cleanup": [
+        {
+          "pid": 83871,
+          "requested_quit": true,
+          "exit_code": 0
+        },
+        {
+          "pid": 83872,
+          "requested_quit": true,
+          "exit_code": 0
+        }
+      ],
+      "initial_interaction": {
+        "frontmost_pid": 1663,
+        "cursor": [
+          1898.85546875,
+          1103.8046875
+        ]
+      },
+      "final_interaction": {
+        "frontmost_pid": 1663,
+        "cursor": [
+          1898.85546875,
+          1103.8046875
+        ]
+      },
+      "raw_results_sha256": "3bdca31d91407b187e1622594218f8aa98c1542a876a3fe699800bd1b72de4aa",
+      "routes": {
+        "ax": {
+          "native": {
+            "n": 120,
+            "median_ms": 0.4845,
+            "p95_ms": 0.5917083333333333,
+            "min_ms": 0.36233333333333334,
+            "max_ms": 0.6953333333333332
+          },
+          "complete": {
+            "n": 120,
+            "median_ms": 0.4845,
+            "p95_ms": 0.5917083333333333,
+            "min_ms": 0.36233333333333334,
+            "max_ms": 0.6953333333333332
+          },
+          "target_native": {
+            "n": 120,
+            "median_ms": 0.3530625,
+            "p95_ms": 0.44366666666666793,
+            "min_ms": 0.265125,
+            "max_ms": 0.5133333333333283
+          },
+          "harness_verified": {
+            "n": 120,
+            "median_ms": 6.8425835,
+            "p95_ms": 7.401667,
+            "min_ms": 5.4595,
+            "max_ms": 9.057875
+          },
+          "submit": {
+            "n": 120,
+            "median_ms": 0.5003541666666667,
+            "p95_ms": 0.6071666666666666,
+            "min_ms": 0.3757916666666667,
+            "max_ms": 0.7167083333333334
+          },
+          "native_call_deltas": {
+            "1": 120
+          },
+          "rounds": {
+            "0": {
+              "n": 40,
+              "median_ms": 0.5088958333333333,
+              "p95_ms": 0.5917083333333333,
+              "min_ms": 0.41566666666666663,
+              "max_ms": 0.6953333333333332
+            },
+            "1": {
+              "n": 40,
+              "median_ms": 0.41279166666666667,
+              "p95_ms": 0.5629583333333332,
+              "min_ms": 0.36233333333333334,
+              "max_ms": 0.6331666666666667
+            },
+            "2": {
+              "n": 40,
+              "median_ms": 0.5009375,
+              "p95_ms": 0.6614583333333333,
+              "min_ms": 0.3715,
+              "max_ms": 0.69125
+            }
+          }
+        },
+        "mouse_full": {
+          "native": {
+            "n": 120,
+            "median_ms": 18.104979166666663,
+            "p95_ms": 21.173166666666663,
+            "min_ms": 16.49145833333333,
+            "max_ms": 25.034958333333332
+          },
+          "complete": {
+            "n": 120,
+            "median_ms": 18.734833333333334,
+            "p95_ms": 22.271,
+            "min_ms": 17.31775,
+            "max_ms": 25.104416666666665
+          },
+          "target_native": {
+            "n": 120,
+            "median_ms": 0.46656249999999627,
+            "p95_ms": 0.518,
+            "min_ms": 0.37754166666667166,
+            "max_ms": 0.5711666666666567
+          },
+          "harness_verified": {
+            "n": 120,
+            "median_ms": 21.6240415,
+            "p95_ms": 27.688834,
+            "min_ms": 19.79675,
+            "max_ms": 31.609959
+          },
+          "submit": {
+            "n": 120,
+            "median_ms": 11.3926875,
+            "p95_ms": 17.43375,
+            "min_ms": 9.767166666666666,
+            "max_ms": 17.837041666666664
+          },
+          "native_call_deltas": {
+            "1": 120
+          },
+          "rounds": {
+            "0": {
+              "n": 40,
+              "median_ms": 19.514833333333332,
+              "p95_ms": 22.171916666666664,
+              "min_ms": 17.507416666666664,
+              "max_ms": 24.572916666666664
+            },
+            "1": {
+              "n": 40,
+              "median_ms": 18.287041666666667,
+              "p95_ms": 22.163958333333333,
+              "min_ms": 17.31775,
+              "max_ms": 24.63975
+            },
+            "2": {
+              "n": 40,
+              "median_ms": 19.981666666666666,
+              "p95_ms": 24.641625,
+              "min_ms": 17.76975,
+              "max_ms": 25.104416666666665
+            }
+          }
+        },
+        "mouse_step": {
+          "native": {
+            "n": 120,
+            "median_ms": 3.3502083333333337,
+            "p95_ms": 3.748375,
+            "min_ms": 2.401708333333333,
+            "max_ms": 3.980125
+          },
+          "complete": {
+            "n": 120,
+            "median_ms": 3.3502083333333337,
+            "p95_ms": 3.748375,
+            "min_ms": 2.401708333333333,
+            "max_ms": 3.980125
+          },
+          "target_native": {
+            "n": 120,
+            "median_ms": 0.2884791666666679,
+            "p95_ms": 0.394375,
+            "min_ms": 0.2395,
+            "max_ms": 0.4563333333333284
+          },
+          "harness_verified": {
+            "n": 120,
+            "median_ms": 6.811292,
+            "p95_ms": 7.630834,
+            "min_ms": 5.742833,
+            "max_ms": 8.096042
+          },
+          "submit": {
+            "n": 120,
+            "median_ms": 0.14316666666666666,
+            "p95_ms": 0.16516666666666666,
+            "min_ms": 0.12595833333333334,
+            "max_ms": 0.1925
+          },
+          "native_call_deltas": {
+            "1": 120
+          },
+          "rounds": {
+            "0": {
+              "n": 40,
+              "median_ms": 3.4089791666666667,
+              "p95_ms": 3.748375,
+              "min_ms": 2.731333333333333,
+              "max_ms": 3.810375
+            },
+            "1": {
+              "n": 40,
+              "median_ms": 3.2800208333333334,
+              "p95_ms": 3.702333333333333,
+              "min_ms": 2.437833333333333,
+              "max_ms": 3.713625
+            },
+            "2": {
+              "n": 40,
+              "median_ms": 3.367270833333333,
+              "p95_ms": 3.8844166666666666,
+              "min_ms": 2.401708333333333,
+              "max_ms": 3.980125
+            }
+          }
+        }
+      },
+      "median_ratio_to_paired_ax": {
+        "mouse_full": 38.66838665290678,
+        "mouse_step": 6.914774681802546
+      },
+      "held_startup_native_ms": [
+        17.62375,
+        20.042041666666663,
+        20.94675,
+        12.956083333333332
+      ],
+      "existing_summary_matches_recomputed_statistics": true
+    }
+  }
+}

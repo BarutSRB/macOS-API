@@ -1,0 +1,367 @@
+image: HIToolbox
+old: _Replace3rdPartyIMWithSyrahIM @ 0x18f0912d0 size 692
+new: _Replace3rdPartyIMWithSyrahIM @ 0x18f0970fc size 692
+kind: data-layout token_delta: 1
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -19,5 +19,5 @@
+ ["BL", ["UNRESOLVED"]]
+ ["BL", ["FN", "_OUTLINED_FUNCTION_38#dup3", 0]]
+-f9426108
++f9426908
+ ["LOAD", 4181721097, ["UNRESOLVED"]]
+ 9a880133
+
+== 26B5112a disassembly (extracted Binaries/HIToolbox) ==
+000000018f0912d0 <_Replace3rdPartyIMWithSyrahIM>:
+18f0912d0:     	pacibsp
+18f0912d4:     	sub	sp, sp, #0xa0
+18f0912d8:     	stp	x28, x27, [sp, #0x40]
+18f0912dc:     	stp	x26, x25, [sp, #0x50]
+18f0912e0:     	stp	x24, x23, [sp, #0x60]
+18f0912e4:     	stp	x22, x21, [sp, #0x70]
+18f0912e8:     	stp	x20, x19, [sp, #0x80]
+18f0912ec:     	stp	x29, x30, [sp, #0x90]
+18f0912f0:     	add	x29, sp, #0x90
+18f0912f4:     	str	w1, [sp, #0x2c]
+18f0912f8:     	mov	x21, x0
+18f0912fc:     	adrp	x20, 0x1eb676000 <__ZZ23HIMenuBarShowPartBoundsvE5sOnce>
+18f091300:     	ldr	x8, [x20, #0x508]
+18f091304:     	bl	0x18ef16888 <_OUTLINED_FUNCTION_6>
+18f091308:     	ldr	x25, [x9]
+18f09130c:     	cmp	x8, #0x0
+18f091310:     	csel	x0, x25, x8, eq
+18f091314:     	bl	0x18ef168a0 <_OUTLINED_FUNCTION_8>
+18f091318:     	ldr	x1, [x8]
+18f09131c:     	bl	0x190103110 <_objc_msgSend$zone+0xfcc950>
+18f091320:     	bl	0x18ef16a9c <_OUTLINED_FUNCTION_38>
+18f091324:     	ldr	x8, [x8, #0x4c0]
+18f091328:     	adrp	x9, 0x1e0160000 <_objc_msgSend$zone+0x51029840>
+18f09132c:     	ldr	x9, [x9, #0x498]
+18f091330:     	csel	x19, x9, x8, eq
+18f091334:     	bl	0x18ef96594 <_HLTBGetBundleIDName>
+18f091338:     	cbz	x0, 0x18f09153c <_Replace3rdPartyIMWithSyrahIM+0x26c>
+18f09133c:     	mov	x22, x0
+18f091340:     	ldr	x23, [x19]
+18f091344:     	ldr	x8, [x20, #0x508]
+18f091348:     	cmp	x8, #0x0
+18f09134c:     	csel	x2, x25, x8, eq
+18f091350:     	mov	x0, x21
+18f091354:     	mov	x1, x22
+18f091358:     	mov	x3, x23
+18f09135c:     	bl	0x190103550 <_objc_msgSend$zone+0xfccd90>
+18f091360:     	cbz	x0, 0x18f09153c <_Replace3rdPartyIMWithSyrahIM+0x26c>
+18f091364:     	mov	x19, x0
+18f091368:     	bl	0x1900f8290 <_objc_msgSend$zone+0xfc1ad0>
+18f09136c:     	mov	x20, x0
+18f091370:     	bl	0x1900f8110 <_objc_msgSend$zone+0xfc1950>
+18f091374:     	cmp	x20, x0
+18f091378:     	b.ne	0x18f091544 <_Replace3rdPartyIMWithSyrahIM+0x274>
+18f09137c:     	str	x23, [sp, #0x20]
+18f091380:     	mov	x0, x19
+18f091384:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfc1940>
+18f091388:     	mov	x23, x0
+18f09138c:     	bl	0x18ef16930 <_OUTLINED_FUNCTION_17>
+18f091390:     	ldr	x26, [x8]
+18f091394:     	mov	x0, x26
+18f091398:     	mov	x1, x23
+18f09139c:     	mov	x2, x19
+18f0913a0:     	bl	0x1900f80f0 <_objc_msgSend$zone+0xfc1930>
+18f0913a4:     	cbz	x0, 0x18f091544 <_Replace3rdPartyIMWithSyrahIM+0x274>
+18f0913a8:     	mov	x24, x0
+18f0913ac:     	cmp	x23, #0x1
+18f0913b0:     	b.lt	0x18f09154c <_Replace3rdPartyIMWithSyrahIM+0x27c>
+18f0913b4:     	stp	x25, x21, [sp, #0x8]
+18f0913b8:     	mov	w21, #0x0               ; =0
+18f0913bc:     	ldr	w8, [sp, #0x2c]
+18f0913c0:     	sub	w8, w8, #0x1
+18f0913c4:     	str	w8, [sp, #0x1c]
+18f0913c8:     	mov	x25, x23
+18f0913cc:     	sub	x23, x23, #0x1
+18f0913d0:     	mov	x0, x24
+18f0913d4:     	mov	x1, x23
+18f0913d8:     	bl	0x1900f8120 <_objc_msgSend$zone+0xfc1960>
+18f0913dc:     	cbz	x0, 0x18f09150c <_Replace3rdPartyIMWithSyrahIM+0x23c>
+18f0913e0:     	mov	x20, x0
+18f0913e4:     	bl	0x1900f8290 <_objc_msgSend$zone+0xfc1ad0>
+18f0913e8:     	mov	x27, x0
+18f0913ec:     	bl	0x1900f8230 <_objc_msgSend$zone+0xfc1a70>
+18f0913f0:     	cmp	x27, x0
+18f0913f4:     	b.ne	0x18f09150c <_Replace3rdPartyIMWithSyrahIM+0x23c>
+18f0913f8:     	mov	x0, x20
+18f0913fc:     	bl	0x1900f8210 <_objc_msgSend$zone+0xfc1a50>
+18f091400:     	mov	x1, x0
+18f091404:     	mov	x0, x26
+18f091408:     	mov	x2, x20
+18f09140c:     	bl	0x1900f8200 <_objc_msgSend$zone+0xfc1a40>
+18f091410:     	cbz	x0, 0x18f09150c <_Replace3rdPartyIMWithSyrahIM+0x23c>
+18f091414:     	mov	x28, x0
+18f091418:     	str	xzr, [sp, #0x38]
+18f09141c:     	add	x2, sp, #0x38
+18f091420:     	bl	0x18ef1693c <_OUTLINED_FUNCTION_18>
+18f091424:     	bl	0x1900f8250 <_objc_msgSend$zone+0xfc1a90>
+18f091428:     	cbz	w0, 0x18f091504 <_Replace3rdPartyIMWithSyrahIM+0x234>
+18f09142c:     	ldr	x0, [sp, #0x38]
+18f091430:     	cbz	x0, 0x18f091504 <_Replace3rdPartyIMWithSyrahIM+0x234>
+18f091434:     	ldr	w1, [sp, #0x2c]
+18f091438:     	bl	0x18ef1679c <_FindBundleIDMappingToSyrah>
+18f09143c:     	cbz	x0, 0x18f091504 <_Replace3rdPartyIMWithSyrahIM+0x234>
+18f091440:     	ldr	x0, [sp, #0x38]
+18f091444:     	ldr	w1, [sp, #0x2c]
+18f091448:     	bl	0x18ef1679c <_FindBundleIDMappingToSyrah>
+18f09144c:     	mov	x27, x0
+18f091450:     	str	xzr, [sp, #0x30]
+18f091454:     	add	x2, sp, #0x30
+18f091458:     	bl	0x18ef168b8 <_OUTLINED_FUNCTION_10>
+18f09145c:     	bl	0x1900f8250 <_objc_msgSend$zone+0xfc1a90>
+18f091460:     	cbz	w0, 0x18f09149c <_Replace3rdPartyIMWithSyrahIM+0x1cc>
+18f091464:     	ldr	x20, [sp, #0x30]
+18f091468:     	cbz	x20, 0x18f09149c <_Replace3rdPartyIMWithSyrahIM+0x1cc>
+18f09146c:     	ldr	w8, [sp, #0x1c]
+18f091470:     	adrp	x9, 0x1e088a000 <_gAppleInputMethodModeIDMappingSpecMappings+0xe0>
+18f091474:     	add	x9, x9, #0x20
+18f091478:     	ldr	x21, [x9, w8, uxtw #3]
+18f09147c:     	ldr	x0, [x21]
+18f091480:     	cbz	x0, 0x18f0914e0 <_Replace3rdPartyIMWithSyrahIM+0x210>
+18f091484:     	mov	x1, x20
+18f091488:     	bl	0x190103110 <_objc_msgSend$zone+0xfcc950>
+18f09148c:     	cbnz	w0, 0x18f0914a8 <_Replace3rdPartyIMWithSyrahIM+0x1d8>
+18f091490:     	ldr	x0, [x21, #0x10]!
+18f091494:     	cbnz	x0, 0x18f091484 <_Replace3rdPartyIMWithSyrahIM+0x1b4>
+18f091498:     	b	0x18f0914e0 <_Replace3rdPartyIMWithSyrahIM+0x210>
+18f09149c:     	mov	x21, x27
+18f0914a0:     	bl	0x18ef1693c <_OUTLINED_FUNCTION_18>
+18f0914a4:     	b	0x18f0914bc <_Replace3rdPartyIMWithSyrahIM+0x1ec>
+18f0914a8:     	ldr	x2, [x27, #0x8]
+18f0914ac:     	mov	x0, x28
+18f0914b0:     	bl	0x18ef1693c <_OUTLINED_FUNCTION_18>
+18f0914b4:     	bl	0x1900f8280 <_objc_msgSend$zone+0xfc1ac0>
+18f0914b8:     	bl	0x18ef16954 <_OUTLINED_FUNCTION_20>
+18f0914bc:     	ldr	x2, [x21, #0x8]
+18f0914c0:     	mov	x0, x28
+18f0914c4:     	bl	0x1900f8280 <_objc_msgSend$zone+0xfc1ac0>
+18f0914c8:     	mov	x0, x24
+18f0914cc:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfc1940>
+18f0914d0:     	bl	0x18ef16970 <_OUTLINED_FUNCTION_22>
+18f0914d4:     	mov	x3, x28
+18f0914d8:     	bl	0x1900f80b0 <_objc_msgSend$zone+0xfc18f0>
+18f0914dc:     	cbz	w0, 0x18f0914f0 <_Replace3rdPartyIMWithSyrahIM+0x220>
+18f0914e0:     	mov	x0, x24
+18f0914e4:     	mov	x1, x23
+18f0914e8:     	bl	0x1900f8130 <_objc_msgSend$zone+0xfc1970>
+18f0914ec:     	b	0x18f091500 <_Replace3rdPartyIMWithSyrahIM+0x230>
+18f0914f0:     	mov	x0, x24
+18f0914f4:     	mov	x1, x23
+18f0914f8:     	mov	x2, x28
+18f0914fc:     	bl	0x1900f8140 <_objc_msgSend$zone+0xfc1980>
+18f091500:     	mov	w21, #0x1               ; =1
+18f091504:     	mov	x0, x28
+18f091508:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfc1bb0>
+18f09150c:     	cmp	x25, #0x1
+18f091510:     	b.gt	0x18f0913c8 <_Replace3rdPartyIMWithSyrahIM+0xf8>
+18f091514:     	cbz	w21, 0x18f091550 <_Replace3rdPartyIMWithSyrahIM+0x280>
+18f091518:     	bl	0x18ef168e0 <_OUTLINED_FUNCTION_12>
+18f09151c:     	cmp	x8, #0x0
+18f091520:     	ldp	x9, x0, [sp, #0x8]
+18f091524:     	csel	x3, x9, x8, eq
+18f091528:     	mov	x1, x24
+18f09152c:     	mov	x2, x22
+18f091530:     	ldr	x4, [sp, #0x20]
+18f091534:     	bl	0x18ef16a48 <_OUTLINED_FUNCTION_35>
+18f091538:     	b	0x18f091550 <_Replace3rdPartyIMWithSyrahIM+0x280>
+18f09153c:     	mov	w21, #0x0               ; =0
+18f091540:     	b	0x18f091560 <_Replace3rdPartyIMWithSyrahIM+0x290>
+18f091544:     	mov	w21, #0x0               ; =0
+18f091548:     	b	0x18f091558 <_Replace3rdPartyIMWithSyrahIM+0x288>
+18f09154c:     	mov	w21, #0x0               ; =0
+18f091550:     	mov	x0, x24
+18f091554:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfc1bb0>
+18f091558:     	mov	x0, x19
+18f09155c:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfc1bb0>
+18f091560:     	and	w0, w21, #0xff
+18f091564:     	ldp	x29, x30, [sp, #0x90]
+18f091568:     	ldp	x20, x19, [sp, #0x80]
+18f09156c:     	ldp	x22, x21, [sp, #0x70]
+18f091570:     	ldp	x24, x23, [sp, #0x60]
+18f091574:     	ldp	x26, x25, [sp, #0x50]
+18f091578:     	ldp	x28, x27, [sp, #0x40]
+18f09157c:     	add	sp, sp, #0xa0
+18f091580:     	retab
+
+== 26B118 disassembly (extracted Binaries/HIToolbox) ==
+000000018f0970fc <_Replace3rdPartyIMWithSyrahIM>:
+18f0970fc:     	pacibsp
+18f097100:     	sub	sp, sp, #0xa0
+18f097104:     	stp	x28, x27, [sp, #0x40]
+18f097108:     	stp	x26, x25, [sp, #0x50]
+18f09710c:     	stp	x24, x23, [sp, #0x60]
+18f097110:     	stp	x22, x21, [sp, #0x70]
+18f097114:     	stp	x20, x19, [sp, #0x80]
+18f097118:     	stp	x29, x30, [sp, #0x90]
+18f09711c:     	add	x29, sp, #0x90
+18f097120:     	str	w1, [sp, #0x2c]
+18f097124:     	mov	x21, x0
+18f097128:     	adrp	x20, 0x1eb67a000 <__ZZN18HIStandardMenuView15GetCmdKeyStringEjhiE8sFnCache+0x38>
+18f09712c:     	ldr	x8, [x20, #0x718]
+18f097130:     	bl	0x18ef1b888 <_OUTLINED_FUNCTION_6>
+18f097134:     	ldr	x25, [x9]
+18f097138:     	cmp	x8, #0x0
+18f09713c:     	csel	x0, x25, x8, eq
+18f097140:     	bl	0x18ef1b8a0 <_OUTLINED_FUNCTION_8>
+18f097144:     	ldr	x1, [x8]
+18f097148:     	bl	0x190103120 <_objc_msgSend$zone+0xfc6500>
+18f09714c:     	bl	0x18ef1ba9c <_OUTLINED_FUNCTION_38>
+18f097150:     	ldr	x8, [x8, #0x4d0]
+18f097154:     	adrp	x9, 0x1e015c000 <_objc_msgSend$zone+0x5101f3e0>
+18f097158:     	ldr	x9, [x9, #0x4b0]
+18f09715c:     	csel	x19, x9, x8, eq
+18f097160:     	bl	0x18ef9b594 <_HLTBGetBundleIDName>
+18f097164:     	cbz	x0, 0x18f097368 <_Replace3rdPartyIMWithSyrahIM+0x26c>
+18f097168:     	mov	x22, x0
+18f09716c:     	ldr	x23, [x19]
+18f097170:     	ldr	x8, [x20, #0x718]
+18f097174:     	cmp	x8, #0x0
+18f097178:     	csel	x2, x25, x8, eq
+18f09717c:     	mov	x0, x21
+18f097180:     	mov	x1, x22
+18f097184:     	mov	x3, x23
+18f097188:     	bl	0x190103560 <_objc_msgSend$zone+0xfc6940>
+18f09718c:     	cbz	x0, 0x18f097368 <_Replace3rdPartyIMWithSyrahIM+0x26c>
+18f097190:     	mov	x19, x0
+18f097194:     	bl	0x1900f8290 <_objc_msgSend$zone+0xfbb670>
+18f097198:     	mov	x20, x0
+18f09719c:     	bl	0x1900f8110 <_objc_msgSend$zone+0xfbb4f0>
+18f0971a0:     	cmp	x20, x0
+18f0971a4:     	b.ne	0x18f097370 <_Replace3rdPartyIMWithSyrahIM+0x274>
+18f0971a8:     	str	x23, [sp, #0x20]
+18f0971ac:     	mov	x0, x19
+18f0971b0:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfbb4e0>
+18f0971b4:     	mov	x23, x0
+18f0971b8:     	bl	0x18ef1b930 <_OUTLINED_FUNCTION_17>
+18f0971bc:     	ldr	x26, [x8]
+18f0971c0:     	mov	x0, x26
+18f0971c4:     	mov	x1, x23
+18f0971c8:     	mov	x2, x19
+18f0971cc:     	bl	0x1900f80f0 <_objc_msgSend$zone+0xfbb4d0>
+18f0971d0:     	cbz	x0, 0x18f097370 <_Replace3rdPartyIMWithSyrahIM+0x274>
+18f0971d4:     	mov	x24, x0
+18f0971d8:     	cmp	x23, #0x1
+18f0971dc:     	b.lt	0x18f097378 <_Replace3rdPartyIMWithSyrahIM+0x27c>
+18f0971e0:     	stp	x25, x21, [sp, #0x8]
+18f0971e4:     	mov	w21, #0x0               ; =0
+18f0971e8:     	ldr	w8, [sp, #0x2c]
+18f0971ec:     	sub	w8, w8, #0x1
+18f0971f0:     	str	w8, [sp, #0x1c]
+18f0971f4:     	mov	x25, x23
+18f0971f8:     	sub	x23, x23, #0x1
+18f0971fc:     	mov	x0, x24
+18f097200:     	mov	x1, x23
+18f097204:     	bl	0x1900f8120 <_objc_msgSend$zone+0xfbb500>
+18f097208:     	cbz	x0, 0x18f097338 <_Replace3rdPartyIMWithSyrahIM+0x23c>
+18f09720c:     	mov	x20, x0
+18f097210:     	bl	0x1900f8290 <_objc_msgSend$zone+0xfbb670>
+18f097214:     	mov	x27, x0
+18f097218:     	bl	0x1900f8230 <_objc_msgSend$zone+0xfbb610>
+18f09721c:     	cmp	x27, x0
+18f097220:     	b.ne	0x18f097338 <_Replace3rdPartyIMWithSyrahIM+0x23c>
+18f097224:     	mov	x0, x20
+18f097228:     	bl	0x1900f8210 <_objc_msgSend$zone+0xfbb5f0>
+18f09722c:     	mov	x1, x0
+18f097230:     	mov	x0, x26
+18f097234:     	mov	x2, x20
+18f097238:     	bl	0x1900f8200 <_objc_msgSend$zone+0xfbb5e0>
+18f09723c:     	cbz	x0, 0x18f097338 <_Replace3rdPartyIMWithSyrahIM+0x23c>
+18f097240:     	mov	x28, x0
+18f097244:     	str	xzr, [sp, #0x38]
+18f097248:     	add	x2, sp, #0x38
+18f09724c:     	bl	0x18ef1b93c <_OUTLINED_FUNCTION_18>
+18f097250:     	bl	0x1900f8250 <_objc_msgSend$zone+0xfbb630>
+18f097254:     	cbz	w0, 0x18f097330 <_Replace3rdPartyIMWithSyrahIM+0x234>
+18f097258:     	ldr	x0, [sp, #0x38]
+18f09725c:     	cbz	x0, 0x18f097330 <_Replace3rdPartyIMWithSyrahIM+0x234>
+18f097260:     	ldr	w1, [sp, #0x2c]
+18f097264:     	bl	0x18ef1b79c <_FindBundleIDMappingToSyrah>
+18f097268:     	cbz	x0, 0x18f097330 <_Replace3rdPartyIMWithSyrahIM+0x234>
+18f09726c:     	ldr	x0, [sp, #0x38]
+18f097270:     	ldr	w1, [sp, #0x2c]
+18f097274:     	bl	0x18ef1b79c <_FindBundleIDMappingToSyrah>
+18f097278:     	mov	x27, x0
+18f09727c:     	str	xzr, [sp, #0x30]
+18f097280:     	add	x2, sp, #0x30
+18f097284:     	bl	0x18ef1b8b8 <_OUTLINED_FUNCTION_10>
+18f097288:     	bl	0x1900f8250 <_objc_msgSend$zone+0xfbb630>
+18f09728c:     	cbz	w0, 0x18f0972c8 <_Replace3rdPartyIMWithSyrahIM+0x1cc>
+18f097290:     	ldr	x20, [sp, #0x30]
+18f097294:     	cbz	x20, 0x18f0972c8 <_Replace3rdPartyIMWithSyrahIM+0x1cc>
+18f097298:     	ldr	w8, [sp, #0x1c]
+18f09729c:     	adrp	x9, 0x1e0886000 <_gAppleInputMethodBundleIDMappingSpecMappings+0x50>
+18f0972a0:     	add	x9, x9, #0x110
+18f0972a4:     	ldr	x21, [x9, w8, uxtw #3]
+18f0972a8:     	ldr	x0, [x21]
+18f0972ac:     	cbz	x0, 0x18f09730c <_Replace3rdPartyIMWithSyrahIM+0x210>
+18f0972b0:     	mov	x1, x20
+18f0972b4:     	bl	0x190103120 <_objc_msgSend$zone+0xfc6500>
+18f0972b8:     	cbnz	w0, 0x18f0972d4 <_Replace3rdPartyIMWithSyrahIM+0x1d8>
+18f0972bc:     	ldr	x0, [x21, #0x10]!
+18f0972c0:     	cbnz	x0, 0x18f0972b0 <_Replace3rdPartyIMWithSyrahIM+0x1b4>
+18f0972c4:     	b	0x18f09730c <_Replace3rdPartyIMWithSyrahIM+0x210>
+18f0972c8:     	mov	x21, x27
+18f0972cc:     	bl	0x18ef1b93c <_OUTLINED_FUNCTION_18>
+18f0972d0:     	b	0x18f0972e8 <_Replace3rdPartyIMWithSyrahIM+0x1ec>
+18f0972d4:     	ldr	x2, [x27, #0x8]
+18f0972d8:     	mov	x0, x28
+18f0972dc:     	bl	0x18ef1b93c <_OUTLINED_FUNCTION_18>
+18f0972e0:     	bl	0x1900f8280 <_objc_msgSend$zone+0xfbb660>
+18f0972e4:     	bl	0x18ef1b954 <_OUTLINED_FUNCTION_20>
+18f0972e8:     	ldr	x2, [x21, #0x8]
+18f0972ec:     	mov	x0, x28
+18f0972f0:     	bl	0x1900f8280 <_objc_msgSend$zone+0xfbb660>
+18f0972f4:     	mov	x0, x24
+18f0972f8:     	bl	0x1900f8100 <_objc_msgSend$zone+0xfbb4e0>
+18f0972fc:     	bl	0x18ef1b970 <_OUTLINED_FUNCTION_22>
+18f097300:     	mov	x3, x28
+18f097304:     	bl	0x1900f80b0 <_objc_msgSend$zone+0xfbb490>
+18f097308:     	cbz	w0, 0x18f09731c <_Replace3rdPartyIMWithSyrahIM+0x220>
+18f09730c:     	mov	x0, x24
+18f097310:     	mov	x1, x23
+18f097314:     	bl	0x1900f8130 <_objc_msgSend$zone+0xfbb510>
+18f097318:     	b	0x18f09732c <_Replace3rdPartyIMWithSyrahIM+0x230>
+18f09731c:     	mov	x0, x24
+18f097320:     	mov	x1, x23
+18f097324:     	mov	x2, x28
+18f097328:     	bl	0x1900f8140 <_objc_msgSend$zone+0xfbb520>
+18f09732c:     	mov	w21, #0x1               ; =1
+18f097330:     	mov	x0, x28
+18f097334:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfbb750>
+18f097338:     	cmp	x25, #0x1
+18f09733c:     	b.gt	0x18f0971f4 <_Replace3rdPartyIMWithSyrahIM+0xf8>
+18f097340:     	cbz	w21, 0x18f09737c <_Replace3rdPartyIMWithSyrahIM+0x280>
+18f097344:     	bl	0x18ef1b8e0 <_OUTLINED_FUNCTION_12>
+18f097348:     	cmp	x8, #0x0
+18f09734c:     	ldp	x9, x0, [sp, #0x8]
+18f097350:     	csel	x3, x9, x8, eq
+18f097354:     	mov	x1, x24
+18f097358:     	mov	x2, x22
+18f09735c:     	ldr	x4, [sp, #0x20]
+18f097360:     	bl	0x18ef1ba48 <_OUTLINED_FUNCTION_35>
+18f097364:     	b	0x18f09737c <_Replace3rdPartyIMWithSyrahIM+0x280>
+18f097368:     	mov	w21, #0x0               ; =0
+18f09736c:     	b	0x18f09738c <_Replace3rdPartyIMWithSyrahIM+0x290>
+18f097370:     	mov	w21, #0x0               ; =0
+18f097374:     	b	0x18f097384 <_Replace3rdPartyIMWithSyrahIM+0x288>
+18f097378:     	mov	w21, #0x0               ; =0
+18f09737c:     	mov	x0, x24
+18f097380:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfbb750>
+18f097384:     	mov	x0, x19
+18f097388:     	bl	0x1900f8370 <_objc_msgSend$zone+0xfbb750>
+18f09738c:     	and	w0, w21, #0xff
+18f097390:     	ldp	x29, x30, [sp, #0x90]
+18f097394:     	ldp	x20, x19, [sp, #0x80]
+18f097398:     	ldp	x22, x21, [sp, #0x70]
+18f09739c:     	ldp	x24, x23, [sp, #0x60]
+18f0973a0:     	ldp	x26, x25, [sp, #0x50]
+18f0973a4:     	ldp	x28, x27, [sp, #0x40]
+18f0973a8:     	add	sp, sp, #0xa0
+18f0973ac:     	retab

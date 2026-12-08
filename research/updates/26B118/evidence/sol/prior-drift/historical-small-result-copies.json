@@ -1,0 +1,462 @@
+[
+  {
+    "source": "/Users/barut/Desktop/macOS-API-Research/research/updates/26B5112a/live-investigation/ghidra/AppKit-constraints-callsite-scan.json",
+    "source_sha256": "fdfd4f4700a38971d229152e78dc76d03d0d0274053c5610846d5daf38fe2233",
+    "data": {
+      "method": "Exact ARM64 direct-branch decode in __text",
+      "targets": [
+        "0x19005a9e0",
+        "0x19008e7f0",
+        "0x190081590"
+      ],
+      "matches": [
+        {
+          "source": "0x18a53147c",
+          "target": "0x19008e7f0",
+          "enclosing_symbol": "-[NSWindow(NSFullScreen) _setTileMinSize:tileMaxSize:tilePreferredSize:]",
+          "symbol_entry": "0x18a5313c4",
+          "next_symbol": "0x18a531550"
+        },
+        {
+          "source": "0x18a5314f8",
+          "target": "0x19005a9e0",
+          "enclosing_symbol": "-[NSWindow(NSFullScreen) _setTileMinSize:tileMaxSize:tilePreferredSize:]",
+          "symbol_entry": "0x18a5313c4",
+          "next_symbol": "0x18a531550"
+        },
+        {
+          "source": "0x18a531508",
+          "target": "0x190081590",
+          "enclosing_symbol": "-[NSWindow(NSFullScreen) _setTileMinSize:tileMaxSize:tilePreferredSize:]",
+          "symbol_entry": "0x18a5313c4",
+          "next_symbol": "0x18a531550"
+        }
+      ]
+    }
+  },
+  {
+    "source": "/Users/barut/Desktop/macOS-API-Research/research/updates/26B5112a/live-investigation/resize/ax-after-tiling-constraints.json",
+    "source_sha256": "ca6a394af3620ed1af50080a74c012bfccfcf6c0a5c9ea0ffb89ab387a15b92d",
+    "data": {
+      "pid": 16223,
+      "min": null,
+      "size_settable": 1,
+      "settable_error": 0,
+      "samples": [
+        {
+          "observed": [
+            600,
+            432
+          ],
+          "read_ms": 1.5217916666666667,
+          "setter_error": 0,
+          "requested": [
+            400,
+            300
+          ],
+          "setter_ms": 1.587875,
+          "read_error": 0
+        }
+      ],
+      "max_error": -25205,
+      "min_error": -25205,
+      "window_count": 1,
+      "max": null,
+      "trusted": true
+    }
+  },
+  {
+    "source": "/Users/barut/Desktop/macOS-API-Research/research/updates/26B5112a/live-investigation/resize/tiling-provenance.json",
+    "source_sha256": "f0a9ac5a72812a2c2eca86ae01e6770f1ad5cf0894e024641eb5604e939cf13f",
+    "data": {
+      "os": "ProductName:\t\tmacOS\nProductVersion:\t\t27.2\nBuildVersion:\t\t26B5112a\n",
+      "sip": "System Integrity Protection status: enabled.\n",
+      "target_pid": 16223,
+      "window_id": 516,
+      "variant": "genuine NSWindow with own tiling-constraint publication; nofullscreen entered",
+      "source_sha256": "2f96e0acfb4e0d0cf3dc0976f2abd08a13eca33449fbd496c4040cf83f9eaef4",
+      "binary_sha256": "40b5506b926efbd6c6d05ae13b1a22958a9541723a727b51c5d2c8fff325e640",
+      "controller_source_sha256": "28b6765db23e24125ddf4405d7ff5a69eeb835909c457bdb2d16f7abf3a7f67e",
+      "controller_binary_sha256": "3a866c2dbb843a01e0f2a5411168fdd19c38aaaff1ae44a4ef058cdc8dc88c78",
+      "closed_via": "explicit quit command; target exited0"
+    }
+  },
+  {
+    "source": "/Users/barut/Desktop/macOS-API-Research/research/updates/26B5112a/live-investigation/resize/target-tiling-session.jsonl",
+    "source_sha256": "bcf78f8bf16a4b881ae06d427eabddf6d50bff0e65a1823b67eeb1edc0867fec",
+    "records": [
+      {
+        "line": 1,
+        "data": {
+          "sequence": 1,
+          "content": [
+            0,
+            0,
+            800,
+            568
+          ],
+          "persistent_identifier": "2888D051-574E-412E-A91B-2000E5836907",
+          "frame": [
+            30,
+            30,
+            800,
+            600
+          ],
+          "min_frame": [
+            600,
+            432
+          ],
+          "operation": "configure",
+          "min_content": [
+            600,
+            400
+          ],
+          "draw_count": 0,
+          "resize_notifications": 1,
+          "window_id": 516,
+          "max_content": [
+            1000,
+            800
+          ],
+          "last_draw_bounds": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "custom_enforcement": false,
+          "max_frame": [
+            1000,
+            832
+          ],
+          "pid": 16223,
+          "window_class": "NSWindow"
+        }
+      },
+      {
+        "line": 2,
+        "data": {
+          "sequence": 2,
+          "content": [
+            0,
+            0,
+            800,
+            568
+          ],
+          "tiling": {
+            "minSize": [
+              600,
+              432
+            ],
+            "preferredSize": [
+              800,
+              600
+            ],
+            "constraints_present": true,
+            "model_present": true,
+            "maxSize": [
+              1000,
+              832
+            ]
+          },
+          "persistent_identifier": "2888D051-574E-412E-A91B-2000E5836907",
+          "frame": [
+            30,
+            30,
+            800,
+            600
+          ],
+          "full_screen": 0,
+          "min_frame": [
+            600,
+            432
+          ],
+          "operation": "tilingState",
+          "min_content": [
+            600,
+            400
+          ],
+          "draw_count": 2,
+          "resize_notifications": 1,
+          "window_id": 516,
+          "max_content": [
+            1000,
+            800
+          ],
+          "last_draw_bounds": [
+            0,
+            0,
+            800,
+            568
+          ],
+          "custom_enforcement": false,
+          "max_frame": [
+            1000,
+            832
+          ],
+          "pid": 16223,
+          "window_class": "NSWindow"
+        }
+      },
+      {
+        "line": 3,
+        "data": {
+          "sequence": 3,
+          "content": [
+            0,
+            0,
+            800,
+            568
+          ],
+          "tiling_before": {
+            "minSize": [
+              600,
+              432
+            ],
+            "preferredSize": [
+              800,
+              600
+            ],
+            "constraints_present": true,
+            "model_present": true,
+            "maxSize": [
+              1000,
+              832
+            ]
+          },
+          "persistent_identifier": "2888D051-574E-412E-A91B-2000E5836907",
+          "frame": [
+            30,
+            30,
+            800,
+            600
+          ],
+          "full_screen": 0,
+          "min_frame": [
+            600,
+            432
+          ],
+          "operation": "tilingLimits",
+          "min_content": [
+            600,
+            400
+          ],
+          "draw_count": 3,
+          "tiling_after": {
+            "minSize": [
+              100,
+              100
+            ],
+            "preferredSize": [
+              150,
+              150
+            ],
+            "constraints_present": true,
+            "model_present": true,
+            "maxSize": [
+              200,
+              200
+            ]
+          },
+          "resize_notifications": 1,
+          "window_id": 516,
+          "max_content": [
+            1000,
+            800
+          ],
+          "last_draw_bounds": [
+            0,
+            0,
+            800,
+            568
+          ],
+          "custom_enforcement": false,
+          "max_frame": [
+            1000,
+            832
+          ],
+          "pid": 16223,
+          "window_class": "NSWindow"
+        }
+      },
+      {
+        "line": 4,
+        "data": {
+          "sequence": 4,
+          "content": [
+            0,
+            0,
+            800,
+            568
+          ],
+          "tiling": {
+            "minSize": [
+              100,
+              100
+            ],
+            "preferredSize": [
+              150,
+              150
+            ],
+            "constraints_present": true,
+            "model_present": true,
+            "maxSize": [
+              200,
+              200
+            ]
+          },
+          "persistent_identifier": "2888D051-574E-412E-A91B-2000E5836907",
+          "frame": [
+            30,
+            30,
+            800,
+            600
+          ],
+          "full_screen": 0,
+          "min_frame": [
+            600,
+            432
+          ],
+          "operation": "tilingState",
+          "min_content": [
+            600,
+            400
+          ],
+          "draw_count": 4,
+          "resize_notifications": 1,
+          "window_id": 516,
+          "max_content": [
+            1000,
+            800
+          ],
+          "last_draw_bounds": [
+            0,
+            0,
+            800,
+            568
+          ],
+          "custom_enforcement": false,
+          "max_frame": [
+            1000,
+            832
+          ],
+          "pid": 16223,
+          "window_class": "NSWindow"
+        }
+      },
+      {
+        "line": 5,
+        "data": {
+          "sequence": 5,
+          "content": [
+            0,
+            0,
+            600,
+            400
+          ],
+          "tiling": {
+            "minSize": [
+              100,
+              100
+            ],
+            "preferredSize": [
+              150,
+              150
+            ],
+            "constraints_present": true,
+            "model_present": true,
+            "maxSize": [
+              200,
+              200
+            ]
+          },
+          "persistent_identifier": "2888D051-574E-412E-A91B-2000E5836907",
+          "frame": [
+            30,
+            198,
+            600,
+            432
+          ],
+          "full_screen": 0,
+          "min_frame": [
+            600,
+            432
+          ],
+          "operation": "tilingState",
+          "min_content": [
+            600,
+            400
+          ],
+          "draw_count": 6,
+          "resize_notifications": 2,
+          "window_id": 516,
+          "max_content": [
+            1000,
+            800
+          ],
+          "last_draw_bounds": [
+            0,
+            0,
+            600,
+            400
+          ],
+          "custom_enforcement": false,
+          "max_frame": [
+            1000,
+            832
+          ],
+          "pid": 16223,
+          "window_class": "NSWindow"
+        }
+      },
+      {
+        "line": 6,
+        "data": {
+          "sequence": 6,
+          "content": [
+            0,
+            0,
+            600,
+            400
+          ],
+          "persistent_identifier": "2888D051-574E-412E-A91B-2000E5836907",
+          "frame": [
+            30,
+            198,
+            600,
+            432
+          ],
+          "min_frame": [
+            600,
+            432
+          ],
+          "operation": "quit",
+          "min_content": [
+            600,
+            400
+          ],
+          "draw_count": 7,
+          "resize_notifications": 2,
+          "window_id": 516,
+          "max_content": [
+            1000,
+            800
+          ],
+          "last_draw_bounds": [
+            0,
+            0,
+            600,
+            400
+          ],
+          "custom_enforcement": false,
+          "max_frame": [
+            1000,
+            832
+          ],
+          "pid": 16223,
+          "window_class": "NSWindow"
+        }
+      }
+    ]
+  }
+]

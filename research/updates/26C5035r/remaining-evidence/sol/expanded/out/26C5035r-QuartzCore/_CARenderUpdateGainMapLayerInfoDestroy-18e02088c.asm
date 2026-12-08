@@ -1,0 +1,17 @@
+18e02088c	cbz x0,0x18e0208cc
+18e020890	pacibsp
+18e020894	stp x20,x19,[sp, #-0x20]!
+18e020898	stp x29,x30,[sp, #0x10]
+18e02089c	add x29,sp,#0x10
+18e0208a0	mov x19,x0
+18e0208a4	ldr x0,[x0]
+18e0208a8	bl 0x1900f5dc0
+18e0208ac	mov x0,x19
+18e0208b0	ldp x29,x30,[sp, #0x10]
+18e0208b4	ldp x20,x19,[sp], #0x20
+18e0208b8	autibsp
+18e0208bc	eor x16,x30,x30, LSL #0x1
+18e0208c0	tbz x16,#0x3e,0x18e0208c8
+18e0208c4	brk #0xc471
+18e0208c8	b 0x1900f5dc0
+18e0208cc	ret

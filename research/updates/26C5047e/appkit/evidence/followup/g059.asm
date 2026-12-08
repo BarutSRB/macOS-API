@@ -1,0 +1,14 @@
+18b6073ac	pacibsp
+18b6073b0	stp x29,x30,[sp, #-0x10]!
+18b6073b4	mov x29,sp
+18b6073b8	add x0,x20,#0x10
+18b6073bc	bl 0x190109d70
+18b6073c0	mov x0,x20
+18b6073c4	mov w1,#0x18
+18b6073c8	mov w2,#0x7
+18b6073cc	ldp x29,x30,[sp], #0x10
+18b6073d0	autibsp
+18b6073d4	eor x16,x30,x30, LSL #0x1
+18b6073d8	tbz x16,#0x3e,0x18b6073e0
+18b6073dc	brk #0xc471
+18b6073e0	b 0x1901097f0

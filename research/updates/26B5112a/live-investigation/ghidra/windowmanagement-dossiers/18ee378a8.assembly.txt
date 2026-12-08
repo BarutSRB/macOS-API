@@ -1,0 +1,30 @@
+0x18ee378a8: pacibsp
+0x18ee378ac: sub sp, sp, #0x50
+0x18ee378b0: stp d13, d12, [sp, #0x10]
+0x18ee378b4: stp d11, d10, [sp, #0x20]
+0x18ee378b8: stp d9, d8, [sp, #0x30]
+0x18ee378bc: stp x29, x30, [sp, #0x40]
+0x18ee378c0: add x29, sp, #0x40
+0x18ee378c4: mov v8.16B, v5.16B
+0x18ee378c8: mov v9.16B, v4.16B
+0x18ee378cc: mov v10.16B, v3.16B
+0x18ee378d0: mov v11.16B, v2.16B
+0x18ee378d4: mov v12.16B, v1.16B
+0x18ee378d8: mov v13.16B, v0.16B
+0x18ee378dc: adrp x8, 0x1e0887000
+0x18ee378e0: ldr x8, [x8, #0xd80]
+0x18ee378e4: stp x0, x8, [sp]
+0x18ee378e8: adrp x8, 0x1f520c000
+0x18ee378ec: add x1, x8, #0x230
+0x18ee378f0: mov x0, sp
+0x18ee378f4: bl 0x19010ce50
+0x18ee378f8: cbz x0, 0x18ee37908
+0x18ee378fc: stp d13, d12, [x0, #0x8]
+0x18ee37900: stp d11, d10, [x0, #0x18]
+0x18ee37904: stp d9, d8, [x0, #0x28]
+0x18ee37908: ldp x29, x30, [sp, #0x40]
+0x18ee3790c: ldp d9, d8, [sp, #0x30]
+0x18ee37910: ldp d11, d10, [sp, #0x20]
+0x18ee37914: ldp d13, d12, [sp, #0x10]
+0x18ee37918: add sp, sp, #0x50
+0x18ee3791c: retab

@@ -1,0 +1,9 @@
+# dyld_info -exports /usr/lib/libAccessibility.dylib | grep LiveActivity (26C60)
+        0x00025E8C  __AXAPIUsageLiveActivityHiddenForClient
+        0x000264B4  __AXAPIUsagePruneLiveActivityHiddenClients
+        0x000260D8  __AXAPIUsageSetLiveActivityHiddenForClient
+        0x5D36EAD0  _kAXAPIUsageLiveActivityHiddenClientsDidChangeNotification
+
+# dyld_info -section __TEXT __cstring (matching)
+0x18E3948A7 "com.apple.accessibility.api-usage.live-activity-hidden-clients.changed"
+0x18E396879 "APIUsageLiveActivityHiddenClients"

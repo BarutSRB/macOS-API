@@ -1,0 +1,129 @@
+image: AppKit
+old: -[_NSPopoverWindow dealloc] @ 0x18a692f28 size 148
+new: -[_NSPopoverWindow dealloc] @ 0x18a692fd0 size 188
+kind: code token_delta: 12
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -5,5 +5,5 @@
+ 910083fd
+ aa0003f3
+-["LOAD", 3112173588, ["DATA", "__DATA_DIRTY", "__objc_ivar", "__MergedGlobals", 0]]
++["LOAD", 3112173588, ["DATA", "__DATA_DIRTY", "__objc_ivar", "__MergedGlobals", 4]]
+ 8b140008
+ f9400102
+@@ -14,12 +14,20 @@
+ d2800002
+ ["BL", ["UNRESOLVED"]]
+-["ADDR", 2432696340, ["DATA", "__DATA_DIRTY", "__objc_ivar", "__MergedGlobals", 4]]
+-["LOAD", 3112173576, ["DATA", "__DATA_DIRTY", "__objc_ivar", "__MergedGlobals", 4]]
++["ADDR", 2432696340, ["DATA", "__DATA_DIRTY", "__objc_ivar", "__MergedGlobals", 8]]
++["LOAD", 3112173576, ["DATA", "__DATA_DIRTY", "__objc_ivar", "__MergedGlobals", 8]]
+ 8b080268
+ f9400100
+ ["BL", ["UNRESOLVED"]]
+-["LOAD", 3112173576, ["DATA", "__DATA_DIRTY", "__objc_ivar", "__MergedGlobals", 8]]
++["LOAD", 3112173576, ["DATA", "__DATA_DIRTY", "__objc_ivar", "__MergedGlobals", 12]]
+ 8b080268
+ f9400100
++["BL", ["UNRESOLVED"]]
++aa1303e0
++["BL", ["FN", "-[_NSPopoverWindow _removeRemotePopoverDismissalRecognizers]", 0]]
++["LOAD", 4181721088, ["UNRESOLVED"]]
++["BL", ["UNRESOLVED"]]
++["LOAD", 4181721091, ["DATA", "__DATA_CONST", "__const", "_NSWindowDidChangeParentWindowNotification", 0]]
++aa1303e2
++aa1303e4
+ ["BL", ["UNRESOLVED"]]
+ ["LOAD", 4181721096, ["DATA?", "__DATA_CONST", "__objc_superrefs"]]
+
+== 26B5112a disassembly (extracted Binaries/AppKit) ==
+000000018a692f28 <-[_NSPopoverWindow dealloc]>:
+18a692f28:     	pacibsp
+18a692f2c:     	sub	sp, sp, #0x30
+18a692f30:     	stp	x20, x19, [sp, #0x10]
+18a692f34:     	stp	x29, x30, [sp, #0x20]
+18a692f38:     	add	x29, sp, #0x20
+18a692f3c:     	mov	x19, x0
+18a692f40:     	adrp	x8, 0x1ed8ca000 <__MergedGlobals+0x4>
+18a692f44:     	ldrsw	x20, [x8, #0x54c]
+18a692f48:     	add	x8, x0, x20
+18a692f4c:     	ldr	x2, [x8]
+18a692f50:     	cbz	x2, 0x18a692f68 <-[_NSPopoverWindow dealloc]+0x40>
+18a692f54:     	mov	x0, x19
+18a692f58:     	bl	0x190037e00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x449a000>
+18a692f5c:     	ldr	x0, [x19, x20]
+18a692f60:     	mov	x2, #0x0                ; =0
+18a692f64:     	bl	0x19002ec70 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4490e70>
+18a692f68:     	adrp	x20, 0x1ed8ca000 <__MergedGlobals+0x4>
+18a692f6c:     	add	x20, x20, #0x550
+18a692f70:     	ldrsw	x8, [x20]
+18a692f74:     	add	x8, x19, x8
+18a692f78:     	ldr	x0, [x8]
+18a692f7c:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18a692f80:     	ldrsw	x8, [x20, #0x4]
+18a692f84:     	add	x8, x19, x8
+18a692f88:     	ldr	x0, [x8]
+18a692f8c:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18a692f90:     	adrp	x8, 0x1e0768000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1aba6fa39>
+18a692f94:     	ldr	x8, [x8, #0x918]
+18a692f98:     	stp	x19, x8, [sp]
+18a692f9c:     	adrp	x8, 0x1f4b86000 <__NSHitTestResultReportingScope+0x60122a8>
+18a692fa0:     	add	x1, x8, #0x30
+18a692fa4:     	mov	x0, sp
+18a692fa8:     	bl	0x19010ce50 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f050>
+18a692fac:     	ldp	x29, x30, [sp, #0x20]
+18a692fb0:     	ldp	x20, x19, [sp, #0x10]
+18a692fb4:     	add	sp, sp, #0x30
+18a692fb8:     	retab
+
+== 26B118 disassembly (extracted Binaries/AppKit) ==
+000000018a692fd0 <-[_NSPopoverWindow dealloc]>:
+18a692fd0:     	pacibsp
+18a692fd4:     	sub	sp, sp, #0x30
+18a692fd8:     	stp	x20, x19, [sp, #0x10]
+18a692fdc:     	stp	x29, x30, [sp, #0x20]
+18a692fe0:     	add	x29, sp, #0x20
+18a692fe4:     	mov	x19, x0
+18a692fe8:     	adrp	x8, 0x1ed8d1000 <__MergedGlobals+0x10>
+18a692fec:     	ldrsw	x20, [x8, #0xf6c]
+18a692ff0:     	add	x8, x0, x20
+18a692ff4:     	ldr	x2, [x8]
+18a692ff8:     	cbz	x2, 0x18a693010 <-[_NSPopoverWindow dealloc]+0x40>
+18a692ffc:     	mov	x0, x19
+18a693000:     	bl	0x190037e20 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4494b20>
+18a693004:     	ldr	x0, [x19, x20]
+18a693008:     	mov	x2, #0x0                ; =0
+18a69300c:     	bl	0x19002ec90 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x448b990>
+18a693010:     	adrp	x20, 0x1ed8d1000 <__MergedGlobals+0x10>
+18a693014:     	add	x20, x20, #0xf70
+18a693018:     	ldrsw	x8, [x20]
+18a69301c:     	add	x8, x19, x8
+18a693020:     	ldr	x0, [x8]
+18a693024:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18a693028:     	ldrsw	x8, [x20, #0x4]
+18a69302c:     	add	x8, x19, x8
+18a693030:     	ldr	x0, [x8]
+18a693034:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18a693038:     	mov	x0, x19
+18a69303c:     	bl	0x18b00f4d4 <-[_NSPopoverWindow _removeRemotePopoverDismissalRecognizers]>
+18a693040:     	adrp	x8, 0x1e0169000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545c5d00>
+18a693044:     	ldr	x0, [x8, #0xd28]
+18a693048:     	bl	0x19004cd90 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a9a90>
+18a69304c:     	adrp	x8, 0x1e06fd000 <___block_descriptor_32_e12_^?24?0#8:16l>
+18a693050:     	ldr	x3, [x8, #0x68]
+18a693054:     	mov	x2, x19
+18a693058:     	mov	x4, x19
+18a69305c:     	bl	0x19006d970 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44ca670>
+18a693060:     	adrp	x8, 0x1e0764000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ab9169d4>
+18a693064:     	ldr	x8, [x8, #0x4c0]
+18a693068:     	stp	x19, x8, [sp]
+18a69306c:     	adrp	x8, 0x1f4b9f000 <__NSHitTestResultReportingScope+0x601b268>
+18a693070:     	add	x1, x8, #0xb20
+18a693074:     	mov	x0, sp
+18a693078:     	bl	0x19010ce60 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569b60>
+18a69307c:     	ldp	x29, x30, [sp, #0x20]
+18a693080:     	ldp	x20, x19, [sp, #0x10]
+18a693084:     	add	sp, sp, #0x30
+18a693088:     	retab

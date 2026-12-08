@@ -1,0 +1,115 @@
+
+/Users/barut/macOS-API-Research/snapshots/27.2-26B123-arm64e/Binaries/SkyLight:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+0000000182b1b150 <__ZL19postEventsWithStyle17CGSPostEventStylejjjRKNSt3__16vectorIP14SLSEventRecordNS0_9allocatorIS3_EEEE>:
+182b1b150: d503237f    	pacibsp
+182b1b154: a9ba6ffc    	stp	x28, x27, [sp, #-0x60]!
+182b1b158: a90167fa    	stp	x26, x25, [sp, #0x10]
+182b1b15c: a9025ff8    	stp	x24, x23, [sp, #0x20]
+182b1b160: a90357f6    	stp	x22, x21, [sp, #0x30]
+182b1b164: a9044ff4    	stp	x20, x19, [sp, #0x40]
+182b1b168: a9057bfd    	stp	x29, x30, [sp, #0x50]
+182b1b16c: 910143fd    	add	x29, sp, #0x50
+182b1b170: aa0303f3    	mov	x19, x3
+182b1b174: aa0203f4    	mov	x20, x2
+182b1b178: aa0103f5    	mov	x21, x1
+182b1b17c: aa0003f6    	mov	x22, x0
+182b1b180: a9402488    	ldp	x8, x9, [x4]
+182b1b184: eb09011f    	cmp	x8, x9
+182b1b188: 54000400    	b.eq	0x182b1b208 <__ZL19postEventsWithStyle17CGSPostEventStylejjjRKNSt3__16vectorIP14SLSEventRecordNS0_9allocatorIS3_EEEE+0xb8>
+182b1b18c: aa0403fa    	mov	x26, x4
+182b1b190: 97ef5da7    	bl	0x1826f282c <__ZL19tccPostEventServicev>
+182b1b194: 97ef5dd3    	bl	0x1826f28e0 <__ZN12_GLOBAL__N_113SLSTCCService13requestAccessEv>
+182b1b198: d2800000    	mov	x0, #0x0                ; =0
+182b1b19c: d2800001    	mov	x1, #0x0                ; =0
+182b1b1a0: 95555f54    	bl	0x188072ef0 <_objc_msgSend$zeroingContainer+0x5374650>
+182b1b1a4: aa0003f7    	mov	x23, x0
+182b1b1a8: a9406758    	ldp	x24, x25, [x26]
+182b1b1ac: eb19031f    	cmp	x24, x25
+182b1b1b0: 54000120    	b.eq	0x182b1b1d4 <__ZL19postEventsWithStyle17CGSPostEventStylejjjRKNSt3__16vectorIP14SLSEventRecordNS0_9allocatorIS3_EEEE+0x84>
+182b1b1b4: f8408700    	ldr	x0, [x24], #0x8
+182b1b1b8: 90000010    	adrp	x16, 0x182b1b000 <_SLEventTapPostEvent+0x80>
+182b1b1bc: 912e9210    	add	x16, x16, #0xba4
+182b1b1c0: dac123f0    	paciza	x16
+182b1b1c4: aa1003e1    	mov	x1, x16
+182b1b1c8: aa1703e2    	mov	x2, x23
+182b1b1cc: 97f120c7    	bl	0x1827634e8 <_CGSEncodeEventRecord>
+182b1b1d0: 17fffff7    	b	0x182b1b1ac <__ZL19postEventsWithStyle17CGSPostEventStylejjjRKNSt3__16vectorIP14SLSEventRecordNS0_9allocatorIS3_EEEE+0x5c>
+182b1b1d4: aa1703e0    	mov	x0, x23
+182b1b1d8: 95555f52    	bl	0x188072f20 <_objc_msgSend$zeroingContainer+0x5374680>
+182b1b1dc: aa0003f8    	mov	x24, x0
+182b1b1e0: aa1703e0    	mov	x0, x23
+182b1b1e4: 95555f53    	bl	0x188072f30 <_objc_msgSend$zeroingContainer+0x5374690>
+182b1b1e8: aa0003f9    	mov	x25, x0
+182b1b1ec: b0000050    	adrp	x16, 0x182b24000 <__XPostEventTapData+0xdc>
+182b1b1f0: 91163210    	add	x16, x16, #0x58c
+182b1b1f4: dac123f0    	paciza	x16
+182b1b1f8: 7140133f    	cmp	w25, #0x4, lsl #12      ; =0x4000
+182b1b1fc: 54000328    	b.hi	0x182b1b260 <__ZL19postEventsWithStyle17CGSPostEventStylejjjRKNSt3__16vectorIP14SLSEventRecordNS0_9allocatorIS3_EEEE+0x110>
+182b1b200: a9402748    	ldp	x8, x9, [x26]
+182b1b204: 14000005    	b	0x182b1b218 <__ZL19postEventsWithStyle17CGSPostEventStylejjjRKNSt3__16vectorIP14SLSEventRecordNS0_9allocatorIS3_EEEE+0xc8>
+182b1b208: 52800019    	mov	w25, #0x0               ; =0
+182b1b20c: d2800018    	mov	x24, #0x0               ; =0
+182b1b210: d2800017    	mov	x23, #0x0               ; =0
+182b1b214: aa0803e9    	mov	x9, x8
+182b1b218: cb080129    	sub	x9, x9, x8
+182b1b21c: b0000050    	adrp	x16, 0x182b24000 <__XPostEventTapData+0xdc>
+182b1b220: 91092210    	add	x16, x16, #0x248
+182b1b224: dac123f0    	paciza	x16
+182b1b228: f100213f    	cmp	x9, #0x8
+182b1b22c: 540001a1    	b.ne	0x182b1b260 <__ZL19postEventsWithStyle17CGSPostEventStylejjjRKNSt3__16vectorIP14SLSEventRecordNS0_9allocatorIS3_EEEE+0x110>
+182b1b230: f9400108    	ldr	x8, [x8]
+182b1b234: b9403908    	ldr	w8, [x8, #0x38]
+182b1b238: 7100011f    	cmp	w8, #0x0
+182b1b23c: b0000050    	adrp	x16, 0x182b24000 <__XPostEventTapData+0xdc>
+182b1b240: 91092210    	add	x16, x16, #0x248
+182b1b244: dac123f0    	paciza	x16
+182b1b248: aa1003e8    	mov	x8, x16
+182b1b24c: b0000050    	adrp	x16, 0x182b24000 <__XPostEventTapData+0xdc>
+182b1b250: 910e3210    	add	x16, x16, #0x38c
+182b1b254: dac123f0    	paciza	x16
+182b1b258: 9a88b21b    	csel	x27, x16, x8, lt
+182b1b25c: 14000002    	b	0x182b1b264 <__ZL19postEventsWithStyle17CGSPostEventStylejjjRKNSt3__16vectorIP14SLSEventRecordNS0_9allocatorIS3_EEEE+0x114>
+182b1b260: aa1003fb    	mov	x27, x16
+182b1b264: 97ee1c4e    	bl	0x1826a239c <_CGSEventServerPort>
+182b1b268: aa1603e1    	mov	x1, x22
+182b1b26c: aa1503e2    	mov	x2, x21
+182b1b270: aa1403e3    	mov	x3, x20
+182b1b274: aa1303e4    	mov	x4, x19
+182b1b278: aa1803e5    	mov	x5, x24
+182b1b27c: aa1903e6    	mov	x6, x25
+182b1b280: d63f0b7f    	blraaz	x27
+182b1b284: 34000180    	cbz	w0, 0x182b1b2b4 <__ZL19postEventsWithStyle17CGSPostEventStylejjjRKNSt3__16vectorIP14SLSEventRecordNS0_9allocatorIS3_EEEE+0x164>
+182b1b288: 710fbc1f    	cmp	w0, #0x3ef
+182b1b28c: 54000140    	b.eq	0x182b1b2b4 <__ZL19postEventsWithStyle17CGSPostEventStylejjjRKNSt3__16vectorIP14SLSEventRecordNS0_9allocatorIS3_EEEE+0x164>
+182b1b290: 97f85151    	bl	0x18292f7d4 <_CGSInvalidateEventServerPort>
+182b1b294: 97ee1c42    	bl	0x1826a239c <_CGSEventServerPort>
+182b1b298: aa1603e1    	mov	x1, x22
+182b1b29c: aa1503e2    	mov	x2, x21
+182b1b2a0: aa1403e3    	mov	x3, x20
+182b1b2a4: aa1303e4    	mov	x4, x19
+182b1b2a8: aa1803e5    	mov	x5, x24
+182b1b2ac: aa1903e6    	mov	x6, x25
+182b1b2b0: d63f0b7f    	blraaz	x27
+182b1b2b4: b40001b7    	cbz	x23, 0x182b1b2e8 <__ZL19postEventsWithStyle17CGSPostEventStylejjjRKNSt3__16vectorIP14SLSEventRecordNS0_9allocatorIS3_EEEE+0x198>
+182b1b2b8: aa1703e0    	mov	x0, x23
+182b1b2bc: a9457bfd    	ldp	x29, x30, [sp, #0x50]
+182b1b2c0: a9444ff4    	ldp	x20, x19, [sp, #0x40]
+182b1b2c4: a94357f6    	ldp	x22, x21, [sp, #0x30]
+182b1b2c8: a9425ff8    	ldp	x24, x23, [sp, #0x20]
+182b1b2cc: a94167fa    	ldp	x26, x25, [sp, #0x10]
+182b1b2d0: a8c66ffc    	ldp	x28, x27, [sp], #0x60
+182b1b2d4: d50323ff    	autibsp
+182b1b2d8: ca1e07d0    	eor	x16, x30, x30, lsl #1
+182b1b2dc: b6f00050    	tbz	x16, #0x3e, 0x182b1b2e4 <__ZL19postEventsWithStyle17CGSPostEventStylejjjRKNSt3__16vectorIP14SLSEventRecordNS0_9allocatorIS3_EEEE+0x194>
+182b1b2e0: d4388e20    	brk	#0xc471
+182b1b2e4: 15556127    	b	0x188073780 <_objc_msgSend$zeroingContainer+0x5374ee0>
+182b1b2e8: a9457bfd    	ldp	x29, x30, [sp, #0x50]
+182b1b2ec: a9444ff4    	ldp	x20, x19, [sp, #0x40]
+182b1b2f0: a94357f6    	ldp	x22, x21, [sp, #0x30]
+182b1b2f4: a9425ff8    	ldp	x24, x23, [sp, #0x20]
+182b1b2f8: a94167fa    	ldp	x26, x25, [sp, #0x10]
+182b1b2fc: a8c66ffc    	ldp	x28, x27, [sp], #0x60
+182b1b300: d65f0fff    	retab

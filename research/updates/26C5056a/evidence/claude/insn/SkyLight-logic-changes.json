@@ -1,0 +1,5971 @@
+[
+ {
+  "changed_insns": 348,
+  "name": "__ZL28post_filtered_event_tap_dataj17CGSPostEventStylejjjPhj",
+  "old_size": 2568,
+  "new_size": 2500,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov x23, x5",
+     "mov x24, x4",
+     "str w3, [sp, #0x38]",
+     "mov x25, x2",
+     "mov x21, x1"
+    ],
+    [
+     "mov x25, x5",
+     "mov x19, x4",
+     "mov x21, x3",
+     "mov x23, x2",
+     "mov x22, x1",
+     "mov x26, x0"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str w0, [sp, #0x4c]",
+     "b.eq ADDR",
+     "adrp x8, ADDR",
+     "ldr x22, [x8, #PAGEOFF]",
+     "cbz x22, ADDR",
+     "ldr w8, [x22, #0x4]"
+    ],
+    [
+     "bl ADDR",
+     "mov x24, x0",
+     "cmp w20, #0x1",
+     "b.ne ADDR",
+     "mov x0, x26",
+     "mov x1, x22"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "cmp w19, #0x2",
+     "b.eq ADDR",
+     "cmp w19, #0x1",
+     "b.ne ADDR",
+     "cmp w21, #0x2",
+     "mov w8, #0x3"
+    ],
+    [
+     "cmp w24, #0x1"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov x0, x19"
+    ],
+    [
+     "str wzr, [sp, #0x58]",
+     "str w26, [sp, #0x5c]",
+     "cbnz w26, ADDR",
+     "adrp x8, ADDR",
+     "ldr x26, [x8, #PAGEOFF]",
+     "cbz x26, ADDR"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "ldr w8, [x19, #0x40]",
+     "cmp w8, w25"
+    ],
+    [
+     "ldr w8, [x26, #0x40]",
+     "cmp w8, w23"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "ldrb w8, [x19, #0x4c]"
+    ],
+    [
+     "ldrb w8, [x26, #0x4c]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov x26, x22",
+     "ldrb w8, [x19, #0x104]"
+    ],
+    [
+     "ldrb w8, [x26, #0x104]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "ldr x22, [x8, #PAGEOFF]",
+     "mov x0, x22"
+    ],
+    [
+     "ldr x27, [x8, #PAGEOFF]",
+     "mov x0, x27"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 114,
+  "name": "-[WSGestureEventProcessor annotate_internal:annotationParams:windowConn:eventRegionID:isCaptured:defaultWindow:overrideCaptureCid:]",
+  "old_size": 2692,
+  "new_size": 2768,
+  "ops": [
+   [
+    "replace",
+    [
+     "sub sp, sp, #0xb0",
+     "stp d9, d8, [sp, #0x40]",
+     "stp x28, x27, [sp, #0x50]",
+     "stp x26, x25, [sp, #0x60]",
+     "stp x24, x23, [sp, #0x70]",
+     "stp x22, x21, [sp, #0x80]"
+    ],
+    [
+     "sub sp, sp, #0xc0",
+     "stp d9, d8, [sp, #0x50]",
+     "stp x28, x27, [sp, #0x60]",
+     "stp x26, x25, [sp, #0x70]",
+     "stp x24, x23, [sp, #0x80]",
+     "stp x22, x21, [sp, #0x90]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str x0, [sp, #0x28]"
+    ],
+    [
+     "str x0, [sp, #0x38]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str x0, [sp, #0x20]"
+    ],
+    [
+     "str x0, [sp, #0x30]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "ldr x0, [sp, #0x28]"
+    ],
+    [
+     "ldr x0, [sp, #0x38]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str x8, [sp, #0x10]"
+    ],
+    [
+     "stp x8, x25, [sp, #0x20]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "ldr x0, [sp, #0x10]"
+    ],
+    [
+     "ldr x0, [sp, #0x20]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "ldr w20, [x23, #0x88]",
+     "sub w8, w20, #0x3c"
+    ],
+    [
+     "ldr w28, [x23, #0x88]",
+     "sub w8, w28, #0x3c"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "ldr w20, [x23, #0xa4]",
+     "cmp w20, #0x20"
+    ],
+    [
+     "ldr w28, [x23, #0xa4]",
+     "cmp w28, #0x20"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 81,
+  "name": "-[WSHIDToSLSEventDispatcher postHIDEvent:forTargetIdentifier:toConnectionID:]",
+  "old_size": 2540,
+  "new_size": 2576,
+  "ops": [
+   [
+    "replace",
+    [
+     "add x21, sp, #0x220"
+    ],
+    [
+     "add x22, sp, #0x220"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "lsr x22, x19, #32"
+    ],
+    [
+     "lsr x21, x19, #32"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov x0, x22"
+    ],
+    [
+     "mov x0, x21"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov x22, x0"
+    ],
+    [
+     "mov x21, x0"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "cmp w22, #0xb"
+    ],
+    [
+     "cmp w21, #0xb"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w21, #0x5",
+     "movk w21, #0xb, lsl #16"
+    ],
+    [
+     "mov w22, #0x5",
+     "movk w22, #0xb, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "add w1, w21, #0x11"
+    ],
+    [
+     "add w1, w22, #0x11"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "add w1, w21, #0x2"
+    ],
+    [
+     "add w1, w22, #0x2"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 79,
+  "name": "_WSAuditTokenGetMonitorEventsPermissionLevel",
+  "old_size": 304,
+  "new_size": 248,
+  "ops": [
+   [
+    "replace",
+    [
+     "sub sp, sp, #0x70",
+     "stp x20, x19, [sp, #0x50]",
+     "stp x29, x30, [sp, #0x60]",
+     "add x29, sp, #0x60"
+    ],
+    [
+     "sub sp, sp, #0x50",
+     "stp x20, x19, [sp, #0x30]",
+     "stp x29, x30, [sp, #0x40]",
+     "add x29, sp, #0x40"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "stp q0, q1, [sp, #0x20]",
+     "adrp x1, ADDR",
+     "add x1, x1, #PAGEOFF",
+     "adrp x16, ADDR",
+     "add x16, x16, #PAGEOFF",
+     "paciza x16"
+    ],
+    [
+     "stp q0, q1, [sp]",
+     "mov x0, sp"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x2",
+     "ldur x8, [x29, #-0x18]",
+     "adrp x9, ADDR",
+     "ldr x9, [x9, #PAGEOFF]",
+     "ldr x9, [x9]",
+     "cmp x9, x8"
+    ],
+    [
+     "mov w0, #0x4",
+     "b ADDR"
+    ]
+   ],
+   [
+    "delete",
+    [
+     "adrp x8, ADDR",
+     "ldr x8, [x8, #PAGEOFF]",
+     "cmn x8, #0x1",
+     "b.ne ADDR",
+     "adrp x8, ADDR",
+     "ldrb w8, [x8, #PAGEOFF]"
+    ],
+    []
+   ],
+   [
+    "replace",
+    [
+     "cbz w0, ADDR",
+     "bl ADDR",
+     "cmp w0, #0x0",
+     "mov w8, #0x1",
+     "cinc w0, w8, eq",
+     "b ADDR"
+    ],
+    [
+     "tbnz w0, #0x0, ADDR",
+     "ldp q0, q1, [x19]",
+     "stp q0, q1, [sp]"
+    ]
+   ],
+   [
+    "insert",
+    [],
+    [
+     "adrp x16, ADDR",
+     "add x16, x16, #PAGEOFF",
+     "paciza x16",
+     "mov x2, x16",
+     "mov x0, sp"
+    ]
+   ],
+   [
+    "insert",
+    [],
+    [
+     "tbz w0, #0x0, ADDR",
+     "mov w0, #0x2"
+    ]
+   ],
+   [
+    "insert",
+    [],
+    [
+     "ldp q0, q1, [x19]",
+     "stp q0, q1, [sp]",
+     "adrp x1, ADDR",
+     "add x1, x1, #PAGEOFF",
+     "adrp x16, ADDR",
+     "add x16, x16, #PAGEOFF"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 60,
+  "name": "_WSEventQuarantineDecideDelivery",
+  "old_size": 804,
+  "new_size": 896,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov x19, x4"
+    ],
+    [
+     "mov x21, x4"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov x21, x1",
+     "mov x20, x0"
+    ],
+    [
+     "mov x20, x1",
+     "mov x19, x0"
+    ]
+   ],
+   [
+    "insert",
+    [],
+    [
+     "mov w1, #0x1"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "cbz w0, ADDR",
+     "mov x0, x21",
+     "bl ADDR",
+     "mov x21, x0",
+     "cbz w24, ADDR"
+    ],
+    [
+     "mov x25, x0"
+    ]
+   ],
+   [
+    "insert",
+    [],
+    [
+     "mov x20, x0",
+     "tbz w25, #0x0, ADDR",
+     "cbz w24, ADDR",
+     "mov x0, x19",
+     "bl ADDR"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "cbz x21, ADDR",
+     "ldp q0, q1, [x20, #0xf0]"
+    ],
+    [
+     "cbz x20, ADDR",
+     "ldp q0, q1, [x19, #0xf0]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "ldr x0, [x21, #0x270]"
+    ],
+    [
+     "ldr x0, [x20, #0x270]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w21, #0x0"
+    ],
+    [
+     "cbz w24, ADDR",
+     "mov x0, x19",
+     "bl ADDR",
+     "mov x2, x0"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 60,
+  "name": "__ZL38hid_translation_state_append_hid_eventP23hid_translation_state_tP12__IOHIDEventP14__IOHIDService",
+  "old_size": 5596,
+  "new_size": 5572,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str q0, [x0, #0x100]",
+     "str xzr, [x0, #0x110]"
+    ],
+    [
+     "stp q0, q0, [x0, #0x100]"
+    ]
+   ],
+   [
+    "delete",
+    [
+     "mov w8, #0x1d",
+     "mov w9, #0x12",
+     "cmp w0, #0x0",
+     "csel w8, w9, w8, ne",
+     "str w8, [x23, #0x8]"
+    ],
+    []
+   ],
+   [
+    "insert",
+    [],
+    [
+     "str w0, [x23, #0x8]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w23, #0x118",
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov w23, #0x120",
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str q0, [x0, #0x100]",
+     "str xzr, [x0, #0x110]"
+    ],
+    [
+     "stp q0, q0, [x0, #0x100]"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 57,
+  "name": "-[WSGestureEventProcessor event_find_window:annotationParams:]",
+  "old_size": 680,
+  "new_size": 740,
+  "ops": [
+   [
+    "replace",
+    [
+     "bl ADDR",
+     "cbz w0, ADDR"
+    ],
+    [
+     "adrp x8, ADDR",
+     "add x8, x8, #PAGEOFF",
+     "ldarb w8, [x8]",
+     "cmp w8, #0x2",
+     "b.eq ADDR",
+     "cbz w8, ADDR"
+    ]
+   ],
+   [
+    "insert",
+    [],
+    [
+     "add x0, sp, #0x10",
+     "bl ADDR",
+     "bl ADDR",
+     "mov x21, x0",
+     "adrp x8, ADDR",
+     "ldr d0, [x8, #PAGEOFF]"
+    ]
+   ],
+   [
+    "delete",
+    [
+     "add x0, sp, #0x10",
+     "bl ADDR",
+     "bl ADDR",
+     "mov x21, x0",
+     "adrp x8, ADDR",
+     "ldr d0, [x8, #PAGEOFF]"
+    ],
+    []
+   ],
+   [
+    "delete",
+    [
+     "bl ADDR"
+    ],
+    []
+   ],
+   [
+    "delete",
+    [
+     "b ADDR"
+    ],
+    []
+   ]
+  ]
+ },
+ {
+  "changed_insns": 48,
+  "name": "_CGXRunOneEventPass",
+  "old_size": 1712,
+  "new_size": 1716,
+  "ops": [
+   [
+    "replace",
+    [
+     "sub sp, sp, #0xc0",
+     "stp x28, x27, [sp, #0x60]",
+     "stp x26, x25, [sp, #0x70]",
+     "stp x24, x23, [sp, #0x80]",
+     "stp x22, x21, [sp, #0x90]",
+     "stp x20, x19, [sp, #0xa0]"
+    ],
+    [
+     "sub sp, sp, #0xb0",
+     "stp x28, x27, [sp, #0x50]",
+     "stp x26, x25, [sp, #0x60]",
+     "stp x24, x23, [sp, #0x70]",
+     "stp x22, x21, [sp, #0x80]",
+     "stp x20, x19, [sp, #0x90]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str x8, [sp, #0x58]"
+    ],
+    [
+     "str x8, [sp, #0x48]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "stp x10, x9, [sp, #0x18]"
+    ],
+    [
+     "stp x10, x9, [sp, #0x10]"
+    ]
+   ],
+   [
+    "insert",
+    [],
+    [
+     "adrp x21, ADDR"
+    ]
+   ],
+   [
+    "delete",
+    [
+     "adrp x21, ADDR"
+    ],
+    []
+   ],
+   [
+    "replace",
+    [
+     "ldrb w8, [x25, #PAGEOFF]"
+    ],
+    [
+     "ldrb w8, [x21, #PAGEOFF]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "ldr w0, [x21, #PAGEOFF]"
+    ],
+    [
+     "ldr w0, [x25, #PAGEOFF]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "stp q0, q1, [sp, #0x30]"
+    ],
+    [
+     "stp q0, q1, [sp, #0x20]"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 47,
+  "name": "_WSAuditTokenGetPostEventsPermissionLevel",
+  "old_size": 260,
+  "new_size": 204,
+  "ops": [
+   [
+    "replace",
+    [
+     "sub sp, sp, #0x70",
+     "stp x20, x19, [sp, #0x50]",
+     "stp x29, x30, [sp, #0x60]",
+     "add x29, sp, #0x60"
+    ],
+    [
+     "sub sp, sp, #0x50",
+     "stp x20, x19, [sp, #0x30]",
+     "stp x29, x30, [sp, #0x40]",
+     "add x29, sp, #0x40"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "stp q0, q1, [sp, #0x20]",
+     "adrp x1, ADDR",
+     "add x1, x1, #PAGEOFF",
+     "adrp x16, ADDR",
+     "add x16, x16, #PAGEOFF",
+     "paciza x16"
+    ],
+    [
+     "stp q0, q1, [sp]",
+     "mov x0, sp"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x2"
+    ],
+    [
+     "mov w0, #0x4"
+    ]
+   ],
+   [
+    "delete",
+    [
+     "adrp x8, ADDR",
+     "ldr x8, [x8, #PAGEOFF]",
+     "cmn x8, #0x1",
+     "b.ne ADDR",
+     "adrp x8, ADDR",
+     "ldrb w8, [x8, #PAGEOFF]"
+    ],
+    []
+   ],
+   [
+    "replace",
+    [
+     "cbz w0, ADDR"
+    ],
+    [
+     "tbz w0, #0x0, ADDR",
+     "mov w0, #0x2",
+     "b ADDR",
+     "ldp q0, q1, [x19]",
+     "stp q0, q1, [sp]",
+     "adrp x1, ADDR"
+    ]
+   ],
+   [
+    "delete",
+    [
+     "cmp w0, #0x0",
+     "mov w8, #0x1",
+     "cinc w0, w8, eq",
+     "b ADDR",
+     "mov w0, #0x0"
+    ],
+    []
+   ],
+   [
+    "replace",
+    [
+     "ldp x29, x30, [sp, #0x60]",
+     "ldp x20, x19, [sp, #0x50]",
+     "add sp, sp, #0x70"
+    ],
+    [
+     "ldp x29, x30, [sp, #0x40]",
+     "ldp x20, x19, [sp, #0x30]",
+     "add sp, sp, #0x50"
+    ]
+   ],
+   [
+    "delete",
+    [
+     "adrp x0, ADDR",
+     "add x0, x0, #PAGEOFF",
+     "adrp x1, ADDR",
+     "add x1, x1, #PAGEOFF"
+    ],
+    []
+   ]
+  ]
+ },
+ {
+  "changed_insns": 47,
+  "name": "_CGXMarkUpSyntheticEvent",
+  "old_size": 588,
+  "new_size": 532,
+  "ops": [
+   [
+    "replace",
+    [
+     "adrp x20, ADDR",
+     "ldr x8, [x20, #PAGEOFF]",
+     "cbz x8, ADDR",
+     "ldr w9, [x8, #0x4]",
+     "cmp w9, #0x33",
+     "b.hi ADDR"
+    ],
+    [
+     "adrp x21, ADDR",
+     "ldr x8, [x21, #PAGEOFF]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "cbnz x19, ADDR"
+    ],
+    [
+     "mov w20, #0x0"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "cmp w0, #0x2",
+     "cset w21, ne"
+    ],
+    [
+     "mov x20, x0",
+     "cmp w20, #0x4",
+     "ccmp w20, #0x2, #0x4, ne"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "tbz w8, #0x2, ADDR",
+     "ldr x8, [x19, #0xe0]"
+    ],
+    [
+     "tbnz w8, #0x2, ADDR",
+     "ldr x8, [x21, #PAGEOFF]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "ldr x0, [x8, #0x80]",
+     "str xzr, [x8, #0x80]",
+     "cbz x0, ADDR",
+     "ldur x8, [x29, #-0x38]",
+     "adrp x9, ADDR",
+     "ldr x9, [x9, #PAGEOFF]"
+    ],
+    [
+     "ldr w9, [x8, #0x4]",
+     "cmp w9, #0x34",
+     "b.lo ADDR"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "cbz w21, ADDR",
+     "ldr x8, [x20, #0x448]"
+    ],
+    [
+     "ldr x8, [x21, #PAGEOFF]"
+    ]
+   ],
+   [
+    "insert",
+    [],
+    [
+     "cmp w20, #0x4",
+     "b.eq ADDR",
+     "cmp w20, #0x2",
+     "b.ne ADDR",
+     "cmp w20, #0x2",
+     "b.ne ADDR"
+    ]
+   ],
+   [
+    "insert",
+    [],
+    [
+     "strb w9, [x19, #0x110]"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 43,
+  "name": "__XPlaceTap",
+  "old_size": 1068,
+  "new_size": 1076,
+  "ops": [
+   [
+    "replace",
+    [
+     "cbnz w22, ADDR",
+     "cmp w24, #0x2",
+     "b.eq ADDR",
+     "adrp x8, ADDR",
+     "ldr x20, [x8, #PAGEOFF]",
+     "mov x0, x20"
+    ],
+    [
+     "cbz w22, ADDR"
+    ]
+   ],
+   [
+    "insert",
+    [],
+    [
+     "b ADDR",
+     "cmp w24, #0x2",
+     "b.eq ADDR",
+     "cmp w24, #0x4",
+     "b.eq ADDR",
+     "adrp x8, ADDR"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 36,
+  "name": "-[WSSidecarQFAEventProcessor can_handle:]",
+  "old_size": 112,
+  "new_size": 244,
+  "ops": [
+   [
+    "insert",
+    [],
+    [
+     "adrp x8, ADDR",
+     "add x8, x8, #PAGEOFF",
+     "ldarb w8, [x8]",
+     "cmp w8, #0x2",
+     "b.eq ADDR"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "bl ADDR",
+     "cbz w0, ADDR"
+    ],
+    [
+     "cbz w8, ADDR",
+     "adrp x8, ADDR",
+     "add x8, x8, #PAGEOFF",
+     "ldarb w8, [x8]",
+     "cmp w8, #0x2",
+     "b.eq ADDR"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "tbnz w8, #0x0, ADDR"
+    ],
+    [
+     "cbnz w8, ADDR",
+     "cbnz x19, ADDR",
+     "b ADDR"
+    ]
+   ],
+   [
+    "insert",
+    [],
+    [
+     "adrp x0, ADDR",
+     "add x0, x0, #PAGEOFF",
+     "adrp x2, ADDR",
+     "add x2, x2, #PAGEOFF",
+     "adrp x16, ADDR",
+     "add x16, x16, #PAGEOFF"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 35,
+  "name": "_WSAuditTokenCanPostEventsToTargetToken",
+  "old_size": 244,
+  "new_size": 228,
+  "ops": [
+   [
+    "replace",
+    [
+     "sub sp, sp, #0xa0",
+     "stp x22, x21, [sp, #0x70]",
+     "stp x20, x19, [sp, #0x80]",
+     "stp x29, x30, [sp, #0x90]",
+     "add x29, sp, #0x90"
+    ],
+    [
+     "sub sp, sp, #0x80",
+     "stp x22, x21, [sp, #0x50]",
+     "stp x20, x19, [sp, #0x60]",
+     "stp x29, x30, [sp, #0x70]",
+     "add x29, sp, #0x70"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "stp q0, q1, [sp, #0x40]",
+     "add x0, sp, #0x40"
+    ],
+    [
+     "stp q0, q1, [sp, #0x20]",
+     "add x0, sp, #0x20"
+    ]
+   ],
+   [
+    "insert",
+    [],
+    [
+     "cmp w0, #0x1",
+     "b.eq ADDR",
+     "cmp w0, #0x4",
+     "b.eq ADDR"
+    ]
+   ],
+   [
+    "delete",
+    [
+     "b.eq ADDR",
+     "cmp w0, #0x1"
+    ],
+    []
+   ],
+   [
+    "insert",
+    [],
+    [
+     "cbz w19, ADDR"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "adrp x8, ADDR",
+     "ldr x8, [x8, #PAGEOFF]",
+     "cmn x8, #0x1",
+     "b.ne ADDR",
+     "adrp x8, ADDR",
+     "ldrb w8, [x8, #PAGEOFF]"
+    ],
+    [
+     "add x0, sp, #0x20",
+     "mov x1, sp",
+     "bl ADDR",
+     "mov w0, #0x1",
+     "b ADDR",
+     "ldp q0, q1, [x21]"
+    ]
+   ],
+   [
+    "delete",
+    [
+     "b ADDR",
+     "mov w0, #0x1"
+    ],
+    []
+   ],
+   [
+    "replace",
+    [
+     "ldp x29, x30, [sp, #0x90]",
+     "ldp x20, x19, [sp, #0x80]",
+     "ldp x22, x21, [sp, #0x70]",
+     "add sp, sp, #0xa0"
+    ],
+    [
+     "ldp x29, x30, [sp, #0x70]",
+     "ldp x20, x19, [sp, #0x60]",
+     "ldp x22, x21, [sp, #0x50]",
+     "add sp, sp, #0x80"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 33,
+  "name": "_WSMainThreadBlockHoistCreate",
+  "old_size": 340,
+  "new_size": 400,
+  "ops": [
+   [
+    "replace",
+    [
+     "bl ADDR",
+     "cbz w0, ADDR"
+    ],
+    [
+     "adrp x8, ADDR",
+     "add x8, x8, #PAGEOFF",
+     "ldarb w8, [x8]",
+     "cmp w8, #0x2",
+     "b.eq ADDR",
+     "cbz w8, ADDR"
+    ]
+   ],
+   [
+    "insert",
+    [],
+    [
+     "adrp x0, ADDR",
+     "add x0, x0, #PAGEOFF",
+     "adrp x1, ADDR",
+     "add x1, x1, #PAGEOFF",
+     "adrp x3, ADDR",
+     "add x3, x3, #PAGEOFF"
+    ]
+   ],
+   [
+    "delete",
+    [
+     "adrp x0, ADDR",
+     "add x0, x0, #PAGEOFF",
+     "adrp x1, ADDR",
+     "add x1, x1, #PAGEOFF",
+     "adrp x3, ADDR",
+     "add x3, x3, #PAGEOFF"
+    ],
+    []
+   ],
+   [
+    "delete",
+    [
+     "bl ADDR"
+    ],
+    []
+   ]
+  ]
+ },
+ {
+  "changed_insns": 32,
+  "name": "-[WSUberEventProcessor initWithDeliveryManager:dispatcher:]",
+  "old_size": 764,
+  "new_size": 824,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov x23, x0"
+    ],
+    [
+     "mov x20, x0"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "stp x23, x19, [sp, #0x10]"
+    ],
+    [
+     "stp x20, x19, [sp, #0x10]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "adrp x23, ADDR",
+     "ldr x0, [x23, #PAGEOFF]"
+    ],
+    [
+     "adrp x20, ADDR",
+     "ldr x0, [x20, #PAGEOFF]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov x20, x0"
+    ],
+    [
+     "mov x23, x0"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov x2, x20"
+    ],
+    [
+     "mov x2, x23"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov x0, x20"
+    ],
+    [
+     "mov x0, x23"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "bl ADDR",
+     "cbz w0, ADDR"
+    ],
+    [
+     "adrp x8, ADDR",
+     "add x8, x8, #PAGEOFF",
+     "ldarb w8, [x8]",
+     "cmp w8, #0x2",
+     "b.eq ADDR",
+     "cbz w8, ADDR"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "ldr x0, [x23, #PAGEOFF]"
+    ],
+    [
+     "ldr x0, [x20, #PAGEOFF]"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 31,
+  "name": "_WSEventIsPerTargetPostableInteraction",
+  "old_size": 88,
+  "new_size": 176,
+  "ops": [
+   [
+    "insert",
+    [],
+    [
+     "pacibsp",
+     "stp x29, x30, [sp, #-0x10]!",
+     "mov x29, sp"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w8, #0x1",
+     "lsl w10, w8, w9"
+    ],
+    [
+     "mov x8, x0",
+     "mov w0, #0x1",
+     "lsl w10, w0, w9"
+    ]
+   ],
+   [
+    "insert",
+    [],
+    [
+     "b.ne ADDR",
+     "mov w10, #0x1",
+     "lsl w10, w10, w9",
+     "tst w10, #0x1c00"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov x0, x8",
+     "ret",
+     "lsl w8, w8, w9",
+     "tst w8, #0x1c00",
+     "b.eq ADDR"
+    ],
+    [
+     "adrp x8, ADDR",
+     "add x8, x8, #PAGEOFF",
+     "ldarb w8, [x8]",
+     "cbz w8, ADDR",
+     "cmp w8, #0x2",
+     "cset w0, ne"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "ldrh w8, [x0, #0x8a]"
+    ],
+    [
+     "ldrh w8, [x8, #0x8a]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w8, #0x0"
+    ],
+    [
+     "mov w0, #0x0",
+     "ldp x29, x30, [sp], #0x10",
+     "retab",
+     "adrp x0, ADDR",
+     "add x0, x0, #PAGEOFF",
+     "adrp x2, ADDR"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 30,
+  "name": "_WSAuditTokenCanMonitorEventsForTargetToken",
+  "old_size": 232,
+  "new_size": 180,
+  "ops": [
+   [
+    "replace",
+    [
+     "sub sp, sp, #0x90",
+     "stp x20, x19, [sp, #0x70]",
+     "stp x29, x30, [sp, #0x80]",
+     "add x29, sp, #0x80"
+    ],
+    [
+     "sub sp, sp, #0x70",
+     "stp x20, x19, [sp, #0x50]",
+     "stp x29, x30, [sp, #0x60]",
+     "add x29, sp, #0x60"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "stp q0, q1, [sp, #0x40]",
+     "add x0, sp, #0x40"
+    ],
+    [
+     "stp q0, q1, [sp, #0x20]",
+     "add x0, sp, #0x20"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "cmp w0, #0x2",
+     "b.eq ADDR"
+    ],
+    [
+     "cmp w0, #0x4",
+     "ccmp w0, #0x2, #0x4, ne",
+     "b.ne ADDR",
+     "mov w0, #0x1",
+     "b ADDR"
+    ]
+   ],
+   [
+    "delete",
+    [
+     "adrp x8, ADDR",
+     "ldr x8, [x8, #PAGEOFF]",
+     "cmn x8, #0x1",
+     "b.ne ADDR",
+     "adrp x8, ADDR",
+     "ldrb w8, [x8, #PAGEOFF]"
+    ],
+    []
+   ],
+   [
+    "delete",
+    [
+     "b ADDR",
+     "mov w0, #0x1"
+    ],
+    []
+   ],
+   [
+    "replace",
+    [
+     "ldp x29, x30, [sp, #0x80]",
+     "ldp x20, x19, [sp, #0x70]",
+     "add sp, sp, #0x90"
+    ],
+    [
+     "ldp x29, x30, [sp, #0x60]",
+     "ldp x20, x19, [sp, #0x50]",
+     "add sp, sp, #0x70"
+    ]
+   ],
+   [
+    "delete",
+    [
+     "adrp x0, ADDR",
+     "add x0, x0, #PAGEOFF",
+     "adrp x1, ADDR",
+     "add x1, x1, #PAGEOFF"
+    ],
+    []
+   ],
+   [
+    "delete",
+    [
+     "b ADDR",
+     "bl ADDR"
+    ],
+    []
+   ]
+  ]
+ },
+ {
+  "changed_insns": 30,
+  "name": "__XSidecarGestureEventsSupported",
+  "old_size": 124,
+  "new_size": 192,
+  "ops": [
+   [
+    "replace",
+    [
+     "bl ADDR"
+    ],
+    [
+     "adrp x8, ADDR",
+     "add x8, x8, #PAGEOFF",
+     "ldarb w8, [x8]",
+     "cbz w8, ADDR",
+     "cmp w8, #0x2",
+     "cset w8, ne"
+    ]
+   ],
+   [
+    "delete",
+    [
+     "strb w0, [x19, #0x24]",
+     "str wzr, [x19, #0x20]",
+     "adrp x9, ADDR",
+     "ldr x9, [x9, #PAGEOFF]",
+     "ldr x9, [x9]",
+     "str x9, [x19, #0x18]"
+    ],
+    []
+   ],
+   [
+    "insert",
+    [],
+    [
+     "adrp x0, ADDR",
+     "add x0, x0, #PAGEOFF",
+     "adrp x2, ADDR",
+     "add x2, x2, #PAGEOFF",
+     "adrp x16, ADDR",
+     "add x16, x16, #PAGEOFF"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 29,
+  "name": "_WSEventQuarantineDecideAdmission",
+  "old_size": 132,
+  "new_size": 184,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov x19, x2"
+    ],
+    [
+     "mov x20, x2"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov x20, x0"
+    ],
+    [
+     "mov x19, x0",
+     "mov w1, #0x1"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "cbz w0, ADDR"
+    ],
+    [
+     "mov x22, x0"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov x0, x20"
+    ],
+    [
+     "mov x0, x19"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov x0, x20"
+    ],
+    [
+     "tbz w22, #0x0, ADDR",
+     "mov x0, x19"
+    ]
+   ],
+   [
+    "insert",
+    [],
+    [
+     "mov w20, #0x1",
+     "mov x0, x19",
+     "mov w1, #0x1",
+     "bl ADDR",
+     "cbz w0, ADDR",
+     "strb wzr, [x19, #0x110]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "stp q0, q0, [x20, #0xf0]",
+     "mov w0, #0x1"
+    ],
+    [
+     "stp q0, q0, [x19, #0xf0]"
+    ]
+   ],
+   [
+    "insert",
+    [],
+    [
+     "mov x0, x19",
+     "mov x1, x21",
+     "bl ADDR",
+     "mov w20, #0x1",
+     "b ADDR",
+     "mov x0, x19"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 27,
+  "name": "_displayConfigFinalizedProc#anon234",
+  "old_size": 140,
+  "new_size": 140,
+  "ops": [
+   [
+    "replace",
+    [
+     "udf #0x778",
+     "udf #0x778"
+    ],
+    [
+     "udf #0x764",
+     "udf #0x764"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "udf #0x4b4"
+    ],
+    [
+     "udf #0x4b0"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "udf #0x540",
+     "udf #0x778",
+     "udf #0x778"
+    ],
+    [
+     "udf #0x53c",
+     "udf #0x764",
+     "udf #0x764"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "udf #0x5bc",
+     "udf #0x778",
+     "udf #0x778",
+     "udf #0x778",
+     "udf #0x778"
+    ],
+    [
+     "udf #0x5b8",
+     "udf #0x764",
+     "udf #0x764",
+     "udf #0x764",
+     "udf #0x764"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "udf #0x778",
+     "udf #0x778",
+     "udf #0x778",
+     "udf #0x778",
+     "udf #0x778"
+    ],
+    [
+     "udf #0x764",
+     "udf #0x764",
+     "udf #0x764",
+     "udf #0x764",
+     "udf #0x764"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "udf #0x62c",
+     "udf #0x778",
+     "udf #0x778",
+     "udf #0x778"
+    ],
+    [
+     "udf #0x618",
+     "udf #0x764",
+     "udf #0x764",
+     "udf #0x764"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "udf #0x400",
+     "udf #0x778",
+     "udf #0x778",
+     "udf #0x778",
+     "udf #0x8ec",
+     "udf #0x778"
+    ],
+    [
+     "udf #0x3fc",
+     "udf #0x764",
+     "udf #0x764",
+     "udf #0x764",
+     "udf #0x8d8",
+     "udf #0x764"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 24,
+  "name": "_WSInitialize",
+  "old_size": 12208,
+  "new_size": 12272,
+  "ops": [
+   [
+    "replace",
+    [
+     "str x0, [x8]"
+    ],
+    [
+     "str x0, [x8, #PAGEOFF]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "ldr w0, [x22, #0x4e8]"
+    ],
+    [
+     "ldr w0, [x22, #0x4f8]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "ldr w22, [x22, #0x4e8]"
+    ],
+    [
+     "ldr w22, [x22, #0x4f8]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str wzr, [x23, #0x4e8]"
+    ],
+    [
+     "str wzr, [x23, #0x4f8]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "ldr w1, [x23, #0x4e8]"
+    ],
+    [
+     "ldr w1, [x23, #0x4f8]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str wzr, [x23, #0x4e8]"
+    ],
+    [
+     "str wzr, [x23, #0x4f8]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "bl ADDR",
+     "cbz w0, ADDR"
+    ],
+    [
+     "adrp x8, ADDR",
+     "add x8, x8, #PAGEOFF",
+     "ldarb w8, [x8]",
+     "cmp w8, #0x2",
+     "b.eq ADDR",
+     "cbz w8, ADDR"
+    ]
+   ],
+   [
+    "insert",
+    [],
+    [
+     "adrp x2, ADDR",
+     "add x2, x2, #PAGEOFF",
+     "adrp x16, ADDR",
+     "add x16, x16, #PAGEOFF",
+     "paciza x16",
+     "mov x3, x16"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 23,
+  "name": "__ZL20fix_up_event_inplaceP14SLSEventRecord",
+  "old_size": 404,
+  "new_size": 472,
+  "ops": [
+   [
+    "replace",
+    [
+     "movk x8, #0x118, lsl #32"
+    ],
+    [
+     "movk x8, #0x120, lsl #32"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "bl ADDR",
+     "mov w8, #0x1d",
+     "mov w9, #0x12",
+     "cmp w0, #0x0",
+     "csel w8, w9, w8, ne"
+    ],
+    [
+     "adrp x8, ADDR",
+     "add x8, x8, #PAGEOFF",
+     "ldarb w8, [x8]",
+     "cbz w8, ADDR",
+     "cmp w8, #0x2",
+     "cset w8, ne"
+    ]
+   ],
+   [
+    "insert",
+    [],
+    [
+     "adrp x0, ADDR",
+     "add x0, x0, #PAGEOFF",
+     "adrp x2, ADDR",
+     "add x2, x2, #PAGEOFF",
+     "adrp x16, ADDR",
+     "add x16, x16, #PAGEOFF"
+    ]
+   ],
+   [
+    "insert",
+    [],
+    [
+     "cmp w0, #0x0",
+     "b ADDR",
+     "bl ADDR"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 23,
+  "name": "-[CPXRemoteViewEventServer listener:didReceiveConnection:withContext:]",
+  "old_size": 548,
+  "new_size": 608,
+  "ops": [
+   [
+    "replace",
+    [
+     "bl ADDR",
+     "tbz w0, #0x0, ADDR"
+    ],
+    [
+     "adrp x8, ADDR",
+     "add x8, x8, #PAGEOFF",
+     "ldarb w8, [x8]",
+     "cmp w8, #0x2",
+     "b.eq ADDR",
+     "cbz w8, ADDR"
+    ]
+   ],
+   [
+    "delete",
+    [
+     "bl ADDR",
+     "b ADDR",
+     "mov x0, x19"
+    ],
+    []
+   ],
+   [
+    "insert",
+    [],
+    [
+     "b ADDR",
+     "adrp x0, ADDR",
+     "add x0, x0, #PAGEOFF",
+     "adrp x2, ADDR",
+     "add x2, x2, #PAGEOFF",
+     "adrp x16, ADDR"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 20,
+  "name": "-[CPXSpecialKeyEventProcessor _postHotKeyEvent:specialKeyID:dispatcher:toConnectionID:context:]",
+  "old_size": 492,
+  "new_size": 492,
+  "ops": [
+   [
+    "replace",
+    [
+     "sub sp, sp, #0x190",
+     "stp x26, x25, [sp, #0x140]",
+     "stp x24, x23, [sp, #0x150]",
+     "stp x22, x21, [sp, #0x160]",
+     "stp x20, x19, [sp, #0x170]",
+     "stp x29, x30, [sp, #0x180]"
+    ],
+    [
+     "sub sp, sp, #0x1a0",
+     "stp x26, x25, [sp, #0x150]",
+     "stp x24, x23, [sp, #0x160]",
+     "stp x22, x21, [sp, #0x170]",
+     "stp x20, x19, [sp, #0x180]",
+     "stp x29, x30, [sp, #0x190]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "add x0, sp, #0x20"
+    ],
+    [
+     "add x0, sp, #0x28"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w2, #0x118"
+    ],
+    [
+     "mov w2, #0x120"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "ldr w8, [sp, #0x58]"
+    ],
+    [
+     "ldr w8, [sp, #0x60]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str w20, [sp, #0x60]",
+     "str w8, [sp, #0x58]",
+     "strh w21, [sp, #0xb4]",
+     "add x2, sp, #0x20"
+    ],
+    [
+     "str w20, [sp, #0x68]",
+     "str w8, [sp, #0x60]",
+     "strh w21, [sp, #0xbc]",
+     "add x2, sp, #0x28"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "ldp x29, x30, [sp, #0x180]",
+     "ldp x20, x19, [sp, #0x170]",
+     "ldp x22, x21, [sp, #0x160]",
+     "ldp x24, x23, [sp, #0x150]",
+     "ldp x26, x25, [sp, #0x140]",
+     "add sp, sp, #0x190"
+    ],
+    [
+     "ldp x29, x30, [sp, #0x190]",
+     "ldp x20, x19, [sp, #0x180]",
+     "ldp x22, x21, [sp, #0x170]",
+     "ldp x24, x23, [sp, #0x160]",
+     "ldp x26, x25, [sp, #0x150]",
+     "add sp, sp, #0x1a0"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 19,
+  "name": "_WSSessionGetDeliveryManager",
+  "old_size": 240,
+  "new_size": 304,
+  "ops": [
+   [
+    "insert",
+    [],
+    [
+     "adrp x8, ADDR",
+     "add x8, x8, #PAGEOFF",
+     "ldarb w8, [x8]",
+     "cmp w8, #0x2",
+     "b.eq ADDR"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "bl ADDR",
+     "cbz w0, ADDR"
+    ],
+    [
+     "cbz w8, ADDR"
+    ]
+   ],
+   [
+    "insert",
+    [],
+    [
+     "adrp x0, ADDR",
+     "add x0, x0, #PAGEOFF",
+     "adrp x2, ADDR",
+     "add x2, x2, #PAGEOFF",
+     "adrp x16, ADDR",
+     "add x16, x16, #PAGEOFF"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 19,
+  "name": "_WSSessionGetModernSidecarEventProcessor",
+  "old_size": 268,
+  "new_size": 332,
+  "ops": [
+   [
+    "insert",
+    [],
+    [
+     "adrp x8, ADDR",
+     "add x8, x8, #PAGEOFF",
+     "ldarb w8, [x8]",
+     "cmp w8, #0x2",
+     "b.eq ADDR"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "bl ADDR",
+     "cbz w0, ADDR"
+    ],
+    [
+     "cbz w8, ADDR"
+    ]
+   ],
+   [
+    "insert",
+    [],
+    [
+     "adrp x0, ADDR",
+     "add x0, x0, #PAGEOFF",
+     "adrp x2, ADDR",
+     "add x2, x2, #PAGEOFF",
+     "adrp x16, ADDR",
+     "add x16, x16, #PAGEOFF"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 19,
+  "name": "__ZN12_GLOBAL__N_144GetRemoteViewEventManagerForAuditTokenFGOnlyE13audit_token_t",
+  "old_size": 320,
+  "new_size": 384,
+  "ops": [
+   [
+    "insert",
+    [],
+    [
+     "adrp x8, ADDR",
+     "add x8, x8, #PAGEOFF",
+     "ldarb w8, [x8]",
+     "cmp w8, #0x2",
+     "b.eq ADDR"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "bl ADDR",
+     "cbz w0, ADDR"
+    ],
+    [
+     "cbz w8, ADDR"
+    ]
+   ],
+   [
+    "insert",
+    [],
+    [
+     "adrp x0, ADDR",
+     "add x0, x0, #PAGEOFF",
+     "adrp x2, ADDR",
+     "add x2, x2, #PAGEOFF",
+     "adrp x16, ADDR",
+     "add x16, x16, #PAGEOFF"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 17,
+  "name": "__ZL27processDidCreateSessionProc19CGSNotificationTypePvjS0_",
+  "old_size": 816,
+  "new_size": 876,
+  "ops": [
+   [
+    "insert",
+    [],
+    [
+     "adrp x8, ADDR",
+     "add x8, x8, #PAGEOFF"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "bl ADDR",
+     "cbz w0, ADDR"
+    ],
+    [
+     "ldarb w8, [x8]",
+     "cmp w8, #0x2",
+     "b.eq ADDR",
+     "cbz w8, ADDR"
+    ]
+   ],
+   [
+    "insert",
+    [],
+    [
+     "adrp x0, ADDR",
+     "add x0, x0, #PAGEOFF",
+     "adrp x2, ADDR",
+     "add x2, x2, #PAGEOFF",
+     "adrp x16, ADDR",
+     "add x16, x16, #PAGEOFF"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 17,
+  "name": "___50+[WSHIDEventDeliveryObserverServer sharedInstance]_block_invoke",
+  "old_size": 84,
+  "new_size": 144,
+  "ops": [
+   [
+    "replace",
+    [
+     "bl ADDR",
+     "cbz w0, ADDR"
+    ],
+    [
+     "adrp x8, ADDR",
+     "add x8, x8, #PAGEOFF",
+     "ldarb w8, [x8]",
+     "cmp w8, #0x2",
+     "b.eq ADDR",
+     "cbz w8, ADDR"
+    ]
+   ],
+   [
+    "insert",
+    [],
+    [
+     "adrp x0, ADDR",
+     "add x0, x0, #PAGEOFF",
+     "adrp x2, ADDR",
+     "add x2, x2, #PAGEOFF",
+     "adrp x16, ADDR",
+     "add x16, x16, #PAGEOFF"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 17,
+  "name": "___55+[WSHIDIncomingServiceConnectionManager sharedInstance]_block_invoke",
+  "old_size": 528,
+  "new_size": 588,
+  "ops": [
+   [
+    "replace",
+    [
+     "bl ADDR",
+     "cbz w0, ADDR"
+    ],
+    [
+     "adrp x8, ADDR",
+     "add x8, x8, #PAGEOFF",
+     "ldarb w8, [x8]",
+     "cmp w8, #0x2",
+     "b.eq ADDR",
+     "cbz w8, ADDR"
+    ]
+   ],
+   [
+    "insert",
+    [],
+    [
+     "adrp x0, ADDR",
+     "add x0, x0, #PAGEOFF",
+     "adrp x2, ADDR",
+     "add x2, x2, #PAGEOFF",
+     "adrp x16, ADDR",
+     "add x16, x16, #PAGEOFF"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 17,
+  "name": "___37+[WSTouchStreamServer sharedInstance]_block_invoke",
+  "old_size": 92,
+  "new_size": 152,
+  "ops": [
+   [
+    "replace",
+    [
+     "bl ADDR",
+     "cbz w0, ADDR"
+    ],
+    [
+     "adrp x8, ADDR",
+     "add x8, x8, #PAGEOFF",
+     "ldarb w8, [x8]",
+     "cmp w8, #0x2",
+     "b.eq ADDR",
+     "cbz w8, ADDR"
+    ]
+   ],
+   [
+    "insert",
+    [],
+    [
+     "adrp x0, ADDR",
+     "add x0, x0, #PAGEOFF",
+     "adrp x2, ADDR",
+     "add x2, x2, #PAGEOFF",
+     "adrp x16, ADDR",
+     "add x16, x16, #PAGEOFF"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 17,
+  "name": "___49+[WSHIDEventDeliveryManagerServer sharedInstance]_block_invoke",
+  "old_size": 84,
+  "new_size": 144,
+  "ops": [
+   [
+    "replace",
+    [
+     "bl ADDR",
+     "cbz w0, ADDR"
+    ],
+    [
+     "adrp x8, ADDR",
+     "add x8, x8, #PAGEOFF",
+     "ldarb w8, [x8]",
+     "cmp w8, #0x2",
+     "b.eq ADDR",
+     "cbz w8, ADDR"
+    ]
+   ],
+   [
+    "insert",
+    [],
+    [
+     "adrp x0, ADDR",
+     "add x0, x0, #PAGEOFF",
+     "adrp x2, ADDR",
+     "add x2, x2, #PAGEOFF",
+     "adrp x16, ADDR",
+     "add x16, x16, #PAGEOFF"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 17,
+  "name": "__ZL26eventWillCreateSessionProc19CGSNotificationTypePvjS0_",
+  "old_size": 540,
+  "new_size": 600,
+  "ops": [
+   [
+    "replace",
+    [
+     "bl ADDR",
+     "cbz w0, ADDR"
+    ],
+    [
+     "adrp x8, ADDR",
+     "add x8, x8, #PAGEOFF",
+     "ldarb w8, [x8]",
+     "cmp w8, #0x2",
+     "b.eq ADDR",
+     "cbz w8, ADDR"
+    ]
+   ],
+   [
+    "insert",
+    [],
+    [
+     "adrp x0, ADDR",
+     "add x0, x0, #PAGEOFF",
+     "adrp x2, ADDR",
+     "add x2, x2, #PAGEOFF",
+     "adrp x16, ADDR",
+     "add x16, x16, #PAGEOFF"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 16,
+  "name": "_WSEventIsQuarantined",
+  "old_size": 64,
+  "new_size": 8,
+  "ops": [
+   [
+    "replace",
+    [
+     "ldp x8, x9, [x0, #0xf0]",
+     "ldp x10, x11, [x0, #0x100]",
+     "orr x8, x8, x9",
+     "orr x9, x10, x11",
+     "orr x8, x8, x9",
+     "cbz x8, ADDR"
+    ],
+    [
+     "mov w1, #0x1",
+     "b ADDR"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 15,
+  "name": "____ZN3SLS15TokenizedCoding7Encoder28EncodeUsingVersionAndManagerIZL24_SLEventRecordCreateDataPK14SLSEventRecordjjE3$_0EEN2WS5CFRefIPK8__CFDataEENS0_7VersionEOT__block_invoke_2",
+  "old_size": 4572,
+  "new_size": 4632,
+  "ops": [
+   [
+    "insert",
+    [],
+    [
+     "adrp x8, ADDR",
+     "add x8, x8, #PAGEOFF",
+     "ldarb w8, [x8]",
+     "cmp w8, #0x2",
+     "b.eq ADDR",
+     "cbnz w8, ADDR"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 15,
+  "name": "____ZN3SLS15TokenizedCoding7Encoder28EncodeUsingVersionAndManagerIZL24_SLEventRecordCreateDataPK14SLSEventRecordjjE3$_0EEN2WS5CFRefIPK8__CFDataEENS0_7VersionEOT__block_invoke_3",
+  "old_size": 4544,
+  "new_size": 4604,
+  "ops": [
+   [
+    "insert",
+    [],
+    [
+     "adrp x8, ADDR",
+     "add x8, x8, #PAGEOFF",
+     "ldarb w8, [x8]",
+     "cmp w8, #0x2",
+     "b.eq ADDR",
+     "cbnz w8, ADDR"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 15,
+  "name": "__ZL26hot_key_may_fire_for_eventPK8WSHotKeyPK14SLSEventRecordb",
+  "old_size": 160,
+  "new_size": 172,
+  "ops": [
+   [
+    "insert",
+    [],
+    [
+     "mov w22, #0x1"
+    ]
+   ],
+   [
+    "insert",
+    [],
+    [
+     "mov w1, #0x1"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x0"
+    ],
+    [
+     "mov w22, #0x0"
+    ]
+   ],
+   [
+    "insert",
+    [],
+    [
+     "mov w22, #0x1",
+     "mov x0, x22",
+     "ldp x29, x30, [sp, #0x20]",
+     "ldp x20, x19, [sp, #0x10]",
+     "ldp x22, x21, [sp], #0x30",
+     "retab"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "b.ne ADDR",
+     "mov w0, #0x1",
+     "ldp x29, x30, [sp, #0x20]",
+     "ldp x20, x19, [sp, #0x10]",
+     "ldp x22, x21, [sp], #0x30",
+     "retab"
+    ],
+    [
+     "b.eq ADDR"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 15,
+  "name": "__ZL21update_tap_revocationP11CGXEventTap",
+  "old_size": 420,
+  "new_size": 412,
+  "ops": [
+   [
+    "replace",
+    [
+     "cmp w0, #0x2",
+     "b.eq ADDR"
+    ],
+    [
+     "cmp w0, #0x4",
+     "ccmp w0, #0x2, #0x4, ne",
+     "b.ne ADDR",
+     "mov w8, #0x0",
+     "b ADDR"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "cset w9, lo",
+     "ldrb w10, [x20, #0x50]",
+     "cmp w10, w9"
+    ],
+    [
+     "cset w8, lo",
+     "ldrb w9, [x20, #0x50]",
+     "cmp w9, w8"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "strb w9, [x20, #0x50]",
+     "cmn w8, #0x4",
+     "b.hi ADDR",
+     "b ADDR",
+     "ldrb w8, [x20, #0x50]",
+     "cbz w8, ADDR"
+    ],
+    [
+     "strb w8, [x20, #0x50]",
+     "cbnz w8, ADDR"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 14,
+  "name": "_CGXSendDeferredAct",
+  "old_size": 324,
+  "new_size": 320,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov w22, #0x118",
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov w22, #0x120",
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ],
+   [
+    "delete",
+    [
+     "str q0, [x0, #0x100]"
+    ],
+    []
+   ],
+   [
+    "replace",
+    [
+     "str xzr, [x0, #0x110]"
+    ],
+    [
+     "stp q0, q0, [x0, #0x100]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str xzr, [x19, #0x110]",
+     "stp q0, q0, [x19, #0xf0]",
+     "stp q0, q0, [x19, #0xd0]",
+     "stp q0, q0, [x19, #0xb0]",
+     "stp q0, q0, [x19, #0x90]",
+     "stp q0, q0, [x19, #0x70]"
+    ],
+    [
+     "stp q0, q0, [x19, #0x100]",
+     "stp q0, q0, [x19, #0xe0]",
+     "stp q0, q0, [x19, #0xc0]",
+     "stp q0, q0, [x19, #0xa0]",
+     "stp q0, q0, [x19, #0x80]",
+     "stp q0, q0, [x19, #0x60]"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 12,
+  "name": "_SLSClearEventOfLength",
+  "old_size": 120,
+  "new_size": 116,
+  "ops": [
+   [
+    "replace",
+    [
+     "cmp w1, #0x118"
+    ],
+    [
+     "cmp w1, #0x120"
+    ]
+   ],
+   [
+    "delete",
+    [
+     "str xzr, [x0, #0x110]"
+    ],
+    []
+   ],
+   [
+    "replace",
+    [
+     "stp q0, q0, [x0, #0xf0]",
+     "stp q0, q0, [x0, #0xd0]",
+     "stp q0, q0, [x0, #0xb0]",
+     "stp q0, q0, [x0, #0x90]",
+     "stp q0, q0, [x0, #0x70]",
+     "stp q0, q0, [x0, #0x50]"
+    ],
+    [
+     "stp q0, q0, [x0, #0x100]",
+     "stp q0, q0, [x0, #0xe0]",
+     "stp q0, q0, [x0, #0xc0]",
+     "stp q0, q0, [x0, #0xa0]",
+     "stp q0, q0, [x0, #0x80]",
+     "stp q0, q0, [x0, #0x60]"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 12,
+  "name": "__ZL11createEventP12__IOHIDEvent",
+  "old_size": 220,
+  "new_size": 216,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ],
+   [
+    "delete",
+    [
+     "str xzr, [x19, #0x110]"
+    ],
+    []
+   ],
+   [
+    "replace",
+    [
+     "stp q0, q0, [x19, #0xf0]",
+     "stp q0, q0, [x19, #0xd0]",
+     "stp q0, q0, [x19, #0xb0]",
+     "stp q0, q0, [x19, #0x90]",
+     "stp q0, q0, [x19, #0x70]",
+     "stp q0, q0, [x19, #0x50]"
+    ],
+    [
+     "stp q0, q0, [x19, #0x100]",
+     "stp q0, q0, [x19, #0xe0]",
+     "stp q0, q0, [x19, #0xc0]",
+     "stp q0, q0, [x19, #0xa0]",
+     "stp q0, q0, [x19, #0x80]",
+     "stp q0, q0, [x19, #0x60]"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 12,
+  "name": "-[WSDisplayRenderSpace targetIDAtScreenLocation:displayUUID:options:securityAnalysis:results:hitTestPassthroughTargetsResult:]",
+  "old_size": 1868,
+  "new_size": 1856,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w8, #0x1d",
+     "mov w9, #0x12",
+     "cmp w0, #0x0",
+     "csel w8, w9, w8, ne",
+     "ldr x0, [sp, #0x108]",
+     "str w8, [x0, #0x8]"
+    ],
+    [
+     "ldr x8, [sp, #0x108]",
+     "str w0, [x8, #0x8]",
+     "mov w9, #0x3b",
+     "str w9, [x8, #0x88]"
+    ]
+   ],
+   [
+    "insert",
+    [],
+    [
+     "mov x0, x8"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 12,
+  "name": "__ZL23add_event_vector_to_tapP11CGXEventTapRNSt3__16vectorIP14SLSEventRecordNS1_9allocatorIS4_EEEE",
+  "old_size": 2704,
+  "new_size": 2704,
+  "ops": [
+   [
+    "replace",
+    [
+     "ldr x0, [x22, #0x110]"
+    ],
+    [
+     "ldr x0, [x22, #0x118]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str xzr, [x22, #0x110]"
+    ],
+    [
+     "str xzr, [x22, #0x118]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118",
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov w0, #0x120",
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "ldr x8, [x24, #0x110]"
+    ],
+    [
+     "ldr x8, [x24, #0x118]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str x25, [x24, #0x110]",
+     "mov w0, #0x118",
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "str x25, [x24, #0x118]",
+     "mov w0, #0x120",
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "ldr x0, [x24, #0x110]"
+    ],
+    [
+     "ldr x0, [x24, #0x118]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "ldr x0, [x24, #0x110]"
+    ],
+    [
+     "ldr x0, [x24, #0x118]"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 11,
+  "name": "_SLSClearEvent",
+  "old_size": 68,
+  "new_size": 64,
+  "ops": [
+   [
+    "replace",
+    [
+     "str xzr, [x0, #0x110]",
+     "stp q0, q0, [x0, #0xf0]",
+     "stp q0, q0, [x0, #0xd0]",
+     "stp q0, q0, [x0, #0xb0]",
+     "stp q0, q0, [x0, #0x90]",
+     "stp q0, q0, [x0, #0x70]"
+    ],
+    [
+     "stp q0, q0, [x0, #0x100]",
+     "stp q0, q0, [x0, #0xe0]",
+     "stp q0, q0, [x0, #0xc0]",
+     "stp q0, q0, [x0, #0xa0]",
+     "stp q0, q0, [x0, #0x80]",
+     "stp q0, q0, [x0, #0x60]"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 10,
+  "name": "__ZL20remove_event_captureP20CGXEventCaptureState",
+  "old_size": 952,
+  "new_size": 944,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str q0, [x0, #0x100]",
+     "str xzr, [x0, #0x110]"
+    ],
+    [
+     "stp q0, q0, [x0, #0x100]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str q0, [x0, #0x100]",
+     "str xzr, [x0, #0x110]"
+    ],
+    [
+     "stp q0, q0, [x0, #0x100]"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 10,
+  "name": "__ZL21fetch_tap_owner_flagsv",
+  "old_size": 336,
+  "new_size": 348,
+  "ops": [
+   [
+    "insert",
+    [],
+    [
+     "cmp w0, #0x4",
+     "b.eq ADDR",
+     "cmp w0, #0x2",
+     "b.ne ADDR",
+     "orr w19, w20, #0x2",
+     "b ADDR"
+    ]
+   ],
+   [
+    "delete",
+    [
+     "orr w9, w20, #0x2",
+     "cmp w0, #0x2",
+     "csel w9, w20, w9, ne"
+    ],
+    []
+   ],
+   [
+    "replace",
+    [
+     "csel w19, w8, w9, eq"
+    ],
+    [
+     "csel w19, w8, w20, eq"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 9,
+  "name": "__ZL31sticky_connection_handled_eventP19CGXSessionEventDataPK14SLSEventRecord",
+  "old_size": 452,
+  "new_size": 476,
+  "ops": [
+   [
+    "insert",
+    [],
+    [
+     "mov w1, #0x1"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ],
+   [
+    "insert",
+    [],
+    [
+     "mov x0, x22",
+     "mov w1, #0x1",
+     "bl ADDR",
+     "cbz w0, ADDR",
+     "strb wzr, [x22, #0x110]"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 9,
+  "name": "_CGXBroadcastEvent",
+  "old_size": 344,
+  "new_size": 368,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ],
+   [
+    "insert",
+    [],
+    [
+     "mov w1, #0x1"
+    ]
+   ],
+   [
+    "insert",
+    [],
+    [
+     "mov x0, x19",
+     "mov w1, #0x1",
+     "bl ADDR",
+     "cbz w0, ADDR",
+     "strb wzr, [x19, #0x110]"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 9,
+  "name": "____ZL19setup_event_sourcesj_block_invoke_2",
+  "old_size": 2212,
+  "new_size": 2212,
+  "ops": [
+   [
+    "replace",
+    [
+     "ldr x10, [x11, #0x4d8]"
+    ],
+    [
+     "ldr x10, [x11, #0x4e8]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118",
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov w0, #0x120",
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str xzr, [x0, #0x110]"
+    ],
+    [
+     "str q1, [x0, #0x110]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w8, #0x118"
+    ],
+    [
+     "mov w8, #0x120"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118",
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov w0, #0x120",
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 8,
+  "name": "__ZL46hot_key_handle_pressed_event_with_session_dataP8WSHotKeyPK14SLSEventRecordP19CGXSessionEventData",
+  "old_size": 384,
+  "new_size": 400,
+  "ops": [
+   [
+    "insert",
+    [],
+    [
+     "mov w1, #0x1",
+     "bl ADDR",
+     "cbz w0, ADDR",
+     "strb wzr, [x20, #0x110]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "stp q0, q0, [x0, #0xf0]",
+     "ldr w8, [x0, #0x38]"
+    ],
+    [
+     "stp q0, q0, [x20, #0xf0]",
+     "ldr w8, [x20, #0x38]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str w8, [x0, #0x38]"
+    ],
+    [
+     "str w8, [x20, #0x38]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "strh w8, [x0, #0x94]"
+    ],
+    [
+     "strh w8, [x20, #0x94]"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 8,
+  "name": "_PKGEventsProposeWindowDragMovement",
+  "old_size": 3656,
+  "new_size": 3656,
+  "ops": [
+   [
+    "replace",
+    [
+     "ldrb w8, [x25, #0xcf8]"
+    ],
+    [
+     "ldrb w8, [x25, #0xd08]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "strb w8, [x25, #0xcf8]"
+    ],
+    [
+     "strb w8, [x25, #0xd08]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "ldrb w8, [x25, #0xcf8]"
+    ],
+    [
+     "ldrb w8, [x25, #0xd08]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "strb w8, [x25, #0xcf8]"
+    ],
+    [
+     "strb w8, [x25, #0xd08]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "ldrb w9, [x25, #0xcf8]"
+    ],
+    [
+     "ldrb w9, [x25, #0xd08]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "strb w8, [x25, #0xcf8]"
+    ],
+    [
+     "strb w8, [x25, #0xd08]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "ldrb w8, [x25, #0xcf8]"
+    ],
+    [
+     "ldrb w8, [x25, #0xd08]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "strb w8, [x25, #0xcf8]"
+    ],
+    [
+     "strb w8, [x25, #0xd08]"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 8,
+  "name": "-[CPXSpecialKeyEventProcessor processEvent:context:dispatcher:]",
+  "old_size": 2376,
+  "new_size": 2404,
+  "ops": [
+   [
+    "insert",
+    [],
+    [
+     "mov w1, #0x1"
+    ]
+   ],
+   [
+    "insert",
+    [],
+    [
+     "mov w1, #0x1"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w2, #0x118"
+    ],
+    [
+     "mov w2, #0x120"
+    ]
+   ],
+   [
+    "insert",
+    [],
+    [
+     "mov x0, x21",
+     "mov w1, #0x1",
+     "bl ADDR",
+     "cbz w0, ADDR",
+     "strb wzr, [sp, #0x130]"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 8,
+  "name": "_SLSPostKeyboardEvent",
+  "old_size": 572,
+  "new_size": 568,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov w23, #0x118",
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov w23, #0x120",
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str q0, [x0, #0x100]",
+     "str xzr, [x0, #0x110]"
+    ],
+    [
+     "stp q0, q0, [x0, #0x100]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w5, #0x118"
+    ],
+    [
+     "mov w5, #0x120"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w2, #0x118"
+    ],
+    [
+     "mov w2, #0x120"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 7,
+  "name": "__WSFeatureAvailabilityComputeBool",
+  "old_size": 324,
+  "new_size": 308,
+  "ops": [
+   [
+    "replace",
+    [
+     "ldarb w8, [x3]"
+    ],
+    [
+     "ldarb w8, [x2]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov x19, x4",
+     "mov x21, x3"
+    ],
+    [
+     "mov x19, x3",
+     "mov x21, x2"
+    ]
+   ],
+   [
+    "delete",
+    [
+     "cbz w2, ADDR"
+    ],
+    []
+   ],
+   [
+    "delete",
+    [
+     "b ADDR",
+     "mov x23, #0x0",
+     "mov x0, x23"
+    ],
+    []
+   ]
+  ]
+ },
+ {
+  "changed_insns": 7,
+  "name": "_SLSCreateKeyboardEventWithFlagsAndStateOfLength",
+  "old_size": 568,
+  "new_size": 564,
+  "ops": [
+   [
+    "replace",
+    [
+     "cmp w5, #0x118"
+    ],
+    [
+     "cmp w5, #0x120"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w25, #0x118",
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov w25, #0x120",
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str q0, [x0, #0x100]",
+     "str xzr, [x0, #0x110]"
+    ],
+    [
+     "stp q0, q0, [x0, #0x100]"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 7,
+  "name": "_SLPostScrollWheelEvent",
+  "old_size": 492,
+  "new_size": 488,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov w23, #0x118",
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov w23, #0x120",
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str q0, [x0, #0x100]",
+     "str xzr, [x0, #0x110]"
+    ],
+    [
+     "stp q0, q0, [x0, #0x100]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w2, #0x118"
+    ],
+    [
+     "mov w2, #0x120"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 7,
+  "name": "_SLSPostMouseEventsVButtons",
+  "old_size": 992,
+  "new_size": 988,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov w25, #0x118",
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov w25, #0x120",
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str q0, [x0, #0x100]",
+     "str xzr, [x0, #0x110]"
+    ],
+    [
+     "stp q0, q0, [x0, #0x100]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w2, #0x118"
+    ],
+    [
+     "mov w2, #0x120"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 7,
+  "name": "__XSetBackgroundEventMaskAndShape",
+  "old_size": 476,
+  "new_size": 480,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov w8, #0xf3ff",
+     "movk w8, #0xfffb, lsl #16",
+     "ldr w9, [x21, #0xe8]"
+    ],
+    [
+     "cmp w0, #0x4",
+     "ccmp w0, #0x2, #0x4, ne",
+     "ldr w8, [x21, #0xe8]",
+     "mov w9, #0xf3ff",
+     "movk w9, #0xfffb, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "cmp w0, #0x2",
+     "csel w8, w10, w8, eq"
+    ],
+    [
+     "csel w9, w10, w9, eq"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 6,
+  "name": "__ZL21PostCGSEventToProcessP13CPSProcessRec12CGSEventTypettji16CPSProcessSerNumy",
+  "old_size": 512,
+  "new_size": 508,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov w26, #0x118",
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov w26, #0x120",
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str q0, [x0, #0x100]",
+     "str xzr, [x0, #0x110]"
+    ],
+    [
+     "stp q0, q0, [x0, #0x100]"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 6,
+  "name": "_PostEventNotificationToConnectionID",
+  "old_size": 336,
+  "new_size": 332,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov w25, #0x118",
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov w25, #0x120",
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str q0, [x0, #0x100]",
+     "str xzr, [x0, #0x110]"
+    ],
+    [
+     "stp q0, q0, [x0, #0x100]"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 6,
+  "name": "_SendNotificationToEveryConnectionOfPSN",
+  "old_size": 496,
+  "new_size": 492,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str q0, [x0, #0x100]",
+     "str xzr, [x0, #0x110]",
+     "mov w8, #0x118"
+    ],
+    [
+     "stp q0, q0, [x0, #0x100]",
+     "mov w8, #0x120"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 6,
+  "name": "_CGSMouseStatePostMouseButtonsChangedEvents",
+  "old_size": 972,
+  "new_size": 968,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov w0, #0x118",
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov w0, #0x120",
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str q0, [x0, #0x100]",
+     "str xzr, [x0, #0x110]",
+     "mov w9, #0x118"
+    ],
+    [
+     "stp q0, q0, [x0, #0x100]",
+     "mov w9, #0x120"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 6,
+  "name": "-[WSKeyEventProcessor clearEventState]",
+  "old_size": 672,
+  "new_size": 668,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov w22, #0x118",
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov w22, #0x120",
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str q0, [x0, #0x100]",
+     "str xzr, [x0, #0x110]"
+    ],
+    [
+     "stp q0, q0, [x0, #0x100]"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 6,
+  "name": "_SLEventCreate",
+  "old_size": 320,
+  "new_size": 316,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov w21, #0x118",
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov w21, #0x120",
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str q0, [x0, #0x100]",
+     "str xzr, [x0, #0x110]"
+    ],
+    [
+     "stp q0, q0, [x0, #0x100]"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 6,
+  "name": "__ZL35_SLEventRecordCreateWithBytesModernPKvmj",
+  "old_size": 992,
+  "new_size": 988,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov w22, #0x118",
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov w22, #0x120",
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str q0, [x0, #0x100]",
+     "str xzr, [x0, #0x110]"
+    ],
+    [
+     "stp q0, q0, [x0, #0x100]"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 6,
+  "name": "__ZL23systemHotKeyChangedProc19CGSNotificationTypePvjS0_",
+  "old_size": 588,
+  "new_size": 584,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov w26, #0x118",
+     "mov x20, #0x918",
+     "movk x20, #0x2101, lsl #16"
+    ],
+    [
+     "mov w26, #0x120",
+     "mov x20, #0x2e90",
+     "movk x20, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str q0, [x0, #0x100]",
+     "str xzr, [x0, #0x110]"
+    ],
+    [
+     "stp q0, q0, [x0, #0x100]"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 6,
+  "name": "_WSEventQuarantineBackstop",
+  "old_size": 260,
+  "new_size": 264,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov x21, x1"
+    ],
+    [
+     "mov x20, x1"
+    ]
+   ],
+   [
+    "insert",
+    [],
+    [
+     "mov w1, #0x1"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "ldr x20, [x8, #PAGEOFF]",
+     "mov x0, x20"
+    ],
+    [
+     "ldr x21, [x8, #PAGEOFF]",
+     "mov x0, x21"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "stur x21, [sp, #0x4]"
+    ],
+    [
+     "stur x20, [sp, #0x4]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov x1, x20"
+    ],
+    [
+     "mov x1, x21"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 6,
+  "name": "____ZL23CGSessionMovedOnConsoleP10CGXSession_block_invoke_2",
+  "old_size": 848,
+  "new_size": 844,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str q0, [x0, #0x100]",
+     "str xzr, [x0, #0x110]"
+    ],
+    [
+     "stp q0, q0, [x0, #0x100]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "ldr x8, [x22, #0x8c0]"
+    ],
+    [
+     "ldr x8, [x22, #0x8d0]"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 6,
+  "name": "__ZL39create_translated_event_record_internalP23hid_translation_state_tP12__IOHIDEvent",
+  "old_size": 256,
+  "new_size": 252,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov w23, #0x118",
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov w23, #0x120",
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str q0, [x0, #0x100]",
+     "str xzr, [x0, #0x110]"
+    ],
+    [
+     "stp q0, q0, [x0, #0x100]"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 6,
+  "name": "__ZL30post_event_vector_after_tap_idjjNSt3__16vectorIP14SLSEventRecordNS_9allocatorIS2_EEEE",
+  "old_size": 524,
+  "new_size": 540,
+  "ops": [
+   [
+    "insert",
+    [],
+    [
+     "mov w1, #0x1"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "ldr x0, [x19, #0x110]"
+    ],
+    [
+     "ldr x0, [x19, #0x118]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str xzr, [x19, #0x110]"
+    ],
+    [
+     "str xzr, [x19, #0x118]"
+    ]
+   ],
+   [
+    "insert",
+    [],
+    [
+     "ldr w1, [x20, #0x7c]",
+     "mov x0, x20",
+     "bl ADDR"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 6,
+  "name": "__ZZN29WSSessionStructuralRegionData21update_inside_regionsENSt3__16vectorINS0_10shared_ptrIN12_GLOBAL__N_115tracking_regionEEENS0_9allocatorIS5_EEEEPK14SLSEventRecordbENK3$_3clERS5_",
+  "old_size": 476,
+  "new_size": 472,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov w23, #0x118",
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov w23, #0x120",
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str q0, [x0, #0x100]",
+     "str xzr, [x0, #0x110]"
+    ],
+    [
+     "stp q0, q0, [x0, #0x100]"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 5,
+  "name": "_WSSetCursorDebugOptions",
+  "old_size": 376,
+  "new_size": 372,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str q0, [x0, #0x100]",
+     "str xzr, [x0, #0x110]"
+    ],
+    [
+     "stp q0, q0, [x0, #0x100]"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 5,
+  "name": "__ZL28create_gesture_bookend_eventP14SLSEventRecord15CGSHIDEventTypej",
+  "old_size": 352,
+  "new_size": 348,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str q0, [x0, #0x100]",
+     "str xzr, [x0, #0x110]"
+    ],
+    [
+     "stp q0, q0, [x0, #0x100]"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 5,
+  "name": "_CGXSessionEventUpdate",
+  "old_size": 640,
+  "new_size": 636,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str q0, [x0, #0x100]",
+     "str xzr, [x0, #0x110]"
+    ],
+    [
+     "stp q0, q0, [x0, #0x100]"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 5,
+  "name": "__ZL37SLSCreateSystemHotKeyCombinationEventP13CGXConnectionyPK14SLSEventRecord28CGSEventSystemDefinedSubtype",
+  "old_size": 456,
+  "new_size": 452,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str q0, [x0, #0x100]",
+     "str xzr, [x0, #0x110]"
+    ],
+    [
+     "stp q0, q0, [x0, #0x100]"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 5,
+  "name": "_CGXPostSystemEvent",
+  "old_size": 256,
+  "new_size": 252,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str q0, [x0, #0x100]",
+     "str xzr, [x0, #0x110]"
+    ],
+    [
+     "stp q0, q0, [x0, #0x100]"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 5,
+  "name": "_CGXPostSystemEventToConnection",
+  "old_size": 268,
+  "new_size": 264,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str q0, [x0, #0x100]",
+     "str xzr, [x0, #0x110]"
+    ],
+    [
+     "stp q0, q0, [x0, #0x100]"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 5,
+  "name": "__ZL24leftBackgroundEventShapeP13CGXConnection7CGPointb",
+  "old_size": 516,
+  "new_size": 512,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str q0, [x0, #0x100]",
+     "str xzr, [x0, #0x110]"
+    ],
+    [
+     "stp q0, q0, [x0, #0x100]"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 5,
+  "name": "__ZL23post_mouse_moved_to_loc7CGPoint",
+  "old_size": 220,
+  "new_size": 216,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str q0, [x0, #0x100]",
+     "str xzr, [x0, #0x110]"
+    ],
+    [
+     "stp q0, q0, [x0, #0x100]"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 5,
+  "name": "__ZL23postWindowMoveCompletedP9CGXWindowy",
+  "old_size": 280,
+  "new_size": 276,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str q0, [x0, #0x100]",
+     "str xzr, [x0, #0x110]"
+    ],
+    [
+     "stp q0, q0, [x0, #0x100]"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 5,
+  "name": "_WSCurrentSessionAllowsConnectionToWarpCursor",
+  "old_size": 200,
+  "new_size": 208,
+  "ops": [
+   [
+    "insert",
+    [],
+    [
+     "mov w0, #0x0",
+     "b ADDR"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "cmp w0, #0x2",
+     "b.eq ADDR",
+     "mov w0, #0x0"
+    ],
+    [
+     "sub w8, w0, #0x2",
+     "tst w8, #0xfffffffd",
+     "cset w0, eq"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 5,
+  "name": "__ZL20specialKeyNotifyProc19CGSNotificationTypePvjS0_",
+  "old_size": 696,
+  "new_size": 692,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str q0, [x0, #0x100]",
+     "str xzr, [x0, #0x110]"
+    ],
+    [
+     "stp q0, q0, [x0, #0x100]"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 5,
+  "name": "__ZL20connectionDeallocateP13CGXConnection",
+  "old_size": 3676,
+  "new_size": 3672,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str q0, [x0, #0x100]",
+     "str xzr, [x0, #0x110]"
+    ],
+    [
+     "stp q0, q0, [x0, #0x100]"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 5,
+  "name": "__ZL22window_post_move_eventP9CGXWindow",
+  "old_size": 324,
+  "new_size": 320,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str q0, [x0, #0x100]",
+     "str xzr, [x0, #0x110]"
+    ],
+    [
+     "stp q0, q0, [x0, #0x100]"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 5,
+  "name": "__ZN29WSSessionStructuralRegionData28simple_update_inside_regionsEv",
+  "old_size": 320,
+  "new_size": 316,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str q0, [x0, #0x100]",
+     "str xzr, [x0, #0x110]"
+    ],
+    [
+     "stp q0, q0, [x0, #0x100]"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 5,
+  "name": "_WSDisableTrackingEvents",
+  "old_size": 348,
+  "new_size": 344,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str q0, [x0, #0x100]",
+     "str xzr, [x0, #0x110]"
+    ],
+    [
+     "stp q0, q0, [x0, #0x100]"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 5,
+  "name": "_SLSPostEventRecord",
+  "old_size": 728,
+  "new_size": 728,
+  "ops": [
+   [
+    "replace",
+    [
+     "cmp w22, #0x118"
+    ],
+    [
+     "cmp w22, #0x120"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "movk x8, #0x118, lsl #32"
+    ],
+    [
+     "movk x8, #0x120, lsl #32"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 4,
+  "name": "_SidecarQFADefaultValueFunction",
+  "old_size": 128,
+  "new_size": 124,
+  "ops": [
+   [
+    "replace",
+    [
+     "adrp x3, ADDR",
+     "add x3, x3, #PAGEOFF"
+    ],
+    [
+     "adrp x2, ADDR",
+     "add x2, x2, #PAGEOFF"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov x4, x16"
+    ],
+    [
+     "mov x3, x16"
+    ]
+   ],
+   [
+    "delete",
+    [
+     "mov w2, #0x1"
+    ],
+    []
+   ]
+  ]
+ },
+ {
+  "changed_insns": 4,
+  "name": "_WSIsSystemGesturesAvailable",
+  "old_size": 104,
+  "new_size": 100,
+  "ops": [
+   [
+    "replace",
+    [
+     "adrp x3, ADDR",
+     "add x3, x3, #PAGEOFF"
+    ],
+    [
+     "adrp x2, ADDR",
+     "add x2, x2, #PAGEOFF"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov x4, x16"
+    ],
+    [
+     "mov x3, x16"
+    ]
+   ],
+   [
+    "delete",
+    [
+     "mov w2, #0x1"
+    ],
+    []
+   ]
+  ]
+ },
+ {
+  "changed_insns": 4,
+  "name": "_WSIsSystemGesturesSecurityAvailable",
+  "old_size": 104,
+  "new_size": 100,
+  "ops": [
+   [
+    "replace",
+    [
+     "adrp x3, ADDR",
+     "add x3, x3, #PAGEOFF"
+    ],
+    [
+     "adrp x2, ADDR",
+     "add x2, x2, #PAGEOFF"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov x4, x16"
+    ],
+    [
+     "mov x3, x16"
+    ]
+   ],
+   [
+    "delete",
+    [
+     "mov w2, #0x1"
+    ],
+    []
+   ]
+  ]
+ },
+ {
+  "changed_insns": 4,
+  "name": "-[WSMouseEventProcessor event_dispatch:annotationParams:dispatcher:]",
+  "old_size": 396,
+  "new_size": 400,
+  "ops": [
+   [
+    "insert",
+    [],
+    [
+     "mov w22, #0x1"
+    ]
+   ],
+   [
+    "insert",
+    [],
+    [
+     "mov w1, #0x1"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w9, #0x1",
+     "lsl w22, w9, w8"
+    ],
+    [
+     "lsl w22, w22, w8"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 4,
+  "name": "_SLEventCreateWithEventRecord",
+  "old_size": 160,
+  "new_size": 160,
+  "ops": [
+   [
+    "replace",
+    [
+     "cmp w1, #0x118"
+    ],
+    [
+     "cmp w1, #0x120"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 4,
+  "name": "_SLSGetNextEventRecordInternal",
+  "old_size": 428,
+  "new_size": 428,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w2, #0x118"
+    ],
+    [
+     "mov w2, #0x120"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 4,
+  "name": "__ZL17sPostContinuationP14SLSEventRecordPv",
+  "old_size": 1716,
+  "new_size": 1720,
+  "ops": [
+   [
+    "insert",
+    [],
+    [
+     "mov w20, #0x1"
+    ]
+   ],
+   [
+    "insert",
+    [],
+    [
+     "mov w1, #0x1"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w8, #0x1",
+     "cinc w19, w8, eq"
+    ],
+    [
+     "cinc w19, w20, eq"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 4,
+  "name": "_CGXTrackBackgroundEventShape",
+  "old_size": 812,
+  "new_size": 812,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str xzr, [x0, #0x110]"
+    ],
+    [
+     "str q0, [x0, #0x110]"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 4,
+  "name": "_PKGEventsBeginWindowDrag",
+  "old_size": 1248,
+  "new_size": 1248,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str xzr, [x0, #0x110]"
+    ],
+    [
+     "str q0, [x0, #0x110]"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 4,
+  "name": "__ZL44window_send_resign_key_main_appearance_eventPK9CGXWindowb",
+  "old_size": 492,
+  "new_size": 492,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str xzr, [x0, #0x110]"
+    ],
+    [
+     "str q0, [x0, #0x110]"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 4,
+  "name": "_CGXPseudoActivateWindow",
+  "old_size": 524,
+  "new_size": 524,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str xzr, [x0, #0x110]"
+    ],
+    [
+     "str q0, [x0, #0x110]"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 4,
+  "name": "_CGXSendReactivate",
+  "old_size": 280,
+  "new_size": 280,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str xzr, [x0, #0x110]"
+    ],
+    [
+     "str q0, [x0, #0x110]"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 4,
+  "name": "-[WSDisplayRenderSpace _windowTransformToConvertFromDesktopSpaceToTargetSpace:outIsValid:]",
+  "old_size": 844,
+  "new_size": 840,
+  "ops": [
+   [
+    "replace",
+    [
+     "adrp x3, ADDR",
+     "add x3, x3, #PAGEOFF"
+    ],
+    [
+     "adrp x2, ADDR",
+     "add x2, x2, #PAGEOFF"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov x4, x16"
+    ],
+    [
+     "mov x3, x16"
+    ]
+   ],
+   [
+    "delete",
+    [
+     "mov w2, #0x1"
+    ],
+    []
+   ]
+  ]
+ },
+ {
+  "changed_insns": 4,
+  "name": "__XCycleWindows",
+  "old_size": 936,
+  "new_size": 936,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str xzr, [x0, #0x110]"
+    ],
+    [
+     "str q0, [x0, #0x110]"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 3,
+  "name": "_CGSEventQueueEnqueueEvent",
+  "old_size": 1208,
+  "new_size": 1208,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 3,
+  "name": "_CPXPostEvent",
+  "old_size": 252,
+  "new_size": 252,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 3,
+  "name": "_CPXPostEventToProcessOnly",
+  "old_size": 372,
+  "new_size": 372,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 3,
+  "name": "-[CPXLegacyEventProcessor processEvent:context:dispatcher:]",
+  "old_size": 3512,
+  "new_size": 3524,
+  "ops": [
+   [
+    "insert",
+    [],
+    [
+     "mov w1, #0x1"
+    ]
+   ],
+   [
+    "insert",
+    [],
+    [
+     "mov w1, #0x1"
+    ]
+   ],
+   [
+    "insert",
+    [],
+    [
+     "mov w1, #0x1"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 3,
+  "name": "__ZL39post_hot_key_event_to_owning_connectionPU29objcproto18CPXProcessManaging11objc_objectj15CPSSpecialKeyIDPK14SLSEventRecordPU29objcproto18WSEventDispatching11objc_object",
+  "old_size": 516,
+  "new_size": 516,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 3,
+  "name": "_SLSEventRecordCreateDeepCopy",
+  "old_size": 72,
+  "new_size": 72,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 3,
+  "name": "__ZL24decodeEventRecordForPostP14SLSEventRecordPv",
+  "old_size": 768,
+  "new_size": 780,
+  "ops": [
+   [
+    "insert",
+    [],
+    [
+     "mov w1, #0x1"
+    ]
+   ],
+   [
+    "insert",
+    [],
+    [
+     "mov w1, #0x1"
+    ]
+   ],
+   [
+    "insert",
+    [],
+    [
+     "mov w1, #0x1"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 3,
+  "name": "+[WSGestureEventProcessor annotate_scroll_zoom_event:windowConn:eventRegionID:isCaptured:annotationParams:]",
+  "old_size": 1552,
+  "new_size": 1552,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 3,
+  "name": "_SLEventCopyNextEvent",
+  "old_size": 252,
+  "new_size": 252,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 3,
+  "name": "__ZL9copyEventPK14SLSEventRecord",
+  "old_size": 80,
+  "new_size": 80,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 3,
+  "name": "_SLAccessControlAuditTokenCheckForTarget",
+  "old_size": 460,
+  "new_size": 460,
+  "ops": [
+   [
+    "replace",
+    [
+     "str x0, [x22, #0x2d8]"
+    ],
+    [
+     "str x0, [x22, #0x2c8]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str x0, [x23, #0x2e8]"
+    ],
+    [
+     "str x0, [x23, #0x2d8]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "str x0, [x20, #0x350]"
+    ],
+    [
+     "str x0, [x20, #0x360]"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 3,
+  "name": "__ZL22sAnnotatedContinuationP14SLSEventRecordPv",
+  "old_size": 512,
+  "new_size": 524,
+  "ops": [
+   [
+    "insert",
+    [],
+    [
+     "ldr w1, [x19, #0x7c]",
+     "mov x0, x19",
+     "bl ADDR"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 3,
+  "name": "_CGXPostEventByConnection",
+  "old_size": 592,
+  "new_size": 592,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 3,
+  "name": "____Z55WSHIDCreateEventRecordsFromSystemAuxMouseButtonsChangedP14SLSEventRecord_block_invoke",
+  "old_size": 172,
+  "new_size": 172,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 3,
+  "name": "_CGXSetSymbolicHotKeyRepresentation",
+  "old_size": 868,
+  "new_size": 876,
+  "ops": [
+   [
+    "replace",
+    [
+     "ldr x8, [x22, #0x448]"
+    ],
+    [
+     "ldr x8, [x22, #0x438]"
+    ]
+   ],
+   [
+    "insert",
+    [],
+    [
+     "b.eq ADDR",
+     "cmp w0, #0x4"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 3,
+  "name": "_WSWindowHitTestInfoForEvent",
+  "old_size": 848,
+  "new_size": 848,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 3,
+  "name": "__ZL19processEventTapDataPvjjjPhj",
+  "old_size": 2004,
+  "new_size": 2004,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov w0, #0x118",
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov w0, #0x120",
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 3,
+  "name": "__ZL15addEventToProxyP17__CGEventTapProxyPK14SLSEventRecord",
+  "old_size": 116,
+  "new_size": 116,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov x1, #0x918",
+     "movk x1, #0x2101, lsl #16"
+    ],
+    [
+     "mov x1, #0x2e90",
+     "movk x1, #0xaec2, lsl #16"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "mov w0, #0x118"
+    ],
+    [
+     "mov w0, #0x120"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 3,
+  "name": "__XCopyWindowDescriptionList",
+  "old_size": 552,
+  "new_size": 556,
+  "ops": [
+   [
+    "insert",
+    [],
+    [
+     "cmp w0, #0x4",
+     "ccmp w0, #0x2, #0x4, ne"
+    ]
+   ],
+   [
+    "delete",
+    [
+     "cmp w0, #0x2"
+    ],
+    []
+   ]
+  ]
+ },
+ {
+  "changed_insns": 3,
+  "name": "__XWindowListCreateDescriptionFromArray",
+  "old_size": 644,
+  "new_size": 648,
+  "ops": [
+   [
+    "insert",
+    [],
+    [
+     "cmp w0, #0x4",
+     "ccmp w0, #0x2, #0x4, ne"
+    ]
+   ],
+   [
+    "delete",
+    [
+     "cmp w0, #0x2"
+    ],
+    []
+   ]
+  ]
+ },
+ {
+  "changed_insns": 2,
+  "name": "_WSEventSourceCreateGraphShmemForAuditToken",
+  "old_size": 524,
+  "new_size": 532,
+  "ops": [
+   [
+    "insert",
+    [],
+    [
+     "b.eq ADDR",
+     "cmp w0, #0x4"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 2,
+  "name": "__ZL40WSWindowActionGroupPerformWithConnectionP13CGXConnectionU13block_pointerFvP19WSWindowActionGroupE",
+  "old_size": 2972,
+  "new_size": 2972,
+  "ops": [
+   [
+    "replace",
+    [
+     "ldr x8, [x22, #0x8c0]"
+    ],
+    [
+     "ldr x8, [x22, #0x8d0]"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "ldr x8, [x22, #0x8c0]"
+    ],
+    [
+     "ldr x8, [x22, #0x8d0]"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 2,
+  "name": "_WSCurrentSessionAllowsConnectionToOrderItselfFront",
+  "old_size": 192,
+  "new_size": 196,
+  "ops": [
+   [
+    "replace",
+    [
+     "cmp w0, #0x2"
+    ],
+    [
+     "sub w8, w0, #0x2",
+     "tst w8, #0xfffffffd"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 2,
+  "name": "__XUpdateLastEventTime",
+  "old_size": 336,
+  "new_size": 344,
+  "ops": [
+   [
+    "insert",
+    [],
+    [
+     "cmp w0, #0x4",
+     "b.eq ADDR"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 1,
+  "name": "__ZL26decodeEventRecordForPostToP14SLSEventRecordPv",
+  "old_size": 192,
+  "new_size": 196,
+  "ops": [
+   [
+    "insert",
+    [],
+    [
+     "mov w1, #0x1"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 1,
+  "name": "-[WSModernSidecarEventProcessor processEvent:dispatcher:]",
+  "old_size": 516,
+  "new_size": 520,
+  "ops": [
+   [
+    "insert",
+    [],
+    [
+     "mov w1, #0x1"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 1,
+  "name": "__ZN2WS7UpdaterL21prepare_coreanimationERNS0_11UpdateStateE17CGXWindowSubArray",
+  "old_size": 12528,
+  "new_size": 12528,
+  "ops": [
+   [
+    "replace",
+    [
+     "ldr x8, [x24, #0x8c0]"
+    ],
+    [
+     "ldr x8, [x24, #0x8d0]"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 1,
+  "name": "__ZL27event_get_restricted_senderPK14SLSEventRecord",
+  "old_size": 148,
+  "new_size": 152,
+  "ops": [
+   [
+    "insert",
+    [],
+    [
+     "mov w1, #0x1"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 1,
+  "name": "_WSEventQuarantineLogDrop",
+  "old_size": 324,
+  "new_size": 328,
+  "ops": [
+   [
+    "insert",
+    [],
+    [
+     "mov w1, #0x1"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 1,
+  "name": "_WSEventQuarantineDeferSideEffectIfNecessary",
+  "old_size": 732,
+  "new_size": 736,
+  "ops": [
+   [
+    "insert",
+    [],
+    [
+     "mov w1, #0x1"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 1,
+  "name": "____ZN42WSBackgroundHIDSystemSetPropertyAggregator21SharedAggregatorQueueEv_block_invoke",
+  "old_size": 88,
+  "new_size": 88,
+  "ops": [
+   [
+    "replace",
+    [
+     "mov w2, #0x116e"
+    ],
+    [
+     "mov w2, #0x1173"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 1,
+  "name": "__ZL10gEventPort_block_invoke",
+  "old_size": 96,
+  "new_size": 100,
+  "ops": [
+   [
+    "insert",
+    [],
+    [
+     "ccmp w0, #0x4, #0x4, ne"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 1,
+  "name": "-[WSLegacyEventProcessor route_annotate_event:annotationParams:dispatcher:]",
+  "old_size": 776,
+  "new_size": 780,
+  "ops": [
+   [
+    "insert",
+    [],
+    [
+     "mov w1, #0x1"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 1,
+  "name": "_CGXFilterEvent",
+  "old_size": 1256,
+  "new_size": 1260,
+  "ops": [
+   [
+    "insert",
+    [],
+    [
+     "mov w1, #0x1"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 1,
+  "name": "__ZN2WS8Displays20configuration_engine20reconfigure_displaysEv",
+  "old_size": 12016,
+  "new_size": 12016,
+  "ops": [
+   [
+    "replace",
+    [
+     "str x0, [x19, #0x4d8]"
+    ],
+    [
+     "str x0, [x19, #0x4e8]"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 1,
+  "name": "-[CPXKeyboardEventProcessor processEvent:context:dispatcher:]",
+  "old_size": 1412,
+  "new_size": 1416,
+  "ops": [
+   [
+    "insert",
+    [],
+    [
+     "mov w1, #0x1"
+    ]
+   ]
+  ]
+ },
+ {
+  "changed_insns": 1,
+  "name": "__XWindowRoutingRecordsForScreenLocation",
+  "old_size": 1148,
+  "new_size": 1152,
+  "ops": [
+   [
+    "insert",
+    [],
+    [
+     "ccmp w0, #0x4, #0x4, ne"
+    ]
+   ]
+  ]
+ }
+]

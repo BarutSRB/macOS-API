@@ -1,0 +1,30 @@
+
+/Users/barut/macOS-API-Research/snapshots/27.2-26B123-arm64e/Binaries/SkyLight:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+00000001827f65c0 <_SLSGetCoalesceEventsMask>:
+1827f65c0: d503237f    	pacibsp
+1827f65c4: a9bd57f6    	stp	x22, x21, [sp, #-0x30]!
+1827f65c8: a9014ff4    	stp	x20, x19, [sp, #0x10]
+1827f65cc: a9027bfd    	stp	x29, x30, [sp, #0x20]
+1827f65d0: 910083fd    	add	x29, sp, #0x20
+1827f65d4: aa0103f3    	mov	x19, x1
+1827f65d8: aa0003f5    	mov	x21, x0
+1827f65dc: 95620221    	bl	0x188076e60 <_objc_msgSend$zeroingContainer+0x53785c0>
+1827f65e0: aa0003f4    	mov	x20, x0
+1827f65e4: aa1503e0    	mov	x0, x21
+1827f65e8: 97fa81ef    	bl	0x182696da4 <_CGSConnectionByID>
+1827f65ec: 97fa8f12    	bl	0x18269a234 <_CGSConnectionGetEventQueue>
+1827f65f0: b4000060    	cbz	x0, 0x1827f65fc <_SLSGetCoalesceEventsMask+0x3c>
+1827f65f4: b9404408    	ldr	w8, [x0, #0x44]
+1827f65f8: b9000268    	str	w8, [x19]
+1827f65fc: aa1403e0    	mov	x0, x20
+1827f6600: a9427bfd    	ldp	x29, x30, [sp, #0x20]
+1827f6604: a9414ff4    	ldp	x20, x19, [sp, #0x10]
+1827f6608: a8c357f6    	ldp	x22, x21, [sp], #0x30
+1827f660c: d50323ff    	autibsp
+1827f6610: ca1e07d0    	eor	x16, x30, x30, lsl #1
+1827f6614: b6f00050    	tbz	x16, #0x3e, 0x1827f661c <_SLSGetCoalesceEventsMask+0x5c>
+1827f6618: d4388e20    	brk	#0xc471
+1827f661c: 1562020d    	b	0x188076e50 <_objc_msgSend$zeroingContainer+0x53785b0>

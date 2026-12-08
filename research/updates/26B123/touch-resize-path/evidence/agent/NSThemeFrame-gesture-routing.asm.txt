@@ -1,0 +1,266 @@
+
+/Users/barut/macOS-API-Research/snapshots/27.2-26B123-arm64e/Binaries/AppKit:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+000000018acadb5c <-[NSThemeFrame gestureRecognizerShouldBegin:]>:
+18acadb5c: f0316088    	adrp	x8, 0x1ed8c0000 <__MergedGlobals+0xc>
+18acadb60: b9842d08    	ldrsw	x8, [x8, #0x42c]
+18acadb64: 8b080008    	add	x8, x0, x8
+18acadb68: f9400108    	ldr	x8, [x8]
+18acadb6c: eb08005f    	cmp	x2, x8
+18acadb70: 54000300    	b.eq	0x18acadbd0 <-[NSThemeFrame gestureRecognizerShouldBegin:]+0x74>
+18acadb74: f0316088    	adrp	x8, 0x1ed8c0000 <__MergedGlobals+0xc>
+18acadb78: b9841508    	ldrsw	x8, [x8, #0x414]
+18acadb7c: 8b080008    	add	x8, x0, x8
+18acadb80: f9400108    	ldr	x8, [x8]
+18acadb84: eb08005f    	cmp	x2, x8
+18acadb88: 54000120    	b.eq	0x18acadbac <-[NSThemeFrame gestureRecognizerShouldBegin:]+0x50>
+18acadb8c: f0316088    	adrp	x8, 0x1ed8c0000 <__MergedGlobals+0xc>
+18acadb90: b9841908    	ldrsw	x8, [x8, #0x418]
+18acadb94: 8b080008    	add	x8, x0, x8
+18acadb98: f9400108    	ldr	x8, [x8]
+18acadb9c: eb08005f    	cmp	x2, x8
+18acadba0: 54000060    	b.eq	0x18acadbac <-[NSThemeFrame gestureRecognizerShouldBegin:]+0x50>
+18acadba4: 52800020    	mov	w0, #0x1                ; =1
+18acadba8: d65f03c0    	ret
+18acadbac: b0303b68    	adrp	x8, 0x1eb41a000 <_OBJC_IVAR_$_NSTableOverlappingColumnClipHelper._isClipping>
+18acadbb0: 912ed108    	add	x8, x8, #0xbb4
+18acadbb4: b9800108    	ldrsw	x8, [x8]
+18acadbb8: 8b080008    	add	x8, x0, x8
+18acadbbc: f9400100    	ldr	x0, [x8]
+18acadbc0: ca1e07d0    	eor	x16, x30, x30, lsl #1
+18acadbc4: b6f00050    	tbz	x16, #0x3e, 0x18acadbcc <-[NSThemeFrame gestureRecognizerShouldBegin:]+0x70>
+18acadbc8: d4388e20    	brk	#0xc471
+18acadbcc: 154e0d91    	b	0x190031210 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x448df10>
+18acadbd0: d503237f    	pacibsp
+18acadbd4: a9bf7bfd    	stp	x29, x30, [sp, #-0x10]!
+18acadbd8: 910003fd    	mov	x29, sp
+18acadbdc: aa0203e0    	mov	x0, x2
+18acadbe0: 954eda8c    	bl	0x190064610 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c1310>
+18acadbe4: 52a00288    	mov	w8, #0x140000           ; =1310720
+18acadbe8: ea08001f    	tst	x0, x8
+18acadbec: 1a9f07e0    	cset	w0, ne
+18acadbf0: a8c17bfd    	ldp	x29, x30, [sp], #0x10
+18acadbf4: d50323ff    	autibsp
+18acadbf8: d65f03c0    	ret
+
+000000018acadbfc <-[NSThemeFrame gestureRecognizer:shouldAttemptToRecognizeWithEvent:]>:
+18acadbfc: d503237f    	pacibsp
+18acadc00: d10103ff    	sub	sp, sp, #0x40
+18acadc04: a90157f6    	stp	x22, x21, [sp, #0x10]
+18acadc08: a9024ff4    	stp	x20, x19, [sp, #0x20]
+18acadc0c: a9037bfd    	stp	x29, x30, [sp, #0x30]
+18acadc10: 9100c3fd    	add	x29, sp, #0x30
+18acadc14: aa0303f3    	mov	x19, x3
+18acadc18: aa0203f5    	mov	x21, x2
+18acadc1c: aa0003f4    	mov	x20, x0
+18acadc20: f0316088    	adrp	x8, 0x1ed8c0000 <__MergedGlobals+0xc>
+18acadc24: b9841516    	ldrsw	x22, [x8, #0x414]
+18acadc28: 8b160008    	add	x8, x0, x22
+18acadc2c: f9400108    	ldr	x8, [x8]
+18acadc30: eb08005f    	cmp	x2, x8
+18acadc34: 54000121    	b.ne	0x18acadc58 <-[NSThemeFrame gestureRecognizer:shouldAttemptToRecognizeWithEvent:]+0x5c>
+18acadc38: b0303b68    	adrp	x8, 0x1eb41a000 <_OBJC_IVAR_$_NSTableOverlappingColumnClipHelper._isClipping>
+18acadc3c: 912ed108    	add	x8, x8, #0xbb4
+18acadc40: b9800108    	ldrsw	x8, [x8]
+18acadc44: 8b080288    	add	x8, x20, x8
+18acadc48: f9400100    	ldr	x0, [x8]
+18acadc4c: 954deb4d    	bl	0x190028980 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4485680>
+18acadc50: 370003e0    	tbnz	w0, #0x0, 0x18acadccc <-[NSThemeFrame gestureRecognizer:shouldAttemptToRecognizeWithEvent:]+0xd0>
+18acadc54: f8766a88    	ldr	x8, [x20, x22]
+18acadc58: eb0802bf    	cmp	x21, x8
+18acadc5c: 54000220    	b.eq	0x18acadca0 <-[NSThemeFrame gestureRecognizer:shouldAttemptToRecognizeWithEvent:]+0xa4>
+18acadc60: f0316088    	adrp	x8, 0x1ed8c0000 <__MergedGlobals+0xc>
+18acadc64: b9842108    	ldrsw	x8, [x8, #0x420]
+18acadc68: 8b080288    	add	x8, x20, x8
+18acadc6c: f9400108    	ldr	x8, [x8]
+18acadc70: eb0802bf    	cmp	x21, x8
+18acadc74: 54000160    	b.eq	0x18acadca0 <-[NSThemeFrame gestureRecognizer:shouldAttemptToRecognizeWithEvent:]+0xa4>
+18acadc78: b02ad5e8    	adrp	x8, 0x1e076a000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ab959251>
+18acadc7c: f9472108    	ldr	x8, [x8, #0xe40]
+18acadc80: a90023f4    	stp	x20, x8, [sp]
+18acadc84: 90351d88    	adrp	x8, 0x1f505d000 <__NSHitTestResultReportingScope+0x64f1268>
+18acadc88: 911f0101    	add	x1, x8, #0x7c0
+18acadc8c: 910003e0    	mov	x0, sp
+18acadc90: aa1503e2    	mov	x2, x21
+18acadc94: aa1303e3    	mov	x3, x19
+18acadc98: 95517c72    	bl	0x19010ce60 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569b60>
+18acadc9c: 1400000d    	b	0x18acadcd0 <-[NSThemeFrame gestureRecognizer:shouldAttemptToRecognizeWithEvent:]+0xd4>
+18acadca0: b0303b68    	adrp	x8, 0x1eb41a000 <_OBJC_IVAR_$_NSTableOverlappingColumnClipHelper._isClipping>
+18acadca4: 912ed108    	add	x8, x8, #0xbb4
+18acadca8: b9800115    	ldrsw	x21, [x8]
+18acadcac: 8b150288    	add	x8, x20, x21
+18acadcb0: f9400100    	ldr	x0, [x8]
+18acadcb4: 954dbd73    	bl	0x19001d280 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4479f80>
+18acadcb8: eb00029f    	cmp	x20, x0
+18acadcbc: 54000081    	b.ne	0x18acadccc <-[NSThemeFrame gestureRecognizer:shouldAttemptToRecognizeWithEvent:]+0xd0>
+18acadcc0: aa1403e0    	mov	x0, x20
+18acadcc4: 954dab03    	bl	0x1900188d0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44755d0>
+18acadcc8: 360000e0    	tbz	w0, #0x0, 0x18acadce4 <-[NSThemeFrame gestureRecognizer:shouldAttemptToRecognizeWithEvent:]+0xe8>
+18acadccc: 52800000    	mov	w0, #0x0                ; =0
+18acadcd0: a9437bfd    	ldp	x29, x30, [sp, #0x30]
+18acadcd4: a9424ff4    	ldp	x20, x19, [sp, #0x20]
+18acadcd8: a94157f6    	ldp	x22, x21, [sp, #0x10]
+18acadcdc: 910103ff    	add	sp, sp, #0x40
+18acadce0: d65f0fff    	retab
+18acadce4: f8756a94    	ldr	x20, [x20, x21]
+18acadce8: aa1303e0    	mov	x0, x19
+18acadcec: 954ed2bd    	bl	0x1900627e0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44bf4e0>
+18acadcf0: aa1403e0    	mov	x0, x20
+18acadcf4: 52800002    	mov	w2, #0x0                ; =0
+18acadcf8: 954deb0e    	bl	0x190028930 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4485630>
+18acadcfc: b100041f    	cmn	x0, #0x1
+18acadd00: 1a9f07e0    	cset	w0, ne
+18acadd04: 17fffff3    	b	0x18acadcd0 <-[NSThemeFrame gestureRecognizer:shouldAttemptToRecognizeWithEvent:]+0xd4>
+
+000000018acadd08 <-[NSThemeFrame gestureRecognizer:shouldReceiveTouch:]>:
+18acadd08: d503237f    	pacibsp
+18acadd0c: d100c3ff    	sub	sp, sp, #0x30
+18acadd10: a9014ff4    	stp	x20, x19, [sp, #0x10]
+18acadd14: a9027bfd    	stp	x29, x30, [sp, #0x20]
+18acadd18: 910083fd    	add	x29, sp, #0x20
+18acadd1c: aa0003f3    	mov	x19, x0
+18acadd20: f0316088    	adrp	x8, 0x1ed8c0000 <__MergedGlobals+0xc>
+18acadd24: b9841908    	ldrsw	x8, [x8, #0x418]
+18acadd28: 8b080008    	add	x8, x0, x8
+18acadd2c: f9400108    	ldr	x8, [x8]
+18acadd30: eb08005f    	cmp	x2, x8
+18acadd34: 540001e0    	b.eq	0x18acadd70 <-[NSThemeFrame gestureRecognizer:shouldReceiveTouch:]+0x68>
+18acadd38: f0316088    	adrp	x8, 0x1ed8c0000 <__MergedGlobals+0xc>
+18acadd3c: b9841d08    	ldrsw	x8, [x8, #0x41c]
+18acadd40: 8b080268    	add	x8, x19, x8
+18acadd44: f9400108    	ldr	x8, [x8]
+18acadd48: eb08005f    	cmp	x2, x8
+18acadd4c: 54000120    	b.eq	0x18acadd70 <-[NSThemeFrame gestureRecognizer:shouldReceiveTouch:]+0x68>
+18acadd50: b02ad5e8    	adrp	x8, 0x1e076a000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ab959251>
+18acadd54: f9472108    	ldr	x8, [x8, #0xe40]
+18acadd58: a90023f3    	stp	x19, x8, [sp]
+18acadd5c: d034fa28    	adrp	x8, 0x1f4bf3000 <__NSHitTestResultReportingScope+0x6087268>
+18acadd60: 91108101    	add	x1, x8, #0x420
+18acadd64: 910003e0    	mov	x0, sp
+18acadd68: 95517c3e    	bl	0x19010ce60 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569b60>
+18acadd6c: 14000013    	b	0x18acaddb8 <-[NSThemeFrame gestureRecognizer:shouldReceiveTouch:]+0xb0>
+18acadd70: b0303b68    	adrp	x8, 0x1eb41a000 <_OBJC_IVAR_$_NSTableOverlappingColumnClipHelper._isClipping>
+18acadd74: 912ed108    	add	x8, x8, #0xbb4
+18acadd78: b9800108    	ldrsw	x8, [x8]
+18acadd7c: 8b080268    	add	x8, x19, x8
+18acadd80: f9400114    	ldr	x20, [x8]
+18acadd84: aa0303e0    	mov	x0, x3
+18acadd88: d2800002    	mov	x2, #0x0                ; =0
+18acadd8c: 954ed28d    	bl	0x1900627c0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44bf4c0>
+18acadd90: aa1403e0    	mov	x0, x20
+18acadd94: 52800022    	mov	w2, #0x1                ; =1
+18acadd98: 954deae6    	bl	0x190028930 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4485630>
+18acadd9c: b100041f    	cmn	x0, #0x1
+18acadda0: 540000a0    	b.eq	0x18acaddb4 <-[NSThemeFrame gestureRecognizer:shouldReceiveTouch:]+0xac>
+18acadda4: aa1303e0    	mov	x0, x19
+18acadda8: 954daaca    	bl	0x1900188d0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44755d0>
+18acaddac: 52000000    	eor	w0, w0, #0x1
+18acaddb0: 14000002    	b	0x18acaddb8 <-[NSThemeFrame gestureRecognizer:shouldReceiveTouch:]+0xb0>
+18acaddb4: 52800000    	mov	w0, #0x0                ; =0
+18acaddb8: a9427bfd    	ldp	x29, x30, [sp, #0x20]
+18acaddbc: a9414ff4    	ldp	x20, x19, [sp, #0x10]
+18acaddc0: 9100c3ff    	add	sp, sp, #0x30
+18acaddc4: d65f0fff    	retab
+
+000000018acaddc8 <-[NSThemeFrame gestureRecognizer:shouldBeRequiredToFailByGestureRecognizer:]>:
+18acaddc8: d503237f    	pacibsp
+18acaddcc: a9bd57f6    	stp	x22, x21, [sp, #-0x30]!
+18acaddd0: a9014ff4    	stp	x20, x19, [sp, #0x10]
+18acaddd4: a9027bfd    	stp	x29, x30, [sp, #0x20]
+18acaddd8: 910083fd    	add	x29, sp, #0x20
+18acadddc: b0303cc8    	adrp	x8, 0x1eb446000 <_getSNSmartNameSuggestionsClientClass.softClass>
+18acadde0: 91219908    	add	x8, x8, #0x866
+18acadde4: 08dffd08    	ldarb	w8, [x8]
+18acadde8: 7100091f    	cmp	w8, #0x2
+18acaddec: 540001a0    	b.eq	0x18acade20 <-[NSThemeFrame gestureRecognizer:shouldBeRequiredToFailByGestureRecognizer:]+0x58>
+18acaddf0: aa0303f4    	mov	x20, x3
+18acaddf4: aa0203f5    	mov	x21, x2
+18acaddf8: aa0003f3    	mov	x19, x0
+18acaddfc: 340003c8    	cbz	w8, 0x18acade74 <-[NSThemeFrame gestureRecognizer:shouldBeRequiredToFailByGestureRecognizer:]+0xac>
+18acade00: f0316088    	adrp	x8, 0x1ed8c0000 <__MergedGlobals+0xc>
+18acade04: b9841908    	ldrsw	x8, [x8, #0x418]
+18acade08: 8b080268    	add	x8, x19, x8
+18acade0c: f9400108    	ldr	x8, [x8]
+18acade10: eb0802bf    	cmp	x21, x8
+18acade14: 54000120    	b.eq	0x18acade38 <-[NSThemeFrame gestureRecognizer:shouldBeRequiredToFailByGestureRecognizer:]+0x70>
+18acade18: 52800016    	mov	w22, #0x0               ; =0
+18acade1c: 14000002    	b	0x18acade24 <-[NSThemeFrame gestureRecognizer:shouldBeRequiredToFailByGestureRecognizer:]+0x5c>
+18acade20: 52800036    	mov	w22, #0x1               ; =1
+18acade24: aa1603e0    	mov	x0, x22
+18acade28: a9427bfd    	ldp	x29, x30, [sp, #0x20]
+18acade2c: a9414ff4    	ldp	x20, x19, [sp, #0x10]
+18acade30: a8c357f6    	ldp	x22, x21, [sp], #0x30
+18acade34: d65f0fff    	retab
+18acade38: aa1403e0    	mov	x0, x20
+18acade3c: 954f7d41    	bl	0x19008d340 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44ea040>
+18acade40: eb13001f    	cmp	x0, x19
+18acade44: 54fffea0    	b.eq	0x18acade18 <-[NSThemeFrame gestureRecognizer:shouldBeRequiredToFailByGestureRecognizer:]+0x50>
+18acade48: aa1403e0    	mov	x0, x20
+18acade4c: 954f7d3d    	bl	0x19008d340 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44ea040>
+18acade50: aa1303e2    	mov	x2, x19
+18acade54: a9427bfd    	ldp	x29, x30, [sp, #0x20]
+18acade58: a9414ff4    	ldp	x20, x19, [sp, #0x10]
+18acade5c: a8c357f6    	ldp	x22, x21, [sp], #0x30
+18acade60: d50323ff    	autibsp
+18acade64: ca1e07d0    	eor	x16, x30, x30, lsl #1
+18acade68: b6f00050    	tbz	x16, #0x3e, 0x18acade70 <-[NSThemeFrame gestureRecognizer:shouldBeRequiredToFailByGestureRecognizer:]+0xa8>
+18acade6c: d4388e20    	brk	#0xc471
+18acade70: 154ec1b8    	b	0x19005e550 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44bb250>
+18acade74: 902be0c0    	adrp	x0, 0x1e28c5000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1adab4251>
+18acade78: 913c8000    	add	x0, x0, #0xf20
+18acade7c: b0303cc2    	adrp	x2, 0x1eb446000 <_getSNSmartNameSuggestionsClientClass.softClass>
+18acade80: 91219842    	add	x2, x2, #0x866
+18acade84: 52800036    	mov	w22, #0x1               ; =1
+18acade88: 52800021    	mov	w1, #0x1                ; =1
+18acade8c: d2800003    	mov	x3, #0x0                ; =0
+18acade90: 97dc6752    	bl	0x18a3c7bd8 <__NSGetBoolAppConfig>
+18acade94: 35fffb60    	cbnz	w0, 0x18acade00 <-[NSThemeFrame gestureRecognizer:shouldBeRequiredToFailByGestureRecognizer:]+0x38>
+18acade98: 17ffffe3    	b	0x18acade24 <-[NSThemeFrame gestureRecognizer:shouldBeRequiredToFailByGestureRecognizer:]+0x5c>
+
+000000018acade9c <-[NSThemeFrame handlePanGesture:]>:
+18acade9c: d503237f    	pacibsp
+18acadea0: a9bd57f6    	stp	x22, x21, [sp, #-0x30]!
+18acadea4: a9014ff4    	stp	x20, x19, [sp, #0x10]
+18acadea8: a9027bfd    	stp	x29, x30, [sp, #0x20]
+18acadeac: 910083fd    	add	x29, sp, #0x20
+18acadeb0: aa0203f3    	mov	x19, x2
+18acadeb4: aa0003f4    	mov	x20, x0
+18acadeb8: 954db81a    	bl	0x19001bf20 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4478c20>
+18acadebc: aa0003e8    	mov	x8, x0
+18acadec0: b0303b69    	adrp	x9, 0x1eb41a000 <_OBJC_IVAR_$_NSTableOverlappingColumnClipHelper._isClipping>
+18acadec4: 912ed129    	add	x9, x9, #0xbb4
+18acadec8: b9800135    	ldrsw	x21, [x9]
+18acadecc: 8b150289    	add	x9, x20, x21
+18acaded0: f9400120    	ldr	x0, [x9]
+18acaded4: 34000148    	cbz	w8, 0x18acadefc <-[NSThemeFrame handlePanGesture:]+0x60>
+18acaded8: aa1303e2    	mov	x2, x19
+18acadedc: a9427bfd    	ldp	x29, x30, [sp, #0x20]
+18acadee0: a9414ff4    	ldp	x20, x19, [sp, #0x10]
+18acadee4: a8c357f6    	ldp	x22, x21, [sp], #0x30
+18acadee8: d50323ff    	autibsp
+18acadeec: ca1e07d0    	eor	x16, x30, x30, lsl #1
+18acadef0: b6f00050    	tbz	x16, #0x3e, 0x18acadef8 <-[NSThemeFrame handlePanGesture:]+0x5c>
+18acadef4: d4388e20    	brk	#0xc471
+18acadef8: 154deae2    	b	0x190028a80 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4485780>
+18acadefc: 954daa65    	bl	0x190018890 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4475590>
+18acadf00: 340001e0    	cbz	w0, 0x18acadf3c <-[NSThemeFrame handlePanGesture:]+0xa0>
+18acadf04: f8756a80    	ldr	x0, [x20, x21]
+18acadf08: 954d7c0e    	bl	0x19000cf40 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4469c40>
+18acadf0c: 954e7559    	bl	0x19004b470 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a8170>
+18acadf10: b4000160    	cbz	x0, 0x18acadf3c <-[NSThemeFrame handlePanGesture:]+0xa0>
+18acadf14: f8756a80    	ldr	x0, [x20, x21]
+18acadf18: aa1303e2    	mov	x2, x19
+18acadf1c: a9427bfd    	ldp	x29, x30, [sp, #0x20]
+18acadf20: a9414ff4    	ldp	x20, x19, [sp, #0x10]
+18acadf24: a8c357f6    	ldp	x22, x21, [sp], #0x30
+18acadf28: d50323ff    	autibsp
+18acadf2c: ca1e07d0    	eor	x16, x30, x30, lsl #1
+18acadf30: b6f00050    	tbz	x16, #0x3e, 0x18acadf38 <-[NSThemeFrame handlePanGesture:]+0x9c>
+18acadf34: d4388e20    	brk	#0xc471
+18acadf38: 154da22e    	b	0x1900167f0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44734f0>
+18acadf3c: a9427bfd    	ldp	x29, x30, [sp, #0x20]
+18acadf40: a9414ff4    	ldp	x20, x19, [sp, #0x10]
+18acadf44: a8c357f6    	ldp	x22, x21, [sp], #0x30
+18acadf48: d65f0fff    	retab

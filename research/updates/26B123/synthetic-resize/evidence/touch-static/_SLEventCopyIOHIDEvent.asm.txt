@@ -1,0 +1,28 @@
+
+/Users/barut/macOS-API-Research/snapshots/27.2-26B123-arm64e/Binaries/SkyLight:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+0000000182762e90 <_SLEventCopyIOHIDEvent>:
+182762e90: b40001c0    	cbz	x0, 0x182762ec8 <_SLEventCopyIOHIDEvent+0x38>
+182762e94: f9400c08    	ldr	x8, [x0, #0x18]
+182762e98: b4000188    	cbz	x8, 0x182762ec8 <_SLEventCopyIOHIDEvent+0x38>
+182762e9c: b9401009    	ldr	w9, [x0, #0x10]
+182762ea0: 52928a6a    	mov	w10, #0x9453            ; =37971
+182762ea4: 72b5bc8a    	movk	w10, #0xade4, lsl #16
+182762ea8: 6b0a013f    	cmp	w9, w10
+182762eac: 540000e1    	b.ne	0x182762ec8 <_SLEventCopyIOHIDEvent+0x38>
+182762eb0: f9406900    	ldr	x0, [x8, #0xd0]
+182762eb4: b4000160    	cbz	x0, 0x182762ee0 <_SLEventCopyIOHIDEvent+0x50>
+182762eb8: ca1e07d0    	eor	x16, x30, x30, lsl #1
+182762ebc: b6f00050    	tbz	x16, #0x3e, 0x182762ec4 <_SLEventCopyIOHIDEvent+0x34>
+182762ec0: d4388e20    	brk	#0xc471
+182762ec4: 15644233    	b	0x188073790 <_objc_msgSend$zeroingContainer+0x5374ef0>
+182762ec8: d503237f    	pacibsp
+182762ecc: a9bf7bfd    	stp	x29, x30, [sp, #-0x10]!
+182762ed0: 910003fd    	mov	x29, sp
+182762ed4: 97fff5fa    	bl	0x1827606bc <___SLSLogInvalidEvent>
+182762ed8: a8c17bfd    	ldp	x29, x30, [sp], #0x10
+182762edc: d50323ff    	autibsp
+182762ee0: d2800000    	mov	x0, #0x0                ; =0
+182762ee4: d65f03c0    	ret

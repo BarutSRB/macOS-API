@@ -1,0 +1,5 @@
+1826ed2c0	adrp x0,0x182cbd000
+1826ed2c4	add x0,x0,#0x5cb
+1826ed2c8	adrp x1,0x182c83000
+1826ed2cc	add x1,x1,#0xb5e
+1826ed2d0	b 0x188075f30

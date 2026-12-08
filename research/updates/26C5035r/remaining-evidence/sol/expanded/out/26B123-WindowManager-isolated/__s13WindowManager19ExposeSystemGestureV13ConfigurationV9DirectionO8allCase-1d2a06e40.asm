@@ -1,0 +1,3 @@
+1d2a06e40	adrp x0,0x1e827e000
+1d2a06e44	add x0,x0,#0x478
+1d2a06e48	ret

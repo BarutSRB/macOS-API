@@ -1,0 +1,1742 @@
+image: CoreGraphics
+old: __Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth @ 0x18239e104 size 3428
+new: __Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth @ 0x18239e244 size 3428
+kind: data-layout token_delta: 2
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -100,5 +100,5 @@
+ ad401c13
+ 1e270215
+-3dc008b6
++3dc068b6
+ 4e1602b5
+ 2f08a6b6
+@@ -493,5 +493,5 @@
+ 4e2018e7
+ 1e270215
+-3dc008b6
++3dc068b6
+ 4e1602b5
+ 6f08a6b6
+
+== 26B5112a disassembly (extracted Binaries/CoreGraphics) ==
+000000018239e104 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth>:
+18239e104:     	sub	sp, sp, #0x90
+18239e108:     	stp	d15, d14, [sp, #0x20]
+18239e10c:     	stp	d13, d12, [sp, #0x30]
+18239e110:     	stp	d11, d10, [sp, #0x40]
+18239e114:     	stp	d9, d8, [sp, #0x50]
+18239e118:     	stp	x24, x23, [sp, #0x60]
+18239e11c:     	stp	x22, x21, [sp, #0x70]
+18239e120:     	stp	x20, x19, [sp, #0x80]
+18239e124:     	mov	x14, #0x0               ; =0
+18239e128:     	adrp	x8, 0x18261f000 <_type_layout_string 12CoreGraphics15CodingOverridesV+0x1160>
+18239e12c:     	ldr	q4, [x8, #0x3a0]
+18239e130:     	ldp	x17, x8, [sp, #0x98]
+18239e134:     	ldr	x9, [sp, #0x90]
+18239e138:     	ldp	w11, w10, [sp, #0xa8]
+18239e13c:     	sxtw	x11, w11
+18239e140:     	ldrsw	x12, [sp, #0xb0]
+18239e144:     	ldrh	w13, [sp, #0xb4]
+18239e148:     	ldrh	w15, [sp, #0xb8]
+18239e14c:     	sub	w15, w15, #0x1
+18239e150:     	dup.8h	v7, w15
+18239e154:     	movi.2d	v2, #0xffff000000000000
+18239e158:     	and.16b	v0, v7, v2
+18239e15c:     	mvn.16b	v0, v0
+18239e160:     	and.16b	v1, v7, v4
+18239e164:     	sub	w16, w13, #0x1
+18239e168:     	dup.8h	v5, w16
+18239e16c:     	and.16b	v2, v5, v2
+18239e170:     	mvn.16b	v3, v2
+18239e174:     	and.16b	v4, v5, v4
+18239e178:     	movi.2d	v6, #0000000000000000
+18239e17c:     	mov.h	v6[3], w15
+18239e180:     	adrp	x13, 0x18261e000 <_type_layout_string 12CoreGraphics15CodingOverridesV+0x160>
+18239e184:     	ldr	d16, [x13, #0x878]
+18239e188:     	lsl	x13, x12, #2
+18239e18c:     	movi.2d	v29, #0000000000000000
+18239e190:     	mvn.8b	v30, v6
+18239e194:     	and.8b	v31, v7, v16
+18239e198:     	sxth	w15, w16
+18239e19c:     	mov.h	v29[3], w15
+18239e1a0:     	sub	x14, x14, w6, sxtw
+18239e1a4:     	sxtw	x15, w5
+18239e1a8:     	mneg	x15, x3, x15
+18239e1ac:     	ldrb	w16, [sp, #0xbc]
+18239e1b0:     	tst	w16, #0x30
+18239e1b4:     	str	q29, [sp, #0x10]
+18239e1b8:     	stp	d31, d30, [sp]
+18239e1bc:     	adrp	x16, 0x18261e000 <_type_layout_string 12CoreGraphics15CodingOverridesV+0x160>
+18239e1c0:     	ldr	q16, [x16, #0xc70]
+18239e1c4:     	movi.4s	v17, #0x3f, lsl #24
+18239e1c8:     	movi.4s	v18, #0x80, lsl #24
+18239e1cc:     	movi.2d	v8, #0xffffffffffffffff
+18239e1d0:     	adrp	x5, 0x18261f000 <_type_layout_string 12CoreGraphics15CodingOverridesV+0x1160>
+18239e1d4:     	mov	w6, #0x1c04             ; =7172
+18239e1d8:     	movi.8h	v20, #0x3c, lsl #8
+18239e1dc:     	movi.4h	v9, #0x3c, lsl #8
+18239e1e0:     	b.eq	0x18239e7f8 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x6f4>
+18239e1e4:     	sub	x16, x7, x2
+18239e1e8:     	lsr	x16, x16, #3
+18239e1ec:     	cmp	x16, x11
+18239e1f0:     	csel	x19, x16, x11, lo
+18239e1f4:     	mov	x20, x19
+18239e1f8:     	cmp	x19, #0x4
+18239e1fc:     	b.lo	0x18239e6dc <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x5d8>
+18239e200:     	ldr	w16, [x17]
+18239e204:     	cmn	w16, #0x1
+18239e208:     	b.eq	0x18239e490 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x38c>
+18239e20c:     	cbnz	w16, 0x18239e29c <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x198>
+18239e210:     	add	x21, x17, x20
+18239e214:     	mov	x16, x17
+18239e218:     	mov	x22, x16
+18239e21c:     	add	x16, x16, #0x10
+18239e220:     	cmp	x16, x21
+18239e224:     	b.hi	0x18239e23c <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x138>
+18239e228:     	ldr	q22, [x22]
+18239e22c:     	cmtst.16b	v22, v22, v22
+18239e230:     	umaxv.16b	b22, v22
+18239e234:     	fmov	w23, s22
+18239e238:     	tbz	w23, #0x0, 0x18239e218 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x114>
+18239e23c:     	mov	x16, x22
+18239e240:     	add	x22, x22, #0x4
+18239e244:     	cmp	x22, x21
+18239e248:     	b.hi	0x18239e254 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x150>
+18239e24c:     	ldr	w23, [x16]
+18239e250:     	cbz	w23, 0x18239e23c <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x138>
+18239e254:     	cmp	x16, x21
+18239e258:     	b.hs	0x18239e274 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x170>
+18239e25c:     	ldrb	w22, [x16]
+18239e260:     	cbnz	w22, 0x18239e274 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x170>
+18239e264:     	add	x16, x16, #0x1
+18239e268:     	cmp	x16, x21
+18239e26c:     	b.ne	0x18239e25c <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x158>
+18239e270:     	mov	x16, x21
+18239e274:     	sub	x16, x16, x17
+18239e278:     	sub	x20, x20, x16
+18239e27c:     	mul	x21, x16, x12
+18239e280:     	add	x22, x2, x21, lsl #3
+18239e284:     	add	x2, x0, x21, lsl #3
+18239e288:     	add	x0, x17, x21
+18239e28c:     	mov	x17, x0
+18239e290:     	mov	x0, x2
+18239e294:     	mov	x2, x22
+18239e298:     	b	0x18239e6b0 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x5ac>
+18239e29c:     	ldp	q5, q6, [x2]
+18239e2a0:     	ldp	q19, q7, [x0]
+18239e2a4:     	fmov	s21, w16
+18239e2a8:     	ldr	q22, [x5, #0x20]
+18239e2ac:     	tbl.16b	v21, { v21 }, v22
+18239e2b0:     	ushll.8h	v22, v21, #0x0
+18239e2b4:     	ucvtf.8h	v22, v22
+18239e2b8:     	ushll2.8h	v21, v21, #0x0
+18239e2bc:     	ucvtf.8h	v21, v21
+18239e2c0:     	dup.8h	v23, w6
+18239e2c4:     	fmul.8h	v21, v21, v23
+18239e2c8:     	fmul.8h	v24, v22, v23
+18239e2cc:     	and.16b	v6, v6, v0
+18239e2d0:     	and.16b	v5, v5, v0
+18239e2d4:     	orr.16b	v5, v5, v1
+18239e2d8:     	orr.16b	v6, v6, v1
+18239e2dc:     	fcmgt.8h	v22, v24, #0.0
+18239e2e0:     	fcmgt.8h	v23, v21, #0.0
+18239e2e4:     	and.16b	v25, v23, v2
+18239e2e8:     	and.16b	v22, v22, v2
+18239e2ec:     	mov.16b	v23, v22
+18239e2f0:     	bsl.16b	v23, v20, v19
+18239e2f4:     	mov.16b	v22, v25
+18239e2f8:     	bsl.16b	v22, v20, v7
+18239e2fc:     	fmul.8h	v27, v21, v6
+18239e300:     	fmul.8h	v25, v24, v5
+18239e304:     	tbl.16b	v26, { v25 }, v16
+18239e308:     	tbl.16b	v24, { v27 }, v16
+18239e30c:     	tbl.16b	v5, { v22 }, v16
+18239e310:     	fcvtl	v31.4s, v27.4h
+18239e314:     	fcvtl2	v29.4s, v27.8h
+18239e318:     	fcvtl2	v30.4s, v22.8h
+18239e31c:     	fcvtl	v8.4s, v22.4h
+18239e320:     	fcvtl	v9.4s, v24.4h
+18239e324:     	fcvtl2	v10.4s, v24.8h
+18239e328:     	fcvtl	v6.4s, v5.4h
+18239e32c:     	fcvtl2	v7.4s, v5.8h
+18239e330:     	fmul.4s	v19, v7, v17
+18239e334:     	fmul.4s	v21, v6, v17
+18239e338:     	fcmgt.4s	v21, v21, v8
+18239e33c:     	fcmgt.4s	v19, v19, v30
+18239e340:     	fsub.4s	v28, v10, v29
+18239e344:     	fsub.4s	v11, v9, v31
+18239e348:     	fsub.4s	v12, v7, v30
+18239e34c:     	fsub.4s	v13, v6, v8
+18239e350:     	and.16b	v14, v21, v18
+18239e354:     	eor.16b	v15, v14, v11
+18239e358:     	eor.16b	v13, v14, v13
+18239e35c:     	and.16b	v11, v19, v18
+18239e360:     	eor.16b	v14, v11, v28
+18239e364:     	eor.16b	v12, v11, v12
+18239e368:     	tbl.16b	v28, { v23 }, v16
+18239e36c:     	fcmgt.8h	v5, v5, #0.0
+18239e370:     	fmla.4s	v30, v14, v30
+18239e374:     	fcvtl	v11.4s, v25.4h
+18239e378:     	fmla.4s	v8, v15, v8
+18239e37c:     	fcvtl2	v14.4s, v25.8h
+18239e380:     	fmla.4s	v29, v12, v29
+18239e384:     	fcvtl2	v12.4s, v23.8h
+18239e388:     	fmla.4s	v31, v13, v31
+18239e38c:     	fcvtl	v13.4s, v23.4h
+18239e390:     	fadd.4s	v31, v31, v8
+18239e394:     	fcvtl	v8.4s, v26.4h
+18239e398:     	fadd.4s	v29, v29, v30
+18239e39c:     	fcvtl2	v30.4s, v26.8h
+18239e3a0:     	fmul.4s	v7, v10, v7
+18239e3a4:     	fcvtl	v10.4s, v28.4h
+18239e3a8:     	fmul.4s	v6, v9, v6
+18239e3ac:     	fcvtl2	v9.4s, v28.8h
+18239e3b0:     	bit.16b	v6, v18, v21
+18239e3b4:     	fmul.4s	v21, v9, v17
+18239e3b8:     	bit.16b	v7, v18, v19
+18239e3bc:     	fmul.4s	v19, v10, v17
+18239e3c0:     	fcmgt.4s	v19, v19, v13
+18239e3c4:     	fcmgt.4s	v21, v21, v12
+18239e3c8:     	fsub.4s	v7, v29, v7
+18239e3cc:     	fsub.4s	v29, v30, v14
+18239e3d0:     	fsub.4s	v6, v31, v6
+18239e3d4:     	fsub.4s	v31, v8, v11
+18239e3d8:     	fcvtn	v6.4h, v6.4s
+18239e3dc:     	fcvtn2	v6.8h, v7.4s
+18239e3e0:     	fsub.4s	v7, v9, v12
+18239e3e4:     	bsl.16b	v5, v6, v27
+18239e3e8:     	fsub.4s	v6, v10, v13
+18239e3ec:     	and.16b	v27, v19, v18
+18239e3f0:     	eor.16b	v31, v27, v31
+18239e3f4:     	eor.16b	v6, v27, v6
+18239e3f8:     	and.16b	v27, v21, v18
+18239e3fc:     	eor.16b	v29, v27, v29
+18239e400:     	eor.16b	v7, v27, v7
+18239e404:     	fmla.4s	v12, v29, v12
+18239e408:     	fmla.4s	v13, v31, v13
+18239e40c:     	fmla.4s	v14, v7, v14
+18239e410:     	fmla.4s	v11, v6, v11
+18239e414:     	fadd.4s	v6, v11, v13
+18239e418:     	fadd.4s	v7, v14, v12
+18239e41c:     	fmul.4s	v27, v30, v9
+18239e420:     	fmul.4s	v29, v8, v10
+18239e424:     	bsl.16b	v19, v18, v29
+18239e428:     	bsl.16b	v21, v18, v27
+18239e42c:     	fsub.4s	v7, v7, v21
+18239e430:     	fsub.4s	v6, v6, v19
+18239e434:     	fcvtn	v6.4h, v6.4s
+18239e438:     	fcvtn2	v6.8h, v7.4s
+18239e43c:     	fcmgt.8h	v7, v28, #0.0
+18239e440:     	bif.16b	v6, v25, v7
+18239e444:     	fcmgt.8h	v7, v26, #0.0
+18239e448:     	bif.16b	v6, v23, v7
+18239e44c:     	fcmgt.8h	v7, v24, #0.0
+18239e450:     	bif.16b	v5, v22, v7
+18239e454:     	stp	q6, q5, [x0]
+18239e458:     	add	x21, x2, x13, lsl #3
+18239e45c:     	mov	x2, x21
+18239e460:     	add	x21, x0, x13, lsl #3
+18239e464:     	mov	x0, x21
+18239e468:     	add	x21, x17, x13
+18239e46c:     	mov	x17, x21
+18239e470:     	sub	x20, x20, #0x4
+18239e474:     	cmp	x20, #0x4
+18239e478:     	b.lo	0x18239e6cc <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x5c8>
+18239e47c:     	ldr	w16, [x17]
+18239e480:     	sub	w21, w16, #0x1
+18239e484:     	cmn	w21, #0x2
+18239e488:     	b.lo	0x18239e29c <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x198>
+18239e48c:     	b	0x18239e6b0 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x5ac>
+18239e490:     	add	x21, x17, x20
+18239e494:     	mov	x16, x17
+18239e498:     	mov	x22, x16
+18239e49c:     	add	x16, x16, #0x10
+18239e4a0:     	cmp	x16, x21
+18239e4a4:     	b.hi	0x18239e4c0 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x3bc>
+18239e4a8:     	ldr	q22, [x22]
+18239e4ac:     	cmeq.16b	v22, v22, v8
+18239e4b0:     	mvn.16b	v22, v22
+18239e4b4:     	umaxv.16b	b22, v22
+18239e4b8:     	fmov	w23, s22
+18239e4bc:     	tbz	w23, #0x0, 0x18239e498 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x394>
+18239e4c0:     	mov	x16, x22
+18239e4c4:     	add	x22, x22, #0x4
+18239e4c8:     	cmp	x22, x21
+18239e4cc:     	b.hi	0x18239e4dc <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x3d8>
+18239e4d0:     	ldr	w23, [x16]
+18239e4d4:     	cmn	w23, #0x1
+18239e4d8:     	b.eq	0x18239e4c0 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x3bc>
+18239e4dc:     	cmp	x16, x21
+18239e4e0:     	b.hs	0x18239e500 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x3fc>
+18239e4e4:     	ldrb	w22, [x16]
+18239e4e8:     	cmp	w22, #0xff
+18239e4ec:     	b.ne	0x18239e500 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x3fc>
+18239e4f0:     	add	x16, x16, #0x1
+18239e4f4:     	cmp	x16, x21
+18239e4f8:     	b.ne	0x18239e4e4 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x3e0>
+18239e4fc:     	mov	x16, x21
+18239e500:     	sub	x21, x16, x17
+18239e504:     	mov	x22, x21
+18239e508:     	ldp	q22, q23, [x2]
+18239e50c:     	ldp	q25, q24, [x0]
+18239e510:     	and.16b	v23, v23, v0
+18239e514:     	and.16b	v22, v22, v0
+18239e518:     	orr.16b	v27, v22, v1
+18239e51c:     	orr.16b	v22, v23, v1
+18239e520:     	and.16b	v23, v25, v3
+18239e524:     	and.16b	v24, v24, v3
+18239e528:     	orr.16b	v24, v24, v4
+18239e52c:     	orr.16b	v23, v23, v4
+18239e530:     	tbl.16b	v26, { v22 }, v16
+18239e534:     	tbl.16b	v25, { v27 }, v16
+18239e538:     	tbl.16b	v11, { v23 }, v16
+18239e53c:     	fcvtl	v31.4s, v27.4h
+18239e540:     	fcvtl2	v29.4s, v27.8h
+18239e544:     	fcvtl2	v30.4s, v23.8h
+18239e548:     	fcvtl	v8.4s, v23.4h
+18239e54c:     	fcvtl	v9.4s, v25.4h
+18239e550:     	fcvtl2	v10.4s, v25.8h
+18239e554:     	fcvtl	v12.4s, v11.4h
+18239e558:     	fcvtl2	v13.4s, v11.8h
+18239e55c:     	fmul.4s	v28, v13, v17
+18239e560:     	fmul.4s	v14, v12, v17
+18239e564:     	fcmgt.4s	v14, v14, v8
+18239e568:     	fcmgt.4s	v15, v28, v30
+18239e56c:     	fsub.4s	v28, v10, v29
+18239e570:     	fsub.4s	v21, v9, v31
+18239e574:     	fsub.4s	v19, v13, v30
+18239e578:     	fsub.4s	v6, v12, v8
+18239e57c:     	and.16b	v7, v14, v18
+18239e580:     	eor.16b	v21, v7, v21
+18239e584:     	eor.16b	v6, v7, v6
+18239e588:     	and.16b	v7, v15, v18
+18239e58c:     	eor.16b	v5, v7, v28
+18239e590:     	eor.16b	v7, v7, v19
+18239e594:     	tbl.16b	v28, { v24 }, v16
+18239e598:     	fcmgt.8h	v19, v11, #0.0
+18239e59c:     	fmla.4s	v30, v5, v30
+18239e5a0:     	fcvtl	v11.4s, v22.4h
+18239e5a4:     	fmla.4s	v8, v21, v8
+18239e5a8:     	fcvtl2	v5.4s, v22.8h
+18239e5ac:     	fmla.4s	v29, v7, v29
+18239e5b0:     	fcvtl2	v7.4s, v24.8h
+18239e5b4:     	fmla.4s	v31, v6, v31
+18239e5b8:     	fcvtl	v6.4s, v24.4h
+18239e5bc:     	fadd.4s	v21, v31, v8
+18239e5c0:     	fcvtl	v31.4s, v26.4h
+18239e5c4:     	fadd.4s	v29, v29, v30
+18239e5c8:     	fcvtl2	v30.4s, v26.8h
+18239e5cc:     	fmul.4s	v8, v10, v13
+18239e5d0:     	fcvtl	v10.4s, v28.4h
+18239e5d4:     	fmul.4s	v9, v9, v12
+18239e5d8:     	fcvtl2	v12.4s, v28.8h
+18239e5dc:     	bit.16b	v9, v18, v14
+18239e5e0:     	fmul.4s	v13, v12, v17
+18239e5e4:     	bit.16b	v8, v18, v15
+18239e5e8:     	fmul.4s	v14, v10, v17
+18239e5ec:     	fcmgt.4s	v14, v14, v6
+18239e5f0:     	fcmgt.4s	v13, v13, v7
+18239e5f4:     	fsub.4s	v29, v29, v8
+18239e5f8:     	fsub.4s	v8, v30, v5
+18239e5fc:     	fsub.4s	v21, v21, v9
+18239e600:     	fsub.4s	v9, v31, v11
+18239e604:     	fcvtn	v21.4h, v21.4s
+18239e608:     	fcvtn2	v21.8h, v29.4s
+18239e60c:     	fsub.4s	v29, v12, v7
+18239e610:     	bsl.16b	v19, v21, v27
+18239e614:     	fsub.4s	v21, v10, v6
+18239e618:     	and.16b	v27, v14, v18
+18239e61c:     	eor.16b	v9, v27, v9
+18239e620:     	eor.16b	v21, v27, v21
+18239e624:     	and.16b	v27, v13, v18
+18239e628:     	eor.16b	v8, v27, v8
+18239e62c:     	eor.16b	v27, v27, v29
+18239e630:     	fmla.4s	v7, v8, v7
+18239e634:     	fmla.4s	v6, v9, v6
+18239e638:     	fmla.4s	v5, v27, v5
+18239e63c:     	fmla.4s	v11, v21, v11
+18239e640:     	fadd.4s	v6, v11, v6
+18239e644:     	fadd.4s	v5, v5, v7
+18239e648:     	fmul.4s	v7, v30, v12
+18239e64c:     	fmul.4s	v21, v31, v10
+18239e650:     	bit.16b	v21, v18, v14
+18239e654:     	bit.16b	v7, v18, v13
+18239e658:     	fsub.4s	v5, v5, v7
+18239e65c:     	fsub.4s	v6, v6, v21
+18239e660:     	fcvtn	v6.4h, v6.4s
+18239e664:     	fcvtn2	v6.8h, v5.4s
+18239e668:     	fcmgt.8h	v5, v28, #0.0
+18239e66c:     	bsl.16b	v5, v6, v22
+18239e670:     	fcmgt.8h	v6, v26, #0.0
+18239e674:     	bif.16b	v5, v24, v6
+18239e678:     	fcmgt.8h	v6, v25, #0.0
+18239e67c:     	bsl.16b	v6, v19, v23
+18239e680:     	stp	q6, q5, [x0]
+18239e684:     	add	x23, x2, x13, lsl #3
+18239e688:     	mov	x2, x23
+18239e68c:     	add	x23, x0, x13, lsl #3
+18239e690:     	mov	x0, x23
+18239e694:     	add	x23, x17, x13
+18239e698:     	mov	x17, x23
+18239e69c:     	sub	x22, x22, #0x4
+18239e6a0:     	cmp	x22, #0x3
+18239e6a4:     	b.hi	0x18239e508 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x404>
+18239e6a8:     	sub	x16, x20, x21
+18239e6ac:     	add	x20, x16, x22
+18239e6b0:     	cmp	x20, #0x3
+18239e6b4:     	ldr	q29, [sp, #0x10]
+18239e6b8:     	ldp	d31, d30, [sp]
+18239e6bc:     	movi.2d	v8, #0xffffffffffffffff
+18239e6c0:     	movi.4h	v9, #0x3c, lsl #8
+18239e6c4:     	b.hi	0x18239e200 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0xfc>
+18239e6c8:     	b	0x18239e6dc <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x5d8>
+18239e6cc:     	ldr	q29, [sp, #0x10]
+18239e6d0:     	ldp	d31, d30, [sp]
+18239e6d4:     	movi.2d	v8, #0xffffffffffffffff
+18239e6d8:     	movi.4h	v9, #0x3c, lsl #8
+18239e6dc:     	sub	x16, x11, x19
+18239e6e0:     	adds	x19, x16, x20
+18239e6e4:     	b.eq	0x18239e7b0 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x6ac>
+18239e6e8:     	ldrb	w16, [x17]
+18239e6ec:     	cbz	w16, 0x18239e784 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x680>
+18239e6f0:     	ldr	d5, [x0]
+18239e6f4:     	ldr	d6, [x2]
+18239e6f8:     	dup.4h	v7, w16
+18239e6fc:     	ucvtf.4h	v7, v7
+18239e700:     	dup.4h	v19, w6
+18239e704:     	fmul.4h	v7, v7, v19
+18239e708:     	and.8b	v6, v6, v30
+18239e70c:     	orr.8b	v6, v6, v31
+18239e710:     	fcmgt.4h	v19, v7, #0.0
+18239e714:     	and.8b	v19, v19, v29
+18239e718:     	bit.8b	v5, v9, v19
+18239e71c:     	fmul.4h	v6, v7, v6
+18239e720:     	dup.4h	v7, v6[3]
+18239e724:     	dup.4h	v19, v5[3]
+18239e728:     	fcmgt.4h	v21, v19, #0.0
+18239e72c:     	fcmgt.4h	v22, v7, #0.0
+18239e730:     	fcvtl	v23.4s, v6.4h
+18239e734:     	fcvtl	v24.4s, v5.4h
+18239e738:     	fcvtl	v7.4s, v7.4h
+18239e73c:     	fcvtl	v19.4s, v19.4h
+18239e740:     	fmul.4s	v25, v19, v17
+18239e744:     	fcmgt.4s	v25, v25, v24
+18239e748:     	fsub.4s	v26, v7, v23
+18239e74c:     	fsub.4s	v27, v19, v24
+18239e750:     	and.16b	v28, v25, v18
+18239e754:     	eor.16b	v26, v28, v26
+18239e758:     	eor.16b	v27, v28, v27
+18239e75c:     	fmla.4s	v24, v26, v24
+18239e760:     	fmla.4s	v23, v27, v23
+18239e764:     	fadd.4s	v23, v23, v24
+18239e768:     	fmul.4s	v7, v19, v7
+18239e76c:     	bit.16b	v7, v18, v25
+18239e770:     	fsub.4s	v7, v23, v7
+18239e774:     	fcvtn	v7.4h, v7.4s
+18239e778:     	bit.8b	v6, v7, v21
+18239e77c:     	bit.8b	v5, v6, v22
+18239e780:     	str	d5, [x0]
+18239e784:     	add	x20, x0, x12, lsl #3
+18239e788:     	add	x0, x2, x12, lsl #3
+18239e78c:     	add	x21, x17, x12
+18239e790:     	cmp	x0, x7
+18239e794:     	csel	x16, xzr, x14, lo
+18239e798:     	add	x2, x0, x16, lsl #3
+18239e79c:     	mov	x0, x20
+18239e7a0:     	mov	x17, x21
+18239e7a4:     	sub	x19, x19, #0x1
+18239e7a8:     	cbnz	x19, 0x18239e6e8 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x5e4>
+18239e7ac:     	b	0x18239e7b8 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x6b4>
+18239e7b0:     	mov	x21, x17
+18239e7b4:     	mov	x20, x0
+18239e7b8:     	add	x17, x21, x8
+18239e7bc:     	add	x0, x20, x1, lsl #3
+18239e7c0:     	add	x19, x4, x3, lsl #3
+18239e7c4:     	cmp	x19, x9
+18239e7c8:     	csel	x20, xzr, x15, lo
+18239e7cc:     	add	x21, x7, x20, lsl #3
+18239e7d0:     	add	x22, x19, x20, lsl #3
+18239e7d4:     	add	x19, x21, x3, lsl #3
+18239e7d8:     	add	x20, x2, x3, lsl #3
+18239e7dc:     	cmp	x9, #0x0
+18239e7e0:     	csel	x2, x20, x22, eq
+18239e7e4:     	csel	x7, x7, x19, eq
+18239e7e8:     	csel	x4, x4, x22, eq
+18239e7ec:     	subs	w10, w10, #0x1
+18239e7f0:     	b.gt	0x18239e1e4 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0xe0>
+18239e7f4:     	b	0x18239ee44 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0xd40>
+18239e7f8:     	sub	x16, x7, x2
+18239e7fc:     	lsr	x16, x16, #3
+18239e800:     	cmp	x16, x11
+18239e804:     	csel	x19, x16, x11, lo
+18239e808:     	mov	x20, x19
+18239e80c:     	cmp	x19, #0x4
+18239e810:     	b.lo	0x18239ed20 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0xc1c>
+18239e814:     	ldr	w16, [x17]
+18239e818:     	cmn	w16, #0x1
+18239e81c:     	b.eq	0x18239eabc <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x9b8>
+18239e820:     	cbnz	w16, 0x18239e8b0 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x7ac>
+18239e824:     	add	x21, x17, x20
+18239e828:     	mov	x16, x17
+18239e82c:     	mov	x22, x16
+18239e830:     	add	x16, x16, #0x10
+18239e834:     	cmp	x16, x21
+18239e838:     	b.hi	0x18239e850 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x74c>
+18239e83c:     	ldr	q5, [x22]
+18239e840:     	cmtst.16b	v5, v5, v5
+18239e844:     	umaxv.16b	b5, v5
+18239e848:     	fmov	w23, s5
+18239e84c:     	tbz	w23, #0x0, 0x18239e82c <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x728>
+18239e850:     	mov	x16, x22
+18239e854:     	add	x22, x22, #0x4
+18239e858:     	cmp	x22, x21
+18239e85c:     	b.hi	0x18239e868 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x764>
+18239e860:     	ldr	w23, [x16]
+18239e864:     	cbz	w23, 0x18239e850 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x74c>
+18239e868:     	cmp	x16, x21
+18239e86c:     	b.hs	0x18239e888 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x784>
+18239e870:     	ldrb	w22, [x16]
+18239e874:     	cbnz	w22, 0x18239e888 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x784>
+18239e878:     	add	x16, x16, #0x1
+18239e87c:     	cmp	x16, x21
+18239e880:     	b.ne	0x18239e870 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x76c>
+18239e884:     	mov	x16, x21
+18239e888:     	sub	x16, x16, x17
+18239e88c:     	sub	x20, x20, x16
+18239e890:     	mul	x21, x16, x12
+18239e894:     	add	x22, x2, x21, lsl #3
+18239e898:     	add	x2, x0, x21, lsl #3
+18239e89c:     	add	x0, x17, x21
+18239e8a0:     	mov	x17, x0
+18239e8a4:     	mov	x0, x2
+18239e8a8:     	mov	x2, x22
+18239e8ac:     	b	0x18239ecf4 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0xbf0>
+18239e8b0:     	ldp	q5, q6, [x2]
+18239e8b4:     	rev16.16b	v6, v6
+18239e8b8:     	rev16.16b	v5, v5
+18239e8bc:     	ldp	q19, q7, [x0]
+18239e8c0:     	rev16.16b	v19, v19
+18239e8c4:     	rev16.16b	v7, v7
+18239e8c8:     	fmov	s21, w16
+18239e8cc:     	ldr	q22, [x5, #0x20]
+18239e8d0:     	tbl.16b	v21, { v21 }, v22
+18239e8d4:     	ushll2.8h	v22, v21, #0x0
+18239e8d8:     	ucvtf.8h	v22, v22
+18239e8dc:     	ushll.8h	v21, v21, #0x0
+18239e8e0:     	ucvtf.8h	v21, v21
+18239e8e4:     	dup.8h	v23, w6
+18239e8e8:     	fmul.8h	v21, v21, v23
+18239e8ec:     	fmul.8h	v24, v22, v23
+18239e8f0:     	and.16b	v5, v5, v0
+18239e8f4:     	and.16b	v6, v6, v0
+18239e8f8:     	orr.16b	v6, v6, v1
+18239e8fc:     	orr.16b	v5, v5, v1
+18239e900:     	fcmgt.8h	v22, v24, #0.0
+18239e904:     	fcmgt.8h	v23, v21, #0.0
+18239e908:     	and.16b	v25, v23, v2
+18239e90c:     	and.16b	v22, v22, v2
+18239e910:     	mov.16b	v23, v22
+18239e914:     	bsl.16b	v23, v20, v7
+18239e918:     	mov.16b	v22, v25
+18239e91c:     	bsl.16b	v22, v20, v19
+18239e920:     	fmul.8h	v27, v21, v5
+18239e924:     	fmul.8h	v25, v24, v6
+18239e928:     	tbl.16b	v26, { v25 }, v16
+18239e92c:     	tbl.16b	v24, { v27 }, v16
+18239e930:     	tbl.16b	v5, { v22 }, v16
+18239e934:     	fcvtl	v31.4s, v27.4h
+18239e938:     	fcvtl2	v29.4s, v27.8h
+18239e93c:     	fcvtl2	v30.4s, v22.8h
+18239e940:     	fcvtl	v8.4s, v22.4h
+18239e944:     	fcvtl	v9.4s, v24.4h
+18239e948:     	fcvtl2	v10.4s, v24.8h
+18239e94c:     	fcvtl	v6.4s, v5.4h
+18239e950:     	fcvtl2	v7.4s, v5.8h
+18239e954:     	fmul.4s	v19, v7, v17
+18239e958:     	fmul.4s	v21, v6, v17
+18239e95c:     	fcmgt.4s	v21, v21, v8
+18239e960:     	fcmgt.4s	v19, v19, v30
+18239e964:     	fsub.4s	v28, v10, v29
+18239e968:     	fsub.4s	v11, v9, v31
+18239e96c:     	fsub.4s	v12, v7, v30
+18239e970:     	fsub.4s	v13, v6, v8
+18239e974:     	and.16b	v14, v21, v18
+18239e978:     	eor.16b	v15, v14, v11
+18239e97c:     	eor.16b	v13, v14, v13
+18239e980:     	and.16b	v11, v19, v18
+18239e984:     	eor.16b	v14, v11, v28
+18239e988:     	eor.16b	v12, v11, v12
+18239e98c:     	tbl.16b	v28, { v23 }, v16
+18239e990:     	fcmgt.8h	v5, v5, #0.0
+18239e994:     	fmla.4s	v30, v14, v30
+18239e998:     	fcvtl	v11.4s, v25.4h
+18239e99c:     	fmla.4s	v8, v15, v8
+18239e9a0:     	fcvtl2	v14.4s, v25.8h
+18239e9a4:     	fmla.4s	v29, v12, v29
+18239e9a8:     	fcvtl2	v12.4s, v23.8h
+18239e9ac:     	fmla.4s	v31, v13, v31
+18239e9b0:     	fcvtl	v13.4s, v23.4h
+18239e9b4:     	fadd.4s	v31, v31, v8
+18239e9b8:     	fcvtl	v8.4s, v26.4h
+18239e9bc:     	fadd.4s	v29, v29, v30
+18239e9c0:     	fcvtl2	v30.4s, v26.8h
+18239e9c4:     	fmul.4s	v7, v10, v7
+18239e9c8:     	fcvtl	v10.4s, v28.4h
+18239e9cc:     	fmul.4s	v6, v9, v6
+18239e9d0:     	fcvtl2	v9.4s, v28.8h
+18239e9d4:     	bit.16b	v6, v18, v21
+18239e9d8:     	fmul.4s	v21, v9, v17
+18239e9dc:     	bit.16b	v7, v18, v19
+18239e9e0:     	fmul.4s	v19, v10, v17
+18239e9e4:     	fcmgt.4s	v19, v19, v13
+18239e9e8:     	fcmgt.4s	v21, v21, v12
+18239e9ec:     	fsub.4s	v7, v29, v7
+18239e9f0:     	fsub.4s	v29, v30, v14
+18239e9f4:     	fsub.4s	v6, v31, v6
+18239e9f8:     	fsub.4s	v31, v8, v11
+18239e9fc:     	fcvtn	v6.4h, v6.4s
+18239ea00:     	fcvtn2	v6.8h, v7.4s
+18239ea04:     	fsub.4s	v7, v9, v12
+18239ea08:     	bsl.16b	v5, v6, v27
+18239ea0c:     	fsub.4s	v6, v10, v13
+18239ea10:     	and.16b	v27, v19, v18
+18239ea14:     	eor.16b	v31, v27, v31
+18239ea18:     	eor.16b	v6, v27, v6
+18239ea1c:     	and.16b	v27, v21, v18
+18239ea20:     	eor.16b	v29, v27, v29
+18239ea24:     	eor.16b	v7, v27, v7
+18239ea28:     	fmla.4s	v12, v29, v12
+18239ea2c:     	fmla.4s	v13, v31, v13
+18239ea30:     	fmla.4s	v14, v7, v14
+18239ea34:     	fmla.4s	v11, v6, v11
+18239ea38:     	fadd.4s	v6, v11, v13
+18239ea3c:     	fadd.4s	v7, v14, v12
+18239ea40:     	fmul.4s	v27, v30, v9
+18239ea44:     	fmul.4s	v29, v8, v10
+18239ea48:     	bsl.16b	v19, v18, v29
+18239ea4c:     	bsl.16b	v21, v18, v27
+18239ea50:     	fsub.4s	v7, v7, v21
+18239ea54:     	fsub.4s	v6, v6, v19
+18239ea58:     	fcvtn	v6.4h, v6.4s
+18239ea5c:     	fcvtn2	v6.8h, v7.4s
+18239ea60:     	fcmgt.8h	v7, v28, #0.0
+18239ea64:     	bif.16b	v6, v25, v7
+18239ea68:     	fcmgt.8h	v7, v26, #0.0
+18239ea6c:     	bif.16b	v6, v23, v7
+18239ea70:     	fcmgt.8h	v7, v24, #0.0
+18239ea74:     	bif.16b	v5, v22, v7
+18239ea78:     	rev16.16b	v5, v5
+18239ea7c:     	rev16.16b	v6, v6
+18239ea80:     	stp	q5, q6, [x0]
+18239ea84:     	add	x21, x2, x13, lsl #3
+18239ea88:     	mov	x2, x21
+18239ea8c:     	add	x21, x0, x13, lsl #3
+18239ea90:     	mov	x0, x21
+18239ea94:     	add	x21, x17, x13
+18239ea98:     	mov	x17, x21
+18239ea9c:     	sub	x20, x20, #0x4
+18239eaa0:     	cmp	x20, #0x4
+18239eaa4:     	b.lo	0x18239ed10 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0xc0c>
+18239eaa8:     	ldr	w16, [x17]
+18239eaac:     	sub	w21, w16, #0x1
+18239eab0:     	cmn	w21, #0x2
+18239eab4:     	b.lo	0x18239e8b0 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x7ac>
+18239eab8:     	b	0x18239ecf4 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0xbf0>
+18239eabc:     	add	x21, x17, x20
+18239eac0:     	mov	x16, x17
+18239eac4:     	mov	x22, x16
+18239eac8:     	add	x16, x16, #0x10
+18239eacc:     	cmp	x16, x21
+18239ead0:     	b.hi	0x18239eaec <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x9e8>
+18239ead4:     	ldr	q5, [x22]
+18239ead8:     	cmeq.16b	v5, v5, v8
+18239eadc:     	mvn.16b	v5, v5
+18239eae0:     	umaxv.16b	b5, v5
+18239eae4:     	fmov	w23, s5
+18239eae8:     	tbz	w23, #0x0, 0x18239eac4 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x9c0>
+18239eaec:     	mov	x16, x22
+18239eaf0:     	add	x22, x22, #0x4
+18239eaf4:     	cmp	x22, x21
+18239eaf8:     	b.hi	0x18239eb08 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0xa04>
+18239eafc:     	ldr	w23, [x16]
+18239eb00:     	cmn	w23, #0x1
+18239eb04:     	b.eq	0x18239eaec <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x9e8>
+18239eb08:     	cmp	x16, x21
+18239eb0c:     	b.hs	0x18239eb2c <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0xa28>
+18239eb10:     	ldrb	w22, [x16]
+18239eb14:     	cmp	w22, #0xff
+18239eb18:     	b.ne	0x18239eb2c <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0xa28>
+18239eb1c:     	add	x16, x16, #0x1
+18239eb20:     	cmp	x16, x21
+18239eb24:     	b.ne	0x18239eb10 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0xa0c>
+18239eb28:     	mov	x16, x21
+18239eb2c:     	sub	x21, x16, x17
+18239eb30:     	mov	x22, x21
+18239eb34:     	ldp	q5, q6, [x2]
+18239eb38:     	rev16.16b	v6, v6
+18239eb3c:     	rev16.16b	v5, v5
+18239eb40:     	ldp	q22, q7, [x0]
+18239eb44:     	rev16.16b	v23, v22
+18239eb48:     	rev16.16b	v7, v7
+18239eb4c:     	and.16b	v5, v5, v0
+18239eb50:     	and.16b	v6, v6, v0
+18239eb54:     	orr.16b	v27, v6, v1
+18239eb58:     	orr.16b	v22, v5, v1
+18239eb5c:     	and.16b	v5, v7, v3
+18239eb60:     	and.16b	v6, v23, v3
+18239eb64:     	orr.16b	v24, v6, v4
+18239eb68:     	orr.16b	v23, v5, v4
+18239eb6c:     	tbl.16b	v26, { v22 }, v16
+18239eb70:     	tbl.16b	v25, { v27 }, v16
+18239eb74:     	tbl.16b	v5, { v23 }, v16
+18239eb78:     	fcvtl	v31.4s, v27.4h
+18239eb7c:     	fcvtl2	v29.4s, v27.8h
+18239eb80:     	fcvtl2	v30.4s, v23.8h
+18239eb84:     	fcvtl	v8.4s, v23.4h
+18239eb88:     	fcvtl	v9.4s, v25.4h
+18239eb8c:     	fcvtl2	v10.4s, v25.8h
+18239eb90:     	fcvtl	v6.4s, v5.4h
+18239eb94:     	fcvtl2	v7.4s, v5.8h
+18239eb98:     	fmul.4s	v28, v7, v17
+18239eb9c:     	fmul.4s	v11, v6, v17
+18239eba0:     	fcmgt.4s	v12, v11, v8
+18239eba4:     	fcmgt.4s	v13, v28, v30
+18239eba8:     	fsub.4s	v28, v10, v29
+18239ebac:     	fsub.4s	v11, v9, v31
+18239ebb0:     	fsub.4s	v14, v7, v30
+18239ebb4:     	fsub.4s	v15, v6, v8
+18239ebb8:     	and.16b	v21, v12, v18
+18239ebbc:     	eor.16b	v19, v21, v11
+18239ebc0:     	eor.16b	v21, v21, v15
+18239ebc4:     	and.16b	v11, v13, v18
+18239ebc8:     	eor.16b	v15, v11, v28
+18239ebcc:     	eor.16b	v14, v11, v14
+18239ebd0:     	tbl.16b	v28, { v24 }, v16
+18239ebd4:     	fcmgt.8h	v5, v5, #0.0
+18239ebd8:     	fmla.4s	v30, v15, v30
+18239ebdc:     	fcvtl	v11.4s, v22.4h
+18239ebe0:     	fmla.4s	v8, v19, v8
+18239ebe4:     	fcvtl2	v19.4s, v22.8h
+18239ebe8:     	fmla.4s	v29, v14, v29
+18239ebec:     	fcvtl2	v14.4s, v24.8h
+18239ebf0:     	fmla.4s	v31, v21, v31
+18239ebf4:     	fcvtl	v21.4s, v24.4h
+18239ebf8:     	fadd.4s	v31, v31, v8
+18239ebfc:     	fcvtl	v8.4s, v26.4h
+18239ec00:     	fadd.4s	v29, v29, v30
+18239ec04:     	fcvtl2	v30.4s, v26.8h
+18239ec08:     	fmul.4s	v7, v10, v7
+18239ec0c:     	fcvtl	v10.4s, v28.4h
+18239ec10:     	fmul.4s	v6, v9, v6
+18239ec14:     	fcvtl2	v9.4s, v28.8h
+18239ec18:     	bit.16b	v6, v18, v12
+18239ec1c:     	fmul.4s	v12, v9, v17
+18239ec20:     	bit.16b	v7, v18, v13
+18239ec24:     	fmul.4s	v13, v10, v17
+18239ec28:     	fcmgt.4s	v13, v13, v21
+18239ec2c:     	fcmgt.4s	v12, v12, v14
+18239ec30:     	fsub.4s	v7, v29, v7
+18239ec34:     	fsub.4s	v29, v30, v19
+18239ec38:     	fsub.4s	v6, v31, v6
+18239ec3c:     	fsub.4s	v31, v8, v11
+18239ec40:     	fcvtn	v6.4h, v6.4s
+18239ec44:     	fcvtn2	v6.8h, v7.4s
+18239ec48:     	fsub.4s	v7, v9, v14
+18239ec4c:     	bsl.16b	v5, v6, v27
+18239ec50:     	fsub.4s	v6, v10, v21
+18239ec54:     	and.16b	v27, v13, v18
+18239ec58:     	eor.16b	v31, v27, v31
+18239ec5c:     	eor.16b	v6, v27, v6
+18239ec60:     	and.16b	v27, v12, v18
+18239ec64:     	eor.16b	v29, v27, v29
+18239ec68:     	eor.16b	v7, v27, v7
+18239ec6c:     	fmla.4s	v14, v29, v14
+18239ec70:     	fmla.4s	v21, v31, v21
+18239ec74:     	fmla.4s	v19, v7, v19
+18239ec78:     	fmla.4s	v11, v6, v11
+18239ec7c:     	fadd.4s	v6, v11, v21
+18239ec80:     	fadd.4s	v7, v19, v14
+18239ec84:     	fmul.4s	v19, v30, v9
+18239ec88:     	fmul.4s	v21, v8, v10
+18239ec8c:     	bit.16b	v21, v18, v13
+18239ec90:     	bit.16b	v19, v18, v12
+18239ec94:     	fsub.4s	v7, v7, v19
+18239ec98:     	fsub.4s	v6, v6, v21
+18239ec9c:     	fcvtn	v6.4h, v6.4s
+18239eca0:     	fcvtn2	v6.8h, v7.4s
+18239eca4:     	fcmgt.8h	v7, v28, #0.0
+18239eca8:     	bif.16b	v6, v22, v7
+18239ecac:     	fcmgt.8h	v7, v26, #0.0
+18239ecb0:     	bif.16b	v6, v24, v7
+18239ecb4:     	fcmgt.8h	v7, v25, #0.0
+18239ecb8:     	bif.16b	v5, v23, v7
+18239ecbc:     	rev16.16b	v5, v5
+18239ecc0:     	rev16.16b	v6, v6
+18239ecc4:     	stp	q6, q5, [x0]
+18239ecc8:     	add	x23, x2, x13, lsl #3
+18239eccc:     	mov	x2, x23
+18239ecd0:     	add	x23, x0, x13, lsl #3
+18239ecd4:     	mov	x0, x23
+18239ecd8:     	add	x23, x17, x13
+18239ecdc:     	mov	x17, x23
+18239ece0:     	sub	x22, x22, #0x4
+18239ece4:     	cmp	x22, #0x3
+18239ece8:     	b.hi	0x18239eb34 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0xa30>
+18239ecec:     	sub	x16, x20, x21
+18239ecf0:     	add	x20, x16, x22
+18239ecf4:     	cmp	x20, #0x3
+18239ecf8:     	ldr	q29, [sp, #0x10]
+18239ecfc:     	ldp	d31, d30, [sp]
+18239ed00:     	movi.2d	v8, #0xffffffffffffffff
+18239ed04:     	movi.4h	v9, #0x3c, lsl #8
+18239ed08:     	b.hi	0x18239e814 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x710>
+18239ed0c:     	b	0x18239ed20 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0xc1c>
+18239ed10:     	ldr	q29, [sp, #0x10]
+18239ed14:     	ldp	d31, d30, [sp]
+18239ed18:     	movi.2d	v8, #0xffffffffffffffff
+18239ed1c:     	movi.4h	v9, #0x3c, lsl #8
+18239ed20:     	sub	x16, x11, x19
+18239ed24:     	adds	x19, x16, x20
+18239ed28:     	b.eq	0x18239ee00 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0xcfc>
+18239ed2c:     	ldrb	w16, [x17]
+18239ed30:     	cbz	w16, 0x18239edd4 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0xcd0>
+18239ed34:     	ldr	d5, [x0]
+18239ed38:     	rev16.8b	v5, v5
+18239ed3c:     	ldr	d6, [x2]
+18239ed40:     	rev16.8b	v6, v6
+18239ed44:     	dup.4h	v7, w16
+18239ed48:     	ucvtf.4h	v7, v7
+18239ed4c:     	dup.4h	v19, w6
+18239ed50:     	fmul.4h	v7, v7, v19
+18239ed54:     	and.8b	v6, v6, v30
+18239ed58:     	orr.8b	v6, v6, v31
+18239ed5c:     	fcmgt.4h	v19, v7, #0.0
+18239ed60:     	and.8b	v19, v19, v29
+18239ed64:     	bit.8b	v5, v9, v19
+18239ed68:     	fmul.4h	v6, v7, v6
+18239ed6c:     	dup.4h	v7, v6[3]
+18239ed70:     	dup.4h	v19, v5[3]
+18239ed74:     	fcmgt.4h	v21, v19, #0.0
+18239ed78:     	fcmgt.4h	v22, v7, #0.0
+18239ed7c:     	fcvtl	v23.4s, v6.4h
+18239ed80:     	fcvtl	v24.4s, v5.4h
+18239ed84:     	fcvtl	v7.4s, v7.4h
+18239ed88:     	fcvtl	v19.4s, v19.4h
+18239ed8c:     	fmul.4s	v25, v19, v17
+18239ed90:     	fcmgt.4s	v25, v25, v24
+18239ed94:     	fsub.4s	v26, v7, v23
+18239ed98:     	fsub.4s	v27, v19, v24
+18239ed9c:     	and.16b	v28, v25, v18
+18239eda0:     	eor.16b	v26, v28, v26
+18239eda4:     	eor.16b	v27, v28, v27
+18239eda8:     	fmla.4s	v24, v26, v24
+18239edac:     	fmla.4s	v23, v27, v23
+18239edb0:     	fadd.4s	v23, v23, v24
+18239edb4:     	fmul.4s	v7, v19, v7
+18239edb8:     	bit.16b	v7, v18, v25
+18239edbc:     	fsub.4s	v7, v23, v7
+18239edc0:     	fcvtn	v7.4h, v7.4s
+18239edc4:     	bit.8b	v6, v7, v21
+18239edc8:     	bit.8b	v5, v6, v22
+18239edcc:     	rev16.8b	v5, v5
+18239edd0:     	str	d5, [x0]
+18239edd4:     	add	x20, x0, x12, lsl #3
+18239edd8:     	add	x0, x2, x12, lsl #3
+18239eddc:     	add	x21, x17, x12
+18239ede0:     	cmp	x0, x7
+18239ede4:     	csel	x16, xzr, x14, lo
+18239ede8:     	add	x2, x0, x16, lsl #3
+18239edec:     	mov	x0, x20
+18239edf0:     	mov	x17, x21
+18239edf4:     	sub	x19, x19, #0x1
+18239edf8:     	cbnz	x19, 0x18239ed2c <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0xc28>
+18239edfc:     	b	0x18239ee08 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0xd04>
+18239ee00:     	mov	x21, x17
+18239ee04:     	mov	x20, x0
+18239ee08:     	add	x17, x21, x8
+18239ee0c:     	add	x0, x20, x1, lsl #3
+18239ee10:     	add	x19, x4, x3, lsl #3
+18239ee14:     	cmp	x19, x9
+18239ee18:     	csel	x20, xzr, x15, lo
+18239ee1c:     	add	x21, x7, x20, lsl #3
+18239ee20:     	add	x22, x19, x20, lsl #3
+18239ee24:     	add	x19, x21, x3, lsl #3
+18239ee28:     	add	x20, x2, x3, lsl #3
+18239ee2c:     	cmp	x9, #0x0
+18239ee30:     	csel	x2, x20, x22, eq
+18239ee34:     	csel	x7, x7, x19, eq
+18239ee38:     	csel	x4, x4, x22, eq
+18239ee3c:     	subs	w10, w10, #0x1
+18239ee40:     	b.gt	0x18239e7f8 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x6f4>
+18239ee44:     	ldp	x20, x19, [sp, #0x80]
+18239ee48:     	ldp	x22, x21, [sp, #0x70]
+18239ee4c:     	ldp	x24, x23, [sp, #0x60]
+18239ee50:     	ldp	d9, d8, [sp, #0x50]
+18239ee54:     	ldp	d11, d10, [sp, #0x40]
+18239ee58:     	ldp	d13, d12, [sp, #0x30]
+18239ee5c:     	ldp	d15, d14, [sp, #0x20]
+18239ee60:     	add	sp, sp, #0x90
+18239ee64:     	ret
+
+== 26B118 disassembly (extracted Binaries/CoreGraphics) ==
+000000018239e244 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth>:
+18239e244:     	sub	sp, sp, #0x90
+18239e248:     	stp	d15, d14, [sp, #0x20]
+18239e24c:     	stp	d13, d12, [sp, #0x30]
+18239e250:     	stp	d11, d10, [sp, #0x40]
+18239e254:     	stp	d9, d8, [sp, #0x50]
+18239e258:     	stp	x24, x23, [sp, #0x60]
+18239e25c:     	stp	x22, x21, [sp, #0x70]
+18239e260:     	stp	x20, x19, [sp, #0x80]
+18239e264:     	mov	x14, #0x0               ; =0
+18239e268:     	adrp	x8, 0x18261f000 <_type_layout_string 12CoreGraphics15CodingOverridesV+0xfe0>
+18239e26c:     	ldr	q4, [x8, #0x520]
+18239e270:     	ldp	x17, x8, [sp, #0x98]
+18239e274:     	ldr	x9, [sp, #0x90]
+18239e278:     	ldp	w11, w10, [sp, #0xa8]
+18239e27c:     	sxtw	x11, w11
+18239e280:     	ldrsw	x12, [sp, #0xb0]
+18239e284:     	ldrh	w13, [sp, #0xb4]
+18239e288:     	ldrh	w15, [sp, #0xb8]
+18239e28c:     	sub	w15, w15, #0x1
+18239e290:     	dup.8h	v7, w15
+18239e294:     	movi.2d	v2, #0xffff000000000000
+18239e298:     	and.16b	v0, v7, v2
+18239e29c:     	mvn.16b	v0, v0
+18239e2a0:     	and.16b	v1, v7, v4
+18239e2a4:     	sub	w16, w13, #0x1
+18239e2a8:     	dup.8h	v5, w16
+18239e2ac:     	and.16b	v2, v5, v2
+18239e2b0:     	mvn.16b	v3, v2
+18239e2b4:     	and.16b	v4, v5, v4
+18239e2b8:     	movi.2d	v6, #0000000000000000
+18239e2bc:     	mov.h	v6[3], w15
+18239e2c0:     	adrp	x13, 0x18261e000 <_type_layout_string So12CGContextRefa12CoreGraphicsE13AuxiliaryInfoV+0x78>
+18239e2c4:     	ldr	d16, [x13, #0x9f8]
+18239e2c8:     	lsl	x13, x12, #2
+18239e2cc:     	movi.2d	v29, #0000000000000000
+18239e2d0:     	mvn.8b	v30, v6
+18239e2d4:     	and.8b	v31, v7, v16
+18239e2d8:     	sxth	w15, w16
+18239e2dc:     	mov.h	v29[3], w15
+18239e2e0:     	sub	x14, x14, w6, sxtw
+18239e2e4:     	sxtw	x15, w5
+18239e2e8:     	mneg	x15, x3, x15
+18239e2ec:     	ldrb	w16, [sp, #0xbc]
+18239e2f0:     	tst	w16, #0x30
+18239e2f4:     	str	q29, [sp, #0x10]
+18239e2f8:     	stp	d31, d30, [sp]
+18239e2fc:     	adrp	x16, 0x18261e000 <_type_layout_string So12CGContextRefa12CoreGraphicsE13AuxiliaryInfoV+0x78>
+18239e300:     	ldr	q16, [x16, #0xdf0]
+18239e304:     	movi.4s	v17, #0x3f, lsl #24
+18239e308:     	movi.4s	v18, #0x80, lsl #24
+18239e30c:     	movi.2d	v8, #0xffffffffffffffff
+18239e310:     	adrp	x5, 0x18261f000 <_type_layout_string 12CoreGraphics15CodingOverridesV+0xfe0>
+18239e314:     	mov	w6, #0x1c04             ; =7172
+18239e318:     	movi.8h	v20, #0x3c, lsl #8
+18239e31c:     	movi.4h	v9, #0x3c, lsl #8
+18239e320:     	b.eq	0x18239e938 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x6f4>
+18239e324:     	sub	x16, x7, x2
+18239e328:     	lsr	x16, x16, #3
+18239e32c:     	cmp	x16, x11
+18239e330:     	csel	x19, x16, x11, lo
+18239e334:     	mov	x20, x19
+18239e338:     	cmp	x19, #0x4
+18239e33c:     	b.lo	0x18239e81c <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x5d8>
+18239e340:     	ldr	w16, [x17]
+18239e344:     	cmn	w16, #0x1
+18239e348:     	b.eq	0x18239e5d0 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x38c>
+18239e34c:     	cbnz	w16, 0x18239e3dc <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x198>
+18239e350:     	add	x21, x17, x20
+18239e354:     	mov	x16, x17
+18239e358:     	mov	x22, x16
+18239e35c:     	add	x16, x16, #0x10
+18239e360:     	cmp	x16, x21
+18239e364:     	b.hi	0x18239e37c <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x138>
+18239e368:     	ldr	q22, [x22]
+18239e36c:     	cmtst.16b	v22, v22, v22
+18239e370:     	umaxv.16b	b22, v22
+18239e374:     	fmov	w23, s22
+18239e378:     	tbz	w23, #0x0, 0x18239e358 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x114>
+18239e37c:     	mov	x16, x22
+18239e380:     	add	x22, x22, #0x4
+18239e384:     	cmp	x22, x21
+18239e388:     	b.hi	0x18239e394 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x150>
+18239e38c:     	ldr	w23, [x16]
+18239e390:     	cbz	w23, 0x18239e37c <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x138>
+18239e394:     	cmp	x16, x21
+18239e398:     	b.hs	0x18239e3b4 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x170>
+18239e39c:     	ldrb	w22, [x16]
+18239e3a0:     	cbnz	w22, 0x18239e3b4 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x170>
+18239e3a4:     	add	x16, x16, #0x1
+18239e3a8:     	cmp	x16, x21
+18239e3ac:     	b.ne	0x18239e39c <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x158>
+18239e3b0:     	mov	x16, x21
+18239e3b4:     	sub	x16, x16, x17
+18239e3b8:     	sub	x20, x20, x16
+18239e3bc:     	mul	x21, x16, x12
+18239e3c0:     	add	x22, x2, x21, lsl #3
+18239e3c4:     	add	x2, x0, x21, lsl #3
+18239e3c8:     	add	x0, x17, x21
+18239e3cc:     	mov	x17, x0
+18239e3d0:     	mov	x0, x2
+18239e3d4:     	mov	x2, x22
+18239e3d8:     	b	0x18239e7f0 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x5ac>
+18239e3dc:     	ldp	q5, q6, [x2]
+18239e3e0:     	ldp	q19, q7, [x0]
+18239e3e4:     	fmov	s21, w16
+18239e3e8:     	ldr	q22, [x5, #0x1a0]
+18239e3ec:     	tbl.16b	v21, { v21 }, v22
+18239e3f0:     	ushll.8h	v22, v21, #0x0
+18239e3f4:     	ucvtf.8h	v22, v22
+18239e3f8:     	ushll2.8h	v21, v21, #0x0
+18239e3fc:     	ucvtf.8h	v21, v21
+18239e400:     	dup.8h	v23, w6
+18239e404:     	fmul.8h	v21, v21, v23
+18239e408:     	fmul.8h	v24, v22, v23
+18239e40c:     	and.16b	v6, v6, v0
+18239e410:     	and.16b	v5, v5, v0
+18239e414:     	orr.16b	v5, v5, v1
+18239e418:     	orr.16b	v6, v6, v1
+18239e41c:     	fcmgt.8h	v22, v24, #0.0
+18239e420:     	fcmgt.8h	v23, v21, #0.0
+18239e424:     	and.16b	v25, v23, v2
+18239e428:     	and.16b	v22, v22, v2
+18239e42c:     	mov.16b	v23, v22
+18239e430:     	bsl.16b	v23, v20, v19
+18239e434:     	mov.16b	v22, v25
+18239e438:     	bsl.16b	v22, v20, v7
+18239e43c:     	fmul.8h	v27, v21, v6
+18239e440:     	fmul.8h	v25, v24, v5
+18239e444:     	tbl.16b	v26, { v25 }, v16
+18239e448:     	tbl.16b	v24, { v27 }, v16
+18239e44c:     	tbl.16b	v5, { v22 }, v16
+18239e450:     	fcvtl	v31.4s, v27.4h
+18239e454:     	fcvtl2	v29.4s, v27.8h
+18239e458:     	fcvtl2	v30.4s, v22.8h
+18239e45c:     	fcvtl	v8.4s, v22.4h
+18239e460:     	fcvtl	v9.4s, v24.4h
+18239e464:     	fcvtl2	v10.4s, v24.8h
+18239e468:     	fcvtl	v6.4s, v5.4h
+18239e46c:     	fcvtl2	v7.4s, v5.8h
+18239e470:     	fmul.4s	v19, v7, v17
+18239e474:     	fmul.4s	v21, v6, v17
+18239e478:     	fcmgt.4s	v21, v21, v8
+18239e47c:     	fcmgt.4s	v19, v19, v30
+18239e480:     	fsub.4s	v28, v10, v29
+18239e484:     	fsub.4s	v11, v9, v31
+18239e488:     	fsub.4s	v12, v7, v30
+18239e48c:     	fsub.4s	v13, v6, v8
+18239e490:     	and.16b	v14, v21, v18
+18239e494:     	eor.16b	v15, v14, v11
+18239e498:     	eor.16b	v13, v14, v13
+18239e49c:     	and.16b	v11, v19, v18
+18239e4a0:     	eor.16b	v14, v11, v28
+18239e4a4:     	eor.16b	v12, v11, v12
+18239e4a8:     	tbl.16b	v28, { v23 }, v16
+18239e4ac:     	fcmgt.8h	v5, v5, #0.0
+18239e4b0:     	fmla.4s	v30, v14, v30
+18239e4b4:     	fcvtl	v11.4s, v25.4h
+18239e4b8:     	fmla.4s	v8, v15, v8
+18239e4bc:     	fcvtl2	v14.4s, v25.8h
+18239e4c0:     	fmla.4s	v29, v12, v29
+18239e4c4:     	fcvtl2	v12.4s, v23.8h
+18239e4c8:     	fmla.4s	v31, v13, v31
+18239e4cc:     	fcvtl	v13.4s, v23.4h
+18239e4d0:     	fadd.4s	v31, v31, v8
+18239e4d4:     	fcvtl	v8.4s, v26.4h
+18239e4d8:     	fadd.4s	v29, v29, v30
+18239e4dc:     	fcvtl2	v30.4s, v26.8h
+18239e4e0:     	fmul.4s	v7, v10, v7
+18239e4e4:     	fcvtl	v10.4s, v28.4h
+18239e4e8:     	fmul.4s	v6, v9, v6
+18239e4ec:     	fcvtl2	v9.4s, v28.8h
+18239e4f0:     	bit.16b	v6, v18, v21
+18239e4f4:     	fmul.4s	v21, v9, v17
+18239e4f8:     	bit.16b	v7, v18, v19
+18239e4fc:     	fmul.4s	v19, v10, v17
+18239e500:     	fcmgt.4s	v19, v19, v13
+18239e504:     	fcmgt.4s	v21, v21, v12
+18239e508:     	fsub.4s	v7, v29, v7
+18239e50c:     	fsub.4s	v29, v30, v14
+18239e510:     	fsub.4s	v6, v31, v6
+18239e514:     	fsub.4s	v31, v8, v11
+18239e518:     	fcvtn	v6.4h, v6.4s
+18239e51c:     	fcvtn2	v6.8h, v7.4s
+18239e520:     	fsub.4s	v7, v9, v12
+18239e524:     	bsl.16b	v5, v6, v27
+18239e528:     	fsub.4s	v6, v10, v13
+18239e52c:     	and.16b	v27, v19, v18
+18239e530:     	eor.16b	v31, v27, v31
+18239e534:     	eor.16b	v6, v27, v6
+18239e538:     	and.16b	v27, v21, v18
+18239e53c:     	eor.16b	v29, v27, v29
+18239e540:     	eor.16b	v7, v27, v7
+18239e544:     	fmla.4s	v12, v29, v12
+18239e548:     	fmla.4s	v13, v31, v13
+18239e54c:     	fmla.4s	v14, v7, v14
+18239e550:     	fmla.4s	v11, v6, v11
+18239e554:     	fadd.4s	v6, v11, v13
+18239e558:     	fadd.4s	v7, v14, v12
+18239e55c:     	fmul.4s	v27, v30, v9
+18239e560:     	fmul.4s	v29, v8, v10
+18239e564:     	bsl.16b	v19, v18, v29
+18239e568:     	bsl.16b	v21, v18, v27
+18239e56c:     	fsub.4s	v7, v7, v21
+18239e570:     	fsub.4s	v6, v6, v19
+18239e574:     	fcvtn	v6.4h, v6.4s
+18239e578:     	fcvtn2	v6.8h, v7.4s
+18239e57c:     	fcmgt.8h	v7, v28, #0.0
+18239e580:     	bif.16b	v6, v25, v7
+18239e584:     	fcmgt.8h	v7, v26, #0.0
+18239e588:     	bif.16b	v6, v23, v7
+18239e58c:     	fcmgt.8h	v7, v24, #0.0
+18239e590:     	bif.16b	v5, v22, v7
+18239e594:     	stp	q6, q5, [x0]
+18239e598:     	add	x21, x2, x13, lsl #3
+18239e59c:     	mov	x2, x21
+18239e5a0:     	add	x21, x0, x13, lsl #3
+18239e5a4:     	mov	x0, x21
+18239e5a8:     	add	x21, x17, x13
+18239e5ac:     	mov	x17, x21
+18239e5b0:     	sub	x20, x20, #0x4
+18239e5b4:     	cmp	x20, #0x4
+18239e5b8:     	b.lo	0x18239e80c <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x5c8>
+18239e5bc:     	ldr	w16, [x17]
+18239e5c0:     	sub	w21, w16, #0x1
+18239e5c4:     	cmn	w21, #0x2
+18239e5c8:     	b.lo	0x18239e3dc <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x198>
+18239e5cc:     	b	0x18239e7f0 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x5ac>
+18239e5d0:     	add	x21, x17, x20
+18239e5d4:     	mov	x16, x17
+18239e5d8:     	mov	x22, x16
+18239e5dc:     	add	x16, x16, #0x10
+18239e5e0:     	cmp	x16, x21
+18239e5e4:     	b.hi	0x18239e600 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x3bc>
+18239e5e8:     	ldr	q22, [x22]
+18239e5ec:     	cmeq.16b	v22, v22, v8
+18239e5f0:     	mvn.16b	v22, v22
+18239e5f4:     	umaxv.16b	b22, v22
+18239e5f8:     	fmov	w23, s22
+18239e5fc:     	tbz	w23, #0x0, 0x18239e5d8 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x394>
+18239e600:     	mov	x16, x22
+18239e604:     	add	x22, x22, #0x4
+18239e608:     	cmp	x22, x21
+18239e60c:     	b.hi	0x18239e61c <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x3d8>
+18239e610:     	ldr	w23, [x16]
+18239e614:     	cmn	w23, #0x1
+18239e618:     	b.eq	0x18239e600 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x3bc>
+18239e61c:     	cmp	x16, x21
+18239e620:     	b.hs	0x18239e640 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x3fc>
+18239e624:     	ldrb	w22, [x16]
+18239e628:     	cmp	w22, #0xff
+18239e62c:     	b.ne	0x18239e640 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x3fc>
+18239e630:     	add	x16, x16, #0x1
+18239e634:     	cmp	x16, x21
+18239e638:     	b.ne	0x18239e624 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x3e0>
+18239e63c:     	mov	x16, x21
+18239e640:     	sub	x21, x16, x17
+18239e644:     	mov	x22, x21
+18239e648:     	ldp	q22, q23, [x2]
+18239e64c:     	ldp	q25, q24, [x0]
+18239e650:     	and.16b	v23, v23, v0
+18239e654:     	and.16b	v22, v22, v0
+18239e658:     	orr.16b	v27, v22, v1
+18239e65c:     	orr.16b	v22, v23, v1
+18239e660:     	and.16b	v23, v25, v3
+18239e664:     	and.16b	v24, v24, v3
+18239e668:     	orr.16b	v24, v24, v4
+18239e66c:     	orr.16b	v23, v23, v4
+18239e670:     	tbl.16b	v26, { v22 }, v16
+18239e674:     	tbl.16b	v25, { v27 }, v16
+18239e678:     	tbl.16b	v11, { v23 }, v16
+18239e67c:     	fcvtl	v31.4s, v27.4h
+18239e680:     	fcvtl2	v29.4s, v27.8h
+18239e684:     	fcvtl2	v30.4s, v23.8h
+18239e688:     	fcvtl	v8.4s, v23.4h
+18239e68c:     	fcvtl	v9.4s, v25.4h
+18239e690:     	fcvtl2	v10.4s, v25.8h
+18239e694:     	fcvtl	v12.4s, v11.4h
+18239e698:     	fcvtl2	v13.4s, v11.8h
+18239e69c:     	fmul.4s	v28, v13, v17
+18239e6a0:     	fmul.4s	v14, v12, v17
+18239e6a4:     	fcmgt.4s	v14, v14, v8
+18239e6a8:     	fcmgt.4s	v15, v28, v30
+18239e6ac:     	fsub.4s	v28, v10, v29
+18239e6b0:     	fsub.4s	v21, v9, v31
+18239e6b4:     	fsub.4s	v19, v13, v30
+18239e6b8:     	fsub.4s	v6, v12, v8
+18239e6bc:     	and.16b	v7, v14, v18
+18239e6c0:     	eor.16b	v21, v7, v21
+18239e6c4:     	eor.16b	v6, v7, v6
+18239e6c8:     	and.16b	v7, v15, v18
+18239e6cc:     	eor.16b	v5, v7, v28
+18239e6d0:     	eor.16b	v7, v7, v19
+18239e6d4:     	tbl.16b	v28, { v24 }, v16
+18239e6d8:     	fcmgt.8h	v19, v11, #0.0
+18239e6dc:     	fmla.4s	v30, v5, v30
+18239e6e0:     	fcvtl	v11.4s, v22.4h
+18239e6e4:     	fmla.4s	v8, v21, v8
+18239e6e8:     	fcvtl2	v5.4s, v22.8h
+18239e6ec:     	fmla.4s	v29, v7, v29
+18239e6f0:     	fcvtl2	v7.4s, v24.8h
+18239e6f4:     	fmla.4s	v31, v6, v31
+18239e6f8:     	fcvtl	v6.4s, v24.4h
+18239e6fc:     	fadd.4s	v21, v31, v8
+18239e700:     	fcvtl	v31.4s, v26.4h
+18239e704:     	fadd.4s	v29, v29, v30
+18239e708:     	fcvtl2	v30.4s, v26.8h
+18239e70c:     	fmul.4s	v8, v10, v13
+18239e710:     	fcvtl	v10.4s, v28.4h
+18239e714:     	fmul.4s	v9, v9, v12
+18239e718:     	fcvtl2	v12.4s, v28.8h
+18239e71c:     	bit.16b	v9, v18, v14
+18239e720:     	fmul.4s	v13, v12, v17
+18239e724:     	bit.16b	v8, v18, v15
+18239e728:     	fmul.4s	v14, v10, v17
+18239e72c:     	fcmgt.4s	v14, v14, v6
+18239e730:     	fcmgt.4s	v13, v13, v7
+18239e734:     	fsub.4s	v29, v29, v8
+18239e738:     	fsub.4s	v8, v30, v5
+18239e73c:     	fsub.4s	v21, v21, v9
+18239e740:     	fsub.4s	v9, v31, v11
+18239e744:     	fcvtn	v21.4h, v21.4s
+18239e748:     	fcvtn2	v21.8h, v29.4s
+18239e74c:     	fsub.4s	v29, v12, v7
+18239e750:     	bsl.16b	v19, v21, v27
+18239e754:     	fsub.4s	v21, v10, v6
+18239e758:     	and.16b	v27, v14, v18
+18239e75c:     	eor.16b	v9, v27, v9
+18239e760:     	eor.16b	v21, v27, v21
+18239e764:     	and.16b	v27, v13, v18
+18239e768:     	eor.16b	v8, v27, v8
+18239e76c:     	eor.16b	v27, v27, v29
+18239e770:     	fmla.4s	v7, v8, v7
+18239e774:     	fmla.4s	v6, v9, v6
+18239e778:     	fmla.4s	v5, v27, v5
+18239e77c:     	fmla.4s	v11, v21, v11
+18239e780:     	fadd.4s	v6, v11, v6
+18239e784:     	fadd.4s	v5, v5, v7
+18239e788:     	fmul.4s	v7, v30, v12
+18239e78c:     	fmul.4s	v21, v31, v10
+18239e790:     	bit.16b	v21, v18, v14
+18239e794:     	bit.16b	v7, v18, v13
+18239e798:     	fsub.4s	v5, v5, v7
+18239e79c:     	fsub.4s	v6, v6, v21
+18239e7a0:     	fcvtn	v6.4h, v6.4s
+18239e7a4:     	fcvtn2	v6.8h, v5.4s
+18239e7a8:     	fcmgt.8h	v5, v28, #0.0
+18239e7ac:     	bsl.16b	v5, v6, v22
+18239e7b0:     	fcmgt.8h	v6, v26, #0.0
+18239e7b4:     	bif.16b	v5, v24, v6
+18239e7b8:     	fcmgt.8h	v6, v25, #0.0
+18239e7bc:     	bsl.16b	v6, v19, v23
+18239e7c0:     	stp	q6, q5, [x0]
+18239e7c4:     	add	x23, x2, x13, lsl #3
+18239e7c8:     	mov	x2, x23
+18239e7cc:     	add	x23, x0, x13, lsl #3
+18239e7d0:     	mov	x0, x23
+18239e7d4:     	add	x23, x17, x13
+18239e7d8:     	mov	x17, x23
+18239e7dc:     	sub	x22, x22, #0x4
+18239e7e0:     	cmp	x22, #0x3
+18239e7e4:     	b.hi	0x18239e648 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x404>
+18239e7e8:     	sub	x16, x20, x21
+18239e7ec:     	add	x20, x16, x22
+18239e7f0:     	cmp	x20, #0x3
+18239e7f4:     	ldr	q29, [sp, #0x10]
+18239e7f8:     	ldp	d31, d30, [sp]
+18239e7fc:     	movi.2d	v8, #0xffffffffffffffff
+18239e800:     	movi.4h	v9, #0x3c, lsl #8
+18239e804:     	b.hi	0x18239e340 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0xfc>
+18239e808:     	b	0x18239e81c <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x5d8>
+18239e80c:     	ldr	q29, [sp, #0x10]
+18239e810:     	ldp	d31, d30, [sp]
+18239e814:     	movi.2d	v8, #0xffffffffffffffff
+18239e818:     	movi.4h	v9, #0x3c, lsl #8
+18239e81c:     	sub	x16, x11, x19
+18239e820:     	adds	x19, x16, x20
+18239e824:     	b.eq	0x18239e8f0 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x6ac>
+18239e828:     	ldrb	w16, [x17]
+18239e82c:     	cbz	w16, 0x18239e8c4 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x680>
+18239e830:     	ldr	d5, [x0]
+18239e834:     	ldr	d6, [x2]
+18239e838:     	dup.4h	v7, w16
+18239e83c:     	ucvtf.4h	v7, v7
+18239e840:     	dup.4h	v19, w6
+18239e844:     	fmul.4h	v7, v7, v19
+18239e848:     	and.8b	v6, v6, v30
+18239e84c:     	orr.8b	v6, v6, v31
+18239e850:     	fcmgt.4h	v19, v7, #0.0
+18239e854:     	and.8b	v19, v19, v29
+18239e858:     	bit.8b	v5, v9, v19
+18239e85c:     	fmul.4h	v6, v7, v6
+18239e860:     	dup.4h	v7, v6[3]
+18239e864:     	dup.4h	v19, v5[3]
+18239e868:     	fcmgt.4h	v21, v19, #0.0
+18239e86c:     	fcmgt.4h	v22, v7, #0.0
+18239e870:     	fcvtl	v23.4s, v6.4h
+18239e874:     	fcvtl	v24.4s, v5.4h
+18239e878:     	fcvtl	v7.4s, v7.4h
+18239e87c:     	fcvtl	v19.4s, v19.4h
+18239e880:     	fmul.4s	v25, v19, v17
+18239e884:     	fcmgt.4s	v25, v25, v24
+18239e888:     	fsub.4s	v26, v7, v23
+18239e88c:     	fsub.4s	v27, v19, v24
+18239e890:     	and.16b	v28, v25, v18
+18239e894:     	eor.16b	v26, v28, v26
+18239e898:     	eor.16b	v27, v28, v27
+18239e89c:     	fmla.4s	v24, v26, v24
+18239e8a0:     	fmla.4s	v23, v27, v23
+18239e8a4:     	fadd.4s	v23, v23, v24
+18239e8a8:     	fmul.4s	v7, v19, v7
+18239e8ac:     	bit.16b	v7, v18, v25
+18239e8b0:     	fsub.4s	v7, v23, v7
+18239e8b4:     	fcvtn	v7.4h, v7.4s
+18239e8b8:     	bit.8b	v6, v7, v21
+18239e8bc:     	bit.8b	v5, v6, v22
+18239e8c0:     	str	d5, [x0]
+18239e8c4:     	add	x20, x0, x12, lsl #3
+18239e8c8:     	add	x0, x2, x12, lsl #3
+18239e8cc:     	add	x21, x17, x12
+18239e8d0:     	cmp	x0, x7
+18239e8d4:     	csel	x16, xzr, x14, lo
+18239e8d8:     	add	x2, x0, x16, lsl #3
+18239e8dc:     	mov	x0, x20
+18239e8e0:     	mov	x17, x21
+18239e8e4:     	sub	x19, x19, #0x1
+18239e8e8:     	cbnz	x19, 0x18239e828 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x5e4>
+18239e8ec:     	b	0x18239e8f8 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x6b4>
+18239e8f0:     	mov	x21, x17
+18239e8f4:     	mov	x20, x0
+18239e8f8:     	add	x17, x21, x8
+18239e8fc:     	add	x0, x20, x1, lsl #3
+18239e900:     	add	x19, x4, x3, lsl #3
+18239e904:     	cmp	x19, x9
+18239e908:     	csel	x20, xzr, x15, lo
+18239e90c:     	add	x21, x7, x20, lsl #3
+18239e910:     	add	x22, x19, x20, lsl #3
+18239e914:     	add	x19, x21, x3, lsl #3
+18239e918:     	add	x20, x2, x3, lsl #3
+18239e91c:     	cmp	x9, #0x0
+18239e920:     	csel	x2, x20, x22, eq
+18239e924:     	csel	x7, x7, x19, eq
+18239e928:     	csel	x4, x4, x22, eq
+18239e92c:     	subs	w10, w10, #0x1
+18239e930:     	b.gt	0x18239e324 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0xe0>
+18239e934:     	b	0x18239ef84 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0xd40>
+18239e938:     	sub	x16, x7, x2
+18239e93c:     	lsr	x16, x16, #3
+18239e940:     	cmp	x16, x11
+18239e944:     	csel	x19, x16, x11, lo
+18239e948:     	mov	x20, x19
+18239e94c:     	cmp	x19, #0x4
+18239e950:     	b.lo	0x18239ee60 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0xc1c>
+18239e954:     	ldr	w16, [x17]
+18239e958:     	cmn	w16, #0x1
+18239e95c:     	b.eq	0x18239ebfc <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x9b8>
+18239e960:     	cbnz	w16, 0x18239e9f0 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x7ac>
+18239e964:     	add	x21, x17, x20
+18239e968:     	mov	x16, x17
+18239e96c:     	mov	x22, x16
+18239e970:     	add	x16, x16, #0x10
+18239e974:     	cmp	x16, x21
+18239e978:     	b.hi	0x18239e990 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x74c>
+18239e97c:     	ldr	q5, [x22]
+18239e980:     	cmtst.16b	v5, v5, v5
+18239e984:     	umaxv.16b	b5, v5
+18239e988:     	fmov	w23, s5
+18239e98c:     	tbz	w23, #0x0, 0x18239e96c <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x728>
+18239e990:     	mov	x16, x22
+18239e994:     	add	x22, x22, #0x4
+18239e998:     	cmp	x22, x21
+18239e99c:     	b.hi	0x18239e9a8 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x764>
+18239e9a0:     	ldr	w23, [x16]
+18239e9a4:     	cbz	w23, 0x18239e990 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x74c>
+18239e9a8:     	cmp	x16, x21
+18239e9ac:     	b.hs	0x18239e9c8 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x784>
+18239e9b0:     	ldrb	w22, [x16]
+18239e9b4:     	cbnz	w22, 0x18239e9c8 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x784>
+18239e9b8:     	add	x16, x16, #0x1
+18239e9bc:     	cmp	x16, x21
+18239e9c0:     	b.ne	0x18239e9b0 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x76c>
+18239e9c4:     	mov	x16, x21
+18239e9c8:     	sub	x16, x16, x17
+18239e9cc:     	sub	x20, x20, x16
+18239e9d0:     	mul	x21, x16, x12
+18239e9d4:     	add	x22, x2, x21, lsl #3
+18239e9d8:     	add	x2, x0, x21, lsl #3
+18239e9dc:     	add	x0, x17, x21
+18239e9e0:     	mov	x17, x0
+18239e9e4:     	mov	x0, x2
+18239e9e8:     	mov	x2, x22
+18239e9ec:     	b	0x18239ee34 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0xbf0>
+18239e9f0:     	ldp	q5, q6, [x2]
+18239e9f4:     	rev16.16b	v6, v6
+18239e9f8:     	rev16.16b	v5, v5
+18239e9fc:     	ldp	q19, q7, [x0]
+18239ea00:     	rev16.16b	v19, v19
+18239ea04:     	rev16.16b	v7, v7
+18239ea08:     	fmov	s21, w16
+18239ea0c:     	ldr	q22, [x5, #0x1a0]
+18239ea10:     	tbl.16b	v21, { v21 }, v22
+18239ea14:     	ushll2.8h	v22, v21, #0x0
+18239ea18:     	ucvtf.8h	v22, v22
+18239ea1c:     	ushll.8h	v21, v21, #0x0
+18239ea20:     	ucvtf.8h	v21, v21
+18239ea24:     	dup.8h	v23, w6
+18239ea28:     	fmul.8h	v21, v21, v23
+18239ea2c:     	fmul.8h	v24, v22, v23
+18239ea30:     	and.16b	v5, v5, v0
+18239ea34:     	and.16b	v6, v6, v0
+18239ea38:     	orr.16b	v6, v6, v1
+18239ea3c:     	orr.16b	v5, v5, v1
+18239ea40:     	fcmgt.8h	v22, v24, #0.0
+18239ea44:     	fcmgt.8h	v23, v21, #0.0
+18239ea48:     	and.16b	v25, v23, v2
+18239ea4c:     	and.16b	v22, v22, v2
+18239ea50:     	mov.16b	v23, v22
+18239ea54:     	bsl.16b	v23, v20, v7
+18239ea58:     	mov.16b	v22, v25
+18239ea5c:     	bsl.16b	v22, v20, v19
+18239ea60:     	fmul.8h	v27, v21, v5
+18239ea64:     	fmul.8h	v25, v24, v6
+18239ea68:     	tbl.16b	v26, { v25 }, v16
+18239ea6c:     	tbl.16b	v24, { v27 }, v16
+18239ea70:     	tbl.16b	v5, { v22 }, v16
+18239ea74:     	fcvtl	v31.4s, v27.4h
+18239ea78:     	fcvtl2	v29.4s, v27.8h
+18239ea7c:     	fcvtl2	v30.4s, v22.8h
+18239ea80:     	fcvtl	v8.4s, v22.4h
+18239ea84:     	fcvtl	v9.4s, v24.4h
+18239ea88:     	fcvtl2	v10.4s, v24.8h
+18239ea8c:     	fcvtl	v6.4s, v5.4h
+18239ea90:     	fcvtl2	v7.4s, v5.8h
+18239ea94:     	fmul.4s	v19, v7, v17
+18239ea98:     	fmul.4s	v21, v6, v17
+18239ea9c:     	fcmgt.4s	v21, v21, v8
+18239eaa0:     	fcmgt.4s	v19, v19, v30
+18239eaa4:     	fsub.4s	v28, v10, v29
+18239eaa8:     	fsub.4s	v11, v9, v31
+18239eaac:     	fsub.4s	v12, v7, v30
+18239eab0:     	fsub.4s	v13, v6, v8
+18239eab4:     	and.16b	v14, v21, v18
+18239eab8:     	eor.16b	v15, v14, v11
+18239eabc:     	eor.16b	v13, v14, v13
+18239eac0:     	and.16b	v11, v19, v18
+18239eac4:     	eor.16b	v14, v11, v28
+18239eac8:     	eor.16b	v12, v11, v12
+18239eacc:     	tbl.16b	v28, { v23 }, v16
+18239ead0:     	fcmgt.8h	v5, v5, #0.0
+18239ead4:     	fmla.4s	v30, v14, v30
+18239ead8:     	fcvtl	v11.4s, v25.4h
+18239eadc:     	fmla.4s	v8, v15, v8
+18239eae0:     	fcvtl2	v14.4s, v25.8h
+18239eae4:     	fmla.4s	v29, v12, v29
+18239eae8:     	fcvtl2	v12.4s, v23.8h
+18239eaec:     	fmla.4s	v31, v13, v31
+18239eaf0:     	fcvtl	v13.4s, v23.4h
+18239eaf4:     	fadd.4s	v31, v31, v8
+18239eaf8:     	fcvtl	v8.4s, v26.4h
+18239eafc:     	fadd.4s	v29, v29, v30
+18239eb00:     	fcvtl2	v30.4s, v26.8h
+18239eb04:     	fmul.4s	v7, v10, v7
+18239eb08:     	fcvtl	v10.4s, v28.4h
+18239eb0c:     	fmul.4s	v6, v9, v6
+18239eb10:     	fcvtl2	v9.4s, v28.8h
+18239eb14:     	bit.16b	v6, v18, v21
+18239eb18:     	fmul.4s	v21, v9, v17
+18239eb1c:     	bit.16b	v7, v18, v19
+18239eb20:     	fmul.4s	v19, v10, v17
+18239eb24:     	fcmgt.4s	v19, v19, v13
+18239eb28:     	fcmgt.4s	v21, v21, v12
+18239eb2c:     	fsub.4s	v7, v29, v7
+18239eb30:     	fsub.4s	v29, v30, v14
+18239eb34:     	fsub.4s	v6, v31, v6
+18239eb38:     	fsub.4s	v31, v8, v11
+18239eb3c:     	fcvtn	v6.4h, v6.4s
+18239eb40:     	fcvtn2	v6.8h, v7.4s
+18239eb44:     	fsub.4s	v7, v9, v12
+18239eb48:     	bsl.16b	v5, v6, v27
+18239eb4c:     	fsub.4s	v6, v10, v13
+18239eb50:     	and.16b	v27, v19, v18
+18239eb54:     	eor.16b	v31, v27, v31
+18239eb58:     	eor.16b	v6, v27, v6
+18239eb5c:     	and.16b	v27, v21, v18
+18239eb60:     	eor.16b	v29, v27, v29
+18239eb64:     	eor.16b	v7, v27, v7
+18239eb68:     	fmla.4s	v12, v29, v12
+18239eb6c:     	fmla.4s	v13, v31, v13
+18239eb70:     	fmla.4s	v14, v7, v14
+18239eb74:     	fmla.4s	v11, v6, v11
+18239eb78:     	fadd.4s	v6, v11, v13
+18239eb7c:     	fadd.4s	v7, v14, v12
+18239eb80:     	fmul.4s	v27, v30, v9
+18239eb84:     	fmul.4s	v29, v8, v10
+18239eb88:     	bsl.16b	v19, v18, v29
+18239eb8c:     	bsl.16b	v21, v18, v27
+18239eb90:     	fsub.4s	v7, v7, v21
+18239eb94:     	fsub.4s	v6, v6, v19
+18239eb98:     	fcvtn	v6.4h, v6.4s
+18239eb9c:     	fcvtn2	v6.8h, v7.4s
+18239eba0:     	fcmgt.8h	v7, v28, #0.0
+18239eba4:     	bif.16b	v6, v25, v7
+18239eba8:     	fcmgt.8h	v7, v26, #0.0
+18239ebac:     	bif.16b	v6, v23, v7
+18239ebb0:     	fcmgt.8h	v7, v24, #0.0
+18239ebb4:     	bif.16b	v5, v22, v7
+18239ebb8:     	rev16.16b	v5, v5
+18239ebbc:     	rev16.16b	v6, v6
+18239ebc0:     	stp	q5, q6, [x0]
+18239ebc4:     	add	x21, x2, x13, lsl #3
+18239ebc8:     	mov	x2, x21
+18239ebcc:     	add	x21, x0, x13, lsl #3
+18239ebd0:     	mov	x0, x21
+18239ebd4:     	add	x21, x17, x13
+18239ebd8:     	mov	x17, x21
+18239ebdc:     	sub	x20, x20, #0x4
+18239ebe0:     	cmp	x20, #0x4
+18239ebe4:     	b.lo	0x18239ee50 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0xc0c>
+18239ebe8:     	ldr	w16, [x17]
+18239ebec:     	sub	w21, w16, #0x1
+18239ebf0:     	cmn	w21, #0x2
+18239ebf4:     	b.lo	0x18239e9f0 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x7ac>
+18239ebf8:     	b	0x18239ee34 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0xbf0>
+18239ebfc:     	add	x21, x17, x20
+18239ec00:     	mov	x16, x17
+18239ec04:     	mov	x22, x16
+18239ec08:     	add	x16, x16, #0x10
+18239ec0c:     	cmp	x16, x21
+18239ec10:     	b.hi	0x18239ec2c <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x9e8>
+18239ec14:     	ldr	q5, [x22]
+18239ec18:     	cmeq.16b	v5, v5, v8
+18239ec1c:     	mvn.16b	v5, v5
+18239ec20:     	umaxv.16b	b5, v5
+18239ec24:     	fmov	w23, s5
+18239ec28:     	tbz	w23, #0x0, 0x18239ec04 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x9c0>
+18239ec2c:     	mov	x16, x22
+18239ec30:     	add	x22, x22, #0x4
+18239ec34:     	cmp	x22, x21
+18239ec38:     	b.hi	0x18239ec48 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0xa04>
+18239ec3c:     	ldr	w23, [x16]
+18239ec40:     	cmn	w23, #0x1
+18239ec44:     	b.eq	0x18239ec2c <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x9e8>
+18239ec48:     	cmp	x16, x21
+18239ec4c:     	b.hs	0x18239ec6c <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0xa28>
+18239ec50:     	ldrb	w22, [x16]
+18239ec54:     	cmp	w22, #0xff
+18239ec58:     	b.ne	0x18239ec6c <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0xa28>
+18239ec5c:     	add	x16, x16, #0x1
+18239ec60:     	cmp	x16, x21
+18239ec64:     	b.ne	0x18239ec50 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0xa0c>
+18239ec68:     	mov	x16, x21
+18239ec6c:     	sub	x21, x16, x17
+18239ec70:     	mov	x22, x21
+18239ec74:     	ldp	q5, q6, [x2]
+18239ec78:     	rev16.16b	v6, v6
+18239ec7c:     	rev16.16b	v5, v5
+18239ec80:     	ldp	q22, q7, [x0]
+18239ec84:     	rev16.16b	v23, v22
+18239ec88:     	rev16.16b	v7, v7
+18239ec8c:     	and.16b	v5, v5, v0
+18239ec90:     	and.16b	v6, v6, v0
+18239ec94:     	orr.16b	v27, v6, v1
+18239ec98:     	orr.16b	v22, v5, v1
+18239ec9c:     	and.16b	v5, v7, v3
+18239eca0:     	and.16b	v6, v23, v3
+18239eca4:     	orr.16b	v24, v6, v4
+18239eca8:     	orr.16b	v23, v5, v4
+18239ecac:     	tbl.16b	v26, { v22 }, v16
+18239ecb0:     	tbl.16b	v25, { v27 }, v16
+18239ecb4:     	tbl.16b	v5, { v23 }, v16
+18239ecb8:     	fcvtl	v31.4s, v27.4h
+18239ecbc:     	fcvtl2	v29.4s, v27.8h
+18239ecc0:     	fcvtl2	v30.4s, v23.8h
+18239ecc4:     	fcvtl	v8.4s, v23.4h
+18239ecc8:     	fcvtl	v9.4s, v25.4h
+18239eccc:     	fcvtl2	v10.4s, v25.8h
+18239ecd0:     	fcvtl	v6.4s, v5.4h
+18239ecd4:     	fcvtl2	v7.4s, v5.8h
+18239ecd8:     	fmul.4s	v28, v7, v17
+18239ecdc:     	fmul.4s	v11, v6, v17
+18239ece0:     	fcmgt.4s	v12, v11, v8
+18239ece4:     	fcmgt.4s	v13, v28, v30
+18239ece8:     	fsub.4s	v28, v10, v29
+18239ecec:     	fsub.4s	v11, v9, v31
+18239ecf0:     	fsub.4s	v14, v7, v30
+18239ecf4:     	fsub.4s	v15, v6, v8
+18239ecf8:     	and.16b	v21, v12, v18
+18239ecfc:     	eor.16b	v19, v21, v11
+18239ed00:     	eor.16b	v21, v21, v15
+18239ed04:     	and.16b	v11, v13, v18
+18239ed08:     	eor.16b	v15, v11, v28
+18239ed0c:     	eor.16b	v14, v11, v14
+18239ed10:     	tbl.16b	v28, { v24 }, v16
+18239ed14:     	fcmgt.8h	v5, v5, #0.0
+18239ed18:     	fmla.4s	v30, v15, v30
+18239ed1c:     	fcvtl	v11.4s, v22.4h
+18239ed20:     	fmla.4s	v8, v19, v8
+18239ed24:     	fcvtl2	v19.4s, v22.8h
+18239ed28:     	fmla.4s	v29, v14, v29
+18239ed2c:     	fcvtl2	v14.4s, v24.8h
+18239ed30:     	fmla.4s	v31, v21, v31
+18239ed34:     	fcvtl	v21.4s, v24.4h
+18239ed38:     	fadd.4s	v31, v31, v8
+18239ed3c:     	fcvtl	v8.4s, v26.4h
+18239ed40:     	fadd.4s	v29, v29, v30
+18239ed44:     	fcvtl2	v30.4s, v26.8h
+18239ed48:     	fmul.4s	v7, v10, v7
+18239ed4c:     	fcvtl	v10.4s, v28.4h
+18239ed50:     	fmul.4s	v6, v9, v6
+18239ed54:     	fcvtl2	v9.4s, v28.8h
+18239ed58:     	bit.16b	v6, v18, v12
+18239ed5c:     	fmul.4s	v12, v9, v17
+18239ed60:     	bit.16b	v7, v18, v13
+18239ed64:     	fmul.4s	v13, v10, v17
+18239ed68:     	fcmgt.4s	v13, v13, v21
+18239ed6c:     	fcmgt.4s	v12, v12, v14
+18239ed70:     	fsub.4s	v7, v29, v7
+18239ed74:     	fsub.4s	v29, v30, v19
+18239ed78:     	fsub.4s	v6, v31, v6
+18239ed7c:     	fsub.4s	v31, v8, v11
+18239ed80:     	fcvtn	v6.4h, v6.4s
+18239ed84:     	fcvtn2	v6.8h, v7.4s
+18239ed88:     	fsub.4s	v7, v9, v14
+18239ed8c:     	bsl.16b	v5, v6, v27
+18239ed90:     	fsub.4s	v6, v10, v21
+18239ed94:     	and.16b	v27, v13, v18
+18239ed98:     	eor.16b	v31, v27, v31
+18239ed9c:     	eor.16b	v6, v27, v6
+18239eda0:     	and.16b	v27, v12, v18
+18239eda4:     	eor.16b	v29, v27, v29
+18239eda8:     	eor.16b	v7, v27, v7
+18239edac:     	fmla.4s	v14, v29, v14
+18239edb0:     	fmla.4s	v21, v31, v21
+18239edb4:     	fmla.4s	v19, v7, v19
+18239edb8:     	fmla.4s	v11, v6, v11
+18239edbc:     	fadd.4s	v6, v11, v21
+18239edc0:     	fadd.4s	v7, v19, v14
+18239edc4:     	fmul.4s	v19, v30, v9
+18239edc8:     	fmul.4s	v21, v8, v10
+18239edcc:     	bit.16b	v21, v18, v13
+18239edd0:     	bit.16b	v19, v18, v12
+18239edd4:     	fsub.4s	v7, v7, v19
+18239edd8:     	fsub.4s	v6, v6, v21
+18239eddc:     	fcvtn	v6.4h, v6.4s
+18239ede0:     	fcvtn2	v6.8h, v7.4s
+18239ede4:     	fcmgt.8h	v7, v28, #0.0
+18239ede8:     	bif.16b	v6, v22, v7
+18239edec:     	fcmgt.8h	v7, v26, #0.0
+18239edf0:     	bif.16b	v6, v24, v7
+18239edf4:     	fcmgt.8h	v7, v25, #0.0
+18239edf8:     	bif.16b	v5, v23, v7
+18239edfc:     	rev16.16b	v5, v5
+18239ee00:     	rev16.16b	v6, v6
+18239ee04:     	stp	q6, q5, [x0]
+18239ee08:     	add	x23, x2, x13, lsl #3
+18239ee0c:     	mov	x2, x23
+18239ee10:     	add	x23, x0, x13, lsl #3
+18239ee14:     	mov	x0, x23
+18239ee18:     	add	x23, x17, x13
+18239ee1c:     	mov	x17, x23
+18239ee20:     	sub	x22, x22, #0x4
+18239ee24:     	cmp	x22, #0x3
+18239ee28:     	b.hi	0x18239ec74 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0xa30>
+18239ee2c:     	sub	x16, x20, x21
+18239ee30:     	add	x20, x16, x22
+18239ee34:     	cmp	x20, #0x3
+18239ee38:     	ldr	q29, [sp, #0x10]
+18239ee3c:     	ldp	d31, d30, [sp]
+18239ee40:     	movi.2d	v8, #0xffffffffffffffff
+18239ee44:     	movi.4h	v9, #0x3c, lsl #8
+18239ee48:     	b.hi	0x18239e954 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x710>
+18239ee4c:     	b	0x18239ee60 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0xc1c>
+18239ee50:     	ldr	q29, [sp, #0x10]
+18239ee54:     	ldp	d31, d30, [sp]
+18239ee58:     	movi.2d	v8, #0xffffffffffffffff
+18239ee5c:     	movi.4h	v9, #0x3c, lsl #8
+18239ee60:     	sub	x16, x11, x19
+18239ee64:     	adds	x19, x16, x20
+18239ee68:     	b.eq	0x18239ef40 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0xcfc>
+18239ee6c:     	ldrb	w16, [x17]
+18239ee70:     	cbz	w16, 0x18239ef14 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0xcd0>
+18239ee74:     	ldr	d5, [x0]
+18239ee78:     	rev16.8b	v5, v5
+18239ee7c:     	ldr	d6, [x2]
+18239ee80:     	rev16.8b	v6, v6
+18239ee84:     	dup.4h	v7, w16
+18239ee88:     	ucvtf.4h	v7, v7
+18239ee8c:     	dup.4h	v19, w6
+18239ee90:     	fmul.4h	v7, v7, v19
+18239ee94:     	and.8b	v6, v6, v30
+18239ee98:     	orr.8b	v6, v6, v31
+18239ee9c:     	fcmgt.4h	v19, v7, #0.0
+18239eea0:     	and.8b	v19, v19, v29
+18239eea4:     	bit.8b	v5, v9, v19
+18239eea8:     	fmul.4h	v6, v7, v6
+18239eeac:     	dup.4h	v7, v6[3]
+18239eeb0:     	dup.4h	v19, v5[3]
+18239eeb4:     	fcmgt.4h	v21, v19, #0.0
+18239eeb8:     	fcmgt.4h	v22, v7, #0.0
+18239eebc:     	fcvtl	v23.4s, v6.4h
+18239eec0:     	fcvtl	v24.4s, v5.4h
+18239eec4:     	fcvtl	v7.4s, v7.4h
+18239eec8:     	fcvtl	v19.4s, v19.4h
+18239eecc:     	fmul.4s	v25, v19, v17
+18239eed0:     	fcmgt.4s	v25, v25, v24
+18239eed4:     	fsub.4s	v26, v7, v23
+18239eed8:     	fsub.4s	v27, v19, v24
+18239eedc:     	and.16b	v28, v25, v18
+18239eee0:     	eor.16b	v26, v28, v26
+18239eee4:     	eor.16b	v27, v28, v27
+18239eee8:     	fmla.4s	v24, v26, v24
+18239eeec:     	fmla.4s	v23, v27, v23
+18239eef0:     	fadd.4s	v23, v23, v24
+18239eef4:     	fmul.4s	v7, v19, v7
+18239eef8:     	bit.16b	v7, v18, v25
+18239eefc:     	fsub.4s	v7, v23, v7
+18239ef00:     	fcvtn	v7.4h, v7.4s
+18239ef04:     	bit.8b	v6, v7, v21
+18239ef08:     	bit.8b	v5, v6, v22
+18239ef0c:     	rev16.8b	v5, v5
+18239ef10:     	str	d5, [x0]
+18239ef14:     	add	x20, x0, x12, lsl #3
+18239ef18:     	add	x0, x2, x12, lsl #3
+18239ef1c:     	add	x21, x17, x12
+18239ef20:     	cmp	x0, x7
+18239ef24:     	csel	x16, xzr, x14, lo
+18239ef28:     	add	x2, x0, x16, lsl #3
+18239ef2c:     	mov	x0, x20
+18239ef30:     	mov	x17, x21
+18239ef34:     	sub	x19, x19, #0x1
+18239ef38:     	cbnz	x19, 0x18239ee6c <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0xc28>
+18239ef3c:     	b	0x18239ef48 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0xd04>
+18239ef40:     	mov	x21, x17
+18239ef44:     	mov	x20, x0
+18239ef48:     	add	x17, x21, x8
+18239ef4c:     	add	x0, x20, x1, lsl #3
+18239ef50:     	add	x19, x4, x3, lsl #3
+18239ef54:     	cmp	x19, x9
+18239ef58:     	csel	x20, xzr, x15, lo
+18239ef5c:     	add	x21, x7, x20, lsl #3
+18239ef60:     	add	x22, x19, x20, lsl #3
+18239ef64:     	add	x19, x21, x3, lsl #3
+18239ef68:     	add	x20, x2, x3, lsl #3
+18239ef6c:     	cmp	x9, #0x0
+18239ef70:     	csel	x2, x20, x22, eq
+18239ef74:     	csel	x7, x7, x19, eq
+18239ef78:     	csel	x4, x4, x22, eq
+18239ef7c:     	subs	w10, w10, #0x1
+18239ef80:     	b.gt	0x18239e938 <__Z19composite_pixelmaskIL20CGCompositeOperation15E10_rgbaf16_tEvPT0_lPKS2_lS5_iiS5_S5_PhliiiiijPK8BltDepth+0x6f4>
+18239ef84:     	ldp	x20, x19, [sp, #0x80]
+18239ef88:     	ldp	x22, x21, [sp, #0x70]
+18239ef8c:     	ldp	x24, x23, [sp, #0x60]
+18239ef90:     	ldp	d9, d8, [sp, #0x50]
+18239ef94:     	ldp	d11, d10, [sp, #0x40]
+18239ef98:     	ldp	d13, d12, [sp, #0x30]
+18239ef9c:     	ldp	d15, d14, [sp, #0x20]
+18239efa0:     	add	sp, sp, #0x90
+18239efa4:     	ret

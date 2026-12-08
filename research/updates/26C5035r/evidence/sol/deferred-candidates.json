@@ -1,0 +1,46 @@
+[
+  {
+    "scope": "AppKit stoplight, direct-touch, anchored child windows and popover declarations",
+    "evidence": "focused-change-ledger.jsonl; full generated comparison",
+    "status": "surface checked; implementation not analyzed"
+  },
+  {
+    "scope": "WindowManager preferences/controller/feature-gate removals and touch cases",
+    "evidence": "../claude/api-delta-crosscheck-r4.md",
+    "status": "surface and bounded retained-byte checks only; runtime behavior unknown"
+  },
+  {
+    "scope": "Seven other CAContentIntersector functions",
+    "names": [
+      "Destroy",
+      "BuildAccelerationStructure",
+      "IntersectsLayer",
+      "RectCountForLevel",
+      "CopyRectsForLevel",
+      "CopySerializedData",
+      "CreateWithSerializedData"
+    ],
+    "evidence": "fndiff/QuartzCore.json.gz",
+    "status": "screening only; bodies not decompiled"
+  },
+  {
+    "scope": "Nine CARenderUpdate gain-map exports and other CAGainMapLayer methods",
+    "evidence": "focused-change-ledger.jsonl",
+    "status": "surface checked; implementation not analyzed"
+  },
+  {
+    "scope": "SkyLight PKGTransaction gain-map handlers and centerHUD functions/exports",
+    "evidence": "focused-change-ledger.jsonl; fndiff/SkyLight.json.gz",
+    "status": "not traced through server or compositor"
+  },
+  {
+    "scope": "edgeSwipeSuppression lazy initializer",
+    "evidence": "ghidra/out/26C5035r-SkyLight/edge-swipe-suppression.asm",
+    "status": "getter inspected; initializer and behavior not analyzed"
+  },
+  {
+    "scope": "All remaining whole-cache changes and ten-image screen candidates",
+    "evidence": "generated changes.jsonl.gz; fndiff/*.json.gz",
+    "status": "retained for future questions; no semantic conclusion"
+  }
+]

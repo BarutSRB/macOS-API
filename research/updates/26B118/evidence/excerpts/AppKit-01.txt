@@ -1,0 +1,126 @@
+image: AppKit
+old: -[NSClipView updateLayer] @ 0x18a511e2c size 212
+new: -[NSClipView updateLayer] @ 0x18a511e2c size 212
+kind: constant token_delta: 1
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -46,4 +46,4 @@
+ ["ADDR", 2432696321, ["STR", "NSClipView.m"]]
+ ["ADDR", 2432696323, ["STR", "layer"]]
+-52806482
++528064c2
+ ["BL", ["UNRESOLVED"]]
+
+== 26B5112a disassembly (extracted Binaries/AppKit) ==
+000000018a511e2c <-[NSClipView updateLayer]>:
+18a511e2c:     	pacibsp
+18a511e30:     	stp	x22, x21, [sp, #-0x30]!
+18a511e34:     	stp	x20, x19, [sp, #0x10]
+18a511e38:     	stp	x29, x30, [sp, #0x20]
+18a511e3c:     	add	x29, sp, #0x20
+18a511e40:     	mov	x20, x0
+18a511e44:     	bl	0x190061500 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c3700>
+18a511e48:     	cbz	x0, 0x18a511ee0 <-[NSClipView updateLayer]+0xb4>
+18a511e4c:     	mov	x19, x0
+18a511e50:     	mov	x0, x20
+18a511e54:     	bl	0x1900863b0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44e85b0>
+18a511e58:     	mov	x21, x0
+18a511e5c:     	bl	0x18a434c70 <_NSRequiresAquaSystemAppearance>
+18a511e60:     	tbnz	w0, #0x0, 0x18a511e94 <-[NSClipView updateLayer]+0x68>
+18a511e64:     	cbz	x21, 0x18a511e94 <-[NSClipView updateLayer]+0x68>
+18a511e68:     	adrp	x8, 0x1e076f000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1aba76a39>
+18a511e6c:     	ldr	x0, [x8, #0x258]
+18a511e70:     	bl	0x19010ce60 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f060>
+18a511e74:     	mov	x1, x0
+18a511e78:     	mov	x0, x21
+18a511e7c:     	bl	0x19010ce70 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f070>
+18a511e80:     	tbz	w0, #0x0, 0x18a511e94 <-[NSClipView updateLayer]+0x68>
+18a511e84:     	mov	x0, x21
+18a511e88:     	bl	0x19004a190 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44ac390>
+18a511e8c:     	cmp	x0, x20
+18a511e90:     	b.eq	0x18a511eb8 <-[NSClipView updateLayer]+0x8c>
+18a511e94:     	mov	x0, x20
+18a511e98:     	bl	0x190050800 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44b2a00>
+18a511e9c:     	cbz	w0, 0x18a511eb8 <-[NSClipView updateLayer]+0x8c>
+18a511ea0:     	mov	x0, x20
+18a511ea4:     	bl	0x1900443e0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a65e0>
+18a511ea8:     	cbz	x0, 0x18a511eb8 <-[NSClipView updateLayer]+0x8c>
+18a511eac:     	bl	0x190001020 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4463220>
+18a511eb0:     	mov	x2, x0
+18a511eb4:     	b	0x18a511ebc <-[NSClipView updateLayer]+0x90>
+18a511eb8:     	mov	x2, #0x0                ; =0
+18a511ebc:     	mov	x0, x19
+18a511ec0:     	ldp	x29, x30, [sp, #0x20]
+18a511ec4:     	ldp	x20, x19, [sp, #0x10]
+18a511ec8:     	ldp	x22, x21, [sp], #0x30
+18a511ecc:     	autibsp
+18a511ed0:     	eor	x16, x30, x30, lsl #1
+18a511ed4:     	tbz	x16, #0x3e, 0x18a511edc <-[NSClipView updateLayer]+0xb0>
+18a511ed8:     	brk	#0xc471
+18a511edc:     	b	0x190073e00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44d6000>
+18a511ee0:     	adrp	x0, 0x18b819000 <_.str.271+0xa50a>
+18a511ee4:     	add	x0, x0, #0x3ff
+18a511ee8:     	adrp	x1, 0x18b819000 <_.str.271+0xa50a>
+18a511eec:     	add	x1, x1, #0x3c9
+18a511ef0:     	adrp	x3, 0x18b819000 <_.str.271+0xa50a>
+18a511ef4:     	add	x3, x3, #0x419
+18a511ef8:     	mov	w2, #0x324              ; =804
+18a511efc:     	bl	0x19010bce0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456dee0>
+
+== 26B118 disassembly (extracted Binaries/AppKit) ==
+000000018a511e2c <-[NSClipView updateLayer]>:
+18a511e2c:     	pacibsp
+18a511e30:     	stp	x22, x21, [sp, #-0x30]!
+18a511e34:     	stp	x20, x19, [sp, #0x10]
+18a511e38:     	stp	x29, x30, [sp, #0x20]
+18a511e3c:     	add	x29, sp, #0x20
+18a511e40:     	mov	x20, x0
+18a511e44:     	bl	0x190061530 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44be230>
+18a511e48:     	cbz	x0, 0x18a511ee0 <-[NSClipView updateLayer]+0xb4>
+18a511e4c:     	mov	x19, x0
+18a511e50:     	mov	x0, x20
+18a511e54:     	bl	0x190086430 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44e3130>
+18a511e58:     	mov	x21, x0
+18a511e5c:     	bl	0x18a434c70 <_NSRequiresAquaSystemAppearance>
+18a511e60:     	tbnz	w0, #0x0, 0x18a511e94 <-[NSClipView updateLayer]+0x68>
+18a511e64:     	cbz	x21, 0x18a511e94 <-[NSClipView updateLayer]+0x68>
+18a511e68:     	adrp	x8, 0x1e076b000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ab91d9d4>
+18a511e6c:     	ldr	x0, [x8, #0x338]
+18a511e70:     	bl	0x19010ce70 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569b70>
+18a511e74:     	mov	x1, x0
+18a511e78:     	mov	x0, x21
+18a511e7c:     	bl	0x19010ce80 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569b80>
+18a511e80:     	tbz	w0, #0x0, 0x18a511e94 <-[NSClipView updateLayer]+0x68>
+18a511e84:     	mov	x0, x21
+18a511e88:     	bl	0x19004a1a0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a6ea0>
+18a511e8c:     	cmp	x0, x20
+18a511e90:     	b.eq	0x18a511eb8 <-[NSClipView updateLayer]+0x8c>
+18a511e94:     	mov	x0, x20
+18a511e98:     	bl	0x190050820 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44ad520>
+18a511e9c:     	cbz	w0, 0x18a511eb8 <-[NSClipView updateLayer]+0x8c>
+18a511ea0:     	mov	x0, x20
+18a511ea4:     	bl	0x1900443f0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a10f0>
+18a511ea8:     	cbz	x0, 0x18a511eb8 <-[NSClipView updateLayer]+0x8c>
+18a511eac:     	bl	0x190001020 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x445dd20>
+18a511eb0:     	mov	x2, x0
+18a511eb4:     	b	0x18a511ebc <-[NSClipView updateLayer]+0x90>
+18a511eb8:     	mov	x2, #0x0                ; =0
+18a511ebc:     	mov	x0, x19
+18a511ec0:     	ldp	x29, x30, [sp, #0x20]
+18a511ec4:     	ldp	x20, x19, [sp, #0x10]
+18a511ec8:     	ldp	x22, x21, [sp], #0x30
+18a511ecc:     	autibsp
+18a511ed0:     	eor	x16, x30, x30, lsl #1
+18a511ed4:     	tbz	x16, #0x3e, 0x18a511edc <-[NSClipView updateLayer]+0xb0>
+18a511ed8:     	brk	#0xc471
+18a511edc:     	b	0x190073e40 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44d0b40>
+18a511ee0:     	adrp	x0, 0x18b81d000 <_.str.271+0xa28c>
+18a511ee4:     	add	x0, x0, #0x60b
+18a511ee8:     	adrp	x1, 0x18b81d000 <_.str.271+0xa28c>
+18a511eec:     	add	x1, x1, #0x5d5
+18a511ef0:     	adrp	x3, 0x18b81d000 <_.str.271+0xa28c>
+18a511ef4:     	add	x3, x3, #0x625
+18a511ef8:     	mov	w2, #0x326              ; =806
+18a511efc:     	bl	0x19010bcf0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x45689f0>

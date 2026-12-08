@@ -1,0 +1,302 @@
+[
+  {
+    "name": "NSWindow",
+    "framework": "AppKit",
+    "kind": "type",
+    "category": "public",
+    "reason": "Exact class declaration is present in the installed AppKit public NSWindow.h and Apple public documentation identifies externalID c:objc(cs)NSWindow.",
+    "evidence": [
+      {
+        "path": "research/classification/2026-10-27/public-graphics/sdk-declarations.txt",
+        "line_start": 1,
+        "line_end": 13,
+        "role": "public_sdk_declaration"
+      },
+      {
+        "path": "research/classification/2026-10-27/public-graphics/official-declarations.txt",
+        "line_start": 1,
+        "line_end": 8,
+        "role": "official_public_documentation"
+      }
+    ],
+    "source_urls": [
+      "https://developer.apple.com/documentation/appkit/nswindow",
+      "https://developer.apple.com/tutorials/data/documentation/appkit/nswindow.json"
+    ],
+    "analyzed_contexts": [
+      {
+        "build": "26B118",
+        "version": "27.2",
+        "architecture": "arm64e",
+        "scope": "Static installed SDK 27.0 public-header and current Apple documentation inspection, 2026-10-27; no runtime API calls.",
+        "sdk_version": "27.0",
+        "xcode_version": "27.0",
+        "xcode_build": "27A5209h",
+        "documentation_retrieved_on": "2026-10-27"
+      }
+    ],
+    "tested_contexts": [],
+    "limitations": [
+      "Static classification only; no API invocation or fresh behavior verification, and no SIP change or requirement was tested.",
+      "This classification covers the class identity only; it does not classify private methods, properties, ivars or SPI on that public class as public."
+    ]
+  },
+  {
+    "name": "CADisplayLink",
+    "framework": "QuartzCore",
+    "kind": "type",
+    "category": "public",
+    "reason": "Exact class declaration is present in the installed QuartzCore public CADisplayLink.h, including macOS availability, and Apple public documentation identifies c:objc(cs)CADisplayLink.",
+    "evidence": [
+      {
+        "path": "research/classification/2026-10-27/public-graphics/sdk-declarations.txt",
+        "line_start": 15,
+        "line_end": 27,
+        "role": "public_sdk_declaration"
+      },
+      {
+        "path": "research/classification/2026-10-27/public-graphics/official-declarations.txt",
+        "line_start": 10,
+        "line_end": 17,
+        "role": "official_public_documentation"
+      }
+    ],
+    "source_urls": [
+      "https://developer.apple.com/documentation/quartzcore/cadisplaylink",
+      "https://developer.apple.com/tutorials/data/documentation/quartzcore/cadisplaylink.json"
+    ],
+    "analyzed_contexts": [
+      {
+        "build": "26B118",
+        "version": "27.2",
+        "architecture": "arm64e",
+        "scope": "Static installed SDK 27.0 public-header and current Apple documentation inspection, 2026-10-27; no runtime API calls.",
+        "sdk_version": "27.0",
+        "xcode_version": "27.0",
+        "xcode_build": "27A5209h",
+        "documentation_retrieved_on": "2026-10-27"
+      }
+    ],
+    "tested_contexts": [],
+    "limitations": [
+      "Static classification only; no API invocation or fresh behavior verification, and no SIP change or requirement was tested.",
+      "This classification covers the class identity only; it does not classify private methods, properties, ivars or SPI on that public class as public."
+    ]
+  },
+  {
+    "name": "CALayer",
+    "framework": "QuartzCore",
+    "kind": "type",
+    "category": "public",
+    "reason": "Exact class declaration is present in the installed QuartzCore public CALayer.h and Apple public documentation identifies c:objc(cs)CALayer.",
+    "evidence": [
+      {
+        "path": "research/classification/2026-10-27/public-graphics/sdk-declarations.txt",
+        "line_start": 29,
+        "line_end": 41,
+        "role": "public_sdk_declaration"
+      },
+      {
+        "path": "research/classification/2026-10-27/public-graphics/official-declarations.txt",
+        "line_start": 19,
+        "line_end": 26,
+        "role": "official_public_documentation"
+      }
+    ],
+    "source_urls": [
+      "https://developer.apple.com/documentation/quartzcore/calayer",
+      "https://developer.apple.com/tutorials/data/documentation/quartzcore/calayer.json"
+    ],
+    "analyzed_contexts": [
+      {
+        "build": "26B118",
+        "version": "27.2",
+        "architecture": "arm64e",
+        "scope": "Static installed SDK 27.0 public-header and current Apple documentation inspection, 2026-10-27; no runtime API calls.",
+        "sdk_version": "27.0",
+        "xcode_version": "27.0",
+        "xcode_build": "27A5209h",
+        "documentation_retrieved_on": "2026-10-27"
+      }
+    ],
+    "tested_contexts": [],
+    "limitations": [
+      "Static classification only; no API invocation or fresh behavior verification, and no SIP change or requirement was tested.",
+      "This classification covers the class identity only; it does not classify private methods, properties, ivars or SPI on that public class as public."
+    ]
+  },
+  {
+    "name": "CGDisplayCreateUUIDFromDisplayID",
+    "framework": "ColorSync",
+    "kind": "function",
+    "category": "public",
+    "reason": "ColorSync public ColorSyncDevice.h declares the exact C function; Apple public ColorSync documentation maps externalID c:@F@CGDisplayCreateUUIDFromDisplayID to that function. The CG prefix does not make CoreGraphics its declaration owner.",
+    "evidence": [
+      {
+        "path": "research/classification/2026-10-27/public-graphics/sdk-declarations.txt",
+        "line_start": 57,
+        "line_end": 69,
+        "role": "public_sdk_declaration"
+      },
+      {
+        "path": "research/classification/2026-10-27/public-graphics/official-declarations.txt",
+        "line_start": 28,
+        "line_end": 35,
+        "role": "official_public_documentation"
+      }
+    ],
+    "source_urls": [
+      "https://developer.apple.com/documentation/colorsync/cgdisplaycreateuuidfromdisplayid(_:)",
+      "https://developer.apple.com/tutorials/data/documentation/colorsync/cgdisplaycreateuuidfromdisplayid%28_%3A%29.json"
+    ],
+    "analyzed_contexts": [
+      {
+        "build": "26B118",
+        "version": "27.2",
+        "architecture": "arm64e",
+        "scope": "Static installed SDK 27.0 public-header and current Apple documentation inspection, 2026-10-27; no runtime API calls.",
+        "sdk_version": "27.0",
+        "xcode_version": "27.0",
+        "xcode_build": "27A5209h",
+        "documentation_retrieved_on": "2026-10-27"
+      }
+    ],
+    "tested_contexts": [],
+    "limitations": [
+      "Static classification only; no API invocation or fresh behavior verification, and no SIP change or requirement was tested.",
+      "Public declaration/module evidence and runtime implementation owner or transitive lookup evidence are separate; preserve the archive ColorSync owner observation and original lookup context."
+    ]
+  },
+  {
+    "name": "CGColorSpaceCreateWithICCData",
+    "framework": "CoreGraphics",
+    "kind": "function",
+    "category": "public",
+    "reason": "CoreGraphics public CGColorSpace.h declares the exact C function; Apple public documentation for CGColorSpace.init(iccData:) carries exact C externalID c:@F@CGColorSpaceCreateWithICCData.",
+    "evidence": [
+      {
+        "path": "research/classification/2026-10-27/public-graphics/sdk-declarations.txt",
+        "line_start": 43,
+        "line_end": 55,
+        "role": "public_sdk_declaration"
+      },
+      {
+        "path": "research/classification/2026-10-27/public-graphics/official-declarations.txt",
+        "line_start": 37,
+        "line_end": 44,
+        "role": "official_public_documentation"
+      }
+    ],
+    "source_urls": [
+      "https://developer.apple.com/documentation/coregraphics/cgcolorspace/init(iccdata:)",
+      "https://developer.apple.com/tutorials/data/documentation/coregraphics/cgcolorspace/init%28iccdata%3A%29.json"
+    ],
+    "analyzed_contexts": [
+      {
+        "build": "26B118",
+        "version": "27.2",
+        "architecture": "arm64e",
+        "scope": "Static installed SDK 27.0 public-header and current Apple documentation inspection, 2026-10-27; no runtime API calls.",
+        "sdk_version": "27.0",
+        "xcode_version": "27.0",
+        "xcode_build": "27A5209h",
+        "documentation_retrieved_on": "2026-10-27"
+      }
+    ],
+    "tested_contexts": [],
+    "limitations": [
+      "Static classification only; no API invocation or fresh behavior verification, and no SIP change or requirement was tested."
+    ]
+  },
+  {
+    "name": "CGPDFContextBeginNonStructuralMarkedContentSequence",
+    "framework": "CoreGraphics",
+    "kind": "function",
+    "category": "public",
+    "reason": "Current Apple public documentation explicitly identifies externalID c:@F@CGPDFContextBeginNonStructuralMarkedContentSequence and supplies its Objective-C/C declaration. The public online contract is affirmative evidence despite its absence from installed SDK 27.0 public headers.",
+    "evidence": [
+      {
+        "path": "research/classification/2026-10-27/public-graphics/official-declarations.txt",
+        "line_start": 46,
+        "line_end": 53,
+        "role": "official_public_documentation"
+      },
+      {
+        "path": "research/classification/2026-10-27/public-graphics/pdf-sdk-search.json",
+        "line_start": 1,
+        "line_end": 11,
+        "role": "installed_sdk_absence"
+      }
+    ],
+    "source_urls": [
+      "https://developer.apple.com/documentation/coregraphics/cgcontext/beginnonstructuralmarkedcontentsequence(_:)",
+      "https://developer.apple.com/tutorials/data/documentation/coregraphics/cgcontext/beginnonstructuralmarkedcontentsequence%28_%3A%29.json"
+    ],
+    "analyzed_contexts": [
+      {
+        "build": "26B118",
+        "version": "27.2",
+        "architecture": "arm64e",
+        "scope": "Static installed SDK 27.0 public-header and current Apple documentation inspection, 2026-10-27; no runtime API calls.",
+        "sdk_version": "27.0",
+        "xcode_version": "27.0",
+        "xcode_build": "27A5209h",
+        "documentation_retrieved_on": "2026-10-27"
+      }
+    ],
+    "tested_contexts": [],
+    "limitations": [
+      "Static classification only; no API invocation or fresh behavior verification, and no SIP change or requirement was tested.",
+      "Exact name is absent from the installed macOS 27.0 SDK public CoreGraphics headers; the current online documentation and installed SDK are different snapshots.",
+      "The Apple Core Graphics web listing was labeled Beta at retrieval. Public documentation does not establish successful use on every older captured build, and no arrival-date inference is made."
+    ]
+  },
+  {
+    "name": "CGPDFPageAddXObject",
+    "framework": "CoreGraphics",
+    "kind": "function",
+    "category": "unknown",
+    "reason": "Existing archive records the runtime export, but no exact public declaration was found in the 50 installed CoreGraphics public headers or the bounded current Apple documentation checks. Absence from those sources does not prove private status, so keep unknown.",
+    "evidence": [
+      {
+        "path": "research/classification/2026-10-27/public-graphics/pdf-sdk-search.json",
+        "line_start": 1,
+        "line_end": 11,
+        "role": "installed_sdk_absence"
+      },
+      {
+        "path": "research/classification/2026-10-27/public-graphics/pdf-documentation-checks.json",
+        "line_start": 1,
+        "line_end": 58,
+        "role": "bounded_documentation_checks"
+      },
+      {
+        "path": "legacy/macos26api/comparisons/macos-27.0-26A5388g-to-26A5406e-2026-08-11/reports/NOTABLE_PRIVATE_API_CHANGES.md",
+        "line_start": 21,
+        "line_end": 23,
+        "role": "historical_runtime_export_observation"
+      }
+    ],
+    "source_urls": [
+      "https://developer.apple.com/documentation/coregraphics/cgpdfpage"
+    ],
+    "analyzed_contexts": [
+      {
+        "build": "26B118",
+        "version": "27.2",
+        "architecture": "arm64e",
+        "scope": "Static installed SDK 27.0 public-header and current Apple documentation inspection, 2026-10-27; no runtime API calls.",
+        "sdk_version": "27.0",
+        "xcode_version": "27.0",
+        "xcode_build": "27A5209h",
+        "documentation_retrieved_on": "2026-10-27"
+      }
+    ],
+    "tested_contexts": [],
+    "limitations": [
+      "Static classification only; no API invocation or fresh behavior verification, and no SIP change or requirement was tested.",
+      "Exact name is absent from the installed macOS 27.0 SDK public CoreGraphics headers; the current online documentation and installed SDK are different snapshots.",
+      "No exact callable C signature or SIP-disabled requirement was established. A 404 or no indexed search result is not proof of private API status."
+    ]
+  }
+]

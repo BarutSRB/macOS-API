@@ -1,0 +1,20 @@
+1d2b07960	pacibsp
+1d2b07964	stp x20,x19,[sp, #-0x20]!
+1d2b07968	stp x29,x30,[sp, #0x10]
+1d2b0796c	add x29,sp,#0x10
+1d2b07970	ldr x19,[x20, #0x10]
+1d2b07974	cbz x19,0x1d2b079a4
+1d2b07978	bl 0x1d81124a0
+1d2b0797c	bl 0x1d2a35460
+1d2b07980	bl 0x1d80434e0
+1d2b07984	mov x0,x20
+1d2b07988	ldp x29,x30,[sp, #0x10]
+1d2b0798c	ldp x20,x19,[sp], #0x20
+1d2b07990	autibsp
+1d2b07994	eor x16,x30,x30, LSL #0x1
+1d2b07998	tbz x16,#0x3e,0x1d2b079a0
+1d2b0799c	brk #0xc471
+1d2b079a0	b 0x1d8108370
+1d2b079a4	ldp x29,x30,[sp, #0x10]
+1d2b079a8	ldp x20,x19,[sp], #0x20
+1d2b079ac	retab

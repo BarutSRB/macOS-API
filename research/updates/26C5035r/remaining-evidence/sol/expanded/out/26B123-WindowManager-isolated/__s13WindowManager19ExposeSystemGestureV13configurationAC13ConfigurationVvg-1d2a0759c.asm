@@ -1,0 +1,11 @@
+1d2a0759c	ldrb w9,[x20, #0x10]
+1d2a075a0	ldr x10,[x20, #0x18]
+1d2a075a4	ldrb w11,[x20, #0x20]
+1d2a075a8	ldrb w12,[x20, #0x38]
+1d2a075ac	strb w9,[x8]
+1d2a075b0	str x10,[x8, #0x8]
+1d2a075b4	strb w11,[x8, #0x10]
+1d2a075b8	ldur q0,[x20, #0x28]
+1d2a075bc	stur q0,[x8, #0x18]
+1d2a075c0	strb w12,[x8, #0x28]
+1d2a075c4	ret

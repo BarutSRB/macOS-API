@@ -1,0 +1,126 @@
+[
+  {
+    "header": "NSTouch.h",
+    "source": "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTouch.h",
+    "sha256": "f7c9280460e158e1828db3ba631a1a7b221df816d455dc6867726da5ffeafc43",
+    "lines": [
+      {
+        "line": 24,
+        "text": "    NSTouchPhaseCancelled       = 1U << 4,"
+      },
+      {
+        "line": 25,
+        "text": ""
+      },
+      {
+        "line": 26,
+        "text": "    NSTouchPhaseTouching        = NSTouchPhaseBegan | NSTouchPhaseMoved | NSTouchPhaseStationary,"
+      },
+      {
+        "line": 27,
+        "text": "    NSTouchPhaseAny             = NSUIntegerMax"
+      },
+      {
+        "line": 28,
+        "text": "} API_AVAILABLE(macos(10.7));"
+      },
+      {
+        "line": 29,
+        "text": ""
+      },
+      {
+        "line": 30,
+        "text": "typedef NS_ENUM(NSInteger, NSTouchType) {"
+      },
+      {
+        "line": 31,
+        "text": "    NSTouchTypeDirect,      // A direct touch from a finger (on a screen)"
+      },
+      {
+        "line": 32,
+        "text": "    NSTouchTypeIndirect,      // An indirect touch (not a screen)"
+      },
+      {
+        "line": 33,
+        "text": "} API_AVAILABLE(macos(10.12.2));"
+      },
+      {
+        "line": 34,
+        "text": ""
+      },
+      {
+        "line": 35,
+        "text": "typedef NS_OPTIONS(NSUInteger, NSTouchTypeMask) {"
+      },
+      {
+        "line": 36,
+        "text": "    NSTouchTypeMaskDirect      = (1 <<  NSTouchTypeDirect),      // A direct touch from a finger (on a screen)"
+      },
+      {
+        "line": 37,
+        "text": "    NSTouchTypeMaskIndirect    = (1 <<  NSTouchTypeIndirect),      // An indirect touch (not a screen)"
+      },
+      {
+        "line": 38,
+        "text": "} API_AVAILABLE(macos(10.12.2));"
+      },
+      {
+        "line": 39,
+        "text": ""
+      },
+      {
+        "line": 40,
+        "text": "NS_INLINE NSTouchTypeMask NSTouchTypeMaskFromType(NSTouchType type) { return (1 << type); }"
+      }
+    ]
+  },
+  {
+    "header": "NSGestureRecognizer.h",
+    "source": "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSGestureRecognizer.h",
+    "sha256": "080f1690437938fe9a6626110864e69662587a6e8556b25732a4217dd7c161b1",
+    "lines": [
+      {
+        "line": 86,
+        "text": ""
+      },
+      {
+        "line": 87,
+        "text": "@end"
+      },
+      {
+        "line": 88,
+        "text": ""
+      },
+      {
+        "line": 89,
+        "text": "@interface NSGestureRecognizer (NSTouchBar)"
+      },
+      {
+        "line": 90,
+        "text": "/* Currently, only NSTouchTypeDirect is supported. Defaults to NSTouchTypeDirect as of macOS 27, and 0 on earlier releases. */"
+      },
+      {
+        "line": 91,
+        "text": "@property NSTouchTypeMask allowedTouchTypes API_AVAILABLE(macos(10.12.2));"
+      },
+      {
+        "line": 92,
+        "text": "@end"
+      },
+      {
+        "line": 93,
+        "text": ""
+      },
+      {
+        "line": 94,
+        "text": "@protocol NSGestureRecognizerDelegate <NSObject>"
+      }
+    ]
+  },
+  {
+    "header": "NSEvent.h",
+    "source": "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSEvent.h",
+    "sha256": "fe7611bf49295ba80ba7bd88ca8abc6af490a0d1fb73ed59853b7a45f6e56bdb",
+    "lines": []
+  }
+]

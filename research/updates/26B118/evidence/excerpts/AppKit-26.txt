@@ -1,0 +1,232 @@
+image: AppKit
+old: -[NSThemeAutosaveButton attemptWindowDragGestureAtLocation:event:] @ 0x18ae3a564 size 240
+new: -[NSThemeAutosaveButton attemptWindowDragGestureAtLocation:event:] @ 0x18ae2a518 size 296
+kind: code token_delta: 54
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -5,30 +5,45 @@
+ a9037bfd
+ 9100c3fd
+-4ea11c29
+-4ea01c08
+-aa0003f4
++4ea11c28
++4ea01c09
++aa0003f5
+ aa0203e0
+ ["BL", ["UNRESOLVED"]]
+ aa0003f3
+-aa1403e0
+-["BL", ["UNRESOLVED"]]
+-["BL", ["UNRESOLVED"]]
+-aa0003f5
+-["BL", ["UNRESOLVED"]]
+-aa0003f6
+ aa1503e0
+-["BL", ["UNRESOLVED"]]
+-370001f6
+-b4000073
+-aa1303e0
+-["BL", ["FN", "__NXDoMouseUpWindowOrdering", 0]]
+-aa1403e0
+ ["BL", ["UNRESOLVED"]]
+ ["BL", ["UNRESOLVED"]]
+ aa0003f4
+ ["BL", ["UNRESOLVED"]]
+-1e693861
++370003e0
++b4000153
+ aa1403e0
+-4ea81d00
++["BL", ["UNRESOLVED"]]
++34000240
++aa1403e0
++aa1303e2
++52800083
++52800004
++["BL", ["UNRESOLVED"]]
++["B", ["SELF", 192]]
++aa1503e0
++["BL", ["UNRESOLVED"]]
++["BL", ["UNRESOLVED"]]
++aa0003f5
++4ea91d20
++4ea81d01
++d2800002
++["BL", ["UNRESOLVED"]]
++aa1503e0
++["BL", ["UNRESOLVED"]]
++["B", ["SELF", 192]]
++aa1303e0
++["BL", ["FN", "__NXDoMouseUpWindowOrdering", 0]]
++aa1303e0
++["BL", ["UNRESOLVED"]]
++aa0003e2
++aa1403e0
++4ea91d20
++4ea81d01
+ ["BL", ["UNRESOLVED"]]
+ aa1403e0
+@@ -44,15 +59,14 @@
+ d4388e20
+ ["B", ["UNRESOLVED"]]
+-["B", ["SELF", 184]]
+-aa0003f5
+-aa1403e0
+-["B", ["SELF", 212]]
+-["B", ["SELF", 220]]
+ aa1503e1
+ aa0003f5
+ aa0103e0
+ ["BL", ["UNRESOLVED"]]
+-["B", ["SELF", 224]]
++["B", ["SELF", 272]]
+ aa0003f5
++["B", ["SELF", 280]]
++aa0003f5
++aa1403e0
++["BL", ["UNRESOLVED"]]
+ aa1303e0
+ ["BL", ["UNRESOLVED"]]
+
+== 26B5112a disassembly (extracted Binaries/AppKit) ==
+000000018ae3a564 <-[NSThemeAutosaveButton attemptWindowDragGestureAtLocation:event:]>:
+18ae3a564:     	pacibsp
+18ae3a568:     	stp	d9, d8, [sp, #-0x40]!
+18ae3a56c:     	stp	x22, x21, [sp, #0x10]
+18ae3a570:     	stp	x20, x19, [sp, #0x20]
+18ae3a574:     	stp	x29, x30, [sp, #0x30]
+18ae3a578:     	add	x29, sp, #0x30
+18ae3a57c:     	mov.16b	v9, v1
+18ae3a580:     	mov.16b	v8, v0
+18ae3a584:     	mov	x20, x0
+18ae3a588:     	mov	x0, x2
+18ae3a58c:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0d0>
+18ae3a590:     	mov	x19, x0
+18ae3a594:     	mov	x0, x20
+18ae3a598:     	bl	0x19008e680 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44f0880>
+18ae3a59c:     	bl	0x19010cd00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456ef00>
+18ae3a5a0:     	mov	x21, x0
+18ae3a5a4:     	bl	0x1900298c0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x448bac0>
+18ae3a5a8:     	mov	x22, x0
+18ae3a5ac:     	mov	x0, x21
+18ae3a5b0:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18ae3a5b4:     	tbnz	w22, #0x0, 0x18ae3a5f0 <-[NSThemeAutosaveButton attemptWindowDragGestureAtLocation:event:]+0x8c>
+18ae3a5b8:     	cbz	x19, 0x18ae3a5c4 <-[NSThemeAutosaveButton attemptWindowDragGestureAtLocation:event:]+0x60>
+18ae3a5bc:     	mov	x0, x19
+18ae3a5c0:     	bl	0x18a597544 <__NXDoMouseUpWindowOrdering>
+18ae3a5c4:     	mov	x0, x20
+18ae3a5c8:     	bl	0x19008e680 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44f0880>
+18ae3a5cc:     	bl	0x19010cd00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456ef00>
+18ae3a5d0:     	mov	x20, x0
+18ae3a5d4:     	bl	0x190054430 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44b6630>
+18ae3a5d8:     	fsub	d1, d3, d9
+18ae3a5dc:     	mov	x0, x20
+18ae3a5e0:     	mov.16b	v0, v8
+18ae3a5e4:     	bl	0x190010aa0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4472ca0>
+18ae3a5e8:     	mov	x0, x20
+18ae3a5ec:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18ae3a5f0:     	mov	x0, x19
+18ae3a5f4:     	ldp	x29, x30, [sp, #0x30]
+18ae3a5f8:     	ldp	x20, x19, [sp, #0x20]
+18ae3a5fc:     	ldp	x22, x21, [sp, #0x10]
+18ae3a600:     	ldp	d9, d8, [sp], #0x40
+18ae3a604:     	autibsp
+18ae3a608:     	eor	x16, x30, x30, lsl #1
+18ae3a60c:     	tbz	x16, #0x3e, 0x18ae3a614 <-[NSThemeAutosaveButton attemptWindowDragGestureAtLocation:event:]+0xb0>
+18ae3a610:     	brk	#0xc471
+18ae3a614:     	b	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18ae3a618:     	b	0x18ae3a61c <-[NSThemeAutosaveButton attemptWindowDragGestureAtLocation:event:]+0xb8>
+18ae3a61c:     	mov	x21, x0
+18ae3a620:     	mov	x0, x20
+18ae3a624:     	b	0x18ae3a638 <-[NSThemeAutosaveButton attemptWindowDragGestureAtLocation:event:]+0xd4>
+18ae3a628:     	b	0x18ae3a640 <-[NSThemeAutosaveButton attemptWindowDragGestureAtLocation:event:]+0xdc>
+18ae3a62c:     	mov	x1, x21
+18ae3a630:     	mov	x21, x0
+18ae3a634:     	mov	x0, x1
+18ae3a638:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18ae3a63c:     	b	0x18ae3a644 <-[NSThemeAutosaveButton attemptWindowDragGestureAtLocation:event:]+0xe0>
+18ae3a640:     	mov	x21, x0
+18ae3a644:     	mov	x0, x19
+18ae3a648:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18ae3a64c:     	mov	x0, x21
+18ae3a650:     	bl	0x1900f84e0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x455a6e0>
+
+== 26B118 disassembly (extracted Binaries/AppKit) ==
+000000018ae2a518 <-[NSThemeAutosaveButton attemptWindowDragGestureAtLocation:event:]>:
+18ae2a518:     	pacibsp
+18ae2a51c:     	stp	d9, d8, [sp, #-0x40]!
+18ae2a520:     	stp	x22, x21, [sp, #0x10]
+18ae2a524:     	stp	x20, x19, [sp, #0x20]
+18ae2a528:     	stp	x29, x30, [sp, #0x30]
+18ae2a52c:     	add	x29, sp, #0x30
+18ae2a530:     	mov.16b	v8, v1
+18ae2a534:     	mov.16b	v9, v0
+18ae2a538:     	mov	x21, x0
+18ae2a53c:     	mov	x0, x2
+18ae2a540:     	bl	0x19010cee0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569be0>
+18ae2a544:     	mov	x19, x0
+18ae2a548:     	mov	x0, x21
+18ae2a54c:     	bl	0x1900106e0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x446d3e0>
+18ae2a550:     	bl	0x19010cd10 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569a10>
+18ae2a554:     	mov	x20, x0
+18ae2a558:     	bl	0x1900298e0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44865e0>
+18ae2a55c:     	tbnz	w0, #0x0, 0x18ae2a5d8 <-[NSThemeAutosaveButton attemptWindowDragGestureAtLocation:event:]+0xc0>
+18ae2a560:     	cbz	x19, 0x18ae2a588 <-[NSThemeAutosaveButton attemptWindowDragGestureAtLocation:event:]+0x70>
+18ae2a564:     	mov	x0, x20
+18ae2a568:     	bl	0x190018890 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4475590>
+18ae2a56c:     	cbz	w0, 0x18ae2a5b4 <-[NSThemeAutosaveButton attemptWindowDragGestureAtLocation:event:]+0x9c>
+18ae2a570:     	mov	x0, x20
+18ae2a574:     	mov	x2, x19
+18ae2a578:     	mov	w3, #0x4                ; =4
+18ae2a57c:     	mov	w4, #0x0                ; =0
+18ae2a580:     	bl	0x190033e30 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4490b30>
+18ae2a584:     	b	0x18ae2a5d8 <-[NSThemeAutosaveButton attemptWindowDragGestureAtLocation:event:]+0xc0>
+18ae2a588:     	mov	x0, x21
+18ae2a58c:     	bl	0x19008e700 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44eb400>
+18ae2a590:     	bl	0x19010cd10 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569a10>
+18ae2a594:     	mov	x21, x0
+18ae2a598:     	mov.16b	v0, v9
+18ae2a59c:     	mov.16b	v1, v8
+18ae2a5a0:     	mov	x2, #0x0                ; =0
+18ae2a5a4:     	bl	0x1900055a0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44622a0>
+18ae2a5a8:     	mov	x0, x21
+18ae2a5ac:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18ae2a5b0:     	b	0x18ae2a5d8 <-[NSThemeAutosaveButton attemptWindowDragGestureAtLocation:event:]+0xc0>
+18ae2a5b4:     	mov	x0, x19
+18ae2a5b8:     	bl	0x18a597574 <__NXDoMouseUpWindowOrdering>
+18ae2a5bc:     	mov	x0, x19
+18ae2a5c0:     	bl	0x190064610 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c1310>
+18ae2a5c4:     	mov	x2, x0
+18ae2a5c8:     	mov	x0, x20
+18ae2a5cc:     	mov.16b	v0, v9
+18ae2a5d0:     	mov.16b	v1, v8
+18ae2a5d4:     	bl	0x1900055b0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44622b0>
+18ae2a5d8:     	mov	x0, x20
+18ae2a5dc:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18ae2a5e0:     	mov	x0, x19
+18ae2a5e4:     	ldp	x29, x30, [sp, #0x30]
+18ae2a5e8:     	ldp	x20, x19, [sp, #0x20]
+18ae2a5ec:     	ldp	x22, x21, [sp, #0x10]
+18ae2a5f0:     	ldp	d9, d8, [sp], #0x40
+18ae2a5f4:     	autibsp
+18ae2a5f8:     	eor	x16, x30, x30, lsl #1
+18ae2a5fc:     	tbz	x16, #0x3e, 0x18ae2a604 <-[NSThemeAutosaveButton attemptWindowDragGestureAtLocation:event:]+0xec>
+18ae2a600:     	brk	#0xc471
+18ae2a604:     	b	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18ae2a608:     	mov	x1, x21
+18ae2a60c:     	mov	x21, x0
+18ae2a610:     	mov	x0, x1
+18ae2a614:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18ae2a618:     	b	0x18ae2a628 <-[NSThemeAutosaveButton attemptWindowDragGestureAtLocation:event:]+0x110>
+18ae2a61c:     	mov	x21, x0
+18ae2a620:     	b	0x18ae2a630 <-[NSThemeAutosaveButton attemptWindowDragGestureAtLocation:event:]+0x118>
+18ae2a624:     	mov	x21, x0
+18ae2a628:     	mov	x0, x20
+18ae2a62c:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18ae2a630:     	mov	x0, x19
+18ae2a634:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18ae2a638:     	mov	x0, x21
+18ae2a63c:     	bl	0x1900f84e0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x45551e0>

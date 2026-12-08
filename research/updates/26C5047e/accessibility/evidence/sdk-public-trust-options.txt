@@ -1,0 +1,31 @@
+
+/*!
+ @function AXAPIEnabled
+ @abstract Returns whether the accessibility API is enabled.
+ @deprecated  In OS X 10.9 and later. Use AXIsProcessTrustedWithOptions instead.
+ @result Returns TRUE if the accessibility API is currently enabled, otherwise FALSE.
+ */
+extern Boolean AXAPIEnabled (void) CF_DEPRECATED_MAC(10_0, 10_9);
+
+/*!
+ @function AXIsProcessTrustedWithOptions
+ @abstract Returns whether the current process is a trusted accessibility client.
+ @param options A dictionary of options, or NULL to specify no options. The following options are available:
+     
+ KEY: kAXTrustedCheckOptionPrompt
+ VALUE: ACFBooleanRef indicating whether the user will be informed if the current process is untrusted. This could be used, for example, on application startup to always warn a user if accessibility is not enabled for the current process. Prompting occurs asynchronously and does not affect the return value.
+     
+ @result Returns TRUE if the current process is a trusted accessibility client, FALSE if it is not.
+ */
+extern Boolean AXIsProcessTrustedWithOptions (CFDictionaryRef __nullable options) CF_AVAILABLE_MAC(10_9);
+    
+extern CFStringRef kAXTrustedCheckOptionPrompt CF_AVAILABLE_MAC(10_9);
+
+/*!
+ @function AXIsProcessTrusted
+ @abstract Returns whether the current process is a trusted accessibility client.
+ 
+ @result Returns TRUE if the current process is a trusted accessibility client, FALSE if it is not.
+ */
+extern Boolean AXIsProcessTrusted (void) CF_AVAILABLE_MAC(10_4);
+

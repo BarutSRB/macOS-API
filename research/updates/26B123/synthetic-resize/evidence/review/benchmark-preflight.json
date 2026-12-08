@@ -1,0 +1,32 @@
+{
+  "verdict": "Accepted for round0 external resize capability and subsequent360timed samples only after strict operation/lifecycle gates pass",
+  "scope": "Independentreviewofexternal mouse sender, ordinaryinstrumentedtarget, controllerintegrationandbenchmarkclocks/verification; no ownbuild/eventexecution",
+  "source_sha256": {
+    "ExternalMouse.h": "245e565a6ebd0daffa80496d0be72f0a5a6b564e2a8fd23ae5afba1905899bc5",
+    "ExternalMouse.m": "ca14dee7812ea913f8c62b3c27d7fd5d79371c0b862a9a47c9658ae4a55f40e2",
+    "BenchCommon.h": "b3cb2eb5ad1711b5abb2a34cf9e37d0156336bee8d071ead0234707eeb6096c8",
+    "BenchFixture.m": "496079787b6652c0e78eae806ed556b691cfca86f18bfc5147311fbccd651f74",
+    "BenchController.m": "cd0b6c86ed95cb57d8a54262f44fd4abd8420c12649f76ea476ddfb2bd101e6b",
+    "benchmark.py": "c34fc423dbc4818fd116e42724dcda015736b18188326399965c65bc7437528f",
+    "capability.py": "5d36a73b56db7686e1135845fa57cb0ae240ba1f5a8c98cc6caaf2bb7a910054",
+    "build.py": "fc8e04f3078e0765694bc0548c69db9bb5633a4ae1491b7b3cab1664f7674f31"
+  },
+  "confirmed_checks": [
+    "CachedCGtemplates/privatewindowpointsetteroutsideperrequesttimer",
+    "HeldsessionusestablemouseEventNumberwhileuserdatachanges",
+    "AllpostingisCGEventPostToPid boundownedPID/window; no globalinput",
+    "Down+triggerdrag+separator+changed+up matchesexactnativecapabilitypath",
+    "ActualNSWindow.inLiveResize and nativeend timestamps gatecompletion",
+    "Sender and target use sameMachclock; fullcompletiontakesmax(nativeend,actualendnotification)",
+    "AXprimarytimerstartsincludesAXValuecreation; mouseincludespayloadpreparationandenqueue",
+    "Exactnativeframe/content/draw/CGandsentinelrequired",
+    "Diagnosticsguardedoff, normaleventhandlingforwardstosuper",
+    "Cleanupattemptsheldmouseupbeforeownedfixture/controllerquit"
+  ],
+  "nonblocking_reporting_notes": [
+    "The source requiresfreshnativecallcount>previous, notexactly1. Checkactualcall_delta distribution before claimingonecallpersample.",
+    "Primarycompletionmeansnativegeometryplusgestureendforfullmode, notdrawEndorinputtopixel. Draw/CGareacceptancecheckswithseparateharnesslatency.",
+    "CurrentCGframeisacachedverifiedsenderinput; movingwindowracesorotherapps/toolkitsareoutsidefixturemeasurement.",
+    "Inactivecapabilityresultmuststateactualappactivation/keyingandcursorposition; sourceprivatenessorSIPstatealoneisnotauthorityevidence."
+  ]
+}

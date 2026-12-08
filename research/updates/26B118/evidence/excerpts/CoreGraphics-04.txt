@@ -1,0 +1,1133 @@
+image: CoreGraphics
+old: _approximateMonotonicCube @ 0x181fa2060 size 2196
+new: _approximateMonotonicCube @ 0x181fa2194 size 2196
+kind: data-layout token_delta: 3
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -143,5 +143,5 @@
+ 1f5903c4
+ 1f440be2
+-fd4012a4
++fd40d2a4
+ 1e640842
+ 1e620822
+@@ -170,5 +170,5 @@
+ 1f5847f1
+ 1e7128d3
+-fd401f11
++fd40df11
+ 1e710a77
+ 1f402d13
+@@ -209,5 +209,5 @@
+ 1e7c0a10
+ 1f521204
+-fd402330
++fd40e330
+ 1e700892
+ 1e770af0
+
+== 26B5112a disassembly (extracted Binaries/CoreGraphics) ==
+0000000181fa2060 <_approximateMonotonicCube>:
+181fa2060:     	cmp	w1, #0x1f4
+181fa2064:     	b.gt	0x181fa28f0 <_approximateMonotonicCube+0x890>
+181fa2068:     	pacibsp
+181fa206c:     	sub	sp, sp, #0x140
+181fa2070:     	stp	d15, d14, [sp, #0xa0]
+181fa2074:     	stp	d13, d12, [sp, #0xb0]
+181fa2078:     	stp	d11, d10, [sp, #0xc0]
+181fa207c:     	stp	d9, d8, [sp, #0xd0]
+181fa2080:     	stp	x28, x27, [sp, #0xe0]
+181fa2084:     	stp	x26, x25, [sp, #0xf0]
+181fa2088:     	stp	x24, x23, [sp, #0x100]
+181fa208c:     	stp	x22, x21, [sp, #0x110]
+181fa2090:     	stp	x20, x19, [sp, #0x120]
+181fa2094:     	stp	x29, x30, [sp, #0x130]
+181fa2098:     	add	x29, sp, #0x130
+181fa209c:     	mov.16b	v30, v7
+181fa20a0:     	mov.16b	v15, v5
+181fa20a4:     	mov.16b	v31, v4
+181fa20a8:     	mov.16b	v11, v3
+181fa20ac:     	mov.16b	v10, v2
+181fa20b0:     	mov.16b	v8, v1
+181fa20b4:     	mov.16b	v9, v0
+181fa20b8:     	mov	x19, x0
+181fa20bc:     	fmul	d0, d6, d6
+181fa20c0:     	str	q0, [sp]
+181fa20c4:     	add	w20, w1, #0x1
+181fa20c8:     	fmov	d25, #-2.00000000
+181fa20cc:     	mov	x8, #0x404e000000000000 ; =4633641066610819072
+181fa20d0:     	str	x8, [sp, #0x70]
+181fa20d4:     	fmov	d26, #0.50000000
+181fa20d8:     	fmov	d7, #2.00000000
+181fa20dc:     	fmov	d27, #0.25000000
+181fa20e0:     	fmov	d14, #3.00000000
+181fa20e4:     	adrp	x21, 0x18261e000 <_type_layout_string 12CoreGraphics15CodingOverridesV+0x160>
+181fa20e8:     	adrp	x22, 0x18261e000 <_type_layout_string 12CoreGraphics15CodingOverridesV+0x160>
+181fa20ec:     	adrp	x23, 0x18261e000 <_type_layout_string 12CoreGraphics15CodingOverridesV+0x160>
+181fa20f0:     	adrp	x24, 0x18261e000 <_type_layout_string 12CoreGraphics15CodingOverridesV+0x160>
+181fa20f4:     	fmov	d24, #6.00000000
+181fa20f8:     	adrp	x25, 0x18261e000 <_type_layout_string 12CoreGraphics15CodingOverridesV+0x160>
+181fa20fc:     	adrp	x26, 0x18261e000 <_type_layout_string 12CoreGraphics15CodingOverridesV+0x160>
+181fa2100:     	adrp	x28, 0x18261e000 <_type_layout_string 12CoreGraphics15CodingOverridesV+0x160>
+181fa2104:     	mov	x27, #-0x6666666666666667 ; =-7378697629483820647
+181fa2108:     	movk	x27, #0x999a
+181fa210c:     	movk	x27, #0x3fa9, lsl #48
+181fa2110:     	stp	q6, q30, [sp, #0x20]
+181fa2114:     	ldr	s3, [x19, #0x48]
+181fa2118:     	fmul	s0, s3, s3
+181fa211c:     	fcvt	d0, s0
+181fa2120:     	fmadd	d1, d10, d25, d9
+181fa2124:     	fadd	d1, d1, d31
+181fa2128:     	fmadd	d2, d11, d25, d8
+181fa212c:     	fadd	d2, d2, d15
+181fa2130:     	fmul	d2, d2, d2
+181fa2134:     	fmadd	d1, d1, d1, d2
+181fa2138:     	fcmp	d1, d0
+181fa213c:     	fmadd	d1, d31, d25, d10
+181fa2140:     	fadd	d1, d6, d1
+181fa2144:     	fmadd	d2, d15, d25, d11
+181fa2148:     	fadd	d2, d30, d2
+181fa214c:     	fmul	d2, d2, d2
+181fa2150:     	fmadd	d1, d1, d1, d2
+181fa2154:     	fccmp	d1, d0, #0x2, ls
+181fa2158:     	b.ls	0x181fa272c <_approximateMonotonicCube+0x6cc>
+181fa215c:     	fabd	d0, d6, d9
+181fa2160:     	fabd	d1, d30, d8
+181fa2164:     	fadd	d0, d0, d1
+181fa2168:     	ldr	d1, [sp, #0x70]
+181fa216c:     	fcmp	d0, d1
+181fa2170:     	b.le	0x181fa2270 <_approximateMonotonicCube+0x210>
+181fa2174:     	fadd	d0, d9, d10
+181fa2178:     	fmul	d2, d0, d26
+181fa217c:     	fmadd	d0, d10, d7, d9
+181fa2180:     	fadd	d0, d0, d31
+181fa2184:     	fmul	d4, d0, d27
+181fa2188:     	fmadd	d0, d10, d14, d9
+181fa218c:     	fmadd	d0, d31, d14, d0
+181fa2190:     	fadd	d0, d6, d0
+181fa2194:     	fmov	d1, #0.12500000
+181fa2198:     	fmul	d12, d0, d1
+181fa219c:     	fadd	d0, d8, d11
+181fa21a0:     	fmul	d3, d0, d26
+181fa21a4:     	fmadd	d0, d11, d7, d8
+181fa21a8:     	fadd	d0, d0, d15
+181fa21ac:     	fmul	d5, d0, d27
+181fa21b0:     	fmadd	d0, d11, d14, d8
+181fa21b4:     	fmadd	d0, d15, d14, d0
+181fa21b8:     	fadd	d0, d30, d0
+181fa21bc:     	fmul	d13, d0, d1
+181fa21c0:     	fcmp	d30, d13
+181fa21c4:     	fccmp	d6, d12, #0x0, eq
+181fa21c8:     	fccmp	d10, d2, #0x0, eq
+181fa21cc:     	fccmp	d11, d3, #0x0, eq
+181fa21d0:     	fccmp	d31, d4, #0x0, eq
+181fa21d4:     	fccmp	d15, d5, #0x0, eq
+181fa21d8:     	b.eq	0x181fa2220 <_approximateMonotonicCube+0x1c0>
+181fa21dc:     	mov	x0, x19
+181fa21e0:     	mov.16b	v0, v9
+181fa21e4:     	mov.16b	v1, v8
+181fa21e8:     	mov.16b	v6, v12
+181fa21ec:     	mov.16b	v7, v13
+181fa21f0:     	mov	x1, x20
+181fa21f4:     	str	q31, [sp, #0x80]
+181fa21f8:     	str	q15, [sp, #0x60]
+181fa21fc:     	bl	0x181fa2060 <_approximateMonotonicCube>
+181fa2200:     	fmov	d7, #2.00000000
+181fa2204:     	ldr	q15, [sp, #0x60]
+181fa2208:     	ldr	q31, [sp, #0x80]
+181fa220c:     	fmov	d24, #6.00000000
+181fa2210:     	fmov	d27, #0.25000000
+181fa2214:     	fmov	d26, #0.50000000
+181fa2218:     	fmov	d25, #-2.00000000
+181fa221c:     	ldp	q6, q30, [sp, #0x20]
+181fa2220:     	fmadd	d0, d31, d7, d10
+181fa2224:     	fadd	d0, d6, d0
+181fa2228:     	fmul	d0, d0, d27
+181fa222c:     	fadd	d1, d6, d31
+181fa2230:     	fmul	d1, d1, d26
+181fa2234:     	fmadd	d2, d15, d7, d11
+181fa2238:     	fadd	d2, d30, d2
+181fa223c:     	fmul	d2, d2, d27
+181fa2240:     	fadd	d3, d30, d15
+181fa2244:     	fmul	d3, d3, d26
+181fa2248:     	fcmp	d15, d3
+181fa224c:     	b.ne	0x181fa2704 <_approximateMonotonicCube+0x6a4>
+181fa2250:     	fcmp	d31, d1
+181fa2254:     	b.ne	0x181fa2704 <_approximateMonotonicCube+0x6a4>
+181fa2258:     	fcmp	d11, d2
+181fa225c:     	fccmp	d10, d0, #0x0, eq
+181fa2260:     	fccmp	d9, d12, #0x0, eq
+181fa2264:     	fccmp	d8, d13, #0x0, eq
+181fa2268:     	b.eq	0x181fa28c0 <_approximateMonotonicCube+0x860>
+181fa226c:     	b	0x181fa2704 <_approximateMonotonicCube+0x6a4>
+181fa2270:     	fsub	d0, d9, d6
+181fa2274:     	fmov	d1, #1.00000000
+181fa2278:     	fdiv	d1, d1, d0
+181fa227c:     	fmadd	d0, d15, d7, d11
+181fa2280:     	fmov	d28, #-3.00000000
+181fa2284:     	str	d0, [sp, #0x58]
+181fa2288:     	fmadd	d0, d8, d28, d0
+181fa228c:     	fadd	d2, d30, d15
+181fa2290:     	str	d2, [sp, #0x50]
+181fa2294:     	fmadd	d2, d8, d25, d2
+181fa2298:     	fnmul	d2, d2, d10
+181fa229c:     	fmadd	d0, d6, d0, d2
+181fa22a0:     	fmadd	d2, d11, d7, d15
+181fa22a4:     	fmadd	d2, d30, d28, d2
+181fa22a8:     	fmsub	d2, d9, d2, d0
+181fa22ac:     	fadd	d0, d8, d11
+181fa22b0:     	str	d0, [sp, #0x60]
+181fa22b4:     	fmadd	d4, d30, d25, d0
+181fa22b8:     	fmadd	d2, d31, d4, d2
+181fa22bc:     	ldr	d4, [x21, #0x20]
+181fa22c0:     	fmul	d2, d2, d4
+181fa22c4:     	fmul	d2, d1, d2
+181fa22c8:     	fmul	d2, d1, d2
+181fa22cc:     	fmul	d12, d1, d2
+181fa22d0:     	fmul	d2, d9, d9
+181fa22d4:     	fnmsub	d4, d6, d6, d2
+181fa22d8:     	fmadd	d4, d12, d4, d8
+181fa22dc:     	fsub	d4, d4, d30
+181fa22e0:     	fmul	d1, d1, d4
+181fa22e4:     	fmadd	d5, d12, d9, d1
+181fa22e8:     	fmadd	d4, d9, d7, d10
+181fa22ec:     	ldr	d7, [x22, #0x28]
+181fa22f0:     	fmul	d4, d4, d7
+181fa22f4:     	fmov	d29, #4.00000000
+181fa22f8:     	fmov	d0, #2.00000000
+181fa22fc:     	fmul	d16, d10, d29
+181fa2300:     	fmadd	d16, d9, d29, d16
+181fa2304:     	fadd	d16, d16, d31
+181fa2308:     	ldr	d18, [x23, #0x30]
+181fa230c:     	fmul	d16, d16, d18
+181fa2310:     	fmov	d22, #12.00000000
+181fa2314:     	fmul	d20, d10, d22
+181fa2318:     	fmov	d13, #8.00000000
+181fa231c:     	fmadd	d17, d9, d13, d20
+181fa2320:     	fmadd	d17, d31, d24, d17
+181fa2324:     	fadd	d19, d6, d17
+181fa2328:     	ldr	d17, [x24, #0x38]
+181fa232c:     	fmul	d23, d19, d17
+181fa2330:     	fmadd	d19, d8, d0, d11
+181fa2334:     	fmul	d19, d19, d7
+181fa2338:     	fmul	d7, d11, d29
+181fa233c:     	fmadd	d7, d8, d29, d7
+181fa2340:     	fadd	d7, d7, d15
+181fa2344:     	fmul	d18, d7, d18
+181fa2348:     	fmul	d22, d11, d22
+181fa234c:     	fmadd	d7, d8, d13, d22
+181fa2350:     	fmadd	d7, d15, d24, d7
+181fa2354:     	fadd	d7, d30, d7
+181fa2358:     	fmul	d21, d7, d17
+181fa235c:     	fmul	d7, d18, d24
+181fa2360:     	fmov	d0, #10.00000000
+181fa2364:     	fmadd	d7, d21, d0, d7
+181fa2368:     	fmadd	d7, d19, d14, d7
+181fa236c:     	fadd	d7, d8, d7
+181fa2370:     	str	q31, [sp, #0x80]
+181fa2374:     	fmov	d31, #3.00000000
+181fa2378:     	fmov	d14, #6.00000000
+181fa237c:     	fmul	d24, d19, d14
+181fa2380:     	fmadd	d24, d8, d0, d24
+181fa2384:     	fmadd	d24, d18, d31, d24
+181fa2388:     	fadd	d24, d24, d21
+181fa238c:     	fnmul	d24, d24, d9
+181fa2390:     	fmadd	d24, d23, d7, d24
+181fa2394:     	str	d5, [sp, #0x48]
+181fa2398:     	fmsub	d7, d9, d5, d8
+181fa239c:     	fmov	d5, #2.00000000
+181fa23a0:     	fmul	d4, d4, d31
+181fa23a4:     	ldr	q31, [sp, #0x80]
+181fa23a8:     	fnmsub	d18, d8, d5, d18
+181fa23ac:     	fsub	d18, d18, d21
+181fa23b0:     	fmadd	d4, d4, d18, d24
+181fa23b4:     	fnmsub	d18, d21, d5, d19
+181fa23b8:     	fsub	d18, d18, d8
+181fa23bc:     	fmul	d16, d16, d28
+181fa23c0:     	fmadd	d4, d16, d18, d4
+181fa23c4:     	ldr	d16, [x25, #0x40]
+181fa23c8:     	fmul	d18, d4, d16
+181fa23cc:     	fmul	d16, d23, d23
+181fa23d0:     	fnmul	d4, d9, d2
+181fa23d4:     	fmadd	d19, d16, d23, d4
+181fa23d8:     	ldr	d4, [x26, #0x48]
+181fa23dc:     	fmul	d4, d12, d4
+181fa23e0:     	fmadd	d18, d4, d19, d18
+181fa23e4:     	fnmsub	d19, d23, d23, d2
+181fa23e8:     	fmov	d0, #-0.50000000
+181fa23ec:     	str	d1, [sp, #0x18]
+181fa23f0:     	fmul	d2, d1, d0
+181fa23f4:     	fmadd	d18, d2, d19, d18
+181fa23f8:     	fsub	d19, d23, d9
+181fa23fc:     	fmsub	d18, d7, d19, d18
+181fa2400:     	fsub	d24, d21, d8
+181fa2404:     	fmul	d24, d24, d24
+181fa2408:     	fmadd	d19, d19, d19, d24
+181fa240c:     	fsqrt	d19, d19
+181fa2410:     	fdiv	d18, d18, d19
+181fa2414:     	fabs	d18, d18
+181fa2418:     	fcvt	d3, s3
+181fa241c:     	fcmp	d18, d3
+181fa2420:     	b.gt	0x181fa25e4 <_approximateMonotonicCube+0x584>
+181fa2424:     	fmul	d18, d10, d14
+181fa2428:     	fadd	d18, d9, d18
+181fa242c:     	fmov	d1, #12.00000000
+181fa2430:     	fmadd	d18, d31, d1, d18
+181fa2434:     	fmadd	d18, d6, d13, d18
+181fa2438:     	fmul	d18, d18, d17
+181fa243c:     	fmul	d19, d18, d18
+181fa2440:     	fmadd	d24, d15, d29, d11
+181fa2444:     	fmadd	d24, d30, d29, d24
+181fa2448:     	fmul	d25, d11, d14
+181fa244c:     	fadd	d25, d8, d25
+181fa2450:     	fmadd	d25, d15, d1, d25
+181fa2454:     	fmadd	d25, d30, d13, d25
+181fa2458:     	fmul	d17, d25, d17
+181fa245c:     	fmadd	d26, d31, d29, d10
+181fa2460:     	fmadd	d22, d8, d29, d22
+181fa2464:     	fmov	d0, #9.00000000
+181fa2468:     	fmadd	d22, d15, d0, d22
+181fa246c:     	fmadd	d22, d30, d5, d22
+181fa2470:     	fmadd	d20, d9, d29, d20
+181fa2474:     	fmadd	d27, d31, d0, d20
+181fa2478:     	fmul	d20, d11, d0
+181fa247c:     	fmadd	d20, d8, d5, d20
+181fa2480:     	fmadd	d28, d15, d1, d20
+181fa2484:     	mov.d	v24[1], v22[0]
+181fa2488:     	adrp	x8, 0x18261e000 <_type_layout_string 12CoreGraphics15CodingOverridesV+0x160>
+181fa248c:     	ldr	q29, [x8, #0xaf0]
+181fa2490:     	fmul.2d	v22, v24, v29
+181fa2494:     	mov.16b	v20, v6
+181fa2498:     	mov.d	v20[1], v18[0]
+181fa249c:     	mov.d	v18[1], v23[0]
+181fa24a0:     	adrp	x8, 0x18261e000 <_type_layout_string 12CoreGraphics15CodingOverridesV+0x160>
+181fa24a4:     	ldr	q24, [x8, #0xb00]
+181fa24a8:     	adrp	x8, 0x18261e000 <_type_layout_string 12CoreGraphics15CodingOverridesV+0x160>
+181fa24ac:     	ldr	q25, [x8, #0xb10]
+181fa24b0:     	mov.16b	v23, v30
+181fa24b4:     	mov.d	v23[1], v17[0]
+181fa24b8:     	mov.d	v17[1], v21[0]
+181fa24bc:     	mov.d	v26[1], v27[0]
+181fa24c0:     	ldr	q21, [x28, #0xb20]
+181fa24c4:     	fmla.2d	v26, v21, v6[0]
+181fa24c8:     	fmul.2d	v21, v26, v29
+181fa24cc:     	mov.16b	v26, v15
+181fa24d0:     	mov.d	v26[1], v28[0]
+181fa24d4:     	fmla.2d	v26, v24, v30[0]
+181fa24d8:     	fmul.2d	v26, v26, v25
+181fa24dc:     	fmov.2d	v27, #6.00000000
+181fa24e0:     	fmul.2d	v28, v26, v27
+181fa24e4:     	fmov.2d	v29, #10.00000000
+181fa24e8:     	fmla.2d	v28, v29, v23
+181fa24ec:     	fmul.2d	v27, v22, v27
+181fa24f0:     	fmla.2d	v27, v29, v17
+181fa24f4:     	fmov.2d	v29, #3.00000000
+181fa24f8:     	fmul.2d	v21, v21, v29
+181fa24fc:     	fmla.2d	v28, v29, v22
+181fa2500:     	fmla.2d	v27, v29, v26
+181fa2504:     	fadd.2d	v28, v17, v28
+181fa2508:     	fadd.2d	v27, v23, v27
+181fa250c:     	fneg.2d	v27, v27
+181fa2510:     	fmul.2d	v27, v18, v27
+181fa2514:     	fmla.2d	v27, v28, v20
+181fa2518:     	fmov.2d	v28, #2.00000000
+181fa251c:     	fneg.2d	v26, v26
+181fa2520:     	fmla.2d	v26, v28, v17
+181fa2524:     	fsub.2d	v26, v26, v23
+181fa2528:     	fmla.2d	v27, v26, v21
+181fa252c:     	fmul	d21, d10, d0
+181fa2530:     	fmadd	d21, d9, d5, d21
+181fa2534:     	fmadd	d21, d31, d1, d21
+181fa2538:     	mov.16b	v26, v31
+181fa253c:     	mov.d	v26[1], v21[0]
+181fa2540:     	fmla.2d	v26, v24, v6[0]
+181fa2544:     	fmul.2d	v21, v26, v25
+181fa2548:     	fmov	d26, #0.50000000
+181fa254c:     	fmov	d25, #-2.00000000
+181fa2550:     	fmov.2d	v24, #-3.00000000
+181fa2554:     	fmul.2d	v21, v21, v24
+181fa2558:     	fneg.2d	v22, v22
+181fa255c:     	fmla.2d	v22, v28, v23
+181fa2560:     	fsub.2d	v22, v22, v17
+181fa2564:     	fmla.2d	v27, v22, v21
+181fa2568:     	ldr	q21, [sp]
+181fa256c:     	mov.d	v21[1], v19[0]
+181fa2570:     	mov.d	v19[1], v16[0]
+181fa2574:     	fneg.2d	v16, v18
+181fa2578:     	fmul.2d	v16, v19, v16
+181fa257c:     	fmla.2d	v16, v20, v21
+181fa2580:     	dup.2d	v21, x27
+181fa2584:     	fmul.2d	v21, v27, v21
+181fa2588:     	fmov	d27, #0.25000000
+181fa258c:     	fmla.2d	v21, v16, v4[0]
+181fa2590:     	fneg	d4, d9
+181fa2594:     	ldr	d0, [sp, #0x48]
+181fa2598:     	fnmadd	d1, d4, d0, d8
+181fa259c:     	fsub.2d	v4, v20, v18
+181fa25a0:     	fneg.2d	v16, v19
+181fa25a4:     	fmla.2d	v16, v20, v20
+181fa25a8:     	fmla.2d	v21, v16, v2[0]
+181fa25ac:     	fmla.2d	v21, v4, v1[0]
+181fa25b0:     	fsub.2d	v1, v23, v17
+181fa25b4:     	fmul.2d	v1, v1, v1
+181fa25b8:     	fmla.2d	v1, v4, v4
+181fa25bc:     	fsqrt.2d	v1, v1
+181fa25c0:     	fdiv.2d	v1, v21, v1
+181fa25c4:     	fabs.2d	v1, v1
+181fa25c8:     	dup.2d	v3, v3[0]
+181fa25cc:     	fcmgt.2d	v1, v1, v3
+181fa25d0:     	xtn.2s	v1, v1
+181fa25d4:     	mov.s	w8, v1[1]
+181fa25d8:     	fmov	w9, s1
+181fa25dc:     	orr	w8, w8, w9
+181fa25e0:     	tbz	w8, #0x0, 0x181fa27e8 <_approximateMonotonicCube+0x788>
+181fa25e4:     	fadd	d1, d9, d10
+181fa25e8:     	fmul	d2, d1, d26
+181fa25ec:     	fmadd	d1, d10, d5, d9
+181fa25f0:     	fadd	d1, d1, d31
+181fa25f4:     	fmul	d4, d1, d27
+181fa25f8:     	fmov	d14, #3.00000000
+181fa25fc:     	fmadd	d1, d10, d14, d9
+181fa2600:     	fmadd	d1, d31, d14, d1
+181fa2604:     	fadd	d1, d6, d1
+181fa2608:     	fmov	d7, #0.12500000
+181fa260c:     	fmul	d12, d1, d7
+181fa2610:     	ldr	d0, [sp, #0x60]
+181fa2614:     	fmul	d3, d0, d26
+181fa2618:     	fmadd	d0, d11, d5, d8
+181fa261c:     	fadd	d0, d0, d15
+181fa2620:     	fmul	d5, d0, d27
+181fa2624:     	fmadd	d0, d11, d14, d8
+181fa2628:     	fmadd	d0, d15, d14, d0
+181fa262c:     	fadd	d0, d30, d0
+181fa2630:     	fmul	d13, d0, d7
+181fa2634:     	fcmp	d30, d13
+181fa2638:     	fmov	d7, #2.00000000
+181fa263c:     	b.ne	0x181fa2668 <_approximateMonotonicCube+0x608>
+181fa2640:     	fcmp	d6, d12
+181fa2644:     	b.ne	0x181fa2668 <_approximateMonotonicCube+0x608>
+181fa2648:     	fcmp	d10, d2
+181fa264c:     	b.ne	0x181fa2668 <_approximateMonotonicCube+0x608>
+181fa2650:     	fcmp	d11, d3
+181fa2654:     	b.ne	0x181fa2668 <_approximateMonotonicCube+0x608>
+181fa2658:     	fcmp	d31, d4
+181fa265c:     	b.ne	0x181fa2668 <_approximateMonotonicCube+0x608>
+181fa2660:     	fcmp	d15, d5
+181fa2664:     	b.eq	0x181fa26a4 <_approximateMonotonicCube+0x644>
+181fa2668:     	mov	x0, x19
+181fa266c:     	mov.16b	v0, v9
+181fa2670:     	mov.16b	v1, v8
+181fa2674:     	mov.16b	v6, v12
+181fa2678:     	mov.16b	v7, v13
+181fa267c:     	mov	x1, x20
+181fa2680:     	str	q15, [sp, #0x60]
+181fa2684:     	bl	0x181fa2060 <_approximateMonotonicCube>
+181fa2688:     	fmov	d7, #2.00000000
+181fa268c:     	ldr	q15, [sp, #0x60]
+181fa2690:     	ldr	q31, [sp, #0x80]
+181fa2694:     	fmov	d27, #0.25000000
+181fa2698:     	fmov	d26, #0.50000000
+181fa269c:     	fmov	d25, #-2.00000000
+181fa26a0:     	ldp	q6, q30, [sp, #0x20]
+181fa26a4:     	fmadd	d0, d31, d7, d10
+181fa26a8:     	fadd	d0, d6, d0
+181fa26ac:     	fmul	d0, d0, d27
+181fa26b0:     	fadd	d1, d6, d31
+181fa26b4:     	fmul	d1, d1, d26
+181fa26b8:     	ldp	d3, d2, [sp, #0x50]
+181fa26bc:     	fadd	d2, d30, d2
+181fa26c0:     	fmul	d2, d2, d27
+181fa26c4:     	fmul	d3, d3, d26
+181fa26c8:     	fcmp	d15, d3
+181fa26cc:     	b.ne	0x181fa2700 <_approximateMonotonicCube+0x6a0>
+181fa26d0:     	fcmp	d31, d1
+181fa26d4:     	fmov	d24, #6.00000000
+181fa26d8:     	b.ne	0x181fa2704 <_approximateMonotonicCube+0x6a4>
+181fa26dc:     	fcmp	d11, d2
+181fa26e0:     	b.ne	0x181fa2704 <_approximateMonotonicCube+0x6a4>
+181fa26e4:     	fcmp	d10, d0
+181fa26e8:     	b.ne	0x181fa2704 <_approximateMonotonicCube+0x6a4>
+181fa26ec:     	fcmp	d9, d12
+181fa26f0:     	b.ne	0x181fa2704 <_approximateMonotonicCube+0x6a4>
+181fa26f4:     	fcmp	d8, d13
+181fa26f8:     	b.eq	0x181fa28c0 <_approximateMonotonicCube+0x860>
+181fa26fc:     	b	0x181fa2704 <_approximateMonotonicCube+0x6a4>
+181fa2700:     	fmov	d24, #6.00000000
+181fa2704:     	add	w20, w20, #0x1
+181fa2708:     	mov.16b	v15, v3
+181fa270c:     	mov.16b	v31, v1
+181fa2710:     	mov.16b	v11, v2
+181fa2714:     	mov.16b	v10, v0
+181fa2718:     	mov.16b	v8, v13
+181fa271c:     	mov.16b	v9, v12
+181fa2720:     	cmp	w20, #0x1f6
+181fa2724:     	b.ne	0x181fa2114 <_approximateMonotonicCube+0xb4>
+181fa2728:     	b	0x181fa28c0 <_approximateMonotonicCube+0x860>
+181fa272c:     	fcmp	d9, d6
+181fa2730:     	b.ne	0x181fa273c <_approximateMonotonicCube+0x6dc>
+181fa2734:     	fcmp	d8, d30
+181fa2738:     	b.eq	0x181fa28c0 <_approximateMonotonicCube+0x860>
+181fa273c:     	fminnm	d16, d9, d6
+181fa2740:     	fmaxnm	d7, d9, d6
+181fa2744:     	movi.2d	v2, #0000000000000000
+181fa2748:     	fcmp	d6, d9
+181fa274c:     	fsub	d0, d30, d8
+181fa2750:     	fsub	d4, d6, d9
+181fa2754:     	fdiv	d0, d0, d4
+181fa2758:     	fcsel	d3, d2, d0, eq
+181fa275c:     	fcmp	d16, d7
+181fa2760:     	b.eq	0x181fa27ac <_approximateMonotonicCube+0x74c>
+181fa2764:     	fsub	d0, d6, d16
+181fa2768:     	fmsub	d5, d3, d0, d30
+181fa276c:     	fcvt	s0, d16
+181fa2770:     	fcvt	s1, d7
+181fa2774:     	fcmp	d4, #0.0
+181fa2778:     	fmov	d4, #-1.00000000
+181fa277c:     	fcsel	d2, d4, d2, mi
+181fa2780:     	fmov	d4, #1.00000000
+181fa2784:     	fcsel	d2, d4, d2, hi
+181fa2788:     	fcvt	s2, d2
+181fa278c:     	fcvt	s4, d3
+181fa2790:     	fcvt	s5, d5
+181fa2794:     	movi.2d	v3, #0000000000000000
+181fa2798:     	mov	x0, x19
+181fa279c:     	stp	q16, q7, [sp, #0x70]
+181fa27a0:     	bl	0x181fa28f4 <_add_quadratic>
+181fa27a4:     	ldp	q16, q7, [sp, #0x70]
+181fa27a8:     	ldr	q30, [sp, #0x30]
+181fa27ac:     	fminnm	d0, d8, d30
+181fa27b0:     	ldur	q1, [x19, #0x28]
+181fa27b4:     	mov.d	v16[1], v0[0]
+181fa27b8:     	fminnm.2d	v0, v1, v16
+181fa27bc:     	fcvtn	v0.2s, v0.2d
+181fa27c0:     	fcvtl	v0.2d, v0.2s
+181fa27c4:     	stur	q0, [x19, #0x28]
+181fa27c8:     	fmaxnm	d0, d8, d30
+181fa27cc:     	ldur	q1, [x19, #0x38]
+181fa27d0:     	mov.d	v7[1], v0[0]
+181fa27d4:     	fmaxnm.2d	v0, v1, v7
+181fa27d8:     	fcvtn	v0.2s, v0.2d
+181fa27dc:     	fcvtl	v0.2d, v0.2s
+181fa27e0:     	stur	q0, [x19, #0x38]
+181fa27e4:     	b	0x181fa28c0 <_approximateMonotonicCube+0x860>
+181fa27e8:     	fsub	d3, d6, d9
+181fa27ec:     	fdiv	d0, d2, d12
+181fa27f0:     	fcmp	d0, d9
+181fa27f4:     	fccmp	d0, d6, #0x0, gt
+181fa27f8:     	ldr	d16, [sp, #0x18]
+181fa27fc:     	b.mi	0x181fa2810 <_approximateMonotonicCube+0x7b0>
+181fa2800:     	fcmp	d0, d6
+181fa2804:     	fccmp	d0, d9, #0x0, gt
+181fa2808:     	mov.16b	v1, v8
+181fa280c:     	b.pl	0x181fa281c <_approximateMonotonicCube+0x7bc>
+181fa2810:     	fmov	d1, #0.50000000
+181fa2814:     	fmul	d0, d0, d1
+181fa2818:     	fmadd	d1, d0, d16, d7
+181fa281c:     	fminnm	d10, d9, d6
+181fa2820:     	fmaxnm	d9, d9, d6
+181fa2824:     	fminnm	d0, d8, d30
+181fa2828:     	fminnm	d11, d0, d1
+181fa282c:     	fmaxnm	d0, d8, d30
+181fa2830:     	fmaxnm	d8, d0, d1
+181fa2834:     	fcvt	s0, d10
+181fa2838:     	fcvt	s1, d9
+181fa283c:     	fcmp	d3, #0.0
+181fa2840:     	movi.2d	v2, #0000000000000000
+181fa2844:     	fmov	d3, #-1.00000000
+181fa2848:     	fcsel	d2, d3, d2, mi
+181fa284c:     	fmov	d3, #1.00000000
+181fa2850:     	fcsel	d2, d3, d2, hi
+181fa2854:     	fcvt	s2, d2
+181fa2858:     	fcvt	s3, d12
+181fa285c:     	fadd	d4, d12, d12
+181fa2860:     	fmadd	d4, d4, d10, d16
+181fa2864:     	fcvt	s4, d4
+181fa2868:     	fmul	d5, d10, d12
+181fa286c:     	fmadd	d5, d5, d10, d7
+181fa2870:     	fmadd	d5, d16, d10, d5
+181fa2874:     	fcvt	s5, d5
+181fa2878:     	mov	x0, x19
+181fa287c:     	bl	0x181fa28f4 <_add_quadratic>
+181fa2880:     	ldp	d0, d1, [x19, #0x28]
+181fa2884:     	fminnm	d0, d0, d10
+181fa2888:     	fcvt	s0, d0
+181fa288c:     	fcvt	d0, s0
+181fa2890:     	str	d0, [x19, #0x28]
+181fa2894:     	fminnm	d0, d1, d11
+181fa2898:     	ldp	d1, d2, [x19, #0x38]
+181fa289c:     	fmaxnm	d1, d1, d9
+181fa28a0:     	mov.d	v0[1], v1[0]
+181fa28a4:     	fcvtn	v0.2s, v0.2d
+181fa28a8:     	fcvtl	v0.2d, v0.2s
+181fa28ac:     	str	q0, [x19, #0x30]
+181fa28b0:     	fmaxnm	d0, d2, d8
+181fa28b4:     	fcvt	s0, d0
+181fa28b8:     	fcvt	d0, s0
+181fa28bc:     	str	d0, [x19, #0x40]
+181fa28c0:     	ldp	x29, x30, [sp, #0x130]
+181fa28c4:     	ldp	x20, x19, [sp, #0x120]
+181fa28c8:     	ldp	x22, x21, [sp, #0x110]
+181fa28cc:     	ldp	x24, x23, [sp, #0x100]
+181fa28d0:     	ldp	x26, x25, [sp, #0xf0]
+181fa28d4:     	ldp	x28, x27, [sp, #0xe0]
+181fa28d8:     	ldp	d9, d8, [sp, #0xd0]
+181fa28dc:     	ldp	d11, d10, [sp, #0xc0]
+181fa28e0:     	ldp	d13, d12, [sp, #0xb0]
+181fa28e4:     	ldp	d15, d14, [sp, #0xa0]
+181fa28e8:     	add	sp, sp, #0x140
+181fa28ec:     	autibsp
+181fa28f0:     	ret
+
+== 26B118 disassembly (extracted Binaries/CoreGraphics) ==
+0000000181fa2194 <_approximateMonotonicCube>:
+181fa2194:     	cmp	w1, #0x1f4
+181fa2198:     	b.gt	0x181fa2a24 <_approximateMonotonicCube+0x890>
+181fa219c:     	pacibsp
+181fa21a0:     	sub	sp, sp, #0x140
+181fa21a4:     	stp	d15, d14, [sp, #0xa0]
+181fa21a8:     	stp	d13, d12, [sp, #0xb0]
+181fa21ac:     	stp	d11, d10, [sp, #0xc0]
+181fa21b0:     	stp	d9, d8, [sp, #0xd0]
+181fa21b4:     	stp	x28, x27, [sp, #0xe0]
+181fa21b8:     	stp	x26, x25, [sp, #0xf0]
+181fa21bc:     	stp	x24, x23, [sp, #0x100]
+181fa21c0:     	stp	x22, x21, [sp, #0x110]
+181fa21c4:     	stp	x20, x19, [sp, #0x120]
+181fa21c8:     	stp	x29, x30, [sp, #0x130]
+181fa21cc:     	add	x29, sp, #0x130
+181fa21d0:     	mov.16b	v30, v7
+181fa21d4:     	mov.16b	v15, v5
+181fa21d8:     	mov.16b	v31, v4
+181fa21dc:     	mov.16b	v11, v3
+181fa21e0:     	mov.16b	v10, v2
+181fa21e4:     	mov.16b	v8, v1
+181fa21e8:     	mov.16b	v9, v0
+181fa21ec:     	mov	x19, x0
+181fa21f0:     	fmul	d0, d6, d6
+181fa21f4:     	str	q0, [sp]
+181fa21f8:     	add	w20, w1, #0x1
+181fa21fc:     	fmov	d25, #-2.00000000
+181fa2200:     	mov	x8, #0x404e000000000000 ; =4633641066610819072
+181fa2204:     	str	x8, [sp, #0x70]
+181fa2208:     	fmov	d26, #0.50000000
+181fa220c:     	fmov	d7, #2.00000000
+181fa2210:     	fmov	d27, #0.25000000
+181fa2214:     	fmov	d14, #3.00000000
+181fa2218:     	adrp	x21, 0x18261e000 <_type_layout_string So12CGContextRefa12CoreGraphicsE13AuxiliaryInfoV+0x78>
+181fa221c:     	adrp	x22, 0x18261e000 <_type_layout_string So12CGContextRefa12CoreGraphicsE13AuxiliaryInfoV+0x78>
+181fa2220:     	adrp	x23, 0x18261e000 <_type_layout_string So12CGContextRefa12CoreGraphicsE13AuxiliaryInfoV+0x78>
+181fa2224:     	adrp	x24, 0x18261e000 <_type_layout_string So12CGContextRefa12CoreGraphicsE13AuxiliaryInfoV+0x78>
+181fa2228:     	fmov	d24, #6.00000000
+181fa222c:     	adrp	x25, 0x18261e000 <_type_layout_string So12CGContextRefa12CoreGraphicsE13AuxiliaryInfoV+0x78>
+181fa2230:     	adrp	x26, 0x18261e000 <_type_layout_string So12CGContextRefa12CoreGraphicsE13AuxiliaryInfoV+0x78>
+181fa2234:     	adrp	x28, 0x18261e000 <_type_layout_string So12CGContextRefa12CoreGraphicsE13AuxiliaryInfoV+0x78>
+181fa2238:     	mov	x27, #-0x6666666666666667 ; =-7378697629483820647
+181fa223c:     	movk	x27, #0x999a
+181fa2240:     	movk	x27, #0x3fa9, lsl #48
+181fa2244:     	stp	q6, q30, [sp, #0x20]
+181fa2248:     	ldr	s3, [x19, #0x48]
+181fa224c:     	fmul	s0, s3, s3
+181fa2250:     	fcvt	d0, s0
+181fa2254:     	fmadd	d1, d10, d25, d9
+181fa2258:     	fadd	d1, d1, d31
+181fa225c:     	fmadd	d2, d11, d25, d8
+181fa2260:     	fadd	d2, d2, d15
+181fa2264:     	fmul	d2, d2, d2
+181fa2268:     	fmadd	d1, d1, d1, d2
+181fa226c:     	fcmp	d1, d0
+181fa2270:     	fmadd	d1, d31, d25, d10
+181fa2274:     	fadd	d1, d6, d1
+181fa2278:     	fmadd	d2, d15, d25, d11
+181fa227c:     	fadd	d2, d30, d2
+181fa2280:     	fmul	d2, d2, d2
+181fa2284:     	fmadd	d1, d1, d1, d2
+181fa2288:     	fccmp	d1, d0, #0x2, ls
+181fa228c:     	b.ls	0x181fa2860 <_approximateMonotonicCube+0x6cc>
+181fa2290:     	fabd	d0, d6, d9
+181fa2294:     	fabd	d1, d30, d8
+181fa2298:     	fadd	d0, d0, d1
+181fa229c:     	ldr	d1, [sp, #0x70]
+181fa22a0:     	fcmp	d0, d1
+181fa22a4:     	b.le	0x181fa23a4 <_approximateMonotonicCube+0x210>
+181fa22a8:     	fadd	d0, d9, d10
+181fa22ac:     	fmul	d2, d0, d26
+181fa22b0:     	fmadd	d0, d10, d7, d9
+181fa22b4:     	fadd	d0, d0, d31
+181fa22b8:     	fmul	d4, d0, d27
+181fa22bc:     	fmadd	d0, d10, d14, d9
+181fa22c0:     	fmadd	d0, d31, d14, d0
+181fa22c4:     	fadd	d0, d6, d0
+181fa22c8:     	fmov	d1, #0.12500000
+181fa22cc:     	fmul	d12, d0, d1
+181fa22d0:     	fadd	d0, d8, d11
+181fa22d4:     	fmul	d3, d0, d26
+181fa22d8:     	fmadd	d0, d11, d7, d8
+181fa22dc:     	fadd	d0, d0, d15
+181fa22e0:     	fmul	d5, d0, d27
+181fa22e4:     	fmadd	d0, d11, d14, d8
+181fa22e8:     	fmadd	d0, d15, d14, d0
+181fa22ec:     	fadd	d0, d30, d0
+181fa22f0:     	fmul	d13, d0, d1
+181fa22f4:     	fcmp	d30, d13
+181fa22f8:     	fccmp	d6, d12, #0x0, eq
+181fa22fc:     	fccmp	d10, d2, #0x0, eq
+181fa2300:     	fccmp	d11, d3, #0x0, eq
+181fa2304:     	fccmp	d31, d4, #0x0, eq
+181fa2308:     	fccmp	d15, d5, #0x0, eq
+181fa230c:     	b.eq	0x181fa2354 <_approximateMonotonicCube+0x1c0>
+181fa2310:     	mov	x0, x19
+181fa2314:     	mov.16b	v0, v9
+181fa2318:     	mov.16b	v1, v8
+181fa231c:     	mov.16b	v6, v12
+181fa2320:     	mov.16b	v7, v13
+181fa2324:     	mov	x1, x20
+181fa2328:     	str	q31, [sp, #0x80]
+181fa232c:     	str	q15, [sp, #0x60]
+181fa2330:     	bl	0x181fa2194 <_approximateMonotonicCube>
+181fa2334:     	fmov	d7, #2.00000000
+181fa2338:     	ldr	q15, [sp, #0x60]
+181fa233c:     	ldr	q31, [sp, #0x80]
+181fa2340:     	fmov	d24, #6.00000000
+181fa2344:     	fmov	d27, #0.25000000
+181fa2348:     	fmov	d26, #0.50000000
+181fa234c:     	fmov	d25, #-2.00000000
+181fa2350:     	ldp	q6, q30, [sp, #0x20]
+181fa2354:     	fmadd	d0, d31, d7, d10
+181fa2358:     	fadd	d0, d6, d0
+181fa235c:     	fmul	d0, d0, d27
+181fa2360:     	fadd	d1, d6, d31
+181fa2364:     	fmul	d1, d1, d26
+181fa2368:     	fmadd	d2, d15, d7, d11
+181fa236c:     	fadd	d2, d30, d2
+181fa2370:     	fmul	d2, d2, d27
+181fa2374:     	fadd	d3, d30, d15
+181fa2378:     	fmul	d3, d3, d26
+181fa237c:     	fcmp	d15, d3
+181fa2380:     	b.ne	0x181fa2838 <_approximateMonotonicCube+0x6a4>
+181fa2384:     	fcmp	d31, d1
+181fa2388:     	b.ne	0x181fa2838 <_approximateMonotonicCube+0x6a4>
+181fa238c:     	fcmp	d11, d2
+181fa2390:     	fccmp	d10, d0, #0x0, eq
+181fa2394:     	fccmp	d9, d12, #0x0, eq
+181fa2398:     	fccmp	d8, d13, #0x0, eq
+181fa239c:     	b.eq	0x181fa29f4 <_approximateMonotonicCube+0x860>
+181fa23a0:     	b	0x181fa2838 <_approximateMonotonicCube+0x6a4>
+181fa23a4:     	fsub	d0, d9, d6
+181fa23a8:     	fmov	d1, #1.00000000
+181fa23ac:     	fdiv	d1, d1, d0
+181fa23b0:     	fmadd	d0, d15, d7, d11
+181fa23b4:     	fmov	d28, #-3.00000000
+181fa23b8:     	str	d0, [sp, #0x58]
+181fa23bc:     	fmadd	d0, d8, d28, d0
+181fa23c0:     	fadd	d2, d30, d15
+181fa23c4:     	str	d2, [sp, #0x50]
+181fa23c8:     	fmadd	d2, d8, d25, d2
+181fa23cc:     	fnmul	d2, d2, d10
+181fa23d0:     	fmadd	d0, d6, d0, d2
+181fa23d4:     	fmadd	d2, d11, d7, d15
+181fa23d8:     	fmadd	d2, d30, d28, d2
+181fa23dc:     	fmsub	d2, d9, d2, d0
+181fa23e0:     	fadd	d0, d8, d11
+181fa23e4:     	str	d0, [sp, #0x60]
+181fa23e8:     	fmadd	d4, d30, d25, d0
+181fa23ec:     	fmadd	d2, d31, d4, d2
+181fa23f0:     	ldr	d4, [x21, #0x1a0]
+181fa23f4:     	fmul	d2, d2, d4
+181fa23f8:     	fmul	d2, d1, d2
+181fa23fc:     	fmul	d2, d1, d2
+181fa2400:     	fmul	d12, d1, d2
+181fa2404:     	fmul	d2, d9, d9
+181fa2408:     	fnmsub	d4, d6, d6, d2
+181fa240c:     	fmadd	d4, d12, d4, d8
+181fa2410:     	fsub	d4, d4, d30
+181fa2414:     	fmul	d1, d1, d4
+181fa2418:     	fmadd	d5, d12, d9, d1
+181fa241c:     	fmadd	d4, d9, d7, d10
+181fa2420:     	ldr	d7, [x22, #0x1a8]
+181fa2424:     	fmul	d4, d4, d7
+181fa2428:     	fmov	d29, #4.00000000
+181fa242c:     	fmov	d0, #2.00000000
+181fa2430:     	fmul	d16, d10, d29
+181fa2434:     	fmadd	d16, d9, d29, d16
+181fa2438:     	fadd	d16, d16, d31
+181fa243c:     	ldr	d18, [x23, #0x1b0]
+181fa2440:     	fmul	d16, d16, d18
+181fa2444:     	fmov	d22, #12.00000000
+181fa2448:     	fmul	d20, d10, d22
+181fa244c:     	fmov	d13, #8.00000000
+181fa2450:     	fmadd	d17, d9, d13, d20
+181fa2454:     	fmadd	d17, d31, d24, d17
+181fa2458:     	fadd	d19, d6, d17
+181fa245c:     	ldr	d17, [x24, #0x1b8]
+181fa2460:     	fmul	d23, d19, d17
+181fa2464:     	fmadd	d19, d8, d0, d11
+181fa2468:     	fmul	d19, d19, d7
+181fa246c:     	fmul	d7, d11, d29
+181fa2470:     	fmadd	d7, d8, d29, d7
+181fa2474:     	fadd	d7, d7, d15
+181fa2478:     	fmul	d18, d7, d18
+181fa247c:     	fmul	d22, d11, d22
+181fa2480:     	fmadd	d7, d8, d13, d22
+181fa2484:     	fmadd	d7, d15, d24, d7
+181fa2488:     	fadd	d7, d30, d7
+181fa248c:     	fmul	d21, d7, d17
+181fa2490:     	fmul	d7, d18, d24
+181fa2494:     	fmov	d0, #10.00000000
+181fa2498:     	fmadd	d7, d21, d0, d7
+181fa249c:     	fmadd	d7, d19, d14, d7
+181fa24a0:     	fadd	d7, d8, d7
+181fa24a4:     	str	q31, [sp, #0x80]
+181fa24a8:     	fmov	d31, #3.00000000
+181fa24ac:     	fmov	d14, #6.00000000
+181fa24b0:     	fmul	d24, d19, d14
+181fa24b4:     	fmadd	d24, d8, d0, d24
+181fa24b8:     	fmadd	d24, d18, d31, d24
+181fa24bc:     	fadd	d24, d24, d21
+181fa24c0:     	fnmul	d24, d24, d9
+181fa24c4:     	fmadd	d24, d23, d7, d24
+181fa24c8:     	str	d5, [sp, #0x48]
+181fa24cc:     	fmsub	d7, d9, d5, d8
+181fa24d0:     	fmov	d5, #2.00000000
+181fa24d4:     	fmul	d4, d4, d31
+181fa24d8:     	ldr	q31, [sp, #0x80]
+181fa24dc:     	fnmsub	d18, d8, d5, d18
+181fa24e0:     	fsub	d18, d18, d21
+181fa24e4:     	fmadd	d4, d4, d18, d24
+181fa24e8:     	fnmsub	d18, d21, d5, d19
+181fa24ec:     	fsub	d18, d18, d8
+181fa24f0:     	fmul	d16, d16, d28
+181fa24f4:     	fmadd	d4, d16, d18, d4
+181fa24f8:     	ldr	d16, [x25, #0x1c0]
+181fa24fc:     	fmul	d18, d4, d16
+181fa2500:     	fmul	d16, d23, d23
+181fa2504:     	fnmul	d4, d9, d2
+181fa2508:     	fmadd	d19, d16, d23, d4
+181fa250c:     	ldr	d4, [x26, #0x1c8]
+181fa2510:     	fmul	d4, d12, d4
+181fa2514:     	fmadd	d18, d4, d19, d18
+181fa2518:     	fnmsub	d19, d23, d23, d2
+181fa251c:     	fmov	d0, #-0.50000000
+181fa2520:     	str	d1, [sp, #0x18]
+181fa2524:     	fmul	d2, d1, d0
+181fa2528:     	fmadd	d18, d2, d19, d18
+181fa252c:     	fsub	d19, d23, d9
+181fa2530:     	fmsub	d18, d7, d19, d18
+181fa2534:     	fsub	d24, d21, d8
+181fa2538:     	fmul	d24, d24, d24
+181fa253c:     	fmadd	d19, d19, d19, d24
+181fa2540:     	fsqrt	d19, d19
+181fa2544:     	fdiv	d18, d18, d19
+181fa2548:     	fabs	d18, d18
+181fa254c:     	fcvt	d3, s3
+181fa2550:     	fcmp	d18, d3
+181fa2554:     	b.gt	0x181fa2718 <_approximateMonotonicCube+0x584>
+181fa2558:     	fmul	d18, d10, d14
+181fa255c:     	fadd	d18, d9, d18
+181fa2560:     	fmov	d1, #12.00000000
+181fa2564:     	fmadd	d18, d31, d1, d18
+181fa2568:     	fmadd	d18, d6, d13, d18
+181fa256c:     	fmul	d18, d18, d17
+181fa2570:     	fmul	d19, d18, d18
+181fa2574:     	fmadd	d24, d15, d29, d11
+181fa2578:     	fmadd	d24, d30, d29, d24
+181fa257c:     	fmul	d25, d11, d14
+181fa2580:     	fadd	d25, d8, d25
+181fa2584:     	fmadd	d25, d15, d1, d25
+181fa2588:     	fmadd	d25, d30, d13, d25
+181fa258c:     	fmul	d17, d25, d17
+181fa2590:     	fmadd	d26, d31, d29, d10
+181fa2594:     	fmadd	d22, d8, d29, d22
+181fa2598:     	fmov	d0, #9.00000000
+181fa259c:     	fmadd	d22, d15, d0, d22
+181fa25a0:     	fmadd	d22, d30, d5, d22
+181fa25a4:     	fmadd	d20, d9, d29, d20
+181fa25a8:     	fmadd	d27, d31, d0, d20
+181fa25ac:     	fmul	d20, d11, d0
+181fa25b0:     	fmadd	d20, d8, d5, d20
+181fa25b4:     	fmadd	d28, d15, d1, d20
+181fa25b8:     	mov.d	v24[1], v22[0]
+181fa25bc:     	adrp	x8, 0x18261e000 <_type_layout_string So12CGContextRefa12CoreGraphicsE13AuxiliaryInfoV+0x78>
+181fa25c0:     	ldr	q29, [x8, #0xc70]
+181fa25c4:     	fmul.2d	v22, v24, v29
+181fa25c8:     	mov.16b	v20, v6
+181fa25cc:     	mov.d	v20[1], v18[0]
+181fa25d0:     	mov.d	v18[1], v23[0]
+181fa25d4:     	adrp	x8, 0x18261e000 <_type_layout_string So12CGContextRefa12CoreGraphicsE13AuxiliaryInfoV+0x78>
+181fa25d8:     	ldr	q24, [x8, #0xc80]
+181fa25dc:     	adrp	x8, 0x18261e000 <_type_layout_string So12CGContextRefa12CoreGraphicsE13AuxiliaryInfoV+0x78>
+181fa25e0:     	ldr	q25, [x8, #0xc90]
+181fa25e4:     	mov.16b	v23, v30
+181fa25e8:     	mov.d	v23[1], v17[0]
+181fa25ec:     	mov.d	v17[1], v21[0]
+181fa25f0:     	mov.d	v26[1], v27[0]
+181fa25f4:     	ldr	q21, [x28, #0xca0]
+181fa25f8:     	fmla.2d	v26, v21, v6[0]
+181fa25fc:     	fmul.2d	v21, v26, v29
+181fa2600:     	mov.16b	v26, v15
+181fa2604:     	mov.d	v26[1], v28[0]
+181fa2608:     	fmla.2d	v26, v24, v30[0]
+181fa260c:     	fmul.2d	v26, v26, v25
+181fa2610:     	fmov.2d	v27, #6.00000000
+181fa2614:     	fmul.2d	v28, v26, v27
+181fa2618:     	fmov.2d	v29, #10.00000000
+181fa261c:     	fmla.2d	v28, v29, v23
+181fa2620:     	fmul.2d	v27, v22, v27
+181fa2624:     	fmla.2d	v27, v29, v17
+181fa2628:     	fmov.2d	v29, #3.00000000
+181fa262c:     	fmul.2d	v21, v21, v29
+181fa2630:     	fmla.2d	v28, v29, v22
+181fa2634:     	fmla.2d	v27, v29, v26
+181fa2638:     	fadd.2d	v28, v17, v28
+181fa263c:     	fadd.2d	v27, v23, v27
+181fa2640:     	fneg.2d	v27, v27
+181fa2644:     	fmul.2d	v27, v18, v27
+181fa2648:     	fmla.2d	v27, v28, v20
+181fa264c:     	fmov.2d	v28, #2.00000000
+181fa2650:     	fneg.2d	v26, v26
+181fa2654:     	fmla.2d	v26, v28, v17
+181fa2658:     	fsub.2d	v26, v26, v23
+181fa265c:     	fmla.2d	v27, v26, v21
+181fa2660:     	fmul	d21, d10, d0
+181fa2664:     	fmadd	d21, d9, d5, d21
+181fa2668:     	fmadd	d21, d31, d1, d21
+181fa266c:     	mov.16b	v26, v31
+181fa2670:     	mov.d	v26[1], v21[0]
+181fa2674:     	fmla.2d	v26, v24, v6[0]
+181fa2678:     	fmul.2d	v21, v26, v25
+181fa267c:     	fmov	d26, #0.50000000
+181fa2680:     	fmov	d25, #-2.00000000
+181fa2684:     	fmov.2d	v24, #-3.00000000
+181fa2688:     	fmul.2d	v21, v21, v24
+181fa268c:     	fneg.2d	v22, v22
+181fa2690:     	fmla.2d	v22, v28, v23
+181fa2694:     	fsub.2d	v22, v22, v17
+181fa2698:     	fmla.2d	v27, v22, v21
+181fa269c:     	ldr	q21, [sp]
+181fa26a0:     	mov.d	v21[1], v19[0]
+181fa26a4:     	mov.d	v19[1], v16[0]
+181fa26a8:     	fneg.2d	v16, v18
+181fa26ac:     	fmul.2d	v16, v19, v16
+181fa26b0:     	fmla.2d	v16, v20, v21
+181fa26b4:     	dup.2d	v21, x27
+181fa26b8:     	fmul.2d	v21, v27, v21
+181fa26bc:     	fmov	d27, #0.25000000
+181fa26c0:     	fmla.2d	v21, v16, v4[0]
+181fa26c4:     	fneg	d4, d9
+181fa26c8:     	ldr	d0, [sp, #0x48]
+181fa26cc:     	fnmadd	d1, d4, d0, d8
+181fa26d0:     	fsub.2d	v4, v20, v18
+181fa26d4:     	fneg.2d	v16, v19
+181fa26d8:     	fmla.2d	v16, v20, v20
+181fa26dc:     	fmla.2d	v21, v16, v2[0]
+181fa26e0:     	fmla.2d	v21, v4, v1[0]
+181fa26e4:     	fsub.2d	v1, v23, v17
+181fa26e8:     	fmul.2d	v1, v1, v1
+181fa26ec:     	fmla.2d	v1, v4, v4
+181fa26f0:     	fsqrt.2d	v1, v1
+181fa26f4:     	fdiv.2d	v1, v21, v1
+181fa26f8:     	fabs.2d	v1, v1
+181fa26fc:     	dup.2d	v3, v3[0]
+181fa2700:     	fcmgt.2d	v1, v1, v3
+181fa2704:     	xtn.2s	v1, v1
+181fa2708:     	mov.s	w8, v1[1]
+181fa270c:     	fmov	w9, s1
+181fa2710:     	orr	w8, w8, w9
+181fa2714:     	tbz	w8, #0x0, 0x181fa291c <_approximateMonotonicCube+0x788>
+181fa2718:     	fadd	d1, d9, d10
+181fa271c:     	fmul	d2, d1, d26
+181fa2720:     	fmadd	d1, d10, d5, d9
+181fa2724:     	fadd	d1, d1, d31
+181fa2728:     	fmul	d4, d1, d27
+181fa272c:     	fmov	d14, #3.00000000
+181fa2730:     	fmadd	d1, d10, d14, d9
+181fa2734:     	fmadd	d1, d31, d14, d1
+181fa2738:     	fadd	d1, d6, d1
+181fa273c:     	fmov	d7, #0.12500000
+181fa2740:     	fmul	d12, d1, d7
+181fa2744:     	ldr	d0, [sp, #0x60]
+181fa2748:     	fmul	d3, d0, d26
+181fa274c:     	fmadd	d0, d11, d5, d8
+181fa2750:     	fadd	d0, d0, d15
+181fa2754:     	fmul	d5, d0, d27
+181fa2758:     	fmadd	d0, d11, d14, d8
+181fa275c:     	fmadd	d0, d15, d14, d0
+181fa2760:     	fadd	d0, d30, d0
+181fa2764:     	fmul	d13, d0, d7
+181fa2768:     	fcmp	d30, d13
+181fa276c:     	fmov	d7, #2.00000000
+181fa2770:     	b.ne	0x181fa279c <_approximateMonotonicCube+0x608>
+181fa2774:     	fcmp	d6, d12
+181fa2778:     	b.ne	0x181fa279c <_approximateMonotonicCube+0x608>
+181fa277c:     	fcmp	d10, d2
+181fa2780:     	b.ne	0x181fa279c <_approximateMonotonicCube+0x608>
+181fa2784:     	fcmp	d11, d3
+181fa2788:     	b.ne	0x181fa279c <_approximateMonotonicCube+0x608>
+181fa278c:     	fcmp	d31, d4
+181fa2790:     	b.ne	0x181fa279c <_approximateMonotonicCube+0x608>
+181fa2794:     	fcmp	d15, d5
+181fa2798:     	b.eq	0x181fa27d8 <_approximateMonotonicCube+0x644>
+181fa279c:     	mov	x0, x19
+181fa27a0:     	mov.16b	v0, v9
+181fa27a4:     	mov.16b	v1, v8
+181fa27a8:     	mov.16b	v6, v12
+181fa27ac:     	mov.16b	v7, v13
+181fa27b0:     	mov	x1, x20
+181fa27b4:     	str	q15, [sp, #0x60]
+181fa27b8:     	bl	0x181fa2194 <_approximateMonotonicCube>
+181fa27bc:     	fmov	d7, #2.00000000
+181fa27c0:     	ldr	q15, [sp, #0x60]
+181fa27c4:     	ldr	q31, [sp, #0x80]
+181fa27c8:     	fmov	d27, #0.25000000
+181fa27cc:     	fmov	d26, #0.50000000
+181fa27d0:     	fmov	d25, #-2.00000000
+181fa27d4:     	ldp	q6, q30, [sp, #0x20]
+181fa27d8:     	fmadd	d0, d31, d7, d10
+181fa27dc:     	fadd	d0, d6, d0
+181fa27e0:     	fmul	d0, d0, d27
+181fa27e4:     	fadd	d1, d6, d31
+181fa27e8:     	fmul	d1, d1, d26
+181fa27ec:     	ldp	d3, d2, [sp, #0x50]
+181fa27f0:     	fadd	d2, d30, d2
+181fa27f4:     	fmul	d2, d2, d27
+181fa27f8:     	fmul	d3, d3, d26
+181fa27fc:     	fcmp	d15, d3
+181fa2800:     	b.ne	0x181fa2834 <_approximateMonotonicCube+0x6a0>
+181fa2804:     	fcmp	d31, d1
+181fa2808:     	fmov	d24, #6.00000000
+181fa280c:     	b.ne	0x181fa2838 <_approximateMonotonicCube+0x6a4>
+181fa2810:     	fcmp	d11, d2
+181fa2814:     	b.ne	0x181fa2838 <_approximateMonotonicCube+0x6a4>
+181fa2818:     	fcmp	d10, d0
+181fa281c:     	b.ne	0x181fa2838 <_approximateMonotonicCube+0x6a4>
+181fa2820:     	fcmp	d9, d12
+181fa2824:     	b.ne	0x181fa2838 <_approximateMonotonicCube+0x6a4>
+181fa2828:     	fcmp	d8, d13
+181fa282c:     	b.eq	0x181fa29f4 <_approximateMonotonicCube+0x860>
+181fa2830:     	b	0x181fa2838 <_approximateMonotonicCube+0x6a4>
+181fa2834:     	fmov	d24, #6.00000000
+181fa2838:     	add	w20, w20, #0x1
+181fa283c:     	mov.16b	v15, v3
+181fa2840:     	mov.16b	v31, v1
+181fa2844:     	mov.16b	v11, v2
+181fa2848:     	mov.16b	v10, v0
+181fa284c:     	mov.16b	v8, v13
+181fa2850:     	mov.16b	v9, v12
+181fa2854:     	cmp	w20, #0x1f6
+181fa2858:     	b.ne	0x181fa2248 <_approximateMonotonicCube+0xb4>
+181fa285c:     	b	0x181fa29f4 <_approximateMonotonicCube+0x860>
+181fa2860:     	fcmp	d9, d6
+181fa2864:     	b.ne	0x181fa2870 <_approximateMonotonicCube+0x6dc>
+181fa2868:     	fcmp	d8, d30
+181fa286c:     	b.eq	0x181fa29f4 <_approximateMonotonicCube+0x860>
+181fa2870:     	fminnm	d16, d9, d6
+181fa2874:     	fmaxnm	d7, d9, d6
+181fa2878:     	movi.2d	v2, #0000000000000000
+181fa287c:     	fcmp	d6, d9
+181fa2880:     	fsub	d0, d30, d8
+181fa2884:     	fsub	d4, d6, d9
+181fa2888:     	fdiv	d0, d0, d4
+181fa288c:     	fcsel	d3, d2, d0, eq
+181fa2890:     	fcmp	d16, d7
+181fa2894:     	b.eq	0x181fa28e0 <_approximateMonotonicCube+0x74c>
+181fa2898:     	fsub	d0, d6, d16
+181fa289c:     	fmsub	d5, d3, d0, d30
+181fa28a0:     	fcvt	s0, d16
+181fa28a4:     	fcvt	s1, d7
+181fa28a8:     	fcmp	d4, #0.0
+181fa28ac:     	fmov	d4, #-1.00000000
+181fa28b0:     	fcsel	d2, d4, d2, mi
+181fa28b4:     	fmov	d4, #1.00000000
+181fa28b8:     	fcsel	d2, d4, d2, hi
+181fa28bc:     	fcvt	s2, d2
+181fa28c0:     	fcvt	s4, d3
+181fa28c4:     	fcvt	s5, d5
+181fa28c8:     	movi.2d	v3, #0000000000000000
+181fa28cc:     	mov	x0, x19
+181fa28d0:     	stp	q16, q7, [sp, #0x70]
+181fa28d4:     	bl	0x181fa2a28 <_add_quadratic>
+181fa28d8:     	ldp	q16, q7, [sp, #0x70]
+181fa28dc:     	ldr	q30, [sp, #0x30]
+181fa28e0:     	fminnm	d0, d8, d30
+181fa28e4:     	ldur	q1, [x19, #0x28]
+181fa28e8:     	mov.d	v16[1], v0[0]
+181fa28ec:     	fminnm.2d	v0, v1, v16
+181fa28f0:     	fcvtn	v0.2s, v0.2d
+181fa28f4:     	fcvtl	v0.2d, v0.2s
+181fa28f8:     	stur	q0, [x19, #0x28]
+181fa28fc:     	fmaxnm	d0, d8, d30
+181fa2900:     	ldur	q1, [x19, #0x38]
+181fa2904:     	mov.d	v7[1], v0[0]
+181fa2908:     	fmaxnm.2d	v0, v1, v7
+181fa290c:     	fcvtn	v0.2s, v0.2d
+181fa2910:     	fcvtl	v0.2d, v0.2s
+181fa2914:     	stur	q0, [x19, #0x38]
+181fa2918:     	b	0x181fa29f4 <_approximateMonotonicCube+0x860>
+181fa291c:     	fsub	d3, d6, d9
+181fa2920:     	fdiv	d0, d2, d12
+181fa2924:     	fcmp	d0, d9
+181fa2928:     	fccmp	d0, d6, #0x0, gt
+181fa292c:     	ldr	d16, [sp, #0x18]
+181fa2930:     	b.mi	0x181fa2944 <_approximateMonotonicCube+0x7b0>
+181fa2934:     	fcmp	d0, d6
+181fa2938:     	fccmp	d0, d9, #0x0, gt
+181fa293c:     	mov.16b	v1, v8
+181fa2940:     	b.pl	0x181fa2950 <_approximateMonotonicCube+0x7bc>
+181fa2944:     	fmov	d1, #0.50000000
+181fa2948:     	fmul	d0, d0, d1
+181fa294c:     	fmadd	d1, d0, d16, d7
+181fa2950:     	fminnm	d10, d9, d6
+181fa2954:     	fmaxnm	d9, d9, d6
+181fa2958:     	fminnm	d0, d8, d30
+181fa295c:     	fminnm	d11, d0, d1
+181fa2960:     	fmaxnm	d0, d8, d30
+181fa2964:     	fmaxnm	d8, d0, d1
+181fa2968:     	fcvt	s0, d10
+181fa296c:     	fcvt	s1, d9
+181fa2970:     	fcmp	d3, #0.0
+181fa2974:     	movi.2d	v2, #0000000000000000
+181fa2978:     	fmov	d3, #-1.00000000
+181fa297c:     	fcsel	d2, d3, d2, mi
+181fa2980:     	fmov	d3, #1.00000000
+181fa2984:     	fcsel	d2, d3, d2, hi
+181fa2988:     	fcvt	s2, d2
+181fa298c:     	fcvt	s3, d12
+181fa2990:     	fadd	d4, d12, d12
+181fa2994:     	fmadd	d4, d4, d10, d16
+181fa2998:     	fcvt	s4, d4
+181fa299c:     	fmul	d5, d10, d12
+181fa29a0:     	fmadd	d5, d5, d10, d7
+181fa29a4:     	fmadd	d5, d16, d10, d5
+181fa29a8:     	fcvt	s5, d5
+181fa29ac:     	mov	x0, x19
+181fa29b0:     	bl	0x181fa2a28 <_add_quadratic>
+181fa29b4:     	ldp	d0, d1, [x19, #0x28]
+181fa29b8:     	fminnm	d0, d0, d10
+181fa29bc:     	fcvt	s0, d0
+181fa29c0:     	fcvt	d0, s0
+181fa29c4:     	str	d0, [x19, #0x28]
+181fa29c8:     	fminnm	d0, d1, d11
+181fa29cc:     	ldp	d1, d2, [x19, #0x38]
+181fa29d0:     	fmaxnm	d1, d1, d9
+181fa29d4:     	mov.d	v0[1], v1[0]
+181fa29d8:     	fcvtn	v0.2s, v0.2d
+181fa29dc:     	fcvtl	v0.2d, v0.2s
+181fa29e0:     	str	q0, [x19, #0x30]
+181fa29e4:     	fmaxnm	d0, d2, d8
+181fa29e8:     	fcvt	s0, d0
+181fa29ec:     	fcvt	d0, s0
+181fa29f0:     	str	d0, [x19, #0x40]
+181fa29f4:     	ldp	x29, x30, [sp, #0x130]
+181fa29f8:     	ldp	x20, x19, [sp, #0x120]
+181fa29fc:     	ldp	x22, x21, [sp, #0x110]
+181fa2a00:     	ldp	x24, x23, [sp, #0x100]
+181fa2a04:     	ldp	x26, x25, [sp, #0xf0]
+181fa2a08:     	ldp	x28, x27, [sp, #0xe0]
+181fa2a0c:     	ldp	d9, d8, [sp, #0xd0]
+181fa2a10:     	ldp	d11, d10, [sp, #0xc0]
+181fa2a14:     	ldp	d13, d12, [sp, #0xb0]
+181fa2a18:     	ldp	d15, d14, [sp, #0xa0]
+181fa2a1c:     	add	sp, sp, #0x140
+181fa2a20:     	autibsp
+181fa2a24:     	ret

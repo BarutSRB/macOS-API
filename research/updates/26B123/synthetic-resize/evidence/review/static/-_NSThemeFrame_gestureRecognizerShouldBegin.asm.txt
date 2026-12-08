@@ -1,0 +1,46 @@
+
+/Users/barut/macOS-API-Research/snapshots/27.2-26B123-arm64e/Binaries/AppKit:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+000000018acadb5c <-[NSThemeFrame gestureRecognizerShouldBegin:]>:
+18acadb5c: f0316088    	adrp	x8, 0x1ed8c0000 <__MergedGlobals+0xc>
+18acadb60: b9842d08    	ldrsw	x8, [x8, #0x42c]
+18acadb64: 8b080008    	add	x8, x0, x8
+18acadb68: f9400108    	ldr	x8, [x8]
+18acadb6c: eb08005f    	cmp	x2, x8
+18acadb70: 54000300    	b.eq	0x18acadbd0 <-[NSThemeFrame gestureRecognizerShouldBegin:]+0x74>
+18acadb74: f0316088    	adrp	x8, 0x1ed8c0000 <__MergedGlobals+0xc>
+18acadb78: b9841508    	ldrsw	x8, [x8, #0x414]
+18acadb7c: 8b080008    	add	x8, x0, x8
+18acadb80: f9400108    	ldr	x8, [x8]
+18acadb84: eb08005f    	cmp	x2, x8
+18acadb88: 54000120    	b.eq	0x18acadbac <-[NSThemeFrame gestureRecognizerShouldBegin:]+0x50>
+18acadb8c: f0316088    	adrp	x8, 0x1ed8c0000 <__MergedGlobals+0xc>
+18acadb90: b9841908    	ldrsw	x8, [x8, #0x418]
+18acadb94: 8b080008    	add	x8, x0, x8
+18acadb98: f9400108    	ldr	x8, [x8]
+18acadb9c: eb08005f    	cmp	x2, x8
+18acadba0: 54000060    	b.eq	0x18acadbac <-[NSThemeFrame gestureRecognizerShouldBegin:]+0x50>
+18acadba4: 52800020    	mov	w0, #0x1                ; =1
+18acadba8: d65f03c0    	ret
+18acadbac: b0303b68    	adrp	x8, 0x1eb41a000 <_OBJC_IVAR_$_NSTableOverlappingColumnClipHelper._isClipping>
+18acadbb0: 912ed108    	add	x8, x8, #0xbb4
+18acadbb4: b9800108    	ldrsw	x8, [x8]
+18acadbb8: 8b080008    	add	x8, x0, x8
+18acadbbc: f9400100    	ldr	x0, [x8]
+18acadbc0: ca1e07d0    	eor	x16, x30, x30, lsl #1
+18acadbc4: b6f00050    	tbz	x16, #0x3e, 0x18acadbcc <-[NSThemeFrame gestureRecognizerShouldBegin:]+0x70>
+18acadbc8: d4388e20    	brk	#0xc471
+18acadbcc: 154e0d91    	b	0x190031210 [_shouldBeginResizeOrDragGestureRecognizer:] <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x448df10>
+18acadbd0: d503237f    	pacibsp
+18acadbd4: a9bf7bfd    	stp	x29, x30, [sp, #-0x10]!
+18acadbd8: 910003fd    	mov	x29, sp
+18acadbdc: aa0203e0    	mov	x0, x2
+18acadbe0: 954eda8c    	bl	0x190064610 [modifierFlags] <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c1310>
+18acadbe4: 52a00288    	mov	w8, #0x140000           ; =1310720
+18acadbe8: ea08001f    	tst	x0, x8
+18acadbec: 1a9f07e0    	cset	w0, ne
+18acadbf0: a8c17bfd    	ldp	x29, x30, [sp], #0x10
+18acadbf4: d50323ff    	autibsp
+18acadbf8: d65f03c0    	ret

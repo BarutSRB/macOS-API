@@ -1,0 +1,32 @@
+
+/Users/barut/macOS-API-Research/snapshots/27.2-26B123-arm64e/Binaries/AppKit:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+000000018b031edc <-[NSWindow(NSWindowResizing) _resizeNeedsMouseTrackingLoop]>:
+18b031edc: d503237f    	pacibsp
+18b031ee0: a9bf7bfd    	stp	x29, x30, [sp, #-0x10]!
+18b031ee4: 910003fd    	mov	x29, sp
+18b031ee8: b03020a8    	adrp	x8, 0x1eb446000 <_getSNSmartNameSuggestionsClientClass.softClass>
+18b031eec: 9136e908    	add	x8, x8, #0xdba
+18b031ef0: 08dffd08    	ldarb	w8, [x8]
+18b031ef4: 7100091f    	cmp	w8, #0x2
+18b031ef8: 54000180    	b.eq	0x18b031f28 <-[NSWindow(NSWindowResizing) _resizeNeedsMouseTrackingLoop]+0x4c>
+18b031efc: 34000068    	cbz	w8, 0x18b031f08 <-[NSWindow(NSWindowResizing) _resizeNeedsMouseTrackingLoop]+0x2c>
+18b031f00: 52800020    	mov	w0, #0x1                ; =1
+18b031f04: 1400000e    	b	0x18b031f3c <-[NSWindow(NSWindowResizing) _resizeNeedsMouseTrackingLoop]+0x60>
+18b031f08: 902bc620    	adrp	x0, 0x1e28f5000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1adae4251>
+18b031f0c: 91298000    	add	x0, x0, #0xa60
+18b031f10: b03020a2    	adrp	x2, 0x1eb446000 <_getSNSmartNameSuggestionsClientClass.softClass>
+18b031f14: 9136e842    	add	x2, x2, #0xdba
+18b031f18: 52800001    	mov	w1, #0x0                ; =0
+18b031f1c: d2800003    	mov	x3, #0x0                ; =0
+18b031f20: 97ce572e    	bl	0x18a3c7bd8 <__NSGetBoolAppConfig>
+18b031f24: 3707fee0    	tbnz	w0, #0x0, 0x18b031f00 <-[NSWindow(NSWindowResizing) _resizeNeedsMouseTrackingLoop]+0x24>
+18b031f28: 97ed7f34    	bl	0x18ab91bf8 <__NSApp_RunningAsAppKitTestHost>
+18b031f2c: 90302268    	adrp	x8, 0x1eb47d000 <_numberOfWindowsDoingConstraintVisualization+0x73c>
+18b031f30: 394ca108    	ldrb	w8, [x8, #0x328]
+18b031f34: 52000009    	eor	w9, w0, #0x1
+18b031f38: 0a080120    	and	w0, w9, w8
+18b031f3c: a8c17bfd    	ldp	x29, x30, [sp], #0x10
+18b031f40: d65f0fff    	retab

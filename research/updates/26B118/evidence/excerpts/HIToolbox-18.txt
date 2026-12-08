@@ -1,0 +1,94 @@
+image: HIToolbox
+old: _DraggingFormationIsList @ 0x18f0346ec size 88
+new: _DraggingFormationIsList @ 0x18f039744 size 80
+kind: code token_delta: 19
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -1,22 +1,20 @@
+-b9409408
+-37300128
+-37280088
+-79426008
+-7100151f
+-54000041
+-79426408
+-340000a8
+-93403d08
+-["B", ["SELF", 76]]
+-79426808
+-35ffffa8
+-1e631840
++d503237f
++6dbe23e9
++a9017bfd
++910043fd
++4ea31c68
++4ea21c49
++["BL", ["FN", "__ZL25ResolvedDraggingFormationP14OpaqueCoreDrag", 0]]
++b5000100
++1e681920
+ 1e611001
+ 1e612000
+ 1e66d000
+-1e60c460
++1e60c500
+ 52800048
+-9a885508
+-f1000d1f
++9a885500
++f1000c1f
+ 1a9f17e0
+-d65f03c0
++a9417bfd
++6cc223e9
++d65f0fff
+
+== 26B5112a disassembly (extracted Binaries/HIToolbox) ==
+000000018f0346ec <_DraggingFormationIsList>:
+18f0346ec:     	ldr	w8, [x0, #0x94]
+18f0346f0:     	tbnz	w8, #0x6, 0x18f034714 <_DraggingFormationIsList+0x28>
+18f0346f4:     	tbnz	w8, #0x5, 0x18f034704 <_DraggingFormationIsList+0x18>
+18f0346f8:     	ldrh	w8, [x0, #0x130]
+18f0346fc:     	cmp	w8, #0x5
+18f034700:     	b.ne	0x18f034708 <_DraggingFormationIsList+0x1c>
+18f034704:     	ldrh	w8, [x0, #0x132]
+18f034708:     	cbz	w8, 0x18f03471c <_DraggingFormationIsList+0x30>
+18f03470c:     	sxth	x8, w8
+18f034710:     	b	0x18f034738 <_DraggingFormationIsList+0x4c>
+18f034714:     	ldrh	w8, [x0, #0x134]
+18f034718:     	cbnz	w8, 0x18f03470c <_DraggingFormationIsList+0x20>
+18f03471c:     	fdiv	d0, d2, d3
+18f034720:     	fmov	d1, #3.00000000
+18f034724:     	fcmp	d0, d1
+18f034728:     	fmov	d0, #22.00000000
+18f03472c:     	fccmp	d3, d0, #0x0, gt
+18f034730:     	mov	w8, #0x2                ; =2
+18f034734:     	cinc	x8, x8, mi
+18f034738:     	cmp	x8, #0x3
+18f03473c:     	cset	w0, eq
+18f034740:     	ret
+
+== 26B118 disassembly (extracted Binaries/HIToolbox) ==
+000000018f039744 <_DraggingFormationIsList>:
+18f039744:     	pacibsp
+18f039748:     	stp	d9, d8, [sp, #-0x20]!
+18f03974c:     	stp	x29, x30, [sp, #0x10]
+18f039750:     	add	x29, sp, #0x10
+18f039754:     	mov.16b	v8, v3
+18f039758:     	mov.16b	v9, v2
+18f03975c:     	bl	0x18f0396d4 <__ZL25ResolvedDraggingFormationP14OpaqueCoreDrag>
+18f039760:     	cbnz	x0, 0x18f039780 <_DraggingFormationIsList+0x3c>
+18f039764:     	fdiv	d0, d9, d8
+18f039768:     	fmov	d1, #3.00000000
+18f03976c:     	fcmp	d0, d1
+18f039770:     	fmov	d0, #22.00000000
+18f039774:     	fccmp	d8, d0, #0x0, gt
+18f039778:     	mov	w8, #0x2                ; =2
+18f03977c:     	cinc	x0, x8, mi
+18f039780:     	cmp	x0, #0x3
+18f039784:     	cset	w0, eq
+18f039788:     	ldp	x29, x30, [sp, #0x10]
+18f03978c:     	ldp	d9, d8, [sp], #0x20
+18f039790:     	retab

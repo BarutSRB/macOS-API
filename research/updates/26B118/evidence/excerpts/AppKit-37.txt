@@ -1,0 +1,100 @@
+image: AppKit
+old: -[NSDragContextMenuController trackingSessionDidEnd:] @ 0x18b162dd4 size 168
+new: -[NSDragContextMenuController trackingSessionDidEnd:] @ 0x18b070dd0 size 4
+kind: code token_delta: 41
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -1,41 +1 @@
+-d503237f
+-a9bd57f6
+-a9014ff4
+-a9027bfd
+-910083fd
+-aa0003f4
+-["BL", ["UNRESOLVED"]]
+-["BL", ["UNRESOLVED"]]
+-aa0003f3
+-["ADDR", 2432696321, ["UNRESOLVED"]]
+-["BL", ["UNRESOLVED"]]
+-aa0003f5
+-aa1303e0
+-["BL", ["UNRESOLVED"]]
+-36000235
+-aa1403e0
+-["BL", ["UNRESOLVED"]]
+-["BL", ["UNRESOLVED"]]
+-aa0003f3
+-aa1403e2
+-52800023
+-["BL", ["UNRESOLVED"]]
+-aa1303e0
+-a9427bfd
+-a9414ff4
+-a8c357f6
+-d50323ff
+-ca1e07d0
+-b6f00050
+-d4388e20
+-["B", ["UNRESOLVED"]]
+-a9427bfd
+-a9414ff4
+-a8c357f6
+-d65f0fff
+-["B", ["SELF", 148]]
+-aa0003f4
+-aa1303e0
+-["BL", ["UNRESOLVED"]]
+-aa1403e0
+-["BL", ["UNRESOLVED"]]
++d65f03c0
+
+== 26B5112a disassembly (extracted Binaries/AppKit) ==
+000000018b162dd4 <-[NSDragContextMenuController trackingSessionDidEnd:]>:
+18b162dd4:     	pacibsp
+18b162dd8:     	stp	x22, x21, [sp, #-0x30]!
+18b162ddc:     	stp	x20, x19, [sp, #0x10]
+18b162de0:     	stp	x29, x30, [sp, #0x20]
+18b162de4:     	add	x29, sp, #0x20
+18b162de8:     	mov	x20, x0
+18b162dec:     	bl	0x19004d4d0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44af6d0>
+18b162df0:     	bl	0x19010cd00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456ef00>
+18b162df4:     	mov	x19, x0
+18b162df8:     	adrp	x8, 0x1f58d7000 <__NSHitTestResultReportingScope+0x6d632a8>
+18b162dfc:     	add	x1, x8, #0x540
+18b162e00:     	bl	0x19010ce90 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f090>
+18b162e04:     	mov	x21, x0
+18b162e08:     	mov	x0, x19
+18b162e0c:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18b162e10:     	tbz	w21, #0x0, 0x18b162e54 <-[NSDragContextMenuController trackingSessionDidEnd:]+0x80>
+18b162e14:     	mov	x0, x20
+18b162e18:     	bl	0x19004d4d0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44af6d0>
+18b162e1c:     	bl	0x19010cd00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456ef00>
+18b162e20:     	mov	x19, x0
+18b162e24:     	mov	x2, x20
+18b162e28:     	mov	w3, #0x1                ; =1
+18b162e2c:     	bl	0x19004f900 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44b1b00>
+18b162e30:     	mov	x0, x19
+18b162e34:     	ldp	x29, x30, [sp, #0x20]
+18b162e38:     	ldp	x20, x19, [sp, #0x10]
+18b162e3c:     	ldp	x22, x21, [sp], #0x30
+18b162e40:     	autibsp
+18b162e44:     	eor	x16, x30, x30, lsl #1
+18b162e48:     	tbz	x16, #0x3e, 0x18b162e50 <-[NSDragContextMenuController trackingSessionDidEnd:]+0x7c>
+18b162e4c:     	brk	#0xc471
+18b162e50:     	b	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18b162e54:     	ldp	x29, x30, [sp, #0x20]
+18b162e58:     	ldp	x20, x19, [sp, #0x10]
+18b162e5c:     	ldp	x22, x21, [sp], #0x30
+18b162e60:     	retab
+18b162e64:     	b	0x18b162e68 <-[NSDragContextMenuController trackingSessionDidEnd:]+0x94>
+18b162e68:     	mov	x20, x0
+18b162e6c:     	mov	x0, x19
+18b162e70:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18b162e74:     	mov	x0, x20
+18b162e78:     	bl	0x1900f84e0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x455a6e0>
+
+== 26B118 disassembly (extracted Binaries/AppKit) ==
+000000018b070dd0 <-[NSDragContextMenuController trackingSessionDidEnd:]>:
+18b070dd0:     	ret

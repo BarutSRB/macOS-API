@@ -1,0 +1,127 @@
+{
+  "observed_at": "2026-11-04",
+  "open": false,
+  "server": {
+    "package": {
+      "name": "rea-agents",
+      "version": "6.4.0",
+      "root_path": "/opt/homebrew/lib/node_modules/rea-agents",
+      "build_commit": null
+    },
+    "server": {
+      "name": "rea",
+      "version": "6.4.0",
+      "started_at": "2026-11-04T17:10:07.785Z",
+      "command_path": "/opt/homebrew/bin/rea"
+    }
+  },
+  "providers": [
+    {
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": null
+      },
+      "availability": {
+        "status": "unavailable",
+        "code": "unsupported_version",
+        "reason": "Install a Ghidra 12.1.x release (verified with 12.1.4), or update REA for another Ghidra line.",
+        "diagnostics": {
+          "install_dir": "/opt/homebrew/opt/ghidra/libexec",
+          "analyze_headless_path": "/opt/homebrew/opt/ghidra/libexec/support/analyzeHeadless",
+          "native_decompiler_path": "/opt/homebrew/opt/ghidra/libexec/Ghidra/Features/Decompiler/os/mac_arm_64/decompile",
+          "application_properties_path": "/opt/homebrew/opt/ghidra/libexec/Ghidra/application.properties",
+          "provider_version": "12.2",
+          "java_command": "/opt/homebrew/Cellar/openjdk@21/21.0.12.1/libexec/openjdk.jdk/Contents/Home/bin/java",
+          "java_home": "/opt/homebrew/Cellar/openjdk@21/21.0.12.1/libexec/openjdk.jdk/Contents/Home",
+          "java_version": null,
+          "platform": "darwin",
+          "architecture": "arm64",
+          "checks": [
+            {
+              "name": "configuration",
+              "ok": true,
+              "code": null,
+              "detail": "/opt/homebrew/opt/ghidra/libexec"
+            },
+            {
+              "name": "platform",
+              "ok": true,
+              "code": null,
+              "detail": "darwin"
+            },
+            {
+              "name": "architecture",
+              "ok": true,
+              "code": null,
+              "detail": "arm64"
+            },
+            {
+              "name": "installation",
+              "ok": true,
+              "code": null,
+              "detail": "/opt/homebrew/opt/ghidra/libexec/Ghidra/application.properties"
+            },
+            {
+              "name": "version",
+              "ok": false,
+              "code": "unsupported_version",
+              "detail": "12.2; accepted releases are 12.1.x (verified build 12.1.4)"
+            },
+            {
+              "name": "headless",
+              "ok": true,
+              "code": null,
+              "detail": "/opt/homebrew/opt/ghidra/libexec/support/analyzeHeadless"
+            },
+            {
+              "name": "native_decompiler",
+              "ok": true,
+              "code": null,
+              "detail": "/opt/homebrew/opt/ghidra/libexec/Ghidra/Features/Decompiler/os/mac_arm_64/decompile reports mach-o arm64, which matches darwin/arm64"
+            },
+            {
+              "name": "java",
+              "ok": false,
+              "code": "runtime_missing",
+              "detail": "/opt/homebrew/Cellar/openjdk@21/21.0.12.1/libexec/openjdk.jdk/Contents/Home/bin/java"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "provider": {
+        "id": "hopper",
+        "name": "Hopper Disassembler",
+        "version": null
+      },
+      "availability": {
+        "status": "unavailable",
+        "code": "executable_missing",
+        "reason": "Hopper launcher is missing or not executable: /Applications/Hopper Disassembler.app/Contents/MacOS/hopper",
+        "diagnostics": {
+          "launcher_path": "/Applications/Hopper Disassembler.app/Contents/MacOS/hopper",
+          "platform": "darwin"
+        }
+      }
+    },
+    {
+      "provider": {
+        "id": "ida",
+        "name": "IDA Pro MCP adapter",
+        "version": "1"
+      },
+      "availability": {
+        "status": "unavailable",
+        "code": "not_configured",
+        "reason": "Set REA_IDA_MCP_CONFIG to an upstream IDA MCP JSON registration; see docs/ida-provider.md.",
+        "diagnostics": {
+          "configured": false,
+          "live_connection_probed": false
+        }
+      }
+    }
+  ],
+  "decision": "Use installed Ghidra12.2 with Java25 directly; REA did not drive Ghidra. No install required."
+}

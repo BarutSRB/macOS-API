@@ -1,0 +1,99 @@
+image: WindowManager
+old: _$s13WindowManager34SystemGesturePreferencesControllerC05stageB26StripDisableBackProjectionSbvg @ 0x1d2ad1988 size 132
+new: _$s13WindowManager34SystemGesturePreferencesControllerC05stageB26StripDisableBackProjectionSbvg @ 0x1d2b7fb28 size 132
+kind: code token_delta: 1
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -12,14 +12,14 @@
+ ["BL", ["UNRESOLVED"]]
+ b40000e0
+-["BL", ["FN", "_OUTLINED_FUNCTION_13#dup21", 0]]
++["BL", ["FN", "_OUTLINED_FUNCTION_13#dup20", 0]]
+ aa1303e0
+ ["BL", ["UNRESOLVED"]]
+ ["B", ["SELF", 80]]
+-["BL", ["FN", "_OUTLINED_FUNCTION_7#dup14", 0]]
++["BL", ["FN", "_OUTLINED_FUNCTION_7#dup15", 0]]
+ ["B", ["SELF", 104]]
+ ["BL", ["FN", "_OUTLINED_FUNCTION_31#dup5", 0]]
+-["BL", ["FN", "_OUTLINED_FUNCTION_1#dup26", 0]]
++["BL", ["FN", "_OUTLINED_FUNCTION_2#dup21", 0]]
+ b40000a8
+-["BL", ["FN", "<unpaired>_OUTLINED_FUNCTION_4#dup21", 0]]
++["BL", ["FN", "_OUTLINED_FUNCTION_4#dup19", 0]]
+ 340000c0
+ 394003e0
+
+== 26B5112a disassembly (extracted Binaries/WindowManager) ==
+00000001d2ad0348 <_block_destroy_helper>:
+1d2ad1988:     	pacibsp
+1d2ad198c:     	sub	sp, sp, #0x60
+1d2ad1990:     	stp	x20, x19, [sp, #0x40]
+1d2ad1994:     	stp	x29, x30, [sp, #0x50]
+1d2ad1998:     	add	x29, sp, #0x50
+1d2ad199c:     	bl	0x1d811e4e0 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x55fb360>
+1d2ad19a0:     	cbz	w0, 0x1d2ad19fc <_block_destroy_helper+0x16b4>
+1d2ad19a4:     	ldr	x0, [x20, #0x10]
+1d2ad19a8:     	cbz	x0, 0x1d2ad19cc <_block_destroy_helper+0x1684>
+1d2ad19ac:     	bl	0x1d8042dd0 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x551fc50>
+1d2ad19b0:     	mov	x29, x29
+1d2ad19b4:     	bl	0x1d8109fc0 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x55e6e40>
+1d2ad19b8:     	cbz	x0, 0x1d2ad19d4 <_block_destroy_helper+0x168c>
+1d2ad19bc:     	bl	0x1d2adacec <_OUTLINED_FUNCTION_13>
+1d2ad19c0:     	mov	x0, x19
+1d2ad19c4:     	bl	0x1d810a560 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x55e73e0>
+1d2ad19c8:     	b	0x1d2ad19d8 <_block_destroy_helper+0x1690>
+1d2ad19cc:     	bl	0x1d2adacd4 <_OUTLINED_FUNCTION_7>
+1d2ad19d0:     	b	0x1d2ad19f0 <_block_destroy_helper+0x16a8>
+1d2ad19d4:     	bl	0x1d2a69c54 <_OUTLINED_FUNCTION_5>
+1d2ad19d8:     	bl	0x1d2adac64 <_OUTLINED_FUNCTION_1>
+1d2ad19dc:     	cbz	x8, 0x1d2ad19f0 <_block_destroy_helper+0x16a8>
+1d2ad19e0:     	bl	0x1d2adaca4 <_OUTLINED_FUNCTION_4>
+1d2ad19e4:     	cbz	w0, 0x1d2ad19fc <_block_destroy_helper+0x16b4>
+1d2ad19e8:     	ldrb	w0, [sp]
+1d2ad19ec:     	b	0x1d2ad19fc <_block_destroy_helper+0x16b4>
+1d2ad19f0:     	add	x0, sp, #0x20
+1d2ad19f4:     	bl	0x1d2a6ade4 <_OUTLINED_FUNCTION_110+0xcb4>
+1d2ad19f8:     	mov	w0, #0x0                ; =0
+1d2ad19fc:     	ldp	x29, x30, [sp, #0x50]
+1d2ad1a00:     	ldp	x20, x19, [sp, #0x40]
+1d2ad1a04:     	add	sp, sp, #0x60
+1d2ad1a08:     	retab
+
+== 26B118 disassembly (extracted Binaries/WindowManager) ==
+00000001d2b7e3d4 <_block_destroy_helper>:
+1d2b7fb28:     	pacibsp
+1d2b7fb2c:     	sub	sp, sp, #0x60
+1d2b7fb30:     	stp	x20, x19, [sp, #0x40]
+1d2b7fb34:     	stp	x29, x30, [sp, #0x50]
+1d2b7fb38:     	add	x29, sp, #0x50
+1d2b7fb3c:     	bl	0x1d811e8d0 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x554cb70>
+1d2b7fb40:     	cbz	w0, 0x1d2b7fb9c <_block_destroy_helper+0x17c8>
+1d2b7fb44:     	ldr	x0, [x20, #0x10]
+1d2b7fb48:     	cbz	x0, 0x1d2b7fb6c <_block_destroy_helper+0x1798>
+1d2b7fb4c:     	bl	0x1d8044f40 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x54731e0>
+1d2b7fb50:     	mov	x29, x29
+1d2b7fb54:     	bl	0x1d8108bd0 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x5536e70>
+1d2b7fb58:     	cbz	x0, 0x1d2b7fb74 <_block_destroy_helper+0x17a0>
+1d2b7fb5c:     	bl	0x1d2b89454 <_OUTLINED_FUNCTION_13>
+1d2b7fb60:     	mov	x0, x19
+1d2b7fb64:     	bl	0x1d8109030 <_objc_msgSend$xpcUpdateWindowPickingSessionClientInfo:completion:+0x55372d0>
+1d2b7fb68:     	b	0x1d2b7fb78 <_block_destroy_helper+0x17a4>
+1d2b7fb6c:     	bl	0x1d2b8943c <_OUTLINED_FUNCTION_7>
+1d2b7fb70:     	b	0x1d2b7fb90 <_block_destroy_helper+0x17bc>
+1d2b7fb74:     	bl	0x1d2b17cd4 <_OUTLINED_FUNCTION_5>
+1d2b7fb78:     	bl	0x1d2b893fc <_OUTLINED_FUNCTION_2>
+1d2b7fb7c:     	cbz	x8, 0x1d2b7fb90 <_block_destroy_helper+0x17bc>
+1d2b7fb80:     	bl	0x1d2b8940c <_OUTLINED_FUNCTION_4>
+1d2b7fb84:     	cbz	w0, 0x1d2b7fb9c <_block_destroy_helper+0x17c8>
+1d2b7fb88:     	ldrb	w0, [sp]
+1d2b7fb8c:     	b	0x1d2b7fb9c <_block_destroy_helper+0x17c8>
+1d2b7fb90:     	add	x0, sp, #0x20
+1d2b7fb94:     	bl	0x1d2b18e64 <_OUTLINED_FUNCTION_110+0xcb4>
+1d2b7fb98:     	mov	w0, #0x0                ; =0
+1d2b7fb9c:     	ldp	x29, x30, [sp, #0x50]
+1d2b7fba0:     	ldp	x20, x19, [sp, #0x40]
+1d2b7fba4:     	add	sp, sp, #0x60
+1d2b7fba8:     	retab

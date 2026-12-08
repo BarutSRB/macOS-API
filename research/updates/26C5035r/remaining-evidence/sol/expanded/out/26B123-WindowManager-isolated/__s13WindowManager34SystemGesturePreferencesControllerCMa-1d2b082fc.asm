@@ -1,0 +1,19 @@
+1d2b082fc	mov x8,x0
+1d2b08300	adrp x9,0x1ed184000
+1d2b08304	ldr x0,[x9, #0xf00]
+1d2b08308	cbz x0,0x1d2b08314
+1d2b0830c	mov x1,#0x0
+1d2b08310	ret
+1d2b08314	pacibsp
+1d2b08318	stp x29,x30,[sp, #-0x10]!
+1d2b0831c	mov x29,sp
+1d2b08320	adrp x16,0x1d2b3f000
+1d2b08324	add x16,x16,#0x870
+1d2b08328	mov x17,#0xae86
+1d2b0832c	pacda x16,x17
+1d2b08330	mov x1,x16
+1d2b08334	mov x0,x8
+1d2b08338	bl 0x1d810a5b0
+1d2b0833c	ldp x29,x30,[sp], #0x10
+1d2b08340	autibsp
+1d2b08344	ret

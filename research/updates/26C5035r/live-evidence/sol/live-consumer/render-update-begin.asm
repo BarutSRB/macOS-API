@@ -1,0 +1,5 @@
+000000018e01f3e8	mov	x5, x4
+000000018e01f3ec	mov	x4, x3
+000000018e01f3f0	mov	w3, #0x0
+000000018e01f3f4	mov	w6, #0x0
+000000018e01f3f8	b	_CARenderUpdateBegin2

@@ -1,0 +1,42 @@
+image: HIToolbox
+old: __ZL16UpdateBadgeValueP14OpaqueCoreDrag.cold.1 @ 0x18f0e1e94 size 44
+new: __ZL16UpdateBadgeValueP14OpaqueCoreDrag.cold.1 @ 0x18f0e7cc0 size 44
+kind: constant token_delta: 1
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -5,4 +5,4 @@
+ ["ADDR", 2432696321, ["STR", "CoreDragAnimations.m"]]
+ ["ADDR", 2432696323, ["STR", "0"]]
+-52804122
++52804262
+ ["BL", ["UNRESOLVED"]]
+
+== 26B5112a disassembly (extracted Binaries/HIToolbox) ==
+000000018f0e1e94 <__ZL16UpdateBadgeValueP14OpaqueCoreDrag.cold.1>:
+18f0e1e94:     	pacibsp
+18f0e1e98:     	stp	x29, x30, [sp, #-0x10]!
+18f0e1e9c:     	mov	x29, sp
+18f0e1ea0:     	adrp	x0, 0x18f123000 <_ShowHideProcess+0x15a2d1f16>
+18f0e1ea4:     	add	x0, x0, #0xa53
+18f0e1ea8:     	adrp	x1, 0x18f123000 <_ShowHideProcess+0x15a2d1f16>
+18f0e1eac:     	add	x1, x1, #0x914
+18f0e1eb0:     	adrp	x3, 0x18f0fc000 <_ShowHideProcess+0x15a2aaf16>
+18f0e1eb4:     	add	x3, x3, #0x99c
+18f0e1eb8:     	mov	w2, #0x209              ; =521
+18f0e1ebc:     	bl	0x19010bce0 <_objc_msgSend$zone+0xfd5520>
+
+== 26B118 disassembly (extracted Binaries/HIToolbox) ==
+000000018f0e7cc0 <__ZL16UpdateBadgeValueP14OpaqueCoreDrag.cold.1>:
+18f0e7cc0:     	pacibsp
+18f0e7cc4:     	stp	x29, x30, [sp, #-0x10]!
+18f0e7cc8:     	mov	x29, sp
+18f0e7ccc:     	adrp	x0, 0x18f129000 <_ShowHideProcess+0x15a182e65>
+18f0e7cd0:     	add	x0, x0, #0x98f
+18f0e7cd4:     	adrp	x1, 0x18f129000 <_ShowHideProcess+0x15a182e65>
+18f0e7cd8:     	add	x1, x1, #0x7fc
+18f0e7cdc:     	adrp	x3, 0x18f102000 <_ShowHideProcess+0x15a15be65>
+18f0e7ce0:     	add	x3, x3, #0x884
+18f0e7ce4:     	mov	w2, #0x213              ; =531
+18f0e7ce8:     	bl	0x19010bcf0 <_objc_msgSend$zone+0xfcf0d0>

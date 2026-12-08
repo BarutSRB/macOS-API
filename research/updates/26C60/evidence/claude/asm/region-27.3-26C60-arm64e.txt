@@ -1,0 +1,33 @@
+     	cbz	x1, 0x181f0c70c <_CGSNewRegionWithRect+0x2c>
+     	pacibsp
+     	stp	x20, x19, [sp, #-0x20]!
+     	stp	x29, x30, [sp, #0x10]
+     	add	x29, sp, #0x10
+     	mov	x19, x1
+     	cbz	x0, 0x181f0c714 <_CGSNewRegionWithRect+0x34>
+     	ldp	d0, d1, [x0]
+     	ldp	d2, d3, [x0, #0x10]
+     	bl	0x181efc308 <_CGRegionCreateWithRect>
+     	b	0x181f0c72c <_CGSNewRegionWithRect+0x4c>
+     	mov	w0, #0x3e9              ; =1001
+     	ret
+     	adrp	x8, 0x1ed96f000 <_CGColorMatrixGetMatrix.cglibrarypredicate+0x68>
+     	ldr	x8, [x8, #0x5f0]
+     	cmn	x8, #0x1
+     	b.ne	0x181f0c74c <_CGSNewRegionWithRect+0x6c>
+     	adrp	x0, 0x1ed96c000 <__swift_FORCE_LOAD_$_swiftCoreGraphics+0x278e200>
+     	add	x0, x0, #0xe30
+     	str	x0, [x19]
+     	cmp	x0, #0x0
+     	mov	w8, #0x3e8              ; =1000
+     	csel	w0, w8, wzr, eq
+     	ldp	x29, x30, [sp, #0x10]
+     	ldp	x20, x19, [sp], #0x20
+     	autibsp
+     	ret
+     	adrp	x0, 0x1ed96f000 <_CGColorMatrixGetMatrix.cglibrarypredicate+0x68>
+     	add	x0, x0, #0x5f0
+     	adrp	x1, 0x1e222b000 <_callbacks.10055+0xf0>
+     	add	x1, x1, #0xfa8
+     	bl	0x188076560 <_cglsTexImagePBuffer+0x153383d9c>
+     	b	0x181f0c724 <_CGSNewRegionWithRect+0x44>

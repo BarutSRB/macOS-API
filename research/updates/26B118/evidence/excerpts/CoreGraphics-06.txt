@@ -1,0 +1,269 @@
+image: CoreGraphics
+old: _CGFontGetDefaultDilationParameters @ 0x18216c2b4 size 496
+new: _CGFontGetDefaultDilationParameters @ 0x18216c3e8 size 496
+kind: data-layout token_delta: 1
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -77,5 +77,5 @@
+ 1e620821
+ 1e620800
+-fd423d02
++fd42fd02
+ 1e622020
+ 1e61cc48
+
+== 26B5112a disassembly (extracted Binaries/CoreGraphics) ==
+000000018216c2b4 <_CGFontGetDefaultDilationParameters>:
+18216c2b4:     	pacibsp
+18216c2b8:     	sub	sp, sp, #0x50
+18216c2bc:     	stp	d9, d8, [sp, #0x20]
+18216c2c0:     	stp	x20, x19, [sp, #0x30]
+18216c2c4:     	stp	x29, x30, [sp, #0x40]
+18216c2c8:     	add	x29, sp, #0x40
+18216c2cc:     	mov.16b	v8, v1
+18216c2d0:     	mov.16b	v9, v0
+18216c2d4:     	mov	x20, x1
+18216c2d8:     	mov	x19, x0
+18216c2dc:     	adrp	x8, 0x1eb11b000 <_CGGetTempDirPath.tempDirPath+0x78>
+18216c2e0:     	ldr	x8, [x8, #0xb28]
+18216c2e4:     	cmn	x8, #0x1
+18216c2e8:     	b.ne	0x18216c480 <_CGFontGetDefaultDilationParameters+0x1cc>
+18216c2ec:     	adrp	x8, 0x18261e000 <_type_layout_string 12CoreGraphics15CodingOverridesV+0x160>
+18216c2f0:     	tbnz	w20, #0x1, 0x18216c328 <_CGFontGetDefaultDilationParameters+0x74>
+18216c2f4:     	mov	w9, #0xd80              ; =3456
+18216c2f8:     	and	w9, w20, w9
+18216c2fc:     	sub	w9, w9, #0x80
+18216c300:     	lsr	w9, w9, #7
+18216c304:     	cmp	w9, #0x6
+18216c308:     	b.gt	0x18216c374 <_CGFontGetDefaultDilationParameters+0xc0>
+18216c30c:     	adrp	x10, 0x18261e000 <_type_layout_string 12CoreGraphics15CodingOverridesV+0x160>
+18216c310:     	cbz	w9, 0x18216c3c4 <_CGFontGetDefaultDilationParameters+0x110>
+18216c314:     	cmp	w9, #0x1
+18216c318:     	b.eq	0x18216c3d4 <_CGFontGetDefaultDilationParameters+0x120>
+18216c31c:     	cmp	w9, #0x2
+18216c320:     	b.eq	0x18216c384 <_CGFontGetDefaultDilationParameters+0xd0>
+18216c324:     	b	0x18216c3f0 <_CGFontGetDefaultDilationParameters+0x13c>
+18216c328:     	ubfx	w9, w20, #4, #3
+18216c32c:     	cmp	w9, #0x3
+18216c330:     	b.le	0x18216c358 <_CGFontGetDefaultDilationParameters+0xa4>
+18216c334:     	cmp	w9, #0x5
+18216c338:     	b.gt	0x18216c398 <_CGFontGetDefaultDilationParameters+0xe4>
+18216c33c:     	cmp	w9, #0x4
+18216c340:     	b.ne	0x18216c3f4 <_CGFontGetDefaultDilationParameters+0x140>
+18216c344:     	adrp	x9, 0x18261e000 <_type_layout_string 12CoreGraphics15CodingOverridesV+0x160>
+18216c348:     	ldr	d0, [x9, #0x490]
+18216c34c:     	adrp	x9, 0x18261e000 <_type_layout_string 12CoreGraphics15CodingOverridesV+0x160>
+18216c350:     	ldr	d1, [x9, #0x498]
+18216c354:     	b	0x18216c404 <_CGFontGetDefaultDilationParameters+0x150>
+18216c358:     	cmp	w9, #0x1
+18216c35c:     	b.le	0x18216c3e4 <_CGFontGetDefaultDilationParameters+0x130>
+18216c360:     	cmp	w9, #0x2
+18216c364:     	b.ne	0x18216c384 <_CGFontGetDefaultDilationParameters+0xd0>
+18216c368:     	adrp	x9, 0x18261e000 <_type_layout_string 12CoreGraphics15CodingOverridesV+0x160>
+18216c36c:     	ldr	d0, [x9, #0x4b0]
+18216c370:     	b	0x18216c3c8 <_CGFontGetDefaultDilationParameters+0x114>
+18216c374:     	sub	w9, w9, #0x7
+18216c378:     	cmp	w9, #0x2
+18216c37c:     	b.lo	0x18216c3b4 <_CGFontGetDefaultDilationParameters+0x100>
+18216c380:     	b	0x18216c3f0 <_CGFontGetDefaultDilationParameters+0x13c>
+18216c384:     	adrp	x9, 0x18261e000 <_type_layout_string 12CoreGraphics15CodingOverridesV+0x160>
+18216c388:     	ldr	d0, [x9, #0x4a0]
+18216c38c:     	adrp	x9, 0x18261e000 <_type_layout_string 12CoreGraphics15CodingOverridesV+0x160>
+18216c390:     	ldr	d1, [x9, #0x4a8]
+18216c394:     	b	0x18216c404 <_CGFontGetDefaultDilationParameters+0x150>
+18216c398:     	cmp	w9, #0x6
+18216c39c:     	b.ne	0x18216c3b4 <_CGFontGetDefaultDilationParameters+0x100>
+18216c3a0:     	adrp	x9, 0x18261e000 <_type_layout_string 12CoreGraphics15CodingOverridesV+0x160>
+18216c3a4:     	ldr	d0, [x9, #0x480]
+18216c3a8:     	adrp	x9, 0x18261e000 <_type_layout_string 12CoreGraphics15CodingOverridesV+0x160>
+18216c3ac:     	ldr	d1, [x9, #0x488]
+18216c3b0:     	b	0x18216c404 <_CGFontGetDefaultDilationParameters+0x150>
+18216c3b4:     	ldr	d0, [x8, #0x478]
+18216c3b8:     	fmul	d1, d9, d0
+18216c3bc:     	fmul	d0, d8, d0
+18216c3c0:     	b	0x18216c404 <_CGFontGetDefaultDilationParameters+0x150>
+18216c3c4:     	ldr	d0, [x10, #0x4b0]
+18216c3c8:     	adrp	x9, 0x18261e000 <_type_layout_string 12CoreGraphics15CodingOverridesV+0x160>
+18216c3cc:     	ldr	d1, [x9, #0x4b8]
+18216c3d0:     	b	0x18216c404 <_CGFontGetDefaultDilationParameters+0x150>
+18216c3d4:     	adrp	x9, 0x18261e000 <_type_layout_string 12CoreGraphics15CodingOverridesV+0x160>
+18216c3d8:     	ldr	d0, [x9, #0x4d0]
+18216c3dc:     	ldr	d1, [x10, #0x4b0]
+18216c3e0:     	b	0x18216c404 <_CGFontGetDefaultDilationParameters+0x150>
+18216c3e4:     	movi.2d	v1, #0000000000000000
+18216c3e8:     	movi.2d	v0, #0000000000000000
+18216c3ec:     	b.eq	0x18216c404 <_CGFontGetDefaultDilationParameters+0x150>
+18216c3f0:     	bl	0x18806c270 <_cglsTexImagePBuffer+0x1535b1d7e>
+18216c3f4:     	adrp	x9, 0x18261e000 <_type_layout_string 12CoreGraphics15CodingOverridesV+0x160>
+18216c3f8:     	ldr	d0, [x9, #0x4c0]
+18216c3fc:     	adrp	x9, 0x18261e000 <_type_layout_string 12CoreGraphics15CodingOverridesV+0x160>
+18216c400:     	ldr	d1, [x9, #0x4c8]
+18216c404:     	ldp	d2, d3, [x19]
+18216c408:     	ldp	d5, d4, [x19, #0x10]
+18216c40c:     	fmul	d3, d3, d5
+18216c410:     	fmadd	d2, d2, d4, d3
+18216c414:     	fabs	d2, d2
+18216c418:     	fsqrt	d2, d2
+18216c41c:     	fmul	d1, d1, d2
+18216c420:     	fmul	d0, d0, d2
+18216c424:     	ldr	d2, [x8, #0x478]
+18216c428:     	fcmp	d1, d2
+18216c42c:     	fcsel	d8, d2, d1, gt
+18216c430:     	fcmp	d0, d2
+18216c434:     	fcsel	d9, d2, d0, gt
+18216c438:     	adrp	x8, 0x1eb11b000 <_CGGetTempDirPath.tempDirPath+0x78>
+18216c43c:     	ldrb	w8, [x8, #0xb18]
+18216c440:     	cmp	w8, #0x1
+18216c444:     	b.ne	0x18216c464 <_CGFontGetDefaultDilationParameters+0x1b0>
+18216c448:     	stp	d8, d9, [sp, #0x8]
+18216c44c:     	adrp	x8, 0x182648000 <_yysyntax_error.yyor+0x278ca>
+18216c450:     	add	x8, x8, #0xe9a
+18216c454:     	str	x8, [sp]
+18216c458:     	adrp	x0, 0x182648000 <_yysyntax_error.yyor+0x278ca>
+18216c45c:     	add	x0, x0, #0xe4b
+18216c460:     	bl	0x18234a15c <_CGPostError>
+18216c464:     	mov.16b	v0, v8
+18216c468:     	mov.16b	v1, v9
+18216c46c:     	ldp	x29, x30, [sp, #0x40]
+18216c470:     	ldp	x20, x19, [sp, #0x30]
+18216c474:     	ldp	d9, d8, [sp, #0x20]
+18216c478:     	add	sp, sp, #0x50
+18216c47c:     	retab
+18216c480:     	adrp	x0, 0x1eb11b000 <_CGGetTempDirPath.tempDirPath+0x78>
+18216c484:     	add	x0, x0, #0xb28
+18216c488:     	adrp	x16, 0x181f23000 <__ZN2CG4Path15apply_transformERK17CGAffineTransform+0x18>
+18216c48c:     	add	x16, x16, #0x45c
+18216c490:     	paciza	x16
+18216c494:     	mov	x2, x16
+18216c498:     	mov	x1, #0x0                ; =0
+18216c49c:     	bl	0x18806e6e0 <_cglsTexImagePBuffer+0x1535b41ee>
+18216c4a0:     	b	0x18216c2ec <_CGFontGetDefaultDilationParameters+0x38>
+
+== 26B118 disassembly (extracted Binaries/CoreGraphics) ==
+000000018216c3e8 <_CGFontGetDefaultDilationParameters>:
+18216c3e8:     	pacibsp
+18216c3ec:     	sub	sp, sp, #0x50
+18216c3f0:     	stp	d9, d8, [sp, #0x20]
+18216c3f4:     	stp	x20, x19, [sp, #0x30]
+18216c3f8:     	stp	x29, x30, [sp, #0x40]
+18216c3fc:     	add	x29, sp, #0x40
+18216c400:     	mov.16b	v8, v1
+18216c404:     	mov.16b	v9, v0
+18216c408:     	mov	x20, x1
+18216c40c:     	mov	x19, x0
+18216c410:     	adrp	x8, 0x1eb11f000 <_CGGetTempDirPath.tempDirPath+0x78>
+18216c414:     	ldr	x8, [x8, #0xb28]
+18216c418:     	cmn	x8, #0x1
+18216c41c:     	b.ne	0x18216c5b4 <_CGFontGetDefaultDilationParameters+0x1cc>
+18216c420:     	adrp	x8, 0x18261e000 <_type_layout_string So12CGContextRefa12CoreGraphicsE13AuxiliaryInfoV+0x78>
+18216c424:     	tbnz	w20, #0x1, 0x18216c45c <_CGFontGetDefaultDilationParameters+0x74>
+18216c428:     	mov	w9, #0xd80              ; =3456
+18216c42c:     	and	w9, w20, w9
+18216c430:     	sub	w9, w9, #0x80
+18216c434:     	lsr	w9, w9, #7
+18216c438:     	cmp	w9, #0x6
+18216c43c:     	b.gt	0x18216c4a8 <_CGFontGetDefaultDilationParameters+0xc0>
+18216c440:     	adrp	x10, 0x18261e000 <_type_layout_string So12CGContextRefa12CoreGraphicsE13AuxiliaryInfoV+0x78>
+18216c444:     	cbz	w9, 0x18216c4f8 <_CGFontGetDefaultDilationParameters+0x110>
+18216c448:     	cmp	w9, #0x1
+18216c44c:     	b.eq	0x18216c508 <_CGFontGetDefaultDilationParameters+0x120>
+18216c450:     	cmp	w9, #0x2
+18216c454:     	b.eq	0x18216c4b8 <_CGFontGetDefaultDilationParameters+0xd0>
+18216c458:     	b	0x18216c524 <_CGFontGetDefaultDilationParameters+0x13c>
+18216c45c:     	ubfx	w9, w20, #4, #3
+18216c460:     	cmp	w9, #0x3
+18216c464:     	b.le	0x18216c48c <_CGFontGetDefaultDilationParameters+0xa4>
+18216c468:     	cmp	w9, #0x5
+18216c46c:     	b.gt	0x18216c4cc <_CGFontGetDefaultDilationParameters+0xe4>
+18216c470:     	cmp	w9, #0x4
+18216c474:     	b.ne	0x18216c528 <_CGFontGetDefaultDilationParameters+0x140>
+18216c478:     	adrp	x9, 0x18261e000 <_type_layout_string So12CGContextRefa12CoreGraphicsE13AuxiliaryInfoV+0x78>
+18216c47c:     	ldr	d0, [x9, #0x610]
+18216c480:     	adrp	x9, 0x18261e000 <_type_layout_string So12CGContextRefa12CoreGraphicsE13AuxiliaryInfoV+0x78>
+18216c484:     	ldr	d1, [x9, #0x618]
+18216c488:     	b	0x18216c538 <_CGFontGetDefaultDilationParameters+0x150>
+18216c48c:     	cmp	w9, #0x1
+18216c490:     	b.le	0x18216c518 <_CGFontGetDefaultDilationParameters+0x130>
+18216c494:     	cmp	w9, #0x2
+18216c498:     	b.ne	0x18216c4b8 <_CGFontGetDefaultDilationParameters+0xd0>
+18216c49c:     	adrp	x9, 0x18261e000 <_type_layout_string So12CGContextRefa12CoreGraphicsE13AuxiliaryInfoV+0x78>
+18216c4a0:     	ldr	d0, [x9, #0x630]
+18216c4a4:     	b	0x18216c4fc <_CGFontGetDefaultDilationParameters+0x114>
+18216c4a8:     	sub	w9, w9, #0x7
+18216c4ac:     	cmp	w9, #0x2
+18216c4b0:     	b.lo	0x18216c4e8 <_CGFontGetDefaultDilationParameters+0x100>
+18216c4b4:     	b	0x18216c524 <_CGFontGetDefaultDilationParameters+0x13c>
+18216c4b8:     	adrp	x9, 0x18261e000 <_type_layout_string So12CGContextRefa12CoreGraphicsE13AuxiliaryInfoV+0x78>
+18216c4bc:     	ldr	d0, [x9, #0x620]
+18216c4c0:     	adrp	x9, 0x18261e000 <_type_layout_string So12CGContextRefa12CoreGraphicsE13AuxiliaryInfoV+0x78>
+18216c4c4:     	ldr	d1, [x9, #0x628]
+18216c4c8:     	b	0x18216c538 <_CGFontGetDefaultDilationParameters+0x150>
+18216c4cc:     	cmp	w9, #0x6
+18216c4d0:     	b.ne	0x18216c4e8 <_CGFontGetDefaultDilationParameters+0x100>
+18216c4d4:     	adrp	x9, 0x18261e000 <_type_layout_string So12CGContextRefa12CoreGraphicsE13AuxiliaryInfoV+0x78>
+18216c4d8:     	ldr	d0, [x9, #0x600]
+18216c4dc:     	adrp	x9, 0x18261e000 <_type_layout_string So12CGContextRefa12CoreGraphicsE13AuxiliaryInfoV+0x78>
+18216c4e0:     	ldr	d1, [x9, #0x608]
+18216c4e4:     	b	0x18216c538 <_CGFontGetDefaultDilationParameters+0x150>
+18216c4e8:     	ldr	d0, [x8, #0x5f8]
+18216c4ec:     	fmul	d1, d9, d0
+18216c4f0:     	fmul	d0, d8, d0
+18216c4f4:     	b	0x18216c538 <_CGFontGetDefaultDilationParameters+0x150>
+18216c4f8:     	ldr	d0, [x10, #0x630]
+18216c4fc:     	adrp	x9, 0x18261e000 <_type_layout_string So12CGContextRefa12CoreGraphicsE13AuxiliaryInfoV+0x78>
+18216c500:     	ldr	d1, [x9, #0x638]
+18216c504:     	b	0x18216c538 <_CGFontGetDefaultDilationParameters+0x150>
+18216c508:     	adrp	x9, 0x18261e000 <_type_layout_string So12CGContextRefa12CoreGraphicsE13AuxiliaryInfoV+0x78>
+18216c50c:     	ldr	d0, [x9, #0x650]
+18216c510:     	ldr	d1, [x10, #0x630]
+18216c514:     	b	0x18216c538 <_CGFontGetDefaultDilationParameters+0x150>
+18216c518:     	movi.2d	v1, #0000000000000000
+18216c51c:     	movi.2d	v0, #0000000000000000
+18216c520:     	b.eq	0x18216c538 <_CGFontGetDefaultDilationParameters+0x150>
+18216c524:     	bl	0x18806c270 <_cglsTexImagePBuffer+0x15345cd19>
+18216c528:     	adrp	x9, 0x18261e000 <_type_layout_string So12CGContextRefa12CoreGraphicsE13AuxiliaryInfoV+0x78>
+18216c52c:     	ldr	d0, [x9, #0x640]
+18216c530:     	adrp	x9, 0x18261e000 <_type_layout_string So12CGContextRefa12CoreGraphicsE13AuxiliaryInfoV+0x78>
+18216c534:     	ldr	d1, [x9, #0x648]
+18216c538:     	ldp	d2, d3, [x19]
+18216c53c:     	ldp	d5, d4, [x19, #0x10]
+18216c540:     	fmul	d3, d3, d5
+18216c544:     	fmadd	d2, d2, d4, d3
+18216c548:     	fabs	d2, d2
+18216c54c:     	fsqrt	d2, d2
+18216c550:     	fmul	d1, d1, d2
+18216c554:     	fmul	d0, d0, d2
+18216c558:     	ldr	d2, [x8, #0x5f8]
+18216c55c:     	fcmp	d1, d2
+18216c560:     	fcsel	d8, d2, d1, gt
+18216c564:     	fcmp	d0, d2
+18216c568:     	fcsel	d9, d2, d0, gt
+18216c56c:     	adrp	x8, 0x1eb11f000 <_CGGetTempDirPath.tempDirPath+0x78>
+18216c570:     	ldrb	w8, [x8, #0xb18]
+18216c574:     	cmp	w8, #0x1
+18216c578:     	b.ne	0x18216c598 <_CGFontGetDefaultDilationParameters+0x1b0>
+18216c57c:     	stp	d8, d9, [sp, #0x8]
+18216c580:     	adrp	x8, 0x182649000 <_yysyntax_error.yyor+0x2874a>
+18216c584:     	add	x8, x8, #0x1a
+18216c588:     	str	x8, [sp]
+18216c58c:     	adrp	x0, 0x182648000 <_yysyntax_error.yyor+0x2774a>
+18216c590:     	add	x0, x0, #0xfcb
+18216c594:     	bl	0x18234a29c <_CGPostError>
+18216c598:     	mov.16b	v0, v8
+18216c59c:     	mov.16b	v1, v9
+18216c5a0:     	ldp	x29, x30, [sp, #0x40]
+18216c5a4:     	ldp	x20, x19, [sp, #0x30]
+18216c5a8:     	ldp	d9, d8, [sp, #0x20]
+18216c5ac:     	add	sp, sp, #0x50
+18216c5b0:     	retab
+18216c5b4:     	adrp	x0, 0x1eb11f000 <_CGGetTempDirPath.tempDirPath+0x78>
+18216c5b8:     	add	x0, x0, #0xb28
+18216c5bc:     	adrp	x16, 0x181f23000 <__ZNK2CG4Path12bounding_boxEv+0x25c>
+18216c5c0:     	add	x16, x16, #0x590
+18216c5c4:     	paciza	x16
+18216c5c8:     	mov	x2, x16
+18216c5cc:     	mov	x1, #0x0                ; =0
+18216c5d0:     	bl	0x18806e6e0 <_cglsTexImagePBuffer+0x15345f189>
+18216c5d4:     	b	0x18216c420 <_CGFontGetDefaultDilationParameters+0x38>

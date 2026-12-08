@@ -1,0 +1,55 @@
+[
+ {
+  "changed_insns": 29,
+  "name": "_PDFDocumentFinalize",
+  "old_size": 10360,
+  "new_size": 10440,
+  "ops": [
+   [
+    "delete",
+    [
+     "strb wzr, [sp, #0x80]"
+    ],
+    []
+   ],
+   [
+    "delete",
+    [
+     "add x2, sp, #0x80"
+    ],
+    []
+   ],
+   [
+    "replace",
+    [
+     "mov x24, #0x0"
+    ],
+    [
+     "mov x24, x0",
+     "cbz x0, ADDR",
+     "mov x0, x24",
+     "bl ADDR",
+     "mov x25, x0",
+     "bl ADDR"
+    ]
+   ],
+   [
+    "delete",
+    [
+     "ldrb w8, [sp, #0x80]",
+     "cbz w8, ADDR"
+    ],
+    []
+   ],
+   [
+    "insert",
+    [],
+    [
+     "adrp x8, ADDR",
+     "add x8, x8, #PAGEOFF",
+     "str x8, [sp]"
+    ]
+   ]
+  ]
+ }
+]

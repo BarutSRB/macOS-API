@@ -1,0 +1,50 @@
+[
+  {
+    "name": "_IOHIDEventGetChildren",
+    "image": "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit",
+    "address": "0x184e80a04",
+    "first_32_bytes": "002440f9c0035fd60200be52010000147f2303d5f44fbea9fd7b01a9fd430091"
+  },
+  {
+    "name": "_IOHIDEventGetEventFlags",
+    "image": "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit",
+    "address": "0x184ebceb4",
+    "first_32_bytes": "083040f9000940b9c0035fd6083040f9010900b9c0035fd6083040f9080940b9",
+    "analyst_decoded_three_instruction_body": [
+      "ldr x8,[x0,#0x60]",
+      "ldr w0,[x8,#8]",
+      "ret"
+    ],
+    "derived_signature": "uint32_t IOHIDEventGetEventFlags(CFTypeRef event)"
+  },
+  {
+    "name": "_IOHIDEventGetSenderID",
+    "image": "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit",
+    "address": "0x184ebcf8c",
+    "first_32_bytes": "000840f9c0035fd60100be52010000147f2303d5e923be6dfd7b01a9fd430091"
+  },
+  {
+    "name": "_IOHIDEventGetType",
+    "image": "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit",
+    "address": "0x184e75208",
+    "first_32_bytes": "083040f9000540b9c0035fd67f2303d5ffc303d1f85f0ba9f6570ca9f44f0da9"
+  },
+  {
+    "name": "_IOHIDEventSetEventFlags",
+    "image": "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit",
+    "address": "0x184ebcec0",
+    "first_32_bytes": "083040f9010900b9c0035fd6083040f9080940b900010012c0035fd6083040f9",
+    "analyst_decoded_three_instruction_body": [
+      "ldr x8,[x0,#0x60]",
+      "str w1,[x8,#8]",
+      "ret"
+    ],
+    "derived_signature": "void IOHIDEventSetEventFlags(CFTypeRef event,uint32_t flags)"
+  },
+  {
+    "name": "_IOHIDEventSetSenderID",
+    "image": "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit",
+    "address": "0x184ebcf00",
+    "first_32_bytes": "010800f9002440f9800300b47f2303d5ff0301d1fd7b03a9fdc30091e8230091"
+  }
+]

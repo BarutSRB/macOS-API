@@ -1,0 +1,129 @@
+[
+  {
+    "id": "touch-benchmark-26b123-owner-handlers-versus-external-AX",
+    "title": "Temporary SIP-enabled touch handler versus AX benchmark on equivalent native window sizes",
+    "finding_type": "controlled_microbenchmark",
+    "status": "probe_observation",
+    "summary": "On27.2 build26B123,640 timed exact width changes on a lightweight owned AppKit fixture yielded median externalAX call0.446ms, owner publicnative call0.328ms, owner touchchanged call0.296ms, and owner touchbegin/change/end0.513ms. All native/content/draw/CG geometry matched. These are different call boundaries; no foreign-window touch transport, batching or product speedup was demonstrated. Touch policy snapped to an adjacent fixture sentinel in the rejected calibration; moving only the sentinel away restored exact parity.",
+    "apis": [
+      {
+        "name": "AXUIElementSetAttributeValue",
+        "framework": "HIServices",
+        "kind": "function",
+        "visibility": "public",
+        "sip_requirement": "not_required"
+      },
+      {
+        "name": "-[NSWindow setFrame:display:]",
+        "framework": "AppKit",
+        "kind": "objc_method",
+        "visibility": "public",
+        "sip_requirement": "not_required"
+      },
+      {
+        "name": "-[NSWindow _beginResizeWithDirection:locationInWindow:forDirectTouch:]",
+        "framework": "AppKit",
+        "kind": "objc_method",
+        "visibility": "private",
+        "sip_requirement": "not_required"
+      },
+      {
+        "name": "-[NSWindow _resizeChangedForDirectTouch:locationInWindow:incrementalDelta:modifierFlags:]",
+        "framework": "AppKit",
+        "kind": "objc_method",
+        "visibility": "private",
+        "sip_requirement": "not_required"
+      },
+      {
+        "name": "-[NSWindow _endResizeForDirectTouch:]",
+        "framework": "AppKit",
+        "kind": "objc_method",
+        "visibility": "private",
+        "sip_requirement": "not_required"
+      }
+    ],
+    "signatures": [],
+    "tested_contexts": [
+      {
+        "version": "27.2",
+        "build": "26B123",
+        "architecture": "arm64 helpers / arm64e system frameworks",
+        "sip": "enabled",
+        "scope": "Ordinary AX-trusted separate controller and genuine disposable target. AX called externally; private touch handlers and native setter executed cooperatively inside owner. Width-only620/720, height450, lightweight content418 high; 160timed per route plus64warmup and8preflight. No physical touch or third-party app/batch success test."
+      }
+    ],
+    "restrictions": [
+      "Private handler SIP-not-required result applies to owner-local invocation, not foreign-window access.",
+      "AX external versus native/touch owner-local call durations cover different boundaries; no OmniWM speedup ratio.",
+      "Forced native drawing and CG publication checks do not establish display presentation latency.",
+      "Interactive touch resize has snapping policy; rejected unequal geometry was excluded from timed samples."
+    ],
+    "probe_results": [
+      {
+        "operation": "External AX/native/touch-step/touch-full equivalence",
+        "outcome": "applied",
+        "timed_samples": 640,
+        "warmup_samples": 64,
+        "per_route_timed": 160,
+        "sentinel_unchanged": true,
+        "timing_summary": "ExternalAX median0.4463125ms;p95.6027917ms. Ownernative.3276667/.4122083;touchstep.2963333/.3855417;fulltouch.51275/.653625."
+      },
+      {
+        "operation": "Foreign NSWindow receiver lookup",
+        "outcome": "absent",
+        "scope": "Controller local window count0, target/sentinel local lookupnil. Ownership observation only, not authorization-denial or foreign invocation result."
+      }
+    ],
+    "supersedes": [],
+    "evidence": [
+      {
+        "path": "research/updates/26B123/touch-resize-benchmark/README.md",
+        "line_start": 1,
+        "line_end": 52,
+        "role": "bounded_microbenchmark_result"
+      },
+      {
+        "path": "research/updates/26B123/touch-resize-benchmark/evidence/run-01/results.json",
+        "line_start": 1,
+        "line_end": 86548,
+        "role": "complete_timed_native_draw_and_CG_observations"
+      },
+      {
+        "path": "research/updates/26B123/touch-resize-benchmark/evidence/run-01/context.json",
+        "line_start": 1,
+        "line_end": 24,
+        "role": "exact_test_build_permissions_sources_and_binaries"
+      },
+      {
+        "path": "research/updates/26B123/touch-resize-benchmark/evidence/summary.json",
+        "line_start": 1,
+        "line_end": 333,
+        "role": "independently_reproducible_statistics"
+      },
+      {
+        "path": "research/updates/26B123/touch-resize-benchmark/evidence/source/BenchFixture.m",
+        "line_start": 1,
+        "line_end": 151,
+        "role": "actual_owner_touch_handler_and_native_calls"
+      },
+      {
+        "path": "research/updates/26B123/touch-resize-benchmark/evidence/source/BenchController.m",
+        "line_start": 1,
+        "line_end": 129,
+        "role": "external_AX_and_ownership_observation"
+      },
+      {
+        "path": "research/updates/26B123/touch-resize-benchmark/evidence/calibration-01/results.json",
+        "line_start": 1,
+        "line_end": 709,
+        "role": "rejected_snapped_geometry"
+      },
+      {
+        "path": "research/updates/26B123/touch-resize-benchmark/evidence/calibration-02/results.json",
+        "line_start": 1,
+        "line_end": 1187,
+        "role": "successful_parity_control"
+      }
+    ]
+  }
+]

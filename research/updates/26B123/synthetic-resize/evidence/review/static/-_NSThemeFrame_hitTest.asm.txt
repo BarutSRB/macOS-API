@@ -1,0 +1,42 @@
+
+/Users/barut/macOS-API-Research/snapshots/27.2-26B123-arm64e/Binaries/AppKit:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+000000018a54cf50 <-[NSThemeFrame hitTest:]>:
+18a54cf50: d503237f    	pacibsp
+18a54cf54: 6dbd23e9    	stp	d9, d8, [sp, #-0x30]!
+18a54cf58: a9014ff4    	stp	x20, x19, [sp, #0x10]
+18a54cf5c: a9027bfd    	stp	x29, x30, [sp, #0x20]
+18a54cf60: 910083fd    	add	x29, sp, #0x20
+18a54cf64: 4ea11c28    	mov.16b	v8, v1
+18a54cf68: 4ea01c09    	mov.16b	v9, v0
+18a54cf6c: aa0003f3    	mov	x19, x0
+18a54cf70: 956ce530    	bl	0x190086430 [superview] <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44e3130>
+18a54cf74: 4ea91d20    	mov.16b	v0, v9
+18a54cf78: 4ea81d01    	mov.16b	v1, v8
+18a54cf7c: b40000a0    	cbz	x0, 0x18a54cf90 <-[NSThemeFrame hitTest:]+0x40>
+18a54cf80: 4ea91d20    	mov.16b	v0, v9
+18a54cf84: 4ea81d01    	mov.16b	v1, v8
+18a54cf88: d2800002    	mov	x2, #0x0                ; =0
+18a54cf8c: 956bf709    	bl	0x19004abb0 [convertPoint:toView:] <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a78b0>
+18a54cf90: d02b1128    	adrp	x8, 0x1e0772000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ab961251>
+18a54cf94: f9462100    	ldr	x0, [x8, #0xc40]
+18a54cf98: 6f00e402    	movi.2d	v2, #0000000000000000
+18a54cf9c: 956bf549    	bl	0x19004a4c0 [contextWithPoint:radius:] <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a71c0>
+18a54cfa0: aa0003f4    	mov	x20, x0
+18a54cfa4: 52800022    	mov	w2, #0x1                ; =1
+18a54cfa8: 956caf5a    	bl	0x190078d10 [setIncludeResizeRegion:] <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44d5a10>
+18a54cfac: aa1303e0    	mov	x0, x19
+18a54cfb0: aa1403e1    	mov	x1, x20
+18a54cfb4: 4ea91d20    	mov.16b	v0, v9
+18a54cfb8: 4ea81d01    	mov.16b	v1, v8
+18a54cfbc: 52800022    	mov	w2, #0x1                ; =1
+18a54cfc0: a9427bfd    	ldp	x29, x30, [sp, #0x20]
+18a54cfc4: a9414ff4    	ldp	x20, x19, [sp, #0x10]
+18a54cfc8: 6cc323e9    	ldp	d9, d8, [sp], #0x30
+18a54cfcc: d50323ff    	autibsp
+18a54cfd0: ca1e07d0    	eor	x16, x30, x30, lsl #1
+18a54cfd4: b6f00050    	tbz	x16, #0x3e, 0x18a54cfdc <-[NSThemeFrame hitTest:]+0x8c>
+18a54cfd8: d4388e20    	brk	#0xc471
+18a54cfdc: 141d7894    	b	0x18acab22c <-[NSThemeFrame _performHitTestForContext:point:preferPointOverContext:]>

@@ -1,0 +1,25 @@
+1829a77f4	pacibsp
+1829a77f8	sub sp,sp,#0x30
+1829a77fc	stp x29,x30,[sp, #0x20]
+1829a7800	add x29,sp,#0x20
+1829a7804	adrp x8,0x1e01cc000
+1829a7808	ldr x8,[x8, #0x7f0]
+1829a780c	ldr x8,[x8]
+1829a7810	stur x8,[x29, #-0x8]
+1829a7814	stur w1,[x29, #-0xc]
+1829a7818	stp w3,w2,[sp, #0xc]
+1829a781c	sub x1,x29,#0xc
+1829a7820	add x2,sp,#0x10
+1829a7824	add x3,sp,#0xc
+1829a7828	mov w4,#0x1
+1829a782c	bl 0x1829a7510
+1829a7830	adrp x8,0x1e01cc000
+1829a7834	ldr x8,[x8, #0x7f0]
+1829a7838	ldr x8,[x8]
+1829a783c	ldur x9,[x29, #-0x8]
+1829a7840	cmp x8,x9
+1829a7844	b.ne 0x1829a7854
+1829a7848	ldp x29,x30,[sp, #0x20]
+1829a784c	add sp,sp,#0x30
+1829a7850	retab
+1829a7854	bl 0x18806c140

@@ -1,0 +1,1043 @@
+image: AppKit
+old: +[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:] @ 0x18ae6b73c size 2016
+new: +[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:] @ 0x18b0b99ac size 2016
+kind: code token_delta: 3
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -178,5 +178,5 @@
+ f1000d1f
+ 540000a2
+-["ADDR", 2432696329, ["DATA", "__DATA_CONST", "__const", "_KeyboardUIActions", 320]]
++["ADDR", 2432696329, ["DATA", "__DATA_CONST", "__const", "_NSViewSizeHeightValidationParams", 1072]]
+ f8687928
+ ["B", ["SELF", 860]]
+@@ -203,5 +203,5 @@
+ f1004e1f
+ 9a9f9210
+-["ADDR", 2432696337, ["FN", "-[NSApplication _terminateFromSender:askIfShouldTerminate:saveWindows:]#anon1590", 0]]
++["ADDR", 2432696337, ["FN", "-[NSApplication _terminateFromSender:askIfShouldTerminate:saveWindows:]#anon1617", 0]]
+ b8b07a30
+ ["ADDR", 17, ["SELF", 920]]
+@@ -348,5 +348,5 @@
+ f1000d1f
+ 540000a8
+-["ADDR", 2432696329, ["DATA", "__DATA_CONST", "__const", "_KeyboardUIActions", 344]]
++["ADDR", 2432696329, ["DATA", "__DATA_CONST", "__const", "_NSViewSizeHeightValidationParams", 1096]]
+ f8687928
+ ["B", ["SELF", 1616]]
+
+== 26B5112a disassembly (extracted Binaries/AppKit) ==
+000000018ae6b73c <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]>:
+18ae6b73c:     	pacibsp
+18ae6b740:     	sub	sp, sp, #0x80
+18ae6b744:     	stp	x28, x27, [sp, #0x20]
+18ae6b748:     	stp	x26, x25, [sp, #0x30]
+18ae6b74c:     	stp	x24, x23, [sp, #0x40]
+18ae6b750:     	stp	x22, x21, [sp, #0x50]
+18ae6b754:     	stp	x20, x19, [sp, #0x60]
+18ae6b758:     	stp	x29, x30, [sp, #0x70]
+18ae6b75c:     	add	x29, sp, #0x70
+18ae6b760:     	mov	x21, x3
+18ae6b764:     	mov	x28, x2
+18ae6b768:     	mov	x27, x0
+18ae6b76c:     	mov	x0, x4
+18ae6b770:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0d0>
+18ae6b774:     	mov	x19, x0
+18ae6b778:     	bl	0x1900429a0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a4ba0>
+18ae6b77c:     	bl	0x19010cd00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456ef00>
+18ae6b780:     	mov	x20, x0
+18ae6b784:     	mov	x0, x27
+18ae6b788:     	mov	x2, x19
+18ae6b78c:     	bl	0x19004b2e0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44ad4e0>
+18ae6b790:     	mov	x26, x0
+18ae6b794:     	mov	x0, x19
+18ae6b798:     	bl	0x190045c00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a7e00>
+18ae6b79c:     	mov	x23, x0
+18ae6b7a0:     	mov	x0, x19
+18ae6b7a4:     	bl	0x19005d420 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44bf620>
+18ae6b7a8:     	cbz	x26, 0x18ae6bb48 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x40c>
+18ae6b7ac:     	mov	x25, x0
+18ae6b7b0:     	str	w21, [sp, #0x14]
+18ae6b7b4:     	adrp	x8, 0x1e0160000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545c2200>
+18ae6b7b8:     	ldr	x8, [x8, #0x68]
+18ae6b7bc:     	ldr	x0, [x8]
+18ae6b7c0:     	adrp	x2, 0x1e0160000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545c2200>
+18ae6b7c4:     	ldr	x2, [x2, #0x628]
+18ae6b7c8:     	adrp	x3, 0x1e0160000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545c2200>
+18ae6b7cc:     	ldr	x3, [x3, #0x638]
+18ae6b7d0:     	mov	x1, #0x0                ; =0
+18ae6b7d4:     	bl	0x1900f81f0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x455a3f0>
+18ae6b7d8:     	mov	x22, x0
+18ae6b7dc:     	adrp	x8, 0x1e0193000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545f5200>
+18ae6b7e0:     	ldr	x8, [x8, #0xe98]
+18ae6b7e4:     	ldr	x1, [x8]
+18ae6b7e8:     	mov	x2, x26
+18ae6b7ec:     	bl	0x1900f8280 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x455a480>
+18ae6b7f0:     	str	xzr, [sp, #0x18]
+18ae6b7f4:     	cmp	x23, #0x9
+18ae6b7f8:     	b.ne	0x18ae6b888 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x14c>
+18ae6b7fc:     	mov	x0, x19
+18ae6b800:     	bl	0x19008c940 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44eeb40>
+18ae6b804:     	cbz	w0, 0x18ae6b888 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x14c>
+18ae6b808:     	adrp	x8, 0x1e0193000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545f5200>
+18ae6b80c:     	ldr	x8, [x8, #0xbf8]
+18ae6b810:     	ldr	x8, [x8]
+18ae6b814:     	str	x8, [sp, #0x18]
+18ae6b818:     	mov	x0, x20
+18ae6b81c:     	bl	0x19001add0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x447cfd0>
+18ae6b820:     	tbnz	w0, #0x0, 0x18ae6b8d8 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x19c>
+18ae6b824:     	mov	x0, x20
+18ae6b828:     	mov	x2, x26
+18ae6b82c:     	bl	0x19006ef00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44d1100>
+18ae6b830:     	bl	0x19010cd00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456ef00>
+18ae6b834:     	mov	x27, x0
+18ae6b838:     	ldr	x3, [sp, #0x18]
+18ae6b83c:     	mov	x0, x20
+18ae6b840:     	mov	x2, x26
+18ae6b844:     	bl	0x19006ef20 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44d1120>
+18ae6b848:     	bl	0x19010cd00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456ef00>
+18ae6b84c:     	mov	x21, x0
+18ae6b850:     	mov	x0, x27
+18ae6b854:     	bl	0x19001add0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x447cfd0>
+18ae6b858:     	mov	x24, x0
+18ae6b85c:     	mov	x0, x21
+18ae6b860:     	bl	0x19001add0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x447cfd0>
+18ae6b864:     	cbz	x21, 0x18ae6b874 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x138>
+18ae6b868:     	eor	w8, w0, #0x1
+18ae6b86c:     	orr	w8, w24, w8
+18ae6b870:     	tbnz	w8, #0x0, 0x18ae6b878 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x13c>
+18ae6b874:     	str	xzr, [sp, #0x18]
+18ae6b878:     	mov	x0, x21
+18ae6b87c:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18ae6b880:     	mov	x0, x27
+18ae6b884:     	b	0x18ae6b8d4 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x198>
+18ae6b888:     	add	x3, sp, #0x18
+18ae6b88c:     	mov	x0, x27
+18ae6b890:     	mov	x2, x19
+18ae6b894:     	mov	x4, #0x0                ; =0
+18ae6b898:     	bl	0x19001b290 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x447d490>
+18ae6b89c:     	cbz	w0, 0x18ae6b8d8 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x19c>
+18ae6b8a0:     	mov	x0, x19
+18ae6b8a4:     	bl	0x190044f40 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a7140>
+18ae6b8a8:     	bl	0x19010cd00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456ef00>
+18ae6b8ac:     	mov	x21, x0
+18ae6b8b0:     	bl	0x19010cee0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0e0>
+18ae6b8b4:     	bl	0x190001020 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4463220>
+18ae6b8b8:     	mov	x2, x0
+18ae6b8bc:     	adrp	x8, 0x1e0193000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545f5200>
+18ae6b8c0:     	ldr	x8, [x8, #0x610]
+18ae6b8c4:     	ldr	x1, [x8]
+18ae6b8c8:     	mov	x0, x22
+18ae6b8cc:     	bl	0x1900f8280 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x455a480>
+18ae6b8d0:     	mov	x0, x21
+18ae6b8d4:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18ae6b8d8:     	ldr	x2, [sp, #0x18]
+18ae6b8dc:     	cbz	x2, 0x18ae6b8f4 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x1b8>
+18ae6b8e0:     	adrp	x8, 0x1e0193000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545f5200>
+18ae6b8e4:     	ldr	x8, [x8, #0xb78]
+18ae6b8e8:     	ldr	x1, [x8]
+18ae6b8ec:     	mov	x0, x22
+18ae6b8f0:     	bl	0x1900f8280 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x455a480>
+18ae6b8f4:     	mov	x0, x19
+18ae6b8f8:     	bl	0x1900617f0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c39f0>
+18ae6b8fc:     	cmp	x0, #0x1
+18ae6b900:     	b.ne	0x18ae6ba10 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x2d4>
+18ae6b904:     	cmp	x23, #0x11
+18ae6b908:     	b.ne	0x18ae6b9f0 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x2b4>
+18ae6b90c:     	str	x20, [sp, #0x8]
+18ae6b910:     	mov	x20, x28
+18ae6b914:     	adrp	x8, 0x1e015f000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545c1200>
+18ae6b918:     	ldr	x28, [x8, #0x9d0]
+18ae6b91c:     	adrp	x8, 0x1e016d000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545cf200>
+18ae6b920:     	ldr	x0, [x8, #0xab0]
+18ae6b924:     	bl	0x190062b00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c4d00>
+18ae6b928:     	bl	0x19010cd00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456ef00>
+18ae6b92c:     	mov	x26, x0
+18ae6b930:     	bl	0x190069d40 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44cbf40>
+18ae6b934:     	bl	0x19010cd00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456ef00>
+18ae6b938:     	mov	x27, x0
+18ae6b93c:     	bl	0x190053790 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44b5990>
+18ae6b940:     	bl	0x19010cd00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456ef00>
+18ae6b944:     	mov	x21, x0
+18ae6b948:     	mov	x0, x28
+18ae6b94c:     	mov	x2, x21
+18ae6b950:     	bl	0x190062480 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c4680>
+18ae6b954:     	bl	0x19010cd00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456ef00>
+18ae6b958:     	mov	x24, x0
+18ae6b95c:     	adrp	x8, 0x1e015f000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545c1200>
+18ae6b960:     	ldr	x8, [x8, #0x3c8]
+18ae6b964:     	ldr	x2, [x8]
+18ae6b968:     	bl	0x1900665f0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c87f0>
+18ae6b96c:     	bl	0x19010cd00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456ef00>
+18ae6b970:     	mov	x28, x0
+18ae6b974:     	mov	x0, x24
+18ae6b978:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18ae6b97c:     	mov	x0, x21
+18ae6b980:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18ae6b984:     	mov	x0, x27
+18ae6b988:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18ae6b98c:     	mov	x0, x26
+18ae6b990:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18ae6b994:     	adrp	x2, 0x1e28b5000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1adbbca39>
+18ae6b998:     	add	x2, x2, #0x970
+18ae6b99c:     	mov	x0, x28
+18ae6b9a0:     	bl	0x19005e9d0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c0bd0>
+18ae6b9a4:     	tbnz	w0, #0x0, 0x18ae6b9bc <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x280>
+18ae6b9a8:     	adrp	x2, 0x1e28b6000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1adbbda39>
+18ae6b9ac:     	add	x2, x2, #0x7d0
+18ae6b9b0:     	mov	x0, x28
+18ae6b9b4:     	bl	0x19005e9d0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c0bd0>
+18ae6b9b8:     	cbz	w0, 0x18ae6b9dc <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x2a0>
+18ae6b9bc:     	adrp	x8, 0x1e0193000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545f5200>
+18ae6b9c0:     	ldr	x8, [x8, #0xaf8]
+18ae6b9c4:     	ldr	x1, [x8]
+18ae6b9c8:     	adrp	x8, 0x1e0193000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545f5200>
+18ae6b9cc:     	ldr	x8, [x8, #0xb08]
+18ae6b9d0:     	ldr	x2, [x8]
+18ae6b9d4:     	mov	x0, x22
+18ae6b9d8:     	bl	0x1900f8280 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x455a480>
+18ae6b9dc:     	mov	x0, x28
+18ae6b9e0:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18ae6b9e4:     	mov	x28, x20
+18ae6b9e8:     	ldr	x20, [sp, #0x8]
+18ae6b9ec:     	b	0x18ae6ba10 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x2d4>
+18ae6b9f0:     	adrp	x8, 0x1e0193000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545f5200>
+18ae6b9f4:     	ldr	x8, [x8, #0xaf8]
+18ae6b9f8:     	ldr	x1, [x8]
+18ae6b9fc:     	adrp	x8, 0x1e0193000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545f5200>
+18ae6ba00:     	ldr	x8, [x8, #0xb08]
+18ae6ba04:     	ldr	x2, [x8]
+18ae6ba08:     	mov	x0, x22
+18ae6ba0c:     	bl	0x1900f8280 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x455a480>
+18ae6ba10:     	mov	x0, x19
+18ae6ba14:     	bl	0x19006a710 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44cc910>
+18ae6ba18:     	adrp	x8, 0x1e0193000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545f5200>
+18ae6ba1c:     	ldr	x8, [x8, #0x928]
+18ae6ba20:     	ldr	x1, [x8]
+18ae6ba24:     	adrp	x8, 0x1e0193000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545f5200>
+18ae6ba28:     	ldr	x8, [x8, #0x920]
+18ae6ba2c:     	adrp	x9, 0x1e0193000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545f5200>
+18ae6ba30:     	ldr	x9, [x9, #0x910]
+18ae6ba34:     	cmp	x0, #0x2
+18ae6ba38:     	csel	x8, x8, x9, eq
+18ae6ba3c:     	ldr	x2, [x8]
+18ae6ba40:     	mov	x0, x22
+18ae6ba44:     	bl	0x1900f8280 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x455a480>
+18ae6ba48:     	sub	x8, x25, #0x1
+18ae6ba4c:     	cmp	x8, #0x3
+18ae6ba50:     	b.hs	0x18ae6ba64 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x328>
+18ae6ba54:     	adrp	x9, 0x1e0706000 <__NSTISelectedTextRangeContext+0x18>
+18ae6ba58:     	add	x9, x9, #0x368
+18ae6ba5c:     	ldr	x8, [x9, x8, lsl #3]
+18ae6ba60:     	b	0x18ae6ba98 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x35c>
+18ae6ba64:     	cmp	x23, #0x13
+18ae6ba68:     	cset	w8, hi
+18ae6ba6c:     	mov	w9, #0x6e0              ; =1760
+18ae6ba70:     	lsr	w9, w9, w23
+18ae6ba74:     	orr	w8, w8, w9
+18ae6ba78:     	cmp	x25, #0x4
+18ae6ba7c:     	cset	w9, eq
+18ae6ba80:     	adrp	x10, 0x1e0193000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545f5200>
+18ae6ba84:     	ldr	x10, [x10, #0xa90]
+18ae6ba88:     	adrp	x11, 0x1e0193000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545f5200>
+18ae6ba8c:     	ldr	x11, [x11, #0xac8]
+18ae6ba90:     	tst	w8, w9
+18ae6ba94:     	csel	x8, x11, x10, ne
+18ae6ba98:     	ldr	x2, [x8]
+18ae6ba9c:     	adrp	x8, 0x1e0193000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545f5200>
+18ae6baa0:     	ldr	x8, [x8, #0xab0]
+18ae6baa4:     	ldr	x26, [x8]
+18ae6baa8:     	mov	x0, x22
+18ae6baac:     	mov	x1, x26
+18ae6bab0:     	bl	0x1900f8280 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x455a480>
+18ae6bab4:     	cmp	x23, #0x13
+18ae6bab8:     	b.hi	0x18ae6bd38 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x5fc>
+18ae6babc:     	mov	x16, x23
+18ae6bac0:     	cmp	x16, #0x13
+18ae6bac4:     	csel	x16, x16, xzr, ls
+18ae6bac8:     	adrp	x17, 0x18a733000 <-[NSApplication _terminateFromSender:askIfShouldTerminate:saveWindows:]+0xf74c>
+18ae6bacc:     	add	x17, x17, #0xc64
+18ae6bad0:     	ldrsw	x16, [x17, x16, lsl #2]
+18ae6bad4:     	adr	x17, 0x18ae6bad4 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x398>
+18ae6bad8:     	add	x16, x17, x16
+18ae6badc:     	br	x16
+18ae6bae0:     	mov	x0, x19
+18ae6bae4:     	bl	0x1900856b0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44e78b0>
+18ae6bae8:     	adrp	x8, 0x1e0193000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545f5200>
+18ae6baec:     	ldr	x8, [x8, #0xb10]
+18ae6baf0:     	ldr	x26, [x8]
+18ae6baf4:     	adrp	x8, 0x1e2a2c000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1add33a39>
+18ae6baf8:     	add	x8, x8, #0x768
+18ae6bafc:     	adrp	x9, 0x1e2a2c000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1add33a39>
+18ae6bb00:     	add	x9, x9, #0x780
+18ae6bb04:     	cmp	x0, #0x0
+18ae6bb08:     	csel	x2, x9, x8, eq
+18ae6bb0c:     	b	0x18ae6bd2c <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x5f0>
+18ae6bb10:     	mov	x0, x19
+18ae6bb14:     	bl	0x1900830c0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44e52c0>
+18ae6bb18:     	mov	x21, x0
+18ae6bb1c:     	cbz	w0, 0x18ae6bc60 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x524>
+18ae6bb20:     	sub	x8, x25, #0x2
+18ae6bb24:     	cmp	x8, #0x3
+18ae6bb28:     	b.hs	0x18ae6bc44 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x508>
+18ae6bb2c:     	adrp	x8, 0x1e0193000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545f5200>
+18ae6bb30:     	ldr	x8, [x8, #0x938]
+18ae6bb34:     	ldr	x26, [x8]
+18ae6bb38:     	b	0x18ae6bc48 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x50c>
+18ae6bb3c:     	cbz	x22, 0x18ae6bb48 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x40c>
+18ae6bb40:     	mov	x0, x22
+18ae6bb44:     	bl	0x1900f8370 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x455a570>
+18ae6bb48:     	mov	x21, #0x0               ; =0
+18ae6bb4c:     	b	0x18ae6be10 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x6d4>
+18ae6bb50:     	tst	x25, #0xfffffffffffffffb
+18ae6bb54:     	b.ne	0x18ae6bd38 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x5fc>
+18ae6bb58:     	mov	x0, x19
+18ae6bb5c:     	bl	0x1900856b0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44e78b0>
+18ae6bb60:     	cbz	x0, 0x18ae6bd38 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x5fc>
+18ae6bb64:     	adrp	x8, 0x1e0193000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545f5200>
+18ae6bb68:     	ldr	x8, [x8, #0xab8]
+18ae6bb6c:     	b	0x18ae6bd28 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x5ec>
+18ae6bb70:     	mov	x0, x19
+18ae6bb74:     	bl	0x1900856b0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44e78b0>
+18ae6bb78:     	cmn	x0, #0x1
+18ae6bb7c:     	b.ne	0x18ae6bba8 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x46c>
+18ae6bb80:     	adrp	x8, 0x1e016d000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545cf200>
+18ae6bb84:     	ldr	x0, [x8, #0xda0]
+18ae6bb88:     	mov	w2, #0x2                ; =2
+18ae6bb8c:     	bl	0x190066430 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c8630>
+18ae6bb90:     	mov	x2, x0
+18ae6bb94:     	adrp	x8, 0x1e0193000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545f5200>
+18ae6bb98:     	ldr	x8, [x8, #0x498]
+18ae6bb9c:     	ldr	x1, [x8]
+18ae6bba0:     	mov	x0, x22
+18ae6bba4:     	bl	0x1900f8280 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x455a480>
+18ae6bba8:     	mov	x0, x19
+18ae6bbac:     	bl	0x1900856b0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44e78b0>
+18ae6bbb0:     	adrp	x8, 0x1e0193000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545f5200>
+18ae6bbb4:     	ldr	x8, [x8, #0x668]
+18ae6bbb8:     	ldr	x26, [x8]
+18ae6bbbc:     	cmp	x0, #0x1
+18ae6bbc0:     	b.ne	0x18ae6bd08 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x5cc>
+18ae6bbc4:     	adrp	x8, 0x1e0193000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545f5200>
+18ae6bbc8:     	ldr	x8, [x8, #0x658]
+18ae6bbcc:     	b	0x18ae6bd28 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x5ec>
+18ae6bbd0:     	mov	x0, x19
+18ae6bbd4:     	bl	0x1900856b0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44e78b0>
+18ae6bbd8:     	adrp	x8, 0x1e0193000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545f5200>
+18ae6bbdc:     	ldr	x8, [x8, #0x668]
+18ae6bbe0:     	ldr	x26, [x8]
+18ae6bbe4:     	adrp	x8, 0x1e0193000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545f5200>
+18ae6bbe8:     	ldr	x8, [x8, #0x698]
+18ae6bbec:     	adrp	x9, 0x1e0193000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545f5200>
+18ae6bbf0:     	ldr	x9, [x9, #0x658]
+18ae6bbf4:     	cmp	x0, #0x0
+18ae6bbf8:     	csel	x8, x9, x8, eq
+18ae6bbfc:     	b	0x18ae6bd28 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x5ec>
+18ae6bc00:     	mov	x0, x19
+18ae6bc04:     	bl	0x1900856b0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44e78b0>
+18ae6bc08:     	cmp	x0, #0x0
+18ae6bc0c:     	ldr	w8, [sp, #0x14]
+18ae6bc10:     	csinc	w8, w8, wzr, ne
+18ae6bc14:     	adrp	x9, 0x1e0193000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545f5200>
+18ae6bc18:     	ldr	x9, [x9, #0xb10]
+18ae6bc1c:     	ldr	x1, [x9]
+18ae6bc20:     	adrp	x9, 0x1e2a2c000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1add33a39>
+18ae6bc24:     	add	x9, x9, #0x768
+18ae6bc28:     	adrp	x10, 0x1e2a2c000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1add33a39>
+18ae6bc2c:     	add	x10, x10, #0x780
+18ae6bc30:     	cmp	w8, #0x0
+18ae6bc34:     	csel	x2, x10, x9, ne
+18ae6bc38:     	mov	x0, x22
+18ae6bc3c:     	bl	0x1900f8280 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x455a480>
+18ae6bc40:     	b	0x18ae6bd38 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x5fc>
+18ae6bc44:     	cbnz	x25, 0x18ae6bc60 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x524>
+18ae6bc48:     	adrp	x8, 0x1e0193000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545f5200>
+18ae6bc4c:     	ldr	x8, [x8, #0xac0]
+18ae6bc50:     	ldr	x2, [x8]
+18ae6bc54:     	mov	x0, x22
+18ae6bc58:     	mov	x1, x26
+18ae6bc5c:     	bl	0x1900f8280 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x455a480>
+18ae6bc60:     	mov	x0, x19
+18ae6bc64:     	bl	0x1900856b0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44e78b0>
+18ae6bc68:     	cmp	x0, #0x0
+18ae6bc6c:     	cset	w8, ne
+18ae6bc70:     	orr	w8, w8, w21
+18ae6bc74:     	adrp	x9, 0x1e0193000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545f5200>
+18ae6bc78:     	ldr	x9, [x9, #0xb10]
+18ae6bc7c:     	ldr	x1, [x9]
+18ae6bc80:     	adrp	x9, 0x1e2a2c000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1add33a39>
+18ae6bc84:     	add	x9, x9, #0x780
+18ae6bc88:     	adrp	x10, 0x1e2a2c000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1add33a39>
+18ae6bc8c:     	add	x10, x10, #0x768
+18ae6bc90:     	tst	w8, #0x1
+18ae6bc94:     	csel	x2, x10, x9, ne
+18ae6bc98:     	mov	x0, x22
+18ae6bc9c:     	bl	0x1900f8280 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x455a480>
+18ae6bca0:     	adrp	x8, 0x1e016d000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545cf200>
+18ae6bca4:     	ldr	x21, [x8, #0xda0]
+18ae6bca8:     	mov	x0, x19
+18ae6bcac:     	bl	0x1900443d0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a65d0>
+18ae6bcb0:     	mov	x2, x0
+18ae6bcb4:     	mov	x0, x21
+18ae6bcb8:     	bl	0x1900663f0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c85f0>
+18ae6bcbc:     	mov	x2, x0
+18ae6bcc0:     	adrp	x8, 0x1e0193000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545f5200>
+18ae6bcc4:     	ldr	x8, [x8, #0x6f8]
+18ae6bcc8:     	ldr	x1, [x8]
+18ae6bccc:     	mov	x0, x22
+18ae6bcd0:     	bl	0x1900f8280 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x455a480>
+18ae6bcd4:     	cbnz	x23, 0x18ae6bd38 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x5fc>
+18ae6bcd8:     	mov	x0, x19
+18ae6bcdc:     	bl	0x190083e80 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44e6080>
+18ae6bce0:     	cbz	w0, 0x18ae6bd38 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x5fc>
+18ae6bce4:     	adrp	x8, 0x1e0193000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545f5200>
+18ae6bce8:     	ldr	x8, [x8, #0x4b0]
+18ae6bcec:     	ldr	x1, [x8]
+18ae6bcf0:     	adrp	x8, 0x1e0160000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545c2200>
+18ae6bcf4:     	ldr	x8, [x8, #0xa0]
+18ae6bcf8:     	ldr	x2, [x8]
+18ae6bcfc:     	mov	x0, x22
+18ae6bd00:     	bl	0x1900f8280 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x455a480>
+18ae6bd04:     	b	0x18ae6bd38 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x5fc>
+18ae6bd08:     	mov	x0, x19
+18ae6bd0c:     	bl	0x1900617f0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c39f0>
+18ae6bd10:     	adrp	x8, 0x1e0193000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545f5200>
+18ae6bd14:     	ldr	x8, [x8, #0x688]
+18ae6bd18:     	adrp	x9, 0x1e0193000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545f5200>
+18ae6bd1c:     	ldr	x9, [x9, #0x670]
+18ae6bd20:     	cmp	x0, #0x0
+18ae6bd24:     	csel	x8, x8, x9, eq
+18ae6bd28:     	ldr	x2, [x8]
+18ae6bd2c:     	mov	x0, x22
+18ae6bd30:     	mov	x1, x26
+18ae6bd34:     	bl	0x1900f8280 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x455a480>
+18ae6bd38:     	mov	x0, x19
+18ae6bd3c:     	bl	0x19004a820 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44aca20>
+18ae6bd40:     	cmp	x23, #0xe
+18ae6bd44:     	b.hi	0x18ae6bd68 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x62c>
+18ae6bd48:     	mov	w8, #0x1                ; =1
+18ae6bd4c:     	lsl	x8, x8, x23
+18ae6bd50:     	mov	w9, #0x78d0             ; =30928
+18ae6bd54:     	tst	x8, x9
+18ae6bd58:     	b.eq	0x18ae6bd68 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x62c>
+18ae6bd5c:     	sub	x8, x0, #0x3
+18ae6bd60:     	cmp	x8, #0x2
+18ae6bd64:     	b.lo	0x18ae6bd84 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x648>
+18ae6bd68:     	sub	x8, x0, #0x1
+18ae6bd6c:     	cmp	x8, #0x3
+18ae6bd70:     	b.hi	0x18ae6bd84 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x648>
+18ae6bd74:     	adrp	x9, 0x1e0706000 <__NSTISelectedTextRangeContext+0x18>
+18ae6bd78:     	add	x9, x9, #0x380
+18ae6bd7c:     	ldr	x8, [x9, x8, lsl #3]
+18ae6bd80:     	b	0x18ae6bd8c <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x650>
+18ae6bd84:     	adrp	x8, 0x1e0193000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545f5200>
+18ae6bd88:     	ldr	x8, [x8, #0xa68]
+18ae6bd8c:     	ldr	x2, [x8]
+18ae6bd90:     	adrp	x8, 0x1e0193000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545f5200>
+18ae6bd94:     	ldr	x8, [x8, #0xa50]
+18ae6bd98:     	ldr	x1, [x8]
+18ae6bd9c:     	mov	x0, x22
+18ae6bda0:     	bl	0x1900f8280 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x455a480>
+18ae6bda4:     	adrp	x8, 0x1e0193000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545f5200>
+18ae6bda8:     	ldr	x8, [x8, #0x7a8]
+18ae6bdac:     	ldr	x1, [x8]
+18ae6bdb0:     	adrp	x8, 0x1e0160000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545c2200>
+18ae6bdb4:     	ldr	x8, [x8, #0xa0]
+18ae6bdb8:     	adrp	x9, 0x1e0160000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545c2200>
+18ae6bdbc:     	ldr	x9, [x9, #0x98]
+18ae6bdc0:     	cmp	w28, #0x0
+18ae6bdc4:     	csel	x8, x8, x9, ne
+18ae6bdc8:     	ldr	x2, [x8]
+18ae6bdcc:     	mov	x0, x22
+18ae6bdd0:     	bl	0x1900f8280 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x455a480>
+18ae6bdd4:     	adrp	x8, 0x1e016d000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545cf200>
+18ae6bdd8:     	ldr	x21, [x8, #0xda0]
+18ae6bddc:     	mov	x0, x19
+18ae6bde0:     	bl	0x190044510 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a6710>
+18ae6bde4:     	mov	x0, x21
+18ae6bde8:     	bl	0x190066410 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c8610>
+18ae6bdec:     	mov	x2, x0
+18ae6bdf0:     	adrp	x8, 0x1e0193000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545f5200>
+18ae6bdf4:     	ldr	x8, [x8, #0x9c8]
+18ae6bdf8:     	ldr	x1, [x8]
+18ae6bdfc:     	mov	x0, x22
+18ae6be00:     	bl	0x1900f8280 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x455a480>
+18ae6be04:     	mov	x0, x22
+18ae6be08:     	bl	0x190102f40 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4565140>
+18ae6be0c:     	mov	x21, x0
+18ae6be10:     	mov	x0, x20
+18ae6be14:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18ae6be18:     	mov	x0, x19
+18ae6be1c:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18ae6be20:     	mov	x0, x21
+18ae6be24:     	ldp	x29, x30, [sp, #0x70]
+18ae6be28:     	ldp	x20, x19, [sp, #0x60]
+18ae6be2c:     	ldp	x22, x21, [sp, #0x50]
+18ae6be30:     	ldp	x24, x23, [sp, #0x40]
+18ae6be34:     	ldp	x26, x25, [sp, #0x30]
+18ae6be38:     	ldp	x28, x27, [sp, #0x20]
+18ae6be3c:     	add	sp, sp, #0x80
+18ae6be40:     	retab
+18ae6be44:     	b	0x18ae6befc <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x7c0>
+18ae6be48:     	b	0x18ae6be4c <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x710>
+18ae6be4c:     	str	x20, [sp, #0x8]
+18ae6be50:     	mov	x22, x0
+18ae6be54:     	mov	x0, x21
+18ae6be58:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18ae6be5c:     	b	0x18ae6be68 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x72c>
+18ae6be60:     	str	x20, [sp, #0x8]
+18ae6be64:     	mov	x22, x0
+18ae6be68:     	mov	x0, x27
+18ae6be6c:     	b	0x18ae6bed0 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x794>
+18ae6be70:     	b	0x18ae6befc <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x7c0>
+18ae6be74:     	b	0x18ae6befc <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x7c0>
+18ae6be78:     	mov	x22, x0
+18ae6be7c:     	mov	x0, x24
+18ae6be80:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18ae6be84:     	b	0x18ae6be8c <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x750>
+18ae6be88:     	mov	x22, x0
+18ae6be8c:     	mov	x0, x21
+18ae6be90:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18ae6be94:     	b	0x18ae6be9c <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x760>
+18ae6be98:     	mov	x22, x0
+18ae6be9c:     	mov	x0, x27
+18ae6bea0:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18ae6bea4:     	b	0x18ae6beac <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x770>
+18ae6bea8:     	mov	x22, x0
+18ae6beac:     	mov	x0, x26
+18ae6beb0:     	b	0x18ae6bed0 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x794>
+18ae6beb4:     	b	0x18ae6bf00 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x7c4>
+18ae6beb8:     	mov	x22, x0
+18ae6bebc:     	mov	x0, x28
+18ae6bec0:     	b	0x18ae6bed0 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x794>
+18ae6bec4:     	str	x20, [sp, #0x8]
+18ae6bec8:     	mov	x22, x0
+18ae6becc:     	mov	x0, x21
+18ae6bed0:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18ae6bed4:     	b	0x18ae6bf04 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x7c8>
+18ae6bed8:     	b	0x18ae6befc <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x7c0>
+18ae6bedc:     	b	0x18ae6befc <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x7c0>
+18ae6bee0:     	b	0x18ae6befc <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x7c0>
+18ae6bee4:     	b	0x18ae6befc <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x7c0>
+18ae6bee8:     	mov	x22, x0
+18ae6beec:     	b	0x18ae6bf0c <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x7d0>
+18ae6bef0:     	b	0x18ae6befc <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x7c0>
+18ae6bef4:     	b	0x18ae6befc <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x7c0>
+18ae6bef8:     	b	0x18ae6befc <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x7c0>
+18ae6befc:     	str	x20, [sp, #0x8]
+18ae6bf00:     	mov	x22, x0
+18ae6bf04:     	ldr	x0, [sp, #0x8]
+18ae6bf08:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18ae6bf0c:     	mov	x0, x19
+18ae6bf10:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18ae6bf14:     	mov	x0, x22
+18ae6bf18:     	bl	0x1900f84e0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x455a6e0>
+
+== 26B118 disassembly (extracted Binaries/AppKit) ==
+000000018b0b99ac <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]>:
+18b0b99ac:     	pacibsp
+18b0b99b0:     	sub	sp, sp, #0x80
+18b0b99b4:     	stp	x28, x27, [sp, #0x20]
+18b0b99b8:     	stp	x26, x25, [sp, #0x30]
+18b0b99bc:     	stp	x24, x23, [sp, #0x40]
+18b0b99c0:     	stp	x22, x21, [sp, #0x50]
+18b0b99c4:     	stp	x20, x19, [sp, #0x60]
+18b0b99c8:     	stp	x29, x30, [sp, #0x70]
+18b0b99cc:     	add	x29, sp, #0x70
+18b0b99d0:     	mov	x21, x3
+18b0b99d4:     	mov	x28, x2
+18b0b99d8:     	mov	x27, x0
+18b0b99dc:     	mov	x0, x4
+18b0b99e0:     	bl	0x19010cee0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569be0>
+18b0b99e4:     	mov	x19, x0
+18b0b99e8:     	bl	0x1900429b0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x449f6b0>
+18b0b99ec:     	bl	0x19010cd10 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569a10>
+18b0b99f0:     	mov	x20, x0
+18b0b99f4:     	mov	x0, x27
+18b0b99f8:     	mov	x2, x19
+18b0b99fc:     	bl	0x19004b2f0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a7ff0>
+18b0b9a00:     	mov	x26, x0
+18b0b9a04:     	mov	x0, x19
+18b0b9a08:     	bl	0x190045c10 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a2910>
+18b0b9a0c:     	mov	x23, x0
+18b0b9a10:     	mov	x0, x19
+18b0b9a14:     	bl	0x19005d450 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44ba150>
+18b0b9a18:     	cbz	x26, 0x18b0b9db8 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x40c>
+18b0b9a1c:     	mov	x25, x0
+18b0b9a20:     	str	w21, [sp, #0x14]
+18b0b9a24:     	adrp	x8, 0x1e015c000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545b8d00>
+18b0b9a28:     	ldr	x8, [x8, #0x78]
+18b0b9a2c:     	ldr	x0, [x8]
+18b0b9a30:     	adrp	x2, 0x1e015c000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545b8d00>
+18b0b9a34:     	ldr	x2, [x2, #0x638]
+18b0b9a38:     	adrp	x3, 0x1e015c000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545b8d00>
+18b0b9a3c:     	ldr	x3, [x3, #0x650]
+18b0b9a40:     	mov	x1, #0x0                ; =0
+18b0b9a44:     	bl	0x1900f81f0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4554ef0>
+18b0b9a48:     	mov	x22, x0
+18b0b9a4c:     	adrp	x8, 0x1e018f000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545ebd00>
+18b0b9a50:     	ldr	x8, [x8, #0xe10]
+18b0b9a54:     	ldr	x1, [x8]
+18b0b9a58:     	mov	x2, x26
+18b0b9a5c:     	bl	0x1900f8280 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4554f80>
+18b0b9a60:     	str	xzr, [sp, #0x18]
+18b0b9a64:     	cmp	x23, #0x9
+18b0b9a68:     	b.ne	0x18b0b9af8 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x14c>
+18b0b9a6c:     	mov	x0, x19
+18b0b9a70:     	bl	0x19008c9c0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44e96c0>
+18b0b9a74:     	cbz	w0, 0x18b0b9af8 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x14c>
+18b0b9a78:     	adrp	x8, 0x1e018f000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545ebd00>
+18b0b9a7c:     	ldr	x8, [x8, #0xb70]
+18b0b9a80:     	ldr	x8, [x8]
+18b0b9a84:     	str	x8, [sp, #0x18]
+18b0b9a88:     	mov	x0, x20
+18b0b9a8c:     	bl	0x19001ade0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4477ae0>
+18b0b9a90:     	tbnz	w0, #0x0, 0x18b0b9b48 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x19c>
+18b0b9a94:     	mov	x0, x20
+18b0b9a98:     	mov	x2, x26
+18b0b9a9c:     	bl	0x19006ef30 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44cbc30>
+18b0b9aa0:     	bl	0x19010cd10 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569a10>
+18b0b9aa4:     	mov	x27, x0
+18b0b9aa8:     	ldr	x3, [sp, #0x18]
+18b0b9aac:     	mov	x0, x20
+18b0b9ab0:     	mov	x2, x26
+18b0b9ab4:     	bl	0x19006ef50 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44cbc50>
+18b0b9ab8:     	bl	0x19010cd10 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569a10>
+18b0b9abc:     	mov	x21, x0
+18b0b9ac0:     	mov	x0, x27
+18b0b9ac4:     	bl	0x19001ade0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4477ae0>
+18b0b9ac8:     	mov	x24, x0
+18b0b9acc:     	mov	x0, x21
+18b0b9ad0:     	bl	0x19001ade0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4477ae0>
+18b0b9ad4:     	cbz	x21, 0x18b0b9ae4 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x138>
+18b0b9ad8:     	eor	w8, w0, #0x1
+18b0b9adc:     	orr	w8, w24, w8
+18b0b9ae0:     	tbnz	w8, #0x0, 0x18b0b9ae8 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x13c>
+18b0b9ae4:     	str	xzr, [sp, #0x18]
+18b0b9ae8:     	mov	x0, x21
+18b0b9aec:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18b0b9af0:     	mov	x0, x27
+18b0b9af4:     	b	0x18b0b9b44 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x198>
+18b0b9af8:     	add	x3, sp, #0x18
+18b0b9afc:     	mov	x0, x27
+18b0b9b00:     	mov	x2, x19
+18b0b9b04:     	mov	x4, #0x0                ; =0
+18b0b9b08:     	bl	0x19001b2a0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4477fa0>
+18b0b9b0c:     	cbz	w0, 0x18b0b9b48 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x19c>
+18b0b9b10:     	mov	x0, x19
+18b0b9b14:     	bl	0x190044f50 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a1c50>
+18b0b9b18:     	bl	0x19010cd10 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569a10>
+18b0b9b1c:     	mov	x21, x0
+18b0b9b20:     	bl	0x19010cef0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bf0>
+18b0b9b24:     	bl	0x190001020 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x445dd20>
+18b0b9b28:     	mov	x2, x0
+18b0b9b2c:     	adrp	x8, 0x1e018f000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545ebd00>
+18b0b9b30:     	ldr	x8, [x8, #0x588]
+18b0b9b34:     	ldr	x1, [x8]
+18b0b9b38:     	mov	x0, x22
+18b0b9b3c:     	bl	0x1900f8280 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4554f80>
+18b0b9b40:     	mov	x0, x21
+18b0b9b44:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18b0b9b48:     	ldr	x2, [sp, #0x18]
+18b0b9b4c:     	cbz	x2, 0x18b0b9b64 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x1b8>
+18b0b9b50:     	adrp	x8, 0x1e018f000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545ebd00>
+18b0b9b54:     	ldr	x8, [x8, #0xaf0]
+18b0b9b58:     	ldr	x1, [x8]
+18b0b9b5c:     	mov	x0, x22
+18b0b9b60:     	bl	0x1900f8280 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4554f80>
+18b0b9b64:     	mov	x0, x19
+18b0b9b68:     	bl	0x190061820 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44be520>
+18b0b9b6c:     	cmp	x0, #0x1
+18b0b9b70:     	b.ne	0x18b0b9c80 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x2d4>
+18b0b9b74:     	cmp	x23, #0x11
+18b0b9b78:     	b.ne	0x18b0b9c60 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x2b4>
+18b0b9b7c:     	str	x20, [sp, #0x8]
+18b0b9b80:     	mov	x20, x28
+18b0b9b84:     	adrp	x8, 0x1e015b000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545b7d00>
+18b0b9b88:     	ldr	x28, [x8, #0x9f0]
+18b0b9b8c:     	adrp	x8, 0x1e0169000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545c5d00>
+18b0b9b90:     	ldr	x0, [x8, #0xa50]
+18b0b9b94:     	bl	0x190062b30 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44bf830>
+18b0b9b98:     	bl	0x19010cd10 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569a10>
+18b0b9b9c:     	mov	x26, x0
+18b0b9ba0:     	bl	0x190069d70 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c6a70>
+18b0b9ba4:     	bl	0x19010cd10 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569a10>
+18b0b9ba8:     	mov	x27, x0
+18b0b9bac:     	bl	0x1900537b0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44b04b0>
+18b0b9bb0:     	bl	0x19010cd10 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569a10>
+18b0b9bb4:     	mov	x21, x0
+18b0b9bb8:     	mov	x0, x28
+18b0b9bbc:     	mov	x2, x21
+18b0b9bc0:     	bl	0x1900624b0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44bf1b0>
+18b0b9bc4:     	bl	0x19010cd10 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569a10>
+18b0b9bc8:     	mov	x24, x0
+18b0b9bcc:     	adrp	x8, 0x1e015b000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545b7d00>
+18b0b9bd0:     	ldr	x8, [x8, #0x3e0]
+18b0b9bd4:     	ldr	x2, [x8]
+18b0b9bd8:     	bl	0x190066620 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c3320>
+18b0b9bdc:     	bl	0x19010cd10 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569a10>
+18b0b9be0:     	mov	x28, x0
+18b0b9be4:     	mov	x0, x24
+18b0b9be8:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18b0b9bec:     	mov	x0, x21
+18b0b9bf0:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18b0b9bf4:     	mov	x0, x27
+18b0b9bf8:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18b0b9bfc:     	mov	x0, x26
+18b0b9c00:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18b0b9c04:     	adrp	x2, 0x1e28ac000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ada5e9d4>
+18b0b9c08:     	add	x2, x2, #0x860
+18b0b9c0c:     	mov	x0, x28
+18b0b9c10:     	bl	0x19005ea00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44bb700>
+18b0b9c14:     	tbnz	w0, #0x0, 0x18b0b9c2c <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x280>
+18b0b9c18:     	adrp	x2, 0x1e28ad000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ada5f9d4>
+18b0b9c1c:     	add	x2, x2, #0x6c0
+18b0b9c20:     	mov	x0, x28
+18b0b9c24:     	bl	0x19005ea00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44bb700>
+18b0b9c28:     	cbz	w0, 0x18b0b9c4c <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x2a0>
+18b0b9c2c:     	adrp	x8, 0x1e018f000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545ebd00>
+18b0b9c30:     	ldr	x8, [x8, #0xa70]
+18b0b9c34:     	ldr	x1, [x8]
+18b0b9c38:     	adrp	x8, 0x1e018f000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545ebd00>
+18b0b9c3c:     	ldr	x8, [x8, #0xa80]
+18b0b9c40:     	ldr	x2, [x8]
+18b0b9c44:     	mov	x0, x22
+18b0b9c48:     	bl	0x1900f8280 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4554f80>
+18b0b9c4c:     	mov	x0, x28
+18b0b9c50:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18b0b9c54:     	mov	x28, x20
+18b0b9c58:     	ldr	x20, [sp, #0x8]
+18b0b9c5c:     	b	0x18b0b9c80 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x2d4>
+18b0b9c60:     	adrp	x8, 0x1e018f000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545ebd00>
+18b0b9c64:     	ldr	x8, [x8, #0xa70]
+18b0b9c68:     	ldr	x1, [x8]
+18b0b9c6c:     	adrp	x8, 0x1e018f000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545ebd00>
+18b0b9c70:     	ldr	x8, [x8, #0xa80]
+18b0b9c74:     	ldr	x2, [x8]
+18b0b9c78:     	mov	x0, x22
+18b0b9c7c:     	bl	0x1900f8280 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4554f80>
+18b0b9c80:     	mov	x0, x19
+18b0b9c84:     	bl	0x19006a740 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c7440>
+18b0b9c88:     	adrp	x8, 0x1e018f000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545ebd00>
+18b0b9c8c:     	ldr	x8, [x8, #0x8a0]
+18b0b9c90:     	ldr	x1, [x8]
+18b0b9c94:     	adrp	x8, 0x1e018f000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545ebd00>
+18b0b9c98:     	ldr	x8, [x8, #0x898]
+18b0b9c9c:     	adrp	x9, 0x1e018f000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545ebd00>
+18b0b9ca0:     	ldr	x9, [x9, #0x888]
+18b0b9ca4:     	cmp	x0, #0x2
+18b0b9ca8:     	csel	x8, x8, x9, eq
+18b0b9cac:     	ldr	x2, [x8]
+18b0b9cb0:     	mov	x0, x22
+18b0b9cb4:     	bl	0x1900f8280 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4554f80>
+18b0b9cb8:     	sub	x8, x25, #0x1
+18b0b9cbc:     	cmp	x8, #0x3
+18b0b9cc0:     	b.hs	0x18b0b9cd4 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x328>
+18b0b9cc4:     	adrp	x9, 0x1e0702000 <_KeyboardUIActions+0x28>
+18b0b9cc8:     	add	x9, x9, #0xae8
+18b0b9ccc:     	ldr	x8, [x9, x8, lsl #3]
+18b0b9cd0:     	b	0x18b0b9d08 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x35c>
+18b0b9cd4:     	cmp	x23, #0x13
+18b0b9cd8:     	cset	w8, hi
+18b0b9cdc:     	mov	w9, #0x6e0              ; =1760
+18b0b9ce0:     	lsr	w9, w9, w23
+18b0b9ce4:     	orr	w8, w8, w9
+18b0b9ce8:     	cmp	x25, #0x4
+18b0b9cec:     	cset	w9, eq
+18b0b9cf0:     	adrp	x10, 0x1e018f000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545ebd00>
+18b0b9cf4:     	ldr	x10, [x10, #0xa08]
+18b0b9cf8:     	adrp	x11, 0x1e018f000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545ebd00>
+18b0b9cfc:     	ldr	x11, [x11, #0xa40]
+18b0b9d00:     	tst	w8, w9
+18b0b9d04:     	csel	x8, x11, x10, ne
+18b0b9d08:     	ldr	x2, [x8]
+18b0b9d0c:     	adrp	x8, 0x1e018f000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545ebd00>
+18b0b9d10:     	ldr	x8, [x8, #0xa28]
+18b0b9d14:     	ldr	x26, [x8]
+18b0b9d18:     	mov	x0, x22
+18b0b9d1c:     	mov	x1, x26
+18b0b9d20:     	bl	0x1900f8280 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4554f80>
+18b0b9d24:     	cmp	x23, #0x13
+18b0b9d28:     	b.hi	0x18b0b9fa8 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x5fc>
+18b0b9d2c:     	mov	x16, x23
+18b0b9d30:     	cmp	x16, #0x13
+18b0b9d34:     	csel	x16, x16, xzr, ls
+18b0b9d38:     	adrp	x17, 0x18a734000 <-[NSApplication _terminateFromSender:askIfShouldTerminate:saveWindows:]+0x1067c>
+18b0b9d3c:     	add	x17, x17, #0x334
+18b0b9d40:     	ldrsw	x16, [x17, x16, lsl #2]
+18b0b9d44:     	adr	x17, 0x18b0b9d44 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x398>
+18b0b9d48:     	add	x16, x17, x16
+18b0b9d4c:     	br	x16
+18b0b9d50:     	mov	x0, x19
+18b0b9d54:     	bl	0x190085730 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44e2430>
+18b0b9d58:     	adrp	x8, 0x1e018f000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545ebd00>
+18b0b9d5c:     	ldr	x8, [x8, #0xa88]
+18b0b9d60:     	ldr	x26, [x8]
+18b0b9d64:     	adrp	x8, 0x1e2a22000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1adbd49d4>
+18b0b9d68:     	add	x8, x8, #0xc08
+18b0b9d6c:     	adrp	x9, 0x1e2a22000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1adbd49d4>
+18b0b9d70:     	add	x9, x9, #0xc20
+18b0b9d74:     	cmp	x0, #0x0
+18b0b9d78:     	csel	x2, x9, x8, eq
+18b0b9d7c:     	b	0x18b0b9f9c <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x5f0>
+18b0b9d80:     	mov	x0, x19
+18b0b9d84:     	bl	0x190083130 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44dfe30>
+18b0b9d88:     	mov	x21, x0
+18b0b9d8c:     	cbz	w0, 0x18b0b9ed0 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x524>
+18b0b9d90:     	sub	x8, x25, #0x2
+18b0b9d94:     	cmp	x8, #0x3
+18b0b9d98:     	b.hs	0x18b0b9eb4 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x508>
+18b0b9d9c:     	adrp	x8, 0x1e018f000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545ebd00>
+18b0b9da0:     	ldr	x8, [x8, #0x8b0]
+18b0b9da4:     	ldr	x26, [x8]
+18b0b9da8:     	b	0x18b0b9eb8 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x50c>
+18b0b9dac:     	cbz	x22, 0x18b0b9db8 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x40c>
+18b0b9db0:     	mov	x0, x22
+18b0b9db4:     	bl	0x1900f8370 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4555070>
+18b0b9db8:     	mov	x21, #0x0               ; =0
+18b0b9dbc:     	b	0x18b0ba080 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x6d4>
+18b0b9dc0:     	tst	x25, #0xfffffffffffffffb
+18b0b9dc4:     	b.ne	0x18b0b9fa8 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x5fc>
+18b0b9dc8:     	mov	x0, x19
+18b0b9dcc:     	bl	0x190085730 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44e2430>
+18b0b9dd0:     	cbz	x0, 0x18b0b9fa8 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x5fc>
+18b0b9dd4:     	adrp	x8, 0x1e018f000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545ebd00>
+18b0b9dd8:     	ldr	x8, [x8, #0xa30]
+18b0b9ddc:     	b	0x18b0b9f98 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x5ec>
+18b0b9de0:     	mov	x0, x19
+18b0b9de4:     	bl	0x190085730 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44e2430>
+18b0b9de8:     	cmn	x0, #0x1
+18b0b9dec:     	b.ne	0x18b0b9e18 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x46c>
+18b0b9df0:     	adrp	x8, 0x1e0169000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545c5d00>
+18b0b9df4:     	ldr	x0, [x8, #0xd38]
+18b0b9df8:     	mov	w2, #0x2                ; =2
+18b0b9dfc:     	bl	0x190066460 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c3160>
+18b0b9e00:     	mov	x2, x0
+18b0b9e04:     	adrp	x8, 0x1e018f000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545ebd00>
+18b0b9e08:     	ldr	x8, [x8, #0x410]
+18b0b9e0c:     	ldr	x1, [x8]
+18b0b9e10:     	mov	x0, x22
+18b0b9e14:     	bl	0x1900f8280 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4554f80>
+18b0b9e18:     	mov	x0, x19
+18b0b9e1c:     	bl	0x190085730 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44e2430>
+18b0b9e20:     	adrp	x8, 0x1e018f000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545ebd00>
+18b0b9e24:     	ldr	x8, [x8, #0x5e0]
+18b0b9e28:     	ldr	x26, [x8]
+18b0b9e2c:     	cmp	x0, #0x1
+18b0b9e30:     	b.ne	0x18b0b9f78 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x5cc>
+18b0b9e34:     	adrp	x8, 0x1e018f000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545ebd00>
+18b0b9e38:     	ldr	x8, [x8, #0x5d0]
+18b0b9e3c:     	b	0x18b0b9f98 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x5ec>
+18b0b9e40:     	mov	x0, x19
+18b0b9e44:     	bl	0x190085730 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44e2430>
+18b0b9e48:     	adrp	x8, 0x1e018f000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545ebd00>
+18b0b9e4c:     	ldr	x8, [x8, #0x5e0]
+18b0b9e50:     	ldr	x26, [x8]
+18b0b9e54:     	adrp	x8, 0x1e018f000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545ebd00>
+18b0b9e58:     	ldr	x8, [x8, #0x610]
+18b0b9e5c:     	adrp	x9, 0x1e018f000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545ebd00>
+18b0b9e60:     	ldr	x9, [x9, #0x5d0]
+18b0b9e64:     	cmp	x0, #0x0
+18b0b9e68:     	csel	x8, x9, x8, eq
+18b0b9e6c:     	b	0x18b0b9f98 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x5ec>
+18b0b9e70:     	mov	x0, x19
+18b0b9e74:     	bl	0x190085730 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44e2430>
+18b0b9e78:     	cmp	x0, #0x0
+18b0b9e7c:     	ldr	w8, [sp, #0x14]
+18b0b9e80:     	csinc	w8, w8, wzr, ne
+18b0b9e84:     	adrp	x9, 0x1e018f000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545ebd00>
+18b0b9e88:     	ldr	x9, [x9, #0xa88]
+18b0b9e8c:     	ldr	x1, [x9]
+18b0b9e90:     	adrp	x9, 0x1e2a22000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1adbd49d4>
+18b0b9e94:     	add	x9, x9, #0xc08
+18b0b9e98:     	adrp	x10, 0x1e2a22000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1adbd49d4>
+18b0b9e9c:     	add	x10, x10, #0xc20
+18b0b9ea0:     	cmp	w8, #0x0
+18b0b9ea4:     	csel	x2, x10, x9, ne
+18b0b9ea8:     	mov	x0, x22
+18b0b9eac:     	bl	0x1900f8280 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4554f80>
+18b0b9eb0:     	b	0x18b0b9fa8 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x5fc>
+18b0b9eb4:     	cbnz	x25, 0x18b0b9ed0 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x524>
+18b0b9eb8:     	adrp	x8, 0x1e018f000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545ebd00>
+18b0b9ebc:     	ldr	x8, [x8, #0xa38]
+18b0b9ec0:     	ldr	x2, [x8]
+18b0b9ec4:     	mov	x0, x22
+18b0b9ec8:     	mov	x1, x26
+18b0b9ecc:     	bl	0x1900f8280 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4554f80>
+18b0b9ed0:     	mov	x0, x19
+18b0b9ed4:     	bl	0x190085730 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44e2430>
+18b0b9ed8:     	cmp	x0, #0x0
+18b0b9edc:     	cset	w8, ne
+18b0b9ee0:     	orr	w8, w8, w21
+18b0b9ee4:     	adrp	x9, 0x1e018f000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545ebd00>
+18b0b9ee8:     	ldr	x9, [x9, #0xa88]
+18b0b9eec:     	ldr	x1, [x9]
+18b0b9ef0:     	adrp	x9, 0x1e2a22000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1adbd49d4>
+18b0b9ef4:     	add	x9, x9, #0xc20
+18b0b9ef8:     	adrp	x10, 0x1e2a22000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1adbd49d4>
+18b0b9efc:     	add	x10, x10, #0xc08
+18b0b9f00:     	tst	w8, #0x1
+18b0b9f04:     	csel	x2, x10, x9, ne
+18b0b9f08:     	mov	x0, x22
+18b0b9f0c:     	bl	0x1900f8280 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4554f80>
+18b0b9f10:     	adrp	x8, 0x1e0169000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545c5d00>
+18b0b9f14:     	ldr	x21, [x8, #0xd38]
+18b0b9f18:     	mov	x0, x19
+18b0b9f1c:     	bl	0x1900443e0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a10e0>
+18b0b9f20:     	mov	x2, x0
+18b0b9f24:     	mov	x0, x21
+18b0b9f28:     	bl	0x190066420 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c3120>
+18b0b9f2c:     	mov	x2, x0
+18b0b9f30:     	adrp	x8, 0x1e018f000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545ebd00>
+18b0b9f34:     	ldr	x8, [x8, #0x670]
+18b0b9f38:     	ldr	x1, [x8]
+18b0b9f3c:     	mov	x0, x22
+18b0b9f40:     	bl	0x1900f8280 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4554f80>
+18b0b9f44:     	cbnz	x23, 0x18b0b9fa8 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x5fc>
+18b0b9f48:     	mov	x0, x19
+18b0b9f4c:     	bl	0x190083ef0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44e0bf0>
+18b0b9f50:     	cbz	w0, 0x18b0b9fa8 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x5fc>
+18b0b9f54:     	adrp	x8, 0x1e018f000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545ebd00>
+18b0b9f58:     	ldr	x8, [x8, #0x428]
+18b0b9f5c:     	ldr	x1, [x8]
+18b0b9f60:     	adrp	x8, 0x1e015c000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545b8d00>
+18b0b9f64:     	ldr	x8, [x8, #0xc0]
+18b0b9f68:     	ldr	x2, [x8]
+18b0b9f6c:     	mov	x0, x22
+18b0b9f70:     	bl	0x1900f8280 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4554f80>
+18b0b9f74:     	b	0x18b0b9fa8 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x5fc>
+18b0b9f78:     	mov	x0, x19
+18b0b9f7c:     	bl	0x190061820 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44be520>
+18b0b9f80:     	adrp	x8, 0x1e018f000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545ebd00>
+18b0b9f84:     	ldr	x8, [x8, #0x600]
+18b0b9f88:     	adrp	x9, 0x1e018f000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545ebd00>
+18b0b9f8c:     	ldr	x9, [x9, #0x5e8]
+18b0b9f90:     	cmp	x0, #0x0
+18b0b9f94:     	csel	x8, x8, x9, eq
+18b0b9f98:     	ldr	x2, [x8]
+18b0b9f9c:     	mov	x0, x22
+18b0b9fa0:     	mov	x1, x26
+18b0b9fa4:     	bl	0x1900f8280 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4554f80>
+18b0b9fa8:     	mov	x0, x19
+18b0b9fac:     	bl	0x19004a830 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a7530>
+18b0b9fb0:     	cmp	x23, #0xe
+18b0b9fb4:     	b.hi	0x18b0b9fd8 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x62c>
+18b0b9fb8:     	mov	w8, #0x1                ; =1
+18b0b9fbc:     	lsl	x8, x8, x23
+18b0b9fc0:     	mov	w9, #0x78d0             ; =30928
+18b0b9fc4:     	tst	x8, x9
+18b0b9fc8:     	b.eq	0x18b0b9fd8 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x62c>
+18b0b9fcc:     	sub	x8, x0, #0x3
+18b0b9fd0:     	cmp	x8, #0x2
+18b0b9fd4:     	b.lo	0x18b0b9ff4 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x648>
+18b0b9fd8:     	sub	x8, x0, #0x1
+18b0b9fdc:     	cmp	x8, #0x3
+18b0b9fe0:     	b.hi	0x18b0b9ff4 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x648>
+18b0b9fe4:     	adrp	x9, 0x1e0702000 <_KeyboardUIActions+0x28>
+18b0b9fe8:     	add	x9, x9, #0xb00
+18b0b9fec:     	ldr	x8, [x9, x8, lsl #3]
+18b0b9ff0:     	b	0x18b0b9ffc <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x650>
+18b0b9ff4:     	adrp	x8, 0x1e018f000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545ebd00>
+18b0b9ff8:     	ldr	x8, [x8, #0x9e0]
+18b0b9ffc:     	ldr	x2, [x8]
+18b0ba000:     	adrp	x8, 0x1e018f000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545ebd00>
+18b0ba004:     	ldr	x8, [x8, #0x9c8]
+18b0ba008:     	ldr	x1, [x8]
+18b0ba00c:     	mov	x0, x22
+18b0ba010:     	bl	0x1900f8280 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4554f80>
+18b0ba014:     	adrp	x8, 0x1e018f000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545ebd00>
+18b0ba018:     	ldr	x8, [x8, #0x720]
+18b0ba01c:     	ldr	x1, [x8]
+18b0ba020:     	adrp	x8, 0x1e015c000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545b8d00>
+18b0ba024:     	ldr	x8, [x8, #0xc0]
+18b0ba028:     	adrp	x9, 0x1e015c000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545b8d00>
+18b0ba02c:     	ldr	x9, [x9, #0xb0]
+18b0ba030:     	cmp	w28, #0x0
+18b0ba034:     	csel	x8, x8, x9, ne
+18b0ba038:     	ldr	x2, [x8]
+18b0ba03c:     	mov	x0, x22
+18b0ba040:     	bl	0x1900f8280 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4554f80>
+18b0ba044:     	adrp	x8, 0x1e0169000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545c5d00>
+18b0ba048:     	ldr	x21, [x8, #0xd38]
+18b0ba04c:     	mov	x0, x19
+18b0ba050:     	bl	0x190044520 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a1220>
+18b0ba054:     	mov	x0, x21
+18b0ba058:     	bl	0x190066440 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c3140>
+18b0ba05c:     	mov	x2, x0
+18b0ba060:     	adrp	x8, 0x1e018f000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545ebd00>
+18b0ba064:     	ldr	x8, [x8, #0x940]
+18b0ba068:     	ldr	x1, [x8]
+18b0ba06c:     	mov	x0, x22
+18b0ba070:     	bl	0x1900f8280 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4554f80>
+18b0ba074:     	mov	x0, x22
+18b0ba078:     	bl	0x190102f50 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x455fc50>
+18b0ba07c:     	mov	x21, x0
+18b0ba080:     	mov	x0, x20
+18b0ba084:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18b0ba088:     	mov	x0, x19
+18b0ba08c:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18b0ba090:     	mov	x0, x21
+18b0ba094:     	ldp	x29, x30, [sp, #0x70]
+18b0ba098:     	ldp	x20, x19, [sp, #0x60]
+18b0ba09c:     	ldp	x22, x21, [sp, #0x50]
+18b0ba0a0:     	ldp	x24, x23, [sp, #0x40]
+18b0ba0a4:     	ldp	x26, x25, [sp, #0x30]
+18b0ba0a8:     	ldp	x28, x27, [sp, #0x20]
+18b0ba0ac:     	add	sp, sp, #0x80
+18b0ba0b0:     	retab
+18b0ba0b4:     	b	0x18b0ba16c <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x7c0>
+18b0ba0b8:     	b	0x18b0ba0bc <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x710>
+18b0ba0bc:     	str	x20, [sp, #0x8]
+18b0ba0c0:     	mov	x22, x0
+18b0ba0c4:     	mov	x0, x21
+18b0ba0c8:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18b0ba0cc:     	b	0x18b0ba0d8 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x72c>
+18b0ba0d0:     	str	x20, [sp, #0x8]
+18b0ba0d4:     	mov	x22, x0
+18b0ba0d8:     	mov	x0, x27
+18b0ba0dc:     	b	0x18b0ba140 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x794>
+18b0ba0e0:     	b	0x18b0ba16c <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x7c0>
+18b0ba0e4:     	b	0x18b0ba16c <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x7c0>
+18b0ba0e8:     	mov	x22, x0
+18b0ba0ec:     	mov	x0, x24
+18b0ba0f0:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18b0ba0f4:     	b	0x18b0ba0fc <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x750>
+18b0ba0f8:     	mov	x22, x0
+18b0ba0fc:     	mov	x0, x21
+18b0ba100:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18b0ba104:     	b	0x18b0ba10c <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x760>
+18b0ba108:     	mov	x22, x0
+18b0ba10c:     	mov	x0, x27
+18b0ba110:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18b0ba114:     	b	0x18b0ba11c <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x770>
+18b0ba118:     	mov	x22, x0
+18b0ba11c:     	mov	x0, x26
+18b0ba120:     	b	0x18b0ba140 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x794>
+18b0ba124:     	b	0x18b0ba170 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x7c4>
+18b0ba128:     	mov	x22, x0
+18b0ba12c:     	mov	x0, x28
+18b0ba130:     	b	0x18b0ba140 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x794>
+18b0ba134:     	str	x20, [sp, #0x8]
+18b0ba138:     	mov	x22, x0
+18b0ba13c:     	mov	x0, x21
+18b0ba140:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18b0ba144:     	b	0x18b0ba174 <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x7c8>
+18b0ba148:     	b	0x18b0ba16c <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x7c0>
+18b0ba14c:     	b	0x18b0ba16c <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x7c0>
+18b0ba150:     	b	0x18b0ba16c <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x7c0>
+18b0ba154:     	b	0x18b0ba16c <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x7c0>
+18b0ba158:     	mov	x22, x0
+18b0ba15c:     	b	0x18b0ba17c <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x7d0>
+18b0ba160:     	b	0x18b0ba16c <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x7c0>
+18b0ba164:     	b	0x18b0ba16c <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x7c0>
+18b0ba168:     	b	0x18b0ba16c <+[NSButtonAppearanceBasedVisualProvider coreUIBezelDrawOptionsWithFrame:flipped:drawingFocusRing:bezelConfiguration:]+0x7c0>
+18b0ba16c:     	str	x20, [sp, #0x8]
+18b0ba170:     	mov	x22, x0
+18b0ba174:     	ldr	x0, [sp, #0x8]
+18b0ba178:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18b0ba17c:     	mov	x0, x19
+18b0ba180:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18b0ba184:     	mov	x0, x22
+18b0ba188:     	bl	0x1900f84e0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x45551e0>

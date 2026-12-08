@@ -1,0 +1,117 @@
+image: SkyLight
+old: __ZL21should_emit_tailspinsv @ 0x182ae5f48 size 116
+new: __ZL21should_emit_tailspinsv @ 0x182ae5f48 size 164
+kind: code token_delta: 15
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -8,14 +8,18 @@
+ 7101541f
+ 54000062
+-52800000
+-["B", ["SELF", 84]]
++52800008
++["B", ["SELF", 104]]
+ ["LOAD", 4181721096, ["DATA", "__DATA", "__bss", "__ZZL27are_tailspins_force_enabledvE20once_tailspin_enable", 0]]
+ b100051f
+-54000121
++540001e1
+ ["LOAD", 2034237448, ["DATA", "__DATA", "__bss", "__ZZL27are_tailspins_force_enabledvE27are_tailspins_force_enabled", 0]]
+-52800029
+-5308210a
+-7200011f
+-1a8a0120
++36000068
++53082108
++["B", ["SELF", 104]]
++["LOAD", 4181721096, ["DATA", "__DATA", "__bss", "_SLSSystemIsInternalBuild.once", 0]]
++b100051f
++54000181
++["LOAD", 960495624, ["DATA", "__DATA", "__bss", "_SLSSystemIsInternalBuild.internal", 0]]
++12000100
+ a8c17bfd
+ d65f0fff
+@@ -24,2 +28,6 @@
+ ["BL", ["UNRESOLVED"]]
+ ["B", ["SELF", 60]]
++["ADDR", 2432696320, ["DATA", "__DATA", "__bss", "_SLSSystemIsInternalBuild.once", 0]]
++["ADDR", 2432696321, ["DATA", "__AUTH_CONST", "__const", "___block_literal_global.20592", 0]]
++["BL", ["UNRESOLVED"]]
++["B", ["SELF", 96]]
+
+== 26B5112a disassembly (extracted Binaries/SkyLight) ==
+0000000182ae5f48 <__ZL21should_emit_tailspinsv>:
+182ae5f48:     	pacibsp
+182ae5f4c:     	stp	x29, x30, [sp, #-0x10]!
+182ae5f50:     	mov	x29, sp
+182ae5f54:     	bl	0x18806c3b0 <_objc_msgSend$zeroingContainer+0x536db30>
+182ae5f58:     	cbz	w0, 0x182ae5f74 <__ZL21should_emit_tailspinsv+0x2c>
+182ae5f5c:     	mov	w0, #0x64               ; =100
+182ae5f60:     	bl	0x18806c2a0 <_objc_msgSend$zeroingContainer+0x536da20>
+182ae5f64:     	cmp	w0, #0x55
+182ae5f68:     	b.hs	0x182ae5f74 <__ZL21should_emit_tailspinsv+0x2c>
+182ae5f6c:     	mov	w0, #0x0                ; =0
+182ae5f70:     	b	0x182ae5f9c <__ZL21should_emit_tailspinsv+0x54>
+182ae5f74:     	adrp	x8, 0x1eb131000 <__ZGVZN2WS8Displays20configuration_engine30aed_displays_reconfig_completeEvE21sel_reconfig_complete>
+182ae5f78:     	ldr	x8, [x8, #0x8f0]
+182ae5f7c:     	cmn	x8, #0x1
+182ae5f80:     	b.ne	0x182ae5fa4 <__ZL21should_emit_tailspinsv+0x5c>
+182ae5f84:     	adrp	x8, 0x1eb131000 <__ZGVZN2WS8Displays20configuration_engine30aed_displays_reconfig_completeEvE21sel_reconfig_complete>
+182ae5f88:     	ldrh	w8, [x8, #0x8f8]
+182ae5f8c:     	mov	w9, #0x1                ; =1
+182ae5f90:     	ubfx	w10, w8, #8, #1
+182ae5f94:     	tst	w8, #0x1
+182ae5f98:     	csel	w0, w9, w10, eq
+182ae5f9c:     	ldp	x29, x30, [sp], #0x10
+182ae5fa0:     	retab
+182ae5fa4:     	adrp	x0, 0x1eb131000 <__ZGVZN2WS8Displays20configuration_engine30aed_displays_reconfig_completeEvE21sel_reconfig_complete>
+182ae5fa8:     	add	x0, x0, #0x8f0
+182ae5fac:     	adrp	x1, 0x1e225b000 <___block_literal_global.17.27926>
+182ae5fb0:     	add	x1, x1, #0x380
+182ae5fb4:     	bl	0x188076550 <_objc_msgSend$zeroingContainer+0x5377cd0>
+182ae5fb8:     	b	0x182ae5f84 <__ZL21should_emit_tailspinsv+0x3c>
+
+== 26B118 disassembly (extracted Binaries/SkyLight) ==
+0000000182ae5f48 <__ZL21should_emit_tailspinsv>:
+182ae5f48:     	pacibsp
+182ae5f4c:     	stp	x29, x30, [sp, #-0x10]!
+182ae5f50:     	mov	x29, sp
+182ae5f54:     	bl	0x18806c3b0 <_objc_msgSend$zeroingContainer+0x536db10>
+182ae5f58:     	cbz	w0, 0x182ae5f74 <__ZL21should_emit_tailspinsv+0x2c>
+182ae5f5c:     	mov	w0, #0x64               ; =100
+182ae5f60:     	bl	0x18806c2a0 <_objc_msgSend$zeroingContainer+0x536da00>
+182ae5f64:     	cmp	w0, #0x55
+182ae5f68:     	b.hs	0x182ae5f74 <__ZL21should_emit_tailspinsv+0x2c>
+182ae5f6c:     	mov	w8, #0x0                ; =0
+182ae5f70:     	b	0x182ae5fb0 <__ZL21should_emit_tailspinsv+0x68>
+182ae5f74:     	adrp	x8, 0x1eb135000 <__ZGVZN2WS8Displays20configuration_engine30aed_displays_reconfig_completeEvE21sel_reconfig_complete>
+182ae5f78:     	ldr	x8, [x8, #0x8f0]
+182ae5f7c:     	cmn	x8, #0x1
+182ae5f80:     	b.ne	0x182ae5fbc <__ZL21should_emit_tailspinsv+0x74>
+182ae5f84:     	adrp	x8, 0x1eb135000 <__ZGVZN2WS8Displays20configuration_engine30aed_displays_reconfig_completeEvE21sel_reconfig_complete>
+182ae5f88:     	ldrh	w8, [x8, #0x8f8]
+182ae5f8c:     	tbz	w8, #0x0, 0x182ae5f98 <__ZL21should_emit_tailspinsv+0x50>
+182ae5f90:     	ubfx	w8, w8, #8, #1
+182ae5f94:     	b	0x182ae5fb0 <__ZL21should_emit_tailspinsv+0x68>
+182ae5f98:     	adrp	x8, 0x1eb134000 <__ZGVZL26pointer_service_lock_mutexvE12pointer_lock>
+182ae5f9c:     	ldr	x8, [x8, #0x600]
+182ae5fa0:     	cmn	x8, #0x1
+182ae5fa4:     	b.ne	0x182ae5fd4 <__ZL21should_emit_tailspinsv+0x8c>
+182ae5fa8:     	adrp	x8, 0x1eb134000 <__ZGVZL26pointer_service_lock_mutexvE12pointer_lock>
+182ae5fac:     	ldrb	w8, [x8, #0x608]
+182ae5fb0:     	and	w0, w8, #0x1
+182ae5fb4:     	ldp	x29, x30, [sp], #0x10
+182ae5fb8:     	retab
+182ae5fbc:     	adrp	x0, 0x1eb135000 <__ZGVZN2WS8Displays20configuration_engine30aed_displays_reconfig_completeEvE21sel_reconfig_complete>
+182ae5fc0:     	add	x0, x0, #0x8f0
+182ae5fc4:     	adrp	x1, 0x1e2252000 <___block_literal_global.27.19448>
+182ae5fc8:     	add	x1, x1, #0xe50
+182ae5fcc:     	bl	0x188076550 <_objc_msgSend$zeroingContainer+0x5377cb0>
+182ae5fd0:     	b	0x182ae5f84 <__ZL21should_emit_tailspinsv+0x3c>
+182ae5fd4:     	adrp	x0, 0x1eb134000 <__ZGVZL26pointer_service_lock_mutexvE12pointer_lock>
+182ae5fd8:     	add	x0, x0, #0x600
+182ae5fdc:     	adrp	x1, 0x1e2252000 <___block_literal_global.27.19448>
+182ae5fe0:     	add	x1, x1, #0x150
+182ae5fe4:     	bl	0x188076550 <_objc_msgSend$zeroingContainer+0x5377cb0>
+182ae5fe8:     	b	0x182ae5fa8 <__ZL21should_emit_tailspinsv+0x60>

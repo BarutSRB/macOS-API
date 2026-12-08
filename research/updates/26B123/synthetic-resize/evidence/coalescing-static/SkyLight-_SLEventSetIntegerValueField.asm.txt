@@ -1,0 +1,17 @@
+
+/Users/barut/macOS-API-Research/snapshots/27.2-26B123-arm64e/Binaries/SkyLight:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+00000001827621b8 <_SLEventSetIntegerValueField>:
+1827621b8: b4000140    	cbz	x0, 0x1827621e0 <_SLEventSetIntegerValueField+0x28>
+1827621bc: f9400c08    	ldr	x8, [x0, #0x18]
+1827621c0: b4000108    	cbz	x8, 0x1827621e0 <_SLEventSetIntegerValueField+0x28>
+1827621c4: b9401009    	ldr	w9, [x0, #0x10]
+1827621c8: 52928a6a    	mov	w10, #0x9453            ; =37971
+1827621cc: 72b5bc8a    	movk	w10, #0xade4, lsl #16
+1827621d0: 6b0a013f    	cmp	w9, w10
+1827621d4: 54000061    	b.ne	0x1827621e0 <_SLEventSetIntegerValueField+0x28>
+1827621d8: aa0803e0    	mov	x0, x8
+1827621dc: 14000002    	b	0x1827621e4 <__ZL28SLEventRecordSetIntegerValueP14SLSEventRecord12CGEventFieldx>
+1827621e0: 17fff937    	b	0x1827606bc <___SLSLogInvalidEvent>

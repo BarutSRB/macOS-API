@@ -1,0 +1,56 @@
+
+/Users/barut/macOS-API-Research/snapshots/27.2-26B123-arm64e/Binaries/AppKit:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+000000018a5ef2a4 <-[NSThemeFrame handleMouseDown:]>:
+18a5ef2a4: d503237f    	pacibsp
+18a5ef2a8: a9be4ff4    	stp	x20, x19, [sp, #-0x20]!
+18a5ef2ac: a9017bfd    	stp	x29, x30, [sp, #0x10]
+18a5ef2b0: 910043fd    	add	x29, sp, #0x10
+18a5ef2b4: aa0203f3    	mov	x19, x2
+18a5ef2b8: aa0003f4    	mov	x20, x0
+18a5ef2bc: 956a7d11    	bl	0x19008e700 [window] <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44eb400>
+18a5ef2c0: 9568e988    	bl	0x1900298e0 [_runningDocModal] <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44865e0>
+18a5ef2c4: 34000140    	cbz	w0, 0x18a5ef2ec <-[NSThemeFrame handleMouseDown:]+0x48>
+18a5ef2c8: aa1403e0    	mov	x0, x20
+18a5ef2cc: aa1303e2    	mov	x2, x19
+18a5ef2d0: 9568c454    	bl	0x190020420 [_mouseIsInTitleOrIconArea:] <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x447d120>
+18a5ef2d4: 340000c0    	cbz	w0, 0x18a5ef2ec <-[NSThemeFrame handleMouseDown:]+0x48>
+18a5ef2d8: aa1403e0    	mov	x0, x20
+18a5ef2dc: 956a7d09    	bl	0x19008e700 [window] <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44eb400>
+18a5ef2e0: aa1303e2    	mov	x2, x19
+18a5ef2e4: 9569e6b3    	bl	0x190068db0 [performWindowDragWithEvent:] <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c5ab0>
+18a5ef2e8: 1400001d    	b	0x18a5ef35c <-[NSThemeFrame handleMouseDown:]+0xb8>
+18a5ef2ec: aa1403e0    	mov	x0, x20
+18a5ef2f0: 9568b30c    	bl	0x19001bf20 [_isResizable] <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4478c20>
+18a5ef2f4: 34000120    	cbz	w0, 0x18a5ef318 <-[NSThemeFrame handleMouseDown:]+0x74>
+18a5ef2f8: f0307148    	adrp	x8, 0x1eb41a000 <_OBJC_IVAR_$_NSTableOverlappingColumnClipHelper._isClipping>
+18a5ef2fc: 912ed108    	add	x8, x8, #0xbb4
+18a5ef300: b9800108    	ldrsw	x8, [x8]
+18a5ef304: 8b080288    	add	x8, x20, x8
+18a5ef308: f9400100    	ldr	x0, [x8]
+18a5ef30c: aa1303e2    	mov	x2, x19
+18a5ef310: 95685878    	bl	0x1900054f0 [_attemptResizeUsingTrackingLoopWithEvent:] <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44621f0>
+18a5ef314: 37000240    	tbnz	w0, #0x0, 0x18a5ef35c <-[NSThemeFrame handleMouseDown:]+0xb8>
+18a5ef318: aa1403e0    	mov	x0, x20
+18a5ef31c: 956a7cf9    	bl	0x19008e700 [window] <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44eb400>
+18a5ef320: 9568a55c    	bl	0x190018890 [_inFullScreen] <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4475590>
+18a5ef324: 340001e0    	cbz	w0, 0x18a5ef360 <-[NSThemeFrame handleMouseDown:]+0xbc>
+18a5ef328: aa1403e0    	mov	x0, x20
+18a5ef32c: 956a7cf5    	bl	0x19008e700 [window] <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44eb400>
+18a5ef330: 9568990c    	bl	0x190015760 [_fullScreenContentController] <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4472460>
+18a5ef334: 956a55d3    	bl	0x190084a80 [space] <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44e1780>
+18a5ef338: 9569d48a    	bl	0x190064560 [modalStackController] <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c1260>
+18a5ef33c: 9569c11d    	bl	0x19005f7b0 [isPresentedModally] <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44bc4b0>
+18a5ef340: 370000e0    	tbnz	w0, #0x0, 0x18a5ef35c <-[NSThemeFrame handleMouseDown:]+0xb8>
+18a5ef344: aa1403e0    	mov	x0, x20
+18a5ef348: 956a7cee    	bl	0x19008e700 [window] <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44eb400>
+18a5ef34c: aa1303e2    	mov	x2, x19
+18a5ef350: 52800083    	mov	w3, #0x4                ; =4
+18a5ef354: 52800004    	mov	w4, #0x0                ; =0
+18a5ef358: 956912b6    	bl	0x190033e30 [_startWindowDragWithEvent:options:animate:] <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4490b30>
+18a5ef35c: 52800020    	mov	w0, #0x1                ; =1
+18a5ef360: a9417bfd    	ldp	x29, x30, [sp, #0x10]
+18a5ef364: a8c24ff4    	ldp	x20, x19, [sp], #0x20
+18a5ef368: d65f0fff    	retab

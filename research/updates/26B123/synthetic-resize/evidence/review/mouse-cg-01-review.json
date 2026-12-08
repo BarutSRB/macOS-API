@@ -1,0 +1,23 @@
+{
+  "source": "mouse-cg-01/results.json",
+  "source_sha256": "42ee6b1025c970943865a8209d8b8cdbf57f5632177770eecbf8733df4fb2e3d",
+  "verdict": "Valid bounded negative for raw CG-created events+requested PID/window metadata; not a rejection of all synthetic resizing",
+  "observations": {
+    "AX_controls_successful": true,
+    "events_delivered": 3,
+    "all_received_window_numbers_zero": true,
+    "geometry_applied": false,
+    "final_native_frame": [
+      180,
+      240,
+      620,
+      450
+    ],
+    "cursor_unchanged_during_trial": true,
+    "prelaunch_frontmost": 1663,
+    "during_trial_frontmost": 67346,
+    "postcleanup_frontmost": 1663,
+    "helpers_quit0": true
+  },
+  "interpretation": "Events reached target process but were not assigned to target NSWindow. Window-under-pointer metadata fields did not substitute for the receiving windowNumber in this variant. Actual received coordinates were screen-like. A window-number-bearing NSEvent variant is justified; do not call this SIP denial."
+}

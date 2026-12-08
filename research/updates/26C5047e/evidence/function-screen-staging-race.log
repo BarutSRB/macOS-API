@@ -1,0 +1,22 @@
+Traceback (most recent call last):
+  File "/Users/barut/macOS-API-Research/research/updates/26B118/evidence/fndiff-v2/fndiff.py", line 786, in <module>
+    main()
+    ~~~~^^
+  File "/Users/barut/macOS-API-Research/research/updates/26B118/evidence/fndiff-v2/fndiff.py", line 778, in main
+    rec = compare(old, new, name)
+  File "/Users/barut/macOS-API-Research/research/updates/26B118/evidence/fndiff-v2/fndiff.py", line 678, in compare
+    os_, ns_ = Side(old_snapshot / "Binaries" / name, old_snapshot), Side(new_snapshot / "Binaries" / name, new_snapshot)
+                                                                     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/barut/macOS-API-Research/research/updates/26B118/evidence/fndiff-v2/fndiff.py", line 463, in __init__
+    self.img = Image(path)
+               ~~~~~^^^^^^
+  File "/Users/barut/macOS-API-Research/research/updates/26B118/evidence/fndiff-v2/fndiff.py", line 273, in __init__
+    self.data = data = self.path.read_bytes()
+                       ~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.10/Frameworks/Python.framework/Versions/3.14/lib/python3.14/pathlib/__init__.py", line 777, in read_bytes
+    with self.open(mode='rb', buffering=0) as f:
+         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.10/Frameworks/Python.framework/Versions/3.14/lib/python3.14/pathlib/__init__.py", line 771, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '.staging/27.3-26C5047e-arm64e-5d0xy9a3/Binaries/WindowManagement'

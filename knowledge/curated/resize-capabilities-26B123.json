@@ -1,0 +1,468 @@
+[
+  {
+    "signatures": [],
+    "probe_results": [
+      {
+        "outcome": "applied",
+        "operation": "Foreign AXSize growth",
+        "requested": [
+          [
+            713,
+            527
+          ],
+          [
+            829,
+            613
+          ]
+        ],
+        "sentinel_unchanged": true
+      },
+      {
+        "outcome": "applied",
+        "operation": "Foreign AXSize shrinkage",
+        "requested": [
+          [
+            503,
+            337
+          ],
+          [
+            547,
+            379
+          ]
+        ],
+        "sentinel_unchanged": true
+      }
+    ],
+    "supersedes": [],
+    "id": "resize-26b123-current-public-ax-path",
+    "title": "Current OmniWM uses individual public AXSize setters with per-app scheduling",
+    "finding_type": "current_path_and_probe",
+    "status": "probe_observation",
+    "summary": "Current OmniWM routes ordinary layout and animation frames through public AXUIElementSetAttributeValue for AXSize and separately AXPosition. Local batches group/coalesce by PID and loop individual setters; they are not an OS batch-size API. On26B123 with SIP enabled and AX trust, foreign grow and shrink requests applied to both controlled windows with matching native frame, content, draw and independent server sizes. No current latency benchmark was run.",
+    "apis": [
+      {
+        "name": "AXUIElementSetAttributeValue",
+        "framework": "HIServices",
+        "kind": "function",
+        "visibility": "public",
+        "sip_requirement": "not_required"
+      }
+    ],
+    "tested_contexts": [
+      {
+        "version": "27.2",
+        "build": "26B123",
+        "architecture": "arm64",
+        "system_cache_architecture": "arm64e",
+        "sip": "enabled",
+        "scope": "Ordinary AX-trusted controller and separate genuine AppKit target; two windows in one foreign PID plus sentinel. Actual native/content/draw/CG geometry; two-second negative-observation deadline. No user-window writes or privileged entitlement claims."
+      }
+    ],
+    "analyzed_contexts": [
+      {
+        "version": "27.2",
+        "build": "26B123",
+        "architecture": "arm64e",
+        "sip": "enabled",
+        "scope": "Static retained framework evidence; capture-host SIP context is not a behavior test"
+      }
+    ],
+    "restrictions": [
+      "AX permission and target support remain required. Results cover a responsive genuine AppKit fixture, not every app or display-presentation latency.",
+      "Different apps have separate workers; same-app windows are still written individually. Batch reads and position-only groups are not batch resizing."
+    ],
+    "evidence": [
+      {
+        "path": "research/updates/26B123/resize-capabilities/README.md",
+        "line_start": 7,
+        "line_end": 16,
+        "role": "current_build_resize_investigation"
+      },
+      {
+        "path": "research/updates/26B123/resize-capabilities/README.md",
+        "line_start": 17,
+        "line_end": 35,
+        "role": "current_build_resize_investigation"
+      },
+      {
+        "path": "research/updates/26B123/resize-capabilities/evidence/sol/probe-04/results.json",
+        "line_start": 1,
+        "line_end": 13376,
+        "role": "actual_controlled_native_geometry_and_cleanup"
+      },
+      {
+        "path": "research/updates/26B123/resize-capabilities/evidence/sol/touch/PROBE-04-OUTCOME-REVIEW.md",
+        "line_start": 1,
+        "line_end": 36,
+        "role": "independent_outcome_review"
+      }
+    ]
+  },
+  {
+    "signatures": [
+      {
+        "api": "SLSTransactionSetWindowShape",
+        "text": "Current machine-call contract used: void (transaction, uint32_t windowID, region); three arguments, no float offsets.",
+        "status": "observed"
+      },
+      {
+        "api": "SLSTransactionSetWindowLockedBounds",
+        "text": "Current machine-call contract used: void (transaction, uint32_t windowID, CGRect bounds); CGRect passed by value.",
+        "status": "observed"
+      },
+      {
+        "api": "SLSWindowListSetLockedBounds",
+        "text": "Current probe call contract: (int connection, const uint32_t *windowIDs, const CGRect *bounds, int count), return deliberately unused. Wrapper does not preserve its internal Mach error before cleanup; do not read the old claimed CGError as rejection evidence.",
+        "status": "observed"
+      },
+      {
+        "api": "SLSWindowListSetLockedBounds",
+        "text": "Interpreting this current wrapper return as CGError and treating its numeric value as OS authorization failure.",
+        "status": "rejected"
+      }
+    ],
+    "probe_results": [
+      {
+        "operation": "SLSSetWindowShape",
+        "outcome": "no_native_resize_observed",
+        "foreign_windows": 2,
+        "deadline_seconds": 2,
+        "sentinel_unchanged": true
+      },
+      {
+        "operation": "SLSTransactionSetWindowShape",
+        "outcome": "no_native_resize_observed",
+        "foreign_windows": 2,
+        "deadline_seconds": 2,
+        "sentinel_unchanged": true
+      },
+      {
+        "operation": "SLSTransactionSetWindowLockedBounds",
+        "outcome": "no_native_resize_observed",
+        "foreign_windows": 2,
+        "deadline_seconds": 2,
+        "sentinel_unchanged": true
+      },
+      {
+        "operation": "SLSWindowListSetLockedBounds",
+        "outcome": "no_native_resize_observed",
+        "foreign_windows": 2,
+        "deadline_seconds": 2,
+        "sentinel_unchanged": true
+      },
+      {
+        "operation": "Own SLSSetWindowShape control",
+        "outcome": "transient_compositor_geometry_change_without_native_content_resize",
+        "first_server_sizes": [
+          [
+            713,
+            527
+          ],
+          [
+            829,
+            613
+          ]
+        ],
+        "first_server_origins": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "native_sizes_unchanged": true,
+        "later_server_baseline_restored": true
+      },
+      {
+        "operation": "Foreign transaction-shape query divergence",
+        "outcome": "private_query_reported_requested_size_without_native_or_CGWindowList_resize",
+        "private_query": "SLSGetWindowBounds",
+        "sizes_reported": [
+          [
+            713,
+            527
+          ],
+          [
+            829,
+            613
+          ]
+        ],
+        "native_and_CGWindowList_stayed_baseline": true
+      }
+    ],
+    "supersedes": [],
+    "id": "resize-26b123-private-shape-and-bounds-no-native-reflow",
+    "title": "Private shape and locked-bounds submissions did not resize foreign native content on SIP-enabled 26B123",
+    "finding_type": "current_build_correction",
+    "status": "correction",
+    "summary": "Four ordinary-client private forms were invoked for two foreign windows: SLSSetWindowShape, transaction shape, transaction locked bounds and a locked-bounds list. None produced the requested native frame/content/draw sizes within the bounded observation. Direct shape reported 0 for both foreign and own controls, so no-op native resizing cannot be called OS denial or proof of a SIP requirement. Transaction/list submission is not acceptance. Historical token/return-based WORKING claims do not establish a current native resize or speedup. The own direct-shape control transiently changed CGWindowList bounds to the requested sizes at origin (0,0), while native AppKit/content/draw sizes stayed baseline; later primary server readback was baseline again.",
+    "apis": [
+      {
+        "name": "SLSSetWindowShape",
+        "framework": "SkyLight",
+        "kind": "function",
+        "visibility": "private",
+        "sip_requirement": "unknown"
+      },
+      {
+        "name": "SLSTransactionSetWindowShape",
+        "framework": "SkyLight",
+        "kind": "function",
+        "visibility": "private",
+        "sip_requirement": "unknown"
+      },
+      {
+        "name": "SLSTransactionSetWindowLockedBounds",
+        "framework": "SkyLight",
+        "kind": "function",
+        "visibility": "private",
+        "sip_requirement": "unknown"
+      },
+      {
+        "name": "SLSWindowListSetLockedBounds",
+        "framework": "SkyLight",
+        "kind": "function",
+        "visibility": "private",
+        "sip_requirement": "unknown"
+      }
+    ],
+    "tested_contexts": [
+      {
+        "version": "27.2",
+        "build": "26B123",
+        "architecture": "arm64",
+        "system_cache_architecture": "arm64e",
+        "sip": "enabled",
+        "scope": "Ordinary AX-trusted controller and separate genuine AppKit target; two windows in one foreign PID plus sentinel. Actual native/content/draw/CG geometry; two-second negative-observation deadline. No user-window writes or privileged entitlement claims."
+      }
+    ],
+    "analyzed_contexts": [
+      {
+        "version": "27.2",
+        "build": "26B123",
+        "architecture": "arm64e",
+        "sip": "enabled",
+        "scope": "Static retained framework evidence; capture-host SIP context is not a behavior test"
+      }
+    ],
+    "restrictions": [
+      "Two foreign windows share one target PID; mixed-PID/all-toolkit coverage is not established.",
+      "Some auxiliary geometry diagnostics changed or were unvalidated; no claim of no effect whatsoever. The tested negative is equivalent native resize.",
+      "Ownership/connection authority and entitlements remain separate from SIP. Disabling SIP was neither tested nor shown necessary or sufficient.",
+      "Only growth was tested for these private cases; failure to grow native content already prevents a general arbitrary-size replacement. No speed benchmark was justified.",
+      "The controller private bounds query can report requested geometry while native app and independent CGWindowList dimensions remain unchanged; do not use that query alone as mutation proof."
+    ],
+    "evidence": [
+      {
+        "path": "research/updates/26B123/resize-capabilities/README.md",
+        "line_start": 17,
+        "line_end": 35,
+        "role": "current_build_resize_investigation"
+      },
+      {
+        "path": "research/updates/26B123/resize-capabilities/README.md",
+        "line_start": 36,
+        "line_end": 45,
+        "role": "current_build_resize_investigation"
+      },
+      {
+        "path": "research/updates/26B123/resize-capabilities/evidence/sol/probe-04/results.json",
+        "line_start": 1,
+        "line_end": 13376,
+        "role": "actual_controlled_native_geometry_and_cleanup"
+      },
+      {
+        "path": "research/updates/26B123/resize-capabilities/evidence/sol/touch/PROBE-04-OUTCOME-REVIEW.md",
+        "line_start": 1,
+        "line_end": 36,
+        "role": "independent_outcome_review"
+      }
+    ]
+  },
+  {
+    "signatures": [],
+    "probe_results": [],
+    "supersedes": [],
+    "id": "resize-26b123-touch-region-api-scope",
+    "title": "Touch resize-region and bounds-path APIs configure interaction metadata, not a demonstrated batch native setter",
+    "finding_type": "static_operation_scope",
+    "status": "static_analysis",
+    "summary": "Selected SkyLight touch resize-region serializers and concrete server consumers update event-region/property/path state after explicit window-access checks. AppKit touch tile-drag sends to self.window. No outbound arbitrary foreign content-size array appears in these inspected bodies. Fourteen selected SkyLight/AppKit token sequences match 26B118 to 26B123; three AppKit leaves and the BoundsPath wrapper are raw byte-identical. No touch hardware or physical-finger behavior was tested.",
+    "apis": [
+      {
+        "name": "SLSTransactionSetWindowDirectTouchResizeEventShape",
+        "framework": "SkyLight",
+        "kind": "function",
+        "visibility": "private",
+        "sip_requirement": "unknown"
+      },
+      {
+        "name": "SLSTransactionSetWindowResizeEventShape",
+        "framework": "SkyLight",
+        "kind": "function",
+        "visibility": "private",
+        "sip_requirement": "unknown"
+      },
+      {
+        "name": "SLSTransactionSetWindowTouchCornerResizeRegion",
+        "framework": "SkyLight",
+        "kind": "function",
+        "visibility": "private",
+        "sip_requirement": "unknown"
+      },
+      {
+        "name": "SLSTransactionSetWindowBoundsPath",
+        "framework": "SkyLight",
+        "kind": "function",
+        "visibility": "private",
+        "sip_requirement": "unknown"
+      }
+    ],
+    "tested_contexts": [],
+    "analyzed_contexts": [
+      {
+        "version": "27.2",
+        "build": "26B118",
+        "architecture": "arm64e",
+        "sip": "enabled",
+        "scope": "Static retained framework evidence; capture-host SIP context is not a behavior test"
+      },
+      {
+        "version": "27.2",
+        "build": "26B123",
+        "architecture": "arm64e",
+        "sip": "enabled",
+        "scope": "Static retained framework evidence; capture-host SIP context is not a behavior test"
+      }
+    ],
+    "restrictions": [
+      "Unresolved external identities remain a limit of normalized comparison; this is not proof of universal semantic equality.",
+      "Event admission/region metadata is not a measured native content-resize transport. No physical touch or speed measurement."
+    ],
+    "evidence": [
+      {
+        "path": "research/updates/26B123/resize-capabilities/README.md",
+        "line_start": 46,
+        "line_end": 60,
+        "role": "current_build_resize_investigation"
+      },
+      {
+        "path": "research/updates/26B123/resize-capabilities/evidence/sol/touch/REPORT.md",
+        "line_start": 1,
+        "line_end": 76,
+        "role": "independent_static_operation_and_ownership_trace"
+      }
+    ]
+  },
+  {
+    "signatures": [],
+    "probe_results": [
+      {
+        "operation": "Foreign native Left transaction",
+        "outcome": "submitted_no_native_resize_observed",
+        "deadline_seconds": 2
+      },
+      {
+        "operation": "Own native Fill",
+        "outcome": "native_size_change_observed",
+        "independent_control": "probe-03 before any foreign native request"
+      }
+    ],
+    "supersedes": [],
+    "id": "resize-26b123-native-wm-foreign-request",
+    "title": "Ordinary native WM tiling submission still produced no observed foreign resize on 26B123",
+    "finding_type": "native_request_probe",
+    "status": "probe_observation",
+    "summary": "The current ordinary WMClientWindowManager constructed and submitted a native Left transaction using the fixture actual window identifier, checked runtime method encodings and retained objects/main-loop lifetime. No native size change was observed during the two-second deadline. Independent own Fill in probe 03 changed native geometry before any foreign native request; probe 04 final Fill is ancillary and not proof of animation completion. Earlier 26B5112a tracing identified the arbitrary target-geometry request as an owning-app incoming callback, not an outbound foreign arbitrary-frame API; that callback body was not retraced here.",
+    "apis": [
+      {
+        "name": "-[WMClientWindowManager performWindowTransaction:]",
+        "framework": "WindowManagement",
+        "kind": "objc_method",
+        "visibility": "private",
+        "sip_requirement": "unknown"
+      },
+      {
+        "name": "-[NSWindow _zoomFill:]",
+        "framework": "AppKit",
+        "kind": "objc_method",
+        "visibility": "private",
+        "sip_requirement": "not_required"
+      }
+    ],
+    "tested_contexts": [
+      {
+        "version": "27.2",
+        "build": "26B123",
+        "architecture": "arm64",
+        "system_cache_architecture": "arm64e",
+        "sip": "enabled",
+        "scope": "Ordinary AX-trusted controller PID 29103 submitted native Left for ONE foreign window 179 owned by fixture PID 29102; two-second no-native-size-change observation. Other two-window SPI/AX tests are separate."
+      },
+      {
+        "version": "27.2",
+        "build": "26B123",
+        "architecture": "arm64",
+        "system_cache_architecture": "arm64e",
+        "sip": "enabled",
+        "scope": "Independent own-window Fill in probe 03, fixture PID 28838 before any foreign native request; native size change during animation, not final completion. Probe 04 final Fill is ancillary and may follow a pending foreign request."
+      }
+    ],
+    "analyzed_contexts": [
+      {
+        "version": "27.2",
+        "build": "26B123",
+        "architecture": "arm64e",
+        "sip": "enabled",
+        "scope": "Static retained framework evidence; capture-host SIP context is not a behavior test"
+      },
+      {
+        "version": "27.2",
+        "build": "26B5112a",
+        "architecture": "arm64e",
+        "sip": "enabled",
+        "scope": "Historical AppKit owning-app incoming resize callback trace; not retraced in this 26B123 investigation."
+      }
+    ],
+    "restrictions": [
+      "Bounded no-observed-resize result does not identify a universal admission rule or prove a SIP-disable requirement.",
+      "Discrete tiling positions cannot alone express arbitrary Niri/Dwindle rectangles.",
+      "Own Fill control establishes size change during native animation, not its final completion or speed."
+    ],
+    "evidence": [
+      {
+        "path": "research/updates/26B123/resize-capabilities/README.md",
+        "line_start": 17,
+        "line_end": 35,
+        "role": "current_build_resize_investigation"
+      },
+      {
+        "path": "research/updates/26B123/resize-capabilities/README.md",
+        "line_start": 61,
+        "line_end": 68,
+        "role": "current_build_resize_investigation"
+      },
+      {
+        "path": "research/updates/26B123/resize-capabilities/evidence/sol/probe-04/results.json",
+        "line_start": 1,
+        "line_end": 13376,
+        "role": "actual_controlled_native_geometry_and_cleanup"
+      },
+      {
+        "path": "research/updates/26B123/resize-capabilities/evidence/sol/probe-03/results.json",
+        "line_start": 1,
+        "line_end": 7473,
+        "role": "independent_own_fill_control_before_foreign_requests"
+      },
+      {
+        "path": "research/updates/26B5112a/window-tiling/foreign-probes/README.md",
+        "line_start": 34,
+        "line_end": 50,
+        "role": "historical_owning_app_incoming_callback_trace"
+      }
+    ]
+  }
+]

@@ -1,0 +1,48 @@
+
+/Users/barut/macOS-API-Research/snapshots/27.2-26B123-arm64e/Binaries/SkyLight:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+0000000182949b40 <__ZL24WSEventQueueItemCoalesceP16WSEventQueueItemS0_j>:
+182949b40: d503237f    	pacibsp
+182949b44: a9bd57f6    	stp	x22, x21, [sp, #-0x30]!
+182949b48: a9014ff4    	stp	x20, x19, [sp, #0x10]
+182949b4c: a9027bfd    	stp	x29, x30, [sp, #0x20]
+182949b50: 910083fd    	add	x29, sp, #0x20
+182949b54: aa0103f4    	mov	x20, x1
+182949b58: aa0003f3    	mov	x19, x0
+182949b5c: f9400001    	ldr	x1, [x0]
+182949b60: f9400282    	ldr	x2, [x20]
+182949b64: b4000141    	cbz	x1, 0x182949b8c <__ZL24WSEventQueueItemCoalesceP16WSEventQueueItemS0_j+0x4c>
+182949b68: b4000242    	cbz	x2, 0x182949bb0 <__ZL24WSEventQueueItemCoalesceP16WSEventQueueItemS0_j+0x70>
+182949b6c: 52801c00    	mov	w0, #0xe0               ; =224
+182949b70: 72a13000    	movk	w0, #0x980, lsl #16
+182949b74: 97f54f17    	bl	0x18269d7d0 <_CGSCanCoalesceEvents>
+182949b78: 34000300    	cbz	w0, 0x182949bd8 <__ZL24WSEventQueueItemCoalesceP16WSEventQueueItemS0_j+0x98>
+182949b7c: f9400260    	ldr	x0, [x19]
+182949b80: f9400281    	ldr	x1, [x20]
+182949b84: 97f563c5    	bl	0x1826a2a98 <_CGSCoalesceEvents>
+182949b88: 1400000a    	b	0x182949bb0 <__ZL24WSEventQueueItemCoalesceP16WSEventQueueItemS0_j+0x70>
+182949b8c: b4000122    	cbz	x2, 0x182949bb0 <__ZL24WSEventQueueItemCoalesceP16WSEventQueueItemS0_j+0x70>
+182949b90: f900029f    	str	xzr, [x20]
+182949b94: f9400275    	ldr	x21, [x19]
+182949b98: f9000262    	str	x2, [x19]
+182949b9c: b40000b5    	cbz	x21, 0x182949bb0 <__ZL24WSEventQueueItemCoalesceP16WSEventQueueItemS0_j+0x70>
+182949ba0: aa1503e0    	mov	x0, x21
+182949ba4: 97f56bbb    	bl	0x1826a4a90 <_CGSEventReclaimObjects>
+182949ba8: aa1503e0    	mov	x0, x21
+182949bac: 955cdb31    	bl	0x188080870 <_objc_msgSend$zeroingContainer+0x5381fd0>
+182949bb0: f9400680    	ldr	x0, [x20, #0x8]
+182949bb4: 955c8913    	bl	0x18806c000 <_objc_msgSend$zeroingContainer+0x536d760>
+182949bb8: b40000e0    	cbz	x0, 0x182949bd4 <__ZL24WSEventQueueItemCoalesceP16WSEventQueueItemS0_j+0x94>
+182949bbc: aa0003f4    	mov	x20, x0
+182949bc0: aa1303e0    	mov	x0, x19
+182949bc4: aa1403e1    	mov	x1, x20
+182949bc8: 97ffea8b    	bl	0x1829445f4 <__Z24WSEventQueueItemAddBlockP16WSEventQueueItemU13block_pointerFvvE>
+182949bcc: aa1403e0    	mov	x0, x20
+182949bd0: 955c8918    	bl	0x18806c030 <_objc_msgSend$zeroingContainer+0x536d790>
+182949bd4: 52800020    	mov	w0, #0x1                ; =1
+182949bd8: a9427bfd    	ldp	x29, x30, [sp, #0x20]
+182949bdc: a9414ff4    	ldp	x20, x19, [sp, #0x10]
+182949be0: a8c357f6    	ldp	x22, x21, [sp], #0x30
+182949be4: d65f0fff    	retab

@@ -1,0 +1,21 @@
+18a4380a4: pacibsp
+18a4380a8: stp x20,x19,[sp, #-0x20]!
+18a4380ac: stp x29,x30,[sp, #0x10]
+18a4380b0: add x29,sp,#0x10
+18a4380b4: mov x19,x0
+18a4380b8: bl 0x1900213e0
+18a4380bc: bl 0x18a439150
+18a4380c0: cbz w0,0x18a4380cc
+18a4380c4: mov x0,x19
+18a4380c8: bl 0x19000f760
+18a4380cc: mov x0,x19
+18a4380d0: bl 0x1900388f0
+18a4380d4: mov x0,x19
+18a4380d8: mov w2,#0x0
+18a4380dc: ldp x29,x30,[sp, #0x10]
+18a4380e0: ldp x20,x19,[sp], #0x20
+18a4380e4: autibsp
+18a4380e8: eor x16,x30,x30, LSL #0x1
+18a4380ec: tbz x16,#0x3e,0x18a4380f4
+18a4380f0: brk #0xc471
+18a4380f4: b 0x1900266c0

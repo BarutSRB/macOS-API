@@ -1,0 +1,363 @@
+image: AppKit
+old: -[_NSExitFullScreenTransitionController _doSucceededToExitFullScreen] @ 0x18ae3c7d0 size 700
+new: -[_NSExitFullScreenTransitionController _doSucceededToExitFullScreen] @ 0x18ae2c7bc size 700
+kind: code token_delta: 2
+
+== normalized token diff (identities, not encodings) ==
+
+
+== 26B5112a disassembly (extracted Binaries/AppKit) ==
+000000018ae3c7d0 <-[_NSExitFullScreenTransitionController _doSucceededToExitFullScreen]>:
+18ae3c7d0:     	pacibsp
+18ae3c7d4:     	sub	sp, sp, #0xc0
+18ae3c7d8:     	stp	d9, d8, [sp, #0x80]
+18ae3c7dc:     	stp	x22, x21, [sp, #0x90]
+18ae3c7e0:     	stp	x20, x19, [sp, #0xa0]
+18ae3c7e4:     	stp	x29, x30, [sp, #0xb0]
+18ae3c7e8:     	add	x29, sp, #0xb0
+18ae3c7ec:     	mov	x19, x0
+18ae3c7f0:     	ldr	x0, [x0, #0x10]
+18ae3c7f4:     	bl	0x19003fc90 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a1e90>
+18ae3c7f8:     	adrp	x8, 0x1ed8c8000 <__MergedGlobals+0x10>
+18ae3c7fc:     	ldrsw	x20, [x8, #0xda4]
+18ae3c800:     	add	x8, x19, x20
+18ae3c804:     	ldr	x8, [x8]
+18ae3c808:     	cbz	x8, 0x18ae3c880 <-[_NSExitFullScreenTransitionController _doSucceededToExitFullScreen]+0xb0>
+18ae3c80c:     	adrp	x8, 0x1ed8c8000 <__MergedGlobals+0x10>
+18ae3c810:     	ldrsw	x8, [x8, #0xd70]
+18ae3c814:     	add	x8, x19, x8
+18ae3c818:     	ldr	x0, [x8]
+18ae3c81c:     	bl	0x19008ead0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44f0cd0>
+18ae3c820:     	adrp	x8, 0x1ed8e1000 <__MergedGlobals+0x8>
+18ae3c824:     	ldr	x8, [x8, #0xf30]
+18ae3c828:     	ldr	x9, [x19, x20]
+18ae3c82c:     	add	x10, sp, #0x50
+18ae3c830:     	adrp	x16, 0x1e01c8000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x5462a200>
+18ae3c834:     	ldr	x16, [x16, #0x888]
+18ae3c838:     	mov	x17, x10
+18ae3c83c:     	movk	x17, #0x6ae1, lsl #48
+18ae3c840:     	pacda	x16, x17
+18ae3c844:     	str	x16, [sp, #0x50]
+18ae3c848:     	adrp	x11, 0x18b7e8000 <_type_layout_string 6AppKit28BackgroundExtensionContainer33_008DE14D05E260E002512BEAF831C828LLV+0x130>
+18ae3c84c:     	ldr	d0, [x11, #0x6e0]
+18ae3c850:     	str	d0, [sp, #0x58]
+18ae3c854:     	add	x10, x10, #0x10
+18ae3c858:     	adrp	x16, 0x18b6c4000 <___get_UISTouchAuthenticationRecordClass_block_invoke+0x88>
+18ae3c85c:     	add	x16, x16, #0xdf4
+18ae3c860:     	pacia	x16, x10
+18ae3c864:     	adrp	x10, 0x1e0701000 <_NSWindowDidCloseNotification>
+18ae3c868:     	add	x10, x10, #0x478
+18ae3c86c:     	stp	x16, x10, [sp, #0x60]
+18ae3c870:     	stp	x0, x9, [sp, #0x70]
+18ae3c874:     	add	x2, sp, #0x50
+18ae3c878:     	mov	x0, x8
+18ae3c87c:     	bl	0x190068d40 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44caf40>
+18ae3c880:     	mov	x0, x19
+18ae3c884:     	bl	0x19004f490 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44b1690>
+18ae3c888:     	adrp	x22, 0x1ed8c8000 <__MergedGlobals+0x10>
+18ae3c88c:     	cbz	w0, 0x18ae3c94c <-[_NSExitFullScreenTransitionController _doSucceededToExitFullScreen]+0x17c>
+18ae3c890:     	mov	x0, x19
+18ae3c894:     	bl	0x190085240 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44e7440>
+18ae3c898:     	cbz	w0, 0x18ae3c94c <-[_NSExitFullScreenTransitionController _doSucceededToExitFullScreen]+0x17c>
+18ae3c89c:     	ldrsw	x8, [x22, #0xdb0]
+18ae3c8a0:     	add	x8, x19, x8
+18ae3c8a4:     	ldr	d8, [x8]
+18ae3c8a8:     	add	x21, sp, #0x28
+18ae3c8ac:     	adrp	x16, 0x1e01c8000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x5462a200>
+18ae3c8b0:     	ldr	x16, [x16, #0x888]
+18ae3c8b4:     	mov	x17, x21
+18ae3c8b8:     	movk	x17, #0x6ae1, lsl #48
+18ae3c8bc:     	pacda	x16, x17
+18ae3c8c0:     	str	x16, [sp, #0x28]
+18ae3c8c4:     	adrp	x8, 0x18b7e8000 <_type_layout_string 6AppKit28BackgroundExtensionContainer33_008DE14D05E260E002512BEAF831C828LLV+0x130>
+18ae3c8c8:     	ldr	d9, [x8, #0x6d8]
+18ae3c8cc:     	str	d9, [sp, #0x30]
+18ae3c8d0:     	add	x8, x21, #0x10
+18ae3c8d4:     	adrp	x16, 0x18ae3c000 <-[_NSExitFullScreenTransitionController _doAfterExitFullScreen]+0x38>
+18ae3c8d8:     	add	x16, x16, #0xa8c
+18ae3c8dc:     	pacia	x16, x8
+18ae3c8e0:     	adrp	x8, 0x1e2812000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1adb19a39>
+18ae3c8e4:     	add	x8, x8, #0xec8
+18ae3c8e8:     	stp	x16, x8, [sp, #0x38]
+18ae3c8ec:     	str	x19, [sp, #0x48]
+18ae3c8f0:     	adrp	x8, 0x1e0160000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545c2200>
+18ae3c8f4:     	ldr	x8, [x8, #0x508]
+18ae3c8f8:     	ldr	x20, [x8]
+18ae3c8fc:     	bl	0x190102dd0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4564fd0>
+18ae3c900:     	fadd	d0, d8, d0
+18ae3c904:     	add	x8, sp, #0x50
+18ae3c908:     	adrp	x16, 0x1e01c8000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x5462a200>
+18ae3c90c:     	ldr	x16, [x16, #0x888]
+18ae3c910:     	mov	x17, x8
+18ae3c914:     	movk	x17, #0x6ae1, lsl #48
+18ae3c918:     	pacda	x16, x17
+18ae3c91c:     	str	x16, [sp, #0x50]
+18ae3c920:     	str	d9, [sp, #0x58]
+18ae3c924:     	add	x8, x8, #0x10
+18ae3c928:     	adrp	x16, 0x18b6c5000 <____NSWMDidExitFullScreen_block_invoke+0x104>
+18ae3c92c:     	add	x16, x16, #0x364
+18ae3c930:     	pacia	x16, x8
+18ae3c934:     	adrp	x8, 0x1e2813000 <___block_descriptor_60_e8_32o40o48o_e5_v8?0l+0x18>
+18ae3c938:     	add	x8, x8, #0xf88
+18ae3c93c:     	stp	x16, x8, [sp, #0x60]
+18ae3c940:     	str	x21, [sp, #0x70]
+18ae3c944:     	movi.2d	v1, #0000000000000000
+18ae3c948:     	b	0x18ae3ca24 <-[_NSExitFullScreenTransitionController _doSucceededToExitFullScreen]+0x254>
+18ae3c94c:     	mov	x0, x19
+18ae3c950:     	bl	0x19004f490 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44b1690>
+18ae3c954:     	cbz	w0, 0x18ae3c978 <-[_NSExitFullScreenTransitionController _doSucceededToExitFullScreen]+0x1a8>
+18ae3c958:     	adrp	x8, 0x1ed8c8000 <__MergedGlobals+0x10>
+18ae3c95c:     	ldrsw	x8, [x8, #0xd88]
+18ae3c960:     	add	x8, x19, x8
+18ae3c964:     	ldr	x8, [x8]
+18ae3c968:     	cbz	x8, 0x18ae3c978 <-[_NSExitFullScreenTransitionController _doSucceededToExitFullScreen]+0x1a8>
+18ae3c96c:     	mov	x0, x19
+18ae3c970:     	bl	0x190033820 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4495a20>
+18ae3c974:     	b	0x18ae3ca60 <-[_NSExitFullScreenTransitionController _doSucceededToExitFullScreen]+0x290>
+18ae3c978:     	mov	x0, x19
+18ae3c97c:     	bl	0x190085240 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44e7440>
+18ae3c980:     	cbz	w0, 0x18ae3ca58 <-[_NSExitFullScreenTransitionController _doSucceededToExitFullScreen]+0x288>
+18ae3c984:     	mov	x21, sp
+18ae3c988:     	adrp	x16, 0x1e01c8000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x5462a200>
+18ae3c98c:     	ldr	x16, [x16, #0x888]
+18ae3c990:     	mov	x17, x21
+18ae3c994:     	movk	x17, #0x6ae1, lsl #48
+18ae3c998:     	pacda	x16, x17
+18ae3c99c:     	str	x16, [sp]
+18ae3c9a0:     	adrp	x8, 0x18b7e8000 <_type_layout_string 6AppKit28BackgroundExtensionContainer33_008DE14D05E260E002512BEAF831C828LLV+0x130>
+18ae3c9a4:     	ldr	d8, [x8, #0x6d8]
+18ae3c9a8:     	str	d8, [sp, #0x8]
+18ae3c9ac:     	add	x8, x21, #0x10
+18ae3c9b0:     	adrp	x16, 0x18ae3c000 <-[_NSExitFullScreenTransitionController _doAfterExitFullScreen]+0x38>
+18ae3c9b4:     	add	x16, x16, #0xb50
+18ae3c9b8:     	pacia	x16, x8
+18ae3c9bc:     	adrp	x8, 0x1e2812000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1adb19a39>
+18ae3c9c0:     	add	x8, x8, #0xec8
+18ae3c9c4:     	stp	x16, x8, [sp, #0x10]
+18ae3c9c8:     	str	x19, [sp, #0x20]
+18ae3c9cc:     	adrp	x8, 0x1e0160000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545c2200>
+18ae3c9d0:     	ldr	x8, [x8, #0x508]
+18ae3c9d4:     	ldr	x20, [x8]
+18ae3c9d8:     	bl	0x190102dd0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4564fd0>
+18ae3c9dc:     	movi.2d	v1, #0000000000000000
+18ae3c9e0:     	fadd	d0, d0, d1
+18ae3c9e4:     	add	x8, sp, #0x50
+18ae3c9e8:     	adrp	x16, 0x1e01c8000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x5462a200>
+18ae3c9ec:     	ldr	x16, [x16, #0x888]
+18ae3c9f0:     	mov	x17, x8
+18ae3c9f4:     	movk	x17, #0x6ae1, lsl #48
+18ae3c9f8:     	pacda	x16, x17
+18ae3c9fc:     	str	x16, [sp, #0x50]
+18ae3ca00:     	str	d8, [sp, #0x58]
+18ae3ca04:     	add	x8, x8, #0x10
+18ae3ca08:     	adrp	x16, 0x18b6c5000 <____NSWMDidExitFullScreen_block_invoke+0x104>
+18ae3ca0c:     	add	x16, x16, #0x364
+18ae3ca10:     	pacia	x16, x8
+18ae3ca14:     	adrp	x8, 0x1e2813000 <___block_descriptor_60_e8_32o40o48o_e5_v8?0l+0x18>
+18ae3ca18:     	add	x8, x8, #0xf88
+18ae3ca1c:     	stp	x16, x8, [sp, #0x60]
+18ae3ca20:     	str	x21, [sp, #0x70]
+18ae3ca24:     	add	x3, sp, #0x50
+18ae3ca28:     	mov	x0, #0x0                ; =0
+18ae3ca2c:     	mov	x1, #0x0                ; =0
+18ae3ca30:     	mov	x2, #0x0                ; =0
+18ae3ca34:     	bl	0x190103730 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4565930>
+18ae3ca38:     	mov	x21, x0
+18ae3ca3c:     	bl	0x190103640 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4565840>
+18ae3ca40:     	mov	x1, x21
+18ae3ca44:     	mov	x2, x20
+18ae3ca48:     	bl	0x190103600 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4565800>
+18ae3ca4c:     	mov	x0, x21
+18ae3ca50:     	bl	0x1900f8370 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x455a570>
+18ae3ca54:     	b	0x18ae3ca60 <-[_NSExitFullScreenTransitionController _doSucceededToExitFullScreen]+0x290>
+18ae3ca58:     	mov	x0, x19
+18ae3ca5c:     	bl	0x19000fea0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44720a0>
+18ae3ca60:     	ldrsw	x8, [x22, #0xdb0]
+18ae3ca64:     	add	x8, x19, x8
+18ae3ca68:     	ldr	d0, [x8]
+18ae3ca6c:     	mov	x0, x19
+18ae3ca70:     	bl	0x1900853b0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44e75b0>
+18ae3ca74:     	ldp	x29, x30, [sp, #0xb0]
+18ae3ca78:     	ldp	x20, x19, [sp, #0xa0]
+18ae3ca7c:     	ldp	x22, x21, [sp, #0x90]
+18ae3ca80:     	ldp	d9, d8, [sp, #0x80]
+18ae3ca84:     	add	sp, sp, #0xc0
+18ae3ca88:     	retab
+
+== 26B118 disassembly (extracted Binaries/AppKit) ==
+000000018ae2c7bc <-[_NSExitFullScreenTransitionController _doSucceededToExitFullScreen]>:
+18ae2c7bc:     	pacibsp
+18ae2c7c0:     	sub	sp, sp, #0xc0
+18ae2c7c4:     	stp	d9, d8, [sp, #0x80]
+18ae2c7c8:     	stp	x22, x21, [sp, #0x90]
+18ae2c7cc:     	stp	x20, x19, [sp, #0xa0]
+18ae2c7d0:     	stp	x29, x30, [sp, #0xb0]
+18ae2c7d4:     	add	x29, sp, #0xb0
+18ae2c7d8:     	mov	x19, x0
+18ae2c7dc:     	ldr	x0, [x0, #0x10]
+18ae2c7e0:     	bl	0x19003fca0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x449c9a0>
+18ae2c7e4:     	adrp	x8, 0x1ed8d0000 <__MergedGlobals+0xc>
+18ae2c7e8:     	ldrsw	x20, [x8, #0xce4]
+18ae2c7ec:     	add	x8, x19, x20
+18ae2c7f0:     	ldr	x8, [x8]
+18ae2c7f4:     	cbz	x8, 0x18ae2c86c <-[_NSExitFullScreenTransitionController _doSucceededToExitFullScreen]+0xb0>
+18ae2c7f8:     	adrp	x8, 0x1ed8d0000 <__MergedGlobals+0xc>
+18ae2c7fc:     	ldrsw	x8, [x8, #0xcb0]
+18ae2c800:     	add	x8, x19, x8
+18ae2c804:     	ldr	x0, [x8]
+18ae2c808:     	bl	0x19008eb50 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44eb850>
+18ae2c80c:     	adrp	x8, 0x1ed8e1000 <__updateCanQuitQuietlyAndSafely.sLastStashedValue+0x528>
+18ae2c810:     	ldr	x8, [x8, #0xb88]
+18ae2c814:     	ldr	x9, [x19, x20]
+18ae2c818:     	add	x10, sp, #0x50
+18ae2c81c:     	adrp	x16, 0x1e01c4000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x54620d00>
+18ae2c820:     	ldr	x16, [x16, #0x900]
+18ae2c824:     	mov	x17, x10
+18ae2c828:     	movk	x17, #0x6ae1, lsl #48
+18ae2c82c:     	pacda	x16, x17
+18ae2c830:     	str	x16, [sp, #0x50]
+18ae2c834:     	adrp	x11, 0x18b7ed000 <_type_layout_string So12NSPasteboardC6AppKitE14DetectedValuesV+0x20>
+18ae2c838:     	ldr	d0, [x11, #0x580]
+18ae2c83c:     	str	d0, [sp, #0x58]
+18ae2c840:     	add	x10, x10, #0x10
+18ae2c844:     	adrp	x16, 0x18b6c9000 <___getNSRemoteViewClass_block_invoke+0x234>
+18ae2c848:     	add	x16, x16, #0x3a8
+18ae2c84c:     	pacia	x16, x10
+18ae2c850:     	adrp	x10, 0x1e06fd000 <___block_descriptor_32_e12_^?24?0#8:16l>
+18ae2c854:     	add	x10, x10, #0x4d8
+18ae2c858:     	stp	x16, x10, [sp, #0x60]
+18ae2c85c:     	stp	x0, x9, [sp, #0x70]
+18ae2c860:     	add	x2, sp, #0x50
+18ae2c864:     	mov	x0, x8
+18ae2c868:     	bl	0x190068d70 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c5a70>
+18ae2c86c:     	mov	x0, x19
+18ae2c870:     	bl	0x19004f4a0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44ac1a0>
+18ae2c874:     	adrp	x22, 0x1ed8d0000 <__MergedGlobals+0xc>
+18ae2c878:     	cbz	w0, 0x18ae2c938 <-[_NSExitFullScreenTransitionController _doSucceededToExitFullScreen]+0x17c>
+18ae2c87c:     	mov	x0, x19
+18ae2c880:     	bl	0x1900852c0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44e1fc0>
+18ae2c884:     	cbz	w0, 0x18ae2c938 <-[_NSExitFullScreenTransitionController _doSucceededToExitFullScreen]+0x17c>
+18ae2c888:     	ldrsw	x8, [x22, #0xcf0]
+18ae2c88c:     	add	x8, x19, x8
+18ae2c890:     	ldr	d8, [x8]
+18ae2c894:     	add	x21, sp, #0x28
+18ae2c898:     	adrp	x16, 0x1e01c4000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x54620d00>
+18ae2c89c:     	ldr	x16, [x16, #0x900]
+18ae2c8a0:     	mov	x17, x21
+18ae2c8a4:     	movk	x17, #0x6ae1, lsl #48
+18ae2c8a8:     	pacda	x16, x17
+18ae2c8ac:     	str	x16, [sp, #0x28]
+18ae2c8b0:     	adrp	x8, 0x18b7ed000 <_type_layout_string So12NSPasteboardC6AppKitE14DetectedValuesV+0x20>
+18ae2c8b4:     	ldr	d9, [x8, #0x570]
+18ae2c8b8:     	str	d9, [sp, #0x30]
+18ae2c8bc:     	add	x8, x21, #0x10
+18ae2c8c0:     	adrp	x16, 0x18ae2c000 <-[_NSExitFullScreenTransitionController _doAfterExitFullScreen]+0x4c>
+18ae2c8c4:     	add	x16, x16, #0xa78
+18ae2c8c8:     	pacia	x16, x8
+18ae2c8cc:     	adrp	x8, 0x1e280a000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ad9bc9d4>
+18ae2c8d0:     	add	x8, x8, #0x8e8
+18ae2c8d4:     	stp	x16, x8, [sp, #0x38]
+18ae2c8d8:     	str	x19, [sp, #0x48]
+18ae2c8dc:     	adrp	x8, 0x1e015c000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545b8d00>
+18ae2c8e0:     	ldr	x8, [x8, #0x520]
+18ae2c8e4:     	ldr	x20, [x8]
+18ae2c8e8:     	bl	0x190102de0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x455fae0>
+18ae2c8ec:     	fadd	d0, d8, d0
+18ae2c8f0:     	add	x8, sp, #0x50
+18ae2c8f4:     	adrp	x16, 0x1e01c4000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x54620d00>
+18ae2c8f8:     	ldr	x16, [x16, #0x900]
+18ae2c8fc:     	mov	x17, x8
+18ae2c900:     	movk	x17, #0x6ae1, lsl #48
+18ae2c904:     	pacda	x16, x17
+18ae2c908:     	str	x16, [sp, #0x50]
+18ae2c90c:     	str	d9, [sp, #0x58]
+18ae2c910:     	add	x8, x8, #0x10
+18ae2c914:     	adrp	x16, 0x18b6c9000 <___getNSRemoteViewClass_block_invoke+0x234>
+18ae2c918:     	add	x16, x16, #0x918
+18ae2c91c:     	pacia	x16, x8
+18ae2c920:     	adrp	x8, 0x1e280b000 <___block_descriptor_56_ea8_32s40r48r_e14_"NSArray"8?0l+0x28>
+18ae2c924:     	add	x8, x8, #0x988
+18ae2c928:     	stp	x16, x8, [sp, #0x60]
+18ae2c92c:     	str	x21, [sp, #0x70]
+18ae2c930:     	movi.2d	v1, #0000000000000000
+18ae2c934:     	b	0x18ae2ca10 <-[_NSExitFullScreenTransitionController _doSucceededToExitFullScreen]+0x254>
+18ae2c938:     	mov	x0, x19
+18ae2c93c:     	bl	0x19004f4a0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44ac1a0>
+18ae2c940:     	cbz	w0, 0x18ae2c964 <-[_NSExitFullScreenTransitionController _doSucceededToExitFullScreen]+0x1a8>
+18ae2c944:     	adrp	x8, 0x1ed8d0000 <__MergedGlobals+0xc>
+18ae2c948:     	ldrsw	x8, [x8, #0xcc8]
+18ae2c94c:     	add	x8, x19, x8
+18ae2c950:     	ldr	x8, [x8]
+18ae2c954:     	cbz	x8, 0x18ae2c964 <-[_NSExitFullScreenTransitionController _doSucceededToExitFullScreen]+0x1a8>
+18ae2c958:     	mov	x0, x19
+18ae2c95c:     	bl	0x190033840 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4490540>
+18ae2c960:     	b	0x18ae2ca4c <-[_NSExitFullScreenTransitionController _doSucceededToExitFullScreen]+0x290>
+18ae2c964:     	mov	x0, x19
+18ae2c968:     	bl	0x1900852c0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44e1fc0>
+18ae2c96c:     	cbz	w0, 0x18ae2ca44 <-[_NSExitFullScreenTransitionController _doSucceededToExitFullScreen]+0x288>
+18ae2c970:     	mov	x21, sp
+18ae2c974:     	adrp	x16, 0x1e01c4000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x54620d00>
+18ae2c978:     	ldr	x16, [x16, #0x900]
+18ae2c97c:     	mov	x17, x21
+18ae2c980:     	movk	x17, #0x6ae1, lsl #48
+18ae2c984:     	pacda	x16, x17
+18ae2c988:     	str	x16, [sp]
+18ae2c98c:     	adrp	x8, 0x18b7ed000 <_type_layout_string So12NSPasteboardC6AppKitE14DetectedValuesV+0x20>
+18ae2c990:     	ldr	d8, [x8, #0x570]
+18ae2c994:     	str	d8, [sp, #0x8]
+18ae2c998:     	add	x8, x21, #0x10
+18ae2c99c:     	adrp	x16, 0x18ae2c000 <-[_NSExitFullScreenTransitionController _doAfterExitFullScreen]+0x4c>
+18ae2c9a0:     	add	x16, x16, #0xb3c
+18ae2c9a4:     	pacia	x16, x8
+18ae2c9a8:     	adrp	x8, 0x1e280a000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ad9bc9d4>
+18ae2c9ac:     	add	x8, x8, #0x8e8
+18ae2c9b0:     	stp	x16, x8, [sp, #0x10]
+18ae2c9b4:     	str	x19, [sp, #0x20]
+18ae2c9b8:     	adrp	x8, 0x1e015c000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545b8d00>
+18ae2c9bc:     	ldr	x8, [x8, #0x520]
+18ae2c9c0:     	ldr	x20, [x8]
+18ae2c9c4:     	bl	0x190102de0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x455fae0>
+18ae2c9c8:     	movi.2d	v1, #0000000000000000
+18ae2c9cc:     	fadd	d0, d0, d1
+18ae2c9d0:     	add	x8, sp, #0x50
+18ae2c9d4:     	adrp	x16, 0x1e01c4000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x54620d00>
+18ae2c9d8:     	ldr	x16, [x16, #0x900]
+18ae2c9dc:     	mov	x17, x8
+18ae2c9e0:     	movk	x17, #0x6ae1, lsl #48
+18ae2c9e4:     	pacda	x16, x17
+18ae2c9e8:     	str	x16, [sp, #0x50]
+18ae2c9ec:     	str	d8, [sp, #0x58]
+18ae2c9f0:     	add	x8, x8, #0x10
+18ae2c9f4:     	adrp	x16, 0x18b6c9000 <___getNSRemoteViewClass_block_invoke+0x234>
+18ae2c9f8:     	add	x16, x16, #0x918
+18ae2c9fc:     	pacia	x16, x8
+18ae2ca00:     	adrp	x8, 0x1e280b000 <___block_descriptor_56_ea8_32s40r48r_e14_"NSArray"8?0l+0x28>
+18ae2ca04:     	add	x8, x8, #0x988
+18ae2ca08:     	stp	x16, x8, [sp, #0x60]
+18ae2ca0c:     	str	x21, [sp, #0x70]
+18ae2ca10:     	add	x3, sp, #0x50
+18ae2ca14:     	mov	x0, #0x0                ; =0
+18ae2ca18:     	mov	x1, #0x0                ; =0
+18ae2ca1c:     	mov	x2, #0x0                ; =0
+18ae2ca20:     	bl	0x190103740 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4560440>
+18ae2ca24:     	mov	x21, x0
+18ae2ca28:     	bl	0x190103650 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4560350>
+18ae2ca2c:     	mov	x1, x21
+18ae2ca30:     	mov	x2, x20
+18ae2ca34:     	bl	0x190103610 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4560310>
+18ae2ca38:     	mov	x0, x21
+18ae2ca3c:     	bl	0x1900f8370 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4555070>
+18ae2ca40:     	b	0x18ae2ca4c <-[_NSExitFullScreenTransitionController _doSucceededToExitFullScreen]+0x290>
+18ae2ca44:     	mov	x0, x19
+18ae2ca48:     	bl	0x19000feb0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x446cbb0>
+18ae2ca4c:     	ldrsw	x8, [x22, #0xcf0]
+18ae2ca50:     	add	x8, x19, x8
+18ae2ca54:     	ldr	d0, [x8]
+18ae2ca58:     	mov	x0, x19
+18ae2ca5c:     	bl	0x190085430 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44e2130>
+18ae2ca60:     	ldp	x29, x30, [sp, #0xb0]
+18ae2ca64:     	ldp	x20, x19, [sp, #0xa0]
+18ae2ca68:     	ldp	x22, x21, [sp, #0x90]
+18ae2ca6c:     	ldp	d9, d8, [sp, #0x80]
+18ae2ca70:     	add	sp, sp, #0xc0
+18ae2ca74:     	retab

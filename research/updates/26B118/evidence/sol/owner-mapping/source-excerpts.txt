@@ -1,0 +1,1330 @@
+OmniWM source excerpts at 00ef6a69878da391fa3c86536419e9781c30ddfb
+
+Sources/OmniWM/Core/Border/BorderLayerPanel.swift:29-61
+29:     init?(frame: CGRect) {
+30:         guard omniwm_layer_border_available() else { return nil }
+31:         super.init(
+32:             contentRect: frame.integral,
+33:             styleMask: [.borderless, .nonactivatingPanel],
+34:             backing: .buffered,
+35:             defer: false
+36:         )
+37:         isFloatingPanel = true
+38:         isOpaque = false
+39:         backgroundColor = .clear
+40:         ignoresMouseEvents = true
+41:         hasShadow = false
+42:         hidesOnDeactivate = false
+43:         collectionBehavior = [.canJoinAllSpaces, .fullScreenAuxiliary, .transient, .ignoresCycle]
+44:         isMovableByWindowBackground = false
+45:         isReleasedWhenClosed = false
+46:         animationBehavior = .none
+47:         isRestorable = false
+48: 
+49:         let view = NSView(frame: CGRect(origin: .zero, size: frame.integral.size))
+50:         view.wantsLayer = true
+51:         borderLayer.cornerCurve = .continuous
+52:         borderLayer.rimOpacity = 1
+53:         borderLayer.actions = [
+54:             "rimWidth": NSNull(), "rimColor": NSNull(), "rimOpacity": NSNull(), "cornerRadii": NSNull(),
+55:             "bounds": NSNull(), "position": NSNull(), "contentsScale": NSNull()
+56:         ]
+57:         containerLayer.actions = ["hidden": NSNull()]
+58:         containerLayer.addSublayer(effects.root)
+59:         containerLayer.addSublayer(borderLayer)
+60:         view.layer = containerLayer
+61:         contentView = view
+
+Sources/OmniWM/Core/Border/BorderLayerPanel.swift:76-121
+76:     func applyFrame(targetFrame: CGRect, surfaceFrame: CGRect) {
+77:         let panelFrame = surfaceFrame.integral
+78:         let layerFrame = targetFrame.offsetBy(dx: -panelFrame.minX, dy: -panelFrame.minY)
+79:         let effectsFrame = surfaceFrame.offsetBy(dx: -panelFrame.minX, dy: -panelFrame.minY)
+80:         guard frame != panelFrame || borderLayer.frame != layerFrame
+81:             || effects.root.frame != effectsFrame else { return }
+82:         CATransaction.begin()
+83:         CATransaction.setDisableActions(true)
+84:         if frame != panelFrame {
+85:             setFrame(panelFrame, display: false)
+86:         }
+87:         if borderLayer.frame != layerFrame {
+88:             borderLayer.frame = layerFrame
+89:         }
+90:         if effects.root.frame != effectsFrame {
+91:             effects.root.frame = effectsFrame
+92:         }
+93:         CATransaction.commit()
+94:     }
+95: 
+96:     func updateBorder(
+97:         geometry: BorderConfig.ResolvedGeometry,
+98:         cornerRadii: WindowCornerRadii,
+99:         color: CGColor,
+100:         scale: CGFloat
+101:     ) {
+102:         let radii = cornerRadii.normalized(to: geometry.targetFrame.size)
+103:         let nativeRadii = CACornerRadii(
+104:             topLeft: CGSize(width: radii.topLeft, height: radii.topLeft),
+105:             topRight: CGSize(width: radii.topRight, height: radii.topRight),
+106:             bottomRight: CGSize(width: radii.bottomRight, height: radii.bottomRight),
+107:             bottomLeft: CGSize(width: radii.bottomLeft, height: radii.bottomLeft)
+108:         )
+109:         CATransaction.begin()
+110:         CATransaction.setDisableActions(true)
+111:         if containerLayer.contentsScale != scale { containerLayer.contentsScale = scale }
+112:         if borderLayer.contentsScale != scale { borderLayer.contentsScale = scale }
+113:         if borderLayer.rimWidth != geometry.width { borderLayer.rimWidth = geometry.width }
+114:         if borderLayer.rimColor != color { borderLayer.rimColor = color }
+115:         let currentRadii = borderLayer.cornerRadii
+116:         if currentRadii.topLeft != nativeRadii.topLeft || currentRadii.topRight != nativeRadii.topRight
+117:             || currentRadii.bottomRight != nativeRadii.bottomRight || currentRadii.bottomLeft != nativeRadii.bottomLeft
+118:         {
+119:             borderLayer.cornerRadii = nativeRadii
+120:         }
+121:         CATransaction.commit()
+
+Sources/OmniWM/Core/Border/BorderLayerPanel.swift:125-145
+125: extension BorderLayerPanel {
+126:     func updateEffects(
+127:         geometry: BorderConfig.ResolvedGeometry,
+128:         cornerRadii: WindowCornerRadii,
+129:         config: BorderConfig,
+130:         baseColor: CGColor,
+131:         scale: CGFloat,
+132:         cornerContour: WindowCornerContour? = nil
+133:     ) {
+134:         CATransaction.begin()
+135:         CATransaction.setDisableActions(true)
+136:         effects.updateEffects(
+137:             geometry: geometry,
+138:             cornerRadii: cornerRadii,
+139:             config: config,
+140:             baseColor: baseColor,
+141:             scale: scale,
+142:             cornerContour: cornerContour
+143:         )
+144:         borderLayer.rimOpacity = config.gradient?.enabled == true || cornerContour != nil ? 0 : 1
+145:         CATransaction.commit()
+
+Sources/OmniWMLayerCorners/OmniWMLayerCorners.m:8-50
+8: static BOOL OmniWMLayerMethodMatches(Method method, const char *returnType,
+9:                                     const char *argumentType) {
+10:     if (method == NULL || method_getNumberOfArguments(method) != (argumentType ? 3 : 2)) {
+11:         return NO;
+12:     }
+13:     NSMethodSignature *signature =
+14:         [NSMethodSignature signatureWithObjCTypes:method_getTypeEncoding(method)];
+15:     return strcmp(signature.methodReturnType, returnType) == 0 &&
+16:            (argumentType == NULL ||
+17:             strcmp([signature getArgumentTypeAtIndex:2], argumentType) == 0);
+18: }
+19: 
+20: BOOL omniwm_layer_border_available(void) {
+21:     static dispatch_once_t onceToken;
+22:     static BOOL available;
+23:     dispatch_once(&onceToken, ^{
+24:         const struct {
+25:             SEL getter;
+26:             SEL setter;
+27:             const char *type;
+28:         } properties[] = {
+29:             {@selector(cornerRadii), @selector(setCornerRadii:), @encode(CACornerRadii)},
+30:             {@selector(rimColor), @selector(setRimColor:), @encode(CGColorRef)},
+31:             {@selector(rimWidth), @selector(setRimWidth:), @encode(double)},
+32:             {@selector(rimOpacity), @selector(setRimOpacity:), @encode(float)},
+33:         };
+34:         available = YES;
+35:         for (size_t i = 0; i < sizeof(properties) / sizeof(properties[0]); i++) {
+36:             if (!OmniWMLayerMethodMatches(
+37:                     class_getInstanceMethod(CALayer.class, properties[i].getter),
+38:                     properties[i].type, NULL) ||
+39:                 !OmniWMLayerMethodMatches(
+40:                     class_getInstanceMethod(CALayer.class, properties[i].setter),
+41:                     @encode(void), properties[i].type)) {
+42:                 available = NO;
+43:                 break;
+44:             }
+45:         }
+46:         if (!available) {
+47:             NSLog(@"[OmniWMLayerCorners] Native border layer API is unavailable or incompatible");
+48:         }
+49:     });
+50:     return available;
+
+Sources/OmniWM/Core/Border/BorderSurfaceApplier.swift:53-62
+53:     init(
+54:         borderWindowOperations: BorderWindow.Operations = .live,
+55:         defaultCornerRadii: WindowCornerRadii = .systemDefault,
+56:         cornerSampleProvider: @escaping @MainActor (WindowToken) async throws -> WindowCornerSample? = {
+57:             try await SkyLight.shared.cornerSampleDeferred(for: $0)
+58:         }
+59:     ) {
+60:         self.borderWindowOperations = borderWindowOperations
+61:         self.defaultCornerRadii = defaultCornerRadii
+62:         self.cornerSampleProvider = cornerSampleProvider
+
+Sources/OmniWM/Core/Border/BorderSurfaceApplier.swift:164-173
+164:     private func canReuseAppliedBorder(_ desired: DesiredBorderSurface, cornerSample: WindowCornerSample?) -> Bool {
+165:         guard let applied else { return false }
+166:         return !scaleInvalidated
+167:             && borderWindow?.needsWindowLevelRetry != true
+168:             && borderWindow?.hasDeferredLevelUpdate != true
+169:             && applied.token == desired.token
+170:             && applied.config == desired.config
+171:             && appliedCornerSample == cornerSample
+172:             && desired.frame.approximatelyEqual(to: applied.frame, tolerance: FrameTolerance.frameWrite)
+173:     }
+
+Sources/OmniWM/Core/Border/BorderSurfaceApplier.swift:197-259
+197:     private func resolvedCornerSample(
+198:         for token: WindowToken,
+199:         desiredSize: CGSize,
+200:         refresh: Bool
+201:     ) -> WindowCornerSample? {
+202:         if cornerDesiredSize.map({ $0.isWithinFrameTolerance(of: desiredSize) }) != true {
+203:             cornerQueryGeneration &+= 1
+204:             cornerQueryTask?.cancel()
+205:             cornerDesiredSize = desiredSize
+206:         }
+207:         wantsCornerQuery = false
+208:         if let cachedCornerSample, cachedCornerSample.token == token {
+209:             if !refresh || cachedCornerSample.sample.observedSize.isWithinFrameTolerance(of: desiredSize) {
+210:                 BorderOpMetricsRecorder.shared.noteCornerRadiusHit()
+211:                 if refresh {
+212:                     cornerRetryState = nil
+213:                 }
+214:                 return cachedCornerSample.sample
+215:             }
+216:         }
+217:         guard refresh, !retryIsExhausted(for: token, desiredSize: desiredSize) else {
+218:             return fallbackCornerSample(for: token)
+219:         }
+220:         wantsCornerQuery = true
+221:         startCornerQueryIfNeeded()
+222:         return fallbackCornerSample(for: token)
+223:     }
+224: 
+225:     private func startCornerQueryIfNeeded() {
+226:         guard wantsCornerQuery, cornerQueryTask == nil,
+227:               let token = cornerTargetToken,
+228:               let desiredSize = cornerDesiredSize
+229:         else { return }
+230:         wantsCornerQuery = false
+231:         let generation = cornerQueryGeneration
+232:         let provider = cornerSampleProvider
+233:         BorderOpMetricsRecorder.shared.noteCornerRadiusQuery()
+234:         cornerQueryTask = Task { [weak self] in
+235:             let sample = try? await provider(token)
+236:             guard let self else { return }
+237:             cornerQueryTask = nil
+238:             guard generation == cornerQueryGeneration, cornerTargetToken == token,
+239:                   cornerDesiredSize.map({ $0.isWithinFrameTolerance(of: desiredSize) }) == true
+240:             else {
+241:                 startCornerQueryIfNeeded()
+242:                 return
+243:             }
+244:             wantsCornerQuery = false
+245:             if let sample, sample.observedSize.hasFinitePositiveDimensions(),
+246:                sample.observedSize.isWithinFrameTolerance(of: desiredSize)
+247:             {
+248:                 cachedCornerSample = CachedCornerSample(token: token, sample: WindowCornerSample(
+249:                     radii: sample.radii.nonnegative,
+250:                     observedSize: sample.observedSize,
+251:                     source: sample.source,
+252:                     contour: sample.contour
+253:                 ))
+254:                 rememberCornerSample()
+255:                 cornerRetryState = nil
+256:                 onCornerSampleResolved?()
+257:             } else if recordCornerFailure(for: token, desiredSize: desiredSize) {
+258:                 onCornerSampleResolved?()
+259:             }
+
+Sources/OmniWM/Core/SkyLight/SkyLight+Corners.swift:18-60
+18:     func cornerSampleDeferred(for token: WindowToken) async throws -> WindowCornerSample? {
+19:         try Task.checkCancellation()
+20:         guard let wid = UInt32(exactly: token.windowId), wid != 0,
+21:               let connection = windowInfoConnection()
+22:         else { return nil }
+23:         return try await connection.perform { [
+24:             windowQueryWindows = queries.windowQueryWindows,
+25:             windowQueryResultCopyWindows = queries.windowQueryResultCopyWindows,
+26:             windowIteratorAdvance = queries.windowIteratorAdvance,
+27:             windowIteratorGetWindowID = queries.windowIteratorGetWindowID,
+28:             windowIteratorGetBounds = queries.windowIteratorGetBounds,
+29:             windowIteratorGetResolvedCornerRadii = queries.windowIteratorGetResolvedCornerRadii,
+30:             windowIteratorGetCornerRadii = queries.windowIteratorGetCornerRadii,
+31:             captureWindowList = surfaces.captureWindowList
+32:         ] cid in
+33:             let windowNumbers = [NSNumber(value: wid)] as CFArray
+34:             guard let query = windowQueryWindows(cid, windowNumbers, 1)?.takeRetainedValue(),
+35:                   let iterator = windowQueryResultCopyWindows(query)?.takeRetainedValue(),
+36:                   windowIteratorAdvance(iterator),
+37:                   windowIteratorGetWindowID(iterator) == wid
+38:             else { return nil }
+39:             let observedSize = windowIteratorGetBounds(iterator).size
+40:             let resolved = windowIteratorGetResolvedCornerRadii?(iterator, 0)?.takeRetainedValue()
+41:             if let sample = Self.cornerSample(resolved: resolved, raw: nil, observedSize: observedSize) {
+42:                 return sample
+43:             }
+44:             let raw = windowIteratorGetCornerRadii(iterator, 0)?.takeRetainedValue()
+45:             if let sample = Self.cornerSample(resolved: nil, raw: raw, observedSize: observedSize) {
+46:                 return sample
+47:             }
+48:             guard observedSize.hasFinitePositiveDimensions(),
+49:                   let captureWindowList, CGPreflightScreenCaptureAccess()
+50:             else { return nil }
+51:             var windowId = wid
+52:             guard let images = captureWindowList(cid, &windowId, 1, (1 << 11) | (1 << 8) | (1 << 19))?
+53:                 .takeRetainedValue(),
+54:                 let image = Self.firstCapturedImage(in: images),
+55:                 let contour = WindowCornerContour(image: image, observedSize: observedSize)
+56:             else { return nil }
+57:             return WindowCornerSample(
+58:                 radii: .zero, observedSize: observedSize, source: .captured, contour: contour
+59:             )
+60:         }
+
+Sources/OmniWM/Core/SkyLight/SkyLight+Corners.swift:107-119
+107:     nonisolated static func cornerSample(
+108:         resolved: CFArray?,
+109:         raw: CFArray?,
+110:         observedSize: CGSize
+111:     ) -> WindowCornerSample? {
+112:         guard observedSize.hasFinitePositiveDimensions() else {
+113:             return nil
+114:         }
+115:         if let radii = parseCornerRadii(resolved), !radii.isAllZero {
+116:             return WindowCornerSample(radii: radii, observedSize: observedSize, source: .resolved)
+117:         }
+118:         guard let radii = parseCornerRadii(raw), !radii.isAllZero else { return nil }
+119:         return WindowCornerSample(radii: radii, observedSize: observedSize, source: .raw)
+
+Sources/OmniWM/Core/Ax/AXManager+FrameApplications.swift:10-34
+10:     func applyFramesParallel(
+11:         _ frames: [AXFrameApplicationTarget],
+12:         terminalObserver: FrameApplicationTerminalObserver? = nil,
+13:         verify: Bool = true
+14:     ) {
+15:         let writable = framesAllowedToWrite(frames)
+16:         guard !writable.isEmpty else { return }
+17:         applyWritableFramesParallel(
+18:             writable,
+19:             terminalObserver: terminalObserver,
+20:             verify: verify
+21:         )
+22:     }
+23: 
+24:     func applyWritableFramesParallel(
+25:         _ writable: [AXFrameApplicationTarget],
+26:         terminalObserver: FrameApplicationTerminalObserver? = nil,
+27:         verify: Bool
+28:     ) {
+29:         enqueueFrameApplications(
+30:             writable,
+31:             isRetry: false,
+32:             verify: verify,
+33:             terminalObserver: terminalObserver
+34:         )
+
+Sources/OmniWM/Core/Ax/AppAXFrameWriter.swift:37-80
+37: func applyFrameWriteRequest(
+38:     _ request: AppAXFrameWriteRequest,
+39:     pid: pid_t,
+40:     callbackGeneration: UInt64 = 0,
+41:     generations: LockedWindowGenerationMap,
+42:     writeFrame: (AXWindowRef, CGRect, CGRect?, AXFrameComponents, Bool) -> AXFrameWriteResult = {
+43:         AXWindowService.setFrame($0, frame: $1, currentFrameHint: $2, components: $3, verify: $4)
+44:     },
+45:     refreshWindow: (UInt32, pid_t) -> AXWindowRef? = {
+46:         AXWindowService.axWindowRef(for: $0, pid: $1)
+47:     },
+48:     traceLane: AppAXFrameLane = .ordinary,
+49:     traceAttempt: ((AppAXFrameWriteAttempt) -> Void)? = nil
+50: ) -> AXFrameApplyResult {
+51:     let windowId = request.windowId
+52: 
+53:     let metricsToken = AXWriteMetrics.ContextToken(pid: pid, callbackGeneration: callbackGeneration)
+54:     var didAttemptWrite = false
+55: 
+56:     func performWrite(_ window: AXWindowRef, attempt: UInt8) -> AXFrameWriteResult {
+57:         let result: AXFrameWriteResult
+58:         if let traceAttempt {
+59:             result = AppAXFrameTraceContext(request: request, metricsToken: metricsToken, lane: traceLane)
+60:                 .write(window, attempt: attempt, traceAttempt: traceAttempt)
+61:         } else {
+62:             result = AXWriteMetrics.shared.measure(metricsToken, lane: traceLane) {
+63:                 writeFrame(window, request.frame, request.currentFrameHint, request.components, request.verify)
+64:             } succeeded: { $0.failureReason == nil }
+65:         }
+66:         didAttemptWrite = didAttemptWrite || result.failureReason != .valueCreationFailed
+67:         return result
+68:     }
+69: 
+70:     let expectedWindow = request.expectedWindow
+71:     guard generations.isCurrent(request.generation, for: windowId) else {
+72:         return cancelledFrameApplyResult(for: request)
+73:     }
+74:     let initialResult = performWrite(expectedWindow, attempt: 1)
+75:     guard generations.isCurrent(request.generation, for: windowId) else {
+76:         return cancelledFrameApplyResult(for: request, didAttemptWrite: didAttemptWrite)
+77:     }
+78:     if initialResult.shouldRetryAfterRefresh,
+79:        generations.isCurrent(request.generation, for: windowId),
+80:        let refreshedAXRef = refreshWindow(UInt32(windowId), pid)
+
+Sources/OmniWM/Core/Ax/AXWindowService+FrameWrites.swift:46-102
+46:     private static func setFrame(
+47:         _ window: AXWindowRef,
+48:         frame: CGRect,
+49:         options: FrameWriteOptions,
+50:         timing: UnsafeMutablePointer<AXFrameSetterTiming>?
+51:     ) -> AXFrameWriteResult {
+52:         let currentFrameHint = options.currentFrameHint
+53:         let components = options.components
+54:         let verify = options.verify
+55:         precondition(!components.isEmpty)
+56:         var currentFrame = currentFrameHint
+57:         if components == .all, currentFrame == nil {
+58:             let start = timing == nil ? 0 : DispatchTime.now().uptimeNanoseconds
+59:             currentFrame = try? self.frame(window)
+60:             if let timing { timing.pointee.preReadNs = elapsedNanoseconds(since: start) }
+61:         }
+62:         let writeOrder = components == .all
+63:             ? frameWriteOrder(currentFrame: currentFrame, targetFrame: frame)
+64:             : .sizeThenPosition
+65:         let axFrame = convertToAX(frame)
+66:         var position = CGPoint(x: axFrame.origin.x, y: axFrame.origin.y)
+67:         var size = CGSize(width: axFrame.size.width, height: axFrame.size.height)
+68:         let positionValue = components.contains(.position) ? AXValueCreate(.cgPoint, &position) : nil
+69:         let sizeValue = components.contains(.size) ? AXValueCreate(.cgSize, &size) : nil
+70:         guard !components.contains(.position) || positionValue != nil,
+71:               !components.contains(.size) || sizeValue != nil
+72:         else {
+73:             return .skipped(
+74:                 targetFrame: frame,
+75:                 currentFrameHint: currentFrameHint,
+76:                 failureReason: .valueCreationFailed,
+77:                 components: components
+78:             )
+79:         }
+80: 
+81:         let (sizeError, positionError) = setFrameAttributes(
+82:             window, values: (sizeValue, positionValue), order: writeOrder, timing: timing
+83:         )
+84: 
+85:         let verificationStart = timing == nil ? 0 : DispatchTime.now().uptimeNanoseconds
+86:         let observedFrame = verify ? (try? self.frame(window)) : nil
+87:         if let timing {
+88:             timing.pointee.verificationNs = elapsedNanoseconds(since: verificationStart)
+89:         }
+90: 
+91:         let failureReason = frameWriteFailure(
+92:             errors: (sizeError, positionError), observedFrame: observedFrame, frame: frame, options: options
+93:         )
+94: 
+95:         return AXFrameWriteResult(
+96:             observedFrame: observedFrame,
+97:             writeOrder: writeOrder,
+98:             sizeError: sizeError,
+99:             positionError: positionError,
+100:             failureReason: failureReason,
+101:             components: components
+102:         )
+
+Sources/OmniWM/Core/Ax/AXWindowService+FrameWrites.swift:143-183
+143:     private static func setFrameAttributes(
+144:         _ window: AXWindowRef,
+145:         values: (size: AXValue?, position: AXValue?),
+146:         order: AXFrameWriteOrder,
+147:         timing: UnsafeMutablePointer<AXFrameSetterTiming>?
+148:     ) -> (AXError, AXError) {
+149:         var positionError: AXError = .success
+150:         var sizeError: AXError = .success
+151: 
+152:         func setSize() -> AXError {
+153:             guard let sizeValue = values.size else { return .success }
+154:             let start = timing == nil ? 0 : DispatchTime.now().uptimeNanoseconds
+155:             let error = AXUIElementSetAttributeValue(window.element, kAXSizeAttribute as CFString, sizeValue)
+156:             if let timing {
+157:                 timing.pointee.sizeNs = elapsedNanoseconds(since: start)
+158:             }
+159:             return error
+160:         }
+161: 
+162:         func setPosition() -> AXError {
+163:             guard let positionValue = values.position else { return .success }
+164:             let start = timing == nil ? 0 : DispatchTime.now().uptimeNanoseconds
+165:             let error = AXUIElementSetAttributeValue(
+166:                 window.element,
+167:                 kAXPositionAttribute as CFString,
+168:                 positionValue
+169:             )
+170:             if let timing {
+171:                 timing.pointee.positionNs = elapsedNanoseconds(since: start)
+172:             }
+173:             return error
+174:         }
+175: 
+176:         switch order {
+177:         case .sizeThenPosition:
+178:             sizeError = setSize()
+179:             positionError = setPosition()
+180:         case .positionThenSize:
+181:             positionError = setPosition()
+182:             sizeError = setSize()
+183:         }
+
+Sources/OmniWM/Core/Ax/AXFrameApplicationLedger.swift:8-48
+8: final class AXFrameApplicationLedger {
+9:     private var appliedFrameStates: [Int: AXAppliedFrameState] = [:]
+10:     private var pendingFrameWrites: [Int: AXPendingFrameWrite] = [:]
+11:     private var recentFrameWriteFailures: [Int: AXRecentFrameWriteFailure] = [:]
+12:     private var retryBudgetByWindowId: [Int: Int] = [:]
+13:     private var forceApplyWindowIds: Set<Int> = []
+14:     private var rekeyedWindowIds = AXFrameRekeyMap()
+15:     private let observers = AXFrameObserverRegistry()
+16:     private var nextFrameApplicationRequestId: AXFrameRequestId = 1
+17: 
+18:     func forceApplyNextFrame(for windowId: Int) {
+19:         forceApplyWindowIds.insert(windowId)
+20:     }
+21: 
+22:     func invalidateAppliedFrame(for windowId: Int) {
+23:         appliedFrameStates.removeValue(forKey: windowId)
+24:         recentFrameWriteFailures[windowId]?.isTerminalRefusal = false
+25:     }
+26: 
+27:     func invalidateAllAppliedFrames() {
+28:         appliedFrameStates.removeAll(keepingCapacity: true)
+29:     }
+30: 
+31:     func lastAppliedFrame(for windowId: Int) -> CGRect? {
+32:         appliedFrameStates[windowId]?.frame
+33:     }
+34: 
+35:     func trustedVerifiedSize(for windowId: Int) -> CGSize? {
+36:         appliedFrameStates[windowId]?.verifiedSize
+37:     }
+38: 
+39:     func enforcedSizePlacement(for windowId: Int, targetFrame: CGRect) -> CGRect? {
+40:         guard let clamp = recentFrameWriteFailures[windowId]?.enforcedSizeClamp(for: targetFrame) else {
+41:             return nil
+42:         }
+43:         return CGRect(
+44:             x: targetFrame.minX,
+45:             y: targetFrame.maxY - clamp.height,
+46:             width: clamp.width,
+47:             height: clamp.height
+48:         )
+
+Sources/OmniWM/Core/Ax/AXFrameApplicationLedger.swift:89-109
+89:     func shouldSuppressFrameChangeRelayout(for windowId: Int, observedFrame: CGRect?) -> Bool {
+90:         if pendingFrameWrites[windowId] != nil {
+91:             return true
+92:         }
+93:         guard let observedFrame else {
+94:             if appliedFrameStates[windowId]?.convergedTargetFrame != nil {
+95:                 appliedFrameStates.removeValue(forKey: windowId)
+96:             }
+97:             return false
+98:         }
+99:         guard let appliedState = appliedFrameStates[windowId] else {
+100:             return false
+101:         }
+102:         guard observedFrame.approximatelyEqual(
+103:             to: appliedState.frame,
+104:             tolerance: FrameTolerance.frameWrite
+105:         ) else {
+106:             appliedFrameStates.removeValue(forKey: windowId)
+107:             return false
+108:         }
+109:         return true
+
+Sources/OmniWM/Core/Ax/AXFrameApplicationLedger.swift:148-156
+148:     func confirmFrameWrite(for windowId: Int, frame: CGRect) {
+149:         appliedFrameStates[windowId] = AXAppliedFrameState(
+150:             frame: frame,
+151:             verifiedComponents: .all,
+152:             convergedTargetFrame: nil
+153:         )
+154:         recentFrameWriteFailures.removeValue(forKey: windowId)
+155:         retryBudgetByWindowId.removeValue(forKey: windowId)
+156:         clearSettledRekeyMappings(to: windowId)
+
+Sources/OmniWM/Core/Layout/ResizeOverlayController.swift:67-100
+67:     /// Pointer-driven previews hold every plan until `settleOnLayout`; animation-driven ones
+68:     /// also hold, but expire into a relayout if the animation stops without a settling plan.
+69:     func begin(workspaceId: WorkspaceDescriptor.ID, style: ResizePreviewStyle, pointerDriven: Bool) {
+70:         guard style != .live else { return }
+71:         if self.workspaceId != workspaceId || self.style != style {
+72:             reset()
+73:         }
+74:         self.workspaceId = workspaceId
+75:         self.style = style
+76:         self.pointerDriven = pointerDriven
+77:         settlesOnLayout = false
+78:         phase = .tracking
+79:         armWatchdog()
+80:     }
+81: 
+82:     /// The next non-tick plan for the tracked workspace writes real frames and ends the preview.
+83:     func settleOnLayout(in workspaceId: WorkspaceDescriptor.ID? = nil) {
+84:         guard phase == .tracking, workspaceId == nil || workspaceId == self.workspaceId else { return }
+85:         settlesOnLayout = true
+86:         armWatchdog()
+87:     }
+88: 
+89:     /// Routes a plan's frame changes to the panels while a preview is tracking
+90:     /// the workspace. Only the settling plan keeps its writes.
+91:     func intercept(_ plan: WorkspaceLayoutPlan) -> WorkspaceLayoutPlan {
+92:         guard isTracking(plan.workspaceId) else { return plan }
+93:         update(plan.diff.frameChanges)
+94:         if settlesOnLayout, !plan.isAnimationTick {
+95:             finish()
+96:             return plan
+97:         }
+98:         var plan = plan
+99:         plan.diff.frameChanges.removeAll()
+100:         return plan
+
+Sources/OmniWM/UI/MouseTrackpadSettingsTab.swift:104-128
+104:             Picker("Right Mouse Resize Modifier", selection: Bindable(settings.gestures).mouseResizeModifierKey) {
+105:                 ForEach(MouseResizeModifierKey.allCases, id: \.self) { key in
+106:                     Text(key.localizedDisplayName).tag(key)
+107:                 }
+108:             }
+109:             .id("Right Mouse Resize Modifier")
+110: 
+111:             SettingsCaption(localized: "Hold this modifier combo + right mouse drag to resize tiled windows")
+112: 
+113:             Toggle("Keep Native Edge Resizes", isOn: Bindable(settings.gestures).adoptNativeResize)
+114:                 .id("Keep Native Edge Resizes")
+115: 
+116:             SettingsCaption(
+117:                 localized: "Drag a tiled window's edge or corner without a modifier. When you let go, the layout keeps the new size and fits the other windows around it. Moving a window by its title bar still snaps it back."
+118:             )
+119: 
+120:             Picker("Resize Preview", selection: Bindable(settings.gestures).resizePreviewStyle) {
+121:                 ForEach(ResizePreviewStyle.allCases) { style in
+122:                     Text(style.localizedDisplayName).tag(style)
+123:                 }
+124:             }
+125:             .id("Resize Preview")
+126: 
+127:             SettingsCaption(
+128:                 localized: "Applies to mouse resizing and to keyboard resizing in Niri. Window Snapshot stretches a still image of each moving window and needs Screen Recording. Glass Placeholder shows the app icon on glass and needs no permission. Windows get their final size once the resize ends."
+
+Sources/OmniWM/Core/Controller/NiriLayoutHandler+Sizing.swift:214-238
+214:     @discardableResult
+215:     private func performWindowSizing(
+216:         on target: WindowTarget,
+217:         _ operation: (NiriLayoutEngine, NiriWindow, NiriInteractionContext, inout ViewportState) -> LayoutOperation?
+218:     ) -> Bool {
+219:         var performed = false
+220:         withNiriWindowContext(target) { engine, windowNode, context, state in
+221:             guard let layoutOperation = operation(engine, windowNode, context, &state) else { return }
+222:             let workspaceId = context.workspaceId
+223:             recordLayoutOperation(layoutOperation, in: workspaceId)
+224:             requestLayoutCommandRelayout(in: workspaceId)
+225:             startScrollAnimationIfNeeded(for: workspaceId, state: state, engine: engine)
+226:             beginResizePreview(in: workspaceId)
+227:             performed = true
+228:         }
+229:         return performed
+230:     }
+231: 
+232:     private func beginResizePreview(in workspaceId: WorkspaceDescriptor.ID) {
+233:         guard let controller, hasScrollAnimation(for: workspaceId) else { return }
+234:         controller.resizeOverlay.begin(
+235:             workspaceId: workspaceId,
+236:             style: controller.settings.gestures.resizePreviewStyle,
+237:             pointerDriven: false
+238:         )
+
+Sources/OmniWM/Core/Controller/MouseEventHandler+NativeResizeAdoption.swift:8-38
+8:     func adoptNativeResizeIfEligible(
+9:         _ drag: inout MouseInputState.NativeTitleBarDrag,
+10:         entry: WindowState,
+11:         observedFrame: CGRect?
+12:     ) -> Bool {
+13:         guard let controller,
+14:               controller.settings.gestures.adoptNativeResize,
+15:               let start = drag.adoptionStartFrame,
+16:               let observedFrame,
+17:               entry.layoutReason == .standard,
+18:               !controller.axManager.isAwaitingFrameWrite(entry.windowId),
+19:               controller.axManager.lastAppliedFrame(for: entry.windowId)?.approximatelyEqual(
+20:                   to: start,
+21:                   tolerance: FrameTolerance.frameWrite
+22:               ) == true
+23:         else {
+24:             return false
+25:         }
+26:         let edges = Self.nativeResizeEdges(from: start, to: observedFrame)
+27:         guard !edges.isEmpty else { return false }
+28:         let adopted = switch controller.workspaceManager.activeLayoutKind(for: entry.workspaceId) {
+29:         case .niri:
+30:             adoptNiriNativeResize(entry, edges: edges, from: start, to: observedFrame)
+31:         case .dwindle:
+32:             adoptDwindleNativeResize(entry, edges: edges, from: start, to: observedFrame)
+33:         }
+34:         guard adopted else { return false }
+35:         drag.adoptionStartFrame = nil
+36:         drag.phase = .awaitingCorrection
+37:         drag.receivedFrameChange = false
+38:         return true
+
+Sources/OmniWM/Core/Controller/MouseEventHandler+NativeTitleBarDrag.swift:44-57
+44:     func beginNativeTitleBarDragIfNeeded(button: MouseButton) {
+45:         guard button == .left,
+46:               var drag = state.nativeTitleBarDrag,
+47:               drag.phase == .armed,
+48:               let controller,
+49:               controller.workspaceManager.entry(for: drag.token)?.mode == .tiling
+50:         else { return }
+51:         drag.phase = .dragging
+52:         drag.adoptionStartFrame = controller.axManager.isAwaitingFrameWrite(drag.token.windowId)
+53:             ? nil
+54:             : controller.axManager.lastAppliedFrame(for: drag.token.windowId)
+55:         state.nativeTitleBarDrag = drag
+56:         controller.axManager.beginNativeTitleBarDrag(for: drag.token)
+57:     }
+
+Sources/OmniWM/Core/Controller/MouseEventHandler+NativeTitleBarDrag.swift:84-131
+84:         let excludedFrameWrite = controller.axManager.endNativeTitleBarDrag(for: drag.token)
+85:         guard drag.phase == .dragging,
+86:               controller.hasStartedServices,
+87:               let entry = controller.workspaceManager.entry(for: drag.token),
+88:               entry.mode == .tiling
+89:         else {
+90:             state.nativeTitleBarDrag = nil
+91:             return
+92:         }
+93: 
+94:         let observedFrame = nativeWindowFrameProvider(entry.axRef)
+95:         let lastAppliedFrame = controller.axManager.lastAppliedFrame(for: entry.windowId)
+96:         let observedDisplacement = Self.nativeTitleBarWasDisplaced(
+97:             observedFrame: observedFrame, lastAppliedFrame: lastAppliedFrame,
+98:             receivedFrameChange: drag.receivedFrameChange
+99:         )
+100:         settleReleasedNativeTitleBarDrag(
+101:             drag,
+102:             entry: entry,
+103:             observedFrame: observedFrame,
+104:             needsCorrection: excludedFrameWrite || observedDisplacement
+105:         )
+106:     }
+107: 
+108:     private func settleReleasedNativeTitleBarDrag(
+109:         _ drag: MouseInputState.NativeTitleBarDrag,
+110:         entry: WindowState,
+111:         observedFrame: CGRect?,
+112:         needsCorrection: Bool
+113:     ) {
+114:         var drag = drag
+115:         guard needsCorrection else {
+116:             if drag.receivedFrameChange {
+117:                 state.nativeTitleBarDrag = nil
+118:             } else {
+119:                 drag.phase = .awaitingFrameChange
+120:                 state.nativeTitleBarDrag = drag
+121:             }
+122:             return
+123:         }
+124: 
+125:         if adoptNativeResizeIfEligible(&drag, entry: entry, observedFrame: observedFrame) {
+126:             state.nativeTitleBarDrag = drag
+127:             return
+128:         }
+129:         drag.phase = .awaitingCorrection
+130:         state.nativeTitleBarDrag = drag
+131:         requestNativeTitleBarDragCorrection(for: entry)
+
+Sources/OmniWM/Core/Controller/MouseEventHandler+ManagedDrag.swift:100-125
+100:     func handleMouseDraggedFromTap(
+101:         at location: CGPoint,
+102:         button: MouseButton,
+103:         requirePressedButtonCheck: Bool = true
+104:     ) {
+105:         guard let controller else { return }
+106:         guard canHandleManagedMouseInteraction(controller: controller) else { return }
+107:         guard !state.gestureOwnsWindowInteraction else { return }
+108:         if requirePressedButtonCheck {
+109:             guard pressedMouseButtonsProvider() & button.pressedMask != 0 else {
+110:                 cancelActiveMouseInteraction()
+111:                 return
+112:             }
+113:         }
+114: 
+115:         if state.isMoving {
+116:             guard shouldAcceptInteractionButton(button) else { return }
+117:             updateActiveMove(at: location)
+118:             return
+119:         }
+120: 
+121:         guard state.isResizing else { return }
+122:         guard shouldAcceptInteractionButton(button) else { return }
+123: 
+124:         updateManagedResize(at: location)
+125:     }
+
+Sources/OmniWM/Core/Controller/MouseEventHandler+ManagedDrag.swift:166-190
+166:     func updateManagedResize(at location: CGPoint) {
+167:         guard let controller else { return }
+168:         if state.resizeLayout == .dwindle {
+169:             guard let engine = controller.dwindleEngine,
+170:                   let wsId = engine.interactiveResize?.workspaceId
+171:             else {
+172:                 cancelActiveMouseInteraction()
+173:                 return
+174:             }
+175:             if engine.interactiveResizeUpdate(currentLocation: location) {
+176:                 controller.layoutRefreshController.renderDwindleInteractiveResize(for: wsId)
+177:             }
+178:             return
+179:         }
+180: 
+181:         guard let engine = controller.niriEngine,
+182:               let resize = engine.interactiveResize,
+183:               let monitor = controller.workspaceManager.monitor(for: resize.workspaceId)
+184:         else {
+185:             cancelActiveMouseInteraction()
+186:             return
+187:         }
+188: 
+189:         let geometry = controller.niriInteractionGeometry(for: monitor)
+190:         let gaps = LayoutGaps(
+
+Sources/OmniWM/Core/Controller/MouseEventHandler+EventTaps.swift:154-173
+154:     private func installSessionTap(annotatedMoveTapInstalled: Bool, callback: CGEventTapCallBack) {
+155:         let eventMask = Self.sessionEventMask(annotatedMoveTapInstalled: annotatedMoveTapInstalled)
+156: 
+157:         state.eventTap = CGEvent.tapCreate(
+158:             tap: .cgSessionEventTap,
+159:             place: .headInsertEventTap,
+160:             options: .defaultTap,
+161:             eventsOfInterest: eventMask,
+162:             callback: callback,
+163:             userInfo: nil
+164:         )
+165: 
+166:         if let tap = state.eventTap {
+167:             state.runLoopSource = CFMachPortCreateRunLoopSource(kCFAllocatorDefault, tap, 0)
+168:             if let source = state.runLoopSource {
+169:                 let tapRunLoop = inputTapThread.startAndGetRunLoop()
+170:                 state.eventTapRunLoop = tapRunLoop
+171:                 inputTapThread.sessionTap = tap
+172:                 CFRunLoopAddSource(tapRunLoop, source, .commonModes)
+173:                 CGEvent.tapEnable(tap: tap, enable: true)
+
+Sources/OmniWM/Core/Controller/MouseEventHandler+EventTaps.swift:233-240
+233:         case .leftMouseDown:
+234:             return receiveTapMouseDown(at: location, modifiers: modifiers, button: .left)
+235:         case .leftMouseDragged:
+236:             let suppress = isCapturedInteraction(.left)
+237:             receiveTapMouseDragged(at: location, button: .left)
+238:             return suppress
+239:         case .leftMouseUp:
+240:             let suppress = isCapturedInteraction(.left)
+
+Sources/OmniWM/Core/Controller/AXEventHandler+NativeFullscreen.swift:8-29
+8:     func restoreManagedWindowFromNativeFullscreen(_ entry: WindowState) -> Bool {
+9:         guard let controller else { return false }
+10:         let hadRecord = controller.workspaceManager.nativeFullscreenRecord(for: entry.token) != nil
+11:         guard hadRecord || controller.workspaceManager.layoutReason(for: entry.token) == .nativeFullscreen else {
+12:             return false
+13:         }
+14:         let restored = controller.workspaceManager.restoreNativeFullscreenRecord(for: entry.token) || hadRecord
+15:         if restored {
+16:             controller.layoutRefreshController.markNativeFullscreenRestoredForFrameApply(entry.token)
+17:         }
+18:         return restored
+19:     }
+20: 
+21:     @discardableResult
+22:     func suspendManagedWindowForNativeFullscreen(_ entry: WindowState) -> Bool {
+23:         guard let controller else { return false }
+24:         controller.layoutRefreshController.cancelPendingScratchpadReveal(for: entry.token)
+25:         let changed = controller.workspaceManager.markNativeFullscreenSuspended(entry.token)
+26:         if changed {
+27:             requestNativeFullscreenRelayout(for: entry.token, fallback: entry.workspaceId)
+28:         }
+29:         return changed
+
+Sources/OmniWM/Core/Controller/AXEventHandler+NativeFullscreen.swift:45-87
+45:     func handleNativeFullscreenDestroy(
+46:         _ token: WindowToken,
+47:         evidence: WindowDestroyEvidence
+48:     ) -> Bool {
+49:         guard evidence == .transientLifecycle else { return false }
+50:         guard let controller,
+51:               let entry = controller.workspaceManager.entry(for: token)
+52:         else {
+53:             return false
+54:         }
+55: 
+56:         let record = controller.workspaceManager.nativeFullscreenRecord(for: token)
+57:         guard record == nil ? shouldPreserveNativeFullscreenDestroy(entry) : record?.currentToken == token else {
+58:             return false
+59:         }
+60:         let ownsNativeFocus = record == nil || controller.workspaceManager.externalFocusToken == token
+61: 
+62:         clearManagedFocusState(
+63:             matching: token,
+64:             workspaceId: entry.workspaceId,
+65:             preservesExternalFocusIdentity: ownsNativeFocus
+66:         )
+67:         _ = controller.workspaceManager.markNativeFullscreenSuspended(
+68:             entry.token, ownsNativeFocus: ownsNativeFocus
+69:         )
+70:         requestNativeFullscreenRelayout(for: token, fallback: entry.workspaceId)
+71:         return true
+72:     }
+73: 
+74:     private func shouldPreserveNativeFullscreenDestroy(_ entry: WindowState) -> Bool {
+75:         guard let controller else { return false }
+76:         guard entry.mode == .tiling else { return false }
+77:         guard controller.workspaceManager.nativeManagedFocusToken == entry.token else { return false }
+78:         guard !controller.workspaceManager.isScratchpadToken(entry.token) else { return false }
+79:         guard let descriptor = controller.workspaceManager.descriptor(for: entry.workspaceId) else { return false }
+80:         guard controller.settings.workspaces.layoutType(for: descriptor.name) != .dwindle else { return false }
+81:         if entry.observedState.isNativeFullscreen {
+82:             return true
+83:         }
+84:         if controller.workspaceManager.isWindowOnObservedNativeFullscreenSpace(entry.windowId) {
+85:             return true
+86:         }
+87:         return AXWindowService.isFullscreenAttributeSet(entry.axRef)
+
+Sources/OmniWM/Core/Controller/NativeFullscreenPlaceholderManager.swift:65-89
+65: @MainActor
+66: final class NativeFullscreenPlaceholderManager {
+67:     var onActivate: ((WindowToken) -> Void)?
+68:     var appInfoCache: AppInfoCache?
+69: 
+70:     private var windowsByOriginalToken: [WindowToken: NativeFullscreenPlaceholderWindow] = [:]
+71: 
+72:     func apply(_ placeholders: [NativeFullscreenPlaceholderUpdate], forceOrdering: Bool = false) {
+73:         let desiredTokens = Set(placeholders.map(\.originalToken))
+74:         let staleTokens = windowsByOriginalToken.keys.filter { !desiredTokens.contains($0) }
+75:         for token in staleTokens {
+76:             destroyPanel(originalToken: token)
+77:         }
+78: 
+79:         for placeholder in placeholders {
+80:             let window = windowsByOriginalToken[placeholder.originalToken] ?? makePanel(for: placeholder)
+81:             window.update(placeholder, forceOrdering: forceOrdering)
+82:         }
+83:     }
+84: 
+85:     func moveForAnimation(_ placeholder: NativeFullscreenPlaceholderUpdate) {
+86:         windowsByOriginalToken[placeholder.originalToken]?.moveForAnimation(
+87:             slotFrame: placeholder.frame,
+88:             displayContext: placeholder.displayContext
+89:         )
+
+Sources/OmniWM/Core/Multitouch/MultitouchGestureSource.swift:12-29
+12: final class MultitouchGestureSource {
+13:     private enum EpisodeReplacementState {
+14:         case notRequested
+15:         case pending
+16:         case completed
+17:     }
+18: 
+19:     var onSnapshot: ((MouseEventHandler.GestureEventSnapshot) -> Void)?
+20:     var onSourceWillReplace: (() -> Void)?
+21:     var onContactSessions: ((MultitouchContactSessions) -> Void)?
+22: 
+23:     private static var nextRegistrationGeneration: UInt = 0
+24:     private let operations: LifecycleOperations?
+25:     private let topologyMonitor: MultitouchTopologyMonitor
+26:     private let coalescingDelay: Duration
+27:     private let wakeSettlingDelay: Duration
+28:     private let retryDelays: [Duration]
+29:     nonisolated let rawFrameMailbox = MultitouchFrameMailbox()
+
+Sources/OmniWM/Core/Multitouch/MultitouchGestureSource.swift:54-72
+54:     init() {
+55:         let operations = MultitouchBinding().map(LifecycleOperations.init(binding:))
+56:         self.operations = operations
+57:         devices = MultitouchDeviceRegistration(operations: operations, callback: Self.contactCallback)
+58:         coalescingDelay = .milliseconds(100)
+59:         wakeSettlingDelay = .seconds(1)
+60:         let retryDelays: [Duration] = [
+61:             .milliseconds(250),
+62:             .milliseconds(500),
+63:             .seconds(1),
+64:             .seconds(2),
+65:             .seconds(4),
+66:             .seconds(8)
+67:         ]
+68:         self.retryDelays = retryDelays
+69:         topologyMonitor = MultitouchTopologyMonitor(
+70:             operations: MultitouchTopologyMonitor.liveOperations,
+71:             retryDelays: retryDelays
+72:         )
+
+Sources/OmniWM/Core/Controller/MouseEventHandler+InputDispatch.swift:13-31
+13:     var trackpadGestureConfig: TrackpadGestureIntent.Config? {
+14:         guard let controller else { return nil }
+15:         let settings = controller.settings
+16:         let overviewState = controller.windowActionHandler.overviewState
+17:         let isOverviewOpen = overviewState.isOpen
+18:         return TrackpadGestureIntent.Config(
+19:             columnScrollEnabled: settings.gestures.scrollEnabled && !isOverviewOpen,
+20:             columnScrollFingerCount: settings.gestures.fingerCount.rawValue,
+21:             workspaceSwipeEnabled: settings.gestures.workspaceSwipeEnabled && !isOverviewOpen,
+22:             workspaceSwipeFingerCount: settings.gestures.workspaceSwipeFingerCount.rawValue,
+23:             workspaceSwipeAxis: settings.gestures.workspaceSwipeAxis,
+24:             overviewAction: settings.overview.enabled && settings.gestures.overviewGestureEnabled
+25:                 ? overviewState.gestureAction : nil,
+26:             overviewFingerCount: settings.gestures.overviewGestureFingerCount.rawValue,
+27:             windowMoveEnabled: settings.gestures.windowMoveEnabled && !isOverviewOpen,
+28:             windowMoveFingerCount: settings.gestures.windowMoveFingerCount.rawValue,
+29:             windowResizeEnabled: settings.gestures.windowResizeEnabled && !isOverviewOpen,
+30:             windowResizeFingerCount: settings.gestures.windowResizeFingerCount.rawValue
+31:         )
+
+Sources/OmniWM/Core/Controller/MouseEventHandler+WindowGestures.swift:38-76
+38:     func beginGestureWindowInteraction(
+39:         _ mode: TrackpadGestureMode,
+40:         lockedContext: MouseInputState.LockedGestureContext
+41:     ) -> Bool {
+42:         guard let controller,
+43:               let token = lockedContext.windowGestureTarget,
+44:               let workspace = controller.workspaceManager.descriptor(for: lockedContext.workspaceId)
+45:         else { return false }
+46:         let wsId = lockedContext.workspaceId
+47:         let location = lockedContext.startLocation
+48:         let began: Bool
+49:         switch (controller.settings.workspaces.layoutType(for: workspace.name), mode) {
+50:         case (.dwindle, .windowMove):
+51:             guard let engine = controller.dwindleEngine else { return false }
+52:             began = beginDwindleMove(token: token, engine: engine, wsId: wsId, at: location, source: .trackpadGesture)
+53:         case (.dwindle, .windowResize):
+54:             guard let engine = controller.dwindleEngine else { return false }
+55:             began = beginDwindleResize(
+56:                 token: token,
+57:                 engine: engine,
+58:                 wsId: wsId,
+59:                 at: location,
+60:                 edgePolicy: .nearestMovable,
+61:                 source: .trackpadGesture
+62:             )
+63:         case (_, .windowMove):
+64:             guard let engine = controller.niriEngine, let window = engine.findNode(for: token, in: wsId) else {
+65:                 return false
+66:             }
+67:             began = beginNiriMove(window: window, engine: engine, wsId: wsId, at: location, source: .trackpadGesture)
+68:         case (_, .windowResize):
+69:             guard let engine = controller.niriEngine, let window = engine.findNode(for: token, in: wsId) else {
+70:                 return false
+71:             }
+72:             began = beginNiriResize(window: window, engine: engine, wsId: wsId, at: location, source: .trackpadGesture)
+73:         case (_, .overview),
+74:              (_, .columnScroll),
+75:              (_, .workspaceSwitch):
+76:             return false
+
+Sources/OmniWM/Core/Shell/ShellPopoutPanel.swift:7-38
+7: final class ShellPopoutPanel: ShellFocusPanel {
+8:     private let effectView = NSVisualEffectView()
+9:     private let glassView = NSGlassEffectView()
+10:     private let content: NSView
+11:     private var morphs = 0
+12:     static let morphPosition = "morph.position"
+13:     static let morphBounds = "morph.bounds"
+14: 
+15:     init(content: NSView) {
+16:         self.content = content
+17:         super.init(contentRect: .zero, styleMask: [.borderless, .nonactivatingPanel], backing: .buffered, defer: false)
+18:         isOpaque = false
+19:         backgroundColor = .clear
+20:         hasShadow = true
+21:         hidesOnDeactivate = false
+22:         isFloatingPanel = true
+23:         collectionBehavior = [.canJoinAllSpaces, .fullScreenAuxiliary, .stationary, .ignoresCycle]
+24:         isReleasedWhenClosed = false
+25:         animationBehavior = .none
+26:         effectView.state = .active
+27:         effectView.wantsLayer = true
+28:         effectView.layer?.masksToBounds = true
+29:         glassView.style = .regular
+30:         let container = NSView()
+31:         for view in [effectView, glassView] {
+32:             view.autoresizingMask = [.width, .height]
+33:             container.addSubview(view)
+34:         }
+35:         content.wantsLayer = true
+36:         content.layer?.masksToBounds = true
+37:         container.addSubview(content)
+38:         contentView = container
+
+Sources/OmniWM/Core/Shell/ShellPopoutPanel.swift:45-79
+45:     func show(
+46:         frame: CGRect,
+47:         content contentFrame: CGRect? = nil,
+48:         level: NSWindow.Level,
+49:         chrome: ShellPopoutChrome,
+50:         fadeDuration: TimeInterval?,
+51:         from start: CGRect? = nil,
+52:         morph: ShellAnimation? = nil
+53:     ) {
+54:         let reduceTransparency = NSWorkspace.shared.accessibilityDisplayShouldReduceTransparency
+55:         effectView.material = reduceTransparency ? .windowBackground : .popover
+56:         effectView.blendingMode = reduceTransparency ? .withinWindow : .behindWindow
+57:         effectView.isHidden = chrome.glass || chrome.clear
+58:         glassView.isHidden = !chrome.glass
+59:         hasShadow = !chrome.clear && contentFrame == nil
+60:         effectView.layer?.cornerRadius = chrome.radius
+61:         glassView.cornerRadius = chrome.radius
+62:         content.layer?.cornerRadius = chrome.radius
+63:         content.layer?.masksToBounds = contentFrame == nil
+64:         self.level = level
+65:         morphs += 1
+66:         let inner = contentFrame ?? CGRect(origin: .zero, size: frame.size)
+67:         if let morph, isVisible, self.frame != frame {
+68:             let shown = content.layer?.presentation()?.frame ?? content.frame
+69:             self.morph(from: (self.frame, shown), to: (frame, inner), animation: morph)
+70:             return
+71:         }
+72:         setFrame(frame, display: true)
+73:         for view in [effectView, glassView, content] {
+74:             view.layer?.removeAnimation(forKey: Self.morphPosition)
+75:             view.layer?.removeAnimation(forKey: Self.morphBounds)
+76:             view.frame = inner
+77:         }
+78:         guard !isVisible else { return }
+79:         orderIn(frame: frame, from: start, fadeDuration: fadeDuration)
+
+Sources/OmniWM/UI/LaunchOverlay/LaunchOverlayView.swift:160-200
+160:         )
+161:         return TextMetrics(
+162:             prefixWidth: prefixWidth,
+163:             wordWidth: wordWidth,
+164:             wordGap: wordGap,
+165:             lineHeight: lineHeight,
+166:             totalWidth: prefixWidth + wordGap + wordWidth
+167:         )
+168:     }
+169: }
+170: 
+171: @MainActor
+172: final class LaunchOverlayPanel: NSPanel {
+173:     private let backdrop = NSGlassEffectView()
+174:     private let overlay: LaunchOverlayView
+175: 
+176:     init(screen: NSScreen) {
+177:         let bounds = CGRect(origin: .zero, size: screen.frame.size)
+178:         overlay = LaunchOverlayView(frame: bounds, scale: screen.backingScaleFactor)
+179:         super.init(
+180:             contentRect: screen.frame,
+181:             styleMask: [.borderless, .nonactivatingPanel],
+182:             backing: .buffered,
+183:             defer: false
+184:         )
+185:         isFloatingPanel = true
+186:         isOpaque = false
+187:         backgroundColor = .clear
+188:         hasShadow = false
+189:         hidesOnDeactivate = false
+190:         isMovableByWindowBackground = false
+191:         isReleasedWhenClosed = false
+192:         ignoresMouseEvents = true
+193:         level = .screenSaver
+194:         collectionBehavior = [.canJoinAllSpaces, .fullScreenAuxiliary, .stationary, .ignoresCycle]
+195:         backdrop.frame = bounds
+196:         backdrop.style = .regular
+197:         backdrop.appearance = NSAppearance(named: .darkAqua)
+198:         backdrop.tintColor = NSColor.black.withAlphaComponent(0.35)
+199:         backdrop.wantsLayer = true
+200:         backdrop.layer?.opacity = 0
+
+Sources/OmniWM/Core/Monitor/DisplayConfigurationObserver.swift:30-36
+30:         for name in [NSApplication.didChangeScreenParametersNotification, .screenSafeApertureDidChange] {
+31:             NotificationCenter.default.addObserver(
+32:                 self,
+33:                 selector: #selector(screensDidChange),
+34:                 name: name,
+35:                 object: nil
+36:             )
+
+Sources/OmniWM/Core/Monitor/DisplayConfigurationObserver.swift:71-100
+71:     func sampleNow() {
+72:         let currentMonitors = monitorSampler()
+73:         guard Monitor.isUsableConfiguration(currentMonitors) else { return }
+74:         let currentById = Dictionary(uniqueKeysWithValues: currentMonitors.map { ($0.id, $0) })
+75:         let currentIds = Set(currentById.keys)
+76:         let previousIds = Set(previousMonitors.keys)
+77: 
+78:         let disconnectedIds = previousIds.subtracting(currentIds)
+79:         for monitorId in disconnectedIds {
+80:             onEvent?(.disconnected(monitorId))
+81:         }
+82: 
+83:         let connectedIds = currentIds.subtracting(previousIds)
+84:         for monitorId in connectedIds {
+85:             if let monitor = currentById[monitorId] {
+86:                 onEvent?(.connected(monitor))
+87:             }
+88:         }
+89: 
+90:         let existingIds = currentIds.intersection(previousIds)
+91:         for monitorId in existingIds {
+92:             guard let current = currentById[monitorId],
+93:                   let previous = previousMonitors[monitorId] else { continue }
+94: 
+95:             if Self.requiresReconfiguration(previous: previous, current: current) {
+96:                 onEvent?(.reconfigured(current))
+97:             }
+98:         }
+99: 
+100:         updatePreviousMonitors(currentMonitors)
+
+website/src/content/docs/developers/architecture.md:470-480
+470: **Frame application.** `executeEffectPlan` hands each plan's diff to `LayoutDiffExecutor`, which calls `AXManager.applyFramesParallel`. Only after the plan's sequence is accepted, its workspace-scoped `nativeFullscreenSlots` projection is handed directly to `SurfaceReconciler`; settled plans also schedule the normal Stage 4 scene reconciliation.
+471: 
+472: ### 3.6 Stage 4 — Surface Reconciliation
+473: 
+474: Auxiliary UI — the focus border, per-monitor workspace bars, shared Niri/Dwindle tab rails, native-fullscreen placeholder panels, and parking-edge masks — is no longer pushed ad hoc by individual managers. `SurfaceReconciler` (`Core/Surface/SurfaceReconciler.swift`) derives all of it in one place:
+475: 
+476: 1. State-mutating paths request either a full-scene reconcile or a border-only reconcile. External focus-owner projection, floating border geometry, suppression, system-modal state, restack, color, and display-scale changes take the border-only route. Managed selection changes remain full-scene because workspace bars and native-fullscreen placeholders also consume that state. A coalesced full-scene request always wins. Both scopes drain through one `CFRunLoopPerformBlock` on the main run loop.
+477: 2. On a full drain, `runFullReconcile` builds a fresh `WorldView` (a read-only facade over the world), and `SurfaceDerivation.derive` produces a `DesiredSurfaceScene` (optional border, tab rails, placeholders, bars, and `parkingEdgeMasks`). The border-only route derives and applies only the border while retaining the other applied surfaces. A forced restack additionally re-applies ordering to the already-derived tab rails and native-fullscreen placeholders without rebuilding their desired state.
+478: 3. The desired scene is diffed (by value equality) against the last applied scene; only changed surfaces are touched, routed to `BorderSurfaceApplier`, `WorkspaceBarManager.apply(_:)`, `TabRailManager`, `NativeFullscreenPlaceholderManager`, and `ParkingEdgeMaskManager`.
+479: 
+480: Native-fullscreen placeholders have a split projection. `WorldView` derives stable lifecycle/content descriptors from every fullscreen record, including hidden descriptors retained through workspace switches and temporary entry loss. Niri and Dwindle attach exact rendered slot frames and layout visibility to each accepted `WorkspaceLayoutDiff`: Niri uses its current frame map plus `hiddenHandles`; Dwindle uses its interpolated frame map and active group member. `SurfaceReconciler` joins the two by `record.originalToken`, validates the current token, and uses the geometry-only move path only when token, workspace, selection, and visibility state are unchanged. This avoids rereading engine side effects, keeps rejected plans away from AppKit, and prevents the applied scene from advancing beyond the actual panel state.
+
+/Users/barut/OmniWM/Research/Analysis/window-drag-pipeline-2026-10-08/scripts/resolve.c:13-45
+13: static int decode_adrp(uint32_t insn, uint64_t pc, int *reg, uint64_t *page) {
+14:     if ((insn & 0x9f000000) != 0x90000000) return 0;
+15:     uint64_t immlo = (insn >> 29) & 3;
+16:     uint64_t immhi = (insn >> 5) & 0x7ffff;
+17:     int64_t imm = (int64_t)((immhi << 2) | immlo);
+18:     if (imm & (1LL << 20)) imm -= (1LL << 21);
+19:     *reg = insn & 31;
+20:     *page = (pc & ~0xfffULL) + (uint64_t)(imm << 12);
+21:     return 1;
+22: }
+23: 
+24: static uint64_t follow_stub(uint64_t live) {
+25:     const uint32_t *code = (const uint32_t *)(uintptr_t)live;
+26:     int reg;
+27:     uint64_t page;
+28:     if (!decode_adrp(code[0], live, &reg, &page)) return 0;
+29:     uint32_t second = code[1];
+30:     if ((second & 0xffc00000) == 0xf9400000) {
+31:         uint64_t off = ((second >> 10) & 0xfff) * 8;
+32:         uint64_t slot = page + off;
+33:         void *target = *(void **)(uintptr_t)slot;
+34:         return (uint64_t)(uintptr_t)ptrauth_strip(target, ptrauth_key_asia);
+35:     }
+36:     if ((second & 0xffc00000) == 0x91000000) {
+37:         uint64_t off = (second >> 10) & 0xfff;
+38:         uint32_t third = code[2];
+39:         if ((third & 0xffc00000) == 0xf9400000) {
+40:             uint64_t slot = page + off + ((third >> 10) & 0xfff) * 8;
+41:             void *target = *(void **)(uintptr_t)slot;
+42:             return (uint64_t)(uintptr_t)ptrauth_strip(target, ptrauth_key_asia);
+43:         }
+44:         return page + off;
+45:     }
+
+/Users/barut/OmniWM/Research/Analysis/window-drag-pipeline-2026-10-08/scripts/resolve.c:64-110
+64: int main(int argc, char **argv) {
+65:     void *handle = dlopen("/System/Library/PrivateFrameworks/SkyLight.framework/SkyLight", RTLD_LAZY);
+66:     if (!handle) return 1;
+67:     void *anchor = dlsym(handle, "SLSMainConnectionID");
+68:     if (!anchor || argc < 2) return 2;
+69:     uint64_t unslid_anchor = strtoull(argv[1], NULL, 16);
+70:     uint64_t slide = (uint64_t)(uintptr_t)ptrauth_strip(anchor, ptrauth_key_asia) - unslid_anchor;
+71:     char line[256];
+72:     while (fgets(line, sizeof line, stdin)) {
+73:         if (line[0] == '*') {
+74:             uint64_t slot = strtoull(line + 1, NULL, 16) + slide;
+75:             void *pointer = *(void **)(uintptr_t)slot;
+76:             uint64_t target = (uint64_t)(uintptr_t)ptrauth_strip(pointer, ptrauth_key_asda);
+77:             char resolved[512];
+78:             describe(target, resolved, sizeof resolved);
+79:             printf("*%llx\t?\t-> %s\n", (unsigned long long)(slot - slide), resolved);
+80:             continue;
+81:         }
+82:         uint64_t unslid = strtoull(line, NULL, 16);
+83:         if (!unslid) continue;
+84:         uint64_t live = unslid + slide;
+85:         const uint32_t *code = (const uint32_t *)(uintptr_t)live;
+86:         int reg;
+87:         uint64_t page;
+88:         if (decode_adrp(code[0], live, &reg, &page) && reg == 1 && (code[2] & 0xfc000000) == 0x14000000) {
+89:             const char *selector = NULL;
+90:             if ((code[1] & 0xffc00000) == 0x91000000) {
+91:                 selector = (const char *)(uintptr_t)(page + ((code[1] >> 10) & 0xfff));
+92:             } else if ((code[1] & 0xffc00000) == 0xf9400000) {
+93:                 selector = *(const char **)(uintptr_t)(page + ((code[1] >> 10) & 0xfff) * 8);
+94:             }
+95:             if (selector) {
+96:                 printf("%llx\tobjc_msgSend$%s\n", (unsigned long long)unslid, selector);
+97:                 continue;
+98:             }
+99:         }
+100:         char direct[512];
+101:         describe(live, direct, sizeof direct);
+102:         uint64_t target = follow_stub(live);
+103:         if (target) {
+104:             uint64_t second = follow_stub(target);
+105:             if (second) target = second;
+106:             char resolved[512];
+107:             describe(target, resolved, sizeof resolved);
+108:             printf("%llx\t%s\t-> %s\n", (unsigned long long)unslid, direct, resolved);
+109:         } else {
+110:             printf("%llx\t%s\n", (unsigned long long)unslid, direct);
+
+/Users/barut/OmniWM/Research/Analysis/window-drag-pipeline-2026-10-08/scripts/names.py:9-17
+9: def table(image):
+10:     if image not in tables:
+11:         out = subprocess.run(["dyld_info", "-exports", image], capture_output=True, text=True).stdout
+12:         t = {}
+13:         for row in out.splitlines():
+14:             m = re.match(r"\s+0x([0-9A-F]+)\s+(\S+)", row)
+15:             if m:
+16:                 t.setdefault(int(m.group(1), 16), m.group(2))
+17:         tables[image] = t
+
+/Users/barut/OmniWM/Research/Analysis/window-drag-pipeline-2026-10-08/scripts/names.py:21-36
+21: raw = []
+22: for line in sys.stdin:
+23:     parts = line.rstrip("\n").split("\t")
+24:     key = parts[0]
+25:     if len(parts) == 2 and parts[1].startswith("objc_msgSend$"):
+26:         raw.append((key, parts[1]))
+27:         continue
+28:     if len(parts) >= 3:
+29:         m = re.match(r"-> (\S+)@0x([0-9a-f]+) (.*)", parts[2])
+30:         if m:
+31:             image, off, near = m.group(1), int(m.group(2), 16), m.group(3)
+32:             name = table(image).get(off)
+33:             lib = os.path.basename(image)
+34:             raw.append((key, f"{lib}`{name}" if name else f"{lib}`~{near}"))
+35:             continue
+36:     raw.append((key, "?"))
+
+/Users/barut/Desktop/macOS-API-Research/tools/snapshot.sh:76-94
+76: run_output raw_exports "$OUT/.capture/raw-cache-exports.txt" dyld_info -exports -all_dyld_cache
+77: run_output parse_exports "$WORK/exports.tsv" awk '
+78:     / \[[A-Za-z0-9_]+\]:$/ { path = $0; sub(/ \[[A-Za-z0-9_]+\]:$/, "", path); arm64e = ($0 ~ / \[arm64e\]:$/); next }
+79:     !arm64e { next }
+80:     /^        0x/ {
+81:         line = path "\t" $2
+82:         for (i = 3; i <= NF; i++) { flag = $i; sub(/=0x[0-9A-Fa-f]+/, "", flag); line = line "\t" flag }
+83:         print line
+84:         next
+85:     }
+86:     /^        \[re-export\] / {
+87:         rest = $0; sub(/^ +\[re-export\] /, "", rest); symbol = rest; sub(/ .*/, "", symbol)
+88:         print path "\t" symbol "\t[re-export] " substr(rest, length(symbol) + 2)
+89:     }
+90: ' "$OUT/.capture/raw-cache-exports.txt"
+91: run_output sort_exports "$WORK/sorted-exports.tsv" sort -u "$WORK/exports.tsv"
+92: [[ -s $WORK/sorted-exports.tsv ]] || { echo "dyld export parser produced no arm64e records" >&2; exit 1; }
+93: run_output compress_exports "$OUT/Cache/exports.tsv.gz" gzip -9n -c "$WORK/sorted-exports.tsv"
+94: run_output compress_raw_exports "$OUT/.capture/raw-cache-exports.txt.gz" gzip -9n -c "$OUT/.capture/raw-cache-exports.txt"

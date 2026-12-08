@@ -1,0 +1,24 @@
+Source: /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreGraphics.framework/Headers/CGEventTypes.h
+SHA256: 0eb5b0aca9a77730d7c1b0449113b18419765771ae02a596708281f56f6c45b4
+165:      since the last mouse movement event. */
+166:   kCGMouseEventDeltaY = 5,
+167: 
+168:   /* Key to access an integer field. The value is non-zero if the event
+169:      should be ignored by the Inkwell subsystem. */
+170:   kCGMouseEventInstantMouser = 6,
+171: 
+172:   /* Key to access an integer field that encodes the mouse event subtype as
+173:      a `kCFNumberIntType'. */
+174:   kCGMouseEventSubtype = 7,
+175: 
+390:   kCGScrollWheelEventRawDeltaAxis1 = 178,
+391:   kCGScrollWheelEventRawDeltaAxis2 = 177
+392: };
+393: 
+394: /* Constants used with the `kCGMouseEventSubtype' event field. */
+395: typedef CF_ENUM(uint32_t, CGEventMouseSubtype) {
+396:   kCGEventMouseSubtypeDefault           = 0,
+397:   kCGEventMouseSubtypeTabletPoint       = 1,
+398:   kCGEventMouseSubtypeTabletProximity   = 2
+399: };
+400: 

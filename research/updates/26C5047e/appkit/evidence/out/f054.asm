@@ -1,0 +1,4 @@
+18b6062cc	adrp x8,0x1eb505000
+18b6062d0	ldr x8,[x8, #0xaa8]
+18b6062d4	ldr x0,[x0, x8#0x0]
+18b6062d8	b 0x190108fe0

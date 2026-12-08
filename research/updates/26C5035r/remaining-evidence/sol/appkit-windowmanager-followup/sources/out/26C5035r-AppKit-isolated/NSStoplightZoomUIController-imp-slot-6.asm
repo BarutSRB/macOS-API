@@ -1,0 +1,6 @@
+18b4f11f8	adrp x16,0x18b4f1000
+18b4f11fc	add x16,x16,#0xd8
+18b4f1200	mov x17,#0xd6ca
+18b4f1204	pacia x16,x17
+18b4f1208	mov x3,x16
+18b4f120c	b 0x18b4f1348

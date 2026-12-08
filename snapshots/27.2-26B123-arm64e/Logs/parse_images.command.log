@@ -1,0 +1,1 @@
+awk $'\n    / \\[[A-Za-z0-9_]+\\]:$/ { path = $0; sub(/ \\[[A-Za-z0-9_]+\\]:$/, "", path); arm64e = ($0 ~ / \\[arm64e\\]:$/); next }\n    arm64e && /^        [0-9A-F-]+$/ { print path "\\t" $1 }\n' /Users/barut/macOS-API-Research/.staging/27.2-26B123-arm64e-pehx12gp/.capture/raw-cache-images.txt 

@@ -1,0 +1,66 @@
+
+/Users/barut/macOS-API-Research/snapshots/27.2-26B123-arm64e/Binaries/SkyLight:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+00000001827634e8 <_CGSEncodeEventRecord>:
+1827634e8: d503237f    	pacibsp
+1827634ec: d10103ff    	sub	sp, sp, #0x40
+1827634f0: a90157f6    	stp	x22, x21, [sp, #0x10]
+1827634f4: a9024ff4    	stp	x20, x19, [sp, #0x20]
+1827634f8: a9037bfd    	stp	x29, x30, [sp, #0x30]
+1827634fc: 9100c3fd    	add	x29, sp, #0x30
+182763500: b02ed348    	adrp	x8, 0x1e01cc000 <_objc_msgSend$zeroingContainer+0x5d4cd760>
+182763504: f943f908    	ldr	x8, [x8, #0x7f0]
+182763508: f9400108    	ldr	x8, [x8]
+18276350c: f90007e8    	str	x8, [sp, #0x8]
+182763510: b4000480    	cbz	x0, 0x1827635a0 <_CGSEncodeEventRecord+0xb8>
+182763514: aa0203f4    	mov	x20, x2
+182763518: aa0103f3    	mov	x19, x1
+18276351c: aa0003e1    	mov	x1, x0
+182763520: b201f3e8    	mov	x8, #-0x5555555555555556 ; =-6148914691236517206
+182763524: f90003e8    	str	x8, [sp]
+182763528: 910003e0    	mov	x0, sp
+18276352c: 52800062    	mov	w2, #0x3                ; =3
+182763530: 52800063    	mov	w3, #0x3                ; =3
+182763534: 94000029    	bl	0x1827635d8 <__ZL24_SLEventRecordCreateDataPK14SLSEventRecordjj>
+182763538: f94003e0    	ldr	x0, [sp]
+18276353c: 97fd4936    	bl	0x1826b5a14 <__ZNKR2WS5CFRefIPKvEcvS2_Ev>
+182763540: b4000260    	cbz	x0, 0x18276358c <_CGSEncodeEventRecord+0xa4>
+182763544: f94003e0    	ldr	x0, [sp]
+182763548: 97fd4933    	bl	0x1826b5a14 <__ZNKR2WS5CFRefIPKvEcvS2_Ev>
+18276354c: 95643e79    	bl	0x188072f30 <_objc_msgSend$zeroingContainer+0x5374690>
+182763550: f100041f    	cmp	x0, #0x1
+182763554: 540001cb    	b.lt	0x18276358c <_CGSEncodeEventRecord+0xa4>
+182763558: f94003e0    	ldr	x0, [sp]
+18276355c: 97fd492e    	bl	0x1826b5a14 <__ZNKR2WS5CFRefIPKvEcvS2_Ev>
+182763560: 95643e70    	bl	0x188072f20 <_objc_msgSend$zeroingContainer+0x5374680>
+182763564: aa0003f5    	mov	x21, x0
+182763568: f94003e0    	ldr	x0, [sp]
+18276356c: 97fd492a    	bl	0x1826b5a14 <__ZNKR2WS5CFRefIPKvEcvS2_Ev>
+182763570: 95643e70    	bl	0x188072f30 <_objc_msgSend$zeroingContainer+0x5374690>
+182763574: aa0003e1    	mov	x1, x0
+182763578: aa1503e0    	mov	x0, x21
+18276357c: aa1403e2    	mov	x2, x20
+182763580: d63f0a7f    	blraaz	x19
+182763584: aa0003f3    	mov	x19, x0
+182763588: 14000002    	b	0x182763590 <_CGSEncodeEventRecord+0xa8>
+18276358c: 52807d13    	mov	w19, #0x3e8             ; =1000
+182763590: f94003e0    	ldr	x0, [sp]
+182763594: b4000080    	cbz	x0, 0x1827635a4 <_CGSEncodeEventRecord+0xbc>
+182763598: 95643d2a    	bl	0x188072a40 <_objc_msgSend$zeroingContainer+0x53741a0>
+18276359c: 14000002    	b	0x1827635a4 <_CGSEncodeEventRecord+0xbc>
+1827635a0: 52807d33    	mov	w19, #0x3e9             ; =1001
+1827635a4: f94007e8    	ldr	x8, [sp, #0x8]
+1827635a8: b02ed349    	adrp	x9, 0x1e01cc000 <_objc_msgSend$zeroingContainer+0x5d4cd760>
+1827635ac: f943f929    	ldr	x9, [x9, #0x7f0]
+1827635b0: f9400129    	ldr	x9, [x9]
+1827635b4: eb08013f    	cmp	x9, x8
+1827635b8: 540000e1    	b.ne	0x1827635d4 <_CGSEncodeEventRecord+0xec>
+1827635bc: aa1303e0    	mov	x0, x19
+1827635c0: a9437bfd    	ldp	x29, x30, [sp, #0x30]
+1827635c4: a9424ff4    	ldp	x20, x19, [sp, #0x20]
+1827635c8: a94157f6    	ldp	x22, x21, [sp, #0x10]
+1827635cc: 910103ff    	add	sp, sp, #0x40
+1827635d0: d65f0fff    	retab
+1827635d4: 956422db    	bl	0x18806c140 <_objc_msgSend$zeroingContainer+0x536d8a0>

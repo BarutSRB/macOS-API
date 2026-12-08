@@ -1,0 +1,703 @@
+image: AppKit
+old: +[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:] @ 0x18adf14d4 size 1364
+new: +[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:] @ 0x18ade16b8 size 1364
+kind: constant token_delta: 1
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -243,5 +243,5 @@
+ aa1503e2
+ aa1403e3
+-528050a5
++528050e5
+ ["BL", ["UNRESOLVED"]]
+ aa1603e0
+
+== 26B5112a disassembly (extracted Binaries/AppKit) ==
+000000018adf14d4 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]>:
+18adf14d4:     	pacibsp
+18adf14d8:     	sub	sp, sp, #0xa0
+18adf14dc:     	stp	d15, d14, [sp, #0x20]
+18adf14e0:     	stp	d13, d12, [sp, #0x30]
+18adf14e4:     	stp	d11, d10, [sp, #0x40]
+18adf14e8:     	stp	d9, d8, [sp, #0x50]
+18adf14ec:     	stp	x24, x23, [sp, #0x60]
+18adf14f0:     	stp	x22, x21, [sp, #0x70]
+18adf14f4:     	stp	x20, x19, [sp, #0x80]
+18adf14f8:     	stp	x29, x30, [sp, #0x90]
+18adf14fc:     	add	x29, sp, #0x90
+18adf1500:     	mov	x21, x1
+18adf1504:     	mov	x20, x0
+18adf1508:     	mov	x0, x2
+18adf150c:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0d0>
+18adf1510:     	mov	x19, x0
+18adf1514:     	mov	x0, x20
+18adf1518:     	bl	0x190003d10 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4465f10>
+18adf151c:     	tbz	w0, #0x0, 0x18adf18d4 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x400>
+18adf1520:     	adrp	x8, 0x1ed8e0000 <__MergedGlobals+0xd0>
+18adf1524:     	ldr	x20, [x8, #0xf00]
+18adf1528:     	mov	x0, x19
+18adf152c:     	bl	0x18adf0184 <-[NSMenuItem _agentID]>
+18adf1530:     	bl	0x19010cd00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456ef00>
+18adf1534:     	mov	x22, x0
+18adf1538:     	mov	x0, x20
+18adf153c:     	mov	x2, x22
+18adf1540:     	bl	0x1900665f0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c87f0>
+18adf1544:     	bl	0x19010cd00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456ef00>
+18adf1548:     	mov	x20, x0
+18adf154c:     	mov	x0, x22
+18adf1550:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18adf1554:     	cbz	x20, 0x18adf1878 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x3a4>
+18adf1558:     	mov	x0, x20
+18adf155c:     	bl	0x19006c270 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44ce470>
+18adf1560:     	mov.16b	v8, v0
+18adf1564:     	mov.16b	v10, v1
+18adf1568:     	mov.16b	v9, v2
+18adf156c:     	mov.16b	v11, v3
+18adf1570:     	adrp	x23, 0x1ed8e0000 <__MergedGlobals+0xd0>
+18adf1574:     	add	x23, x23, #0xedb
+18adf1578:     	ldarb	w8, [x23]
+18adf157c:     	cmp	w8, #0x2
+18adf1580:     	b.eq	0x18adf161c <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x148>
+18adf1584:     	cbz	w8, 0x18adf1914 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x440>
+18adf1588:     	bl	0x18a9c0834 <_NSMenuTrackingLoggingEnabled>
+18adf158c:     	cbz	w0, 0x18adf161c <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x148>
+18adf1590:     	bl	0x18b104e6c <___AppKitLogMenu_Agent>
+18adf1594:     	bl	0x19010cd00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456ef00>
+18adf1598:     	mov	x21, x0
+18adf159c:     	mov	w1, #0x1                ; =1
+18adf15a0:     	bl	0x1900fa0c0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x455c2c0>
+18adf15a4:     	cbz	w0, 0x18adf1614 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x140>
+18adf15a8:     	mov.16b	v0, v8
+18adf15ac:     	mov.16b	v1, v10
+18adf15b0:     	mov.16b	v2, v9
+18adf15b4:     	mov.16b	v3, v11
+18adf15b8:     	bl	0x1901091f0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456b3f0>
+18adf15bc:     	bl	0x19010cd00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456ef00>
+18adf15c0:     	mov	x22, x0
+18adf15c4:     	adrp	x8, 0x18b7e8000 <_type_layout_string 6AppKit28BackgroundExtensionContainer33_008DE14D05E260E002512BEAF831C828LLV+0x130>
+18adf15c8:     	ldr	d0, [x8, #0x848]
+18adf15cc:     	str	s0, [sp]
+18adf15d0:     	adrp	x8, 0x18b87e000 <_.str.519+0x2564>
+18adf15d4:     	add	x8, x8, #0x44
+18adf15d8:     	stur	x8, [sp, #0x4]
+18adf15dc:     	mov	w8, #0x840              ; =2112
+18adf15e0:     	strh	w8, [sp, #0xc]
+18adf15e4:     	stur	x0, [sp, #0xe]
+18adf15e8:     	adrp	x0, 0x18a3c2000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1556c9a39>
+18adf15ec:     	add	x0, x0, #0x0
+18adf15f0:     	adrp	x3, 0x18b92f000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x156c36a39>
+18adf15f4:     	add	x3, x3, #0x792
+18adf15f8:     	mov	x4, sp
+18adf15fc:     	mov	x1, x21
+18adf1600:     	mov	w2, #0x1                ; =1
+18adf1604:     	mov	w5, #0x16               ; =22
+18adf1608:     	bl	0x1900f9b70 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x455bd70>
+18adf160c:     	mov	x0, x22
+18adf1610:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18adf1614:     	mov	x0, x21
+18adf1618:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18adf161c:     	fcmp	d9, #0.0
+18adf1620:     	fmov	d0, #1.00000000
+18adf1624:     	fcsel	d2, d0, d9, eq
+18adf1628:     	mov.16b	v0, v8
+18adf162c:     	mov.16b	v1, v10
+18adf1630:     	mov.16b	v3, v11
+18adf1634:     	bl	0x190108ef0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456b0f0>
+18adf1638:     	mov.16b	v10, v0
+18adf163c:     	mov.16b	v8, v3
+18adf1640:     	fcmp	d9, #0.0
+18adf1644:     	movi.2d	v0, #0000000000000000
+18adf1648:     	fcsel	d9, d0, d2, eq
+18adf164c:     	ldarb	w8, [x23]
+18adf1650:     	cmp	w8, #0x2
+18adf1654:     	b.eq	0x18adf16f4 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x220>
+18adf1658:     	mov.16b	v11, v1
+18adf165c:     	cbz	w8, 0x18adf1938 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x464>
+18adf1660:     	bl	0x18a9c0834 <_NSMenuTrackingLoggingEnabled>
+18adf1664:     	cbz	w0, 0x18adf16f4 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x220>
+18adf1668:     	bl	0x18b104e6c <___AppKitLogMenu_Agent>
+18adf166c:     	bl	0x19010cd00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456ef00>
+18adf1670:     	mov	x21, x0
+18adf1674:     	mov	w1, #0x1                ; =1
+18adf1678:     	bl	0x1900fa0c0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x455c2c0>
+18adf167c:     	cbz	w0, 0x18adf16ec <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x218>
+18adf1680:     	mov.16b	v0, v10
+18adf1684:     	mov.16b	v1, v11
+18adf1688:     	mov.16b	v2, v9
+18adf168c:     	mov.16b	v3, v8
+18adf1690:     	bl	0x1901091f0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456b3f0>
+18adf1694:     	bl	0x19010cd00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456ef00>
+18adf1698:     	mov	x22, x0
+18adf169c:     	adrp	x8, 0x18b7e8000 <_type_layout_string 6AppKit28BackgroundExtensionContainer33_008DE14D05E260E002512BEAF831C828LLV+0x130>
+18adf16a0:     	ldr	d0, [x8, #0x848]
+18adf16a4:     	str	s0, [sp]
+18adf16a8:     	adrp	x8, 0x18b87e000 <_.str.519+0x2564>
+18adf16ac:     	add	x8, x8, #0x44
+18adf16b0:     	stur	x8, [sp, #0x4]
+18adf16b4:     	mov	w8, #0x840              ; =2112
+18adf16b8:     	strh	w8, [sp, #0xc]
+18adf16bc:     	stur	x0, [sp, #0xe]
+18adf16c0:     	adrp	x0, 0x18a3c2000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1556c9a39>
+18adf16c4:     	add	x0, x0, #0x0
+18adf16c8:     	adrp	x3, 0x18b92f000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x156c36a39>
+18adf16cc:     	add	x3, x3, #0x7b0
+18adf16d0:     	mov	x4, sp
+18adf16d4:     	mov	x1, x21
+18adf16d8:     	mov	w2, #0x1                ; =1
+18adf16dc:     	mov	w5, #0x16               ; =22
+18adf16e0:     	bl	0x1900f9b70 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x455bd70>
+18adf16e4:     	mov	x0, x22
+18adf16e8:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18adf16ec:     	mov	x0, x21
+18adf16f0:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18adf16f4:     	adrp	x8, 0x1e076e000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1aba75a39>
+18adf16f8:     	ldr	x0, [x8, #0xe60]
+18adf16fc:     	bl	0x190082540 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44e4740>
+18adf1700:     	bl	0x19010cd00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456ef00>
+18adf1704:     	mov	x22, x0
+18adf1708:     	bl	0x18b0f4f34 <-[NSMenuBarDisplayManager menuBarFrameForActiveDisplay]>
+18adf170c:     	mov.16b	v11, v0
+18adf1710:     	mov.16b	v12, v1
+18adf1714:     	mov.16b	v13, v2
+18adf1718:     	mov.16b	v14, v3
+18adf171c:     	mov	x0, x22
+18adf1720:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18adf1724:     	ldarb	w8, [x23]
+18adf1728:     	cmp	w8, #0x2
+18adf172c:     	b.eq	0x18adf17c8 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x2f4>
+18adf1730:     	cbz	w8, 0x18adf195c <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x488>
+18adf1734:     	bl	0x18a9c0834 <_NSMenuTrackingLoggingEnabled>
+18adf1738:     	cbz	w0, 0x18adf17c8 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x2f4>
+18adf173c:     	bl	0x18b104e6c <___AppKitLogMenu_Agent>
+18adf1740:     	bl	0x19010cd00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456ef00>
+18adf1744:     	mov	x21, x0
+18adf1748:     	mov	w1, #0x1                ; =1
+18adf174c:     	bl	0x1900fa0c0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x455c2c0>
+18adf1750:     	cbz	w0, 0x18adf17c0 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x2ec>
+18adf1754:     	mov.16b	v0, v11
+18adf1758:     	mov.16b	v1, v12
+18adf175c:     	mov.16b	v2, v13
+18adf1760:     	mov.16b	v3, v14
+18adf1764:     	bl	0x1901091f0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456b3f0>
+18adf1768:     	bl	0x19010cd00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456ef00>
+18adf176c:     	mov	x22, x0
+18adf1770:     	adrp	x8, 0x18b7e8000 <_type_layout_string 6AppKit28BackgroundExtensionContainer33_008DE14D05E260E002512BEAF831C828LLV+0x130>
+18adf1774:     	ldr	d0, [x8, #0x848]
+18adf1778:     	str	s0, [sp]
+18adf177c:     	adrp	x8, 0x18b87e000 <_.str.519+0x2564>
+18adf1780:     	add	x8, x8, #0x44
+18adf1784:     	stur	x8, [sp, #0x4]
+18adf1788:     	mov	w8, #0x840              ; =2112
+18adf178c:     	strh	w8, [sp, #0xc]
+18adf1790:     	stur	x0, [sp, #0xe]
+18adf1794:     	adrp	x0, 0x18a3c2000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1556c9a39>
+18adf1798:     	add	x0, x0, #0x0
+18adf179c:     	adrp	x3, 0x18b92f000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x156c36a39>
+18adf17a0:     	add	x3, x3, #0x7ce
+18adf17a4:     	mov	x4, sp
+18adf17a8:     	mov	x1, x21
+18adf17ac:     	mov	w2, #0x1                ; =1
+18adf17b0:     	mov	w5, #0x16               ; =22
+18adf17b4:     	bl	0x1900f9b70 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x455bd70>
+18adf17b8:     	mov	x0, x22
+18adf17bc:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18adf17c0:     	mov	x0, x21
+18adf17c4:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18adf17c8:     	fsub	d10, d10, d11
+18adf17cc:     	ldarb	w8, [x23]
+18adf17d0:     	movi.2d	v11, #0000000000000000
+18adf17d4:     	cmp	w8, #0x2
+18adf17d8:     	b.eq	0x18adf188c <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x3b8>
+18adf17dc:     	cbz	w8, 0x18adf1980 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x4ac>
+18adf17e0:     	bl	0x18a9c0834 <_NSMenuTrackingLoggingEnabled>
+18adf17e4:     	cbz	w0, 0x18adf188c <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x3b8>
+18adf17e8:     	bl	0x18b104e6c <___AppKitLogMenu_Agent>
+18adf17ec:     	bl	0x19010cd00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456ef00>
+18adf17f0:     	mov	x21, x0
+18adf17f4:     	mov	w1, #0x1                ; =1
+18adf17f8:     	bl	0x1900fa0c0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x455c2c0>
+18adf17fc:     	cbz	w0, 0x18adf186c <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x398>
+18adf1800:     	movi.2d	v1, #0000000000000000
+18adf1804:     	mov.16b	v0, v10
+18adf1808:     	mov.16b	v2, v9
+18adf180c:     	mov.16b	v3, v8
+18adf1810:     	bl	0x1901091f0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456b3f0>
+18adf1814:     	bl	0x19010cd00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456ef00>
+18adf1818:     	mov	x22, x0
+18adf181c:     	adrp	x8, 0x18b7e8000 <_type_layout_string 6AppKit28BackgroundExtensionContainer33_008DE14D05E260E002512BEAF831C828LLV+0x130>
+18adf1820:     	ldr	d0, [x8, #0x848]
+18adf1824:     	str	s0, [sp]
+18adf1828:     	adrp	x8, 0x18b87e000 <_.str.519+0x2564>
+18adf182c:     	add	x8, x8, #0x44
+18adf1830:     	stur	x8, [sp, #0x4]
+18adf1834:     	mov	w8, #0x840              ; =2112
+18adf1838:     	strh	w8, [sp, #0xc]
+18adf183c:     	stur	x0, [sp, #0xe]
+18adf1840:     	adrp	x0, 0x18a3c2000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1556c9a39>
+18adf1844:     	add	x0, x0, #0x0
+18adf1848:     	adrp	x3, 0x18b92f000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x156c36a39>
+18adf184c:     	add	x3, x3, #0x7eb
+18adf1850:     	mov	x4, sp
+18adf1854:     	mov	x1, x21
+18adf1858:     	mov	w2, #0x1                ; =1
+18adf185c:     	mov	w5, #0x16               ; =22
+18adf1860:     	bl	0x1900f9b70 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x455bd70>
+18adf1864:     	mov	x0, x22
+18adf1868:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18adf186c:     	mov	x0, x21
+18adf1870:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18adf1874:     	b	0x18adf188c <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x3b8>
+18adf1878:     	adrp	x8, 0x1e016d000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545cf200>
+18adf187c:     	ldr	x8, [x8, #0xa08]
+18adf1880:     	ldp	d10, d11, [x8]
+18adf1884:     	ldr	d8, [x8, #0x18]
+18adf1888:     	fmov	d9, #-1.00000000
+18adf188c:     	mov	x0, x20
+18adf1890:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18adf1894:     	mov	x0, x19
+18adf1898:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18adf189c:     	mov.16b	v0, v10
+18adf18a0:     	mov.16b	v1, v11
+18adf18a4:     	mov.16b	v2, v9
+18adf18a8:     	mov.16b	v3, v8
+18adf18ac:     	ldp	x29, x30, [sp, #0x90]
+18adf18b0:     	ldp	x20, x19, [sp, #0x80]
+18adf18b4:     	ldp	x22, x21, [sp, #0x70]
+18adf18b8:     	ldp	x24, x23, [sp, #0x60]
+18adf18bc:     	ldp	d9, d8, [sp, #0x50]
+18adf18c0:     	ldp	d11, d10, [sp, #0x40]
+18adf18c4:     	ldp	d13, d12, [sp, #0x30]
+18adf18c8:     	ldp	d15, d14, [sp, #0x20]
+18adf18cc:     	add	sp, sp, #0xa0
+18adf18d0:     	retab
+18adf18d4:     	adrp	x8, 0x1e016d000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545cf200>
+18adf18d8:     	ldr	x0, [x8, #0xa58]
+18adf18dc:     	bl	0x19004bb10 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44add10>
+18adf18e0:     	bl	0x19010cd00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456ef00>
+18adf18e4:     	mov	x22, x0
+18adf18e8:     	adrp	x4, 0x1e28d3000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1adbdaa39>
+18adf18ec:     	add	x4, x4, #0xf70
+18adf18f0:     	adrp	x6, 0x1e2864000 <___block_literal_global+0x10>
+18adf18f4:     	add	x6, x6, #0x250
+18adf18f8:     	mov	x2, x21
+18adf18fc:     	mov	x3, x20
+18adf1900:     	mov	w5, #0x285              ; =645
+18adf1904:     	bl	0x190055b70 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44b7d70>
+18adf1908:     	mov	x0, x22
+18adf190c:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18adf1910:     	b	0x18adf1520 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x4c>
+18adf1914:     	adrp	x0, 0x1e28d4000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1adbdba39>
+18adf1918:     	add	x0, x0, #0x170
+18adf191c:     	adrp	x2, 0x1ed8e0000 <__MergedGlobals+0xd0>
+18adf1920:     	add	x2, x2, #0xedb
+18adf1924:     	mov	w1, #0x0                ; =0
+18adf1928:     	mov	x3, #0x0                ; =0
+18adf192c:     	bl	0x18a3c7bd8 <__NSGetBoolAppConfig>
+18adf1930:     	cbnz	w0, 0x18adf1588 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0xb4>
+18adf1934:     	b	0x18adf161c <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x148>
+18adf1938:     	adrp	x0, 0x1e28d4000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1adbdba39>
+18adf193c:     	add	x0, x0, #0x170
+18adf1940:     	adrp	x2, 0x1ed8e0000 <__MergedGlobals+0xd0>
+18adf1944:     	add	x2, x2, #0xedb
+18adf1948:     	mov	w1, #0x0                ; =0
+18adf194c:     	mov	x3, #0x0                ; =0
+18adf1950:     	bl	0x18a3c7bd8 <__NSGetBoolAppConfig>
+18adf1954:     	cbnz	w0, 0x18adf1660 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x18c>
+18adf1958:     	b	0x18adf16f4 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x220>
+18adf195c:     	adrp	x0, 0x1e28d4000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1adbdba39>
+18adf1960:     	add	x0, x0, #0x170
+18adf1964:     	adrp	x2, 0x1ed8e0000 <__MergedGlobals+0xd0>
+18adf1968:     	add	x2, x2, #0xedb
+18adf196c:     	mov	w1, #0x0                ; =0
+18adf1970:     	mov	x3, #0x0                ; =0
+18adf1974:     	bl	0x18a3c7bd8 <__NSGetBoolAppConfig>
+18adf1978:     	cbnz	w0, 0x18adf1734 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x260>
+18adf197c:     	b	0x18adf17c8 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x2f4>
+18adf1980:     	adrp	x0, 0x1e28d4000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1adbdba39>
+18adf1984:     	add	x0, x0, #0x170
+18adf1988:     	adrp	x2, 0x1ed8e0000 <__MergedGlobals+0xd0>
+18adf198c:     	add	x2, x2, #0xedb
+18adf1990:     	mov	w1, #0x0                ; =0
+18adf1994:     	mov	x3, #0x0                ; =0
+18adf1998:     	bl	0x18a3c7bd8 <__NSGetBoolAppConfig>
+18adf199c:     	cbnz	w0, 0x18adf17e0 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x30c>
+18adf19a0:     	b	0x18adf188c <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x3b8>
+18adf19a4:     	b	0x18adf19f4 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x520>
+18adf19a8:     	b	0x18adf19b4 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x4e0>
+18adf19ac:     	b	0x18adf19b4 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x4e0>
+18adf19b0:     	b	0x18adf19b4 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x4e0>
+18adf19b4:     	mov	x1, x21
+18adf19b8:     	mov	x21, x0
+18adf19bc:     	mov	x0, x1
+18adf19c0:     	b	0x18adf19e4 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x510>
+18adf19c4:     	b	0x18adf1a0c <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x538>
+18adf19c8:     	b	0x18adf1a0c <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x538>
+18adf19cc:     	b	0x18adf1a0c <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x538>
+18adf19d0:     	b	0x18adf1a0c <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x538>
+18adf19d4:     	b	0x18adf1a0c <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x538>
+18adf19d8:     	b	0x18adf1a0c <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x538>
+18adf19dc:     	mov	x21, x0
+18adf19e0:     	mov	x0, x22
+18adf19e4:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18adf19e8:     	b	0x18adf1a10 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x53c>
+18adf19ec:     	b	0x18adf1a0c <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x538>
+18adf19f0:     	b	0x18adf1a0c <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x538>
+18adf19f4:     	mov	x21, x0
+18adf19f8:     	mov	x0, x22
+18adf19fc:     	b	0x18adf1a14 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x540>
+18adf1a00:     	b	0x18adf1a04 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x530>
+18adf1a04:     	mov	x21, x0
+18adf1a08:     	b	0x18adf1a18 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x544>
+18adf1a0c:     	mov	x21, x0
+18adf1a10:     	mov	x0, x20
+18adf1a14:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18adf1a18:     	mov	x0, x19
+18adf1a1c:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18adf1a20:     	mov	x0, x21
+18adf1a24:     	bl	0x1900f84e0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x455a6e0>
+
+== 26B118 disassembly (extracted Binaries/AppKit) ==
+000000018ade16b8 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]>:
+18ade16b8:     	pacibsp
+18ade16bc:     	sub	sp, sp, #0xa0
+18ade16c0:     	stp	d15, d14, [sp, #0x20]
+18ade16c4:     	stp	d13, d12, [sp, #0x30]
+18ade16c8:     	stp	d11, d10, [sp, #0x40]
+18ade16cc:     	stp	d9, d8, [sp, #0x50]
+18ade16d0:     	stp	x24, x23, [sp, #0x60]
+18ade16d4:     	stp	x22, x21, [sp, #0x70]
+18ade16d8:     	stp	x20, x19, [sp, #0x80]
+18ade16dc:     	stp	x29, x30, [sp, #0x90]
+18ade16e0:     	add	x29, sp, #0x90
+18ade16e4:     	mov	x21, x1
+18ade16e8:     	mov	x20, x0
+18ade16ec:     	mov	x0, x2
+18ade16f0:     	bl	0x19010cee0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569be0>
+18ade16f4:     	mov	x19, x0
+18ade16f8:     	mov	x0, x20
+18ade16fc:     	bl	0x190003d20 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4460a20>
+18ade1700:     	tbz	w0, #0x0, 0x18ade1ab8 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x400>
+18ade1704:     	adrp	x8, 0x1ed8e9000 <__MergedGlobals+0xd8>
+18ade1708:     	ldr	x20, [x8, #0xd0]
+18ade170c:     	mov	x0, x19
+18ade1710:     	bl	0x18ade0368 <-[NSMenuItem _agentID]>
+18ade1714:     	bl	0x19010cd10 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569a10>
+18ade1718:     	mov	x22, x0
+18ade171c:     	mov	x0, x20
+18ade1720:     	mov	x2, x22
+18ade1724:     	bl	0x190066620 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c3320>
+18ade1728:     	bl	0x19010cd10 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569a10>
+18ade172c:     	mov	x20, x0
+18ade1730:     	mov	x0, x22
+18ade1734:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18ade1738:     	cbz	x20, 0x18ade1a5c <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x3a4>
+18ade173c:     	mov	x0, x20
+18ade1740:     	bl	0x19006c2a0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c8fa0>
+18ade1744:     	mov.16b	v8, v0
+18ade1748:     	mov.16b	v10, v1
+18ade174c:     	mov.16b	v9, v2
+18ade1750:     	mov.16b	v11, v3
+18ade1754:     	adrp	x23, 0x1ed8e9000 <__MergedGlobals+0xd8>
+18ade1758:     	add	x23, x23, #0xab
+18ade175c:     	ldarb	w8, [x23]
+18ade1760:     	cmp	w8, #0x2
+18ade1764:     	b.eq	0x18ade1800 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x148>
+18ade1768:     	cbz	w8, 0x18ade1af8 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x440>
+18ade176c:     	bl	0x18a9a7304 <_NSMenuTrackingLoggingEnabled>
+18ade1770:     	cbz	w0, 0x18ade1800 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x148>
+18ade1774:     	bl	0x18b012d28 <___AppKitLogMenu_Agent>
+18ade1778:     	bl	0x19010cd10 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569a10>
+18ade177c:     	mov	x21, x0
+18ade1780:     	mov	w1, #0x1                ; =1
+18ade1784:     	bl	0x1900fa0c0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4556dc0>
+18ade1788:     	cbz	w0, 0x18ade17f8 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x140>
+18ade178c:     	mov.16b	v0, v8
+18ade1790:     	mov.16b	v1, v10
+18ade1794:     	mov.16b	v2, v9
+18ade1798:     	mov.16b	v3, v11
+18ade179c:     	bl	0x190109200 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4565f00>
+18ade17a0:     	bl	0x19010cd10 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569a10>
+18ade17a4:     	mov	x22, x0
+18ade17a8:     	adrp	x8, 0x18b7ed000 <_type_layout_string So12NSPasteboardC6AppKitE14DetectedValuesV+0x20>
+18ade17ac:     	ldr	d0, [x8, #0x6c0]
+18ade17b0:     	str	s0, [sp]
+18ade17b4:     	adrp	x8, 0x18b882000 <_.str.519+0x2074>
+18ade17b8:     	add	x8, x8, #0x53c
+18ade17bc:     	stur	x8, [sp, #0x4]
+18ade17c0:     	mov	w8, #0x840              ; =2112
+18ade17c4:     	strh	w8, [sp, #0xc]
+18ade17c8:     	stur	x0, [sp, #0xe]
+18ade17cc:     	adrp	x0, 0x18a3c2000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1555749d4>
+18ade17d0:     	add	x0, x0, #0x0
+18ade17d4:     	adrp	x3, 0x18b934000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x156ae69d4>
+18ade17d8:     	add	x3, x3, #0x142
+18ade17dc:     	mov	x4, sp
+18ade17e0:     	mov	x1, x21
+18ade17e4:     	mov	w2, #0x1                ; =1
+18ade17e8:     	mov	w5, #0x16               ; =22
+18ade17ec:     	bl	0x1900f9b70 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4556870>
+18ade17f0:     	mov	x0, x22
+18ade17f4:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18ade17f8:     	mov	x0, x21
+18ade17fc:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18ade1800:     	fcmp	d9, #0.0
+18ade1804:     	fmov	d0, #1.00000000
+18ade1808:     	fcsel	d2, d0, d9, eq
+18ade180c:     	mov.16b	v0, v8
+18ade1810:     	mov.16b	v1, v10
+18ade1814:     	mov.16b	v3, v11
+18ade1818:     	bl	0x190108f00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4565c00>
+18ade181c:     	mov.16b	v10, v0
+18ade1820:     	mov.16b	v8, v3
+18ade1824:     	fcmp	d9, #0.0
+18ade1828:     	movi.2d	v0, #0000000000000000
+18ade182c:     	fcsel	d9, d0, d2, eq
+18ade1830:     	ldarb	w8, [x23]
+18ade1834:     	cmp	w8, #0x2
+18ade1838:     	b.eq	0x18ade18d8 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x220>
+18ade183c:     	mov.16b	v11, v1
+18ade1840:     	cbz	w8, 0x18ade1b1c <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x464>
+18ade1844:     	bl	0x18a9a7304 <_NSMenuTrackingLoggingEnabled>
+18ade1848:     	cbz	w0, 0x18ade18d8 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x220>
+18ade184c:     	bl	0x18b012d28 <___AppKitLogMenu_Agent>
+18ade1850:     	bl	0x19010cd10 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569a10>
+18ade1854:     	mov	x21, x0
+18ade1858:     	mov	w1, #0x1                ; =1
+18ade185c:     	bl	0x1900fa0c0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4556dc0>
+18ade1860:     	cbz	w0, 0x18ade18d0 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x218>
+18ade1864:     	mov.16b	v0, v10
+18ade1868:     	mov.16b	v1, v11
+18ade186c:     	mov.16b	v2, v9
+18ade1870:     	mov.16b	v3, v8
+18ade1874:     	bl	0x190109200 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4565f00>
+18ade1878:     	bl	0x19010cd10 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569a10>
+18ade187c:     	mov	x22, x0
+18ade1880:     	adrp	x8, 0x18b7ed000 <_type_layout_string So12NSPasteboardC6AppKitE14DetectedValuesV+0x20>
+18ade1884:     	ldr	d0, [x8, #0x6c0]
+18ade1888:     	str	s0, [sp]
+18ade188c:     	adrp	x8, 0x18b882000 <_.str.519+0x2074>
+18ade1890:     	add	x8, x8, #0x53c
+18ade1894:     	stur	x8, [sp, #0x4]
+18ade1898:     	mov	w8, #0x840              ; =2112
+18ade189c:     	strh	w8, [sp, #0xc]
+18ade18a0:     	stur	x0, [sp, #0xe]
+18ade18a4:     	adrp	x0, 0x18a3c2000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1555749d4>
+18ade18a8:     	add	x0, x0, #0x0
+18ade18ac:     	adrp	x3, 0x18b934000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x156ae69d4>
+18ade18b0:     	add	x3, x3, #0x160
+18ade18b4:     	mov	x4, sp
+18ade18b8:     	mov	x1, x21
+18ade18bc:     	mov	w2, #0x1                ; =1
+18ade18c0:     	mov	w5, #0x16               ; =22
+18ade18c4:     	bl	0x1900f9b70 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4556870>
+18ade18c8:     	mov	x0, x22
+18ade18cc:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18ade18d0:     	mov	x0, x21
+18ade18d4:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18ade18d8:     	adrp	x8, 0x1e076a000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ab91c9d4>
+18ade18dc:     	ldr	x0, [x8, #0xf40]
+18ade18e0:     	bl	0x1900825b0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44df2b0>
+18ade18e4:     	bl	0x19010cd10 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569a10>
+18ade18e8:     	mov	x22, x0
+18ade18ec:     	bl	0x18b0029e0 <-[NSMenuBarDisplayManager menuBarFrameForActiveDisplay]>
+18ade18f0:     	mov.16b	v11, v0
+18ade18f4:     	mov.16b	v12, v1
+18ade18f8:     	mov.16b	v13, v2
+18ade18fc:     	mov.16b	v14, v3
+18ade1900:     	mov	x0, x22
+18ade1904:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18ade1908:     	ldarb	w8, [x23]
+18ade190c:     	cmp	w8, #0x2
+18ade1910:     	b.eq	0x18ade19ac <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x2f4>
+18ade1914:     	cbz	w8, 0x18ade1b40 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x488>
+18ade1918:     	bl	0x18a9a7304 <_NSMenuTrackingLoggingEnabled>
+18ade191c:     	cbz	w0, 0x18ade19ac <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x2f4>
+18ade1920:     	bl	0x18b012d28 <___AppKitLogMenu_Agent>
+18ade1924:     	bl	0x19010cd10 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569a10>
+18ade1928:     	mov	x21, x0
+18ade192c:     	mov	w1, #0x1                ; =1
+18ade1930:     	bl	0x1900fa0c0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4556dc0>
+18ade1934:     	cbz	w0, 0x18ade19a4 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x2ec>
+18ade1938:     	mov.16b	v0, v11
+18ade193c:     	mov.16b	v1, v12
+18ade1940:     	mov.16b	v2, v13
+18ade1944:     	mov.16b	v3, v14
+18ade1948:     	bl	0x190109200 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4565f00>
+18ade194c:     	bl	0x19010cd10 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569a10>
+18ade1950:     	mov	x22, x0
+18ade1954:     	adrp	x8, 0x18b7ed000 <_type_layout_string So12NSPasteboardC6AppKitE14DetectedValuesV+0x20>
+18ade1958:     	ldr	d0, [x8, #0x6c0]
+18ade195c:     	str	s0, [sp]
+18ade1960:     	adrp	x8, 0x18b882000 <_.str.519+0x2074>
+18ade1964:     	add	x8, x8, #0x53c
+18ade1968:     	stur	x8, [sp, #0x4]
+18ade196c:     	mov	w8, #0x840              ; =2112
+18ade1970:     	strh	w8, [sp, #0xc]
+18ade1974:     	stur	x0, [sp, #0xe]
+18ade1978:     	adrp	x0, 0x18a3c2000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1555749d4>
+18ade197c:     	add	x0, x0, #0x0
+18ade1980:     	adrp	x3, 0x18b934000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x156ae69d4>
+18ade1984:     	add	x3, x3, #0x17e
+18ade1988:     	mov	x4, sp
+18ade198c:     	mov	x1, x21
+18ade1990:     	mov	w2, #0x1                ; =1
+18ade1994:     	mov	w5, #0x16               ; =22
+18ade1998:     	bl	0x1900f9b70 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4556870>
+18ade199c:     	mov	x0, x22
+18ade19a0:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18ade19a4:     	mov	x0, x21
+18ade19a8:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18ade19ac:     	fsub	d10, d10, d11
+18ade19b0:     	ldarb	w8, [x23]
+18ade19b4:     	movi.2d	v11, #0000000000000000
+18ade19b8:     	cmp	w8, #0x2
+18ade19bc:     	b.eq	0x18ade1a70 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x3b8>
+18ade19c0:     	cbz	w8, 0x18ade1b64 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x4ac>
+18ade19c4:     	bl	0x18a9a7304 <_NSMenuTrackingLoggingEnabled>
+18ade19c8:     	cbz	w0, 0x18ade1a70 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x3b8>
+18ade19cc:     	bl	0x18b012d28 <___AppKitLogMenu_Agent>
+18ade19d0:     	bl	0x19010cd10 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569a10>
+18ade19d4:     	mov	x21, x0
+18ade19d8:     	mov	w1, #0x1                ; =1
+18ade19dc:     	bl	0x1900fa0c0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4556dc0>
+18ade19e0:     	cbz	w0, 0x18ade1a50 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x398>
+18ade19e4:     	movi.2d	v1, #0000000000000000
+18ade19e8:     	mov.16b	v0, v10
+18ade19ec:     	mov.16b	v2, v9
+18ade19f0:     	mov.16b	v3, v8
+18ade19f4:     	bl	0x190109200 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4565f00>
+18ade19f8:     	bl	0x19010cd10 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569a10>
+18ade19fc:     	mov	x22, x0
+18ade1a00:     	adrp	x8, 0x18b7ed000 <_type_layout_string So12NSPasteboardC6AppKitE14DetectedValuesV+0x20>
+18ade1a04:     	ldr	d0, [x8, #0x6c0]
+18ade1a08:     	str	s0, [sp]
+18ade1a0c:     	adrp	x8, 0x18b882000 <_.str.519+0x2074>
+18ade1a10:     	add	x8, x8, #0x53c
+18ade1a14:     	stur	x8, [sp, #0x4]
+18ade1a18:     	mov	w8, #0x840              ; =2112
+18ade1a1c:     	strh	w8, [sp, #0xc]
+18ade1a20:     	stur	x0, [sp, #0xe]
+18ade1a24:     	adrp	x0, 0x18a3c2000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1555749d4>
+18ade1a28:     	add	x0, x0, #0x0
+18ade1a2c:     	adrp	x3, 0x18b934000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x156ae69d4>
+18ade1a30:     	add	x3, x3, #0x19b
+18ade1a34:     	mov	x4, sp
+18ade1a38:     	mov	x1, x21
+18ade1a3c:     	mov	w2, #0x1                ; =1
+18ade1a40:     	mov	w5, #0x16               ; =22
+18ade1a44:     	bl	0x1900f9b70 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4556870>
+18ade1a48:     	mov	x0, x22
+18ade1a4c:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18ade1a50:     	mov	x0, x21
+18ade1a54:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18ade1a58:     	b	0x18ade1a70 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x3b8>
+18ade1a5c:     	adrp	x8, 0x1e0169000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545c5d00>
+18ade1a60:     	ldr	x8, [x8, #0x9a8]
+18ade1a64:     	ldp	d10, d11, [x8]
+18ade1a68:     	ldr	d8, [x8, #0x18]
+18ade1a6c:     	fmov	d9, #-1.00000000
+18ade1a70:     	mov	x0, x20
+18ade1a74:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18ade1a78:     	mov	x0, x19
+18ade1a7c:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18ade1a80:     	mov.16b	v0, v10
+18ade1a84:     	mov.16b	v1, v11
+18ade1a88:     	mov.16b	v2, v9
+18ade1a8c:     	mov.16b	v3, v8
+18ade1a90:     	ldp	x29, x30, [sp, #0x90]
+18ade1a94:     	ldp	x20, x19, [sp, #0x80]
+18ade1a98:     	ldp	x22, x21, [sp, #0x70]
+18ade1a9c:     	ldp	x24, x23, [sp, #0x60]
+18ade1aa0:     	ldp	d9, d8, [sp, #0x50]
+18ade1aa4:     	ldp	d11, d10, [sp, #0x40]
+18ade1aa8:     	ldp	d13, d12, [sp, #0x30]
+18ade1aac:     	ldp	d15, d14, [sp, #0x20]
+18ade1ab0:     	add	sp, sp, #0xa0
+18ade1ab4:     	retab
+18ade1ab8:     	adrp	x8, 0x1e0169000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545c5d00>
+18ade1abc:     	ldr	x0, [x8, #0x9f0]
+18ade1ac0:     	bl	0x19004bb20 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a8820>
+18ade1ac4:     	bl	0x19010cd10 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569a10>
+18ade1ac8:     	mov	x22, x0
+18ade1acc:     	adrp	x4, 0x1e28ca000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ada7c9d4>
+18ade1ad0:     	add	x4, x4, #0xe00
+18ade1ad4:     	adrp	x6, 0x1e285b000 <___block_literal_global.964+0x8>
+18ade1ad8:     	add	x6, x6, #0xda0
+18ade1adc:     	mov	x2, x21
+18ade1ae0:     	mov	x3, x20
+18ade1ae4:     	mov	w5, #0x287              ; =647
+18ade1ae8:     	bl	0x190055b90 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44b2890>
+18ade1aec:     	mov	x0, x22
+18ade1af0:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18ade1af4:     	b	0x18ade1704 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x4c>
+18ade1af8:     	adrp	x0, 0x1e28cb000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ada7d9d4>
+18ade1afc:     	add	x0, x0, #0x0
+18ade1b00:     	adrp	x2, 0x1ed8e9000 <__MergedGlobals+0xd8>
+18ade1b04:     	add	x2, x2, #0xab
+18ade1b08:     	mov	w1, #0x0                ; =0
+18ade1b0c:     	mov	x3, #0x0                ; =0
+18ade1b10:     	bl	0x18a3c7bd8 <__NSGetBoolAppConfig>
+18ade1b14:     	cbnz	w0, 0x18ade176c <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0xb4>
+18ade1b18:     	b	0x18ade1800 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x148>
+18ade1b1c:     	adrp	x0, 0x1e28cb000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ada7d9d4>
+18ade1b20:     	add	x0, x0, #0x0
+18ade1b24:     	adrp	x2, 0x1ed8e9000 <__MergedGlobals+0xd8>
+18ade1b28:     	add	x2, x2, #0xab
+18ade1b2c:     	mov	w1, #0x0                ; =0
+18ade1b30:     	mov	x3, #0x0                ; =0
+18ade1b34:     	bl	0x18a3c7bd8 <__NSGetBoolAppConfig>
+18ade1b38:     	cbnz	w0, 0x18ade1844 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x18c>
+18ade1b3c:     	b	0x18ade18d8 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x220>
+18ade1b40:     	adrp	x0, 0x1e28cb000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ada7d9d4>
+18ade1b44:     	add	x0, x0, #0x0
+18ade1b48:     	adrp	x2, 0x1ed8e9000 <__MergedGlobals+0xd8>
+18ade1b4c:     	add	x2, x2, #0xab
+18ade1b50:     	mov	w1, #0x0                ; =0
+18ade1b54:     	mov	x3, #0x0                ; =0
+18ade1b58:     	bl	0x18a3c7bd8 <__NSGetBoolAppConfig>
+18ade1b5c:     	cbnz	w0, 0x18ade1918 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x260>
+18ade1b60:     	b	0x18ade19ac <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x2f4>
+18ade1b64:     	adrp	x0, 0x1e28cb000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ada7d9d4>
+18ade1b68:     	add	x0, x0, #0x0
+18ade1b6c:     	adrp	x2, 0x1ed8e9000 <__MergedGlobals+0xd8>
+18ade1b70:     	add	x2, x2, #0xab
+18ade1b74:     	mov	w1, #0x0                ; =0
+18ade1b78:     	mov	x3, #0x0                ; =0
+18ade1b7c:     	bl	0x18a3c7bd8 <__NSGetBoolAppConfig>
+18ade1b80:     	cbnz	w0, 0x18ade19c4 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x30c>
+18ade1b84:     	b	0x18ade1a70 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x3b8>
+18ade1b88:     	b	0x18ade1bd8 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x520>
+18ade1b8c:     	b	0x18ade1b98 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x4e0>
+18ade1b90:     	b	0x18ade1b98 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x4e0>
+18ade1b94:     	b	0x18ade1b98 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x4e0>
+18ade1b98:     	mov	x1, x21
+18ade1b9c:     	mov	x21, x0
+18ade1ba0:     	mov	x0, x1
+18ade1ba4:     	b	0x18ade1bc8 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x510>
+18ade1ba8:     	b	0x18ade1bf0 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x538>
+18ade1bac:     	b	0x18ade1bf0 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x538>
+18ade1bb0:     	b	0x18ade1bf0 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x538>
+18ade1bb4:     	b	0x18ade1bf0 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x538>
+18ade1bb8:     	b	0x18ade1bf0 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x538>
+18ade1bbc:     	b	0x18ade1bf0 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x538>
+18ade1bc0:     	mov	x21, x0
+18ade1bc4:     	mov	x0, x22
+18ade1bc8:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18ade1bcc:     	b	0x18ade1bf4 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x53c>
+18ade1bd0:     	b	0x18ade1bf0 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x538>
+18ade1bd4:     	b	0x18ade1bf0 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x538>
+18ade1bd8:     	mov	x21, x0
+18ade1bdc:     	mov	x0, x22
+18ade1be0:     	b	0x18ade1bf8 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x540>
+18ade1be4:     	b	0x18ade1be8 <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x530>
+18ade1be8:     	mov	x21, x0
+18ade1bec:     	b	0x18ade1bfc <+[NSMenu(MenuBarAgent) _agent_titleFrameForMenuBarItem:]+0x544>
+18ade1bf0:     	mov	x21, x0
+18ade1bf4:     	mov	x0, x20
+18ade1bf8:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18ade1bfc:     	mov	x0, x19
+18ade1c00:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18ade1c04:     	mov	x0, x21
+18ade1c08:     	bl	0x1900f84e0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x45551e0>

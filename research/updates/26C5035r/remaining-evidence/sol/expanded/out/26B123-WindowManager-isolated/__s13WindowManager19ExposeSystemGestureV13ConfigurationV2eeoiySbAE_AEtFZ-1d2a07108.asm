@@ -1,0 +1,32 @@
+1d2a07108	ldrb w8,[x0]
+1d2a0710c	ldrb w9,[x1]
+1d2a07110	cmp w8,w9
+1d2a07114	b.ne 0x1d2a07180
+1d2a07118	ldp d0,d1,[x0, #0x18]
+1d2a0711c	ldrb w9,[x0, #0x28]
+1d2a07120	ldrb w10,[x1, #0x10]
+1d2a07124	ldp d2,d3,[x1, #0x18]
+1d2a07128	ldrb w8,[x1, #0x28]
+1d2a0712c	ldrb w11,[x0, #0x10]
+1d2a07130	cmp w11,#0x1
+1d2a07134	b.ne 0x1d2a07144
+1d2a07138	cmp w10,#0x1
+1d2a0713c	b.eq 0x1d2a07158
+1d2a07140	b 0x1d2a07180
+1d2a07144	ldr x11,[x0, #0x8]
+1d2a07148	ldr x12,[x1, #0x8]
+1d2a0714c	cmp w10,#0x1
+1d2a07150	ccmp x11,x12,#0x0,ne
+1d2a07154	b.ne 0x1d2a07180
+1d2a07158	cmp w9,#0x1
+1d2a0715c	b.ne 0x1d2a07170
+1d2a07160	cmp w8,#0x1
+1d2a07164	b.ne 0x1d2a07180
+1d2a07168	mov w0,#0x1
+1d2a0716c	ret
+1d2a07170	cmp w8,#0x1
+1d2a07174	fccmp d0,d2,#0x0,ne
+1d2a07178	fccmp d1,d3,#0x0,eq
+1d2a0717c	b.eq 0x1d2a07168
+1d2a07180	mov w0,#0x0
+1d2a07184	ret

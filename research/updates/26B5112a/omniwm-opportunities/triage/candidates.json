@@ -1,0 +1,4177 @@
+{
+  "schema_version": 1,
+  "comparison": "changes/27.2-26B5101f-arm64e--27.2-26B5112a-arm64e",
+  "status": "All observed declarations confirmed from archived delta; every usefulness statement is a hypothesis pending authority/runtime evidence.",
+  "candidates": [
+    {
+      "id": "window_constraints_metadata",
+      "triage_priority": "highest",
+      "comparison_records": [
+        20547,
+        20548,
+        20549,
+        20550,
+        20551,
+        20552,
+        20553,
+        20554,
+        20555,
+        20556,
+        20557,
+        20558,
+        20559,
+        20560,
+        20561,
+        20562,
+        20563,
+        20564,
+        20565,
+        20566,
+        20567,
+        20568,
+        20569,
+        20570,
+        20571,
+        20572
+      ],
+      "observed_presence_or_delta": "New _WMWindowConstraints object with readonly minSize/maxSize/preferredSize, initializer, copying/secure-coding. _WMWindow and WMWindowPropertySnapshot acquire copyable windowConstraints properties.",
+      "possible_OmniWM_use_hypothesis": "Potential authoritative size-constraint discovery or reconciliation input, if an external client can obtain other apps' values. Could reduce failed resize attempts only if this is a reliable accessible source.",
+      "limits_and_unverified_questions": "Construction and setters may only populate local model/snapshot data. No demonstrated command to override another app's minimum or evidence this avoids AX IPC. Capability, privileges, transport and enforcement remain unresolved.",
+      "evidence": [
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/WindowManagement.txt",
+          "line_start": 193,
+          "line_end": 193
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/WindowManagement.txt",
+          "line_start": 154,
+          "line_end": 154
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/WindowManagement.txt",
+          "line_start": 166,
+          "line_end": 166
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/WindowManagement.txt",
+          "line_start": 218,
+          "line_end": 218
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/WindowManagement.txt",
+          "line_start": 961,
+          "line_end": 961
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/WindowManagement.txt",
+          "line_start": 909,
+          "line_end": 909
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/WindowManagement.txt",
+          "line_start": 925,
+          "line_end": 925
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/WindowManagement.txt",
+          "line_start": 1006,
+          "line_end": 1006
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/WindowManagement.txt",
+          "line_start": 1030,
+          "line_end": 1030
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/WindowManagement.txt",
+          "line_start": 1031,
+          "line_end": 1031
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/WindowManagement.txt",
+          "line_start": 1032,
+          "line_end": 1032
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/WindowManagement.txt",
+          "line_start": 1033,
+          "line_end": 1033
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/WindowManagement.txt",
+          "line_start": 1034,
+          "line_end": 1034
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/WindowManagement.txt",
+          "line_start": 1020,
+          "line_end": 1020
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/WindowManagement.txt",
+          "line_start": 1021,
+          "line_end": 1021
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/WindowManagement.txt",
+          "line_start": 1022,
+          "line_end": 1022
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/WindowManagement.txt",
+          "line_start": 1023,
+          "line_end": 1023
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/WindowManagement.txt",
+          "line_start": 1024,
+          "line_end": 1024
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/WindowManagement.txt",
+          "line_start": 1025,
+          "line_end": 1025
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/WindowManagement.txt",
+          "line_start": 1026,
+          "line_end": 1026
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/WindowManagement.txt",
+          "line_start": 1027,
+          "line_end": 1027
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/WindowManagement.txt",
+          "line_start": 1028,
+          "line_end": 1028
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/WindowManagement.txt",
+          "line_start": 1029,
+          "line_end": 1029
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/WindowManagement.txt",
+          "line_start": 1035,
+          "line_end": 1035
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/WindowManagement.txt",
+          "line_start": 1036,
+          "line_end": 1036
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/WindowManagement.txt",
+          "line_start": 1037,
+          "line_end": 1037
+        }
+      ]
+    },
+    {
+      "id": "resize_anchors_and_size_only_animation",
+      "triage_priority": "high",
+      "comparison_records": [
+        161,
+        162,
+        20437,
+        20438,
+        20439,
+        20440,
+        20441,
+        20442,
+        20447,
+        20448,
+        20449,
+        20451,
+        20452,
+        20453,
+        20454
+      ],
+      "observed_presence_or_delta": "NSWindow adds resize-anchor NSView/layer context/render ID members; NSWindowAuxiliary adds windowManagerResizeAnimationIsSizeOnly. SwiftUI.View adds windowResizeAnchorContent().",
+      "possible_OmniWM_use_hypothesis": "Potential explanation of native app content anchoring during system resize; possibly useful for OmniWM-owned panels or understanding flicker/animation coordination.",
+      "limits_and_unverified_questions": "These declarations operate on NSWindow/NSView or own SwiftUI content. No demonstrated external-window handle, below-minimum geometry override, asynchronous frame writer or measured latency advantage.",
+      "evidence": [
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 440493,
+          "line_end": 440493
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 440494,
+          "line_end": 440494
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/AppKit.txt",
+          "line_start": 79070,
+          "line_end": 79070
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/AppKit.txt",
+          "line_start": 79071,
+          "line_end": 79071
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/AppKit.txt",
+          "line_start": 79072,
+          "line_end": 79072
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/AppKit.txt",
+          "line_start": 79266,
+          "line_end": 79266
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/AppKit.txt",
+          "line_start": 79267,
+          "line_end": 79267
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/AppKit.txt",
+          "line_start": 79349,
+          "line_end": 79349
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/AppKit.txt",
+          "line_start": 80465,
+          "line_end": 80465
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/AppKit.txt",
+          "line_start": 80466,
+          "line_end": 80466
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/AppKit.txt",
+          "line_start": 80467,
+          "line_end": 80467
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/AppKit.txt",
+          "line_start": 80970,
+          "line_end": 80970
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/AppKit.txt",
+          "line_start": 80867,
+          "line_end": 80867
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/AppKit.txt",
+          "line_start": 80882,
+          "line_end": 80882
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/AppKit.txt",
+          "line_start": 81034,
+          "line_end": 81034
+        }
+      ]
+    },
+    {
+      "id": "tear_off_tab_drag_coordination",
+      "triage_priority": "medium",
+      "comparison_records": [
+        20545,
+        20546
+      ],
+      "observed_presence_or_delta": "WMClientWindowManager adds holdTearOffTabDragWithWindowIdentifier: and releaseTearOffTabDragWithWindowIdentifier:.",
+      "possible_OmniWM_use_hypothesis": "Potential native tab detach/drag coordination if an external manager can participate in the relevant client contract.",
+      "limits_and_unverified_questions": "Must establish client/server role, supported window identifier, privileges and lifetime. Does not by itself create faster generic resize or a minimum-size bypass.",
+      "evidence": [
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/WindowManagement.txt",
+          "line_start": 17,
+          "line_end": 17
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/WindowManagement.txt",
+          "line_start": 33,
+          "line_end": 33
+        }
+      ]
+    },
+    {
+      "id": "system_gesture_region_and_option_contracts",
+      "triage_priority": "medium",
+      "comparison_records": [
+        2113,
+        2114,
+        2115,
+        2116,
+        2117,
+        2118,
+        2119,
+        2120,
+        2121,
+        2122,
+        2123,
+        2124,
+        2125,
+        2126,
+        2127,
+        2128,
+        2129,
+        2130,
+        2131,
+        2132,
+        2133,
+        2134,
+        2135,
+        2136,
+        2137,
+        2138,
+        2139,
+        2140,
+        2141,
+        2142,
+        2143,
+        2144,
+        2145,
+        2146,
+        2147,
+        2148,
+        2149,
+        2150,
+        2151,
+        2152,
+        2153,
+        2154,
+        2155,
+        2156,
+        2157,
+        2158,
+        2159,
+        2160,
+        2161,
+        2162,
+        2163,
+        2164,
+        2165,
+        2166,
+        2167,
+        2168,
+        2169,
+        2170,
+        2171,
+        2172,
+        2173,
+        2174,
+        2175,
+        2176,
+        2177,
+        2178,
+        2179,
+        2180,
+        2181,
+        2182,
+        2183,
+        2184,
+        2185,
+        2186,
+        2187,
+        2188,
+        2189,
+        2190,
+        2191,
+        2192,
+        2193,
+        2194,
+        2195,
+        2196,
+        2197,
+        2198,
+        2199,
+        2200,
+        2201,
+        2202,
+        2203,
+        2204,
+        2205,
+        2206,
+        2207,
+        2208,
+        2209,
+        2210,
+        2211,
+        2212,
+        2213,
+        2214,
+        2215,
+        2216,
+        2217,
+        2218,
+        2219,
+        2220,
+        2221,
+        2222,
+        2223,
+        2224,
+        2225,
+        2226,
+        2227,
+        2228,
+        2229,
+        2230,
+        2231,
+        2232,
+        2233,
+        2234,
+        2235,
+        2236,
+        2237,
+        2238,
+        2239,
+        2240,
+        2241,
+        2242,
+        2243,
+        2244,
+        2245,
+        2246,
+        2247,
+        11509,
+        11510,
+        11511,
+        11512,
+        11513,
+        11514,
+        11515,
+        11516,
+        11517,
+        11518,
+        11519,
+        11520,
+        11521,
+        11522,
+        11523,
+        11524,
+        11525,
+        11526,
+        11527,
+        11528,
+        11529,
+        11530,
+        11531,
+        11532,
+        11533,
+        11534,
+        11535,
+        11536,
+        11537,
+        11538,
+        11539,
+        11540,
+        11541,
+        11542,
+        11543,
+        11544,
+        11545,
+        11546,
+        11547,
+        11548,
+        11549,
+        11550,
+        11551,
+        11552,
+        11553,
+        11554,
+        11555,
+        11556,
+        11557,
+        11558,
+        11559,
+        11560,
+        11561,
+        11562,
+        11563,
+        11564,
+        11565,
+        11566,
+        11567,
+        11568,
+        11569,
+        11570,
+        11571,
+        11572,
+        11573,
+        11574,
+        11575,
+        11576,
+        11577,
+        11578,
+        11579,
+        11580,
+        11581,
+        11582,
+        11583,
+        11584,
+        11585,
+        11586,
+        11587,
+        11588,
+        11589,
+        11590,
+        11591,
+        11592,
+        11593,
+        11594,
+        11595,
+        11596,
+        11597,
+        11598,
+        11599,
+        11600,
+        11601,
+        11602,
+        11603,
+        11604,
+        11605,
+        11606,
+        11607,
+        11608,
+        11609,
+        11610,
+        11611,
+        11612,
+        11613,
+        11614,
+        11615,
+        11616,
+        11617,
+        11618,
+        11619,
+        11620,
+        11621,
+        11622
+      ],
+      "observed_presence_or_delta": "WindowManager gesture configuration accessors change singular region CGRect to regions [CGRect]. Gestures adds options including ignoreFailedPoints, failOnExceedingMaximumPointCount, disableBackProjection, preferNonAcceleratedScrollingDelta, and requiresCommonEvents.",
+      "possible_OmniWM_use_hypothesis": "Potential research input for raw gesture recognizer integration, multi-region activation, handling contact dropout and gesture relations.",
+      "limits_and_unverified_questions": "Exported option names are not verified behavior. Would require a reachable unmet input need and independent runtime evidence before replacing existing gestures or approved motion. These do not submit application window frames.",
+      "evidence": [
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1496934,
+          "line_end": 1496934
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1496946,
+          "line_end": 1496946
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1496947,
+          "line_end": 1496947
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1496948,
+          "line_end": 1496948
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1496949,
+          "line_end": 1496949
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1496950,
+          "line_end": 1496950
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1496951,
+          "line_end": 1496951
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1496952,
+          "line_end": 1496952
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1496953,
+          "line_end": 1496953
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1496954,
+          "line_end": 1496954
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1496955,
+          "line_end": 1496955
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1496956,
+          "line_end": 1496956
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1496957,
+          "line_end": 1496957
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1496958,
+          "line_end": 1496958
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1496959,
+          "line_end": 1496959
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1496960,
+          "line_end": 1496960
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1497071,
+          "line_end": 1497071
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1497072,
+          "line_end": 1497072
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1497073,
+          "line_end": 1497073
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1497074,
+          "line_end": 1497074
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1497075,
+          "line_end": 1497075
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1497076,
+          "line_end": 1497076
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1497077,
+          "line_end": 1497077
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1497078,
+          "line_end": 1497078
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1497079,
+          "line_end": 1497079
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1497080,
+          "line_end": 1497080
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1497081,
+          "line_end": 1497081
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1497082,
+          "line_end": 1497082
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1497083,
+          "line_end": 1497083
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1497084,
+          "line_end": 1497084
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1497085,
+          "line_end": 1497085
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1497089,
+          "line_end": 1497089
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1497297,
+          "line_end": 1497297
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1497310,
+          "line_end": 1497310
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1497311,
+          "line_end": 1497311
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1497312,
+          "line_end": 1497312
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1497313,
+          "line_end": 1497313
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1497645,
+          "line_end": 1497645
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1497648,
+          "line_end": 1497648
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1497649,
+          "line_end": 1497649
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1497650,
+          "line_end": 1497650
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1497651,
+          "line_end": 1497651
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1497652,
+          "line_end": 1497652
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1497653,
+          "line_end": 1497653
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1497654,
+          "line_end": 1497654
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1497655,
+          "line_end": 1497655
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1497656,
+          "line_end": 1497656
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1497657,
+          "line_end": 1497657
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1497658,
+          "line_end": 1497658
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1497659,
+          "line_end": 1497659
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1497660,
+          "line_end": 1497660
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1497661,
+          "line_end": 1497661
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1497662,
+          "line_end": 1497662
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1497663,
+          "line_end": 1497663
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1497664,
+          "line_end": 1497664
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498287,
+          "line_end": 1498287
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498298,
+          "line_end": 1498298
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498299,
+          "line_end": 1498299
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498300,
+          "line_end": 1498300
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498301,
+          "line_end": 1498301
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498302,
+          "line_end": 1498302
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498303,
+          "line_end": 1498303
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498304,
+          "line_end": 1498304
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498305,
+          "line_end": 1498305
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498306,
+          "line_end": 1498306
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498307,
+          "line_end": 1498307
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498308,
+          "line_end": 1498308
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498309,
+          "line_end": 1498309
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498310,
+          "line_end": 1498310
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498311,
+          "line_end": 1498311
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498312,
+          "line_end": 1498312
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498313,
+          "line_end": 1498313
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498314,
+          "line_end": 1498314
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498315,
+          "line_end": 1498315
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498316,
+          "line_end": 1498316
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498433,
+          "line_end": 1498433
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498442,
+          "line_end": 1498442
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498443,
+          "line_end": 1498443
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498444,
+          "line_end": 1498444
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498445,
+          "line_end": 1498445
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498446,
+          "line_end": 1498446
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498447,
+          "line_end": 1498447
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498448,
+          "line_end": 1498448
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498449,
+          "line_end": 1498449
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498450,
+          "line_end": 1498450
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498451,
+          "line_end": 1498451
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498452,
+          "line_end": 1498452
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498453,
+          "line_end": 1498453
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498454,
+          "line_end": 1498454
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498455,
+          "line_end": 1498455
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498456,
+          "line_end": 1498456
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498457,
+          "line_end": 1498457
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498458,
+          "line_end": 1498458
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498938,
+          "line_end": 1498938
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498949,
+          "line_end": 1498949
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498950,
+          "line_end": 1498950
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498951,
+          "line_end": 1498951
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498952,
+          "line_end": 1498952
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498953,
+          "line_end": 1498953
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498954,
+          "line_end": 1498954
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498955,
+          "line_end": 1498955
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498956,
+          "line_end": 1498956
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498957,
+          "line_end": 1498957
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498958,
+          "line_end": 1498958
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498959,
+          "line_end": 1498959
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498960,
+          "line_end": 1498960
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498961,
+          "line_end": 1498961
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498962,
+          "line_end": 1498962
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1498963,
+          "line_end": 1498963
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1499426,
+          "line_end": 1499426
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1499427,
+          "line_end": 1499427
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1499428,
+          "line_end": 1499428
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1499429,
+          "line_end": 1499429
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1499430,
+          "line_end": 1499430
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1499431,
+          "line_end": 1499431
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1499432,
+          "line_end": 1499432
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1499433,
+          "line_end": 1499433
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1499434,
+          "line_end": 1499434
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1499435,
+          "line_end": 1499435
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1499436,
+          "line_end": 1499436
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1499437,
+          "line_end": 1499437
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1499438,
+          "line_end": 1499438
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1499439,
+          "line_end": 1499439
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1499440,
+          "line_end": 1499440
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1499441,
+          "line_end": 1499441
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1499442,
+          "line_end": 1499442
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1499443,
+          "line_end": 1499443
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1499444,
+          "line_end": 1499444
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1499445,
+          "line_end": 1499445
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1499446,
+          "line_end": 1499446
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1499447,
+          "line_end": 1499447
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1499448,
+          "line_end": 1499448
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1499449,
+          "line_end": 1499449
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1499450,
+          "line_end": 1499450
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1499451,
+          "line_end": 1499451
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3690764,
+          "line_end": 3690764
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3700764,
+          "line_end": 3700764
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3690775,
+          "line_end": 3690775
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3690776,
+          "line_end": 3690776
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3690777,
+          "line_end": 3690777
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3690778,
+          "line_end": 3690778
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3700775,
+          "line_end": 3700775
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3700776,
+          "line_end": 3700776
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3700777,
+          "line_end": 3700777
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3700778,
+          "line_end": 3700778
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3701869,
+          "line_end": 3701869
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3701870,
+          "line_end": 3701870
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3701871,
+          "line_end": 3701871
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3701872,
+          "line_end": 3701872
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3701873,
+          "line_end": 3701873
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3701874,
+          "line_end": 3701874
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3701875,
+          "line_end": 3701875
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3701876,
+          "line_end": 3701876
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3701877,
+          "line_end": 3701877
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3701878,
+          "line_end": 3701878
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3701879,
+          "line_end": 3701879
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3702081,
+          "line_end": 3702081
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3702082,
+          "line_end": 3702082
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3702083,
+          "line_end": 3702083
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3702084,
+          "line_end": 3702084
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3702085,
+          "line_end": 3702085
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3702086,
+          "line_end": 3702086
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3702087,
+          "line_end": 3702087
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3702088,
+          "line_end": 3702088
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3702089,
+          "line_end": 3702089
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3702090,
+          "line_end": 3702090
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3702091,
+          "line_end": 3702091
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3702092,
+          "line_end": 3702092
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3702093,
+          "line_end": 3702093
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3702094,
+          "line_end": 3702094
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3702095,
+          "line_end": 3702095
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3702096,
+          "line_end": 3702096
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3702097,
+          "line_end": 3702097
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3702098,
+          "line_end": 3702098
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3702099,
+          "line_end": 3702099
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3702100,
+          "line_end": 3702100
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3702101,
+          "line_end": 3702101
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3702102,
+          "line_end": 3702102
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3703502,
+          "line_end": 3703502
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3703503,
+          "line_end": 3703503
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3703504,
+          "line_end": 3703504
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3703505,
+          "line_end": 3703505
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3703506,
+          "line_end": 3703506
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3703507,
+          "line_end": 3703507
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3703508,
+          "line_end": 3703508
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3703509,
+          "line_end": 3703509
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3703510,
+          "line_end": 3703510
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3703511,
+          "line_end": 3703511
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3703512,
+          "line_end": 3703512
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3703513,
+          "line_end": 3703513
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3703514,
+          "line_end": 3703514
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3703515,
+          "line_end": 3703515
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3703516,
+          "line_end": 3703516
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3703517,
+          "line_end": 3703517
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3703518,
+          "line_end": 3703518
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3703519,
+          "line_end": 3703519
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3703520,
+          "line_end": 3703520
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3703521,
+          "line_end": 3703521
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3703522,
+          "line_end": 3703522
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3703523,
+          "line_end": 3703523
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3703524,
+          "line_end": 3703524
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3703525,
+          "line_end": 3703525
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3703526,
+          "line_end": 3703526
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3703527,
+          "line_end": 3703527
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3703528,
+          "line_end": 3703528
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3703529,
+          "line_end": 3703529
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3703530,
+          "line_end": 3703530
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3703531,
+          "line_end": 3703531
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3703532,
+          "line_end": 3703532
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3703533,
+          "line_end": 3703533
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3703534,
+          "line_end": 3703534
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3703535,
+          "line_end": 3703535
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3703536,
+          "line_end": 3703536
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3703537,
+          "line_end": 3703537
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3703936,
+          "line_end": 3703936
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3703937,
+          "line_end": 3703937
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3693954,
+          "line_end": 3693954
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3693955,
+          "line_end": 3693955
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3693956,
+          "line_end": 3693956
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3693957,
+          "line_end": 3693957
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3704025,
+          "line_end": 3704025
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3704026,
+          "line_end": 3704026
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3704027,
+          "line_end": 3704027
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3704028,
+          "line_end": 3704028
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3704047,
+          "line_end": 3704047
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3704167,
+          "line_end": 3704167
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3704168,
+          "line_end": 3704168
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3704176,
+          "line_end": 3704176
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3704195,
+          "line_end": 3704195
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3704211,
+          "line_end": 3704211
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3704212,
+          "line_end": 3704212
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3704531,
+          "line_end": 3704531
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3704532,
+          "line_end": 3704532
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3704998,
+          "line_end": 3704998
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3694932,
+          "line_end": 3694932
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3694933,
+          "line_end": 3694933
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3694934,
+          "line_end": 3694934
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3694935,
+          "line_end": 3694935
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3705013,
+          "line_end": 3705013
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3705014,
+          "line_end": 3705014
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3705015,
+          "line_end": 3705015
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3705016,
+          "line_end": 3705016
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3695125,
+          "line_end": 3695125
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3695126,
+          "line_end": 3695126
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3695127,
+          "line_end": 3695127
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3695128,
+          "line_end": 3695128
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3705360,
+          "line_end": 3705360
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3705384,
+          "line_end": 3705384
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 3705412,
+          "line_end": 3705412
+        }
+      ]
+    },
+    {
+      "id": "appkit_touch_drag_and_hit_testing",
+      "triage_priority": "medium",
+      "comparison_records": [
+        20244,
+        20245,
+        20270,
+        20278,
+        20292,
+        20386,
+        20436,
+        20443,
+        20459,
+        20500,
+        20501,
+        20506,
+        20507
+      ],
+      "observed_presence_or_delta": "AppKit introduces touch dragging entry points, splits document-icon drag and window-move recognizers, and changes hit-testing/activation recognizer declarations.",
+      "possible_OmniWM_use_hypothesis": "Useful for understanding native event/drag interactions and potentially improving OmniWM-owned controls.",
+      "limits_and_unverified_questions": "Presence does not demonstrate global input interception or a replacement for external AX/frame operations. Runtime declarations are not public SDK availability claims.",
+      "evidence": [
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/AppKit.txt",
+          "line_start": 18677,
+          "line_end": 18677
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/AppKit.txt",
+          "line_start": 18688,
+          "line_end": 18688
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/ObjC/AppKit.txt",
+          "line_start": 22164,
+          "line_end": 22164
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/AppKit.txt",
+          "line_start": 22181,
+          "line_end": 22181
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/AppKit.txt",
+          "line_start": 22194,
+          "line_end": 22194
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/ObjC/AppKit.txt",
+          "line_start": 42622,
+          "line_end": 42622
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/AppKit.txt",
+          "line_start": 42729,
+          "line_end": 42729
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/AppKit.txt",
+          "line_start": 75431,
+          "line_end": 75431
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/AppKit.txt",
+          "line_start": 79497,
+          "line_end": 79497
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/AppKit.txt",
+          "line_start": 88986,
+          "line_end": 88986
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/AppKit.txt",
+          "line_start": 95895,
+          "line_end": 95895
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/AppKit.txt",
+          "line_start": 95894,
+          "line_end": 95894
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/AppKit.txt",
+          "line_start": 100121,
+          "line_end": 100121
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/AppKit.txt",
+          "line_start": 100125,
+          "line_end": 100125
+        }
+      ]
+    },
+    {
+      "id": "drag_lifecycle_and_slideback",
+      "triage_priority": "low",
+      "comparison_records": [
+        78,
+        79
+      ],
+      "observed_presence_or_delta": "HIServices adds CoreDragSetTrackingEndedProc; HIToolbox adds __CoreDragBeginSlideBackAnimationAsync.",
+      "possible_OmniWM_use_hypothesis": "Potential drag-lifecycle or native drag animation coordination research.",
+      "limits_and_unverified_questions": "Naming suggests drag-specific scope; no verified ABI, external authorization or relation to native window-resize throughput.",
+      "evidence": [
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 54025,
+          "line_end": 54025
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 65651,
+          "line_end": 65651
+        }
+      ]
+    },
+    {
+      "id": "animation_manager_advancement_callbacks",
+      "triage_priority": "low",
+      "comparison_records": [
+        486,
+        487,
+        488,
+        489,
+        490,
+        491,
+        492,
+        493
+      ],
+      "observed_presence_or_delta": "InProcessAnimationManager initializer replaces prior display-link invalidation callback shape with didStartAdvancing(CAFrameRateRange) and didFinishAdvancing callbacks; didCreateDisplayLink no longer carries frame-rate range.",
+      "possible_OmniWM_use_hypothesis": "Potential lifecycle observations for an in-process display-link/animation pipeline.",
+      "limits_and_unverified_questions": "No new WindowServer/AX frame-submission primitive, no benchmark, and no confirmed advantage over existing scheduling.",
+      "evidence": [
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 702031,
+          "line_end": 702031
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 702032,
+          "line_end": 702032
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 702033,
+          "line_end": 702033
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 702034,
+          "line_end": 702034
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 701816,
+          "line_end": 701816
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 701817,
+          "line_end": 701817
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 701818,
+          "line_end": 701818
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 701819,
+          "line_end": 701819
+        }
+      ]
+    },
+    {
+      "id": "menu_bar_obstruction_fence_and_spring",
+      "triage_priority": "low",
+      "comparison_records": [
+        1350,
+        1351,
+        1352,
+        1353,
+        1354,
+        1355,
+        1356,
+        1357,
+        1358,
+        1359,
+        1360,
+        1361,
+        1362,
+        1363,
+        1364,
+        1365,
+        1366,
+        1367,
+        1368,
+        1369,
+        1370,
+        1371,
+        1372,
+        1373,
+        1374,
+        1375,
+        1376,
+        1377,
+        1378,
+        1379,
+        1380,
+        1381,
+        1382,
+        1383,
+        1384,
+        1385,
+        1386,
+        1387,
+        1388,
+        1389,
+        1390,
+        1391,
+        1392,
+        1393,
+        1394,
+        1395,
+        1396,
+        1397,
+        1398,
+        1399,
+        1400,
+        1401,
+        1402,
+        1403,
+        1404,
+        1405,
+        1406,
+        1407,
+        1408,
+        1409,
+        1410,
+        1411,
+        1412,
+        1413,
+        1414,
+        1415,
+        1416,
+        1417,
+        1418,
+        1419,
+        1420,
+        1421,
+        1422,
+        1423,
+        1424,
+        1425,
+        1426,
+        1427,
+        8755,
+        8756,
+        8757,
+        8758,
+        8759,
+        8760,
+        8761,
+        8762,
+        8763,
+        8764,
+        8765,
+        8766,
+        8767,
+        8768,
+        8769,
+        8770,
+        8771,
+        8772,
+        8773,
+        8774,
+        8775,
+        8776,
+        8777,
+        8778,
+        8779,
+        8780,
+        8781,
+        8782,
+        8783,
+        8784,
+        8785,
+        8786,
+        8787,
+        8788,
+        8789,
+        8790,
+        8791,
+        8792,
+        8793,
+        8794,
+        8795,
+        8796,
+        8797,
+        8798,
+        8799,
+        8800,
+        8801,
+        8802,
+        8803,
+        8804,
+        8805,
+        8806,
+        8807,
+        8808,
+        8809,
+        8810,
+        8811,
+        8812,
+        8813,
+        8814,
+        8815,
+        8816,
+        8817,
+        8818,
+        8819,
+        8820,
+        8821,
+        8822,
+        8823,
+        8824,
+        8825,
+        8826,
+        8827,
+        8828,
+        8829,
+        8830,
+        8831,
+        8832,
+        8833,
+        8834,
+        8835,
+        8836,
+        8837,
+        8838,
+        8839,
+        8840,
+        8841,
+        8842,
+        8843,
+        8844,
+        8845,
+        8846,
+        8847,
+        8848,
+        8849,
+        8850
+      ],
+      "observed_presence_or_delta": "Hosted obstruction/center-HUD declarations acquire anchor style, layout-direction-aware rects, optional CAFenceHandle, and separate obstruction/inert-pill frames and resize springs. Element width sizing has fitted/flexible/automatic cases.",
+      "possible_OmniWM_use_hypothesis": "Potential own-shell/system-HUD geometry or presentation coordination research.",
+      "limits_and_unverified_questions": "These are named center-HUD/hosted-element contracts, not arbitrary window management. Removed minimumIntegratedViewSize arguments belong to hosted obstruction metadata and do not prove application minimum size was relaxed. Server authorization and applicability unresolved.",
+      "evidence": [
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1258636,
+          "line_end": 1258636
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1258637,
+          "line_end": 1258637
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1258638,
+          "line_end": 1258638
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1258639,
+          "line_end": 1258639
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1258640,
+          "line_end": 1258640
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1258641,
+          "line_end": 1258641
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1258642,
+          "line_end": 1258642
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1258643,
+          "line_end": 1258643
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1258644,
+          "line_end": 1258644
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1258645,
+          "line_end": 1258645
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1258646,
+          "line_end": 1258646
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1258647,
+          "line_end": 1258647
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1258648,
+          "line_end": 1258648
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1258649,
+          "line_end": 1258649
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1258650,
+          "line_end": 1258650
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1258651,
+          "line_end": 1258651
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1258652,
+          "line_end": 1258652
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1258653,
+          "line_end": 1258653
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1258654,
+          "line_end": 1258654
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1258655,
+          "line_end": 1258655
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1258656,
+          "line_end": 1258656
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1257859,
+          "line_end": 1257859
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1258869,
+          "line_end": 1258869
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1257862,
+          "line_end": 1257862
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1258903,
+          "line_end": 1258903
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1258904,
+          "line_end": 1258904
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1258905,
+          "line_end": 1258905
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1258906,
+          "line_end": 1258906
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1258933,
+          "line_end": 1258933
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1258934,
+          "line_end": 1258934
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1258935,
+          "line_end": 1258935
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1258936,
+          "line_end": 1258936
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1258937,
+          "line_end": 1258937
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1258938,
+          "line_end": 1258938
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1258939,
+          "line_end": 1258939
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1258940,
+          "line_end": 1258940
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1258941,
+          "line_end": 1258941
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1258942,
+          "line_end": 1258942
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1258943,
+          "line_end": 1258943
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1258944,
+          "line_end": 1258944
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1258945,
+          "line_end": 1258945
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1258946,
+          "line_end": 1258946
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1258947,
+          "line_end": 1258947
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1258948,
+          "line_end": 1258948
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1258949,
+          "line_end": 1258949
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1258950,
+          "line_end": 1258950
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1258951,
+          "line_end": 1258951
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1258952,
+          "line_end": 1258952
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1259050,
+          "line_end": 1259050
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1259051,
+          "line_end": 1259051
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1259052,
+          "line_end": 1259052
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1259053,
+          "line_end": 1259053
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1259094,
+          "line_end": 1259094
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1259095,
+          "line_end": 1259095
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1259287,
+          "line_end": 1259287
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1259288,
+          "line_end": 1259288
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1259289,
+          "line_end": 1259289
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1259290,
+          "line_end": 1259290
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1259291,
+          "line_end": 1259291
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1259292,
+          "line_end": 1259292
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1259293,
+          "line_end": 1259293
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1259315,
+          "line_end": 1259315
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1259316,
+          "line_end": 1259316
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1259317,
+          "line_end": 1259317
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1259318,
+          "line_end": 1259318
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1259319,
+          "line_end": 1259319
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1259320,
+          "line_end": 1259320
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1259321,
+          "line_end": 1259321
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1259553,
+          "line_end": 1259553
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1259554,
+          "line_end": 1259554
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1259555,
+          "line_end": 1259555
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1259556,
+          "line_end": 1259556
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1259557,
+          "line_end": 1259557
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1259558,
+          "line_end": 1259558
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1259559,
+          "line_end": 1259559
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1259560,
+          "line_end": 1259560
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1259561,
+          "line_end": 1259561
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1259562,
+          "line_end": 1259562
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2139514,
+          "line_end": 2139514
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2139526,
+          "line_end": 2139526
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2139797,
+          "line_end": 2139797
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2139798,
+          "line_end": 2139798
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2139799,
+          "line_end": 2139799
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2139800,
+          "line_end": 2139800
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2139801,
+          "line_end": 2139801
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2139802,
+          "line_end": 2139802
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2139803,
+          "line_end": 2139803
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2139804,
+          "line_end": 2139804
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2139805,
+          "line_end": 2139805
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2139806,
+          "line_end": 2139806
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2139807,
+          "line_end": 2139807
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2139808,
+          "line_end": 2139808
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2139809,
+          "line_end": 2139809
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2139810,
+          "line_end": 2139810
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2131905,
+          "line_end": 2131905
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2131906,
+          "line_end": 2131906
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2139817,
+          "line_end": 2139817
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2140883,
+          "line_end": 2140883
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2132972,
+          "line_end": 2132972
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2140933,
+          "line_end": 2140933
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2140934,
+          "line_end": 2140934
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2140935,
+          "line_end": 2140935
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2141063,
+          "line_end": 2141063
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2141064,
+          "line_end": 2141064
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2141065,
+          "line_end": 2141065
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2141066,
+          "line_end": 2141066
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2141067,
+          "line_end": 2141067
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2133149,
+          "line_end": 2133149
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2133150,
+          "line_end": 2133150
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2133151,
+          "line_end": 2133151
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2133152,
+          "line_end": 2133152
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2133153,
+          "line_end": 2133153
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2141069,
+          "line_end": 2141069
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2141070,
+          "line_end": 2141070
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2141071,
+          "line_end": 2141071
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2141072,
+          "line_end": 2141072
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2141073,
+          "line_end": 2141073
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2141074,
+          "line_end": 2141074
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2141075,
+          "line_end": 2141075
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2141076,
+          "line_end": 2141076
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2141077,
+          "line_end": 2141077
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2141078,
+          "line_end": 2141078
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2141079,
+          "line_end": 2141079
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2141080,
+          "line_end": 2141080
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2141081,
+          "line_end": 2141081
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2141082,
+          "line_end": 2141082
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2141083,
+          "line_end": 2141083
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2141084,
+          "line_end": 2141084
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2141085,
+          "line_end": 2141085
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2141086,
+          "line_end": 2141086
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2133200,
+          "line_end": 2133200
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2133201,
+          "line_end": 2133201
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2133202,
+          "line_end": 2133202
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2133203,
+          "line_end": 2133203
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2141202,
+          "line_end": 2141202
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2141203,
+          "line_end": 2141203
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2133274,
+          "line_end": 2133274
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2133275,
+          "line_end": 2133275
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2141207,
+          "line_end": 2141207
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2141208,
+          "line_end": 2141208
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2141209,
+          "line_end": 2141209
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2141210,
+          "line_end": 2141210
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2141211,
+          "line_end": 2141211
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2141212,
+          "line_end": 2141212
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2133279,
+          "line_end": 2133279
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2133280,
+          "line_end": 2133280
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2133281,
+          "line_end": 2133281
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2141215,
+          "line_end": 2141215
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2141216,
+          "line_end": 2141216
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2141217,
+          "line_end": 2141217
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2141218,
+          "line_end": 2141218
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2141219,
+          "line_end": 2141219
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2141220,
+          "line_end": 2141220
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2141283,
+          "line_end": 2141283
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2141284,
+          "line_end": 2141284
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2141285,
+          "line_end": 2141285
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2141286,
+          "line_end": 2141286
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2141287,
+          "line_end": 2141287
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2141288,
+          "line_end": 2141288
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2133563,
+          "line_end": 2133563
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2133564,
+          "line_end": 2133564
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2133565,
+          "line_end": 2133565
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2133566,
+          "line_end": 2133566
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2133567,
+          "line_end": 2133567
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2133568,
+          "line_end": 2133568
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2133569,
+          "line_end": 2133569
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2141755,
+          "line_end": 2141755
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2141756,
+          "line_end": 2141756
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2141757,
+          "line_end": 2141757
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2141758,
+          "line_end": 2141758
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2141759,
+          "line_end": 2141759
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2141760,
+          "line_end": 2141760
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2133823,
+          "line_end": 2133823
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2133826,
+          "line_end": 2133826
+        }
+      ]
+    },
+    {
+      "id": "screenshot_population_helper",
+      "triage_priority": "low",
+      "comparison_records": [
+        8705
+      ],
+      "observed_presence_or_delta": "IntelligenceFlowShared.OnScreenWindow adds populateSnapshotImageDataFromScreenshot().",
+      "possible_OmniWM_use_hypothesis": "A possible reference for how an assistant window model fills image data from a screenshot.",
+      "limits_and_unverified_questions": "May only populate from an already available screenshot. No established new capture permission, direct zero-copy window capture, faster capture primitive, or accessible external model construction.",
+      "evidence": [
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 1811777,
+          "line_end": 1811777
+        }
+      ]
+    },
+    {
+      "id": "remote_device_corner_metadata",
+      "triage_priority": "low",
+      "comparison_records": [
+        10021,
+        10022,
+        10023,
+        10024,
+        10025,
+        10026,
+        10027,
+        10028,
+        10029,
+        10030,
+        10031,
+        10032,
+        10033,
+        10034,
+        10035,
+        10036,
+        10037,
+        10038,
+        10039,
+        10040,
+        10041,
+        10042,
+        10043,
+        10044,
+        10045,
+        10046,
+        10048,
+        10049,
+        10050,
+        10051,
+        10052,
+        10053,
+        10054,
+        10055,
+        10056,
+        10057,
+        10058,
+        10059,
+        10060,
+        10061,
+        10062,
+        10063
+      ],
+      "observed_presence_or_delta": "Remote-device screen descriptors replace scalar cornerRadius with per-corner CornerRadii and add corner-radii wrapper primitives.",
+      "possible_OmniWM_use_hypothesis": "Potential mirrored/remote-display clipping metadata if that exact feature is needed.",
+      "limits_and_unverified_questions": "Device-screen corners do not describe native application-window borders. No basis to replace per-window border corner sampling.",
+      "evidence": [
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2786036,
+          "line_end": 2786036
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2786037,
+          "line_end": 2786037
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2786038,
+          "line_end": 2786038
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2786039,
+          "line_end": 2786039
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2786040,
+          "line_end": 2786040
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2786041,
+          "line_end": 2786041
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2786042,
+          "line_end": 2786042
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2786043,
+          "line_end": 2786043
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2786044,
+          "line_end": 2786044
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2786045,
+          "line_end": 2786045
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2786046,
+          "line_end": 2786046
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2786047,
+          "line_end": 2786047
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2786048,
+          "line_end": 2786048
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2786049,
+          "line_end": 2786049
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2786050,
+          "line_end": 2786050
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2786051,
+          "line_end": 2786051
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2786052,
+          "line_end": 2786052
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2786053,
+          "line_end": 2786053
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2786054,
+          "line_end": 2786054
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2786055,
+          "line_end": 2786055
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2786056,
+          "line_end": 2786056
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2786057,
+          "line_end": 2786057
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2786068,
+          "line_end": 2786068
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2786069,
+          "line_end": 2786069
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2777064,
+          "line_end": 2777064
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2777065,
+          "line_end": 2777065
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2790624,
+          "line_end": 2790624
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2790625,
+          "line_end": 2790625
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2781619,
+          "line_end": 2781619
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2781620,
+          "line_end": 2781620
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2790627,
+          "line_end": 2790627
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2781622,
+          "line_end": 2781622
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2791109,
+          "line_end": 2791109
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2782104,
+          "line_end": 2782104
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2793161,
+          "line_end": 2793161
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2793162,
+          "line_end": 2793162
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2793163,
+          "line_end": 2793163
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2793164,
+          "line_end": 2793164
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2793165,
+          "line_end": 2793165
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2793166,
+          "line_end": 2793166
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2793167,
+          "line_end": 2793167
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 2793168,
+          "line_end": 2793168
+        }
+      ]
+    },
+    {
+      "id": "accessibility_display_identity_cache",
+      "triage_priority": "low",
+      "comparison_records": [
+        270,
+        271,
+        275,
+        276
+      ],
+      "observed_presence_or_delta": "AccessibilityUtilities adds warm/evict display hardware identifier helpers for a service client and AXHIDServiceCacheObserver class identities.",
+      "possible_OmniWM_use_hypothesis": "Potential reference for HID/display identity cache lifecycle.",
+      "limits_and_unverified_questions": "No demonstrated new AX window sizing, focus, geometry batching or cross-process responsiveness capability.",
+      "evidence": [
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 652644,
+          "line_end": 652644
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 652645,
+          "line_end": 652645
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 652976,
+          "line_end": 652976
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/Cache/exports.tsv.gz",
+          "line_start": 653089,
+          "line_end": 653089
+        }
+      ]
+    },
+    {
+      "id": "skylight_connection_shape_change",
+      "triage_priority": "compatibility_observation",
+      "comparison_records": [
+        20524,
+        20525,
+        20526,
+        20527,
+        20528,
+        20529,
+        20530,
+        20531,
+        20532,
+        20533,
+        20534,
+        20535,
+        20536,
+        20537,
+        20538,
+        20539,
+        20540,
+        20541,
+        20542,
+        20543,
+        20544
+      ],
+      "observed_presence_or_delta": "21 SkyLight runtime declarations change the embedded CGXConnection type encoding; no SkyLight added/removed/changed exported-symbol identities.",
+      "possible_OmniWM_use_hypothesis": "A source of platform ABI caution for anyone depending on internal connection layouts.",
+      "limits_and_unverified_questions": "Not 21 new commands, not a new focus/frame writer, and no demonstrated behavioral/performance effect from type encoding alone.",
+      "evidence": [
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/ObjC/SkyLight.txt",
+          "line_start": 14,
+          "line_end": 14
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/SkyLight.txt",
+          "line_start": 14,
+          "line_end": 14
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/ObjC/SkyLight.txt",
+          "line_start": 9,
+          "line_end": 9
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/SkyLight.txt",
+          "line_start": 9,
+          "line_end": 9
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/ObjC/SkyLight.txt",
+          "line_start": 10,
+          "line_end": 10
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/SkyLight.txt",
+          "line_start": 10,
+          "line_end": 10
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/ObjC/SkyLight.txt",
+          "line_start": 12,
+          "line_end": 12
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/SkyLight.txt",
+          "line_start": 12,
+          "line_end": 12
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/ObjC/SkyLight.txt",
+          "line_start": 15,
+          "line_end": 15
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/SkyLight.txt",
+          "line_start": 15,
+          "line_end": 15
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/ObjC/SkyLight.txt",
+          "line_start": 28,
+          "line_end": 28
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/SkyLight.txt",
+          "line_start": 28,
+          "line_end": 28
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/ObjC/SkyLight.txt",
+          "line_start": 30,
+          "line_end": 30
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/SkyLight.txt",
+          "line_start": 30,
+          "line_end": 30
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/ObjC/SkyLight.txt",
+          "line_start": 38,
+          "line_end": 38
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/SkyLight.txt",
+          "line_start": 38,
+          "line_end": 38
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/ObjC/SkyLight.txt",
+          "line_start": 39,
+          "line_end": 39
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/SkyLight.txt",
+          "line_start": 39,
+          "line_end": 39
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/ObjC/SkyLight.txt",
+          "line_start": 290,
+          "line_end": 290
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/SkyLight.txt",
+          "line_start": 290,
+          "line_end": 290
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/ObjC/SkyLight.txt",
+          "line_start": 333,
+          "line_end": 333
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/SkyLight.txt",
+          "line_start": 333,
+          "line_end": 333
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/ObjC/SkyLight.txt",
+          "line_start": 336,
+          "line_end": 336
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/SkyLight.txt",
+          "line_start": 336,
+          "line_end": 336
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/ObjC/SkyLight.txt",
+          "line_start": 410,
+          "line_end": 410
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/SkyLight.txt",
+          "line_start": 410,
+          "line_end": 410
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/ObjC/SkyLight.txt",
+          "line_start": 425,
+          "line_end": 425
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/SkyLight.txt",
+          "line_start": 425,
+          "line_end": 425
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/ObjC/SkyLight.txt",
+          "line_start": 3994,
+          "line_end": 3994
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/SkyLight.txt",
+          "line_start": 3994,
+          "line_end": 3994
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/ObjC/SkyLight.txt",
+          "line_start": 4003,
+          "line_end": 4003
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/SkyLight.txt",
+          "line_start": 4003,
+          "line_end": 4003
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/ObjC/SkyLight.txt",
+          "line_start": 4005,
+          "line_end": 4005
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/SkyLight.txt",
+          "line_start": 4005,
+          "line_end": 4005
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/ObjC/SkyLight.txt",
+          "line_start": 4197,
+          "line_end": 4197
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/SkyLight.txt",
+          "line_start": 4197,
+          "line_end": 4197
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/ObjC/SkyLight.txt",
+          "line_start": 4259,
+          "line_end": 4259
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/SkyLight.txt",
+          "line_start": 4259,
+          "line_end": 4259
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/ObjC/SkyLight.txt",
+          "line_start": 4490,
+          "line_end": 4490
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/SkyLight.txt",
+          "line_start": 4490,
+          "line_end": 4490
+        },
+        {
+          "snapshot": "27.2-26B5101f-arm64e",
+          "path": "snapshots/27.2-26B5101f-arm64e/ObjC/SkyLight.txt",
+          "line_start": 4491,
+          "line_end": 4491
+        },
+        {
+          "snapshot": "27.2-26B5112a-arm64e",
+          "path": "snapshots/27.2-26B5112a-arm64e/ObjC/SkyLight.txt",
+          "line_start": 4491,
+          "line_end": 4491
+        }
+      ]
+    }
+  ],
+  "no_confirmed_new_capability": [
+    "forcing another app native window below its actual application-enforced minimum",
+    "faster general cross-process native window frame submission",
+    "new exact-window focus/raise primitive",
+    "new direct per-window screenshot primitive",
+    "new per-window border corner metadata primitive"
+  ]
+}

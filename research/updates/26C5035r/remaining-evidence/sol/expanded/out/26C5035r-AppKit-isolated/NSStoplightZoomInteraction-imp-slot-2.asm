@@ -1,0 +1,24 @@
+18b52c000	pacibsp
+18b52c004	stp x22,x21,[sp, #-0x30]!
+18b52c008	stp x20,x19,[sp, #0x10]
+18b52c00c	stp x29,x30,[sp, #0x20]
+18b52c010	add x29,sp,#0x20
+18b52c014	mov x19,x0
+18b52c018	mov x0,x2
+18b52c01c	bl 0x190108f20
+18b52c020	mov x21,x0
+18b52c024	mov x0,x19
+18b52c028	bl 0x190108f20
+18b52c02c	mov x20,x0
+18b52c030	mov x0,x21
+18b52c034	bl 0x18b52bd74
+18b52c038	mov x19,x0
+18b52c03c	mov x0,x21
+18b52c040	bl 0x190108f10
+18b52c044	mov x0,x20
+18b52c048	bl 0x190108f10
+18b52c04c	and w0,w19,#0x1
+18b52c050	ldp x29,x30,[sp, #0x20]
+18b52c054	ldp x20,x19,[sp, #0x10]
+18b52c058	ldp x22,x21,[sp], #0x30
+18b52c05c	retab

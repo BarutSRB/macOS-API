@@ -1,0 +1,103 @@
+[
+  {
+    "id": "touch-resize-26b123-owner-native-and-ax-convergence",
+    "title": "AppKit direct-touch resize reaches public owner frame setter, which ordinary AX size handling also reaches",
+    "finding_type": "static_call_path",
+    "status": "static_analysis",
+    "summary": "On captured27.2 build26B123 arm64e, NSThemeFrame touch pan routes to its own NSWindow resize gesture handler. The changed handler computes a frame and sends public setFrame:display:. The ordinary non-full-screen NSWindow Accessibility size callback reaches the same setter after the external AX request used by OmniWM. Touch avoids that external AX boundary, but no speedup measurement, externally callable foreign-window resize transport or batch geometry API was established.",
+    "apis": [
+      {
+        "name": "-[NSWindow setFrame:display:]",
+        "framework": "AppKit",
+        "kind": "objc_method",
+        "visibility": "public",
+        "sip_requirement": "not_required"
+      },
+      {
+        "name": "AXUIElementSetAttributeValue",
+        "framework": "HIServices",
+        "kind": "function",
+        "visibility": "public",
+        "sip_requirement": "not_required"
+      },
+      {
+        "name": "-[NSWindow _resizeWithGestureRecognizer:]",
+        "framework": "AppKit",
+        "kind": "objc_method",
+        "visibility": "private",
+        "sip_requirement": "unknown"
+      },
+      {
+        "name": "-[NSWindow _resizeChangedForDirectTouch:locationInWindow:incrementalDelta:modifierFlags:]",
+        "framework": "AppKit",
+        "kind": "objc_method",
+        "visibility": "private",
+        "sip_requirement": "unknown"
+      },
+      {
+        "name": "-[NSWindow accessibilitySetSizeAttribute:]",
+        "framework": "AppKit",
+        "kind": "objc_method",
+        "visibility": "private",
+        "sip_requirement": "unknown"
+      }
+    ],
+    "signatures": [],
+    "tested_contexts": [],
+    "analyzed_contexts": [
+      {
+        "version": "27.2",
+        "build": "26B123",
+        "architecture": "arm64e",
+        "sip": "enabled",
+        "scope": "Static captured AppKit implementation and current on-disk shared-cache selector strings; capture-host SIP context is not a live touch or access test."
+      },
+      {
+        "version": "27.2",
+        "build": "26B118",
+        "architecture": "arm64e",
+        "scope": "Nine selected normalized instruction token lists compared to26B123; unresolved references remain."
+      }
+    ],
+    "restrictions": [
+      "NSWindow receiver is app-local; no arbitrary foreign-window native setter authority established.",
+      "No physical-touch test, new runtime resize probe, batch-resize success or latency measurement.",
+      "Convergence covers inspected ordinary non-full-screen AppKit AX branches, not all toolkits or system touch mechanisms.",
+      "Private helper visibility does not establish that disabling SIP is required."
+    ],
+    "probe_results": [],
+    "supersedes": [],
+    "evidence": [
+      {
+        "path": "research/updates/26B123/touch-resize-path/README.md",
+        "line_start": 1,
+        "line_end": 44,
+        "role": "current_build_static_path_and_limits"
+      },
+      {
+        "path": "research/updates/26B123/touch-resize-path/evidence/root/resolved-selectors.json",
+        "role": "raw_current_cache_bytes_and_selector_resolution",
+        "line_start": 1,
+        "line_end": 841
+      },
+      {
+        "path": "research/updates/26B123/touch-resize-path/evidence/agent/resizeChangedForDirectTouch.asm.txt",
+        "role": "actual_native_frame_call",
+        "line_start": 1,
+        "line_end": 249
+      },
+      {
+        "path": "research/updates/26B123/touch-resize-path/evidence/root/accessibilitySetSizeAttribute.asm.txt",
+        "role": "ordinary_AX_callback_convergence",
+        "line_start": 1,
+        "line_end": 168
+      },
+      {
+        "path": "research/updates/26B123/touch-resize-path/evidence/root/public-header-evidence.txt",
+        "role": "public_NSWindow_declaration",
+        "line_start": 1,
+        "line_end": 38
+      }
+    ]
+  }
+]

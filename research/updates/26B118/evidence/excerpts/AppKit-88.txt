@@ -1,0 +1,195 @@
+image: AppKit
+old: _NSPopUpLegacyFrameToInteriorInsets @ 0x18b6c5e80 size 348
+new: _NSPopUpLegacyFrameToInteriorInsets @ 0x18b6ce6e0 size 348
+kind: code token_delta: 1
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -13,5 +13,5 @@
+ f1004e1f
+ 9a9f9210
+-["ADDR", 2432696337, ["FN", "-[NSApplication _terminateFromSender:askIfShouldTerminate:saveWindows:]#anon1594", 0]]
++["ADDR", 2432696337, ["FN", "-[NSApplication _terminateFromSender:askIfShouldTerminate:saveWindows:]#anon1621", 0]]
+ b8b07a30
+ ["ADDR", 17, ["SELF", 72]]
+
+== 26B5112a disassembly (extracted Binaries/AppKit) ==
+000000018b6c5e80 <_NSPopUpLegacyFrameToInteriorInsets>:
+18b6c5e80:     	adrp	x8, 0x1e016d000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545cf200>
+18b6c5e84:     	ldr	x8, [x8, #0x10]
+18b6c5e88:     	ldr	d0, [x8]
+18b6c5e8c:     	ldp	d2, d3, [x8, #0x10]
+18b6c5e90:     	cmp	x1, #0xb
+18b6c5e94:     	b.ne	0x18b6c5ea4 <_NSPopUpLegacyFrameToInteriorInsets+0x24>
+18b6c5e98:     	fmov	d1, #5.00000000
+18b6c5e9c:     	tbz	w3, #0x0, 0x18b6c5ea4 <_NSPopUpLegacyFrameToInteriorInsets+0x24>
+18b6c5ea0:     	ret
+18b6c5ea4:     	cmp	x1, #0x13
+18b6c5ea8:     	b.hi	0x18b6c5fb4 <_NSPopUpLegacyFrameToInteriorInsets+0x134>
+18b6c5eac:     	ldr	d1, [x8, #0x8]
+18b6c5eb0:     	mov	x16, x1
+18b6c5eb4:     	cmp	x16, #0x13
+18b6c5eb8:     	csel	x16, x16, xzr, ls
+18b6c5ebc:     	adrp	x17, 0x18a733000 <-[NSApplication _terminateFromSender:askIfShouldTerminate:saveWindows:]+0xf74c>
+18b6c5ec0:     	add	x17, x17, #0xdc4
+18b6c5ec4:     	ldrsw	x16, [x17, x16, lsl #2]
+18b6c5ec8:     	adr	x17, 0x18b6c5ec8 <_NSPopUpLegacyFrameToInteriorInsets+0x48>
+18b6c5ecc:     	add	x16, x17, x16
+18b6c5ed0:     	br	x16
+18b6c5ed4:     	movi.2d	v3, #0000000000000000
+18b6c5ed8:     	movi.2d	v2, #0000000000000000
+18b6c5edc:     	movi.2d	v1, #0000000000000000
+18b6c5ee0:     	b	0x18b6c5fc0 <_NSPopUpLegacyFrameToInteriorInsets+0x140>
+18b6c5ee4:     	sub	x8, x2, #0x1
+18b6c5ee8:     	cmp	x8, #0x2
+18b6c5eec:     	fmov	d1, #2.00000000
+18b6c5ef0:     	fmov	d0, #1.00000000
+18b6c5ef4:     	fcsel	d2, d0, d1, lo
+18b6c5ef8:     	movi.2d	v3, #0000000000000000
+18b6c5efc:     	movi.2d	v1, #0000000000000000
+18b6c5f00:     	ret
+18b6c5f04:     	fmov	d2, #2.00000000
+18b6c5f08:     	movi.2d	v3, #0000000000000000
+18b6c5f0c:     	movi.2d	v1, #0000000000000000
+18b6c5f10:     	b	0x18b6c5f30 <_NSPopUpLegacyFrameToInteriorInsets+0xb0>
+18b6c5f14:     	fmov	d2, #2.00000000
+18b6c5f18:     	fmov	d3, #1.00000000
+18b6c5f1c:     	fmov	d1, #1.00000000
+18b6c5f20:     	b	0x18b6c5f30 <_NSPopUpLegacyFrameToInteriorInsets+0xb0>
+18b6c5f24:     	fmov	d2, #3.00000000
+18b6c5f28:     	fmov	d3, #2.00000000
+18b6c5f2c:     	fmov	d1, #2.00000000
+18b6c5f30:     	fmov	d0, #2.00000000
+18b6c5f34:     	ret
+18b6c5f38:     	cmp	x2, #0x1
+18b6c5f3c:     	fmov	d4, #3.00000000
+18b6c5f40:     	fmov	d7, #2.00000000
+18b6c5f44:     	fcsel	d5, d7, d4, eq
+18b6c5f48:     	cmp	x2, #0x2
+18b6c5f4c:     	movi.2d	v6, #0000000000000000
+18b6c5f50:     	fcsel	d4, d6, d7, eq
+18b6c5f54:     	fcsel	d5, d6, d5, eq
+18b6c5f58:     	cbz	w0, 0x18b6c5fc8 <_NSPopUpLegacyFrameToInteriorInsets+0x148>
+18b6c5f5c:     	fmov	d16, #3.00000000
+18b6c5f60:     	fmov	d17, #4.00000000
+18b6c5f64:     	cmp	x2, #0x2
+18b6c5f68:     	fadd	d1, d1, d16
+18b6c5f6c:     	fadd	d3, d3, d16
+18b6c5f70:     	fcsel	d1, d1, d7, ne
+18b6c5f74:     	fcsel	d0, d0, d6, ne
+18b6c5f78:     	fcsel	d2, d2, d6, ne
+18b6c5f7c:     	fcsel	d3, d3, d7, ne
+18b6c5f80:     	cmp	x2, #0x0
+18b6c5f84:     	fcsel	d1, d17, d1, eq
+18b6c5f88:     	fcsel	d0, d6, d0, eq
+18b6c5f8c:     	fcsel	d2, d6, d2, eq
+18b6c5f90:     	fcsel	d3, d16, d3, eq
+18b6c5f94:     	fadd	d0, d4, d0
+18b6c5f98:     	fadd	d2, d5, d2
+18b6c5f9c:     	ret
+18b6c5fa0:     	fmov	d2, #1.00000000
+18b6c5fa4:     	fmov	d3, #3.00000000
+18b6c5fa8:     	fmov	d1, #3.00000000
+18b6c5fac:     	fmov	d0, #1.00000000
+18b6c5fb0:     	ret
+18b6c5fb4:     	movi.2d	v2, #0000000000000000
+18b6c5fb8:     	fmov	d3, #3.00000000
+18b6c5fbc:     	fmov	d1, #3.00000000
+18b6c5fc0:     	movi.2d	v0, #0000000000000000
+18b6c5fc4:     	ret
+18b6c5fc8:     	fmov	d3, #3.00000000
+18b6c5fcc:     	mov.16b	v2, v5
+18b6c5fd0:     	fmov	d1, #3.00000000
+18b6c5fd4:     	mov.16b	v0, v4
+18b6c5fd8:     	ret
+
+== 26B118 disassembly (extracted Binaries/AppKit) ==
+000000018b6ce6e0 <_NSPopUpLegacyFrameToInteriorInsets>:
+18b6ce6e0:     	adrp	x8, 0x1e0168000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545c4d00>
+18b6ce6e4:     	ldr	x8, [x8, #0xfb0]
+18b6ce6e8:     	ldr	d0, [x8]
+18b6ce6ec:     	ldp	d2, d3, [x8, #0x10]
+18b6ce6f0:     	cmp	x1, #0xb
+18b6ce6f4:     	b.ne	0x18b6ce704 <_NSPopUpLegacyFrameToInteriorInsets+0x24>
+18b6ce6f8:     	fmov	d1, #5.00000000
+18b6ce6fc:     	tbz	w3, #0x0, 0x18b6ce704 <_NSPopUpLegacyFrameToInteriorInsets+0x24>
+18b6ce700:     	ret
+18b6ce704:     	cmp	x1, #0x13
+18b6ce708:     	b.hi	0x18b6ce814 <_NSPopUpLegacyFrameToInteriorInsets+0x134>
+18b6ce70c:     	ldr	d1, [x8, #0x8]
+18b6ce710:     	mov	x16, x1
+18b6ce714:     	cmp	x16, #0x13
+18b6ce718:     	csel	x16, x16, xzr, ls
+18b6ce71c:     	adrp	x17, 0x18a734000 <-[NSApplication _terminateFromSender:askIfShouldTerminate:saveWindows:]+0x1067c>
+18b6ce720:     	add	x17, x17, #0x494
+18b6ce724:     	ldrsw	x16, [x17, x16, lsl #2]
+18b6ce728:     	adr	x17, 0x18b6ce728 <_NSPopUpLegacyFrameToInteriorInsets+0x48>
+18b6ce72c:     	add	x16, x17, x16
+18b6ce730:     	br	x16
+18b6ce734:     	movi.2d	v3, #0000000000000000
+18b6ce738:     	movi.2d	v2, #0000000000000000
+18b6ce73c:     	movi.2d	v1, #0000000000000000
+18b6ce740:     	b	0x18b6ce820 <_NSPopUpLegacyFrameToInteriorInsets+0x140>
+18b6ce744:     	sub	x8, x2, #0x1
+18b6ce748:     	cmp	x8, #0x2
+18b6ce74c:     	fmov	d1, #2.00000000
+18b6ce750:     	fmov	d0, #1.00000000
+18b6ce754:     	fcsel	d2, d0, d1, lo
+18b6ce758:     	movi.2d	v3, #0000000000000000
+18b6ce75c:     	movi.2d	v1, #0000000000000000
+18b6ce760:     	ret
+18b6ce764:     	fmov	d2, #2.00000000
+18b6ce768:     	movi.2d	v3, #0000000000000000
+18b6ce76c:     	movi.2d	v1, #0000000000000000
+18b6ce770:     	b	0x18b6ce790 <_NSPopUpLegacyFrameToInteriorInsets+0xb0>
+18b6ce774:     	fmov	d2, #2.00000000
+18b6ce778:     	fmov	d3, #1.00000000
+18b6ce77c:     	fmov	d1, #1.00000000
+18b6ce780:     	b	0x18b6ce790 <_NSPopUpLegacyFrameToInteriorInsets+0xb0>
+18b6ce784:     	fmov	d2, #3.00000000
+18b6ce788:     	fmov	d3, #2.00000000
+18b6ce78c:     	fmov	d1, #2.00000000
+18b6ce790:     	fmov	d0, #2.00000000
+18b6ce794:     	ret
+18b6ce798:     	cmp	x2, #0x1
+18b6ce79c:     	fmov	d4, #3.00000000
+18b6ce7a0:     	fmov	d7, #2.00000000
+18b6ce7a4:     	fcsel	d5, d7, d4, eq
+18b6ce7a8:     	cmp	x2, #0x2
+18b6ce7ac:     	movi.2d	v6, #0000000000000000
+18b6ce7b0:     	fcsel	d4, d6, d7, eq
+18b6ce7b4:     	fcsel	d5, d6, d5, eq
+18b6ce7b8:     	cbz	w0, 0x18b6ce828 <_NSPopUpLegacyFrameToInteriorInsets+0x148>
+18b6ce7bc:     	fmov	d16, #3.00000000
+18b6ce7c0:     	fmov	d17, #4.00000000
+18b6ce7c4:     	cmp	x2, #0x2
+18b6ce7c8:     	fadd	d1, d1, d16
+18b6ce7cc:     	fadd	d3, d3, d16
+18b6ce7d0:     	fcsel	d1, d1, d7, ne
+18b6ce7d4:     	fcsel	d0, d0, d6, ne
+18b6ce7d8:     	fcsel	d2, d2, d6, ne
+18b6ce7dc:     	fcsel	d3, d3, d7, ne
+18b6ce7e0:     	cmp	x2, #0x0
+18b6ce7e4:     	fcsel	d1, d17, d1, eq
+18b6ce7e8:     	fcsel	d0, d6, d0, eq
+18b6ce7ec:     	fcsel	d2, d6, d2, eq
+18b6ce7f0:     	fcsel	d3, d16, d3, eq
+18b6ce7f4:     	fadd	d0, d4, d0
+18b6ce7f8:     	fadd	d2, d5, d2
+18b6ce7fc:     	ret
+18b6ce800:     	fmov	d2, #1.00000000
+18b6ce804:     	fmov	d3, #3.00000000
+18b6ce808:     	fmov	d1, #3.00000000
+18b6ce80c:     	fmov	d0, #1.00000000
+18b6ce810:     	ret
+18b6ce814:     	movi.2d	v2, #0000000000000000
+18b6ce818:     	fmov	d3, #3.00000000
+18b6ce81c:     	fmov	d1, #3.00000000
+18b6ce820:     	movi.2d	v0, #0000000000000000
+18b6ce824:     	ret
+18b6ce828:     	fmov	d3, #3.00000000
+18b6ce82c:     	mov.16b	v2, v5
+18b6ce830:     	fmov	d1, #3.00000000
+18b6ce834:     	mov.16b	v0, v4
+18b6ce838:     	ret

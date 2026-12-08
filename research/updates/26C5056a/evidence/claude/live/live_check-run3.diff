@@ -1,0 +1,73 @@
+57c57,66
+< def shot(name):
+---
+> QUIET = 5.0
+> LAST_SHOT = [None]
+> def quiet_until_ready():
+>     # Observation design, not synchronization: keep captures at least QUIET s apart (own screen-recording dot fades).
+>     if LAST_SHOT[0] is not None:
+>         rem = QUIET - (time.monotonic() - LAST_SHOT[0])
+>         if rem > 0: time.sleep(rem)
+> def shot(name, require_quiet=True):
+>     if require_quiet: quiet_until_ready()
+>     gap = None if LAST_SHOT[0] is None else time.monotonic() - LAST_SHOT[0]
+60c69,70
+<     note(step='screenshot', file=path)
+---
+>     LAST_SHOT[0] = time.monotonic()
+>     note(step='screenshot', file=path, seconds_since_previous_capture=gap)
+66,67c76,88
+< def poster(mode, pid, wn, x, y):
+<     p = subprocess.run([f'{L}/bin/laposter', mode, str(pid), str(wn), str(x), str(y)], capture_output=True, text=True)
+---
+> PENDING_RESTORE = [None]
+> def restore_cursor():
+>     # Fail closed: the saved position is kept unless the restore succeeds, so callers can stop and cleanup can retry.
+>     if PENDING_RESTORE[0] is None: return True
+>     x, y = PENDING_RESTORE[0]
+>     r = subprocess.run([f'{L}/bin/laposter', 'restore', str(x), str(y)], capture_output=True, text=True)
+>     note(step='cursor_restore', rc=r.returncode, output=r.stdout.strip(), stderr=r.stderr.strip())
+>     if r.returncode == 0:
+>         PENDING_RESTORE[0] = None
+>         return True
+>     return False
+> def poster(mode, pid, wn, x, y, hold=False):
+>     p = subprocess.run([f'{L}/bin/laposter', mode, str(pid), str(wn), str(x), str(y)] + (['--hold'] if hold else []), capture_output=True, text=True)
+88a110
+>         'process == "MenuBarAgent" OR process == "AXVisualSupportAgent" OR process == "chronod" OR '
+124c146
+<     rc, ppid, lines, err = poster('move', target_pid, wn, cx, cy)
+---
+>     rc, ppid, lines, err = poster('move', target_pid, wn, cx, cy, hold=True)
+125a148,149
+>     held = next((l['restore'] for l in lines if l.get('step') == 'holding'), None)
+>     if held: PENDING_RESTORE[0] = held
+128c152
+<     ok, got = receipt(tf, ppid, ['mouseMoved'], 3)
+---
+>     ok, got = receipt(tf, ppid, ['mouseMoved'], 3)        # cursor stays on the fixture until receipt or the bound
+129a154,155
+>     if not restore_cursor():
+>         note(step='abort', reason='cursor restore failed after the move; stopping before the click'); sys.exit(22)
+137c163,165
+<     # Phase B: click with OmniWM's HiddenBarClickForwarder sequence.
+---
+>     # Phase B: click with OmniWM's HiddenBarClickForwarder sequence, posted only after a full quiet gap since the
+>     # last capture so that the after-click capture cannot show our own screen-recording dot.
+>     quiet_until_ready()
+145c173
+<     shot('4-right-after-click')
+---
+>     shot('4-right-after-click', require_quiet=False)   # quiet gap guaranteed by the pre-click wait below
+149d176
+<     shot('5-after-click-report-wait')
+157a185,189
+>         if PENDING_RESTORE[0] is not None:
+>             note(step='cleanup_cursor_restore', ok=restore_cursor(), still_pending=PENDING_RESTORE[0])
+>     except Exception as e:
+>         note(step='cleanup_cursor_restore', ok=False, error=str(e))
+>     try:
+181a214,216
+>                                    ('menubaragent', 'process == "MenuBarAgent"'),
+>                                    ('axvisualsupportagent', 'process == "AXVisualSupportAgent"'),
+>                                    ('chronod', 'process == "chronod"'),

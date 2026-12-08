@@ -1,0 +1,81 @@
+image: HIToolbox
+old: _isPrefsSetSavedCurrentInputSource @ 0x18f09d988 size 120
+new: _isPrefsSetSavedCurrentInputSource @ 0x18f0a37b4 size 120
+kind: data-layout token_delta: 1
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -9,5 +9,5 @@
+ ["BL", ["FN", "_isRecoveryOS", 0]]
+ ["BL", ["FN", "_OUTLINED_FUNCTION_26#dup11", 0]]
+-f9425108
++f9425d08
+ ["LOAD", 4181721097, ["UNRESOLVED"]]
+ 9a880128
+
+== 26B5112a disassembly (extracted Binaries/HIToolbox) ==
+000000018f09d988 <_isPrefsSetSavedCurrentInputSource>:
+18f09d988:     	pacibsp
+18f09d98c:     	stp	x20, x19, [sp, #-0x20]!
+18f09d990:     	stp	x29, x30, [sp, #0x10]
+18f09d994:     	add	x29, sp, #0x10
+18f09d998:     	mov	x19, x0
+18f09d99c:     	bl	0x18ef96594 <_HLTBGetBundleIDName>
+18f09d9a0:     	cbz	x0, 0x18f09d9f4 <_isPrefsSetSavedCurrentInputSource+0x6c>
+18f09d9a4:     	mov	x20, x0
+18f09d9a8:     	bl	0x18ef254f8 <_isRecoveryOS>
+18f09d9ac:     	bl	0x18ef26560 <_OUTLINED_FUNCTION_26>
+18f09d9b0:     	ldr	x8, [x8, #0x4a0]
+18f09d9b4:     	adrp	x9, 0x1e0160000 <_objc_msgSend$zone+0x51029840>
+18f09d9b8:     	ldr	x9, [x9, #0x4c8]
+18f09d9bc:     	csel	x8, x9, x8, eq
+18f09d9c0:     	ldr	x3, [x8]
+18f09d9c4:     	bl	0x18ef263e4 <_OUTLINED_FUNCTION_4>
+18f09d9c8:     	ldr	x4, [x8]
+18f09d9cc:     	bl	0x18ef263f0 <_OUTLINED_FUNCTION_5>
+18f09d9d0:     	mov	x2, x20
+18f09d9d4:     	mov	w5, #0x1                ; =1
+18f09d9d8:     	ldp	x29, x30, [sp, #0x10]
+18f09d9dc:     	ldp	x20, x19, [sp], #0x20
+18f09d9e0:     	autibsp
+18f09d9e4:     	eor	x16, x30, x30, lsl #1
+18f09d9e8:     	tbz	x16, #0x3e, 0x18f09d9f0 <_isPrefsSetSavedCurrentInputSource+0x68>
+18f09d9ec:     	brk	#0xc471
+18f09d9f0:     	b	0x190123d50 <_objc_msgSend$zone+0xfed590>
+18f09d9f4:     	ldp	x29, x30, [sp, #0x10]
+18f09d9f8:     	ldp	x20, x19, [sp], #0x20
+18f09d9fc:     	retab
+
+== 26B118 disassembly (extracted Binaries/HIToolbox) ==
+000000018f0a37b4 <_isPrefsSetSavedCurrentInputSource>:
+18f0a37b4:     	pacibsp
+18f0a37b8:     	stp	x20, x19, [sp, #-0x20]!
+18f0a37bc:     	stp	x29, x30, [sp, #0x10]
+18f0a37c0:     	add	x29, sp, #0x10
+18f0a37c4:     	mov	x19, x0
+18f0a37c8:     	bl	0x18ef9b594 <_HLTBGetBundleIDName>
+18f0a37cc:     	cbz	x0, 0x18f0a3820 <_isPrefsSetSavedCurrentInputSource+0x6c>
+18f0a37d0:     	mov	x20, x0
+18f0a37d4:     	bl	0x18ef2a4f8 <_isRecoveryOS>
+18f0a37d8:     	bl	0x18ef2b560 <_OUTLINED_FUNCTION_26>
+18f0a37dc:     	ldr	x8, [x8, #0x4b8]
+18f0a37e0:     	adrp	x9, 0x1e015c000 <_objc_msgSend$zone+0x5101f3e0>
+18f0a37e4:     	ldr	x9, [x9, #0x4e0]
+18f0a37e8:     	csel	x8, x9, x8, eq
+18f0a37ec:     	ldr	x3, [x8]
+18f0a37f0:     	bl	0x18ef2b3e4 <_OUTLINED_FUNCTION_4>
+18f0a37f4:     	ldr	x4, [x8]
+18f0a37f8:     	bl	0x18ef2b3f0 <_OUTLINED_FUNCTION_5>
+18f0a37fc:     	mov	x2, x20
+18f0a3800:     	mov	w5, #0x1                ; =1
+18f0a3804:     	ldp	x29, x30, [sp, #0x10]
+18f0a3808:     	ldp	x20, x19, [sp], #0x20
+18f0a380c:     	autibsp
+18f0a3810:     	eor	x16, x30, x30, lsl #1
+18f0a3814:     	tbz	x16, #0x3e, 0x18f0a381c <_isPrefsSetSavedCurrentInputSource+0x68>
+18f0a3818:     	brk	#0xc471
+18f0a381c:     	b	0x190123d60 <_objc_msgSend$zone+0xfe7140>
+18f0a3820:     	ldp	x29, x30, [sp, #0x10]
+18f0a3824:     	ldp	x20, x19, [sp], #0x20
+18f0a3828:     	retab

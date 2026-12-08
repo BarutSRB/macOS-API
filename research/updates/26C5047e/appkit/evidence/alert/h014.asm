@@ -1,0 +1,36 @@
+18b606d60	pacibsp
+18b606d64	stp x22,x21,[sp, #-0x30]!
+18b606d68	stp x20,x19,[sp, #0x10]
+18b606d6c	stp x29,x30,[sp, #0x20]
+18b606d70	add x29,sp,#0x20
+18b606d74	mov x20,x0
+18b606d78	mov x0,x2
+18b606d7c	bl 0x190108fc0
+18b606d80	mov x19,x0
+18b606d84	mov x0,x20
+18b606d88	bl 0x190108fc0
+18b606d8c	mov x20,x0
+18b606d90	mov x0,x19
+18b606d94	bl 0x190085fa0
+18b606d98	cmp x0,#0x1
+18b606d9c	b.ne 0x18b606dc4
+18b606da0	adrp x8,0x1eb505000
+18b606da4	ldr x8,[x8, #0xaa8]
+18b606da8	ldr x0,[x20, x8#0x0]
+18b606dac	cbz x0,0x18b606dc4
+18b606db0	bl 0x190108fc0
+18b606db4	mov x21,x0
+18b606db8	bl 0x190048150
+18b606dbc	mov x0,x21
+18b606dc0	bl 0x190108fb0
+18b606dc4	mov x0,x20
+18b606dc8	bl 0x190108fb0
+18b606dcc	mov x0,x19
+18b606dd0	ldp x29,x30,[sp, #0x20]
+18b606dd4	ldp x20,x19,[sp, #0x10]
+18b606dd8	ldp x22,x21,[sp], #0x30
+18b606ddc	autibsp
+18b606de0	eor x16,x30,x30, LSL #0x1
+18b606de4	tbz x16,#0x3e,0x18b606dec
+18b606de8	brk #0xc471
+18b606dec	b 0x190108fb0

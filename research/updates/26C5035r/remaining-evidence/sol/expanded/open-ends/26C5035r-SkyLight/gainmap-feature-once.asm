@@ -1,0 +1,9 @@
+182b07654	pacibsp
+182b07658	stp x29,x30,[sp, #-0x10]!
+182b0765c	mov x29,sp
+182b07660	mov w0,#0x15
+182b07664	bl 0x18807e1b0
+182b07668	adrp x8,0x1eb1b9000
+182b0766c	strb w0,[x8, #0xd08]
+182b07670	ldp x29,x30,[sp], #0x10
+182b07674	retab

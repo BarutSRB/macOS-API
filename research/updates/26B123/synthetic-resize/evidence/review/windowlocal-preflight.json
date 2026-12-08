@@ -1,0 +1,20 @@
+{
+  "verdict": "Accepted for one owned-target process-directed capability trial",
+  "inputs": {
+    "BenchCommon.h": "b3cb2eb5ad1711b5abb2a34cf9e37d0156336bee8d071ead0234707eeb6096c8",
+    "BenchFixture.m": "f102b6481346c3baa83048b337de141475d45b6f1d1852daa25d34a4db9e576d",
+    "BenchController.m": "9d1239e421311d7c91c87d12db0457e1d39b11b149597662712bb0f23cceda44",
+    "capability.py": "8c6c7a04bbe7fb9b20d2701180eea0f0120fb84575b624ddc7cac916d49e4a2d",
+    "build.py": "fe2580c6e4bc0cfe1c99420cff1d8bdc7d1d8ea3cc13c5e43b2a2af3442136e8"
+  },
+  "setWindowLocation_assembly_sha256": "f057838d1a6d4a3f1f95e53a22b27751411095ac4fdde90ee7a5f836e8dbe9e6",
+  "observed_ABI": "x0 CGEvent validates object magic; stores d0/d1 into implementation window-local point; returns void. Matches (CGEventRef,CGPoint).",
+  "conditions": [
+    "Onlyprocess-directedCGEventPostToPid tovalidatedownedPID/window",
+    "Field51targetroutingpreviouslyobserved; fields91/92aloneinsufficient",
+    "Settercalledaftereventcreation, no laterCGEventSetLocation reset",
+    "Actualreceivingwindow/localpointandnative/content/draw/CGmustdecidecapability",
+    "No postingdurationcountedascompletedresize"
+  ],
+  "nonblocking_timing_note": "Cache dlopen/dlsym before any timedsteadyinput measurement; currentper-eventlookupappropriateonlyforcapabilityscreening."
+}

@@ -1,0 +1,103 @@
+image: AppKit
+old: -[NSCoreDragManager draggingSessionWithSequenceNumber:] @ 0x18a67d548 size 164
+new: -[NSCoreDragManager draggingSessionWithSequenceNumber:] @ 0x18a67d5f8 size 164
+kind: constant token_delta: 1
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -32,5 +32,5 @@
+ aa1403e2
+ aa1303e3
+-5280f345
++5280f445
+ ["BL", ["UNRESOLVED"]]
+ ["B", ["SELF", 96]]
+
+== 26B5112a disassembly (extracted Binaries/AppKit) ==
+000000018a67d548 <-[NSCoreDragManager draggingSessionWithSequenceNumber:]>:
+18a67d548:     	pacibsp
+18a67d54c:     	stp	x22, x21, [sp, #-0x30]!
+18a67d550:     	stp	x20, x19, [sp, #0x10]
+18a67d554:     	stp	x29, x30, [sp, #0x20]
+18a67d558:     	add	x29, sp, #0x20
+18a67d55c:     	mov	x22, x2
+18a67d560:     	mov	x20, x1
+18a67d564:     	mov	x19, x0
+18a67d568:     	adrp	x8, 0x1ed8c6000 <__NSPopoverDeferredModeInDrag+0x2440e3e>
+18a67d56c:     	ldrsw	x8, [x8, #0xc8c]
+18a67d570:     	add	x8, x0, x8
+18a67d574:     	ldr	x21, [x8]
+18a67d578:     	adrp	x8, 0x1e016d000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545cf200>
+18a67d57c:     	ldr	x0, [x8, #0xda0]
+18a67d580:     	bl	0x190066440 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c8640>
+18a67d584:     	mov	x2, x0
+18a67d588:     	mov	x0, x21
+18a67d58c:     	bl	0x190066620 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c8820>
+18a67d590:     	mov	x21, x0
+18a67d594:     	cbz	x0, 0x18a67d5a8 <-[NSCoreDragManager draggingSessionWithSequenceNumber:]+0x60>
+18a67d598:     	mov	x0, x21
+18a67d59c:     	bl	0x19004fe10 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44b2010>
+18a67d5a0:     	cmp	x0, x22
+18a67d5a4:     	b.ne	0x18a67d5bc <-[NSCoreDragManager draggingSessionWithSequenceNumber:]+0x74>
+18a67d5a8:     	mov	x0, x21
+18a67d5ac:     	ldp	x29, x30, [sp, #0x20]
+18a67d5b0:     	ldp	x20, x19, [sp, #0x10]
+18a67d5b4:     	ldp	x22, x21, [sp], #0x30
+18a67d5b8:     	retab
+18a67d5bc:     	adrp	x8, 0x1e016d000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545cf200>
+18a67d5c0:     	ldr	x0, [x8, #0xa58]
+18a67d5c4:     	bl	0x19004bb10 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44add10>
+18a67d5c8:     	adrp	x4, 0x1e2889000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1adb90a39>
+18a67d5cc:     	add	x4, x4, #0x3b0
+18a67d5d0:     	adrp	x6, 0x1e2889000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1adb90a39>
+18a67d5d4:     	add	x6, x6, #0x410
+18a67d5d8:     	mov	x2, x20
+18a67d5dc:     	mov	x3, x19
+18a67d5e0:     	mov	w5, #0x79a              ; =1946
+18a67d5e4:     	bl	0x190055b70 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44b7d70>
+18a67d5e8:     	b	0x18a67d5a8 <-[NSCoreDragManager draggingSessionWithSequenceNumber:]+0x60>
+
+== 26B118 disassembly (extracted Binaries/AppKit) ==
+000000018a67d5f8 <-[NSCoreDragManager draggingSessionWithSequenceNumber:]>:
+18a67d5f8:     	pacibsp
+18a67d5fc:     	stp	x22, x21, [sp, #-0x30]!
+18a67d600:     	stp	x20, x19, [sp, #0x10]
+18a67d604:     	stp	x29, x30, [sp, #0x20]
+18a67d608:     	add	x29, sp, #0x20
+18a67d60c:     	mov	x22, x2
+18a67d610:     	mov	x20, x1
+18a67d614:     	mov	x19, x0
+18a67d618:     	adrp	x8, 0x1ed8ce000 <__NSPopoverDeferredModeInDrag+0x2444c3e>
+18a67d61c:     	ldrsw	x8, [x8, #0xc18]
+18a67d620:     	add	x8, x0, x8
+18a67d624:     	ldr	x21, [x8]
+18a67d628:     	adrp	x8, 0x1e0169000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545c5d00>
+18a67d62c:     	ldr	x0, [x8, #0xd38]
+18a67d630:     	bl	0x190066470 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c3170>
+18a67d634:     	mov	x2, x0
+18a67d638:     	mov	x0, x21
+18a67d63c:     	bl	0x190066650 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c3350>
+18a67d640:     	mov	x21, x0
+18a67d644:     	cbz	x0, 0x18a67d658 <-[NSCoreDragManager draggingSessionWithSequenceNumber:]+0x60>
+18a67d648:     	mov	x0, x21
+18a67d64c:     	bl	0x19004fe30 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44acb30>
+18a67d650:     	cmp	x0, x22
+18a67d654:     	b.ne	0x18a67d66c <-[NSCoreDragManager draggingSessionWithSequenceNumber:]+0x74>
+18a67d658:     	mov	x0, x21
+18a67d65c:     	ldp	x29, x30, [sp, #0x20]
+18a67d660:     	ldp	x20, x19, [sp, #0x10]
+18a67d664:     	ldp	x22, x21, [sp], #0x30
+18a67d668:     	retab
+18a67d66c:     	adrp	x8, 0x1e0169000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545c5d00>
+18a67d670:     	ldr	x0, [x8, #0x9f0]
+18a67d674:     	bl	0x19004bb20 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a8820>
+18a67d678:     	adrp	x4, 0x1e2880000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ada329d4>
+18a67d67c:     	add	x4, x4, #0x2e0
+18a67d680:     	adrp	x6, 0x1e2880000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ada329d4>
+18a67d684:     	add	x6, x6, #0x340
+18a67d688:     	mov	x2, x20
+18a67d68c:     	mov	x3, x19
+18a67d690:     	mov	w5, #0x7a2              ; =1954
+18a67d694:     	bl	0x190055b90 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44b2890>
+18a67d698:     	b	0x18a67d658 <-[NSCoreDragManager draggingSessionWithSequenceNumber:]+0x60>

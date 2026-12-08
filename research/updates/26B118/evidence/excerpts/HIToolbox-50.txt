@@ -1,0 +1,33 @@
+image: HIToolbox
+old: -[CDImageData scaleSourceDragComponents:cursorOffset:options:].cold.1 @ 0x18f0e1f18 size 24
+new: -[CDImageData scaleSourceDragComponents:cursorOffset:options:].cold.1 @ 0x18f0e7e44 size 28
+kind: code token_delta: 1
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -3,4 +3,5 @@
+ 910003fd
+ ["BL", ["FN", "_OUTLINED_FUNCTION_0#dup167", 0]]
++["BL", ["UNRESOLVED"]]
+ a8c17bfd
+ d65f0fff
+
+== 26B5112a disassembly (extracted Binaries/HIToolbox) ==
+000000018f0e1f18 <-[CDImageData scaleSourceDragComponents:cursorOffset:options:].cold.1>:
+18f0e1f18:     	pacibsp
+18f0e1f1c:     	stp	x29, x30, [sp, #-0x10]!
+18f0e1f20:     	mov	x29, sp
+18f0e1f24:     	bl	0x18f040fc8 <_OUTLINED_FUNCTION_0>
+18f0e1f28:     	ldp	x29, x30, [sp], #0x10
+18f0e1f2c:     	retab
+
+== 26B118 disassembly (extracted Binaries/HIToolbox) ==
+000000018f0e7e44 <-[CDImageData scaleSourceDragComponents:cursorOffset:options:].cold.1>:
+18f0e7e44:     	pacibsp
+18f0e7e48:     	stp	x29, x30, [sp, #-0x10]!
+18f0e7e4c:     	mov	x29, sp
+18f0e7e50:     	bl	0x18f046e00 <_OUTLINED_FUNCTION_0>
+18f0e7e54:     	bl	0x19010c430 <_objc_msgSend$zone+0xfcf810>
+18f0e7e58:     	ldp	x29, x30, [sp], #0x10
+18f0e7e5c:     	retab

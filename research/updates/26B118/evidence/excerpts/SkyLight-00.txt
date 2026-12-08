@@ -1,0 +1,781 @@
+image: SkyLight
+old: __ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l @ 0x1826d90fc size 1520
+new: __ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l @ 0x1826d90fc size 1520
+kind: data-layout token_delta: 1
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -174,5 +174,5 @@
+ 6d0b3bea
+ 1e60c0e4
+-fd41de65
++fd41ee65
+ 1e652080
+ 1e6c55c0
+
+== 26B5112a disassembly (extracted Binaries/SkyLight) ==
+00000001826d90fc <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l>:
+1826d90fc:     	pacibsp
+1826d9100:     	sub	sp, sp, #0x190
+1826d9104:     	stp	d15, d14, [sp, #0xf0]
+1826d9108:     	stp	d13, d12, [sp, #0x100]
+1826d910c:     	stp	d11, d10, [sp, #0x110]
+1826d9110:     	stp	d9, d8, [sp, #0x120]
+1826d9114:     	stp	x28, x27, [sp, #0x130]
+1826d9118:     	stp	x26, x25, [sp, #0x140]
+1826d911c:     	stp	x24, x23, [sp, #0x150]
+1826d9120:     	stp	x22, x21, [sp, #0x160]
+1826d9124:     	stp	x20, x19, [sp, #0x170]
+1826d9128:     	stp	x29, x30, [sp, #0x180]
+1826d912c:     	add	x29, sp, #0x180
+1826d9130:     	mov.16b	v16, v0
+1826d9134:     	mov	x25, #0x0               ; =0
+1826d9138:     	adrp	x8, 0x1e01c8000 <_objc_msgSend$zeroingContainer+0x5d4c9780>
+1826d913c:     	ldr	x8, [x8, #0x8a8]
+1826d9140:     	ldr	x8, [x8]
+1826d9144:     	ldr	x9, [x29, #0x38]
+1826d9148:     	str	x9, [sp, #0x30]
+1826d914c:     	ldr	x9, [x29, #0x30]
+1826d9150:     	str	x9, [sp, #0x28]
+1826d9154:     	ldr	x9, [x29, #0x28]
+1826d9158:     	str	x9, [sp, #0x20]
+1826d915c:     	ldr	x9, [x29, #0x20]
+1826d9160:     	str	x9, [sp, #0x18]
+1826d9164:     	ldr	w9, [x29, #0x18]
+1826d9168:     	str	w9, [sp, #0x14]
+1826d916c:     	ldr	x30, [x29, #0x10]
+1826d9170:     	stur	x8, [x29, #-0xa0]
+1826d9174:     	fmov	d17, #1.00000000
+1826d9178:     	fmov	s18, #1.00000000
+1826d917c:     	fcmp	s0, s18
+1826d9180:     	fcvt	d19, s0
+1826d9184:     	fdiv	d0, d17, d19
+1826d9188:     	fcsel	d20, d17, d0, le
+1826d918c:     	ldr	s21, [x0, #0x40]
+1826d9190:     	fcmp	s21, s18
+1826d9194:     	fmul	s0, s1, s21
+1826d9198:     	fmul	s5, s3, s21
+1826d919c:     	fmul	s6, s2, s21
+1826d91a0:     	fmul	s7, s4, s21
+1826d91a4:     	fcsel	s4, s4, s7, le
+1826d91a8:     	fcsel	s3, s3, s5, le
+1826d91ac:     	fcsel	s2, s2, s6, le
+1826d91b0:     	fcsel	s0, s1, s0, le
+1826d91b4:     	ldr	x28, [x0, #0x48]
+1826d91b8:     	mov	x27, x28
+1826d91bc:     	ldr	w8, [x27], #0x20
+1826d91c0:     	scvtf	d13, w1
+1826d91c4:     	str	w1, [sp, #0x3c]
+1826d91c8:     	add	w9, w3, w1
+1826d91cc:     	scvtf	d12, w9
+1826d91d0:     	fcvt	d22, s21
+1826d91d4:     	fcvt	d23, s0
+1826d91d8:     	fcvt	d1, s2
+1826d91dc:     	fcvt	d2, s3
+1826d91e0:     	fcvt	d26, s4
+1826d91e4:     	cmp	w4, #0x1
+1826d91e8:     	csinc	w23, w4, wzr, gt
+1826d91ec:     	fmul	d9, d20, d13
+1826d91f0:     	fmul	d11, d20, d12
+1826d91f4:     	fmov	d27, #0.50000000
+1826d91f8:     	adrp	x9, 0x182c2b000 <_type_layout_string 7PKGCore24WindowInteractionSessionC11OutputEventO23CommitDragMovementStateV+0x30>
+1826d91fc:     	ldr	d28, [x9, #0x3a8]
+1826d9200:     	adrp	x9, 0x182c2b000 <_type_layout_string 7PKGCore24WindowInteractionSessionC11OutputEventO23CommitDragMovementStateV+0x30>
+1826d9204:     	ldr	d8, [x9, #0x3b0]
+1826d9208:     	adrp	x19, 0x182c2b000 <_type_layout_string 7PKGCore24WindowInteractionSessionC11OutputEventO23CommitDragMovementStateV+0x30>
+1826d920c:     	cmp	w8, #0x1
+1826d9210:     	b.lt	0x1826d9694 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x598>
+1826d9214:     	mov	x20, #0x0               ; =0
+1826d9218:     	add	w8, w2, w25
+1826d921c:     	scvtf	d0, w8
+1826d9220:     	fadd	d0, d0, d27
+1826d9224:     	madd	x24, x6, x25, x5
+1826d9228:     	madd	x21, x30, x25, x7
+1826d922c:     	fmul	d15, d0, d20
+1826d9230:     	add	x8, x20, x20, lsl #3
+1826d9234:     	add	x14, x27, x8, lsl #5
+1826d9238:     	ldr	s0, [x14, #0x48]
+1826d923c:     	fcvt	d0, s0
+1826d9240:     	fcmp	d15, d0
+1826d9244:     	b.mi	0x1826d9684 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x588>
+1826d9248:     	ldr	s0, [x14, #0x4c]
+1826d924c:     	fcvt	d0, s0
+1826d9250:     	fcmp	d15, d0
+1826d9254:     	b.ge	0x1826d9684 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x588>
+1826d9258:     	ldr	s0, [x14, #0x40]
+1826d925c:     	fcvt	d0, s0
+1826d9260:     	fcmp	d11, d0
+1826d9264:     	b.mi	0x1826d9684 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x588>
+1826d9268:     	ldr	s0, [x14, #0x44]
+1826d926c:     	fcvt	d0, s0
+1826d9270:     	fcmp	d9, d0
+1826d9274:     	b.ge	0x1826d9684 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x588>
+1826d9278:     	mov	x8, #0x0                ; =0
+1826d927c:     	add	x9, x14, #0x10
+1826d9280:     	add	x10, x14, #0x58
+1826d9284:     	add	x11, x14, #0x78
+1826d9288:     	add	x12, x14, #0x98
+1826d928c:     	add	x13, x14, #0xb8
+1826d9290:     	add	x15, x14, #0xd8
+1826d9294:     	add	x16, x14, #0xf8
+1826d9298:     	movi.2d	v4, #0000000000000000
+1826d929c:     	add	x17, x14, #0x50
+1826d92a0:     	movi.2d	v6, #0000000000000000
+1826d92a4:     	mov	w0, #0x1                ; =1
+1826d92a8:     	mov	w14, #0x1               ; =1
+1826d92ac:     	mov	w22, #0x1               ; =1
+1826d92b0:     	movi.2d	v0, #0000000000000000
+1826d92b4:     	mov.16b	v5, v8
+1826d92b8:     	mov.16b	v14, v28
+1826d92bc:     	movi.2d	v24, #0000000000000000
+1826d92c0:     	ldr	s3, [x9, x8, lsl #2]
+1826d92c4:     	fcvt	d7, s3
+1826d92c8:     	and	x1, x0, #0x3
+1826d92cc:     	ldr	s3, [x9, x1, lsl #2]
+1826d92d0:     	fcvt	d3, s3
+1826d92d4:     	fcmp	d15, d7
+1826d92d8:     	fccmp	d15, d3, #0x8, mi
+1826d92dc:     	b.ge	0x1826d9318 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x21c>
+1826d92e0:     	fcmp	d15, d7
+1826d92e4:     	fccmp	d15, d3, #0x0, ge
+1826d92e8:     	b.pl	0x1826d9340 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x244>
+1826d92ec:     	ldr	d0, [x10, x8, lsl #3]
+1826d92f0:     	ldr	d3, [x11, x8, lsl #3]
+1826d92f4:     	fmadd	d14, d15, d0, d3
+1826d92f8:     	ldr	d0, [x12, x8, lsl #3]
+1826d92fc:     	ldr	d3, [x13, x8, lsl #3]
+1826d9300:     	fmadd	d0, d15, d0, d3
+1826d9304:     	ldr	d3, [x15, x8, lsl #3]
+1826d9308:     	ldr	d7, [x16, x8, lsl #3]
+1826d930c:     	fmadd	d24, d15, d3, d7
+1826d9310:     	ldrb	w14, [x17, x8]
+1826d9314:     	b	0x1826d9340 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x244>
+1826d9318:     	ldr	d4, [x10, x8, lsl #3]
+1826d931c:     	ldr	d3, [x11, x8, lsl #3]
+1826d9320:     	fmadd	d5, d15, d4, d3
+1826d9324:     	ldr	d4, [x12, x8, lsl #3]
+1826d9328:     	ldr	d3, [x13, x8, lsl #3]
+1826d932c:     	fmadd	d4, d15, d4, d3
+1826d9330:     	ldr	d6, [x15, x8, lsl #3]
+1826d9334:     	ldr	d3, [x16, x8, lsl #3]
+1826d9338:     	fmadd	d6, d15, d6, d3
+1826d933c:     	ldrb	w22, [x17, x8]
+1826d9340:     	add	x0, x0, #0x1
+1826d9344:     	add	x8, x8, #0x1
+1826d9348:     	cmp	x0, #0x5
+1826d934c:     	b.ne	0x1826d92c0 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x1c4>
+1826d9350:     	stp	d14, d5, [sp, #0xb0]
+1826d9354:     	stp	d0, d4, [x29, #-0xb0]
+1826d9358:     	stur	d6, [x29, #-0xb8]
+1826d935c:     	str	d24, [sp, #0xc0]
+1826d9360:     	fsub	d7, d14, d5
+1826d9364:     	fcmp	d7, #0.0
+1826d9368:     	b.pl	0x1826d9390 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x294>
+1826d936c:     	stp	d5, d14, [sp, #0xb0]
+1826d9370:     	stp	d4, d0, [x29, #-0xb0]
+1826d9374:     	str	d6, [sp, #0xc0]
+1826d9378:     	mov.16b	v25, v6
+1826d937c:     	mov.16b	v3, v4
+1826d9380:     	mov.16b	v10, v5
+1826d9384:     	mov	x26, x14
+1826d9388:     	stur	d24, [x29, #-0xb8]
+1826d938c:     	b	0x1826d93b0 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x2b4>
+1826d9390:     	mov.16b	v25, v24
+1826d9394:     	mov.16b	v3, v0
+1826d9398:     	mov.16b	v24, v6
+1826d939c:     	mov.16b	v0, v4
+1826d93a0:     	mov.16b	v10, v14
+1826d93a4:     	mov.16b	v14, v5
+1826d93a8:     	mov	x26, x22
+1826d93ac:     	mov	x22, x14
+1826d93b0:     	fcmp	s16, s18
+1826d93b4:     	b.le	0x1826d93c4 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x2c8>
+1826d93b8:     	fmul	d14, d14, d19
+1826d93bc:     	fmul	d10, d10, d19
+1826d93c0:     	stp	d10, d14, [sp, #0xb0]
+1826d93c4:     	fabs	d4, d7
+1826d93c8:     	ldr	d5, [x19, #0x3b8]
+1826d93cc:     	fcmp	d4, d5
+1826d93d0:     	fccmp	d14, d12, #0x0, pl
+1826d93d4:     	fccmp	d10, d13, #0x0, lt
+1826d93d8:     	b.ls	0x1826d9684 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x588>
+1826d93dc:     	fcmp	s21, s18
+1826d93e0:     	b.le	0x1826d9400 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x304>
+1826d93e4:     	fmul	d0, d0, d22
+1826d93e8:     	fmul	d24, d24, d22
+1826d93ec:     	stur	d24, [x29, #-0xb8]
+1826d93f0:     	fmul	d3, d3, d22
+1826d93f4:     	stp	d3, d0, [x29, #-0xb0]
+1826d93f8:     	fmul	d25, d25, d22
+1826d93fc:     	str	d25, [sp, #0xc0]
+1826d9400:     	fsub	d4, d10, d14
+1826d9404:     	fdiv	d5, d17, d4
+1826d9408:     	fsub	d4, d3, d0
+1826d940c:     	fmul	d4, d5, d4
+1826d9410:     	fcmp	d0, d23
+1826d9414:     	b.pl	0x1826d9420 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x324>
+1826d9418:     	fcmp	d4, #0.0
+1826d941c:     	b.ls	0x1826d9684 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x588>
+1826d9420:     	fcmp	d0, d1
+1826d9424:     	b.lt	0x1826d9430 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x334>
+1826d9428:     	fcmp	d4, #0.0
+1826d942c:     	b.ge	0x1826d9684 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x588>
+1826d9430:     	fsub	d6, d25, d24
+1826d9434:     	fmul	d5, d5, d6
+1826d9438:     	fcmp	d24, d2
+1826d943c:     	b.pl	0x1826d9448 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x34c>
+1826d9440:     	fcmp	d5, #0.0
+1826d9444:     	b.ls	0x1826d9684 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x588>
+1826d9448:     	fcmp	d24, d26
+1826d944c:     	b.lt	0x1826d9458 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x35c>
+1826d9450:     	fcmp	d5, #0.0
+1826d9454:     	b.ge	0x1826d9684 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x588>
+1826d9458:     	fsub	d6, d13, d14
+1826d945c:     	fcmp	d6, #0.0
+1826d9460:     	b.le	0x1826d947c <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x380>
+1826d9464:     	fmadd	d0, d6, d4, d0
+1826d9468:     	stur	d0, [x29, #-0xa8]
+1826d946c:     	fmadd	d24, d6, d5, d24
+1826d9470:     	stur	d24, [x29, #-0xb8]
+1826d9474:     	str	d13, [sp, #0xb8]
+1826d9478:     	mov.16b	v14, v13
+1826d947c:     	fsub	d6, d12, d10
+1826d9480:     	fcmp	d6, #0.0
+1826d9484:     	b.pl	0x1826d94a0 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x3a4>
+1826d9488:     	fmadd	d3, d6, d4, d3
+1826d948c:     	stur	d3, [x29, #-0xb0]
+1826d9490:     	fmadd	d25, d6, d5, d25
+1826d9494:     	str	d25, [sp, #0xc0]
+1826d9498:     	str	d12, [sp, #0xb0]
+1826d949c:     	mov.16b	v10, v12
+1826d94a0:     	fcmp	d14, d10
+1826d94a4:     	b.ge	0x1826d9684 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x588>
+1826d94a8:     	fcmp	d0, d23
+1826d94ac:     	mov	w11, #0x4               ; =4
+1826d94b0:     	csel	w8, w11, wzr, mi
+1826d94b4:     	fcmp	d24, d2
+1826d94b8:     	mov	w12, #0x8               ; =8
+1826d94bc:     	csel	w9, w12, wzr, mi
+1826d94c0:     	fcmp	d24, d26
+1826d94c4:     	mov	w13, #0x2               ; =2
+1826d94c8:     	csel	w10, w13, wzr, gt
+1826d94cc:     	fcmp	d0, d1
+1826d94d0:     	cinc	w8, w8, gt
+1826d94d4:     	orr	w9, w10, w9
+1826d94d8:     	fcmp	d3, d23
+1826d94dc:     	csel	w10, w11, wzr, mi
+1826d94e0:     	fcmp	d25, d2
+1826d94e4:     	csel	w11, w12, wzr, mi
+1826d94e8:     	fcmp	d25, d26
+1826d94ec:     	csel	w12, w13, wzr, gt
+1826d94f0:     	fcmp	d3, d1
+1826d94f4:     	cinc	w10, w10, gt
+1826d94f8:     	orr	w11, w12, w11
+1826d94fc:     	add	x0, sp, #0xb8
+1826d9500:     	sub	x1, x29, #0xa8
+1826d9504:     	str	w2, [sp, #0x90]
+1826d9508:     	sub	x2, x29, #0xb8
+1826d950c:     	orr	w3, w8, w9
+1826d9510:     	add	x4, sp, #0xb0
+1826d9514:     	stp	x5, x6, [sp, #0x98]
+1826d9518:     	sub	x5, x29, #0xb0
+1826d951c:     	add	x6, sp, #0xc0
+1826d9520:     	str	x7, [sp, #0xa8]
+1826d9524:     	orr	w7, w10, w11
+1826d9528:     	mov.16b	v0, v23
+1826d952c:     	mov.16b	v3, v26
+1826d9530:     	str	s16, [sp, #0x94]
+1826d9534:     	str	x30, [sp, #0x88]
+1826d9538:     	stp	d20, d19, [sp, #0x78]
+1826d953c:     	str	s21, [sp, #0x74]
+1826d9540:     	stp	d23, d22, [sp, #0x60]
+1826d9544:     	stp	d2, d1, [sp, #0x50]
+1826d9548:     	stp	d28, d26, [sp, #0x40]
+1826d954c:     	bl	0x1826d9c44 <__ZL12clip_segmentddddPdS_S_jS_S_S_j>
+1826d9550:     	ldp	d28, d26, [sp, #0x40]
+1826d9554:     	fmov	d27, #0.50000000
+1826d9558:     	ldp	d2, d1, [sp, #0x50]
+1826d955c:     	ldp	d23, d22, [sp, #0x60]
+1826d9560:     	ldr	s21, [sp, #0x74]
+1826d9564:     	ldp	d20, d19, [sp, #0x78]
+1826d9568:     	fmov	s18, #1.00000000
+1826d956c:     	fmov	d17, #1.00000000
+1826d9570:     	ldr	x30, [sp, #0x88]
+1826d9574:     	ldr	w2, [sp, #0x90]
+1826d9578:     	ldr	s16, [sp, #0x94]
+1826d957c:     	ldp	x5, x6, [sp, #0x98]
+1826d9580:     	ldr	x7, [sp, #0xa8]
+1826d9584:     	cbz	w0, 0x1826d9684 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x588>
+1826d9588:     	ldp	d0, d3, [sp, #0xb0]
+1826d958c:     	fcmp	d3, d0
+1826d9590:     	b.ge	0x1826d9684 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x588>
+1826d9594:     	fcvtms	w8, d3
+1826d9598:     	fcvtps	w9, d0
+1826d959c:     	sub	w6, w9, w8
+1826d95a0:     	cmp	w26, #0x0
+1826d95a4:     	fccmp	d3, d14, #0x0, ne
+1826d95a8:     	scvtf	d2, w8
+1826d95ac:     	fsub	d1, d2, d3
+1826d95b0:     	fadd	d1, d1, d17
+1826d95b4:     	fcsel	d4, d17, d1, eq
+1826d95b8:     	cmp	w22, #0x0
+1826d95bc:     	fccmp	d0, d10, #0x0, ne
+1826d95c0:     	scvtf	d1, w9
+1826d95c4:     	fsub	d0, d0, d1
+1826d95c8:     	fadd	d0, d0, d17
+1826d95cc:     	fcsel	d5, d17, d0, eq
+1826d95d0:     	stp	d5, d4, [sp, #0xb0]
+1826d95d4:     	ldp	d1, d0, [x29, #-0xb0]
+1826d95d8:     	fsub	d2, d1, d0
+1826d95dc:     	stur	d2, [x29, #-0xb0]
+1826d95e0:     	ldr	d3, [sp, #0xc0]
+1826d95e4:     	ldur	d1, [x29, #-0xb8]
+1826d95e8:     	fsub	d3, d3, d1
+1826d95ec:     	str	d3, [sp, #0xc0]
+1826d95f0:     	cmp	w6, #0x2
+1826d95f4:     	b.lt	0x1826d9610 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x514>
+1826d95f8:     	ucvtf	d5, w6
+1826d95fc:     	fdiv	d2, d2, d5
+1826d9600:     	stur	d2, [x29, #-0xb0]
+1826d9604:     	fdiv	d3, d3, d5
+1826d9608:     	str	d3, [sp, #0xc0]
+1826d960c:     	b	0x1826d9620 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x524>
+1826d9610:     	fadd	d4, d4, d5
+1826d9614:     	str	d4, [sp, #0xb8]
+1826d9618:     	mov	x9, #0x3ff0000000000000 ; =4607182418800017408
+1826d961c:     	str	x9, [sp, #0xb0]
+1826d9620:     	ldr	w9, [sp, #0x3c]
+1826d9624:     	sub	w5, w8, w9
+1826d9628:     	fmadd	d0, d2, d27, d0
+1826d962c:     	stur	d0, [x29, #-0xa8]
+1826d9630:     	fmadd	d1, d3, d27, d1
+1826d9634:     	stur	d1, [x29, #-0xb8]
+1826d9638:     	str	x21, [sp]
+1826d963c:     	ldr	w0, [sp, #0x14]
+1826d9640:     	ldp	x1, x2, [sp, #0x18]
+1826d9644:     	ldp	x3, x4, [sp, #0x28]
+1826d9648:     	mov	x7, x24
+1826d964c:     	bl	0x1826d9e00 <__ZL15affine_scanline18WarpConversionTypePKvlS1_lddddddiiPvS2_>
+1826d9650:     	fmov	d27, #0.50000000
+1826d9654:     	ldp	x6, x7, [sp, #0xa0]
+1826d9658:     	ldr	x5, [sp, #0x98]
+1826d965c:     	ldr	s16, [sp, #0x94]
+1826d9660:     	ldr	w2, [sp, #0x90]
+1826d9664:     	ldr	x30, [sp, #0x88]
+1826d9668:     	fmov	d17, #1.00000000
+1826d966c:     	fmov	s18, #1.00000000
+1826d9670:     	ldp	d20, d19, [sp, #0x78]
+1826d9674:     	ldr	s21, [sp, #0x74]
+1826d9678:     	ldp	d23, d22, [sp, #0x60]
+1826d967c:     	ldp	d2, d1, [sp, #0x50]
+1826d9680:     	ldp	d28, d26, [sp, #0x40]
+1826d9684:     	add	x20, x20, #0x1
+1826d9688:     	ldrsw	x8, [x28]
+1826d968c:     	cmp	x20, x8
+1826d9690:     	b.lt	0x1826d9230 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x134>
+1826d9694:     	add	x25, x25, #0x1
+1826d9698:     	cmp	x25, x23
+1826d969c:     	b.ne	0x1826d920c <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x110>
+1826d96a0:     	ldur	x8, [x29, #-0xa0]
+1826d96a4:     	adrp	x9, 0x1e01c8000 <_objc_msgSend$zeroingContainer+0x5d4c9780>
+1826d96a8:     	ldr	x9, [x9, #0x8a8]
+1826d96ac:     	ldr	x9, [x9]
+1826d96b0:     	cmp	x9, x8
+1826d96b4:     	b.ne	0x1826d96e8 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x5ec>
+1826d96b8:     	ldp	x29, x30, [sp, #0x180]
+1826d96bc:     	ldp	x20, x19, [sp, #0x170]
+1826d96c0:     	ldp	x22, x21, [sp, #0x160]
+1826d96c4:     	ldp	x24, x23, [sp, #0x150]
+1826d96c8:     	ldp	x26, x25, [sp, #0x140]
+1826d96cc:     	ldp	x28, x27, [sp, #0x130]
+1826d96d0:     	ldp	d9, d8, [sp, #0x120]
+1826d96d4:     	ldp	d11, d10, [sp, #0x110]
+1826d96d8:     	ldp	d13, d12, [sp, #0x100]
+1826d96dc:     	ldp	d15, d14, [sp, #0xf0]
+1826d96e0:     	add	sp, sp, #0x190
+1826d96e4:     	retab
+1826d96e8:     	bl	0x18806c140 <_objc_msgSend$zeroingContainer+0x536d8c0>
+
+== 26B118 disassembly (extracted Binaries/SkyLight) ==
+00000001826d90fc <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l>:
+1826d90fc:     	pacibsp
+1826d9100:     	sub	sp, sp, #0x190
+1826d9104:     	stp	d15, d14, [sp, #0xf0]
+1826d9108:     	stp	d13, d12, [sp, #0x100]
+1826d910c:     	stp	d11, d10, [sp, #0x110]
+1826d9110:     	stp	d9, d8, [sp, #0x120]
+1826d9114:     	stp	x28, x27, [sp, #0x130]
+1826d9118:     	stp	x26, x25, [sp, #0x140]
+1826d911c:     	stp	x24, x23, [sp, #0x150]
+1826d9120:     	stp	x22, x21, [sp, #0x160]
+1826d9124:     	stp	x20, x19, [sp, #0x170]
+1826d9128:     	stp	x29, x30, [sp, #0x180]
+1826d912c:     	add	x29, sp, #0x180
+1826d9130:     	mov.16b	v16, v0
+1826d9134:     	mov	x25, #0x0               ; =0
+1826d9138:     	adrp	x8, 0x1e01c4000 <_objc_msgSend$zeroingContainer+0x5d4c5760>
+1826d913c:     	ldr	x8, [x8, #0x920]
+1826d9140:     	ldr	x8, [x8]
+1826d9144:     	ldr	x9, [x29, #0x38]
+1826d9148:     	str	x9, [sp, #0x30]
+1826d914c:     	ldr	x9, [x29, #0x30]
+1826d9150:     	str	x9, [sp, #0x28]
+1826d9154:     	ldr	x9, [x29, #0x28]
+1826d9158:     	str	x9, [sp, #0x20]
+1826d915c:     	ldr	x9, [x29, #0x20]
+1826d9160:     	str	x9, [sp, #0x18]
+1826d9164:     	ldr	w9, [x29, #0x18]
+1826d9168:     	str	w9, [sp, #0x14]
+1826d916c:     	ldr	x30, [x29, #0x10]
+1826d9170:     	stur	x8, [x29, #-0xa0]
+1826d9174:     	fmov	d17, #1.00000000
+1826d9178:     	fmov	s18, #1.00000000
+1826d917c:     	fcmp	s0, s18
+1826d9180:     	fcvt	d19, s0
+1826d9184:     	fdiv	d0, d17, d19
+1826d9188:     	fcsel	d20, d17, d0, le
+1826d918c:     	ldr	s21, [x0, #0x40]
+1826d9190:     	fcmp	s21, s18
+1826d9194:     	fmul	s0, s1, s21
+1826d9198:     	fmul	s5, s3, s21
+1826d919c:     	fmul	s6, s2, s21
+1826d91a0:     	fmul	s7, s4, s21
+1826d91a4:     	fcsel	s4, s4, s7, le
+1826d91a8:     	fcsel	s3, s3, s5, le
+1826d91ac:     	fcsel	s2, s2, s6, le
+1826d91b0:     	fcsel	s0, s1, s0, le
+1826d91b4:     	ldr	x28, [x0, #0x48]
+1826d91b8:     	mov	x27, x28
+1826d91bc:     	ldr	w8, [x27], #0x20
+1826d91c0:     	scvtf	d13, w1
+1826d91c4:     	str	w1, [sp, #0x3c]
+1826d91c8:     	add	w9, w3, w1
+1826d91cc:     	scvtf	d12, w9
+1826d91d0:     	fcvt	d22, s21
+1826d91d4:     	fcvt	d23, s0
+1826d91d8:     	fcvt	d1, s2
+1826d91dc:     	fcvt	d2, s3
+1826d91e0:     	fcvt	d26, s4
+1826d91e4:     	cmp	w4, #0x1
+1826d91e8:     	csinc	w23, w4, wzr, gt
+1826d91ec:     	fmul	d9, d20, d13
+1826d91f0:     	fmul	d11, d20, d12
+1826d91f4:     	fmov	d27, #0.50000000
+1826d91f8:     	adrp	x9, 0x182c2b000 <_type_layout_string 7PKGCore24WindowInteractionSessionC11OutputEventO23CommitDragMovementStateV+0x10>
+1826d91fc:     	ldr	d28, [x9, #0x3c8]
+1826d9200:     	adrp	x9, 0x182c2b000 <_type_layout_string 7PKGCore24WindowInteractionSessionC11OutputEventO23CommitDragMovementStateV+0x10>
+1826d9204:     	ldr	d8, [x9, #0x3d0]
+1826d9208:     	adrp	x19, 0x182c2b000 <_type_layout_string 7PKGCore24WindowInteractionSessionC11OutputEventO23CommitDragMovementStateV+0x10>
+1826d920c:     	cmp	w8, #0x1
+1826d9210:     	b.lt	0x1826d9694 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x598>
+1826d9214:     	mov	x20, #0x0               ; =0
+1826d9218:     	add	w8, w2, w25
+1826d921c:     	scvtf	d0, w8
+1826d9220:     	fadd	d0, d0, d27
+1826d9224:     	madd	x24, x6, x25, x5
+1826d9228:     	madd	x21, x30, x25, x7
+1826d922c:     	fmul	d15, d0, d20
+1826d9230:     	add	x8, x20, x20, lsl #3
+1826d9234:     	add	x14, x27, x8, lsl #5
+1826d9238:     	ldr	s0, [x14, #0x48]
+1826d923c:     	fcvt	d0, s0
+1826d9240:     	fcmp	d15, d0
+1826d9244:     	b.mi	0x1826d9684 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x588>
+1826d9248:     	ldr	s0, [x14, #0x4c]
+1826d924c:     	fcvt	d0, s0
+1826d9250:     	fcmp	d15, d0
+1826d9254:     	b.ge	0x1826d9684 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x588>
+1826d9258:     	ldr	s0, [x14, #0x40]
+1826d925c:     	fcvt	d0, s0
+1826d9260:     	fcmp	d11, d0
+1826d9264:     	b.mi	0x1826d9684 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x588>
+1826d9268:     	ldr	s0, [x14, #0x44]
+1826d926c:     	fcvt	d0, s0
+1826d9270:     	fcmp	d9, d0
+1826d9274:     	b.ge	0x1826d9684 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x588>
+1826d9278:     	mov	x8, #0x0                ; =0
+1826d927c:     	add	x9, x14, #0x10
+1826d9280:     	add	x10, x14, #0x58
+1826d9284:     	add	x11, x14, #0x78
+1826d9288:     	add	x12, x14, #0x98
+1826d928c:     	add	x13, x14, #0xb8
+1826d9290:     	add	x15, x14, #0xd8
+1826d9294:     	add	x16, x14, #0xf8
+1826d9298:     	movi.2d	v4, #0000000000000000
+1826d929c:     	add	x17, x14, #0x50
+1826d92a0:     	movi.2d	v6, #0000000000000000
+1826d92a4:     	mov	w0, #0x1                ; =1
+1826d92a8:     	mov	w14, #0x1               ; =1
+1826d92ac:     	mov	w22, #0x1               ; =1
+1826d92b0:     	movi.2d	v0, #0000000000000000
+1826d92b4:     	mov.16b	v5, v8
+1826d92b8:     	mov.16b	v14, v28
+1826d92bc:     	movi.2d	v24, #0000000000000000
+1826d92c0:     	ldr	s3, [x9, x8, lsl #2]
+1826d92c4:     	fcvt	d7, s3
+1826d92c8:     	and	x1, x0, #0x3
+1826d92cc:     	ldr	s3, [x9, x1, lsl #2]
+1826d92d0:     	fcvt	d3, s3
+1826d92d4:     	fcmp	d15, d7
+1826d92d8:     	fccmp	d15, d3, #0x8, mi
+1826d92dc:     	b.ge	0x1826d9318 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x21c>
+1826d92e0:     	fcmp	d15, d7
+1826d92e4:     	fccmp	d15, d3, #0x0, ge
+1826d92e8:     	b.pl	0x1826d9340 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x244>
+1826d92ec:     	ldr	d0, [x10, x8, lsl #3]
+1826d92f0:     	ldr	d3, [x11, x8, lsl #3]
+1826d92f4:     	fmadd	d14, d15, d0, d3
+1826d92f8:     	ldr	d0, [x12, x8, lsl #3]
+1826d92fc:     	ldr	d3, [x13, x8, lsl #3]
+1826d9300:     	fmadd	d0, d15, d0, d3
+1826d9304:     	ldr	d3, [x15, x8, lsl #3]
+1826d9308:     	ldr	d7, [x16, x8, lsl #3]
+1826d930c:     	fmadd	d24, d15, d3, d7
+1826d9310:     	ldrb	w14, [x17, x8]
+1826d9314:     	b	0x1826d9340 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x244>
+1826d9318:     	ldr	d4, [x10, x8, lsl #3]
+1826d931c:     	ldr	d3, [x11, x8, lsl #3]
+1826d9320:     	fmadd	d5, d15, d4, d3
+1826d9324:     	ldr	d4, [x12, x8, lsl #3]
+1826d9328:     	ldr	d3, [x13, x8, lsl #3]
+1826d932c:     	fmadd	d4, d15, d4, d3
+1826d9330:     	ldr	d6, [x15, x8, lsl #3]
+1826d9334:     	ldr	d3, [x16, x8, lsl #3]
+1826d9338:     	fmadd	d6, d15, d6, d3
+1826d933c:     	ldrb	w22, [x17, x8]
+1826d9340:     	add	x0, x0, #0x1
+1826d9344:     	add	x8, x8, #0x1
+1826d9348:     	cmp	x0, #0x5
+1826d934c:     	b.ne	0x1826d92c0 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x1c4>
+1826d9350:     	stp	d14, d5, [sp, #0xb0]
+1826d9354:     	stp	d0, d4, [x29, #-0xb0]
+1826d9358:     	stur	d6, [x29, #-0xb8]
+1826d935c:     	str	d24, [sp, #0xc0]
+1826d9360:     	fsub	d7, d14, d5
+1826d9364:     	fcmp	d7, #0.0
+1826d9368:     	b.pl	0x1826d9390 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x294>
+1826d936c:     	stp	d5, d14, [sp, #0xb0]
+1826d9370:     	stp	d4, d0, [x29, #-0xb0]
+1826d9374:     	str	d6, [sp, #0xc0]
+1826d9378:     	mov.16b	v25, v6
+1826d937c:     	mov.16b	v3, v4
+1826d9380:     	mov.16b	v10, v5
+1826d9384:     	mov	x26, x14
+1826d9388:     	stur	d24, [x29, #-0xb8]
+1826d938c:     	b	0x1826d93b0 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x2b4>
+1826d9390:     	mov.16b	v25, v24
+1826d9394:     	mov.16b	v3, v0
+1826d9398:     	mov.16b	v24, v6
+1826d939c:     	mov.16b	v0, v4
+1826d93a0:     	mov.16b	v10, v14
+1826d93a4:     	mov.16b	v14, v5
+1826d93a8:     	mov	x26, x22
+1826d93ac:     	mov	x22, x14
+1826d93b0:     	fcmp	s16, s18
+1826d93b4:     	b.le	0x1826d93c4 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x2c8>
+1826d93b8:     	fmul	d14, d14, d19
+1826d93bc:     	fmul	d10, d10, d19
+1826d93c0:     	stp	d10, d14, [sp, #0xb0]
+1826d93c4:     	fabs	d4, d7
+1826d93c8:     	ldr	d5, [x19, #0x3d8]
+1826d93cc:     	fcmp	d4, d5
+1826d93d0:     	fccmp	d14, d12, #0x0, pl
+1826d93d4:     	fccmp	d10, d13, #0x0, lt
+1826d93d8:     	b.ls	0x1826d9684 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x588>
+1826d93dc:     	fcmp	s21, s18
+1826d93e0:     	b.le	0x1826d9400 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x304>
+1826d93e4:     	fmul	d0, d0, d22
+1826d93e8:     	fmul	d24, d24, d22
+1826d93ec:     	stur	d24, [x29, #-0xb8]
+1826d93f0:     	fmul	d3, d3, d22
+1826d93f4:     	stp	d3, d0, [x29, #-0xb0]
+1826d93f8:     	fmul	d25, d25, d22
+1826d93fc:     	str	d25, [sp, #0xc0]
+1826d9400:     	fsub	d4, d10, d14
+1826d9404:     	fdiv	d5, d17, d4
+1826d9408:     	fsub	d4, d3, d0
+1826d940c:     	fmul	d4, d5, d4
+1826d9410:     	fcmp	d0, d23
+1826d9414:     	b.pl	0x1826d9420 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x324>
+1826d9418:     	fcmp	d4, #0.0
+1826d941c:     	b.ls	0x1826d9684 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x588>
+1826d9420:     	fcmp	d0, d1
+1826d9424:     	b.lt	0x1826d9430 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x334>
+1826d9428:     	fcmp	d4, #0.0
+1826d942c:     	b.ge	0x1826d9684 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x588>
+1826d9430:     	fsub	d6, d25, d24
+1826d9434:     	fmul	d5, d5, d6
+1826d9438:     	fcmp	d24, d2
+1826d943c:     	b.pl	0x1826d9448 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x34c>
+1826d9440:     	fcmp	d5, #0.0
+1826d9444:     	b.ls	0x1826d9684 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x588>
+1826d9448:     	fcmp	d24, d26
+1826d944c:     	b.lt	0x1826d9458 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x35c>
+1826d9450:     	fcmp	d5, #0.0
+1826d9454:     	b.ge	0x1826d9684 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x588>
+1826d9458:     	fsub	d6, d13, d14
+1826d945c:     	fcmp	d6, #0.0
+1826d9460:     	b.le	0x1826d947c <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x380>
+1826d9464:     	fmadd	d0, d6, d4, d0
+1826d9468:     	stur	d0, [x29, #-0xa8]
+1826d946c:     	fmadd	d24, d6, d5, d24
+1826d9470:     	stur	d24, [x29, #-0xb8]
+1826d9474:     	str	d13, [sp, #0xb8]
+1826d9478:     	mov.16b	v14, v13
+1826d947c:     	fsub	d6, d12, d10
+1826d9480:     	fcmp	d6, #0.0
+1826d9484:     	b.pl	0x1826d94a0 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x3a4>
+1826d9488:     	fmadd	d3, d6, d4, d3
+1826d948c:     	stur	d3, [x29, #-0xb0]
+1826d9490:     	fmadd	d25, d6, d5, d25
+1826d9494:     	str	d25, [sp, #0xc0]
+1826d9498:     	str	d12, [sp, #0xb0]
+1826d949c:     	mov.16b	v10, v12
+1826d94a0:     	fcmp	d14, d10
+1826d94a4:     	b.ge	0x1826d9684 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x588>
+1826d94a8:     	fcmp	d0, d23
+1826d94ac:     	mov	w11, #0x4               ; =4
+1826d94b0:     	csel	w8, w11, wzr, mi
+1826d94b4:     	fcmp	d24, d2
+1826d94b8:     	mov	w12, #0x8               ; =8
+1826d94bc:     	csel	w9, w12, wzr, mi
+1826d94c0:     	fcmp	d24, d26
+1826d94c4:     	mov	w13, #0x2               ; =2
+1826d94c8:     	csel	w10, w13, wzr, gt
+1826d94cc:     	fcmp	d0, d1
+1826d94d0:     	cinc	w8, w8, gt
+1826d94d4:     	orr	w9, w10, w9
+1826d94d8:     	fcmp	d3, d23
+1826d94dc:     	csel	w10, w11, wzr, mi
+1826d94e0:     	fcmp	d25, d2
+1826d94e4:     	csel	w11, w12, wzr, mi
+1826d94e8:     	fcmp	d25, d26
+1826d94ec:     	csel	w12, w13, wzr, gt
+1826d94f0:     	fcmp	d3, d1
+1826d94f4:     	cinc	w10, w10, gt
+1826d94f8:     	orr	w11, w12, w11
+1826d94fc:     	add	x0, sp, #0xb8
+1826d9500:     	sub	x1, x29, #0xa8
+1826d9504:     	str	w2, [sp, #0x90]
+1826d9508:     	sub	x2, x29, #0xb8
+1826d950c:     	orr	w3, w8, w9
+1826d9510:     	add	x4, sp, #0xb0
+1826d9514:     	stp	x5, x6, [sp, #0x98]
+1826d9518:     	sub	x5, x29, #0xb0
+1826d951c:     	add	x6, sp, #0xc0
+1826d9520:     	str	x7, [sp, #0xa8]
+1826d9524:     	orr	w7, w10, w11
+1826d9528:     	mov.16b	v0, v23
+1826d952c:     	mov.16b	v3, v26
+1826d9530:     	str	s16, [sp, #0x94]
+1826d9534:     	str	x30, [sp, #0x88]
+1826d9538:     	stp	d20, d19, [sp, #0x78]
+1826d953c:     	str	s21, [sp, #0x74]
+1826d9540:     	stp	d23, d22, [sp, #0x60]
+1826d9544:     	stp	d2, d1, [sp, #0x50]
+1826d9548:     	stp	d28, d26, [sp, #0x40]
+1826d954c:     	bl	0x1826d9c44 <__ZL12clip_segmentddddPdS_S_jS_S_S_j>
+1826d9550:     	ldp	d28, d26, [sp, #0x40]
+1826d9554:     	fmov	d27, #0.50000000
+1826d9558:     	ldp	d2, d1, [sp, #0x50]
+1826d955c:     	ldp	d23, d22, [sp, #0x60]
+1826d9560:     	ldr	s21, [sp, #0x74]
+1826d9564:     	ldp	d20, d19, [sp, #0x78]
+1826d9568:     	fmov	s18, #1.00000000
+1826d956c:     	fmov	d17, #1.00000000
+1826d9570:     	ldr	x30, [sp, #0x88]
+1826d9574:     	ldr	w2, [sp, #0x90]
+1826d9578:     	ldr	s16, [sp, #0x94]
+1826d957c:     	ldp	x5, x6, [sp, #0x98]
+1826d9580:     	ldr	x7, [sp, #0xa8]
+1826d9584:     	cbz	w0, 0x1826d9684 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x588>
+1826d9588:     	ldp	d0, d3, [sp, #0xb0]
+1826d958c:     	fcmp	d3, d0
+1826d9590:     	b.ge	0x1826d9684 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x588>
+1826d9594:     	fcvtms	w8, d3
+1826d9598:     	fcvtps	w9, d0
+1826d959c:     	sub	w6, w9, w8
+1826d95a0:     	cmp	w26, #0x0
+1826d95a4:     	fccmp	d3, d14, #0x0, ne
+1826d95a8:     	scvtf	d2, w8
+1826d95ac:     	fsub	d1, d2, d3
+1826d95b0:     	fadd	d1, d1, d17
+1826d95b4:     	fcsel	d4, d17, d1, eq
+1826d95b8:     	cmp	w22, #0x0
+1826d95bc:     	fccmp	d0, d10, #0x0, ne
+1826d95c0:     	scvtf	d1, w9
+1826d95c4:     	fsub	d0, d0, d1
+1826d95c8:     	fadd	d0, d0, d17
+1826d95cc:     	fcsel	d5, d17, d0, eq
+1826d95d0:     	stp	d5, d4, [sp, #0xb0]
+1826d95d4:     	ldp	d1, d0, [x29, #-0xb0]
+1826d95d8:     	fsub	d2, d1, d0
+1826d95dc:     	stur	d2, [x29, #-0xb0]
+1826d95e0:     	ldr	d3, [sp, #0xc0]
+1826d95e4:     	ldur	d1, [x29, #-0xb8]
+1826d95e8:     	fsub	d3, d3, d1
+1826d95ec:     	str	d3, [sp, #0xc0]
+1826d95f0:     	cmp	w6, #0x2
+1826d95f4:     	b.lt	0x1826d9610 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x514>
+1826d95f8:     	ucvtf	d5, w6
+1826d95fc:     	fdiv	d2, d2, d5
+1826d9600:     	stur	d2, [x29, #-0xb0]
+1826d9604:     	fdiv	d3, d3, d5
+1826d9608:     	str	d3, [sp, #0xc0]
+1826d960c:     	b	0x1826d9620 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x524>
+1826d9610:     	fadd	d4, d4, d5
+1826d9614:     	str	d4, [sp, #0xb8]
+1826d9618:     	mov	x9, #0x3ff0000000000000 ; =4607182418800017408
+1826d961c:     	str	x9, [sp, #0xb0]
+1826d9620:     	ldr	w9, [sp, #0x3c]
+1826d9624:     	sub	w5, w8, w9
+1826d9628:     	fmadd	d0, d2, d27, d0
+1826d962c:     	stur	d0, [x29, #-0xa8]
+1826d9630:     	fmadd	d1, d3, d27, d1
+1826d9634:     	stur	d1, [x29, #-0xb8]
+1826d9638:     	str	x21, [sp]
+1826d963c:     	ldr	w0, [sp, #0x14]
+1826d9640:     	ldp	x1, x2, [sp, #0x18]
+1826d9644:     	ldp	x3, x4, [sp, #0x28]
+1826d9648:     	mov	x7, x24
+1826d964c:     	bl	0x1826d9e00 <__ZL15affine_scanline18WarpConversionTypePKvlS1_lddddddiiPvS2_>
+1826d9650:     	fmov	d27, #0.50000000
+1826d9654:     	ldp	x6, x7, [sp, #0xa0]
+1826d9658:     	ldr	x5, [sp, #0x98]
+1826d965c:     	ldr	s16, [sp, #0x94]
+1826d9660:     	ldr	w2, [sp, #0x90]
+1826d9664:     	ldr	x30, [sp, #0x88]
+1826d9668:     	fmov	d17, #1.00000000
+1826d966c:     	fmov	s18, #1.00000000
+1826d9670:     	ldp	d20, d19, [sp, #0x78]
+1826d9674:     	ldr	s21, [sp, #0x74]
+1826d9678:     	ldp	d23, d22, [sp, #0x60]
+1826d967c:     	ldp	d2, d1, [sp, #0x50]
+1826d9680:     	ldp	d28, d26, [sp, #0x40]
+1826d9684:     	add	x20, x20, #0x1
+1826d9688:     	ldrsw	x8, [x28]
+1826d968c:     	cmp	x20, x8
+1826d9690:     	b.lt	0x1826d9230 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x134>
+1826d9694:     	add	x25, x25, #0x1
+1826d9698:     	cmp	x25, x23
+1826d969c:     	b.ne	0x1826d920c <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x110>
+1826d96a0:     	ldur	x8, [x29, #-0xa0]
+1826d96a4:     	adrp	x9, 0x1e01c4000 <_objc_msgSend$zeroingContainer+0x5d4c5760>
+1826d96a8:     	ldr	x9, [x9, #0x920]
+1826d96ac:     	ldr	x9, [x9]
+1826d96b0:     	cmp	x9, x8
+1826d96b4:     	b.ne	0x1826d96e8 <__ZL8DrawMeshP8MeshWarpiiiifPvlS1_lffff18WarpConversionTypePKvlS4_l+0x5ec>
+1826d96b8:     	ldp	x29, x30, [sp, #0x180]
+1826d96bc:     	ldp	x20, x19, [sp, #0x170]
+1826d96c0:     	ldp	x22, x21, [sp, #0x160]
+1826d96c4:     	ldp	x24, x23, [sp, #0x150]
+1826d96c8:     	ldp	x26, x25, [sp, #0x140]
+1826d96cc:     	ldp	x28, x27, [sp, #0x130]
+1826d96d0:     	ldp	d9, d8, [sp, #0x120]
+1826d96d4:     	ldp	d11, d10, [sp, #0x110]
+1826d96d8:     	ldp	d13, d12, [sp, #0x100]
+1826d96dc:     	ldp	d15, d14, [sp, #0xf0]
+1826d96e0:     	add	sp, sp, #0x190
+1826d96e4:     	retab
+1826d96e8:     	bl	0x18806c140 <_objc_msgSend$zeroingContainer+0x536d8a0>

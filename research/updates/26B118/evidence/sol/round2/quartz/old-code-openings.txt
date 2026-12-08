@@ -1,0 +1,182 @@
+old __XContextRecorderAddContext @ 0x18e0eb22c, 2940bytes
+18e0eb22c: pacibsp 
+18e0eb230: stp x28, x27, [sp, #-0x60]!
+18e0eb234: stp x26, x25, [sp, #0x10]
+18e0eb238: stp x24, x23, [sp, #0x20]
+18e0eb23c: stp x22, x21, [sp, #0x30]
+18e0eb240: stp x20, x19, [sp, #0x40]
+18e0eb244: stp x29, x30, [sp, #0x50]
+18e0eb248: add x29, sp, #0x50
+18e0eb24c: sub sp, sp, #0x670
+18e0eb250: mov x21, x1
+18e0eb254: adrp x8, 336093 ; 0x1e01c8000
+18e0eb258: ldr x8, [x8, #0x8a8]
+18e0eb25c: ldr x8, [x8]
+18e0eb260: stur x8, [x29, #-0x60]
+18e0eb264: ldr w8, [x0]
+18e0eb268: tbnz w8, #0x1f, 0x18e0eb294
+18e0eb26c: ldr w8, [x0, #0x4]
+18e0eb270: cmp w8, #0x28
+18e0eb274: b.ne 0x18e0eb294
+18e0eb278: ldr w8, [x0, #0x28]
+18e0eb27c: cbnz w8, 0x18e0eb28c
+18e0eb280: ldr w8, [x0, #0x2c]
+18e0eb284: cmp w8, #0x1f
+18e0eb288: b.hi 0x18e0eb2e4
+18e0eb28c: mov w8, #-0x135
+18e0eb290: b 0x18e0eb298
+18e0eb294: mov w8, #-0x130
+18e0eb298: str w8, [x21, #0x20]
+18e0eb29c: adrp x8, 336093 ; 0x1e01c8000
+18e0eb2a0: ldr x8, [x8, #0xab0]
+18e0eb2a4: ldr x8, [x8]
+18e0eb2a8: str x8, [x21, #0x18]
+18e0eb2ac: ldur x8, [x29, #-0x60]
+18e0eb2b0: adrp x9, 336093 ; 0x1e01c8000
+18e0eb2b4: ldr x9, [x9, #0x8a8]
+18e0eb2b8: ldr x9, [x9]
+18e0eb2bc: cmp x9, x8
+18e0eb2c0: b.ne 0x18e0ebc94
+18e0eb2c4: add sp, sp, #0x670
+18e0eb2c8: ldp x29, x30, [sp, #0x50]
+18e0eb2cc: ldp x20, x19, [sp, #0x40]
+18e0eb2d0: ldp x22, x21, [sp, #0x30]
+18e0eb2d4: ldp x24, x23, [sp, #0x20]
+18e0eb2d8: ldp x26, x25, [sp, #0x10]
+18e0eb2dc: ldp x28, x27, [sp], #0x60
+18e0eb2e0: retab 
+18e0eb2e4: ldr w23, [x0, #0x20]
+18e0eb2e8: adrp x8, 382226 ; 0x1eb5fd000
+18e0eb2ec: ldr x8, [x8, #0x158]
+18e0eb2f0: cmn x8, #0x1
+18e0eb2f4: b.ne 0x18e0ebc7c
+18e0eb2f8: adrp x8, 382226 ; 0x1eb5fd000
+18e0eb2fc: ldr x20, [x8, #0x150]
+18e0eb300: mov x0, x23
+18e0eb304: bl __ZN2CA6Render7Context13context_by_idEj
+18e0eb308: cbz x0, 0x18e0eb35c
+18e0eb30c: mov x19, x0
+18e0eb310: mov x0, x20
+18e0eb314: bl 0x19010d0a0
+18e0eb318: add x0, x20, #0x8
+18e0eb31c: mov x1, x23
+18e0eb320: bl __ZNSt3__112__hash_tableINS_17__hash_value_typeIjjEENS_22__unordered_map_hasherIjNS_4pairIKjjEENS_4hashIjEENS_8equal_toIjEEEENS_21__unordered_map_equalIjS6_SA_S8_EENS_9allocatorIS6_EEE4findIjEENS_15__hash_iteratorIPNS_11__hash_nodeIS2_PvEEEERKT_
+18e0eb324: cbz x0, 0x18e0eb364
+18e0eb328: ldr x22, [x0, #0x18]
+18e0eb32c: mov x0, x20
+18e0eb330: bl 0x19010d0c0
+18e0eb334: cbnz x22, 0x18e0ebb84
+18e0eb338: adrp x0, 56 ; 0x18e123000
+18e0eb33c: add x0, x0, #0xe68 ; literal pool for: "add_context"
+18e0eb340: adrp x1, 55 ; 0x18e122000
+18e0eb344: add x1, x1, #0xdad ; literal pool for: "render-context-recorder.mm"
+18e0eb348: adrp x3, 55 ; 0x18e122000
+18e0eb34c: add x3, x3, #0xdc8 ; literal pool for: "recorder"
+18e0eb350: mov w2, #0xf3
+18e0eb354: bl 0x19010bce0
+18e0eb358: brk #0x1
+18e0eb35c: mov w8, #0x5
+18e0eb360: b 0x18e0eb298
+18e0eb364: mov x1, #0xb1c5
+18e0eb368: movk x1, #0x3b19, lsl #16
+18e0eb36c: movk x1, #0x3c40, lsl #32
+18e0eb370: movk x1, #0x10f, lsl #48
+18e0eb374: mov w0, #0xdd8
+18e0eb378: bl 0x19011db50
+18e0eb37c: mov x22, x0
+18e0eb380: adrp x16, 347145 ; 0x1e2cf4000
+18e0eb384: add x16, x16, #0xda0
+18e0eb388: add x16, x16, #0x10
+18e0eb38c: mov x17, x0
+18e0eb390: movk x17, #0x4a77, lsl #48
+old __XContextRecorderRemoveContext @ 0x18e0ebda8, 552bytes
+18e0ebda8: pacibsp 
+18e0ebdac: stp x22, x21, [sp, #-0x30]!
+18e0ebdb0: stp x20, x19, [sp, #0x10]
+18e0ebdb4: stp x29, x30, [sp, #0x20]
+18e0ebdb8: add x29, sp, #0x20
+18e0ebdbc: mov x19, x1
+18e0ebdc0: ldr w8, [x0]
+18e0ebdc4: tbnz w8, #0x1f, 0x18e0ebdf0
+18e0ebdc8: ldr w8, [x0, #0x4]
+18e0ebdcc: cmp w8, #0x24
+18e0ebdd0: b.ne 0x18e0ebdf0
+18e0ebdd4: ldr w8, [x0, #0x24]
+18e0ebdd8: cbnz w8, 0x18e0ebde8
+18e0ebddc: ldr w8, [x0, #0x28]
+18e0ebde0: cmp w8, #0x20
+18e0ebde4: b.hs 0x18e0ebe18
+18e0ebde8: mov w8, #-0x135
+18e0ebdec: b 0x18e0ebdf4
+18e0ebdf0: mov w8, #-0x130
+18e0ebdf4: str w8, [x19, #0x20]
+18e0ebdf8: adrp x8, 336093 ; 0x1e01c8000
+18e0ebdfc: ldr x8, [x8, #0xab0]
+18e0ebe00: ldr x8, [x8]
+18e0ebe04: str x8, [x19, #0x18]
+18e0ebe08: ldp x29, x30, [sp, #0x20]
+18e0ebe0c: ldp x20, x19, [sp, #0x10]
+18e0ebe10: ldp x22, x21, [sp], #0x30
+18e0ebe14: retab 
+18e0ebe18: ldr w21, [x0, #0x20]
+18e0ebe1c: adrp x8, 382226 ; 0x1eb5fd000
+18e0ebe20: ldr x8, [x8, #0x158]
+18e0ebe24: cmn x8, #0x1
+18e0ebe28: b.ne 0x18e0ebfb8
+18e0ebe2c: adrp x8, 382226 ; 0x1eb5fd000
+18e0ebe30: ldr x20, [x8, #0x150]
+18e0ebe34: mov x0, x20
+18e0ebe38: bl 0x19010d0a0
+18e0ebe3c: mov x0, x21
+18e0ebe40: bl __ZN2CA6Render7Context13context_by_idEj
+18e0ebe44: cbz x0, 0x18e0ebe88
+18e0ebe48: mov x22, x0
+18e0ebe4c: mov x1, #0x0
+18e0ebe50: bl __ZN2CA6Render7Context14set_serializerEPNS0_10SerializerE
+18e0ebe54: add x8, x22, #0x8
+18e0ebe58: mov w9, #-0x1
+18e0ebe5c: ldaddal w9, w8, [x8]
+18e0ebe60: cmp w8, #0x1
+18e0ebe64: b.ne 0x18e0ebe88
+18e0ebe68: ldr x16, [x22]
+18e0ebe6c: mov x17, x22
+18e0ebe70: movk x17, #0x660e, lsl #48
+18e0ebe74: autda x16, x17
+18e0ebe78: ldr x8, [x16, #0x10]!
+18e0ebe7c: mov x0, x22
+18e0ebe80: movk x16, #0xb986, lsl #48
+18e0ebe84: blraa x8, x16
+18e0ebe88: add x0, x20, #0x8
+18e0ebe8c: mov x1, x21
+18e0ebe90: bl __ZNSt3__112__hash_tableINS_17__hash_value_typeIjjEENS_22__unordered_map_hasherIjNS_4pairIKjjEENS_4hashIjEENS_8equal_toIjEEEENS_21__unordered_map_equalIjS6_SA_S8_EENS_9allocatorIS6_EEE4findIjEENS_15__hash_iteratorIPNS_11__hash_nodeIS2_PvEEEERKT_
+18e0ebe94: cbz x0, 0x18e0ebfa8
+18e0ebe98: mov x1, x0
+18e0ebe9c: ldr x9, [x20, #0x10]
+18e0ebea0: ldr x8, [x0, #0x8]
+18e0ebea4: sub x12, x9, #0x1
+18e0ebea8: tst x9, x12
+18e0ebeac: b.eq 0x18e0ebec4
+18e0ebeb0: udiv x10, x8, x9
+18e0ebeb4: msub x10, x10, x9, x8
+18e0ebeb8: cmp x8, x9
+18e0ebebc: csel x10, x8, x10, lo
+18e0ebec0: b 0x18e0ebec8
+18e0ebec4: and x10, x12, x8
+18e0ebec8: ldur x11, [x20, #0x8]
+18e0ebecc: ldr x13, [x11, x10, lsl #3]
+18e0ebed0: mov x8, x13
+18e0ebed4: ldr x13, [x13]
+18e0ebed8: cmp x13, x1
+18e0ebedc: b.ne 0x18e0ebed0
+18e0ebee0: add x13, x20, #0x18
+18e0ebee4: cmp x8, x13
+18e0ebee8: b.eq 0x18e0ebf18
+18e0ebeec: ldr x13, [x8, #0x8]
+18e0ebef0: tst x9, x12
+18e0ebef4: b.eq 0x18e0ebf0c
+18e0ebef8: udiv x14, x13, x9
+18e0ebefc: msub x14, x14, x9, x13
+18e0ebf00: cmp x13, x9
+18e0ebf04: csel x13, x13, x14, lo
+18e0ebf08: b 0x18e0ebf10
+18e0ebf0c: and x13, x13, x12

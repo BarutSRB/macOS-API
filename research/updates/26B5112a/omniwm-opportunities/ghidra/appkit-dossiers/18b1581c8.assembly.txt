@@ -1,0 +1,31 @@
+18b1581c8: pacibsp
+18b1581cc: sub sp,sp,#0x50
+18b1581d0: stp x22,x21,[sp, #0x20]
+18b1581d4: stp x20,x19,[sp, #0x30]
+18b1581d8: stp x29,x30,[sp, #0x40]
+18b1581dc: add x29,sp,#0x40
+18b1581e0: mov x5,x4
+18b1581e4: mov x19,x3
+18b1581e8: mov x20,x2
+18b1581ec: mov x21,x0
+18b1581f0: mov w4,#0x1
+18b1581f4: bl 0x190015660
+18b1581f8: mov x0,x21
+18b1581fc: bl 0x1900641c0
+18b158200: stp q1,q0,[sp]
+18b158204: mov x0,x21
+18b158208: bl 0x1900634c0
+18b15820c: ldp q2,q3,[sp]
+18b158210: mov v3.D[0x1],v2.D[0x0]
+18b158214: ldr q2,[x20]
+18b158218: fmaxnm v2.2D,v2.2D,v3.2D
+18b15821c: str q2,[x20]
+18b158220: ldr q2,[x19]
+18b158224: mov v0.D[0x1],v1.D[0x0]
+18b158228: fminnm v0.2D,v2.2D,v0.2D
+18b15822c: str q0,[x19]
+18b158230: ldp x29,x30,[sp, #0x40]
+18b158234: ldp x20,x19,[sp, #0x30]
+18b158238: ldp x22,x21,[sp, #0x20]
+18b15823c: add sp,sp,#0x50
+18b158240: retab

@@ -1,0 +1,104 @@
+{
+  "checked_at_utc": "2026-10-28T22:55:04.575892+00:00",
+  "checks": {
+    "current_snapshot": true,
+    "current_manifest": true,
+    "research_inputs_fresh": true,
+    "existing_findings_preserved": true,
+    "actual_test_contexts_preserved": true,
+    "original_curated_files_unchanged": true,
+    "researched_api_claims_and_categories_unchanged": true,
+    "expected_observation_counts": true,
+    "new_findings_static_only": true,
+    "investigation_evidence_hashes": true,
+    "new_snapshot_integrity": true,
+    "captured_package_regular_file_contents": true,
+    "captured_executable_bytes": true
+  },
+  "current_snapshot": "27.2-26B123-arm64e",
+  "observation_count": 4904377,
+  "knowledge": {
+    "source_count": 1819,
+    "text_source_count": 1562,
+    "asset_source_count": 257,
+    "section_count": 8645,
+    "finding_count": 372,
+    "api_count": 470,
+    "category_counts": {
+      "private": 401,
+      "public": 52,
+      "unknown": 17
+    },
+    "fingerprint": "5688d2bb48b95bca1150157bb1c310171fe08cb8c6ada87e6ee27bac1a9b6c3b",
+    "input_stamp": "1a3484e41ef605ed72eee62c7a093cf2b19eedd12b2ecd5e84ad68ca0c5704ee",
+    "unavailable_sources": [],
+    "asset_policy": "All regular non-symlink research and legacy files are cataloged; recognized plain-text formats are stored losslessly in ordered sections. Compressed and binary assets retain metadata and source SHA-256 without decompression."
+  },
+  "prior_finding_count": 370,
+  "preserved_findings_with_actual_test_context": 92,
+  "new_findings": [
+    "update-26b118-26b123-captured-surface-and-focused-code",
+    "update-26b118-26b123-rebuilt-media-dependency-limits"
+  ],
+  "snapshot_errors": [],
+  "snapshot_notes": {
+    "regular_files": 664,
+    "directories": 401,
+    "symlinks": 3,
+    "logical_bytes": 242760869,
+    "hashed_regular_files": 664,
+    "dataless_files": 0,
+    "hash_chunk_bytes": 1048576,
+    "hash_read_failures": 0,
+    "broken_symlinks": [
+      "System/Library/PrivateFrameworks/SkyLight.framework/SkyLight"
+    ],
+    "external_symlinks": [],
+    "verification_scope": "Metadata, exact symlink targets, and streaming SHA-256 for every readable regular file; dataless placeholders are explicitly skipped without hydration.",
+    "previously_hashed_files_unavailable": [],
+    "compared_inventory_entries": 1068,
+    "metadata_drift": []
+  },
+  "investigation_manifest_entries": 94,
+  "investigation_manifest_errors": [],
+  "captured_packages": [
+    {
+      "path": "System/Library/CoreServices/Dock.app",
+      "old_regular_files": 392,
+      "new_regular_files": 392,
+      "regular_file_content_equal": true
+    },
+    {
+      "path": "System/Library/CoreServices/WindowManager.app",
+      "old_regular_files": 16,
+      "new_regular_files": 16,
+      "regular_file_content_equal": true
+    },
+    {
+      "path": "System/Library/PrivateFrameworks/SkyLight.framework",
+      "old_regular_files": 14,
+      "new_regular_files": 14,
+      "regular_file_content_equal": true
+    }
+  ],
+  "captured_executables": [
+    {
+      "path": "System/Library/CoreServices/Dock.app/Contents/MacOS/Dock",
+      "old_sha256": "522c82e356484f3efca80f08b9720ba074a7ec8e6c06e4cf64426182032b7ece",
+      "new_sha256": "522c82e356484f3efca80f08b9720ba074a7ec8e6c06e4cf64426182032b7ece"
+    },
+    {
+      "path": "System/Library/CoreServices/WindowManager.app/Contents/MacOS/WindowManager",
+      "old_sha256": "35f57fc7fb20241747fba5271aec0bccc2fd3ea981a418ce3596d63cec40418b",
+      "new_sha256": "35f57fc7fb20241747fba5271aec0bccc2fd3ea981a418ce3596d63cec40418b"
+    },
+    {
+      "path": "System/Library/PrivateFrameworks/SkyLight.framework/Versions/A/Resources/WindowServer",
+      "old_sha256": "ebaea6abd866387e920acc1c94996be3e5b00a62cfddfd20a102f56c47388e58",
+      "new_sha256": "ebaea6abd866387e920acc1c94996be3e5b00a62cfddfd20a102f56c47388e58"
+    }
+  ],
+  "database_integrity": "The successful index rebuild runs PRAGMA quick_check before atomically replacing the database; it was not repeated on unchanged output.",
+  "prior_integrity_exceptions": "Older snapshot timestamp/mode exceptions remain as recorded in current/verification.json; not rebaselined or claimed resolved.",
+  "limits": "Static evidence and data integrity only. No behavior, compatibility or performance tests; old test contexts remain historical."
+}

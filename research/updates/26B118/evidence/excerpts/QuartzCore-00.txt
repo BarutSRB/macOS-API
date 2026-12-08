@@ -1,0 +1,2329 @@
+image: QuartzCore
+old: __ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent @ 0x18dd3d950 size 4616
+new: __ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent @ 0x18dd42950 size 4616
+kind: data-layout token_delta: 1
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -169,5 +169,5 @@
+ bd403ee0
+ 1e202008
+-bd49b501
++bd4a3501
+ 1e211c0a
+ ["LOAD", 4181721096, ["DATA", "__DATA_DIRTY", "__bss", "__ZL11initialized", 0]]
+
+== 26B5112a disassembly (extracted Binaries/QuartzCore) ==
+000000018dd3d950 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent>:
+18dd3d950:     	pacibsp
+18dd3d954:     	stp	d15, d14, [sp, #-0xa0]!
+18dd3d958:     	stp	d13, d12, [sp, #0x10]
+18dd3d95c:     	stp	d11, d10, [sp, #0x20]
+18dd3d960:     	stp	d9, d8, [sp, #0x30]
+18dd3d964:     	stp	x28, x27, [sp, #0x40]
+18dd3d968:     	stp	x26, x25, [sp, #0x50]
+18dd3d96c:     	stp	x24, x23, [sp, #0x60]
+18dd3d970:     	stp	x22, x21, [sp, #0x70]
+18dd3d974:     	stp	x20, x19, [sp, #0x80]
+18dd3d978:     	stp	x29, x30, [sp, #0x90]
+18dd3d97c:     	add	x29, sp, #0x90
+18dd3d980:     	mov	w9, #0x1170             ; =4464
+18dd3d984:     	adrp	x17, 0x1e2121000 <_xpc_uint64_get_value+0x1e2121000>
+18dd3d988:     	add	x17, x17, #0xe0
+18dd3d98c:     	ldr	x16, [x17]
+18dd3d990:     	blraa	x16, x17
+18dd3d994:     	sub	sp, sp, #0x1, lsl #12   ; =0x1000
+18dd3d998:     	sub	sp, sp, #0x170
+18dd3d99c:     	mov	x22, x2
+18dd3d9a0:     	mov	x20, x1
+18dd3d9a4:     	mov	x23, x0
+18dd3d9a8:     	adrp	x8, 0x1e01c8000 <_objc_msgSend$zoom+0x520528a0>
+18dd3d9ac:     	ldr	x8, [x8, #0x8a8]
+18dd3d9b0:     	ldr	x8, [x8]
+18dd3d9b4:     	stur	x8, [x29, #-0xa0]
+18dd3d9b8:     	ldr	x19, [x0, #0x8]
+18dd3d9bc:     	mov	x0, x1
+18dd3d9c0:     	bl	0x190104090 <_objc_msgSend$zoom+0x1f8e930>
+18dd3d9c4:     	cmp	w0, #0x2
+18dd3d9c8:     	b.ne	0x18dd3d9d8 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x88>
+18dd3d9cc:     	mov	x0, x20
+18dd3d9d0:     	bl	0x18dd3eb58 <_CAGetReconciledColorSpace>
+18dd3d9d4:     	mov	x20, x0
+18dd3d9d8:     	stp	xzr, xzr, [sp, #0xd0]
+18dd3d9dc:     	add	x25, sp, #0xc0
+18dd3d9e0:     	stp	xzr, xzr, [sp, #0xc0]
+18dd3d9e4:     	mov	x0, x20
+18dd3d9e8:     	bl	0x1901040e0 <_objc_msgSend$zoom+0x1f8e980>
+18dd3d9ec:     	mov	x21, x0
+18dd3d9f0:     	strb	w0, [sp, #0xd5]
+18dd3d9f4:     	mov	x0, x20
+18dd3d9f8:     	bl	0x1901040f0 <_objc_msgSend$zoom+0x1f8e990>
+18dd3d9fc:     	mov	x24, x0
+18dd3da00:     	strb	w0, [sp, #0xd6]
+18dd3da04:     	mov	x0, x20
+18dd3da08:     	bl	0x190104140 <_objc_msgSend$zoom+0x1f8e9e0>
+18dd3da0c:     	ands	w8, w22, #0x30
+18dd3da10:     	cset	w9, ne
+18dd3da14:     	cmp	w8, #0x10
+18dd3da18:     	cset	w8, eq
+18dd3da1c:     	strb	w0, [sp, #0xd7]
+18dd3da20:     	strb	w9, [sp, #0xd0]
+18dd3da24:     	strb	w8, [sp, #0xd1]
+18dd3da28:     	tbnz	w22, #0x9, 0x18dd3da34 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xe4>
+18dd3da2c:     	mov	w8, #0x0                ; =0
+18dd3da30:     	b	0x18dd3da3c <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xec>
+18dd3da34:     	orr	w8, w21, w24
+18dd3da38:     	orr	w8, w8, w0
+18dd3da3c:     	and	w8, w8, #0x1
+18dd3da40:     	strb	w8, [sp, #0xd2]
+18dd3da44:     	ldr	w8, [x23, #0x64]
+18dd3da48:     	str	w8, [sp, #0xc0]
+18dd3da4c:     	ldr	x1, [x23, #0x28]
+18dd3da50:     	add	x0, x25, #0x8
+18dd3da54:     	bl	0x18dd25cec <__ZN1X5CFRefIPK9__CFArrayEaSES3_>
+18dd3da58:     	mov	w27, #0x0               ; =0
+18dd3da5c:     	ldrb	w21, [sp, #0xd5]
+18dd3da60:     	ldrb	w26, [sp, #0xd6]
+18dd3da64:     	orr	w25, w21, w26
+18dd3da68:     	tbz	w22, #0x8, 0x18dd3da90 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x140>
+18dd3da6c:     	tbz	w25, #0x0, 0x18dd3da90 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x140>
+18dd3da70:     	mov	x0, x20
+18dd3da74:     	bl	0x190119b00 <_objc_msgSend$zoom+0x1fa43a0>
+18dd3da78:     	cbz	w0, 0x18dd3da8c <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x13c>
+18dd3da7c:     	ldr	x8, [sp, #0xc8]
+18dd3da80:     	cmp	x8, #0x0
+18dd3da84:     	cset	w27, eq
+18dd3da88:     	b	0x18dd3da90 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x140>
+18dd3da8c:     	mov	w27, #0x0               ; =0
+18dd3da90:     	strb	w27, [sp, #0xd3]
+18dd3da94:     	cmp	w22, #0x800
+18dd3da98:     	cset	w8, lo
+18dd3da9c:     	b.lo	0x18dd3dad0 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x180>
+18dd3daa0:     	eor	w9, w25, #0x1
+18dd3daa4:     	tbnz	w9, #0x0, 0x18dd3dad0 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x180>
+18dd3daa8:     	mov	x0, x20
+18dd3daac:     	bl	0x19011c160 <_objc_msgSend$zoom+0x1fa6a00>
+18dd3dab0:     	tbz	w0, #0x0, 0x18dd3dae8 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x198>
+18dd3dab4:     	ldr	x8, [sp, #0xc8]
+18dd3dab8:     	cmp	x8, #0x0
+18dd3dabc:     	cset	w9, eq
+18dd3dac0:     	strb	w9, [sp, #0xd4]
+18dd3dac4:     	cbz	x8, 0x18dd3daf4 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x1a4>
+18dd3dac8:     	str	wzr, [sp, #0x6c]
+18dd3dacc:     	b	0x18dd3db04 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x1b4>
+18dd3dad0:     	str	wzr, [sp, #0x6c]
+18dd3dad4:     	mov	w24, #0x0               ; =0
+18dd3dad8:     	strb	wzr, [sp, #0xd4]
+18dd3dadc:     	and	w8, w8, w25
+18dd3dae0:     	cbnz	w8, 0x18dd3db04 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x1b4>
+18dd3dae4:     	b	0x18dd3db10 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x1c0>
+18dd3dae8:     	str	wzr, [sp, #0x6c]
+18dd3daec:     	strb	wzr, [sp, #0xd4]
+18dd3daf0:     	b	0x18dd3db04 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x1b4>
+18dd3daf4:     	mov	w27, #0x0               ; =0
+18dd3daf8:     	mov	w8, #0x1                ; =1
+18dd3dafc:     	str	w8, [sp, #0x6c]
+18dd3db00:     	strb	wzr, [sp, #0xd3]
+18dd3db04:     	ldr	w8, [x23, #0x58]
+18dd3db08:     	cmp	w8, #0x2
+18dd3db0c:     	cset	w24, eq
+18dd3db10:     	ldrb	w25, [sp, #0xd2]
+18dd3db14:     	cmp	w25, #0x1
+18dd3db18:     	b.ne	0x18dd3db30 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x1e0>
+18dd3db1c:     	mov	x0, x19
+18dd3db20:     	bl	0x190104000 <_objc_msgSend$zoom+0x1f8e8a0>
+18dd3db24:     	mov	x28, x0
+18dd3db28:     	mov	x19, x0
+18dd3db2c:     	b	0x18dd3db34 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x1e4>
+18dd3db30:     	mov	x28, #0x0               ; =0
+18dd3db34:     	mov	x0, x20
+18dd3db38:     	bl	0x1901040a0 <_objc_msgSend$zoom+0x1f8e940>
+18dd3db3c:     	cmp	x0, #0x4
+18dd3db40:     	b.eq	0x18dd3db7c <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x22c>
+18dd3db44:     	cmp	x0, #0x3
+18dd3db48:     	b.eq	0x18dd3db68 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x218>
+18dd3db4c:     	cmp	x0, #0x1
+18dd3db50:     	b.ne	0x18dd3db90 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x240>
+18dd3db54:     	ldr	w8, [x23, #0x30]
+18dd3db58:     	cmp	w8, #0x100
+18dd3db5c:     	b.eq	0x18dd3db90 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x240>
+18dd3db60:     	mov	w8, #0x100              ; =256
+18dd3db64:     	b	0x18dd3db8c <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x23c>
+18dd3db68:     	ldr	w8, [x23, #0x30]
+18dd3db6c:     	cmp	w8, #0x20
+18dd3db70:     	b.eq	0x18dd3db90 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x240>
+18dd3db74:     	mov	w8, #0x20               ; =32
+18dd3db78:     	b	0x18dd3db8c <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x23c>
+18dd3db7c:     	ldr	w8, [x23, #0x30]
+18dd3db80:     	cmp	w8, #0x5
+18dd3db84:     	b.eq	0x18dd3db90 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x240>
+18dd3db88:     	mov	w8, #0x5                ; =5
+18dd3db8c:     	str	w8, [x23, #0x30]
+18dd3db90:     	tbz	w25, #0x0, 0x18dd3dba0 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x250>
+18dd3db94:     	mov	w8, #0x434b0000         ; =1128988672
+18dd3db98:     	fmov	s9, w8
+18dd3db9c:     	b	0x18dd3dbd0 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x280>
+18dd3dba0:     	cmp	w21, #0x0
+18dd3dba4:     	mov	w8, #0x434b0000         ; =1128988672
+18dd3dba8:     	fmov	s0, w8
+18dd3dbac:     	mov	w8, #0x42c80000         ; =1120403456
+18dd3dbb0:     	fmov	s1, w8
+18dd3dbb4:     	fcsel	s9, s1, s0, ne
+18dd3dbb8:     	tbz	w22, #0x6, 0x18dd3dbd0 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x280>
+18dd3dbbc:     	cbz	w21, 0x18dd3dbd0 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x280>
+18dd3dbc0:     	ldr	s0, [x23, #0x40]
+18dd3dbc4:     	fmov	s1, w8
+18dd3dbc8:     	fcmp	s0, #0.0
+18dd3dbcc:     	fcsel	s9, s1, s0, le
+18dd3dbd0:     	adrp	x8, 0x18e113000 <_hash.asso_values+0x1994>
+18dd3dbd4:     	mov.16b	v8, v9
+18dd3dbd8:     	tbnz	w22, #0x5, 0x18dd3dbfc <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x2ac>
+18dd3dbdc:     	and	w9, w26, #0xff
+18dd3dbe0:     	orr	w10, w9, w21
+18dd3dbe4:     	ldrb	w11, [sp, #0xd7]
+18dd3dbe8:     	orr	w10, w10, w11
+18dd3dbec:     	tbz	w10, #0x0, 0x18dd3dc9c <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x34c>
+18dd3dbf0:     	cbz	w25, 0x18dd3dc9c <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x34c>
+18dd3dbf4:     	ldr	s0, [x23, #0x38]
+18dd3dbf8:     	fmul	s8, s0, s9
+18dd3dbfc:     	ldr	s0, [x23, #0x3c]
+18dd3dc00:     	fcmp	s0, #0.0
+18dd3dc04:     	ldr	s1, [x8, #0x9b4]
+18dd3dc08:     	fcsel	s10, s0, s1, ne
+18dd3dc0c:     	adrp	x8, 0x1ed934000 <__ZL8timebase+0x8>
+18dd3dc10:     	ldr	x8, [x8, #0x420]
+18dd3dc14:     	cmn	x8, #0x1
+18dd3dc18:     	b.ne	0x18dd3e7c4 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xe74>
+18dd3dc1c:     	adrp	x8, 0x1ed934000 <__ZL8timebase+0x8>
+18dd3dc20:     	ldr	s0, [x8, #0x3a8]
+18dd3dc24:     	fdiv	s1, s0, s9
+18dd3dc28:     	fcmp	s0, #0.0
+18dd3dc2c:     	fcsel	s9, s1, s10, ne
+18dd3dc30:     	adrp	x8, 0x1ed934000 <__ZL8timebase+0x8>
+18dd3dc34:     	ldrb	w8, [x8, #0x621]
+18dd3dc38:     	str	w8, [sp, #0x5c]
+18dd3dc3c:     	tbnz	w8, #0x0, 0x18dd3dd70 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x420>
+18dd3dc40:     	ldrb	w8, [sp, #0xd1]
+18dd3dc44:     	cmp	w8, #0x1
+18dd3dc48:     	b.ne	0x18dd3dc68 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x318>
+18dd3dc4c:     	adrp	x8, 0x1eb5fd000 <__ZZ15CAViewGetTypeIDE4type>
+18dd3dc50:     	ldr	x8, [x8, #0x908]
+18dd3dc54:     	cmn	x8, #0x1
+18dd3dc58:     	b.ne	0x18dd3ea24 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x10d4>
+18dd3dc5c:     	adrp	x8, 0x1eb5fd000 <__ZZ15CAViewGetTypeIDE4type>
+18dd3dc60:     	ldrb	w8, [x8, #0x910]
+18dd3dc64:     	tbz	w8, #0x0, 0x18dd3dd38 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x3e8>
+18dd3dc68:     	add	x1, x23, #0x18
+18dd3dc6c:     	add	x5, sp, #0xc0
+18dd3dc70:     	mov	x0, x23
+18dd3dc74:     	mov	x2, x20
+18dd3dc78:     	mov	x3, x19
+18dd3dc7c:     	mov	x4, x22
+18dd3dc80:     	mov.16b	v0, v8
+18dd3dc84:     	mov.16b	v1, v9
+18dd3dc88:     	bl	0x18dfe729c <__ZN2CA12ColorProgram5Cache12find_programEPPNS0_7ProgramEP12CGColorSpaceS6_j22CGColorRenderingIntentffRKNS0_15CPLookupOptionsE>
+18dd3dc8c:     	cbz	w0, 0x18dd3dd70 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x420>
+18dd3dc90:     	mov	x24, #0x0               ; =0
+18dd3dc94:     	ldur	x25, [x23, #0x18]
+18dd3dc98:     	b	0x18dd3dd68 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x418>
+18dd3dc9c:     	tbnz	w22, #0x6, 0x18dd3dcf4 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x3a4>
+18dd3dca0:     	tbnz	w9, #0x0, 0x18dd3dcf4 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x3a4>
+18dd3dca4:     	mov.16b	v8, v9
+18dd3dca8:     	cbz	w21, 0x18dd3dbfc <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x2ac>
+18dd3dcac:     	ldr	s0, [x23, #0x38]
+18dd3dcb0:     	fcvt	d1, s0
+18dd3dcb4:     	adrp	x9, 0x18e112000 <_hash.asso_values+0x994>
+18dd3dcb8:     	ldr	d2, [x9, #0x590]
+18dd3dcbc:     	fcmp	d1, d2
+18dd3dcc0:     	ldr	s1, [x8, #0x9b4]
+18dd3dcc4:     	fcsel	s0, s0, s1, mi
+18dd3dcc8:     	str	s0, [x23, #0x38]
+18dd3dccc:     	fmov	s1, #-1.00000000
+18dd3dcd0:     	fadd	s0, s0, s1
+18dd3dcd4:     	fcvt	d0, s0
+18dd3dcd8:     	mov	x9, #0x4059000000000000 ; =4636737291354636288
+18dd3dcdc:     	fmov	d1, x9
+18dd3dce0:     	adrp	x9, 0x18e112000 <_hash.asso_values+0x994>
+18dd3dce4:     	ldr	d2, [x9, #0x598]
+18dd3dce8:     	fmadd	d0, d0, d2, d1
+18dd3dcec:     	fcvt	s8, d0
+18dd3dcf0:     	b	0x18dd3dbfc <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x2ac>
+18dd3dcf4:     	ldr	s0, [x23, #0x38]
+18dd3dcf8:     	fmul	s8, s0, s9
+18dd3dcfc:     	fcvt	d0, s8
+18dd3dd00:     	adrp	x10, 0x18e112000 <_hash.asso_values+0x994>
+18dd3dd04:     	ldr	d1, [x10, #0x5a0]
+18dd3dd08:     	fcmp	d0, d1
+18dd3dd0c:     	cset	w10, le
+18dd3dd10:     	orn	w9, w10, w9
+18dd3dd14:     	ldr	w10, [sp, #0x6c]
+18dd3dd18:     	orr	w10, w27, w10
+18dd3dd1c:     	orr	w9, w9, w10
+18dd3dd20:     	tbnz	w9, #0x0, 0x18dd3dbfc <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x2ac>
+18dd3dd24:     	adrp	x9, 0x18e113000 <_hash.asso_values+0x1994>
+18dd3dd28:     	ldr	s8, [x9, #0xb4c]
+18dd3dd2c:     	fdiv	s0, s8, s9
+18dd3dd30:     	str	s0, [x23, #0x38]
+18dd3dd34:     	b	0x18dd3dbfc <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x2ac>
+18dd3dd38:     	add	x1, x23, #0x20
+18dd3dd3c:     	add	x5, sp, #0xc0
+18dd3dd40:     	mov	x0, x23
+18dd3dd44:     	mov	x2, x20
+18dd3dd48:     	mov	x3, x19
+18dd3dd4c:     	mov	x4, x22
+18dd3dd50:     	mov.16b	v0, v8
+18dd3dd54:     	mov.16b	v1, v9
+18dd3dd58:     	bl	0x18dfe729c <__ZN2CA12ColorProgram5Cache12find_programEPPNS0_7ProgramEP12CGColorSpaceS6_j22CGColorRenderingIntentffRKNS0_15CPLookupOptionsE>
+18dd3dd5c:     	cbz	w0, 0x18dd3dd70 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x420>
+18dd3dd60:     	mov	x24, #0x0               ; =0
+18dd3dd64:     	ldur	x25, [x23, #0x20]
+18dd3dd68:     	adrp	x27, 0x1ed934000 <__ZL8timebase+0x8>
+18dd3dd6c:     	b	0x18dd3e6b8 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xd68>
+18dd3dd70:     	str	x28, [sp, #0x60]
+18dd3dd74:     	and	w8, w22, #0x400
+18dd3dd78:     	orr	w10, w24, w8
+18dd3dd7c:     	ubfx	w8, w22, #3, #1
+18dd3dd80:     	mov	w9, #0x2                ; =2
+18dd3dd84:     	bfxil	w9, w22, #3, #1
+18dd3dd88:     	str	w10, [sp, #0x58]
+18dd3dd8c:     	cmp	w10, #0x0
+18dd3dd90:     	csel	w24, w9, w8, ne
+18dd3dd94:     	ldrb	w28, [sp, #0xd0]
+18dd3dd98:     	adrp	x8, 0x1ed92e000 <__ZZL9vfd_tablevE9vfd_table+0x70>
+18dd3dd9c:     	ldr	x8, [x8, #0x5b8]
+18dd3dda0:     	cmn	x8, #0x1
+18dd3dda4:     	b.ne	0x18dd3e7e8 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xe98>
+18dd3dda8:     	cmp	w28, #0x0
+18dd3ddac:     	mov	w8, #0x4                ; =4
+18dd3ddb0:     	csel	x8, x8, x24, ne
+18dd3ddb4:     	adrp	x9, 0x1ed92e000 <__ZZL9vfd_tablevE9vfd_table+0x70>
+18dd3ddb8:     	add	x9, x9, #0x580
+18dd3ddbc:     	ldr	x1, [x9, x8, lsl #3]
+18dd3ddc0:     	add	x0, sp, #0xd8
+18dd3ddc4:     	bl	0x18dd25cec <__ZN1X5CFRefIPK9__CFArrayEaSES3_>
+18dd3ddc8:     	fmov	s0, #1.00000000
+18dd3ddcc:     	fmov	s1, #1.00000000
+18dd3ddd0:     	tbnz	w22, #0x5, 0x18dd3ddd8 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x488>
+18dd3ddd4:     	ldr	s1, [x23, #0x38]
+18dd3ddd8:     	fcmp	s1, #0.0
+18dd3dddc:     	fcsel	s2, s9, s0, ls
+18dd3dde0:     	fcmp	s1, s0
+18dd3dde4:     	fcsel	s10, s2, s1, mi
+18dd3dde8:     	ldp	s12, s13, [x23, #0x48]
+18dd3ddec:     	ldr	s11, [x23, #0x44]
+18dd3ddf0:     	tbnz	w28, #0x0, 0x18dd3ddf8 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x4a8>
+18dd3ddf4:     	cbz	w21, 0x18dd3e3e4 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xa94>
+18dd3ddf8:     	ldr	x2, [sp, #0xd8]
+18dd3ddfc:     	mov	x0, #0x0                ; =0
+18dd3de00:     	mov	x1, #0x0                ; =0
+18dd3de04:     	bl	0x1900f8200 <_objc_msgSend$zoom+0x1f82aa0>
+18dd3de08:     	mov	x24, x0
+18dd3de0c:     	cbz	w28, 0x18dd3e3cc <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xa7c>
+18dd3de10:     	str	s8, [sp, #0x160]
+18dd3de14:     	add	x2, sp, #0x160
+18dd3de18:     	mov	x0, #0x0                ; =0
+18dd3de1c:     	mov	w1, #0xc                ; =12
+18dd3de20:     	bl	0x1900f82b0 <_objc_msgSend$zoom+0x1f82b50>
+18dd3de24:     	mov	x2, x0
+18dd3de28:     	adrp	x1, 0x1e2d1a000 <_xpc_uint64_get_value+0x1e2d1a000>
+18dd3de2c:     	add	x1, x1, #0x240
+18dd3de30:     	mov	x0, x24
+18dd3de34:     	str	x2, [sp, #0x50]
+18dd3de38:     	bl	0x1900f8280 <_objc_msgSend$zoom+0x1f82b20>
+18dd3de3c:     	ldr	x1, [sp, #0xc8]
+18dd3de40:     	cbz	x1, 0x18dd3df20 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x5d0>
+18dd3de44:     	adrp	x8, 0x18e113000 <_hash.asso_values+0x1994>
+18dd3de48:     	ldr	s0, [x8, #0xb50]
+18dd3de4c:     	fadd	s0, s9, s0
+18dd3de50:     	fcmp	s0, #0.0
+18dd3de54:     	movi.2d	v1, #0000000000000000
+18dd3de58:     	fcsel	s1, s1, s0, mi
+18dd3de5c:     	fcmp	s10, s0
+18dd3de60:     	fcsel	s14, s1, s10, gt
+18dd3de64:     	ldr	w0, [sp, #0xc0]
+18dd3de68:     	bl	0x19011c1c0 <_objc_msgSend$zoom+0x1fa6a60>
+18dd3de6c:     	mov	x26, x0
+18dd3de70:     	adrp	x1, 0x1e2d1a000 <_xpc_uint64_get_value+0x1e2d1a000>
+18dd3de74:     	add	x1, x1, #0x260
+18dd3de78:     	mov	x0, x24
+18dd3de7c:     	mov	x2, x26
+18dd3de80:     	bl	0x1900f8280 <_objc_msgSend$zoom+0x1f82b20>
+18dd3de84:     	adrp	x8, 0x1e0160000 <_objc_msgSend$zoom+0x51fea8a0>
+18dd3de88:     	ldr	x8, [x8, #0xa0]
+18dd3de8c:     	ldr	x2, [x8]
+18dd3de90:     	adrp	x1, 0x1e2d1a000 <_xpc_uint64_get_value+0x1e2d1a000>
+18dd3de94:     	add	x1, x1, #0x280
+18dd3de98:     	mov	x0, x24
+18dd3de9c:     	bl	0x1900f8280 <_objc_msgSend$zoom+0x1f82b20>
+18dd3dea0:     	str	s9, [sp, #0x160]
+18dd3dea4:     	add	x2, sp, #0x160
+18dd3dea8:     	mov	x0, #0x0                ; =0
+18dd3deac:     	mov	w1, #0xc                ; =12
+18dd3deb0:     	bl	0x1900f82b0 <_objc_msgSend$zoom+0x1f82b50>
+18dd3deb4:     	mov	x25, x0
+18dd3deb8:     	str	s14, [sp, #0x160]
+18dd3debc:     	add	x2, sp, #0x160
+18dd3dec0:     	mov	x0, #0x0                ; =0
+18dd3dec4:     	mov	w1, #0xc                ; =12
+18dd3dec8:     	bl	0x1900f82b0 <_objc_msgSend$zoom+0x1f82b50>
+18dd3decc:     	mov	x21, x0
+18dd3ded0:     	adrp	x1, 0x1e2d1a000 <_xpc_uint64_get_value+0x1e2d1a000>
+18dd3ded4:     	add	x1, x1, #0x2a0
+18dd3ded8:     	mov	x0, x24
+18dd3dedc:     	mov	x2, x25
+18dd3dee0:     	bl	0x1900f8280 <_objc_msgSend$zoom+0x1f82b20>
+18dd3dee4:     	adrp	x1, 0x1e2d1a000 <_xpc_uint64_get_value+0x1e2d1a000>
+18dd3dee8:     	add	x1, x1, #0x2c0
+18dd3deec:     	mov	x0, x24
+18dd3def0:     	mov	x2, x21
+18dd3def4:     	bl	0x1900f8280 <_objc_msgSend$zoom+0x1f82b20>
+18dd3def8:     	cbz	x21, 0x18dd3df04 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x5b4>
+18dd3defc:     	mov	x0, x21
+18dd3df00:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f82c10>
+18dd3df04:     	cbz	x25, 0x18dd3df10 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x5c0>
+18dd3df08:     	mov	x0, x25
+18dd3df0c:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f82c10>
+18dd3df10:     	cbz	x26, 0x18dd3e12c <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x7dc>
+18dd3df14:     	mov	x0, x26
+18dd3df18:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f82c10>
+18dd3df1c:     	b	0x18dd3e12c <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x7dc>
+18dd3df20:     	cbz	w25, 0x18dd3e10c <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x7bc>
+18dd3df24:     	str	s10, [sp, #0x160]
+18dd3df28:     	add	x2, sp, #0x160
+18dd3df2c:     	mov	x0, #0x0                ; =0
+18dd3df30:     	mov	w1, #0xc                ; =12
+18dd3df34:     	bl	0x1900f82b0 <_objc_msgSend$zoom+0x1f82b50>
+18dd3df38:     	mov	x25, x0
+18dd3df3c:     	mov	w8, #0x40000000         ; =1073741824
+18dd3df40:     	str	w8, [sp, #0x160]
+18dd3df44:     	add	x2, sp, #0x160
+18dd3df48:     	mov	x0, #0x0                ; =0
+18dd3df4c:     	mov	w1, #0xc                ; =12
+18dd3df50:     	bl	0x1900f82b0 <_objc_msgSend$zoom+0x1f82b50>
+18dd3df54:     	str	x0, [sp, #0x48]
+18dd3df58:     	mov	w8, #0x434b0000         ; =1128988672
+18dd3df5c:     	fmov	s0, w8
+18dd3df60:     	fmul	s0, s9, s0
+18dd3df64:     	str	s0, [sp, #0x160]
+18dd3df68:     	add	x2, sp, #0x160
+18dd3df6c:     	mov	x0, #0x0                ; =0
+18dd3df70:     	mov	w1, #0xc                ; =12
+18dd3df74:     	bl	0x1900f82b0 <_objc_msgSend$zoom+0x1f82b50>
+18dd3df78:     	mov	x26, x0
+18dd3df7c:     	adrp	x2, 0x1e0160000 <_objc_msgSend$zoom+0x51fea8a0>
+18dd3df80:     	ldr	x2, [x2, #0x628]
+18dd3df84:     	adrp	x3, 0x1e0160000 <_objc_msgSend$zoom+0x51fea8a0>
+18dd3df88:     	ldr	x3, [x3, #0x638]
+18dd3df8c:     	mov	x0, #0x0                ; =0
+18dd3df90:     	mov	w1, #0x6                ; =6
+18dd3df94:     	bl	0x1900f81f0 <_objc_msgSend$zoom+0x1f82a90>
+18dd3df98:     	mov	x21, x0
+18dd3df9c:     	adrp	x8, 0x1e0161000 <_objc_msgSend$zoom+0x51feb8a0>
+18dd3dfa0:     	ldr	x8, [x8, #0x460]
+18dd3dfa4:     	ldr	x1, [x8]
+18dd3dfa8:     	mov	x2, x25
+18dd3dfac:     	bl	0x1900f8280 <_objc_msgSend$zoom+0x1f82b20>
+18dd3dfb0:     	adrp	x8, 0x1e0161000 <_objc_msgSend$zoom+0x51feb8a0>
+18dd3dfb4:     	ldr	x8, [x8, #0x468]
+18dd3dfb8:     	ldr	x1, [x8]
+18dd3dfbc:     	mov	x0, x21
+18dd3dfc0:     	str	x26, [sp, #0x40]
+18dd3dfc4:     	mov	x2, x26
+18dd3dfc8:     	ldr	x26, [sp, #0x48]
+18dd3dfcc:     	bl	0x1900f8280 <_objc_msgSend$zoom+0x1f82b20>
+18dd3dfd0:     	adrp	x8, 0x1e0161000 <_objc_msgSend$zoom+0x51feb8a0>
+18dd3dfd4:     	ldr	x8, [x8, #0x478]
+18dd3dfd8:     	ldr	x1, [x8]
+18dd3dfdc:     	mov	x0, x21
+18dd3dfe0:     	mov	x2, x26
+18dd3dfe4:     	bl	0x1900f8280 <_objc_msgSend$zoom+0x1f82b20>
+18dd3dfe8:     	fcmp	s12, #0.0
+18dd3dfec:     	b.gt	0x18dd3dffc <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x6ac>
+18dd3dff0:     	fmov	s0, #1.00000000
+18dd3dff4:     	fcmp	s13, s0
+18dd3dff8:     	b.pl	0x18dd3e0bc <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x76c>
+18dd3dffc:     	str	x25, [sp, #0x38]
+18dd3e000:     	str	s13, [sp, #0x160]
+18dd3e004:     	add	x2, sp, #0x160
+18dd3e008:     	mov	x0, #0x0                ; =0
+18dd3e00c:     	mov	w1, #0xc                ; =12
+18dd3e010:     	bl	0x1900f82b0 <_objc_msgSend$zoom+0x1f82b50>
+18dd3e014:     	mov	x26, x0
+18dd3e018:     	str	s12, [sp, #0x160]
+18dd3e01c:     	add	x2, sp, #0x160
+18dd3e020:     	mov	x0, #0x0                ; =0
+18dd3e024:     	mov	w1, #0xc                ; =12
+18dd3e028:     	bl	0x1900f82b0 <_objc_msgSend$zoom+0x1f82b50>
+18dd3e02c:     	str	x0, [sp, #0x28]
+18dd3e030:     	fcvtzs	s0, s11
+18dd3e034:     	str	s0, [sp, #0x160]
+18dd3e038:     	add	x2, sp, #0x160
+18dd3e03c:     	mov	x0, #0x0                ; =0
+18dd3e040:     	mov	w1, #0x9                ; =9
+18dd3e044:     	bl	0x1900f82b0 <_objc_msgSend$zoom+0x1f82b50>
+18dd3e048:     	mov	x25, x0
+18dd3e04c:     	adrp	x8, 0x1e0161000 <_objc_msgSend$zoom+0x51feb8a0>
+18dd3e050:     	ldr	x8, [x8]
+18dd3e054:     	ldr	x1, [x8]
+18dd3e058:     	mov	x0, x21
+18dd3e05c:     	str	x26, [sp, #0x30]
+18dd3e060:     	mov	x2, x26
+18dd3e064:     	ldr	x26, [sp, #0x28]
+18dd3e068:     	bl	0x1900f8280 <_objc_msgSend$zoom+0x1f82b20>
+18dd3e06c:     	adrp	x1, 0x1e2d1a000 <_xpc_uint64_get_value+0x1e2d1a000>
+18dd3e070:     	add	x1, x1, #0x340
+18dd3e074:     	mov	x0, x21
+18dd3e078:     	mov	x2, x25
+18dd3e07c:     	bl	0x1900f8280 <_objc_msgSend$zoom+0x1f82b20>
+18dd3e080:     	adrp	x1, 0x1e2d1a000 <_xpc_uint64_get_value+0x1e2d1a000>
+18dd3e084:     	add	x1, x1, #0x320
+18dd3e088:     	mov	x0, x21
+18dd3e08c:     	mov	x2, x26
+18dd3e090:     	bl	0x1900f8280 <_objc_msgSend$zoom+0x1f82b20>
+18dd3e094:     	cbz	x25, 0x18dd3e0a0 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x750>
+18dd3e098:     	mov	x0, x25
+18dd3e09c:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f82c10>
+18dd3e0a0:     	cbz	x26, 0x18dd3e0ac <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x75c>
+18dd3e0a4:     	mov	x0, x26
+18dd3e0a8:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f82c10>
+18dd3e0ac:     	ldp	x0, x25, [sp, #0x30]
+18dd3e0b0:     	ldr	x26, [sp, #0x48]
+18dd3e0b4:     	cbz	x0, 0x18dd3e0bc <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x76c>
+18dd3e0b8:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f82c10>
+18dd3e0bc:     	ldr	x0, [sp, #0x40]
+18dd3e0c0:     	cbz	x0, 0x18dd3e0c8 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x778>
+18dd3e0c4:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f82c10>
+18dd3e0c8:     	cbz	x26, 0x18dd3e0d4 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x784>
+18dd3e0cc:     	mov	x0, x26
+18dd3e0d0:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f82c10>
+18dd3e0d4:     	cbz	x25, 0x18dd3e0e0 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x790>
+18dd3e0d8:     	mov	x0, x25
+18dd3e0dc:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f82c10>
+18dd3e0e0:     	adrp	x8, 0x1e0160000 <_objc_msgSend$zoom+0x51fea8a0>
+18dd3e0e4:     	ldr	x8, [x8, #0xe78]
+18dd3e0e8:     	ldr	x1, [x8]
+18dd3e0ec:     	mov	x0, x24
+18dd3e0f0:     	mov	x2, x21
+18dd3e0f4:     	bl	0x1900f8280 <_objc_msgSend$zoom+0x1f82b20>
+18dd3e0f8:     	mov.16b	v14, v10
+18dd3e0fc:     	cbz	x21, 0x18dd3e12c <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x7dc>
+18dd3e100:     	mov	x0, x21
+18dd3e104:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f82c10>
+18dd3e108:     	b	0x18dd3e128 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x7d8>
+18dd3e10c:     	adrp	x8, 0x1e0160000 <_objc_msgSend$zoom+0x51fea8a0>
+18dd3e110:     	ldr	x8, [x8, #0xa0]
+18dd3e114:     	ldr	x2, [x8]
+18dd3e118:     	adrp	x1, 0x1e2d1a000 <_xpc_uint64_get_value+0x1e2d1a000>
+18dd3e11c:     	add	x1, x1, #0x2e0
+18dd3e120:     	mov	x0, x24
+18dd3e124:     	bl	0x1900f8280 <_objc_msgSend$zoom+0x1f82b20>
+18dd3e128:     	mov.16b	v14, v10
+18dd3e12c:     	cbz	w27, 0x18dd3e25c <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x90c>
+18dd3e130:     	mov	x0, x24
+18dd3e134:     	bl	0x190103100 <_objc_msgSend$zoom+0x1f8d9a0>
+18dd3e138:     	adrp	x2, 0x1e0160000 <_objc_msgSend$zoom+0x51fea8a0>
+18dd3e13c:     	ldr	x2, [x2, #0x628]
+18dd3e140:     	adrp	x3, 0x1e0160000 <_objc_msgSend$zoom+0x51fea8a0>
+18dd3e144:     	ldr	x3, [x3, #0x638]
+18dd3e148:     	mov	x0, #0x0                ; =0
+18dd3e14c:     	mov	x1, #0x0                ; =0
+18dd3e150:     	bl	0x1900f81f0 <_objc_msgSend$zoom+0x1f82a90>
+18dd3e154:     	mov	x26, x0
+18dd3e158:     	str	s14, [sp, #0x160]
+18dd3e15c:     	add	x2, sp, #0x160
+18dd3e160:     	mov	x0, #0x0                ; =0
+18dd3e164:     	mov	w1, #0xc                ; =12
+18dd3e168:     	bl	0x1900f82b0 <_objc_msgSend$zoom+0x1f82b50>
+18dd3e16c:     	mov	x27, x0
+18dd3e170:     	adrp	x8, 0x1e0161000 <_objc_msgSend$zoom+0x51feb8a0>
+18dd3e174:     	ldr	x8, [x8, #0x1a0]
+18dd3e178:     	ldr	x1, [x8]
+18dd3e17c:     	mov	x0, x26
+18dd3e180:     	mov	x2, x27
+18dd3e184:     	bl	0x1900f8280 <_objc_msgSend$zoom+0x1f82b20>
+18dd3e188:     	fcmp	s12, #0.0
+18dd3e18c:     	b.gt	0x18dd3e19c <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x84c>
+18dd3e190:     	fmov	s0, #1.00000000
+18dd3e194:     	fcmp	s13, s0
+18dd3e198:     	b.pl	0x18dd3e250 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x900>
+18dd3e19c:     	str	s13, [sp, #0x160]
+18dd3e1a0:     	add	x2, sp, #0x160
+18dd3e1a4:     	mov	x0, #0x0                ; =0
+18dd3e1a8:     	mov	w1, #0xc                ; =12
+18dd3e1ac:     	bl	0x1900f82b0 <_objc_msgSend$zoom+0x1f82b50>
+18dd3e1b0:     	mov	x25, x0
+18dd3e1b4:     	str	s12, [sp, #0x160]
+18dd3e1b8:     	add	x2, sp, #0x160
+18dd3e1bc:     	mov	x0, #0x0                ; =0
+18dd3e1c0:     	mov	w1, #0xc                ; =12
+18dd3e1c4:     	bl	0x1900f82b0 <_objc_msgSend$zoom+0x1f82b50>
+18dd3e1c8:     	str	x0, [sp, #0x40]
+18dd3e1cc:     	fcvtzs	s0, s11
+18dd3e1d0:     	str	s0, [sp, #0x160]
+18dd3e1d4:     	add	x2, sp, #0x160
+18dd3e1d8:     	mov	x0, #0x0                ; =0
+18dd3e1dc:     	mov	w1, #0x9                ; =9
+18dd3e1e0:     	bl	0x1900f82b0 <_objc_msgSend$zoom+0x1f82b50>
+18dd3e1e4:     	mov	x21, x0
+18dd3e1e8:     	adrp	x1, 0x1e2d1a000 <_xpc_uint64_get_value+0x1e2d1a000>
+18dd3e1ec:     	add	x1, x1, #0x300
+18dd3e1f0:     	mov	x0, x26
+18dd3e1f4:     	str	x25, [sp, #0x48]
+18dd3e1f8:     	mov	x2, x25
+18dd3e1fc:     	ldr	x25, [sp, #0x40]
+18dd3e200:     	bl	0x1900f8280 <_objc_msgSend$zoom+0x1f82b20>
+18dd3e204:     	adrp	x1, 0x1e2d1a000 <_xpc_uint64_get_value+0x1e2d1a000>
+18dd3e208:     	add	x1, x1, #0x320
+18dd3e20c:     	mov	x0, x26
+18dd3e210:     	mov	x2, x25
+18dd3e214:     	bl	0x1900f8280 <_objc_msgSend$zoom+0x1f82b20>
+18dd3e218:     	adrp	x1, 0x1e2d1a000 <_xpc_uint64_get_value+0x1e2d1a000>
+18dd3e21c:     	add	x1, x1, #0x340
+18dd3e220:     	mov	x0, x26
+18dd3e224:     	mov	x2, x21
+18dd3e228:     	bl	0x1900f8280 <_objc_msgSend$zoom+0x1f82b20>
+18dd3e22c:     	cbz	x21, 0x18dd3e238 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x8e8>
+18dd3e230:     	mov	x0, x21
+18dd3e234:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f82c10>
+18dd3e238:     	cbz	x25, 0x18dd3e244 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x8f4>
+18dd3e23c:     	mov	x0, x25
+18dd3e240:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f82c10>
+18dd3e244:     	ldr	x0, [sp, #0x48]
+18dd3e248:     	cbz	x0, 0x18dd3e250 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x900>
+18dd3e24c:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f82c10>
+18dd3e250:     	adrp	x8, 0x1e0160000 <_objc_msgSend$zoom+0x51fea8a0>
+18dd3e254:     	ldr	x8, [x8, #0xe68]
+18dd3e258:     	b	0x18dd3e398 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xa48>
+18dd3e25c:     	ldr	w8, [sp, #0x6c]
+18dd3e260:     	cbz	w8, 0x18dd3e3c0 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xa70>
+18dd3e264:     	mov	x0, x24
+18dd3e268:     	bl	0x190103100 <_objc_msgSend$zoom+0x1f8d9a0>
+18dd3e26c:     	adrp	x2, 0x1e0160000 <_objc_msgSend$zoom+0x51fea8a0>
+18dd3e270:     	ldr	x2, [x2, #0x628]
+18dd3e274:     	adrp	x3, 0x1e0160000 <_objc_msgSend$zoom+0x51fea8a0>
+18dd3e278:     	ldr	x3, [x3, #0x638]
+18dd3e27c:     	mov	x0, #0x0                ; =0
+18dd3e280:     	mov	x1, #0x0                ; =0
+18dd3e284:     	bl	0x1900f81f0 <_objc_msgSend$zoom+0x1f82a90>
+18dd3e288:     	mov	x26, x0
+18dd3e28c:     	str	s14, [sp, #0x160]
+18dd3e290:     	add	x2, sp, #0x160
+18dd3e294:     	mov	x0, #0x0                ; =0
+18dd3e298:     	mov	w1, #0xc                ; =12
+18dd3e29c:     	bl	0x1900f82b0 <_objc_msgSend$zoom+0x1f82b50>
+18dd3e2a0:     	mov	x27, x0
+18dd3e2a4:     	adrp	x8, 0x1e0161000 <_objc_msgSend$zoom+0x51feb8a0>
+18dd3e2a8:     	ldr	x8, [x8, #0x1f8]
+18dd3e2ac:     	ldr	x1, [x8]
+18dd3e2b0:     	mov	x0, x26
+18dd3e2b4:     	mov	x2, x27
+18dd3e2b8:     	bl	0x1900f8280 <_objc_msgSend$zoom+0x1f82b20>
+18dd3e2bc:     	fcmp	s12, #0.0
+18dd3e2c0:     	b.gt	0x18dd3e2d0 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x980>
+18dd3e2c4:     	fmov	s0, #1.00000000
+18dd3e2c8:     	fcmp	s13, s0
+18dd3e2cc:     	b.pl	0x18dd3e390 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xa40>
+18dd3e2d0:     	str	s13, [sp, #0x160]
+18dd3e2d4:     	add	x2, sp, #0x160
+18dd3e2d8:     	mov	x0, #0x0                ; =0
+18dd3e2dc:     	mov	w1, #0xc                ; =12
+18dd3e2e0:     	bl	0x1900f82b0 <_objc_msgSend$zoom+0x1f82b50>
+18dd3e2e4:     	mov	x21, x0
+18dd3e2e8:     	str	s12, [sp, #0x160]
+18dd3e2ec:     	add	x2, sp, #0x160
+18dd3e2f0:     	mov	x0, #0x0                ; =0
+18dd3e2f4:     	mov	w1, #0xc                ; =12
+18dd3e2f8:     	bl	0x1900f82b0 <_objc_msgSend$zoom+0x1f82b50>
+18dd3e2fc:     	str	x0, [sp, #0x40]
+18dd3e300:     	fcvtzs	s0, s11
+18dd3e304:     	str	s0, [sp, #0x160]
+18dd3e308:     	add	x2, sp, #0x160
+18dd3e30c:     	mov	x0, #0x0                ; =0
+18dd3e310:     	mov	w1, #0x9                ; =9
+18dd3e314:     	bl	0x1900f82b0 <_objc_msgSend$zoom+0x1f82b50>
+18dd3e318:     	mov	x25, x0
+18dd3e31c:     	adrp	x8, 0x1e0161000 <_objc_msgSend$zoom+0x51feb8a0>
+18dd3e320:     	ldr	x8, [x8]
+18dd3e324:     	ldr	x1, [x8]
+18dd3e328:     	mov	x0, x26
+18dd3e32c:     	str	x21, [sp, #0x48]
+18dd3e330:     	mov	x2, x21
+18dd3e334:     	ldr	x21, [sp, #0x40]
+18dd3e338:     	bl	0x1900f8280 <_objc_msgSend$zoom+0x1f82b20>
+18dd3e33c:     	adrp	x8, 0x1e0160000 <_objc_msgSend$zoom+0x51fea8a0>
+18dd3e340:     	ldr	x8, [x8, #0xfe8]
+18dd3e344:     	ldr	x1, [x8]
+18dd3e348:     	mov	x0, x26
+18dd3e34c:     	mov	x2, x21
+18dd3e350:     	bl	0x1900f8280 <_objc_msgSend$zoom+0x1f82b20>
+18dd3e354:     	adrp	x8, 0x1e0160000 <_objc_msgSend$zoom+0x51fea8a0>
+18dd3e358:     	ldr	x8, [x8, #0xff8]
+18dd3e35c:     	ldr	x1, [x8]
+18dd3e360:     	mov	x0, x26
+18dd3e364:     	mov	x2, x25
+18dd3e368:     	bl	0x1900f8280 <_objc_msgSend$zoom+0x1f82b20>
+18dd3e36c:     	cbz	x25, 0x18dd3e378 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xa28>
+18dd3e370:     	mov	x0, x25
+18dd3e374:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f82c10>
+18dd3e378:     	cbz	x21, 0x18dd3e384 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xa34>
+18dd3e37c:     	mov	x0, x21
+18dd3e380:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f82c10>
+18dd3e384:     	ldr	x0, [sp, #0x48]
+18dd3e388:     	cbz	x0, 0x18dd3e390 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xa40>
+18dd3e38c:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f82c10>
+18dd3e390:     	adrp	x8, 0x1e0160000 <_objc_msgSend$zoom+0x51fea8a0>
+18dd3e394:     	ldr	x8, [x8, #0xe70]
+18dd3e398:     	ldr	x1, [x8]
+18dd3e39c:     	mov	x0, x24
+18dd3e3a0:     	mov	x2, x26
+18dd3e3a4:     	bl	0x1900f8280 <_objc_msgSend$zoom+0x1f82b20>
+18dd3e3a8:     	cbz	x27, 0x18dd3e3b4 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xa64>
+18dd3e3ac:     	mov	x0, x27
+18dd3e3b0:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f82c10>
+18dd3e3b4:     	cbz	x26, 0x18dd3e3c0 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xa70>
+18dd3e3b8:     	mov	x0, x26
+18dd3e3bc:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f82c10>
+18dd3e3c0:     	ldr	x0, [sp, #0x50]
+18dd3e3c4:     	cbz	x0, 0x18dd3e3cc <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xa7c>
+18dd3e3c8:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f82c10>
+18dd3e3cc:     	add	x0, sp, #0xd8
+18dd3e3d0:     	mov	x1, x24
+18dd3e3d4:     	bl	0x18dd25cec <__ZN1X5CFRefIPK9__CFArrayEaSES3_>
+18dd3e3d8:     	cbz	x24, 0x18dd3e3e4 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xa94>
+18dd3e3dc:     	mov	x0, x24
+18dd3e3e0:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f82c10>
+18dd3e3e4:     	ldr	x24, [sp, #0xd8]
+18dd3e3e8:     	stp	xzr, xzr, [sp, #0x10]
+18dd3e3ec:     	mov	w21, #0x1               ; =1
+18dd3e3f0:     	stp	x19, x21, [sp]
+18dd3e3f4:     	mov	x0, x24
+18dd3e3f8:     	mov	x1, x20
+18dd3e3fc:     	mov	w2, #0x0                ; =0
+18dd3e400:     	mov	w3, #0x0                ; =0
+18dd3e404:     	bl	0x19011c0f0 <_objc_msgSend$zoom+0x1fa6990>
+18dd3e408:     	mov	x26, x0
+18dd3e40c:     	cmp	x0, #0x0
+18dd3e410:     	ldr	w8, [sp, #0x6c]
+18dd3e414:     	eor	w8, w8, #0x1
+18dd3e418:     	csinc	w8, w8, wzr, ne
+18dd3e41c:     	tbnz	w8, #0x0, 0x18dd3e448 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xaf8>
+18dd3e420:     	str	xzr, [sp, #0x170]
+18dd3e424:     	add	x8, sp, #0x6a
+18dd3e428:     	stur	xzr, [x8, #0xff]
+18dd3e42c:     	adrp	x8, 0x18e112000 <_hash.asso_values+0x994>
+18dd3e430:     	ldr	d0, [x8, #0x5a8]
+18dd3e434:     	str	d0, [sp, #0x160]
+18dd3e438:     	strb	w21, [sp, #0x168]
+18dd3e43c:     	add	x1, sp, #0x160
+18dd3e440:     	mov	x0, x26
+18dd3e444:     	bl	0x19011c100 <_objc_msgSend$zoom+0x1fa69a0>
+18dd3e448:     	adrp	x27, 0x1ed934000 <__ZL8timebase+0x8>
+18dd3e44c:     	ldrb	w8, [x27, #0x622]
+18dd3e450:     	cmp	w8, #0x1
+18dd3e454:     	b.eq	0x18dd3e800 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xeb0>
+18dd3e458:     	cbz	x26, 0x18dd3e584 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xc34>
+18dd3e45c:     	ldr	w8, [sp, #0x58]
+18dd3e460:     	cmp	w8, #0x0
+18dd3e464:     	cset	w21, eq
+18dd3e468:     	mov	x0, x19
+18dd3e46c:     	bl	0x190104090 <_objc_msgSend$zoom+0x1f8e930>
+18dd3e470:     	mov	w8, #0x5                ; =5
+18dd3e474:     	strb	wzr, [sp, #0xbf]
+18dd3e478:     	ldp	w10, w9, [x23, #0x5c]
+18dd3e47c:     	cmp	w9, #0x18
+18dd3e480:     	cset	w3, eq
+18dd3e484:     	cmp	w10, #0xe
+18dd3e488:     	cinc	w8, w8, eq
+18dd3e48c:     	mov	w9, #0x1                ; =1
+18dd3e490:     	cinc	w9, w9, eq
+18dd3e494:     	cmp	w0, #0x0
+18dd3e498:     	csel	w4, w9, w8, eq
+18dd3e49c:     	ldrb	w8, [x23, #0x50]
+18dd3e4a0:     	bic	w9, w21, w28
+18dd3e4a4:     	mov	w10, #0x2               ; =2
+18dd3e4a8:     	cmp	w8, #0x0
+18dd3e4ac:     	csel	w2, w10, w9, ne
+18dd3e4b0:     	ldr	w1, [x23, #0x30]
+18dd3e4b4:     	ldp	s1, s2, [x23, #0x48]
+18dd3e4b8:     	ldr	s3, [x23, #0x44]
+18dd3e4bc:     	add	x6, sp, #0xbf
+18dd3e4c0:     	mov	x0, x26
+18dd3e4c4:     	mov	x5, x22
+18dd3e4c8:     	mov.16b	v0, v10
+18dd3e4cc:     	mov.16b	v4, v8
+18dd3e4d0:     	bl	0x18dfe39f0 <__ZN2CA12ColorProgram7Program13color_programEPK21CGColorConversionInfoP12CGColorSpacei28CGColorConversionIterateTypebijfffffRb>
+18dd3e4d4:     	mov	x25, x0
+18dd3e4d8:     	ldrb	w8, [sp, #0xbf]
+18dd3e4dc:     	cmp	w8, #0x1
+18dd3e4e0:     	ldr	x28, [sp, #0x60]
+18dd3e4e4:     	b.ne	0x18dd3e574 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xc24>
+18dd3e4e8:     	adrp	x27, 0x1eb5fd000 <__ZZ15CAViewGetTypeIDE4type>
+18dd3e4ec:     	ldr	x8, [x27, #0x8f8]
+18dd3e4f0:     	cmn	x8, #0x1
+18dd3e4f4:     	b.ne	0x18dd3ea3c <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x10ec>
+18dd3e4f8:     	adrp	x28, 0x1eb5fd000 <__ZZ15CAViewGetTypeIDE4type>
+18dd3e4fc:     	ldr	x21, [x28, #0x900]
+18dd3e500:     	mov	x0, x21
+18dd3e504:     	mov	w1, #0x10               ; =16
+18dd3e508:     	bl	0x1900fa0c0 <_objc_msgSend$zoom+0x1f84960>
+18dd3e50c:     	cbnz	w0, 0x18dd3e738 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xde8>
+18dd3e510:     	movi.2d	v0, #0000000000000000
+18dd3e514:     	stp	q0, q0, [sp, #0x1c0]
+18dd3e518:     	stp	q0, q0, [sp, #0x1a0]
+18dd3e51c:     	stp	q0, q0, [sp, #0x180]
+18dd3e520:     	stp	q0, q0, [sp, #0x160]
+18dd3e524:     	stp	q0, q0, [sp, #0x140]
+18dd3e528:     	stp	q0, q0, [sp, #0x120]
+18dd3e52c:     	stp	q0, q0, [sp, #0x100]
+18dd3e530:     	stp	q0, q0, [sp, #0xe0]
+18dd3e534:     	add	x1, sp, #0x160
+18dd3e538:     	mov	x0, x20
+18dd3e53c:     	bl	0x18e0de4b8 <_CA_CGColorSpaceGetCString>
+18dd3e540:     	add	x1, sp, #0xe0
+18dd3e544:     	mov	x0, x19
+18dd3e548:     	bl	0x18e0de4b8 <_CA_CGColorSpaceGetCString>
+18dd3e54c:     	ldr	x8, [x27, #0x8f8]
+18dd3e550:     	cmn	x8, #0x1
+18dd3e554:     	b.ne	0x18dd3ea54 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x1104>
+18dd3e558:     	ldr	x27, [x28, #0x900]
+18dd3e55c:     	mov	x0, x27
+18dd3e560:     	mov	w1, #0x10               ; =16
+18dd3e564:     	bl	0x1900fa0c0 <_objc_msgSend$zoom+0x1f84960>
+18dd3e568:     	cbnz	w0, 0x18dd3e764 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xe14>
+18dd3e56c:     	ldr	x28, [sp, #0x60]
+18dd3e570:     	adrp	x27, 0x1ed934000 <__ZL8timebase+0x8>
+18dd3e574:     	mov	x0, x26
+18dd3e578:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f82c10>
+18dd3e57c:     	cbnz	x25, 0x18dd3e594 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xc44>
+18dd3e580:     	b	0x18dd3e6c4 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xd74>
+18dd3e584:     	bl	0x18dfe71dc <__ZN2CA12ColorProgram7Program12null_programEv>
+18dd3e588:     	mov	x25, x0
+18dd3e58c:     	ldr	x28, [sp, #0x60]
+18dd3e590:     	cbz	x25, 0x18dd3e6c4 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xd74>
+18dd3e594:     	ldr	w8, [x23, #0x34]
+18dd3e598:     	add	w8, w8, #0x1
+18dd3e59c:     	str	w8, [x23, #0x34]
+18dd3e5a0:     	str	w8, [x25, #0x8]
+18dd3e5a4:     	mov	x0, x20
+18dd3e5a8:     	bl	0x190104120 <_objc_msgSend$zoom+0x1f8e9c0>
+18dd3e5ac:     	str	x0, [x25, #0x10]
+18dd3e5b0:     	mov	x0, x19
+18dd3e5b4:     	bl	0x190104120 <_objc_msgSend$zoom+0x1f8e9c0>
+18dd3e5b8:     	str	x0, [x25, #0x18]
+18dd3e5bc:     	str	w22, [x25, #0x60]
+18dd3e5c0:     	str	wzr, [x25, #0x20]
+18dd3e5c4:     	ldr	w8, [x23, #0x30]
+18dd3e5c8:     	str	w8, [x25, #0x64]
+18dd3e5cc:     	stp	s9, s8, [x25, #0x70]
+18dd3e5d0:     	ldr	w8, [x23, #0x64]
+18dd3e5d4:     	str	w8, [x25, #0x68]
+18dd3e5d8:     	ldr	x1, [x23, #0x28]
+18dd3e5dc:     	cbz	x1, 0x18dd3e5ec <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xc9c>
+18dd3e5e0:     	mov	x0, #0x0                ; =0
+18dd3e5e4:     	bl	0x1900f81e0 <_objc_msgSend$zoom+0x1f82a80>
+18dd3e5e8:     	str	x0, [x25, #0x58]
+18dd3e5ec:     	ldrb	w8, [sp, #0xd1]
+18dd3e5f0:     	cmp	w8, #0x1
+18dd3e5f4:     	b.ne	0x18dd3e614 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xcc4>
+18dd3e5f8:     	adrp	x8, 0x1eb5fd000 <__ZZ15CAViewGetTypeIDE4type>
+18dd3e5fc:     	ldr	x8, [x8, #0x908]
+18dd3e600:     	cmn	x8, #0x1
+18dd3e604:     	b.ne	0x18dd3ea6c <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x111c>
+18dd3e608:     	adrp	x8, 0x1eb5fd000 <__ZZ15CAViewGetTypeIDE4type>
+18dd3e60c:     	ldrb	w8, [x8, #0x910]
+18dd3e610:     	tbz	w8, #0x0, 0x18dd3e678 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xd28>
+18dd3e614:     	ldr	x8, [x23, #0x18]
+18dd3e618:     	str	x8, [x25]
+18dd3e61c:     	ldr	w8, [sp, #0x5c]
+18dd3e620:     	tbnz	w8, #0x0, 0x18dd3e698 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xd48>
+18dd3e624:     	str	x25, [x23, #0x18]
+18dd3e628:     	ldrb	w8, [x27, #0x622]
+18dd3e62c:     	cmp	w8, #0x1
+18dd3e630:     	b.ne	0x18dd3e698 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xd48>
+18dd3e634:     	adrp	x8, 0x1eb5fd000 <__ZZ15CAViewGetTypeIDE4type>
+18dd3e638:     	ldr	x8, [x8, #0x8f8]
+18dd3e63c:     	cmn	x8, #0x1
+18dd3e640:     	b.ne	0x18dd3eb28 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x11d8>
+18dd3e644:     	adrp	x8, 0x1eb5fd000 <__ZZ15CAViewGetTypeIDE4type>
+18dd3e648:     	ldr	x21, [x8, #0x900]
+18dd3e64c:     	mov	x0, x21
+18dd3e650:     	mov	w1, #0x0                ; =0
+18dd3e654:     	bl	0x1900fa0c0 <_objc_msgSend$zoom+0x1f84960>
+18dd3e658:     	ldr	x28, [sp, #0x60]
+18dd3e65c:     	cbz	w0, 0x18dd3e698 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xd48>
+18dd3e660:     	strh	wzr, [sp, #0x160]
+18dd3e664:     	adrp	x0, 0x18dce9000 <_xpc_uint64_get_value+0x18dce9000>
+18dd3e668:     	add	x0, x0, #0x0
+18dd3e66c:     	adrp	x3, 0x18e154000 <_xpc_uint64_get_value+0x18e154000>
+18dd3e670:     	add	x3, x3, #0x64e
+18dd3e674:     	b	0x18dd3eac4 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x1174>
+18dd3e678:     	ldr	x8, [x23, #0x20]
+18dd3e67c:     	str	x8, [x25]
+18dd3e680:     	ldr	w8, [sp, #0x5c]
+18dd3e684:     	tbnz	w8, #0x0, 0x18dd3e698 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xd48>
+18dd3e688:     	str	x25, [x23, #0x20]
+18dd3e68c:     	ldrb	w8, [x27, #0x622]
+18dd3e690:     	cmp	w8, #0x1
+18dd3e694:     	b.eq	0x18dd3ea84 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x1134>
+18dd3e698:     	ldr	w9, [x25, #0x64]
+18dd3e69c:     	ldr	w8, [x25, #0x24]
+18dd3e6a0:     	cmp	w9, #0x5
+18dd3e6a4:     	b.eq	0x18dd3e6b0 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xd60>
+18dd3e6a8:     	tbz	w22, #0x0, 0x18dd3e6b8 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xd68>
+18dd3e6ac:     	cbz	w8, 0x18dd3e6b8 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xd68>
+18dd3e6b0:     	orr	w8, w8, #0x80000000
+18dd3e6b4:     	str	w8, [x25, #0x24]
+18dd3e6b8:     	ldrb	w8, [x27, #0x622]
+18dd3e6bc:     	cmp	w8, #0x1
+18dd3e6c0:     	b.eq	0x18dd3e8a4 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xf54>
+18dd3e6c4:     	cbz	x28, 0x18dd3e6d0 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xd80>
+18dd3e6c8:     	mov	x0, x28
+18dd3e6cc:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f82c10>
+18dd3e6d0:     	ldr	x0, [sp, #0xc8]
+18dd3e6d4:     	cbz	x0, 0x18dd3e6dc <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xd8c>
+18dd3e6d8:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f82c10>
+18dd3e6dc:     	cbz	x24, 0x18dd3e6e8 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xd98>
+18dd3e6e0:     	mov	x0, x24
+18dd3e6e4:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f82c10>
+18dd3e6e8:     	ldur	x8, [x29, #-0xa0]
+18dd3e6ec:     	adrp	x9, 0x1e01c8000 <_objc_msgSend$zoom+0x520528a0>
+18dd3e6f0:     	ldr	x9, [x9, #0x8a8]
+18dd3e6f4:     	ldr	x9, [x9]
+18dd3e6f8:     	cmp	x9, x8
+18dd3e6fc:     	b.ne	0x18dd3eadc <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x118c>
+18dd3e700:     	mov	x0, x25
+18dd3e704:     	add	sp, sp, #0x1, lsl #12   ; =0x1000
+18dd3e708:     	add	sp, sp, #0x170
+18dd3e70c:     	ldp	x29, x30, [sp, #0x90]
+18dd3e710:     	ldp	x20, x19, [sp, #0x80]
+18dd3e714:     	ldp	x22, x21, [sp, #0x70]
+18dd3e718:     	ldp	x24, x23, [sp, #0x60]
+18dd3e71c:     	ldp	x26, x25, [sp, #0x50]
+18dd3e720:     	ldp	x28, x27, [sp, #0x40]
+18dd3e724:     	ldp	d9, d8, [sp, #0x30]
+18dd3e728:     	ldp	d11, d10, [sp, #0x20]
+18dd3e72c:     	ldp	d13, d12, [sp, #0x10]
+18dd3e730:     	ldp	d15, d14, [sp], #0xa0
+18dd3e734:     	retab
+18dd3e738:     	strh	wzr, [sp, #0x160]
+18dd3e73c:     	adrp	x0, 0x18dce9000 <_xpc_uint64_get_value+0x18dce9000>
+18dd3e740:     	add	x0, x0, #0x0
+18dd3e744:     	adrp	x3, 0x18e154000 <_xpc_uint64_get_value+0x18e154000>
+18dd3e748:     	add	x3, x3, #0x5ed
+18dd3e74c:     	add	x4, sp, #0x160
+18dd3e750:     	mov	x1, x21
+18dd3e754:     	mov	w2, #0x10               ; =16
+18dd3e758:     	mov	w5, #0x2                ; =2
+18dd3e75c:     	bl	0x1900f9b50 <_objc_msgSend$zoom+0x1f843f0>
+18dd3e760:     	b	0x18dd3e510 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xbc0>
+18dd3e764:     	mov	x0, x19
+18dd3e768:     	bl	0x190104140 <_objc_msgSend$zoom+0x1f8e9e0>
+18dd3e76c:     	adrp	x8, 0x18e111000 <_stringpool_contents+0x298c>
+18dd3e770:     	ldr	d0, [x8, #0xa80]
+18dd3e774:     	str	s0, [sp, #0x70]
+18dd3e778:     	add	x8, sp, #0x160
+18dd3e77c:     	stur	x8, [sp, #0x74]
+18dd3e780:     	mov	w8, #0x820              ; =2080
+18dd3e784:     	strh	w8, [sp, #0x7c]
+18dd3e788:     	add	x8, sp, #0xe0
+18dd3e78c:     	stur	x8, [sp, #0x7e]
+18dd3e790:     	mov	w8, #0x400              ; =1024
+18dd3e794:     	strh	w8, [sp, #0x86]
+18dd3e798:     	str	w0, [sp, #0x88]
+18dd3e79c:     	adrp	x0, 0x18dce9000 <_xpc_uint64_get_value+0x18dce9000>
+18dd3e7a0:     	add	x0, x0, #0x0
+18dd3e7a4:     	adrp	x3, 0x18e154000 <_xpc_uint64_get_value+0x18e154000>
+18dd3e7a8:     	add	x3, x3, #0x611
+18dd3e7ac:     	add	x4, sp, #0x70
+18dd3e7b0:     	mov	x1, x27
+18dd3e7b4:     	mov	w2, #0x10               ; =16
+18dd3e7b8:     	mov	w5, #0x1c               ; =28
+18dd3e7bc:     	bl	0x1900f9b50 <_objc_msgSend$zoom+0x1f843f0>
+18dd3e7c0:     	b	0x18dd3e56c <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xc1c>
+18dd3e7c4:     	adrp	x0, 0x1ed934000 <__ZL8timebase+0x8>
+18dd3e7c8:     	add	x0, x0, #0x420
+18dd3e7cc:     	adrp	x16, 0x18dd06000 <__ZN2CA5Layer12map_geometryEP7CALayerS2_PFvPvRKNS_4Mat4IdEEES9_S3_+0x9c>
+18dd3e7d0:     	add	x16, x16, #0xedc
+18dd3e7d4:     	paciza	x16
+18dd3e7d8:     	mov	x2, x16
+18dd3e7dc:     	mov	x1, #0x0                ; =0
+18dd3e7e0:     	bl	0x19010f8b0 <_objc_msgSend$zoom+0x1f9a150>
+18dd3e7e4:     	b	0x18dd3dc1c <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x2cc>
+18dd3e7e8:     	adrp	x0, 0x1ed92e000 <__ZZL9vfd_tablevE9vfd_table+0x70>
+18dd3e7ec:     	add	x0, x0, #0x5b8
+18dd3e7f0:     	adrp	x1, 0x1e2cfc000 <__ZTVN2CA6Render18MatchMoveAnimationE+0xb8>
+18dd3e7f4:     	add	x1, x1, #0x2a0
+18dd3e7f8:     	bl	0x19010c420 <_objc_msgSend$zoom+0x1f96cc0>
+18dd3e7fc:     	b	0x18dd3dda8 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x458>
+18dd3e800:     	mov	x0, x24
+18dd3e804:     	bl	0x190103060 <_objc_msgSend$zoom+0x1f8d900>
+18dd3e808:     	mov	x25, x0
+18dd3e80c:     	add	x0, sp, #0x160
+18dd3e810:     	mov	w1, #0x1000             ; =4096
+18dd3e814:     	bl	0x1900f9c30 <_objc_msgSend$zoom+0x1f844d0>
+18dd3e818:     	cbz	x25, 0x18dd3e458 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xb08>
+18dd3e81c:     	adrp	x8, 0x1eb5fd000 <__ZZ15CAViewGetTypeIDE4type>
+18dd3e820:     	ldr	x8, [x8, #0x8f8]
+18dd3e824:     	cmn	x8, #0x1
+18dd3e828:     	b.ne	0x18dd3eae0 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x1190>
+18dd3e82c:     	adrp	x8, 0x1eb5fd000 <__ZZ15CAViewGetTypeIDE4type>
+18dd3e830:     	ldr	x27, [x8, #0x900]
+18dd3e834:     	mov	x0, x27
+18dd3e838:     	mov	w1, #0x0                ; =0
+18dd3e83c:     	bl	0x1900fa0c0 <_objc_msgSend$zoom+0x1f84960>
+18dd3e840:     	cbz	w0, 0x18dd3e894 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xf44>
+18dd3e844:     	add	x1, sp, #0x160
+18dd3e848:     	mov	x0, x25
+18dd3e84c:     	mov	w2, #0x1000             ; =4096
+18dd3e850:     	bl	0x18dd23f6c <_CA_CFStringGetCString>
+18dd3e854:     	adrp	x8, 0x18e111000 <_stringpool_contents+0x298c>
+18dd3e858:     	ldr	d0, [x8, #0xb10]
+18dd3e85c:     	str	s0, [sp, #0xe0]
+18dd3e860:     	stur	x26, [sp, #0xe4]
+18dd3e864:     	mov	w8, #0x820              ; =2080
+18dd3e868:     	strh	w8, [sp, #0xec]
+18dd3e86c:     	stur	x0, [sp, #0xee]
+18dd3e870:     	adrp	x0, 0x18dce9000 <_xpc_uint64_get_value+0x18dce9000>
+18dd3e874:     	add	x0, x0, #0x0
+18dd3e878:     	adrp	x3, 0x18e154000 <_xpc_uint64_get_value+0x18e154000>
+18dd3e87c:     	add	x3, x3, #0x5c7
+18dd3e880:     	add	x4, sp, #0xe0
+18dd3e884:     	mov	x1, x27
+18dd3e888:     	mov	w2, #0x0                ; =0
+18dd3e88c:     	mov	w5, #0x16               ; =22
+18dd3e890:     	bl	0x1900f9b70 <_objc_msgSend$zoom+0x1f84410>
+18dd3e894:     	mov	x0, x25
+18dd3e898:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f82c10>
+18dd3e89c:     	adrp	x27, 0x1ed934000 <__ZL8timebase+0x8>
+18dd3e8a0:     	b	0x18dd3e458 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xb08>
+18dd3e8a4:     	movi.2d	v0, #0000000000000000
+18dd3e8a8:     	stp	q0, q0, [sp, #0x1c0]
+18dd3e8ac:     	stp	q0, q0, [sp, #0x1a0]
+18dd3e8b0:     	stp	q0, q0, [sp, #0x180]
+18dd3e8b4:     	stp	q0, q0, [sp, #0x160]
+18dd3e8b8:     	stp	q0, q0, [sp, #0x140]
+18dd3e8bc:     	stp	q0, q0, [sp, #0x120]
+18dd3e8c0:     	stp	q0, q0, [sp, #0x100]
+18dd3e8c4:     	stp	q0, q0, [sp, #0xe0]
+18dd3e8c8:     	add	x1, sp, #0x160
+18dd3e8cc:     	mov	x0, x20
+18dd3e8d0:     	bl	0x18e0de4b8 <_CA_CGColorSpaceGetCString>
+18dd3e8d4:     	add	x1, sp, #0xe0
+18dd3e8d8:     	mov	x0, x19
+18dd3e8dc:     	bl	0x18e0de4b8 <_CA_CGColorSpaceGetCString>
+18dd3e8e0:     	mov	x0, x20
+18dd3e8e4:     	bl	0x190104150 <_objc_msgSend$zoom+0x1f8e9f0>
+18dd3e8e8:     	adrp	x8, 0x1eb5fd000 <__ZZ15CAViewGetTypeIDE4type>
+18dd3e8ec:     	ldr	x8, [x8, #0x8f8]
+18dd3e8f0:     	cmn	x8, #0x1
+18dd3e8f4:     	cbz	w0, 0x18dd3e9bc <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x106c>
+18dd3e8f8:     	b.ne	0x18dd3eaf8 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x11a8>
+18dd3e8fc:     	adrp	x8, 0x1eb5fd000 <__ZZ15CAViewGetTypeIDE4type>
+18dd3e900:     	ldr	x20, [x8, #0x900]
+18dd3e904:     	mov	x0, x20
+18dd3e908:     	mov	w1, #0x0                ; =0
+18dd3e90c:     	bl	0x1900fa0c0 <_objc_msgSend$zoom+0x1f84960>
+18dd3e910:     	cbz	w0, 0x18dd3e6c4 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xd74>
+18dd3e914:     	mov	x0, x19
+18dd3e918:     	bl	0x190104140 <_objc_msgSend$zoom+0x1f8e9e0>
+18dd3e91c:     	adrp	x8, 0x18e112000 <_hash.asso_values+0x994>
+18dd3e920:     	ldr	d0, [x8, #0x5b0]
+18dd3e924:     	ldrb	w8, [sp, #0xd0]
+18dd3e928:     	ldr	w9, [x25, #0x60]
+18dd3e92c:     	ubfx	w10, w9, #5, #1
+18dd3e930:     	ldr	s1, [x25, #0x6c]
+18dd3e934:     	fcvt	d1, s1
+18dd3e938:     	ldr	s2, [x25, #0x74]
+18dd3e93c:     	fcvt	d2, s2
+18dd3e940:     	ubfx	w9, w9, #6, #1
+18dd3e944:     	str	s0, [sp, #0x70]
+18dd3e948:     	add	x11, sp, #0x160
+18dd3e94c:     	stur	x11, [sp, #0x74]
+18dd3e950:     	mov	w11, #0x820             ; =2080
+18dd3e954:     	strh	w11, [sp, #0x7c]
+18dd3e958:     	add	x11, sp, #0xe0
+18dd3e95c:     	stur	x11, [sp, #0x7e]
+18dd3e960:     	mov	w11, #0x400             ; =1024
+18dd3e964:     	strh	w11, [sp, #0x86]
+18dd3e968:     	str	w0, [sp, #0x88]
+18dd3e96c:     	strh	w11, [sp, #0x8c]
+18dd3e970:     	stur	w8, [sp, #0x8e]
+18dd3e974:     	strh	w11, [sp, #0x92]
+18dd3e978:     	str	w10, [sp, #0x94]
+18dd3e97c:     	mov	w8, #0x800              ; =2048
+18dd3e980:     	strh	w8, [sp, #0x98]
+18dd3e984:     	stur	d1, [sp, #0x9a]
+18dd3e988:     	strh	w8, [sp, #0xa2]
+18dd3e98c:     	stur	d2, [sp, #0xa4]
+18dd3e990:     	strh	w11, [sp, #0xac]
+18dd3e994:     	stur	w9, [sp, #0xae]
+18dd3e998:     	adrp	x0, 0x18dce9000 <_xpc_uint64_get_value+0x18dce9000>
+18dd3e99c:     	add	x0, x0, #0x0
+18dd3e9a0:     	adrp	x3, 0x18e154000 <_xpc_uint64_get_value+0x18e154000>
+18dd3e9a4:     	add	x3, x3, #0x66c
+18dd3e9a8:     	add	x4, sp, #0x70
+18dd3e9ac:     	mov	x1, x20
+18dd3e9b0:     	mov	w2, #0x0                ; =0
+18dd3e9b4:     	mov	w5, #0x42               ; =66
+18dd3e9b8:     	b	0x18dd3ea1c <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x10cc>
+18dd3e9bc:     	b.ne	0x18dd3eb10 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x11c0>
+18dd3e9c0:     	adrp	x8, 0x1eb5fd000 <__ZZ15CAViewGetTypeIDE4type>
+18dd3e9c4:     	ldr	x19, [x8, #0x900]
+18dd3e9c8:     	mov	x0, x19
+18dd3e9cc:     	mov	w1, #0x0                ; =0
+18dd3e9d0:     	bl	0x1900fa0c0 <_objc_msgSend$zoom+0x1f84960>
+18dd3e9d4:     	cbz	w0, 0x18dd3e6c4 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xd74>
+18dd3e9d8:     	adrp	x8, 0x18e111000 <_stringpool_contents+0x298c>
+18dd3e9dc:     	ldr	d0, [x8, #0x8d0]
+18dd3e9e0:     	str	s0, [sp, #0x70]
+18dd3e9e4:     	add	x8, sp, #0x160
+18dd3e9e8:     	stur	x8, [sp, #0x74]
+18dd3e9ec:     	mov	w8, #0x820              ; =2080
+18dd3e9f0:     	strh	w8, [sp, #0x7c]
+18dd3e9f4:     	add	x8, sp, #0xe0
+18dd3e9f8:     	stur	x8, [sp, #0x7e]
+18dd3e9fc:     	adrp	x0, 0x18dce9000 <_xpc_uint64_get_value+0x18dce9000>
+18dd3ea00:     	add	x0, x0, #0x0
+18dd3ea04:     	adrp	x3, 0x18e154000 <_xpc_uint64_get_value+0x18e154000>
+18dd3ea08:     	add	x3, x3, #0x6e3
+18dd3ea0c:     	add	x4, sp, #0x70
+18dd3ea10:     	mov	x1, x19
+18dd3ea14:     	mov	w2, #0x0                ; =0
+18dd3ea18:     	mov	w5, #0x16               ; =22
+18dd3ea1c:     	bl	0x1900f9b70 <_objc_msgSend$zoom+0x1f84410>
+18dd3ea20:     	b	0x18dd3e6c4 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xd74>
+18dd3ea24:     	adrp	x0, 0x1eb5fd000 <__ZZ15CAViewGetTypeIDE4type>
+18dd3ea28:     	add	x0, x0, #0x908
+18dd3ea2c:     	adrp	x1, 0x1e2d05000 <___block_literal_global.13.9996+0x18>
+18dd3ea30:     	add	x1, x1, #0xf30
+18dd3ea34:     	bl	0x19010c420 <_objc_msgSend$zoom+0x1f96cc0>
+18dd3ea38:     	b	0x18dd3dc5c <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x30c>
+18dd3ea3c:     	adrp	x0, 0x1eb5fd000 <__ZZ15CAViewGetTypeIDE4type>
+18dd3ea40:     	add	x0, x0, #0x8f8
+18dd3ea44:     	adrp	x1, 0x1e2d05000 <___block_literal_global.13.9996+0x18>
+18dd3ea48:     	add	x1, x1, #0xe78
+18dd3ea4c:     	bl	0x19010c420 <_objc_msgSend$zoom+0x1f96cc0>
+18dd3ea50:     	b	0x18dd3e4f8 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xba8>
+18dd3ea54:     	adrp	x0, 0x1eb5fd000 <__ZZ15CAViewGetTypeIDE4type>
+18dd3ea58:     	add	x0, x0, #0x8f8
+18dd3ea5c:     	adrp	x1, 0x1e2d05000 <___block_literal_global.13.9996+0x18>
+18dd3ea60:     	add	x1, x1, #0xe78
+18dd3ea64:     	bl	0x19010c420 <_objc_msgSend$zoom+0x1f96cc0>
+18dd3ea68:     	b	0x18dd3e558 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xc08>
+18dd3ea6c:     	adrp	x0, 0x1eb5fd000 <__ZZ15CAViewGetTypeIDE4type>
+18dd3ea70:     	add	x0, x0, #0x908
+18dd3ea74:     	adrp	x1, 0x1e2d05000 <___block_literal_global.13.9996+0x18>
+18dd3ea78:     	add	x1, x1, #0xf30
+18dd3ea7c:     	bl	0x19010c420 <_objc_msgSend$zoom+0x1f96cc0>
+18dd3ea80:     	b	0x18dd3e608 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xcb8>
+18dd3ea84:     	adrp	x8, 0x1eb5fd000 <__ZZ15CAViewGetTypeIDE4type>
+18dd3ea88:     	ldr	x8, [x8, #0x8f8]
+18dd3ea8c:     	cmn	x8, #0x1
+18dd3ea90:     	b.ne	0x18dd3eb40 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x11f0>
+18dd3ea94:     	adrp	x8, 0x1eb5fd000 <__ZZ15CAViewGetTypeIDE4type>
+18dd3ea98:     	ldr	x21, [x8, #0x900]
+18dd3ea9c:     	mov	x0, x21
+18dd3eaa0:     	mov	w1, #0x0                ; =0
+18dd3eaa4:     	bl	0x1900fa0c0 <_objc_msgSend$zoom+0x1f84960>
+18dd3eaa8:     	ldr	x28, [sp, #0x60]
+18dd3eaac:     	cbz	w0, 0x18dd3e698 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xd48>
+18dd3eab0:     	strh	wzr, [sp, #0x160]
+18dd3eab4:     	adrp	x0, 0x18dce9000 <_xpc_uint64_get_value+0x18dce9000>
+18dd3eab8:     	add	x0, x0, #0x0
+18dd3eabc:     	adrp	x3, 0x18e154000 <_xpc_uint64_get_value+0x18e154000>
+18dd3eac0:     	add	x3, x3, #0x62f
+18dd3eac4:     	add	x4, sp, #0x160
+18dd3eac8:     	mov	x1, x21
+18dd3eacc:     	mov	w2, #0x0                ; =0
+18dd3ead0:     	mov	w5, #0x2                ; =2
+18dd3ead4:     	bl	0x1900f9b70 <_objc_msgSend$zoom+0x1f84410>
+18dd3ead8:     	b	0x18dd3e698 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xd48>
+18dd3eadc:     	bl	0x1900f9ac0 <_objc_msgSend$zoom+0x1f84360>
+18dd3eae0:     	adrp	x0, 0x1eb5fd000 <__ZZ15CAViewGetTypeIDE4type>
+18dd3eae4:     	add	x0, x0, #0x8f8
+18dd3eae8:     	adrp	x1, 0x1e2d05000 <___block_literal_global.13.9996+0x18>
+18dd3eaec:     	add	x1, x1, #0xe78
+18dd3eaf0:     	bl	0x19010c420 <_objc_msgSend$zoom+0x1f96cc0>
+18dd3eaf4:     	b	0x18dd3e82c <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xedc>
+18dd3eaf8:     	adrp	x0, 0x1eb5fd000 <__ZZ15CAViewGetTypeIDE4type>
+18dd3eafc:     	add	x0, x0, #0x8f8
+18dd3eb00:     	adrp	x1, 0x1e2d05000 <___block_literal_global.13.9996+0x18>
+18dd3eb04:     	add	x1, x1, #0xe78
+18dd3eb08:     	bl	0x19010c420 <_objc_msgSend$zoom+0x1f96cc0>
+18dd3eb0c:     	b	0x18dd3e8fc <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xfac>
+18dd3eb10:     	adrp	x0, 0x1eb5fd000 <__ZZ15CAViewGetTypeIDE4type>
+18dd3eb14:     	add	x0, x0, #0x8f8
+18dd3eb18:     	adrp	x1, 0x1e2d05000 <___block_literal_global.13.9996+0x18>
+18dd3eb1c:     	add	x1, x1, #0xe78
+18dd3eb20:     	bl	0x19010c420 <_objc_msgSend$zoom+0x1f96cc0>
+18dd3eb24:     	b	0x18dd3e9c0 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x1070>
+18dd3eb28:     	adrp	x0, 0x1eb5fd000 <__ZZ15CAViewGetTypeIDE4type>
+18dd3eb2c:     	add	x0, x0, #0x8f8
+18dd3eb30:     	adrp	x1, 0x1e2d05000 <___block_literal_global.13.9996+0x18>
+18dd3eb34:     	add	x1, x1, #0xe78
+18dd3eb38:     	bl	0x19010c420 <_objc_msgSend$zoom+0x1f96cc0>
+18dd3eb3c:     	b	0x18dd3e644 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xcf4>
+18dd3eb40:     	adrp	x0, 0x1eb5fd000 <__ZZ15CAViewGetTypeIDE4type>
+18dd3eb44:     	add	x0, x0, #0x8f8
+18dd3eb48:     	adrp	x1, 0x1e2d05000 <___block_literal_global.13.9996+0x18>
+18dd3eb4c:     	add	x1, x1, #0xe78
+18dd3eb50:     	bl	0x19010c420 <_objc_msgSend$zoom+0x1f96cc0>
+18dd3eb54:     	b	0x18dd3ea94 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x1144>
+
+== 26B118 disassembly (extracted Binaries/QuartzCore) ==
+000000018dd42950 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent>:
+18dd42950:     	pacibsp
+18dd42954:     	stp	d15, d14, [sp, #-0xa0]!
+18dd42958:     	stp	d13, d12, [sp, #0x10]
+18dd4295c:     	stp	d11, d10, [sp, #0x20]
+18dd42960:     	stp	d9, d8, [sp, #0x30]
+18dd42964:     	stp	x28, x27, [sp, #0x40]
+18dd42968:     	stp	x26, x25, [sp, #0x50]
+18dd4296c:     	stp	x24, x23, [sp, #0x60]
+18dd42970:     	stp	x22, x21, [sp, #0x70]
+18dd42974:     	stp	x20, x19, [sp, #0x80]
+18dd42978:     	stp	x29, x30, [sp, #0x90]
+18dd4297c:     	add	x29, sp, #0x90
+18dd42980:     	mov	w9, #0x1170             ; =4464
+18dd42984:     	adrp	x17, 0x1e2118000 <_xpc_uint64_get_value+0x1e2118000>
+18dd42988:     	add	x17, x17, #0xbb0
+18dd4298c:     	ldr	x16, [x17]
+18dd42990:     	blraa	x16, x17
+18dd42994:     	sub	sp, sp, #0x1, lsl #12   ; =0x1000
+18dd42998:     	sub	sp, sp, #0x170
+18dd4299c:     	mov	x22, x2
+18dd429a0:     	mov	x20, x1
+18dd429a4:     	mov	x23, x0
+18dd429a8:     	adrp	x8, 0x1e01c4000 <_objc_msgSend$zoom+0x52049820>
+18dd429ac:     	ldr	x8, [x8, #0x920]
+18dd429b0:     	ldr	x8, [x8]
+18dd429b4:     	stur	x8, [x29, #-0xa0]
+18dd429b8:     	ldr	x19, [x0, #0x8]
+18dd429bc:     	mov	x0, x1
+18dd429c0:     	bl	0x1901040a0 <_objc_msgSend$zoom+0x1f898c0>
+18dd429c4:     	cmp	w0, #0x2
+18dd429c8:     	b.ne	0x18dd429d8 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x88>
+18dd429cc:     	mov	x0, x20
+18dd429d0:     	bl	0x18dd43b58 <_CAGetReconciledColorSpace>
+18dd429d4:     	mov	x20, x0
+18dd429d8:     	stp	xzr, xzr, [sp, #0xd0]
+18dd429dc:     	add	x25, sp, #0xc0
+18dd429e0:     	stp	xzr, xzr, [sp, #0xc0]
+18dd429e4:     	mov	x0, x20
+18dd429e8:     	bl	0x1901040f0 <_objc_msgSend$zoom+0x1f89910>
+18dd429ec:     	mov	x21, x0
+18dd429f0:     	strb	w0, [sp, #0xd5]
+18dd429f4:     	mov	x0, x20
+18dd429f8:     	bl	0x190104100 <_objc_msgSend$zoom+0x1f89920>
+18dd429fc:     	mov	x24, x0
+18dd42a00:     	strb	w0, [sp, #0xd6]
+18dd42a04:     	mov	x0, x20
+18dd42a08:     	bl	0x190104150 <_objc_msgSend$zoom+0x1f89970>
+18dd42a0c:     	ands	w8, w22, #0x30
+18dd42a10:     	cset	w9, ne
+18dd42a14:     	cmp	w8, #0x10
+18dd42a18:     	cset	w8, eq
+18dd42a1c:     	strb	w0, [sp, #0xd7]
+18dd42a20:     	strb	w9, [sp, #0xd0]
+18dd42a24:     	strb	w8, [sp, #0xd1]
+18dd42a28:     	tbnz	w22, #0x9, 0x18dd42a34 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xe4>
+18dd42a2c:     	mov	w8, #0x0                ; =0
+18dd42a30:     	b	0x18dd42a3c <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xec>
+18dd42a34:     	orr	w8, w21, w24
+18dd42a38:     	orr	w8, w8, w0
+18dd42a3c:     	and	w8, w8, #0x1
+18dd42a40:     	strb	w8, [sp, #0xd2]
+18dd42a44:     	ldr	w8, [x23, #0x64]
+18dd42a48:     	str	w8, [sp, #0xc0]
+18dd42a4c:     	ldr	x1, [x23, #0x28]
+18dd42a50:     	add	x0, x25, #0x8
+18dd42a54:     	bl	0x18dd2acec <__ZN1X5CFRefIPK9__CFArrayEaSES3_>
+18dd42a58:     	mov	w27, #0x0               ; =0
+18dd42a5c:     	ldrb	w21, [sp, #0xd5]
+18dd42a60:     	ldrb	w26, [sp, #0xd6]
+18dd42a64:     	orr	w25, w21, w26
+18dd42a68:     	tbz	w22, #0x8, 0x18dd42a90 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x140>
+18dd42a6c:     	tbz	w25, #0x0, 0x18dd42a90 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x140>
+18dd42a70:     	mov	x0, x20
+18dd42a74:     	bl	0x190119b10 <_objc_msgSend$zoom+0x1f9f330>
+18dd42a78:     	cbz	w0, 0x18dd42a8c <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x13c>
+18dd42a7c:     	ldr	x8, [sp, #0xc8]
+18dd42a80:     	cmp	x8, #0x0
+18dd42a84:     	cset	w27, eq
+18dd42a88:     	b	0x18dd42a90 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x140>
+18dd42a8c:     	mov	w27, #0x0               ; =0
+18dd42a90:     	strb	w27, [sp, #0xd3]
+18dd42a94:     	cmp	w22, #0x800
+18dd42a98:     	cset	w8, lo
+18dd42a9c:     	b.lo	0x18dd42ad0 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x180>
+18dd42aa0:     	eor	w9, w25, #0x1
+18dd42aa4:     	tbnz	w9, #0x0, 0x18dd42ad0 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x180>
+18dd42aa8:     	mov	x0, x20
+18dd42aac:     	bl	0x19011c170 <_objc_msgSend$zoom+0x1fa1990>
+18dd42ab0:     	tbz	w0, #0x0, 0x18dd42ae8 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x198>
+18dd42ab4:     	ldr	x8, [sp, #0xc8]
+18dd42ab8:     	cmp	x8, #0x0
+18dd42abc:     	cset	w9, eq
+18dd42ac0:     	strb	w9, [sp, #0xd4]
+18dd42ac4:     	cbz	x8, 0x18dd42af4 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x1a4>
+18dd42ac8:     	str	wzr, [sp, #0x6c]
+18dd42acc:     	b	0x18dd42b04 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x1b4>
+18dd42ad0:     	str	wzr, [sp, #0x6c]
+18dd42ad4:     	mov	w24, #0x0               ; =0
+18dd42ad8:     	strb	wzr, [sp, #0xd4]
+18dd42adc:     	and	w8, w8, w25
+18dd42ae0:     	cbnz	w8, 0x18dd42b04 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x1b4>
+18dd42ae4:     	b	0x18dd42b10 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x1c0>
+18dd42ae8:     	str	wzr, [sp, #0x6c]
+18dd42aec:     	strb	wzr, [sp, #0xd4]
+18dd42af0:     	b	0x18dd42b04 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x1b4>
+18dd42af4:     	mov	w27, #0x0               ; =0
+18dd42af8:     	mov	w8, #0x1                ; =1
+18dd42afc:     	str	w8, [sp, #0x6c]
+18dd42b00:     	strb	wzr, [sp, #0xd3]
+18dd42b04:     	ldr	w8, [x23, #0x58]
+18dd42b08:     	cmp	w8, #0x2
+18dd42b0c:     	cset	w24, eq
+18dd42b10:     	ldrb	w25, [sp, #0xd2]
+18dd42b14:     	cmp	w25, #0x1
+18dd42b18:     	b.ne	0x18dd42b30 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x1e0>
+18dd42b1c:     	mov	x0, x19
+18dd42b20:     	bl	0x190104010 <_objc_msgSend$zoom+0x1f89830>
+18dd42b24:     	mov	x28, x0
+18dd42b28:     	mov	x19, x0
+18dd42b2c:     	b	0x18dd42b34 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x1e4>
+18dd42b30:     	mov	x28, #0x0               ; =0
+18dd42b34:     	mov	x0, x20
+18dd42b38:     	bl	0x1901040b0 <_objc_msgSend$zoom+0x1f898d0>
+18dd42b3c:     	cmp	x0, #0x4
+18dd42b40:     	b.eq	0x18dd42b7c <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x22c>
+18dd42b44:     	cmp	x0, #0x3
+18dd42b48:     	b.eq	0x18dd42b68 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x218>
+18dd42b4c:     	cmp	x0, #0x1
+18dd42b50:     	b.ne	0x18dd42b90 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x240>
+18dd42b54:     	ldr	w8, [x23, #0x30]
+18dd42b58:     	cmp	w8, #0x100
+18dd42b5c:     	b.eq	0x18dd42b90 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x240>
+18dd42b60:     	mov	w8, #0x100              ; =256
+18dd42b64:     	b	0x18dd42b8c <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x23c>
+18dd42b68:     	ldr	w8, [x23, #0x30]
+18dd42b6c:     	cmp	w8, #0x20
+18dd42b70:     	b.eq	0x18dd42b90 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x240>
+18dd42b74:     	mov	w8, #0x20               ; =32
+18dd42b78:     	b	0x18dd42b8c <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x23c>
+18dd42b7c:     	ldr	w8, [x23, #0x30]
+18dd42b80:     	cmp	w8, #0x5
+18dd42b84:     	b.eq	0x18dd42b90 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x240>
+18dd42b88:     	mov	w8, #0x5                ; =5
+18dd42b8c:     	str	w8, [x23, #0x30]
+18dd42b90:     	tbz	w25, #0x0, 0x18dd42ba0 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x250>
+18dd42b94:     	mov	w8, #0x434b0000         ; =1128988672
+18dd42b98:     	fmov	s9, w8
+18dd42b9c:     	b	0x18dd42bd0 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x280>
+18dd42ba0:     	cmp	w21, #0x0
+18dd42ba4:     	mov	w8, #0x434b0000         ; =1128988672
+18dd42ba8:     	fmov	s0, w8
+18dd42bac:     	mov	w8, #0x42c80000         ; =1120403456
+18dd42bb0:     	fmov	s1, w8
+18dd42bb4:     	fcsel	s9, s1, s0, ne
+18dd42bb8:     	tbz	w22, #0x6, 0x18dd42bd0 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x280>
+18dd42bbc:     	cbz	w21, 0x18dd42bd0 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x280>
+18dd42bc0:     	ldr	s0, [x23, #0x40]
+18dd42bc4:     	fmov	s1, w8
+18dd42bc8:     	fcmp	s0, #0.0
+18dd42bcc:     	fcsel	s9, s1, s0, le
+18dd42bd0:     	adrp	x8, 0x18e118000 <_hash.asso_values+0x1914>
+18dd42bd4:     	mov.16b	v8, v9
+18dd42bd8:     	tbnz	w22, #0x5, 0x18dd42bfc <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x2ac>
+18dd42bdc:     	and	w9, w26, #0xff
+18dd42be0:     	orr	w10, w9, w21
+18dd42be4:     	ldrb	w11, [sp, #0xd7]
+18dd42be8:     	orr	w10, w10, w11
+18dd42bec:     	tbz	w10, #0x0, 0x18dd42c9c <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x34c>
+18dd42bf0:     	cbz	w25, 0x18dd42c9c <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x34c>
+18dd42bf4:     	ldr	s0, [x23, #0x38]
+18dd42bf8:     	fmul	s8, s0, s9
+18dd42bfc:     	ldr	s0, [x23, #0x3c]
+18dd42c00:     	fcmp	s0, #0.0
+18dd42c04:     	ldr	s1, [x8, #0xa34]
+18dd42c08:     	fcsel	s10, s0, s1, ne
+18dd42c0c:     	adrp	x8, 0x1ed93c000 <__ZL8timebase+0x8>
+18dd42c10:     	ldr	x8, [x8, #0x420]
+18dd42c14:     	cmn	x8, #0x1
+18dd42c18:     	b.ne	0x18dd437c4 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xe74>
+18dd42c1c:     	adrp	x8, 0x1ed93c000 <__ZL8timebase+0x8>
+18dd42c20:     	ldr	s0, [x8, #0x3a8]
+18dd42c24:     	fdiv	s1, s0, s9
+18dd42c28:     	fcmp	s0, #0.0
+18dd42c2c:     	fcsel	s9, s1, s10, ne
+18dd42c30:     	adrp	x8, 0x1ed93c000 <__ZL8timebase+0x8>
+18dd42c34:     	ldrb	w8, [x8, #0x621]
+18dd42c38:     	str	w8, [sp, #0x5c]
+18dd42c3c:     	tbnz	w8, #0x0, 0x18dd42d70 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x420>
+18dd42c40:     	ldrb	w8, [sp, #0xd1]
+18dd42c44:     	cmp	w8, #0x1
+18dd42c48:     	b.ne	0x18dd42c68 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x318>
+18dd42c4c:     	adrp	x8, 0x1eb601000 <__ZZ20get_setters_for_typeIN2CA6Render15SpringAnimationEERKDavE15spring_anim_map+0x10>
+18dd42c50:     	ldr	x8, [x8, #0xb08]
+18dd42c54:     	cmn	x8, #0x1
+18dd42c58:     	b.ne	0x18dd43a24 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x10d4>
+18dd42c5c:     	adrp	x8, 0x1eb601000 <__ZZ20get_setters_for_typeIN2CA6Render15SpringAnimationEERKDavE15spring_anim_map+0x10>
+18dd42c60:     	ldrb	w8, [x8, #0xb10]
+18dd42c64:     	tbz	w8, #0x0, 0x18dd42d38 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x3e8>
+18dd42c68:     	add	x1, x23, #0x18
+18dd42c6c:     	add	x5, sp, #0xc0
+18dd42c70:     	mov	x0, x23
+18dd42c74:     	mov	x2, x20
+18dd42c78:     	mov	x3, x19
+18dd42c7c:     	mov	x4, x22
+18dd42c80:     	mov.16b	v0, v8
+18dd42c84:     	mov.16b	v1, v9
+18dd42c88:     	bl	0x18dfec29c <__ZN2CA12ColorProgram5Cache12find_programEPPNS0_7ProgramEP12CGColorSpaceS6_j22CGColorRenderingIntentffRKNS0_15CPLookupOptionsE>
+18dd42c8c:     	cbz	w0, 0x18dd42d70 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x420>
+18dd42c90:     	mov	x24, #0x0               ; =0
+18dd42c94:     	ldur	x25, [x23, #0x18]
+18dd42c98:     	b	0x18dd42d68 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x418>
+18dd42c9c:     	tbnz	w22, #0x6, 0x18dd42cf4 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x3a4>
+18dd42ca0:     	tbnz	w9, #0x0, 0x18dd42cf4 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x3a4>
+18dd42ca4:     	mov.16b	v8, v9
+18dd42ca8:     	cbz	w21, 0x18dd42bfc <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x2ac>
+18dd42cac:     	ldr	s0, [x23, #0x38]
+18dd42cb0:     	fcvt	d1, s0
+18dd42cb4:     	adrp	x9, 0x18e117000 <_hash.asso_values+0x914>
+18dd42cb8:     	ldr	d2, [x9, #0x610]
+18dd42cbc:     	fcmp	d1, d2
+18dd42cc0:     	ldr	s1, [x8, #0xa34]
+18dd42cc4:     	fcsel	s0, s0, s1, mi
+18dd42cc8:     	str	s0, [x23, #0x38]
+18dd42ccc:     	fmov	s1, #-1.00000000
+18dd42cd0:     	fadd	s0, s0, s1
+18dd42cd4:     	fcvt	d0, s0
+18dd42cd8:     	mov	x9, #0x4059000000000000 ; =4636737291354636288
+18dd42cdc:     	fmov	d1, x9
+18dd42ce0:     	adrp	x9, 0x18e117000 <_hash.asso_values+0x914>
+18dd42ce4:     	ldr	d2, [x9, #0x618]
+18dd42ce8:     	fmadd	d0, d0, d2, d1
+18dd42cec:     	fcvt	s8, d0
+18dd42cf0:     	b	0x18dd42bfc <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x2ac>
+18dd42cf4:     	ldr	s0, [x23, #0x38]
+18dd42cf8:     	fmul	s8, s0, s9
+18dd42cfc:     	fcvt	d0, s8
+18dd42d00:     	adrp	x10, 0x18e117000 <_hash.asso_values+0x914>
+18dd42d04:     	ldr	d1, [x10, #0x620]
+18dd42d08:     	fcmp	d0, d1
+18dd42d0c:     	cset	w10, le
+18dd42d10:     	orn	w9, w10, w9
+18dd42d14:     	ldr	w10, [sp, #0x6c]
+18dd42d18:     	orr	w10, w27, w10
+18dd42d1c:     	orr	w9, w9, w10
+18dd42d20:     	tbnz	w9, #0x0, 0x18dd42bfc <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x2ac>
+18dd42d24:     	adrp	x9, 0x18e118000 <_hash.asso_values+0x1914>
+18dd42d28:     	ldr	s8, [x9, #0xbcc]
+18dd42d2c:     	fdiv	s0, s8, s9
+18dd42d30:     	str	s0, [x23, #0x38]
+18dd42d34:     	b	0x18dd42bfc <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x2ac>
+18dd42d38:     	add	x1, x23, #0x20
+18dd42d3c:     	add	x5, sp, #0xc0
+18dd42d40:     	mov	x0, x23
+18dd42d44:     	mov	x2, x20
+18dd42d48:     	mov	x3, x19
+18dd42d4c:     	mov	x4, x22
+18dd42d50:     	mov.16b	v0, v8
+18dd42d54:     	mov.16b	v1, v9
+18dd42d58:     	bl	0x18dfec29c <__ZN2CA12ColorProgram5Cache12find_programEPPNS0_7ProgramEP12CGColorSpaceS6_j22CGColorRenderingIntentffRKNS0_15CPLookupOptionsE>
+18dd42d5c:     	cbz	w0, 0x18dd42d70 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x420>
+18dd42d60:     	mov	x24, #0x0               ; =0
+18dd42d64:     	ldur	x25, [x23, #0x20]
+18dd42d68:     	adrp	x27, 0x1ed93c000 <__ZL8timebase+0x8>
+18dd42d6c:     	b	0x18dd436b8 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xd68>
+18dd42d70:     	str	x28, [sp, #0x60]
+18dd42d74:     	and	w8, w22, #0x400
+18dd42d78:     	orr	w10, w24, w8
+18dd42d7c:     	ubfx	w8, w22, #3, #1
+18dd42d80:     	mov	w9, #0x2                ; =2
+18dd42d84:     	bfxil	w9, w22, #3, #1
+18dd42d88:     	str	w10, [sp, #0x58]
+18dd42d8c:     	cmp	w10, #0x0
+18dd42d90:     	csel	w24, w9, w8, ne
+18dd42d94:     	ldrb	w28, [sp, #0xd0]
+18dd42d98:     	adrp	x8, 0x1ed936000 <__ZZL9vfd_tablevE9vfd_table+0x70>
+18dd42d9c:     	ldr	x8, [x8, #0x5b8]
+18dd42da0:     	cmn	x8, #0x1
+18dd42da4:     	b.ne	0x18dd437e8 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xe98>
+18dd42da8:     	cmp	w28, #0x0
+18dd42dac:     	mov	w8, #0x4                ; =4
+18dd42db0:     	csel	x8, x8, x24, ne
+18dd42db4:     	adrp	x9, 0x1ed936000 <__ZZL9vfd_tablevE9vfd_table+0x70>
+18dd42db8:     	add	x9, x9, #0x580
+18dd42dbc:     	ldr	x1, [x9, x8, lsl #3]
+18dd42dc0:     	add	x0, sp, #0xd8
+18dd42dc4:     	bl	0x18dd2acec <__ZN1X5CFRefIPK9__CFArrayEaSES3_>
+18dd42dc8:     	fmov	s0, #1.00000000
+18dd42dcc:     	fmov	s1, #1.00000000
+18dd42dd0:     	tbnz	w22, #0x5, 0x18dd42dd8 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x488>
+18dd42dd4:     	ldr	s1, [x23, #0x38]
+18dd42dd8:     	fcmp	s1, #0.0
+18dd42ddc:     	fcsel	s2, s9, s0, ls
+18dd42de0:     	fcmp	s1, s0
+18dd42de4:     	fcsel	s10, s2, s1, mi
+18dd42de8:     	ldp	s12, s13, [x23, #0x48]
+18dd42dec:     	ldr	s11, [x23, #0x44]
+18dd42df0:     	tbnz	w28, #0x0, 0x18dd42df8 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x4a8>
+18dd42df4:     	cbz	w21, 0x18dd433e4 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xa94>
+18dd42df8:     	ldr	x2, [sp, #0xd8]
+18dd42dfc:     	mov	x0, #0x0                ; =0
+18dd42e00:     	mov	x1, #0x0                ; =0
+18dd42e04:     	bl	0x1900f8200 <_objc_msgSend$zoom+0x1f7da20>
+18dd42e08:     	mov	x24, x0
+18dd42e0c:     	cbz	w28, 0x18dd433cc <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xa7c>
+18dd42e10:     	str	s8, [sp, #0x160]
+18dd42e14:     	add	x2, sp, #0x160
+18dd42e18:     	mov	x0, #0x0                ; =0
+18dd42e1c:     	mov	w1, #0xc                ; =12
+18dd42e20:     	bl	0x1900f82b0 <_objc_msgSend$zoom+0x1f7dad0>
+18dd42e24:     	mov	x2, x0
+18dd42e28:     	adrp	x1, 0x1e2d11000 <_xpc_uint64_get_value+0x1e2d11000>
+18dd42e2c:     	add	x1, x1, #0xeb0
+18dd42e30:     	mov	x0, x24
+18dd42e34:     	str	x2, [sp, #0x50]
+18dd42e38:     	bl	0x1900f8280 <_objc_msgSend$zoom+0x1f7daa0>
+18dd42e3c:     	ldr	x1, [sp, #0xc8]
+18dd42e40:     	cbz	x1, 0x18dd42f20 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x5d0>
+18dd42e44:     	adrp	x8, 0x18e118000 <_hash.asso_values+0x1914>
+18dd42e48:     	ldr	s0, [x8, #0xbd0]
+18dd42e4c:     	fadd	s0, s9, s0
+18dd42e50:     	fcmp	s0, #0.0
+18dd42e54:     	movi.2d	v1, #0000000000000000
+18dd42e58:     	fcsel	s1, s1, s0, mi
+18dd42e5c:     	fcmp	s10, s0
+18dd42e60:     	fcsel	s14, s1, s10, gt
+18dd42e64:     	ldr	w0, [sp, #0xc0]
+18dd42e68:     	bl	0x19011c1d0 <_objc_msgSend$zoom+0x1fa19f0>
+18dd42e6c:     	mov	x26, x0
+18dd42e70:     	adrp	x1, 0x1e2d11000 <_xpc_uint64_get_value+0x1e2d11000>
+18dd42e74:     	add	x1, x1, #0xed0
+18dd42e78:     	mov	x0, x24
+18dd42e7c:     	mov	x2, x26
+18dd42e80:     	bl	0x1900f8280 <_objc_msgSend$zoom+0x1f7daa0>
+18dd42e84:     	adrp	x8, 0x1e015c000 <_objc_msgSend$zoom+0x51fe1820>
+18dd42e88:     	ldr	x8, [x8, #0xc0]
+18dd42e8c:     	ldr	x2, [x8]
+18dd42e90:     	adrp	x1, 0x1e2d11000 <_xpc_uint64_get_value+0x1e2d11000>
+18dd42e94:     	add	x1, x1, #0xef0
+18dd42e98:     	mov	x0, x24
+18dd42e9c:     	bl	0x1900f8280 <_objc_msgSend$zoom+0x1f7daa0>
+18dd42ea0:     	str	s9, [sp, #0x160]
+18dd42ea4:     	add	x2, sp, #0x160
+18dd42ea8:     	mov	x0, #0x0                ; =0
+18dd42eac:     	mov	w1, #0xc                ; =12
+18dd42eb0:     	bl	0x1900f82b0 <_objc_msgSend$zoom+0x1f7dad0>
+18dd42eb4:     	mov	x25, x0
+18dd42eb8:     	str	s14, [sp, #0x160]
+18dd42ebc:     	add	x2, sp, #0x160
+18dd42ec0:     	mov	x0, #0x0                ; =0
+18dd42ec4:     	mov	w1, #0xc                ; =12
+18dd42ec8:     	bl	0x1900f82b0 <_objc_msgSend$zoom+0x1f7dad0>
+18dd42ecc:     	mov	x21, x0
+18dd42ed0:     	adrp	x1, 0x1e2d11000 <_xpc_uint64_get_value+0x1e2d11000>
+18dd42ed4:     	add	x1, x1, #0xf10
+18dd42ed8:     	mov	x0, x24
+18dd42edc:     	mov	x2, x25
+18dd42ee0:     	bl	0x1900f8280 <_objc_msgSend$zoom+0x1f7daa0>
+18dd42ee4:     	adrp	x1, 0x1e2d11000 <_xpc_uint64_get_value+0x1e2d11000>
+18dd42ee8:     	add	x1, x1, #0xf30
+18dd42eec:     	mov	x0, x24
+18dd42ef0:     	mov	x2, x21
+18dd42ef4:     	bl	0x1900f8280 <_objc_msgSend$zoom+0x1f7daa0>
+18dd42ef8:     	cbz	x21, 0x18dd42f04 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x5b4>
+18dd42efc:     	mov	x0, x21
+18dd42f00:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f7db90>
+18dd42f04:     	cbz	x25, 0x18dd42f10 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x5c0>
+18dd42f08:     	mov	x0, x25
+18dd42f0c:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f7db90>
+18dd42f10:     	cbz	x26, 0x18dd4312c <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x7dc>
+18dd42f14:     	mov	x0, x26
+18dd42f18:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f7db90>
+18dd42f1c:     	b	0x18dd4312c <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x7dc>
+18dd42f20:     	cbz	w25, 0x18dd4310c <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x7bc>
+18dd42f24:     	str	s10, [sp, #0x160]
+18dd42f28:     	add	x2, sp, #0x160
+18dd42f2c:     	mov	x0, #0x0                ; =0
+18dd42f30:     	mov	w1, #0xc                ; =12
+18dd42f34:     	bl	0x1900f82b0 <_objc_msgSend$zoom+0x1f7dad0>
+18dd42f38:     	mov	x25, x0
+18dd42f3c:     	mov	w8, #0x40000000         ; =1073741824
+18dd42f40:     	str	w8, [sp, #0x160]
+18dd42f44:     	add	x2, sp, #0x160
+18dd42f48:     	mov	x0, #0x0                ; =0
+18dd42f4c:     	mov	w1, #0xc                ; =12
+18dd42f50:     	bl	0x1900f82b0 <_objc_msgSend$zoom+0x1f7dad0>
+18dd42f54:     	str	x0, [sp, #0x48]
+18dd42f58:     	mov	w8, #0x434b0000         ; =1128988672
+18dd42f5c:     	fmov	s0, w8
+18dd42f60:     	fmul	s0, s9, s0
+18dd42f64:     	str	s0, [sp, #0x160]
+18dd42f68:     	add	x2, sp, #0x160
+18dd42f6c:     	mov	x0, #0x0                ; =0
+18dd42f70:     	mov	w1, #0xc                ; =12
+18dd42f74:     	bl	0x1900f82b0 <_objc_msgSend$zoom+0x1f7dad0>
+18dd42f78:     	mov	x26, x0
+18dd42f7c:     	adrp	x2, 0x1e015c000 <_objc_msgSend$zoom+0x51fe1820>
+18dd42f80:     	ldr	x2, [x2, #0x638]
+18dd42f84:     	adrp	x3, 0x1e015c000 <_objc_msgSend$zoom+0x51fe1820>
+18dd42f88:     	ldr	x3, [x3, #0x650]
+18dd42f8c:     	mov	x0, #0x0                ; =0
+18dd42f90:     	mov	w1, #0x6                ; =6
+18dd42f94:     	bl	0x1900f81f0 <_objc_msgSend$zoom+0x1f7da10>
+18dd42f98:     	mov	x21, x0
+18dd42f9c:     	adrp	x8, 0x1e015d000 <_objc_msgSend$zoom+0x51fe2820>
+18dd42fa0:     	ldr	x8, [x8, #0x478]
+18dd42fa4:     	ldr	x1, [x8]
+18dd42fa8:     	mov	x2, x25
+18dd42fac:     	bl	0x1900f8280 <_objc_msgSend$zoom+0x1f7daa0>
+18dd42fb0:     	adrp	x8, 0x1e015d000 <_objc_msgSend$zoom+0x51fe2820>
+18dd42fb4:     	ldr	x8, [x8, #0x480]
+18dd42fb8:     	ldr	x1, [x8]
+18dd42fbc:     	mov	x0, x21
+18dd42fc0:     	str	x26, [sp, #0x40]
+18dd42fc4:     	mov	x2, x26
+18dd42fc8:     	ldr	x26, [sp, #0x48]
+18dd42fcc:     	bl	0x1900f8280 <_objc_msgSend$zoom+0x1f7daa0>
+18dd42fd0:     	adrp	x8, 0x1e015d000 <_objc_msgSend$zoom+0x51fe2820>
+18dd42fd4:     	ldr	x8, [x8, #0x490]
+18dd42fd8:     	ldr	x1, [x8]
+18dd42fdc:     	mov	x0, x21
+18dd42fe0:     	mov	x2, x26
+18dd42fe4:     	bl	0x1900f8280 <_objc_msgSend$zoom+0x1f7daa0>
+18dd42fe8:     	fcmp	s12, #0.0
+18dd42fec:     	b.gt	0x18dd42ffc <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x6ac>
+18dd42ff0:     	fmov	s0, #1.00000000
+18dd42ff4:     	fcmp	s13, s0
+18dd42ff8:     	b.pl	0x18dd430bc <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x76c>
+18dd42ffc:     	str	x25, [sp, #0x38]
+18dd43000:     	str	s13, [sp, #0x160]
+18dd43004:     	add	x2, sp, #0x160
+18dd43008:     	mov	x0, #0x0                ; =0
+18dd4300c:     	mov	w1, #0xc                ; =12
+18dd43010:     	bl	0x1900f82b0 <_objc_msgSend$zoom+0x1f7dad0>
+18dd43014:     	mov	x26, x0
+18dd43018:     	str	s12, [sp, #0x160]
+18dd4301c:     	add	x2, sp, #0x160
+18dd43020:     	mov	x0, #0x0                ; =0
+18dd43024:     	mov	w1, #0xc                ; =12
+18dd43028:     	bl	0x1900f82b0 <_objc_msgSend$zoom+0x1f7dad0>
+18dd4302c:     	str	x0, [sp, #0x28]
+18dd43030:     	fcvtzs	s0, s11
+18dd43034:     	str	s0, [sp, #0x160]
+18dd43038:     	add	x2, sp, #0x160
+18dd4303c:     	mov	x0, #0x0                ; =0
+18dd43040:     	mov	w1, #0x9                ; =9
+18dd43044:     	bl	0x1900f82b0 <_objc_msgSend$zoom+0x1f7dad0>
+18dd43048:     	mov	x25, x0
+18dd4304c:     	adrp	x8, 0x1e015d000 <_objc_msgSend$zoom+0x51fe2820>
+18dd43050:     	ldr	x8, [x8, #0x18]
+18dd43054:     	ldr	x1, [x8]
+18dd43058:     	mov	x0, x21
+18dd4305c:     	str	x26, [sp, #0x30]
+18dd43060:     	mov	x2, x26
+18dd43064:     	ldr	x26, [sp, #0x28]
+18dd43068:     	bl	0x1900f8280 <_objc_msgSend$zoom+0x1f7daa0>
+18dd4306c:     	adrp	x1, 0x1e2d11000 <_xpc_uint64_get_value+0x1e2d11000>
+18dd43070:     	add	x1, x1, #0xfb0
+18dd43074:     	mov	x0, x21
+18dd43078:     	mov	x2, x25
+18dd4307c:     	bl	0x1900f8280 <_objc_msgSend$zoom+0x1f7daa0>
+18dd43080:     	adrp	x1, 0x1e2d11000 <_xpc_uint64_get_value+0x1e2d11000>
+18dd43084:     	add	x1, x1, #0xf90
+18dd43088:     	mov	x0, x21
+18dd4308c:     	mov	x2, x26
+18dd43090:     	bl	0x1900f8280 <_objc_msgSend$zoom+0x1f7daa0>
+18dd43094:     	cbz	x25, 0x18dd430a0 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x750>
+18dd43098:     	mov	x0, x25
+18dd4309c:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f7db90>
+18dd430a0:     	cbz	x26, 0x18dd430ac <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x75c>
+18dd430a4:     	mov	x0, x26
+18dd430a8:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f7db90>
+18dd430ac:     	ldp	x0, x25, [sp, #0x30]
+18dd430b0:     	ldr	x26, [sp, #0x48]
+18dd430b4:     	cbz	x0, 0x18dd430bc <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x76c>
+18dd430b8:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f7db90>
+18dd430bc:     	ldr	x0, [sp, #0x40]
+18dd430c0:     	cbz	x0, 0x18dd430c8 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x778>
+18dd430c4:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f7db90>
+18dd430c8:     	cbz	x26, 0x18dd430d4 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x784>
+18dd430cc:     	mov	x0, x26
+18dd430d0:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f7db90>
+18dd430d4:     	cbz	x25, 0x18dd430e0 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x790>
+18dd430d8:     	mov	x0, x25
+18dd430dc:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f7db90>
+18dd430e0:     	adrp	x8, 0x1e015c000 <_objc_msgSend$zoom+0x51fe1820>
+18dd430e4:     	ldr	x8, [x8, #0xe90]
+18dd430e8:     	ldr	x1, [x8]
+18dd430ec:     	mov	x0, x24
+18dd430f0:     	mov	x2, x21
+18dd430f4:     	bl	0x1900f8280 <_objc_msgSend$zoom+0x1f7daa0>
+18dd430f8:     	mov.16b	v14, v10
+18dd430fc:     	cbz	x21, 0x18dd4312c <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x7dc>
+18dd43100:     	mov	x0, x21
+18dd43104:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f7db90>
+18dd43108:     	b	0x18dd43128 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x7d8>
+18dd4310c:     	adrp	x8, 0x1e015c000 <_objc_msgSend$zoom+0x51fe1820>
+18dd43110:     	ldr	x8, [x8, #0xc0]
+18dd43114:     	ldr	x2, [x8]
+18dd43118:     	adrp	x1, 0x1e2d11000 <_xpc_uint64_get_value+0x1e2d11000>
+18dd4311c:     	add	x1, x1, #0xf50
+18dd43120:     	mov	x0, x24
+18dd43124:     	bl	0x1900f8280 <_objc_msgSend$zoom+0x1f7daa0>
+18dd43128:     	mov.16b	v14, v10
+18dd4312c:     	cbz	w27, 0x18dd4325c <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x90c>
+18dd43130:     	mov	x0, x24
+18dd43134:     	bl	0x190103110 <_objc_msgSend$zoom+0x1f88930>
+18dd43138:     	adrp	x2, 0x1e015c000 <_objc_msgSend$zoom+0x51fe1820>
+18dd4313c:     	ldr	x2, [x2, #0x638]
+18dd43140:     	adrp	x3, 0x1e015c000 <_objc_msgSend$zoom+0x51fe1820>
+18dd43144:     	ldr	x3, [x3, #0x650]
+18dd43148:     	mov	x0, #0x0                ; =0
+18dd4314c:     	mov	x1, #0x0                ; =0
+18dd43150:     	bl	0x1900f81f0 <_objc_msgSend$zoom+0x1f7da10>
+18dd43154:     	mov	x26, x0
+18dd43158:     	str	s14, [sp, #0x160]
+18dd4315c:     	add	x2, sp, #0x160
+18dd43160:     	mov	x0, #0x0                ; =0
+18dd43164:     	mov	w1, #0xc                ; =12
+18dd43168:     	bl	0x1900f82b0 <_objc_msgSend$zoom+0x1f7dad0>
+18dd4316c:     	mov	x27, x0
+18dd43170:     	adrp	x8, 0x1e015d000 <_objc_msgSend$zoom+0x51fe2820>
+18dd43174:     	ldr	x8, [x8, #0x1b8]
+18dd43178:     	ldr	x1, [x8]
+18dd4317c:     	mov	x0, x26
+18dd43180:     	mov	x2, x27
+18dd43184:     	bl	0x1900f8280 <_objc_msgSend$zoom+0x1f7daa0>
+18dd43188:     	fcmp	s12, #0.0
+18dd4318c:     	b.gt	0x18dd4319c <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x84c>
+18dd43190:     	fmov	s0, #1.00000000
+18dd43194:     	fcmp	s13, s0
+18dd43198:     	b.pl	0x18dd43250 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x900>
+18dd4319c:     	str	s13, [sp, #0x160]
+18dd431a0:     	add	x2, sp, #0x160
+18dd431a4:     	mov	x0, #0x0                ; =0
+18dd431a8:     	mov	w1, #0xc                ; =12
+18dd431ac:     	bl	0x1900f82b0 <_objc_msgSend$zoom+0x1f7dad0>
+18dd431b0:     	mov	x25, x0
+18dd431b4:     	str	s12, [sp, #0x160]
+18dd431b8:     	add	x2, sp, #0x160
+18dd431bc:     	mov	x0, #0x0                ; =0
+18dd431c0:     	mov	w1, #0xc                ; =12
+18dd431c4:     	bl	0x1900f82b0 <_objc_msgSend$zoom+0x1f7dad0>
+18dd431c8:     	str	x0, [sp, #0x40]
+18dd431cc:     	fcvtzs	s0, s11
+18dd431d0:     	str	s0, [sp, #0x160]
+18dd431d4:     	add	x2, sp, #0x160
+18dd431d8:     	mov	x0, #0x0                ; =0
+18dd431dc:     	mov	w1, #0x9                ; =9
+18dd431e0:     	bl	0x1900f82b0 <_objc_msgSend$zoom+0x1f7dad0>
+18dd431e4:     	mov	x21, x0
+18dd431e8:     	adrp	x1, 0x1e2d11000 <_xpc_uint64_get_value+0x1e2d11000>
+18dd431ec:     	add	x1, x1, #0xf70
+18dd431f0:     	mov	x0, x26
+18dd431f4:     	str	x25, [sp, #0x48]
+18dd431f8:     	mov	x2, x25
+18dd431fc:     	ldr	x25, [sp, #0x40]
+18dd43200:     	bl	0x1900f8280 <_objc_msgSend$zoom+0x1f7daa0>
+18dd43204:     	adrp	x1, 0x1e2d11000 <_xpc_uint64_get_value+0x1e2d11000>
+18dd43208:     	add	x1, x1, #0xf90
+18dd4320c:     	mov	x0, x26
+18dd43210:     	mov	x2, x25
+18dd43214:     	bl	0x1900f8280 <_objc_msgSend$zoom+0x1f7daa0>
+18dd43218:     	adrp	x1, 0x1e2d11000 <_xpc_uint64_get_value+0x1e2d11000>
+18dd4321c:     	add	x1, x1, #0xfb0
+18dd43220:     	mov	x0, x26
+18dd43224:     	mov	x2, x21
+18dd43228:     	bl	0x1900f8280 <_objc_msgSend$zoom+0x1f7daa0>
+18dd4322c:     	cbz	x21, 0x18dd43238 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x8e8>
+18dd43230:     	mov	x0, x21
+18dd43234:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f7db90>
+18dd43238:     	cbz	x25, 0x18dd43244 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x8f4>
+18dd4323c:     	mov	x0, x25
+18dd43240:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f7db90>
+18dd43244:     	ldr	x0, [sp, #0x48]
+18dd43248:     	cbz	x0, 0x18dd43250 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x900>
+18dd4324c:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f7db90>
+18dd43250:     	adrp	x8, 0x1e015c000 <_objc_msgSend$zoom+0x51fe1820>
+18dd43254:     	ldr	x8, [x8, #0xe80]
+18dd43258:     	b	0x18dd43398 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xa48>
+18dd4325c:     	ldr	w8, [sp, #0x6c]
+18dd43260:     	cbz	w8, 0x18dd433c0 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xa70>
+18dd43264:     	mov	x0, x24
+18dd43268:     	bl	0x190103110 <_objc_msgSend$zoom+0x1f88930>
+18dd4326c:     	adrp	x2, 0x1e015c000 <_objc_msgSend$zoom+0x51fe1820>
+18dd43270:     	ldr	x2, [x2, #0x638]
+18dd43274:     	adrp	x3, 0x1e015c000 <_objc_msgSend$zoom+0x51fe1820>
+18dd43278:     	ldr	x3, [x3, #0x650]
+18dd4327c:     	mov	x0, #0x0                ; =0
+18dd43280:     	mov	x1, #0x0                ; =0
+18dd43284:     	bl	0x1900f81f0 <_objc_msgSend$zoom+0x1f7da10>
+18dd43288:     	mov	x26, x0
+18dd4328c:     	str	s14, [sp, #0x160]
+18dd43290:     	add	x2, sp, #0x160
+18dd43294:     	mov	x0, #0x0                ; =0
+18dd43298:     	mov	w1, #0xc                ; =12
+18dd4329c:     	bl	0x1900f82b0 <_objc_msgSend$zoom+0x1f7dad0>
+18dd432a0:     	mov	x27, x0
+18dd432a4:     	adrp	x8, 0x1e015d000 <_objc_msgSend$zoom+0x51fe2820>
+18dd432a8:     	ldr	x8, [x8, #0x210]
+18dd432ac:     	ldr	x1, [x8]
+18dd432b0:     	mov	x0, x26
+18dd432b4:     	mov	x2, x27
+18dd432b8:     	bl	0x1900f8280 <_objc_msgSend$zoom+0x1f7daa0>
+18dd432bc:     	fcmp	s12, #0.0
+18dd432c0:     	b.gt	0x18dd432d0 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x980>
+18dd432c4:     	fmov	s0, #1.00000000
+18dd432c8:     	fcmp	s13, s0
+18dd432cc:     	b.pl	0x18dd43390 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xa40>
+18dd432d0:     	str	s13, [sp, #0x160]
+18dd432d4:     	add	x2, sp, #0x160
+18dd432d8:     	mov	x0, #0x0                ; =0
+18dd432dc:     	mov	w1, #0xc                ; =12
+18dd432e0:     	bl	0x1900f82b0 <_objc_msgSend$zoom+0x1f7dad0>
+18dd432e4:     	mov	x21, x0
+18dd432e8:     	str	s12, [sp, #0x160]
+18dd432ec:     	add	x2, sp, #0x160
+18dd432f0:     	mov	x0, #0x0                ; =0
+18dd432f4:     	mov	w1, #0xc                ; =12
+18dd432f8:     	bl	0x1900f82b0 <_objc_msgSend$zoom+0x1f7dad0>
+18dd432fc:     	str	x0, [sp, #0x40]
+18dd43300:     	fcvtzs	s0, s11
+18dd43304:     	str	s0, [sp, #0x160]
+18dd43308:     	add	x2, sp, #0x160
+18dd4330c:     	mov	x0, #0x0                ; =0
+18dd43310:     	mov	w1, #0x9                ; =9
+18dd43314:     	bl	0x1900f82b0 <_objc_msgSend$zoom+0x1f7dad0>
+18dd43318:     	mov	x25, x0
+18dd4331c:     	adrp	x8, 0x1e015d000 <_objc_msgSend$zoom+0x51fe2820>
+18dd43320:     	ldr	x8, [x8, #0x18]
+18dd43324:     	ldr	x1, [x8]
+18dd43328:     	mov	x0, x26
+18dd4332c:     	str	x21, [sp, #0x48]
+18dd43330:     	mov	x2, x21
+18dd43334:     	ldr	x21, [sp, #0x40]
+18dd43338:     	bl	0x1900f8280 <_objc_msgSend$zoom+0x1f7daa0>
+18dd4333c:     	adrp	x8, 0x1e015d000 <_objc_msgSend$zoom+0x51fe2820>
+18dd43340:     	ldr	x8, [x8]
+18dd43344:     	ldr	x1, [x8]
+18dd43348:     	mov	x0, x26
+18dd4334c:     	mov	x2, x21
+18dd43350:     	bl	0x1900f8280 <_objc_msgSend$zoom+0x1f7daa0>
+18dd43354:     	adrp	x8, 0x1e015d000 <_objc_msgSend$zoom+0x51fe2820>
+18dd43358:     	ldr	x8, [x8, #0x10]
+18dd4335c:     	ldr	x1, [x8]
+18dd43360:     	mov	x0, x26
+18dd43364:     	mov	x2, x25
+18dd43368:     	bl	0x1900f8280 <_objc_msgSend$zoom+0x1f7daa0>
+18dd4336c:     	cbz	x25, 0x18dd43378 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xa28>
+18dd43370:     	mov	x0, x25
+18dd43374:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f7db90>
+18dd43378:     	cbz	x21, 0x18dd43384 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xa34>
+18dd4337c:     	mov	x0, x21
+18dd43380:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f7db90>
+18dd43384:     	ldr	x0, [sp, #0x48]
+18dd43388:     	cbz	x0, 0x18dd43390 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xa40>
+18dd4338c:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f7db90>
+18dd43390:     	adrp	x8, 0x1e015c000 <_objc_msgSend$zoom+0x51fe1820>
+18dd43394:     	ldr	x8, [x8, #0xe88]
+18dd43398:     	ldr	x1, [x8]
+18dd4339c:     	mov	x0, x24
+18dd433a0:     	mov	x2, x26
+18dd433a4:     	bl	0x1900f8280 <_objc_msgSend$zoom+0x1f7daa0>
+18dd433a8:     	cbz	x27, 0x18dd433b4 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xa64>
+18dd433ac:     	mov	x0, x27
+18dd433b0:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f7db90>
+18dd433b4:     	cbz	x26, 0x18dd433c0 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xa70>
+18dd433b8:     	mov	x0, x26
+18dd433bc:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f7db90>
+18dd433c0:     	ldr	x0, [sp, #0x50]
+18dd433c4:     	cbz	x0, 0x18dd433cc <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xa7c>
+18dd433c8:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f7db90>
+18dd433cc:     	add	x0, sp, #0xd8
+18dd433d0:     	mov	x1, x24
+18dd433d4:     	bl	0x18dd2acec <__ZN1X5CFRefIPK9__CFArrayEaSES3_>
+18dd433d8:     	cbz	x24, 0x18dd433e4 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xa94>
+18dd433dc:     	mov	x0, x24
+18dd433e0:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f7db90>
+18dd433e4:     	ldr	x24, [sp, #0xd8]
+18dd433e8:     	stp	xzr, xzr, [sp, #0x10]
+18dd433ec:     	mov	w21, #0x1               ; =1
+18dd433f0:     	stp	x19, x21, [sp]
+18dd433f4:     	mov	x0, x24
+18dd433f8:     	mov	x1, x20
+18dd433fc:     	mov	w2, #0x0                ; =0
+18dd43400:     	mov	w3, #0x0                ; =0
+18dd43404:     	bl	0x19011c100 <_objc_msgSend$zoom+0x1fa1920>
+18dd43408:     	mov	x26, x0
+18dd4340c:     	cmp	x0, #0x0
+18dd43410:     	ldr	w8, [sp, #0x6c]
+18dd43414:     	eor	w8, w8, #0x1
+18dd43418:     	csinc	w8, w8, wzr, ne
+18dd4341c:     	tbnz	w8, #0x0, 0x18dd43448 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xaf8>
+18dd43420:     	str	xzr, [sp, #0x170]
+18dd43424:     	add	x8, sp, #0x6a
+18dd43428:     	stur	xzr, [x8, #0xff]
+18dd4342c:     	adrp	x8, 0x18e117000 <_hash.asso_values+0x914>
+18dd43430:     	ldr	d0, [x8, #0x628]
+18dd43434:     	str	d0, [sp, #0x160]
+18dd43438:     	strb	w21, [sp, #0x168]
+18dd4343c:     	add	x1, sp, #0x160
+18dd43440:     	mov	x0, x26
+18dd43444:     	bl	0x19011c110 <_objc_msgSend$zoom+0x1fa1930>
+18dd43448:     	adrp	x27, 0x1ed93c000 <__ZL8timebase+0x8>
+18dd4344c:     	ldrb	w8, [x27, #0x622]
+18dd43450:     	cmp	w8, #0x1
+18dd43454:     	b.eq	0x18dd43800 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xeb0>
+18dd43458:     	cbz	x26, 0x18dd43584 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xc34>
+18dd4345c:     	ldr	w8, [sp, #0x58]
+18dd43460:     	cmp	w8, #0x0
+18dd43464:     	cset	w21, eq
+18dd43468:     	mov	x0, x19
+18dd4346c:     	bl	0x1901040a0 <_objc_msgSend$zoom+0x1f898c0>
+18dd43470:     	mov	w8, #0x5                ; =5
+18dd43474:     	strb	wzr, [sp, #0xbf]
+18dd43478:     	ldp	w10, w9, [x23, #0x5c]
+18dd4347c:     	cmp	w9, #0x18
+18dd43480:     	cset	w3, eq
+18dd43484:     	cmp	w10, #0xe
+18dd43488:     	cinc	w8, w8, eq
+18dd4348c:     	mov	w9, #0x1                ; =1
+18dd43490:     	cinc	w9, w9, eq
+18dd43494:     	cmp	w0, #0x0
+18dd43498:     	csel	w4, w9, w8, eq
+18dd4349c:     	ldrb	w8, [x23, #0x50]
+18dd434a0:     	bic	w9, w21, w28
+18dd434a4:     	mov	w10, #0x2               ; =2
+18dd434a8:     	cmp	w8, #0x0
+18dd434ac:     	csel	w2, w10, w9, ne
+18dd434b0:     	ldr	w1, [x23, #0x30]
+18dd434b4:     	ldp	s1, s2, [x23, #0x48]
+18dd434b8:     	ldr	s3, [x23, #0x44]
+18dd434bc:     	add	x6, sp, #0xbf
+18dd434c0:     	mov	x0, x26
+18dd434c4:     	mov	x5, x22
+18dd434c8:     	mov.16b	v0, v10
+18dd434cc:     	mov.16b	v4, v8
+18dd434d0:     	bl	0x18dfe89f0 <__ZN2CA12ColorProgram7Program13color_programEPK21CGColorConversionInfoP12CGColorSpacei28CGColorConversionIterateTypebijfffffRb>
+18dd434d4:     	mov	x25, x0
+18dd434d8:     	ldrb	w8, [sp, #0xbf]
+18dd434dc:     	cmp	w8, #0x1
+18dd434e0:     	ldr	x28, [sp, #0x60]
+18dd434e4:     	b.ne	0x18dd43574 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xc24>
+18dd434e8:     	adrp	x27, 0x1eb601000 <__ZZ20get_setters_for_typeIN2CA6Render15SpringAnimationEERKDavE15spring_anim_map+0x10>
+18dd434ec:     	ldr	x8, [x27, #0xaf8]
+18dd434f0:     	cmn	x8, #0x1
+18dd434f4:     	b.ne	0x18dd43a3c <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x10ec>
+18dd434f8:     	adrp	x28, 0x1eb601000 <__ZZ20get_setters_for_typeIN2CA6Render15SpringAnimationEERKDavE15spring_anim_map+0x10>
+18dd434fc:     	ldr	x21, [x28, #0xb00]
+18dd43500:     	mov	x0, x21
+18dd43504:     	mov	w1, #0x10               ; =16
+18dd43508:     	bl	0x1900fa0c0 <_objc_msgSend$zoom+0x1f7f8e0>
+18dd4350c:     	cbnz	w0, 0x18dd43738 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xde8>
+18dd43510:     	movi.2d	v0, #0000000000000000
+18dd43514:     	stp	q0, q0, [sp, #0x1c0]
+18dd43518:     	stp	q0, q0, [sp, #0x1a0]
+18dd4351c:     	stp	q0, q0, [sp, #0x180]
+18dd43520:     	stp	q0, q0, [sp, #0x160]
+18dd43524:     	stp	q0, q0, [sp, #0x140]
+18dd43528:     	stp	q0, q0, [sp, #0x120]
+18dd4352c:     	stp	q0, q0, [sp, #0x100]
+18dd43530:     	stp	q0, q0, [sp, #0xe0]
+18dd43534:     	add	x1, sp, #0x160
+18dd43538:     	mov	x0, x20
+18dd4353c:     	bl	0x18e0e34b8 <_CA_CGColorSpaceGetCString>
+18dd43540:     	add	x1, sp, #0xe0
+18dd43544:     	mov	x0, x19
+18dd43548:     	bl	0x18e0e34b8 <_CA_CGColorSpaceGetCString>
+18dd4354c:     	ldr	x8, [x27, #0xaf8]
+18dd43550:     	cmn	x8, #0x1
+18dd43554:     	b.ne	0x18dd43a54 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x1104>
+18dd43558:     	ldr	x27, [x28, #0xb00]
+18dd4355c:     	mov	x0, x27
+18dd43560:     	mov	w1, #0x10               ; =16
+18dd43564:     	bl	0x1900fa0c0 <_objc_msgSend$zoom+0x1f7f8e0>
+18dd43568:     	cbnz	w0, 0x18dd43764 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xe14>
+18dd4356c:     	ldr	x28, [sp, #0x60]
+18dd43570:     	adrp	x27, 0x1ed93c000 <__ZL8timebase+0x8>
+18dd43574:     	mov	x0, x26
+18dd43578:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f7db90>
+18dd4357c:     	cbnz	x25, 0x18dd43594 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xc44>
+18dd43580:     	b	0x18dd436c4 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xd74>
+18dd43584:     	bl	0x18dfec1dc <__ZN2CA12ColorProgram7Program12null_programEv>
+18dd43588:     	mov	x25, x0
+18dd4358c:     	ldr	x28, [sp, #0x60]
+18dd43590:     	cbz	x25, 0x18dd436c4 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xd74>
+18dd43594:     	ldr	w8, [x23, #0x34]
+18dd43598:     	add	w8, w8, #0x1
+18dd4359c:     	str	w8, [x23, #0x34]
+18dd435a0:     	str	w8, [x25, #0x8]
+18dd435a4:     	mov	x0, x20
+18dd435a8:     	bl	0x190104130 <_objc_msgSend$zoom+0x1f89950>
+18dd435ac:     	str	x0, [x25, #0x10]
+18dd435b0:     	mov	x0, x19
+18dd435b4:     	bl	0x190104130 <_objc_msgSend$zoom+0x1f89950>
+18dd435b8:     	str	x0, [x25, #0x18]
+18dd435bc:     	str	w22, [x25, #0x60]
+18dd435c0:     	str	wzr, [x25, #0x20]
+18dd435c4:     	ldr	w8, [x23, #0x30]
+18dd435c8:     	str	w8, [x25, #0x64]
+18dd435cc:     	stp	s9, s8, [x25, #0x70]
+18dd435d0:     	ldr	w8, [x23, #0x64]
+18dd435d4:     	str	w8, [x25, #0x68]
+18dd435d8:     	ldr	x1, [x23, #0x28]
+18dd435dc:     	cbz	x1, 0x18dd435ec <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xc9c>
+18dd435e0:     	mov	x0, #0x0                ; =0
+18dd435e4:     	bl	0x1900f81e0 <_objc_msgSend$zoom+0x1f7da00>
+18dd435e8:     	str	x0, [x25, #0x58]
+18dd435ec:     	ldrb	w8, [sp, #0xd1]
+18dd435f0:     	cmp	w8, #0x1
+18dd435f4:     	b.ne	0x18dd43614 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xcc4>
+18dd435f8:     	adrp	x8, 0x1eb601000 <__ZZ20get_setters_for_typeIN2CA6Render15SpringAnimationEERKDavE15spring_anim_map+0x10>
+18dd435fc:     	ldr	x8, [x8, #0xb08]
+18dd43600:     	cmn	x8, #0x1
+18dd43604:     	b.ne	0x18dd43a6c <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x111c>
+18dd43608:     	adrp	x8, 0x1eb601000 <__ZZ20get_setters_for_typeIN2CA6Render15SpringAnimationEERKDavE15spring_anim_map+0x10>
+18dd4360c:     	ldrb	w8, [x8, #0xb10]
+18dd43610:     	tbz	w8, #0x0, 0x18dd43678 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xd28>
+18dd43614:     	ldr	x8, [x23, #0x18]
+18dd43618:     	str	x8, [x25]
+18dd4361c:     	ldr	w8, [sp, #0x5c]
+18dd43620:     	tbnz	w8, #0x0, 0x18dd43698 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xd48>
+18dd43624:     	str	x25, [x23, #0x18]
+18dd43628:     	ldrb	w8, [x27, #0x622]
+18dd4362c:     	cmp	w8, #0x1
+18dd43630:     	b.ne	0x18dd43698 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xd48>
+18dd43634:     	adrp	x8, 0x1eb601000 <__ZZ20get_setters_for_typeIN2CA6Render15SpringAnimationEERKDavE15spring_anim_map+0x10>
+18dd43638:     	ldr	x8, [x8, #0xaf8]
+18dd4363c:     	cmn	x8, #0x1
+18dd43640:     	b.ne	0x18dd43b28 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x11d8>
+18dd43644:     	adrp	x8, 0x1eb601000 <__ZZ20get_setters_for_typeIN2CA6Render15SpringAnimationEERKDavE15spring_anim_map+0x10>
+18dd43648:     	ldr	x21, [x8, #0xb00]
+18dd4364c:     	mov	x0, x21
+18dd43650:     	mov	w1, #0x0                ; =0
+18dd43654:     	bl	0x1900fa0c0 <_objc_msgSend$zoom+0x1f7f8e0>
+18dd43658:     	ldr	x28, [sp, #0x60]
+18dd4365c:     	cbz	w0, 0x18dd43698 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xd48>
+18dd43660:     	strh	wzr, [sp, #0x160]
+18dd43664:     	adrp	x0, 0x18dcee000 <_xpc_uint64_get_value+0x18dcee000>
+18dd43668:     	add	x0, x0, #0x0
+18dd4366c:     	adrp	x3, 0x18e159000 <_xpc_uint64_get_value+0x18e159000>
+18dd43670:     	add	x3, x3, #0x6ce
+18dd43674:     	b	0x18dd43ac4 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x1174>
+18dd43678:     	ldr	x8, [x23, #0x20]
+18dd4367c:     	str	x8, [x25]
+18dd43680:     	ldr	w8, [sp, #0x5c]
+18dd43684:     	tbnz	w8, #0x0, 0x18dd43698 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xd48>
+18dd43688:     	str	x25, [x23, #0x20]
+18dd4368c:     	ldrb	w8, [x27, #0x622]
+18dd43690:     	cmp	w8, #0x1
+18dd43694:     	b.eq	0x18dd43a84 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x1134>
+18dd43698:     	ldr	w9, [x25, #0x64]
+18dd4369c:     	ldr	w8, [x25, #0x24]
+18dd436a0:     	cmp	w9, #0x5
+18dd436a4:     	b.eq	0x18dd436b0 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xd60>
+18dd436a8:     	tbz	w22, #0x0, 0x18dd436b8 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xd68>
+18dd436ac:     	cbz	w8, 0x18dd436b8 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xd68>
+18dd436b0:     	orr	w8, w8, #0x80000000
+18dd436b4:     	str	w8, [x25, #0x24]
+18dd436b8:     	ldrb	w8, [x27, #0x622]
+18dd436bc:     	cmp	w8, #0x1
+18dd436c0:     	b.eq	0x18dd438a4 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xf54>
+18dd436c4:     	cbz	x28, 0x18dd436d0 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xd80>
+18dd436c8:     	mov	x0, x28
+18dd436cc:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f7db90>
+18dd436d0:     	ldr	x0, [sp, #0xc8]
+18dd436d4:     	cbz	x0, 0x18dd436dc <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xd8c>
+18dd436d8:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f7db90>
+18dd436dc:     	cbz	x24, 0x18dd436e8 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xd98>
+18dd436e0:     	mov	x0, x24
+18dd436e4:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f7db90>
+18dd436e8:     	ldur	x8, [x29, #-0xa0]
+18dd436ec:     	adrp	x9, 0x1e01c4000 <_objc_msgSend$zoom+0x52049820>
+18dd436f0:     	ldr	x9, [x9, #0x920]
+18dd436f4:     	ldr	x9, [x9]
+18dd436f8:     	cmp	x9, x8
+18dd436fc:     	b.ne	0x18dd43adc <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x118c>
+18dd43700:     	mov	x0, x25
+18dd43704:     	add	sp, sp, #0x1, lsl #12   ; =0x1000
+18dd43708:     	add	sp, sp, #0x170
+18dd4370c:     	ldp	x29, x30, [sp, #0x90]
+18dd43710:     	ldp	x20, x19, [sp, #0x80]
+18dd43714:     	ldp	x22, x21, [sp, #0x70]
+18dd43718:     	ldp	x24, x23, [sp, #0x60]
+18dd4371c:     	ldp	x26, x25, [sp, #0x50]
+18dd43720:     	ldp	x28, x27, [sp, #0x40]
+18dd43724:     	ldp	d9, d8, [sp, #0x30]
+18dd43728:     	ldp	d11, d10, [sp, #0x20]
+18dd4372c:     	ldp	d13, d12, [sp, #0x10]
+18dd43730:     	ldp	d15, d14, [sp], #0xa0
+18dd43734:     	retab
+18dd43738:     	strh	wzr, [sp, #0x160]
+18dd4373c:     	adrp	x0, 0x18dcee000 <_xpc_uint64_get_value+0x18dcee000>
+18dd43740:     	add	x0, x0, #0x0
+18dd43744:     	adrp	x3, 0x18e159000 <_xpc_uint64_get_value+0x18e159000>
+18dd43748:     	add	x3, x3, #0x66d
+18dd4374c:     	add	x4, sp, #0x160
+18dd43750:     	mov	x1, x21
+18dd43754:     	mov	w2, #0x10               ; =16
+18dd43758:     	mov	w5, #0x2                ; =2
+18dd4375c:     	bl	0x1900f9b50 <_objc_msgSend$zoom+0x1f7f370>
+18dd43760:     	b	0x18dd43510 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xbc0>
+18dd43764:     	mov	x0, x19
+18dd43768:     	bl	0x190104150 <_objc_msgSend$zoom+0x1f89970>
+18dd4376c:     	adrp	x8, 0x18e116000 <_stringpool_contents+0x290c>
+18dd43770:     	ldr	d0, [x8, #0xb00]
+18dd43774:     	str	s0, [sp, #0x70]
+18dd43778:     	add	x8, sp, #0x160
+18dd4377c:     	stur	x8, [sp, #0x74]
+18dd43780:     	mov	w8, #0x820              ; =2080
+18dd43784:     	strh	w8, [sp, #0x7c]
+18dd43788:     	add	x8, sp, #0xe0
+18dd4378c:     	stur	x8, [sp, #0x7e]
+18dd43790:     	mov	w8, #0x400              ; =1024
+18dd43794:     	strh	w8, [sp, #0x86]
+18dd43798:     	str	w0, [sp, #0x88]
+18dd4379c:     	adrp	x0, 0x18dcee000 <_xpc_uint64_get_value+0x18dcee000>
+18dd437a0:     	add	x0, x0, #0x0
+18dd437a4:     	adrp	x3, 0x18e159000 <_xpc_uint64_get_value+0x18e159000>
+18dd437a8:     	add	x3, x3, #0x691
+18dd437ac:     	add	x4, sp, #0x70
+18dd437b0:     	mov	x1, x27
+18dd437b4:     	mov	w2, #0x10               ; =16
+18dd437b8:     	mov	w5, #0x1c               ; =28
+18dd437bc:     	bl	0x1900f9b50 <_objc_msgSend$zoom+0x1f7f370>
+18dd437c0:     	b	0x18dd4356c <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xc1c>
+18dd437c4:     	adrp	x0, 0x1ed93c000 <__ZL8timebase+0x8>
+18dd437c8:     	add	x0, x0, #0x420
+18dd437cc:     	adrp	x16, 0x18dd0b000 <__ZN2CA5Layer12map_geometryEP7CALayerS2_PFvPvRKNS_4Mat4IdEEES9_S3_+0x9c>
+18dd437d0:     	add	x16, x16, #0xedc
+18dd437d4:     	paciza	x16
+18dd437d8:     	mov	x2, x16
+18dd437dc:     	mov	x1, #0x0                ; =0
+18dd437e0:     	bl	0x19010f8c0 <_objc_msgSend$zoom+0x1f950e0>
+18dd437e4:     	b	0x18dd42c1c <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x2cc>
+18dd437e8:     	adrp	x0, 0x1ed936000 <__ZZL9vfd_tablevE9vfd_table+0x70>
+18dd437ec:     	add	x0, x0, #0x5b8
+18dd437f0:     	adrp	x1, 0x1e2cf3000 <__ZTVN2CA6Render12EmitterLayerE+0x90>
+18dd437f4:     	add	x1, x1, #0xf10
+18dd437f8:     	bl	0x19010c430 <_objc_msgSend$zoom+0x1f91c50>
+18dd437fc:     	b	0x18dd42da8 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x458>
+18dd43800:     	mov	x0, x24
+18dd43804:     	bl	0x190103070 <_objc_msgSend$zoom+0x1f88890>
+18dd43808:     	mov	x25, x0
+18dd4380c:     	add	x0, sp, #0x160
+18dd43810:     	mov	w1, #0x1000             ; =4096
+18dd43814:     	bl	0x1900f9c30 <_objc_msgSend$zoom+0x1f7f450>
+18dd43818:     	cbz	x25, 0x18dd43458 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xb08>
+18dd4381c:     	adrp	x8, 0x1eb601000 <__ZZ20get_setters_for_typeIN2CA6Render15SpringAnimationEERKDavE15spring_anim_map+0x10>
+18dd43820:     	ldr	x8, [x8, #0xaf8]
+18dd43824:     	cmn	x8, #0x1
+18dd43828:     	b.ne	0x18dd43ae0 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x1190>
+18dd4382c:     	adrp	x8, 0x1eb601000 <__ZZ20get_setters_for_typeIN2CA6Render15SpringAnimationEERKDavE15spring_anim_map+0x10>
+18dd43830:     	ldr	x27, [x8, #0xb00]
+18dd43834:     	mov	x0, x27
+18dd43838:     	mov	w1, #0x0                ; =0
+18dd4383c:     	bl	0x1900fa0c0 <_objc_msgSend$zoom+0x1f7f8e0>
+18dd43840:     	cbz	w0, 0x18dd43894 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xf44>
+18dd43844:     	add	x1, sp, #0x160
+18dd43848:     	mov	x0, x25
+18dd4384c:     	mov	w2, #0x1000             ; =4096
+18dd43850:     	bl	0x18dd28f6c <_CA_CFStringGetCString>
+18dd43854:     	adrp	x8, 0x18e116000 <_stringpool_contents+0x290c>
+18dd43858:     	ldr	d0, [x8, #0xb90]
+18dd4385c:     	str	s0, [sp, #0xe0]
+18dd43860:     	stur	x26, [sp, #0xe4]
+18dd43864:     	mov	w8, #0x820              ; =2080
+18dd43868:     	strh	w8, [sp, #0xec]
+18dd4386c:     	stur	x0, [sp, #0xee]
+18dd43870:     	adrp	x0, 0x18dcee000 <_xpc_uint64_get_value+0x18dcee000>
+18dd43874:     	add	x0, x0, #0x0
+18dd43878:     	adrp	x3, 0x18e159000 <_xpc_uint64_get_value+0x18e159000>
+18dd4387c:     	add	x3, x3, #0x647
+18dd43880:     	add	x4, sp, #0xe0
+18dd43884:     	mov	x1, x27
+18dd43888:     	mov	w2, #0x0                ; =0
+18dd4388c:     	mov	w5, #0x16               ; =22
+18dd43890:     	bl	0x1900f9b70 <_objc_msgSend$zoom+0x1f7f390>
+18dd43894:     	mov	x0, x25
+18dd43898:     	bl	0x1900f8370 <_objc_msgSend$zoom+0x1f7db90>
+18dd4389c:     	adrp	x27, 0x1ed93c000 <__ZL8timebase+0x8>
+18dd438a0:     	b	0x18dd43458 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xb08>
+18dd438a4:     	movi.2d	v0, #0000000000000000
+18dd438a8:     	stp	q0, q0, [sp, #0x1c0]
+18dd438ac:     	stp	q0, q0, [sp, #0x1a0]
+18dd438b0:     	stp	q0, q0, [sp, #0x180]
+18dd438b4:     	stp	q0, q0, [sp, #0x160]
+18dd438b8:     	stp	q0, q0, [sp, #0x140]
+18dd438bc:     	stp	q0, q0, [sp, #0x120]
+18dd438c0:     	stp	q0, q0, [sp, #0x100]
+18dd438c4:     	stp	q0, q0, [sp, #0xe0]
+18dd438c8:     	add	x1, sp, #0x160
+18dd438cc:     	mov	x0, x20
+18dd438d0:     	bl	0x18e0e34b8 <_CA_CGColorSpaceGetCString>
+18dd438d4:     	add	x1, sp, #0xe0
+18dd438d8:     	mov	x0, x19
+18dd438dc:     	bl	0x18e0e34b8 <_CA_CGColorSpaceGetCString>
+18dd438e0:     	mov	x0, x20
+18dd438e4:     	bl	0x190104160 <_objc_msgSend$zoom+0x1f89980>
+18dd438e8:     	adrp	x8, 0x1eb601000 <__ZZ20get_setters_for_typeIN2CA6Render15SpringAnimationEERKDavE15spring_anim_map+0x10>
+18dd438ec:     	ldr	x8, [x8, #0xaf8]
+18dd438f0:     	cmn	x8, #0x1
+18dd438f4:     	cbz	w0, 0x18dd439bc <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x106c>
+18dd438f8:     	b.ne	0x18dd43af8 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x11a8>
+18dd438fc:     	adrp	x8, 0x1eb601000 <__ZZ20get_setters_for_typeIN2CA6Render15SpringAnimationEERKDavE15spring_anim_map+0x10>
+18dd43900:     	ldr	x20, [x8, #0xb00]
+18dd43904:     	mov	x0, x20
+18dd43908:     	mov	w1, #0x0                ; =0
+18dd4390c:     	bl	0x1900fa0c0 <_objc_msgSend$zoom+0x1f7f8e0>
+18dd43910:     	cbz	w0, 0x18dd436c4 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xd74>
+18dd43914:     	mov	x0, x19
+18dd43918:     	bl	0x190104150 <_objc_msgSend$zoom+0x1f89970>
+18dd4391c:     	adrp	x8, 0x18e117000 <_hash.asso_values+0x914>
+18dd43920:     	ldr	d0, [x8, #0x630]
+18dd43924:     	ldrb	w8, [sp, #0xd0]
+18dd43928:     	ldr	w9, [x25, #0x60]
+18dd4392c:     	ubfx	w10, w9, #5, #1
+18dd43930:     	ldr	s1, [x25, #0x6c]
+18dd43934:     	fcvt	d1, s1
+18dd43938:     	ldr	s2, [x25, #0x74]
+18dd4393c:     	fcvt	d2, s2
+18dd43940:     	ubfx	w9, w9, #6, #1
+18dd43944:     	str	s0, [sp, #0x70]
+18dd43948:     	add	x11, sp, #0x160
+18dd4394c:     	stur	x11, [sp, #0x74]
+18dd43950:     	mov	w11, #0x820             ; =2080
+18dd43954:     	strh	w11, [sp, #0x7c]
+18dd43958:     	add	x11, sp, #0xe0
+18dd4395c:     	stur	x11, [sp, #0x7e]
+18dd43960:     	mov	w11, #0x400             ; =1024
+18dd43964:     	strh	w11, [sp, #0x86]
+18dd43968:     	str	w0, [sp, #0x88]
+18dd4396c:     	strh	w11, [sp, #0x8c]
+18dd43970:     	stur	w8, [sp, #0x8e]
+18dd43974:     	strh	w11, [sp, #0x92]
+18dd43978:     	str	w10, [sp, #0x94]
+18dd4397c:     	mov	w8, #0x800              ; =2048
+18dd43980:     	strh	w8, [sp, #0x98]
+18dd43984:     	stur	d1, [sp, #0x9a]
+18dd43988:     	strh	w8, [sp, #0xa2]
+18dd4398c:     	stur	d2, [sp, #0xa4]
+18dd43990:     	strh	w11, [sp, #0xac]
+18dd43994:     	stur	w9, [sp, #0xae]
+18dd43998:     	adrp	x0, 0x18dcee000 <_xpc_uint64_get_value+0x18dcee000>
+18dd4399c:     	add	x0, x0, #0x0
+18dd439a0:     	adrp	x3, 0x18e159000 <_xpc_uint64_get_value+0x18e159000>
+18dd439a4:     	add	x3, x3, #0x6ec
+18dd439a8:     	add	x4, sp, #0x70
+18dd439ac:     	mov	x1, x20
+18dd439b0:     	mov	w2, #0x0                ; =0
+18dd439b4:     	mov	w5, #0x42               ; =66
+18dd439b8:     	b	0x18dd43a1c <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x10cc>
+18dd439bc:     	b.ne	0x18dd43b10 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x11c0>
+18dd439c0:     	adrp	x8, 0x1eb601000 <__ZZ20get_setters_for_typeIN2CA6Render15SpringAnimationEERKDavE15spring_anim_map+0x10>
+18dd439c4:     	ldr	x19, [x8, #0xb00]
+18dd439c8:     	mov	x0, x19
+18dd439cc:     	mov	w1, #0x0                ; =0
+18dd439d0:     	bl	0x1900fa0c0 <_objc_msgSend$zoom+0x1f7f8e0>
+18dd439d4:     	cbz	w0, 0x18dd436c4 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xd74>
+18dd439d8:     	adrp	x8, 0x18e116000 <_stringpool_contents+0x290c>
+18dd439dc:     	ldr	d0, [x8, #0x950]
+18dd439e0:     	str	s0, [sp, #0x70]
+18dd439e4:     	add	x8, sp, #0x160
+18dd439e8:     	stur	x8, [sp, #0x74]
+18dd439ec:     	mov	w8, #0x820              ; =2080
+18dd439f0:     	strh	w8, [sp, #0x7c]
+18dd439f4:     	add	x8, sp, #0xe0
+18dd439f8:     	stur	x8, [sp, #0x7e]
+18dd439fc:     	adrp	x0, 0x18dcee000 <_xpc_uint64_get_value+0x18dcee000>
+18dd43a00:     	add	x0, x0, #0x0
+18dd43a04:     	adrp	x3, 0x18e159000 <_xpc_uint64_get_value+0x18e159000>
+18dd43a08:     	add	x3, x3, #0x763
+18dd43a0c:     	add	x4, sp, #0x70
+18dd43a10:     	mov	x1, x19
+18dd43a14:     	mov	w2, #0x0                ; =0
+18dd43a18:     	mov	w5, #0x16               ; =22
+18dd43a1c:     	bl	0x1900f9b70 <_objc_msgSend$zoom+0x1f7f390>
+18dd43a20:     	b	0x18dd436c4 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xd74>
+18dd43a24:     	adrp	x0, 0x1eb601000 <__ZZ20get_setters_for_typeIN2CA6Render15SpringAnimationEERKDavE15spring_anim_map+0x10>
+18dd43a28:     	add	x0, x0, #0xb08
+18dd43a2c:     	adrp	x1, 0x1e2cfd000 <___block_literal_global.75+0x388>
+18dd43a30:     	add	x1, x1, #0xba0
+18dd43a34:     	bl	0x19010c430 <_objc_msgSend$zoom+0x1f91c50>
+18dd43a38:     	b	0x18dd42c5c <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x30c>
+18dd43a3c:     	adrp	x0, 0x1eb601000 <__ZZ20get_setters_for_typeIN2CA6Render15SpringAnimationEERKDavE15spring_anim_map+0x10>
+18dd43a40:     	add	x0, x0, #0xaf8
+18dd43a44:     	adrp	x1, 0x1e2cfd000 <___block_literal_global.75+0x388>
+18dd43a48:     	add	x1, x1, #0xae8
+18dd43a4c:     	bl	0x19010c430 <_objc_msgSend$zoom+0x1f91c50>
+18dd43a50:     	b	0x18dd434f8 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xba8>
+18dd43a54:     	adrp	x0, 0x1eb601000 <__ZZ20get_setters_for_typeIN2CA6Render15SpringAnimationEERKDavE15spring_anim_map+0x10>
+18dd43a58:     	add	x0, x0, #0xaf8
+18dd43a5c:     	adrp	x1, 0x1e2cfd000 <___block_literal_global.75+0x388>
+18dd43a60:     	add	x1, x1, #0xae8
+18dd43a64:     	bl	0x19010c430 <_objc_msgSend$zoom+0x1f91c50>
+18dd43a68:     	b	0x18dd43558 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xc08>
+18dd43a6c:     	adrp	x0, 0x1eb601000 <__ZZ20get_setters_for_typeIN2CA6Render15SpringAnimationEERKDavE15spring_anim_map+0x10>
+18dd43a70:     	add	x0, x0, #0xb08
+18dd43a74:     	adrp	x1, 0x1e2cfd000 <___block_literal_global.75+0x388>
+18dd43a78:     	add	x1, x1, #0xba0
+18dd43a7c:     	bl	0x19010c430 <_objc_msgSend$zoom+0x1f91c50>
+18dd43a80:     	b	0x18dd43608 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xcb8>
+18dd43a84:     	adrp	x8, 0x1eb601000 <__ZZ20get_setters_for_typeIN2CA6Render15SpringAnimationEERKDavE15spring_anim_map+0x10>
+18dd43a88:     	ldr	x8, [x8, #0xaf8]
+18dd43a8c:     	cmn	x8, #0x1
+18dd43a90:     	b.ne	0x18dd43b40 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x11f0>
+18dd43a94:     	adrp	x8, 0x1eb601000 <__ZZ20get_setters_for_typeIN2CA6Render15SpringAnimationEERKDavE15spring_anim_map+0x10>
+18dd43a98:     	ldr	x21, [x8, #0xb00]
+18dd43a9c:     	mov	x0, x21
+18dd43aa0:     	mov	w1, #0x0                ; =0
+18dd43aa4:     	bl	0x1900fa0c0 <_objc_msgSend$zoom+0x1f7f8e0>
+18dd43aa8:     	ldr	x28, [sp, #0x60]
+18dd43aac:     	cbz	w0, 0x18dd43698 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xd48>
+18dd43ab0:     	strh	wzr, [sp, #0x160]
+18dd43ab4:     	adrp	x0, 0x18dcee000 <_xpc_uint64_get_value+0x18dcee000>
+18dd43ab8:     	add	x0, x0, #0x0
+18dd43abc:     	adrp	x3, 0x18e159000 <_xpc_uint64_get_value+0x18e159000>
+18dd43ac0:     	add	x3, x3, #0x6af
+18dd43ac4:     	add	x4, sp, #0x160
+18dd43ac8:     	mov	x1, x21
+18dd43acc:     	mov	w2, #0x0                ; =0
+18dd43ad0:     	mov	w5, #0x2                ; =2
+18dd43ad4:     	bl	0x1900f9b70 <_objc_msgSend$zoom+0x1f7f390>
+18dd43ad8:     	b	0x18dd43698 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xd48>
+18dd43adc:     	bl	0x1900f9ac0 <_objc_msgSend$zoom+0x1f7f2e0>
+18dd43ae0:     	adrp	x0, 0x1eb601000 <__ZZ20get_setters_for_typeIN2CA6Render15SpringAnimationEERKDavE15spring_anim_map+0x10>
+18dd43ae4:     	add	x0, x0, #0xaf8
+18dd43ae8:     	adrp	x1, 0x1e2cfd000 <___block_literal_global.75+0x388>
+18dd43aec:     	add	x1, x1, #0xae8
+18dd43af0:     	bl	0x19010c430 <_objc_msgSend$zoom+0x1f91c50>
+18dd43af4:     	b	0x18dd4382c <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xedc>
+18dd43af8:     	adrp	x0, 0x1eb601000 <__ZZ20get_setters_for_typeIN2CA6Render15SpringAnimationEERKDavE15spring_anim_map+0x10>
+18dd43afc:     	add	x0, x0, #0xaf8
+18dd43b00:     	adrp	x1, 0x1e2cfd000 <___block_literal_global.75+0x388>
+18dd43b04:     	add	x1, x1, #0xae8
+18dd43b08:     	bl	0x19010c430 <_objc_msgSend$zoom+0x1f91c50>
+18dd43b0c:     	b	0x18dd438fc <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xfac>
+18dd43b10:     	adrp	x0, 0x1eb601000 <__ZZ20get_setters_for_typeIN2CA6Render15SpringAnimationEERKDavE15spring_anim_map+0x10>
+18dd43b14:     	add	x0, x0, #0xaf8
+18dd43b18:     	adrp	x1, 0x1e2cfd000 <___block_literal_global.75+0x388>
+18dd43b1c:     	add	x1, x1, #0xae8
+18dd43b20:     	bl	0x19010c430 <_objc_msgSend$zoom+0x1f91c50>
+18dd43b24:     	b	0x18dd439c0 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x1070>
+18dd43b28:     	adrp	x0, 0x1eb601000 <__ZZ20get_setters_for_typeIN2CA6Render15SpringAnimationEERKDavE15spring_anim_map+0x10>
+18dd43b2c:     	add	x0, x0, #0xaf8
+18dd43b30:     	adrp	x1, 0x1e2cfd000 <___block_literal_global.75+0x388>
+18dd43b34:     	add	x1, x1, #0xae8
+18dd43b38:     	bl	0x19010c430 <_objc_msgSend$zoom+0x1f91c50>
+18dd43b3c:     	b	0x18dd43644 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0xcf4>
+18dd43b40:     	adrp	x0, 0x1eb601000 <__ZZ20get_setters_for_typeIN2CA6Render15SpringAnimationEERKDavE15spring_anim_map+0x10>
+18dd43b44:     	add	x0, x0, #0xaf8
+18dd43b48:     	adrp	x1, 0x1e2cfd000 <___block_literal_global.75+0x388>
+18dd43b4c:     	add	x1, x1, #0xae8
+18dd43b50:     	bl	0x19010c430 <_objc_msgSend$zoom+0x1f91c50>
+18dd43b54:     	b	0x18dd43a94 <__ZN2CA12ColorProgram5Cache7lookup_EP12CGColorSpacej22CGColorRenderingIntent+0x1144>

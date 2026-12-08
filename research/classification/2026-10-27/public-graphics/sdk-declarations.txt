@@ -1,0 +1,70 @@
+API: NSWindow
+SDK source: /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.0.sdk/System/Library/Frameworks/AppKit.framework/Versions/C/Headers/NSWindow.h
+Full header SHA-256: 32d8533578a7dfc8edf193775bc3471556ad8da94322bc42ce5942eed9c47549
+Original inclusive source lines: 278-286
+278: 
+279: typedef NSString * NSWindowFrameAutosaveName NS_SWIFT_BRIDGED_TYPEDEF;
+280: typedef NSString * NSWindowPersistableFrameDescriptor NS_SWIFT_BRIDGED_TYPEDEF;
+281: typedef NSString * NSWindowTabbingIdentifier NS_SWIFT_BRIDGED_TYPEDEF;
+282: 
+283: @interface NSWindow : NSResponder <NSAnimatablePropertyContainer, NSMenuItemValidation, NSUserInterfaceValidations, NSUserInterfaceItemIdentification, NSAppearanceCustomization, NSAccessibilityElement, NSAccessibility>
+284: 
+285: + (NSRect)frameRectForContentRect:(NSRect)cRect styleMask:(NSWindowStyleMask)style;
+286: + (NSRect)contentRectForFrameRect:(NSRect)fRect styleMask:(NSWindowStyleMask)style;
+
+API: CADisplayLink
+SDK source: /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.0.sdk/System/Library/Frameworks/QuartzCore.framework/Versions/A/Headers/CADisplayLink.h
+Full header SHA-256: 2635ee47f7d5d80a7525de009c819c89076e95f603e07213edc007e41674c9a4
+Original inclusive source lines: 16-24
+16: /** Class representing a timer bound to the display vsync. **/
+17: API_AVAILABLE(ios(3.1), tvos(9.0)) API_UNAVAILABLE(watchos)
+18: 
+19: API_AVAILABLE(macos(14.0))
+20: 
+21: @interface CADisplayLink : NSObject
+22: {
+23: @private
+24:   void *_impl;
+
+API: CALayer
+SDK source: /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.0.sdk/System/Library/Frameworks/QuartzCore.framework/Versions/A/Headers/CALayer.h
+Full header SHA-256: afb2367e848b3d7520160f5b65f648a5244140663d0433701818a1c15c62dff9
+Original inclusive source lines: 112-120
+112: } API_AVAILABLE(macos(10.13), ios(11.0), tvos(11.0)) API_UNAVAILABLE(watchos);
+113: 
+114: /** The base layer class. **/
+115: 
+116: API_AVAILABLE(macos(10.5), ios(2.0), tvos(9.0)) API_UNAVAILABLE(watchos)
+117: @interface CALayer : NSObject <NSSecureCoding, CAMediaTiming>
+118: 
+119: /** Layer creation and initialization. **/
+120: 
+
+API: CGColorSpaceCreateWithICCData
+SDK source: /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.0.sdk/System/Library/Frameworks/CoreGraphics.framework/Versions/A/Headers/CGColorSpace.h
+Full header SHA-256: 0da9cb75bc3fe3c5477145954c05ccf884d046918e16e7c5f4b619a63d5dde50
+Original inclusive source lines: 273-281
+273:   API_AVAILABLE(macos(10.0), ios(2.0));
+274: 
+275: /* Create an ICC-based color space using the ICC profile raw data specified by
+276:    `data' which can be either CFDataRef or CGDataProviderRef */
+277: 
+278: CG_EXTERN CGColorSpaceRef __nullable CGColorSpaceCreateWithICCData(CFTypeRef cg_nullable data)
+279:   API_AVAILABLE(macos(10.12), ios(10.0));
+280: 
+281: /* Create an ICC-based color space. `nComponents' specifies the number of
+
+API: CGDisplayCreateUUIDFromDisplayID
+SDK source: /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.0.sdk/System/Library/Frameworks/ColorSync.framework/Versions/A/Headers/ColorSyncDevice.h
+Full header SHA-256: 11fb95ccd8f317bd31223e5f80abd949f66c15bc67084a118b460565bee79750
+Original inclusive source lines: 228-236
+228:     */
+229:                                                        
+230: CSEXTERN void ColorSyncIterateDeviceProfiles(ColorSyncDeviceProfileIterateCallback callBack,
+231:                                             void* __nullable userInfo) CS_AVAILABLE_STARTING(10.4) CS_UNAVAILABLE_EMBEDDED;
+232:     
+233: CSEXTERN CFUUIDRef CGDisplayCreateUUIDFromDisplayID (uint32_t displayID) CS_AVAILABLE_STARTING(10.4) CS_UNAVAILABLE_EMBEDDED;
+234: /*
+235:  * A utility function converting displayID to CFUUIDRef
+236:  */
+

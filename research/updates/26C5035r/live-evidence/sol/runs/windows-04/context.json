@@ -1,0 +1,38 @@
+{
+  "os": {
+    "argv": [
+      "sw_vers"
+    ],
+    "exit_code": 0,
+    "stdout": "ProductName:\t\tmacOS\nProductVersion:\t\t27.3\nBuildVersion:\t\t26C5035r\n",
+    "stderr": ""
+  },
+  "sip": {
+    "argv": [
+      "csrutil",
+      "status"
+    ],
+    "exit_code": 0,
+    "stdout": "System Integrity Protection status: enabled.\n",
+    "stderr": ""
+  },
+  "clang": {
+    "argv": [
+      "xcrun",
+      "clang",
+      "--version"
+    ],
+    "exit_code": 0,
+    "stdout": "Apple clang version 21.0.0 (clang-2100.3.23.3)\nTarget: arm64-apple-darwin27.3.0\nThread model: posix\nInstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin\n",
+    "stderr": ""
+  },
+  "sources": {
+    "WindowProbe.m": "ec42427043c1e4cc5e9313cd45a0e7b0f8ca451c27970e123d1d68870b5e6429",
+    "run-windows.py": "540cdf5d30b58ef767dcf1aad05db459d4e84500c062b6d2729e49fde0b13304"
+  },
+  "scope": "Only two newly created test windows and separate controller; fixture-only captures; no user apps/settings",
+  "running_omniwm": [
+    "16410 /Users/barut/OmniWM/OmniWM/.build/vertical-final/build-b52f3b8a/out/Products/Release/OmniWM"
+  ],
+  "fixture_isolation": "AXHelpTag role; current OmniWM WindowEligibilityPolicy.isExternalSurface rejects before user-rule evaluation"
+}

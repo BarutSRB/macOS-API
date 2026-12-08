@@ -1,0 +1,85 @@
+182978ea8	pacibsp
+182978eac	sub sp,sp,#0xc0
+182978eb0	stp d9,d8,[sp, #0x80]
+182978eb4	stp x22,x21,[sp, #0x90]
+182978eb8	stp x20,x19,[sp, #0xa0]
+182978ebc	stp x29,x30,[sp, #0xb0]
+182978ec0	add x29,sp,#0xb0
+182978ec4	mov x19,x2
+182978ec8	mov x20,x1
+182978ecc	adrp x8,0x1e01cc000
+182978ed0	ldr x8,[x8, #0x7f0]
+182978ed4	ldr x8,[x8]
+182978ed8	stur x8,[x29, #-0x38]
+182978edc	add x21,sp,#0x38
+182978ee0	stp xzr,x21,[sp, #0x38]
+182978ee4	adrp x8,0x182c2b000
+182978ee8	ldr d0,[x8, #0xab0]
+182978eec	str d0,[sp, #0x48]
+182978ef0	add x8,x21,#0x18
+182978ef4	adrp x16,0x182c11000
+182978ef8	add x16,x16,#0x6c0
+182978efc	pacia x16,x8
+182978f00	str x16,[sp, #0x50]
+182978f04	add x8,x21,#0x20
+182978f08	adrp x16,0x182c11000
+182978f0c	add x16,x16,#0x6cc
+182978f10	pacia x16,x8
+182978f14	adrp x8,0x182c4e000
+182978f18	add x8,x8,#0x720
+182978f1c	stp x16,x8,[sp, #0x58]
+182978f20	adrp x8,0x1e0164000
+182978f24	ldr x8,[x8, #0xe40]
+182978f28	ldr q0,[x8]
+182978f2c	stur q0,[sp, #0x68]
+182978f30	adrp x1,0x182c76000
+182978f34	add x1,x1,#0x2f0
+182978f38	bl 0x18296f084
+182978f3c	mov x8,sp
+182978f40	adrp x16,0x1e01cc000
+182978f44	ldr x16,[x16, #0x7d0]
+182978f48	mov x17,x8
+182978f4c	movk x17,#0x6ae1, LSL #48
+182978f50	pacda x16,x17
+182978f54	str x16,[sp]
+182978f58	adrp x9,0x182c2b000
+182978f5c	ldr d0,[x9, #0xc8]
+182978f60	str d0,[sp, #0x8]
+182978f64	add x8,x8,#0x10
+182978f68	adrp x16,0x182978000
+182978f6c	add x16,x16,#0xffc
+182978f70	pacia x16,x8
+182978f74	adrp x8,0x1e2243000
+182978f78	add x8,x8,#0xf88
+182978f7c	stp x16,x8,[sp, #0x10]
+182978f80	str w0,[sp, #0x30]
+182978f84	stp x21,x20,[sp, #0x20]
+182978f88	mov x1,sp
+182978f8c	mov x0,x19
+182978f90	bl 0x182a36370
+182978f94	ldr x8,[sp, #0x40]
+182978f98	ldp d8,d9,[x8, #0x30]
+182978f9c	add x0,sp,#0x38
+182978fa0	mov w1,#0x8
+182978fa4	bl 0x18806c020
+182978fa8	ldur x8,[x29, #-0x38]
+182978fac	adrp x9,0x1e01cc000
+182978fb0	ldr x9,[x9, #0x7f0]
+182978fb4	ldr x9,[x9]
+182978fb8	cmp x9,x8
+182978fbc	b.ne 0x182978fe0
+182978fc0	mov v0.16B,v8.16B
+182978fc4	mov v1.16B,v9.16B
+182978fc8	ldp x29,x30,[sp, #0xb0]
+182978fcc	ldp x20,x19,[sp, #0xa0]
+182978fd0	ldp x22,x21,[sp, #0x90]
+182978fd4	ldp d9,d8,[sp, #0x80]
+182978fd8	add sp,sp,#0xc0
+182978fdc	retab
+182978fe0	bl 0x18806c140
+182978fe4	mov x19,x0
+182978fe8	add x0,sp,#0x38
+182978fec	mov w1,#0x8
+182978ff0	bl 0x18806c020
+182978ff4	mov x0,x19
+182978ff8	bl 0x18806c090

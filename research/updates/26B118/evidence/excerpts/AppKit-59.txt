@@ -1,0 +1,35 @@
+image: AppKit
+old: _$sSo11NSWorkspaceC6AppKitE22DidRenameVolumeMessageVMa @ 0x18b2f7f24 size 32
+new: _$sSo11NSWorkspaceC6AppKitE22DidRenameVolumeMessageVMa @ 0x18b347ec4 size 32
+kind: code token_delta: 1
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -4,3 +4,3 @@
+ dac10a30
+ aa1003e2
+-["B", ["FN", "_block_destroy_helper#anon31#dup2", 0]]
++["B", ["FN", "_$s6AppKit19NSCoreViewResponderCMu#anon3", 0]]
+
+== 26B5112a disassembly (extracted Binaries/AppKit) ==
+000000018b2f29ac <___swift_closure_destructor.271>:
+18b2f7f24:     	adrp	x1, 0x1eb439000 <__OBJC_PROTOCOL_$_NSCoding+0x990>
+18b2f7f28:     	add	x1, x1, #0xe00
+18b2f7f2c:     	adrp	x16, 0x18b8d6000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x156bdda39>
+18b2f7f30:     	add	x16, x16, #0xe88
+18b2f7f34:     	mov	x17, #0xae86            ; =44678
+18b2f7f38:     	pacda	x16, x17
+18b2f7f3c:     	mov	x2, x16
+18b2f7f40:     	b	0x18b2db54c <_block_destroy_helper+0xea8>
+
+== 26B118 disassembly (extracted Binaries/AppKit) ==
+000000018b34294c <___swift_closure_destructor.271>:
+18b347ec4:     	adrp	x1, 0x1eb43e000 <__OBJC_PROTOCOL_$_NSCoding+0x1150>
+18b347ec8:     	add	x1, x1, #0x8f0
+18b347ecc:     	adrp	x16, 0x18b8ee000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x156aa09d4>
+18b347ed0:     	add	x16, x16, #0x874
+18b347ed4:     	mov	x17, #0xae86            ; =44678
+18b347ed8:     	pacda	x16, x17
+18b347edc:     	mov	x2, x16
+18b347ee0:     	b	0x18b2bccfc <___swift_closure_destructor+0x1e2c>

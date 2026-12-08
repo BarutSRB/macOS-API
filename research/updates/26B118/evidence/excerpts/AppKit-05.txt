@@ -1,0 +1,135 @@
+image: AppKit
+old: -[_NSPopoverWindow setParentWindow:] @ 0x18a674f04 size 84
+new: -[_NSPopoverWindow setParentWindow:] @ 0x18a674f3c size 188
+kind: code token_delta: 33
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -1,19 +1,41 @@
+ d503237f
+-d100c3ff
+-a9014ff4
+-a9027bfd
+-910083fd
+-aa0203f3
+-aa0003f4
++d10103ff
++a90157f6
++a9024ff4
++a9037bfd
++9100c3fd
++aa0203f4
++aa0003f3
++["BL", ["UNRESOLVED"]]
++aa0003f5
+ ["LOAD", 4181721096, ["DATA?", "__DATA_CONST", "__objc_superrefs"]]
+-a90023e0
++a90023f3
+ ["ADDR", 2432696321, ["UNRESOLVED"]]
+ 910003e0
++aa1403e2
+ ["BL", ["UNRESOLVED"]]
+-aa1403e0
++aa1303e0
++aa1403e2
++["BL", ["UNRESOLVED"]]
++aa1303e0
++["BL", ["FN", "-[_NSPopoverWindow _updateRemotePopoverDismissalRecognizers]", 0]]
++["LOAD", 3112173576, ["DATA", "__DATA_DIRTY", "__objc_ivar", "__MergedGlobals", 4]]
++8b080268
++f9400108
++aa150108
++b50001c8
++aa1303e0
++["BL", ["UNRESOLVED"]]
++b4000160
++["LOAD", 4181721088, ["UNRESOLVED"]]
++["BL", ["UNRESOLVED"]]
++["ADDR", 2432696323, ["UNRESOLVED"]]
++["LOAD", 4181721092, ["DATA", "__DATA_CONST", "__const", "_NSWindowDidChangeParentWindowNotification", 0]]
+ aa1303e2
++aa1303e5
+ ["BL", ["UNRESOLVED"]]
+-a9427bfd
+-a9414ff4
+-9100c3ff
++a9437bfd
++a9424ff4
++a94157f6
++910103ff
+ d65f0fff
+
+== 26B5112a disassembly (extracted Binaries/AppKit) ==
+000000018a674f04 <-[_NSPopoverWindow setParentWindow:]>:
+18a674f04:     	pacibsp
+18a674f08:     	sub	sp, sp, #0x30
+18a674f0c:     	stp	x20, x19, [sp, #0x10]
+18a674f10:     	stp	x29, x30, [sp, #0x20]
+18a674f14:     	add	x29, sp, #0x20
+18a674f18:     	mov	x19, x2
+18a674f1c:     	mov	x20, x0
+18a674f20:     	adrp	x8, 0x1e0768000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1aba6fa39>
+18a674f24:     	ldr	x8, [x8, #0x918]
+18a674f28:     	stp	x0, x8, [sp]
+18a674f2c:     	adrp	x8, 0x1f591a000 <__NSHitTestResultReportingScope+0x6da62a8>
+18a674f30:     	add	x1, x8, #0xd2d
+18a674f34:     	mov	x0, sp
+18a674f38:     	bl	0x19010ce50 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f050>
+18a674f3c:     	mov	x0, x20
+18a674f40:     	mov	x2, x19
+18a674f44:     	bl	0x19007b1c0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44dd3c0>
+18a674f48:     	ldp	x29, x30, [sp, #0x20]
+18a674f4c:     	ldp	x20, x19, [sp, #0x10]
+18a674f50:     	add	sp, sp, #0x30
+18a674f54:     	retab
+
+== 26B118 disassembly (extracted Binaries/AppKit) ==
+000000018a674f3c <-[_NSPopoverWindow setParentWindow:]>:
+18a674f3c:     	pacibsp
+18a674f40:     	sub	sp, sp, #0x40
+18a674f44:     	stp	x22, x21, [sp, #0x10]
+18a674f48:     	stp	x20, x19, [sp, #0x20]
+18a674f4c:     	stp	x29, x30, [sp, #0x30]
+18a674f50:     	add	x29, sp, #0x30
+18a674f54:     	mov	x20, x2
+18a674f58:     	mov	x19, x0
+18a674f5c:     	bl	0x190068140 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c4e40>
+18a674f60:     	mov	x21, x0
+18a674f64:     	adrp	x8, 0x1e0764000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ab9169d4>
+18a674f68:     	ldr	x8, [x8, #0x4c0]
+18a674f6c:     	stp	x19, x8, [sp]
+18a674f70:     	adrp	x8, 0x1f5934000 <__NSHitTestResultReportingScope+0x6db0268>
+18a674f74:     	add	x1, x8, #0x970
+18a674f78:     	mov	x0, sp
+18a674f7c:     	mov	x2, x20
+18a674f80:     	bl	0x19010ce60 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569b60>
+18a674f84:     	mov	x0, x19
+18a674f88:     	mov	x2, x20
+18a674f8c:     	bl	0x19007b210 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44d7f10>
+18a674f90:     	mov	x0, x19
+18a674f94:     	bl	0x18b00f938 <-[_NSPopoverWindow _updateRemotePopoverDismissalRecognizers]>
+18a674f98:     	adrp	x8, 0x1ed8d1000 <__MergedGlobals+0x10>
+18a674f9c:     	ldrsw	x8, [x8, #0xf6c]
+18a674fa0:     	add	x8, x19, x8
+18a674fa4:     	ldr	x8, [x8]
+18a674fa8:     	orr	x8, x8, x21
+18a674fac:     	cbnz	x8, 0x18a674fe4 <-[_NSPopoverWindow setParentWindow:]+0xa8>
+18a674fb0:     	mov	x0, x19
+18a674fb4:     	bl	0x190068140 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c4e40>
+18a674fb8:     	cbz	x0, 0x18a674fe4 <-[_NSPopoverWindow setParentWindow:]+0xa8>
+18a674fbc:     	adrp	x8, 0x1e0169000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545c5d00>
+18a674fc0:     	ldr	x0, [x8, #0xd28]
+18a674fc4:     	bl	0x19004cd90 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a9a90>
+18a674fc8:     	adrp	x8, 0x1f58a2000 <__NSHitTestResultReportingScope+0x6d1e268>
+18a674fcc:     	add	x3, x8, #0x250
+18a674fd0:     	adrp	x8, 0x1e06fd000 <___block_descriptor_32_e12_^?24?0#8:16l>
+18a674fd4:     	ldr	x4, [x8, #0x68]
+18a674fd8:     	mov	x2, x19
+18a674fdc:     	mov	x5, x19
+18a674fe0:     	bl	0x190040980 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x449d680>
+18a674fe4:     	ldp	x29, x30, [sp, #0x30]
+18a674fe8:     	ldp	x20, x19, [sp, #0x20]
+18a674fec:     	ldp	x22, x21, [sp, #0x10]
+18a674ff0:     	add	sp, sp, #0x40
+18a674ff4:     	retab

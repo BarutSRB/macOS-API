@@ -1,0 +1,865 @@
+image: QuartzCore
+old: __ZN2CA6Render7collectEdb @ 0x18dd482f4 size 1688
+new: __ZN2CA6Render7collectEdb @ 0x18dd4d2f4 size 1688
+kind: data-layout token_delta: 1
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -336,5 +336,5 @@
+ ["BL", ["UNRESOLVED"]]
+ 34ffe4e0
+-f9431aa8
++f9441aa8
+ b40001a8
+ fd402900
+
+== 26B5112a disassembly (extracted Binaries/QuartzCore) ==
+000000018dd482f4 <__ZN2CA6Render7collectEdb>:
+18dd482f4:     	pacibsp
+18dd482f8:     	sub	sp, sp, #0xd0
+18dd482fc:     	stp	d13, d12, [sp, #0x40]
+18dd48300:     	stp	d11, d10, [sp, #0x50]
+18dd48304:     	stp	d9, d8, [sp, #0x60]
+18dd48308:     	stp	x28, x27, [sp, #0x70]
+18dd4830c:     	stp	x26, x25, [sp, #0x80]
+18dd48310:     	stp	x24, x23, [sp, #0x90]
+18dd48314:     	stp	x22, x21, [sp, #0xa0]
+18dd48318:     	stp	x20, x19, [sp, #0xb0]
+18dd4831c:     	stp	x29, x30, [sp, #0xc0]
+18dd48320:     	add	x29, sp, #0xc0
+18dd48324:     	mov.16b	v8, v0
+18dd48328:     	adrp	x8, 0x1e01c8000 <_objc_msgSend$zoom+0x520528a0>
+18dd4832c:     	ldr	x8, [x8, #0x8a8]
+18dd48330:     	ldr	x8, [x8]
+18dd48334:     	str	x8, [sp, #0x38]
+18dd48338:     	tbz	w0, #0x0, 0x18dd48344 <__ZN2CA6Render7collectEdb+0x50>
+18dd4833c:     	mov	w22, #0x1               ; =1
+18dd48340:     	b	0x18dd4836c <__ZN2CA6Render7collectEdb+0x78>
+18dd48344:     	fmov	d0, #-5.00000000
+18dd48348:     	fadd	d9, d8, d0
+18dd4834c:     	adrp	x8, 0x1ed933000 <__ZL1t+0x25f8>
+18dd48350:     	ldr	x8, [x8, #0xfb8]
+18dd48354:     	cmn	x8, #0x1
+18dd48358:     	b.ne	0x18dd488f4 <__ZN2CA6Render7collectEdb+0x600>
+18dd4835c:     	adrp	x8, 0x1ed92f000 <__ZN2CA6RenderL19last_memory_warningE>
+18dd48360:     	ldr	d0, [x8]
+18dd48364:     	fcmp	d0, d9
+18dd48368:     	cset	w22, gt
+18dd4836c:     	adrp	x21, 0x1eb5fd000 <__ZZ15CAViewGetTypeIDE4type>
+18dd48370:     	ldr	x8, [x21, #0x630]
+18dd48374:     	cbz	x8, 0x18dd48584 <__ZN2CA6Render7collectEdb+0x290>
+18dd48378:     	adrp	x0, 0x1eb5fd000 <__ZZ15CAViewGetTypeIDE4type>
+18dd4837c:     	add	x0, x0, #0x628
+18dd48380:     	bl	0x19010d0a0 <_objc_msgSend$zoom+0x1f97940>
+18dd48384:     	cmp	w22, #0x0
+18dd48388:     	mov	w8, #0x1000000          ; =16777216
+18dd4838c:     	mov	w9, #0x400000           ; =4194304
+18dd48390:     	csel	x23, x9, x8, ne
+18dd48394:     	fmov	d0, #10.00000000
+18dd48398:     	fmov	d1, #1.00000000
+18dd4839c:     	fcsel	d10, d1, d0, ne
+18dd483a0:     	ldr	x25, [x21, #0x630]
+18dd483a4:     	cbz	x25, 0x18dd4855c <__ZN2CA6Render7collectEdb+0x268>
+18dd483a8:     	mov	x26, #0x0               ; =0
+18dd483ac:     	mov	x24, #0x0               ; =0
+18dd483b0:     	mov	x8, #0x404e000000000000 ; =4633641066610819072
+18dd483b4:     	fmov	d11, x8
+18dd483b8:     	adrp	x8, 0x18e112000 <_hash.asso_values+0x994>
+18dd483bc:     	ldr	d12, [x8, #0xb0]
+18dd483c0:     	mov	w27, #-0x1              ; =-1
+18dd483c4:     	adrp	x28, 0x1ed934000 <__ZL8timebase+0x8>
+18dd483c8:     	adrp	x19, 0x1ed934000 <__ZL8timebase+0x8>
+18dd483cc:     	mov	x20, x25
+18dd483d0:     	ldr	x25, [x25, #0x8]
+18dd483d4:     	ldr	d0, [x20, #0x50]
+18dd483d8:     	fsub	d9, d8, d0
+18dd483dc:     	ldr	x0, [x20, #0x18]
+18dd483e0:     	cbz	x0, 0x18dd48494 <__ZN2CA6Render7collectEdb+0x1a0>
+18dd483e4:     	ldr	w8, [x20, #0x34]
+18dd483e8:     	tbnz	w8, #0x0, 0x18dd48494 <__ZN2CA6Render7collectEdb+0x1a0>
+18dd483ec:     	fcmp	d9, d11
+18dd483f0:     	b.ge	0x18dd48414 <__ZN2CA6Render7collectEdb+0x120>
+18dd483f4:     	ldr	x9, [x20, #0x20]
+18dd483f8:     	add	x9, x9, x26
+18dd483fc:     	fcmp	d9, d10
+18dd48400:     	ccmp	x9, x23, #0x0, ge
+18dd48404:     	b.hi	0x18dd48414 <__ZN2CA6Render7collectEdb+0x120>
+18dd48408:     	mov	x26, x9
+18dd4840c:     	cbnz	x25, 0x18dd483cc <__ZN2CA6Render7collectEdb+0xd8>
+18dd48410:     	b	0x18dd48540 <__ZN2CA6Render7collectEdb+0x24c>
+18dd48414:     	fcmp	d9, d12
+18dd48418:     	csinc	w10, w22, wzr, mi
+18dd4841c:     	mov	x9, x25
+18dd48420:     	tbnz	w10, #0x0, 0x18dd484a0 <__ZN2CA6Render7collectEdb+0x1ac>
+18dd48424:     	ldr	x9, [x20, #0x20]
+18dd48428:     	add	x10, x9, x24
+18dd4842c:     	mov	w9, #0x10000000         ; =268435456
+18dd48430:     	cmp	x10, x9
+18dd48434:     	mov	x9, x25
+18dd48438:     	b.hi	0x18dd484a0 <__ZN2CA6Render7collectEdb+0x1ac>
+18dd4843c:     	tbnz	w8, #0x11, 0x18dd48490 <__ZN2CA6Render7collectEdb+0x19c>
+18dd48440:     	ldr	w8, [x0, #0x8]
+18dd48444:     	mov	x9, x25
+18dd48448:     	cmp	w8, #0x1
+18dd4844c:     	b.ne	0x18dd484a0 <__ZN2CA6Render7collectEdb+0x1ac>
+18dd48450:     	ldr	x16, [x0]
+18dd48454:     	mov	x17, x0
+18dd48458:     	movk	x17, #0x660e, lsl #48
+18dd4845c:     	autda	x16, x17
+18dd48460:     	ldr	x8, [x16, #0xe0]!
+18dd48464:     	mov	w1, #0x1                ; =1
+18dd48468:     	movk	x16, #0xc867, lsl #48
+18dd4846c:     	blraa	x8, x16
+18dd48470:     	tbz	w0, #0x0, 0x18dd4849c <__ZN2CA6Render7collectEdb+0x1a8>
+18dd48474:     	ldr	w8, [x20, #0x34]
+18dd48478:     	orr	w8, w8, #0x20000
+18dd4847c:     	str	w8, [x20, #0x34]
+18dd48480:     	ldr	x8, [x20, #0x20]
+18dd48484:     	add	x24, x8, x24
+18dd48488:     	cbnz	x25, 0x18dd483cc <__ZN2CA6Render7collectEdb+0xd8>
+18dd4848c:     	b	0x18dd48540 <__ZN2CA6Render7collectEdb+0x24c>
+18dd48490:     	mov	x24, x10
+18dd48494:     	cbnz	x25, 0x18dd483cc <__ZN2CA6Render7collectEdb+0xd8>
+18dd48498:     	b	0x18dd48540 <__ZN2CA6Render7collectEdb+0x24c>
+18dd4849c:     	ldr	x9, [x20, #0x8]
+18dd484a0:     	ldr	x8, [x20]
+18dd484a4:     	cbz	x9, 0x18dd484ac <__ZN2CA6Render7collectEdb+0x1b8>
+18dd484a8:     	str	x8, [x9]
+18dd484ac:     	cbz	x8, 0x18dd484b8 <__ZN2CA6Render7collectEdb+0x1c4>
+18dd484b0:     	str	x9, [x8, #0x8]
+18dd484b4:     	b	0x18dd484bc <__ZN2CA6Render7collectEdb+0x1c8>
+18dd484b8:     	str	x9, [x21, #0x630]
+18dd484bc:     	ldr	x0, [x20, #0x18]
+18dd484c0:     	add	x8, x0, #0x8
+18dd484c4:     	ldaddal	w27, w8, [x8]
+18dd484c8:     	cmp	w8, #0x1
+18dd484cc:     	b.ne	0x18dd484ec <__ZN2CA6Render7collectEdb+0x1f8>
+18dd484d0:     	ldr	x16, [x0]
+18dd484d4:     	mov	x17, x0
+18dd484d8:     	movk	x17, #0x660e, lsl #48
+18dd484dc:     	autda	x16, x17
+18dd484e0:     	ldr	x8, [x16, #0x10]!
+18dd484e4:     	movk	x16, #0xb986, lsl #48
+18dd484e8:     	blraa	x8, x16
+18dd484ec:     	ldr	x8, [x20, #0x10]
+18dd484f0:     	ldr	x0, [x8, #0xa8]
+18dd484f4:     	add	x1, x20, #0x28
+18dd484f8:     	bl	0x18dd09940 <_x_hash_table_remove_ptr>
+18dd484fc:     	ldr	x8, [x28, #0x258]
+18dd48500:     	cmn	x8, #0x1
+18dd48504:     	b.ne	0x18dd4851c <__ZN2CA6Render7collectEdb+0x228>
+18dd48508:     	ldr	x0, [x19, #0x6e0]
+18dd4850c:     	mov	x1, x20
+18dd48510:     	bl	0x19010cac0 <_objc_msgSend$zoom+0x1f97360>
+18dd48514:     	cbnz	x25, 0x18dd483cc <__ZN2CA6Render7collectEdb+0xd8>
+18dd48518:     	b	0x18dd48540 <__ZN2CA6Render7collectEdb+0x24c>
+18dd4851c:     	adrp	x16, 0x18dceb000 <__ZN2CA11Transaction6createEv+0x78>
+18dd48520:     	add	x16, x16, #0x2bc
+18dd48524:     	paciza	x16
+18dd48528:     	mov	x2, x16
+18dd4852c:     	adrp	x0, 0x1ed934000 <__ZL8timebase+0x8>
+18dd48530:     	add	x0, x0, #0x258
+18dd48534:     	mov	x1, #0x0                ; =0
+18dd48538:     	bl	0x19010f8b0 <_objc_msgSend$zoom+0x1f9a150>
+18dd4853c:     	b	0x18dd48508 <__ZN2CA6Render7collectEdb+0x214>
+18dd48540:     	ucvtf	d0, x26
+18dd48544:     	adrp	x8, 0x18e111000 <_stringpool_contents+0x298c>
+18dd48548:     	ldr	d1, [x8, #0x8f8]
+18dd4854c:     	fmul	d11, d0, d1
+18dd48550:     	ucvtf	d0, x24
+18dd48554:     	fmul	d10, d0, d1
+18dd48558:     	b	0x18dd48568 <__ZN2CA6Render7collectEdb+0x274>
+18dd4855c:     	movi.2d	v9, #0000000000000000
+18dd48560:     	movi.2d	v10, #0000000000000000
+18dd48564:     	movi.2d	v11, #0000000000000000
+18dd48568:     	adrp	x8, 0x1ed934000 <__ZL8timebase+0x8>
+18dd4856c:     	ldrb	w8, [x8, #0x5bc]
+18dd48570:     	cmp	w8, #0x1
+18dd48574:     	b.eq	0x18dd4889c <__ZN2CA6Render7collectEdb+0x5a8>
+18dd48578:     	adrp	x0, 0x1eb5fd000 <__ZZ15CAViewGetTypeIDE4type>
+18dd4857c:     	add	x0, x0, #0x628
+18dd48580:     	bl	0x19010d0c0 <_objc_msgSend$zoom+0x1f97960>
+18dd48584:     	adrp	x20, 0x1eb5fb000 <__ZZL16CAGetStatsStructbE23ogl_renderer_stats_main+0x40>
+18dd48588:     	ldr	x8, [x20, #0xf68]
+18dd4858c:     	adrp	x9, 0x1eb5fb000 <__ZZL16CAGetStatsStructbE23ogl_renderer_stats_main+0x40>
+18dd48590:     	ldr	x9, [x9, #0xf38]
+18dd48594:     	cmp	x8, #0x0
+18dd48598:     	adrp	x21, 0x1eb5fb000 <__ZZL16CAGetStatsStructbE23ogl_renderer_stats_main+0x40>
+18dd4859c:     	add	x21, x21, #0xf30
+18dd485a0:     	ccmp	x9, x21, #0x4, ne
+18dd485a4:     	b.eq	0x18dd486b8 <__ZN2CA6Render7collectEdb+0x3c4>
+18dd485a8:     	adrp	x0, 0x1eb5fb000 <__ZZL16CAGetStatsStructbE23ogl_renderer_stats_main+0x40>
+18dd485ac:     	add	x0, x0, #0x440
+18dd485b0:     	bl	0x19010d0a0 <_objc_msgSend$zoom+0x1f97940>
+18dd485b4:     	ldr	x23, [x21, #0x8]
+18dd485b8:     	cmp	x23, x21
+18dd485bc:     	b.eq	0x18dd48604 <__ZN2CA6Render7collectEdb+0x310>
+18dd485c0:     	mov	x22, #0x0               ; =0
+18dd485c4:     	ldr	d0, [x23, #0x20]
+18dd485c8:     	fcmp	d0, d8
+18dd485cc:     	b.gt	0x18dd48614 <__ZN2CA6Render7collectEdb+0x320>
+18dd485d0:     	mov	x19, x23
+18dd485d4:     	ldr	x0, [x20, #0xf68]
+18dd485d8:     	ldr	x23, [x23, #0x8]
+18dd485dc:     	ldr	x1, [x19, #0x10]
+18dd485e0:     	bl	0x18dd12f10 <_x_hash_table_remove>
+18dd485e4:     	ldp	x9, x8, [x19]
+18dd485e8:     	str	x8, [x9, #0x8]
+18dd485ec:     	str	x9, [x8]
+18dd485f0:     	stp	x19, x22, [x19]
+18dd485f4:     	mov	x22, x19
+18dd485f8:     	cmp	x23, x21
+18dd485fc:     	b.ne	0x18dd485c4 <__ZN2CA6Render7collectEdb+0x2d0>
+18dd48600:     	b	0x18dd48618 <__ZN2CA6Render7collectEdb+0x324>
+18dd48604:     	adrp	x0, 0x1eb5fb000 <__ZZL16CAGetStatsStructbE23ogl_renderer_stats_main+0x40>
+18dd48608:     	add	x0, x0, #0x440
+18dd4860c:     	bl	0x19010d0c0 <_objc_msgSend$zoom+0x1f97960>
+18dd48610:     	b	0x18dd486b8 <__ZN2CA6Render7collectEdb+0x3c4>
+18dd48614:     	mov	x19, x22
+18dd48618:     	adrp	x0, 0x1eb5fb000 <__ZZL16CAGetStatsStructbE23ogl_renderer_stats_main+0x40>
+18dd4861c:     	add	x0, x0, #0x440
+18dd48620:     	bl	0x19010d0c0 <_objc_msgSend$zoom+0x1f97960>
+18dd48624:     	cbz	x19, 0x18dd486b8 <__ZN2CA6Render7collectEdb+0x3c4>
+18dd48628:     	adrp	x21, 0x1ed934000 <__ZL8timebase+0x8>
+18dd4862c:     	adrp	x22, 0x1ed934000 <__ZL8timebase+0x8>
+18dd48630:     	adrp	x20, 0x1ed934000 <__ZL8timebase+0x8>
+18dd48634:     	add	x20, x20, #0x258
+18dd48638:     	mov	w23, #-0x1              ; =-1
+18dd4863c:     	ldr	x24, [x19, #0x8]
+18dd48640:     	ldr	x0, [x19, #0x18]
+18dd48644:     	cbz	x0, 0x18dd48674 <__ZN2CA6Render7collectEdb+0x380>
+18dd48648:     	add	x8, x0, #0x8
+18dd4864c:     	ldaddal	w23, w8, [x8]
+18dd48650:     	cmp	w8, #0x1
+18dd48654:     	b.ne	0x18dd48674 <__ZN2CA6Render7collectEdb+0x380>
+18dd48658:     	ldr	x16, [x0]
+18dd4865c:     	mov	x17, x0
+18dd48660:     	movk	x17, #0x660e, lsl #48
+18dd48664:     	autda	x16, x17
+18dd48668:     	ldr	x8, [x16, #0x10]!
+18dd4866c:     	movk	x16, #0xb986, lsl #48
+18dd48670:     	blraa	x8, x16
+18dd48674:     	ldr	x8, [x21, #0x258]
+18dd48678:     	cmn	x8, #0x1
+18dd4867c:     	b.ne	0x18dd48698 <__ZN2CA6Render7collectEdb+0x3a4>
+18dd48680:     	ldr	x0, [x22, #0x6e0]
+18dd48684:     	mov	x1, x19
+18dd48688:     	bl	0x19010cac0 <_objc_msgSend$zoom+0x1f97360>
+18dd4868c:     	mov	x19, x24
+18dd48690:     	cbnz	x24, 0x18dd4863c <__ZN2CA6Render7collectEdb+0x348>
+18dd48694:     	b	0x18dd486b8 <__ZN2CA6Render7collectEdb+0x3c4>
+18dd48698:     	adrp	x16, 0x18dceb000 <__ZN2CA11Transaction6createEv+0x78>
+18dd4869c:     	add	x16, x16, #0x2bc
+18dd486a0:     	paciza	x16
+18dd486a4:     	mov	x2, x16
+18dd486a8:     	mov	x0, x20
+18dd486ac:     	mov	x1, #0x0                ; =0
+18dd486b0:     	bl	0x19010f8b0 <_objc_msgSend$zoom+0x1f9a150>
+18dd486b4:     	b	0x18dd48680 <__ZN2CA6Render7collectEdb+0x38c>
+18dd486b8:     	adrp	x20, 0x1ed92f000 <__ZN2CA6RenderL19last_memory_warningE>
+18dd486bc:     	ldr	x8, [x20, #0x90]
+18dd486c0:     	adrp	x9, 0x1ed92f000 <__ZN2CA6RenderL19last_memory_warningE>
+18dd486c4:     	ldr	x9, [x9, #0x80]
+18dd486c8:     	cmp	x8, #0x0
+18dd486cc:     	adrp	x21, 0x1ed92f000 <__ZN2CA6RenderL19last_memory_warningE>
+18dd486d0:     	add	x21, x21, #0x78
+18dd486d4:     	ccmp	x9, x21, #0x4, ne
+18dd486d8:     	b.eq	0x18dd487ec <__ZN2CA6Render7collectEdb+0x4f8>
+18dd486dc:     	adrp	x0, 0x1ed92e000 <__ZZL9vfd_tablevE9vfd_table+0x70>
+18dd486e0:     	add	x0, x0, #0x8a8
+18dd486e4:     	bl	0x19010d0a0 <_objc_msgSend$zoom+0x1f97940>
+18dd486e8:     	ldr	x23, [x21, #0x8]
+18dd486ec:     	cmp	x23, x21
+18dd486f0:     	b.eq	0x18dd48738 <__ZN2CA6Render7collectEdb+0x444>
+18dd486f4:     	mov	x22, #0x0               ; =0
+18dd486f8:     	ldr	d0, [x23, #0x20]
+18dd486fc:     	fcmp	d0, d8
+18dd48700:     	b.gt	0x18dd48748 <__ZN2CA6Render7collectEdb+0x454>
+18dd48704:     	mov	x19, x23
+18dd48708:     	ldr	x0, [x20, #0x90]
+18dd4870c:     	ldr	x23, [x23, #0x8]
+18dd48710:     	ldr	x1, [x19, #0x10]
+18dd48714:     	bl	0x18dd12f10 <_x_hash_table_remove>
+18dd48718:     	ldp	x9, x8, [x19]
+18dd4871c:     	str	x8, [x9, #0x8]
+18dd48720:     	str	x9, [x8]
+18dd48724:     	stp	x19, x22, [x19]
+18dd48728:     	mov	x22, x19
+18dd4872c:     	cmp	x23, x21
+18dd48730:     	b.ne	0x18dd486f8 <__ZN2CA6Render7collectEdb+0x404>
+18dd48734:     	b	0x18dd4874c <__ZN2CA6Render7collectEdb+0x458>
+18dd48738:     	adrp	x0, 0x1ed92e000 <__ZZL9vfd_tablevE9vfd_table+0x70>
+18dd4873c:     	add	x0, x0, #0x8a8
+18dd48740:     	bl	0x19010d0c0 <_objc_msgSend$zoom+0x1f97960>
+18dd48744:     	b	0x18dd487ec <__ZN2CA6Render7collectEdb+0x4f8>
+18dd48748:     	mov	x19, x22
+18dd4874c:     	adrp	x0, 0x1ed92e000 <__ZZL9vfd_tablevE9vfd_table+0x70>
+18dd48750:     	add	x0, x0, #0x8a8
+18dd48754:     	bl	0x19010d0c0 <_objc_msgSend$zoom+0x1f97960>
+18dd48758:     	cbz	x19, 0x18dd487ec <__ZN2CA6Render7collectEdb+0x4f8>
+18dd4875c:     	adrp	x21, 0x1ed934000 <__ZL8timebase+0x8>
+18dd48760:     	adrp	x22, 0x1ed934000 <__ZL8timebase+0x8>
+18dd48764:     	adrp	x20, 0x1ed934000 <__ZL8timebase+0x8>
+18dd48768:     	add	x20, x20, #0x258
+18dd4876c:     	mov	w23, #-0x1              ; =-1
+18dd48770:     	ldr	x24, [x19, #0x8]
+18dd48774:     	ldr	x0, [x19, #0x18]
+18dd48778:     	cbz	x0, 0x18dd487a8 <__ZN2CA6Render7collectEdb+0x4b4>
+18dd4877c:     	add	x8, x0, #0x8
+18dd48780:     	ldaddal	w23, w8, [x8]
+18dd48784:     	cmp	w8, #0x1
+18dd48788:     	b.ne	0x18dd487a8 <__ZN2CA6Render7collectEdb+0x4b4>
+18dd4878c:     	ldr	x16, [x0]
+18dd48790:     	mov	x17, x0
+18dd48794:     	movk	x17, #0x660e, lsl #48
+18dd48798:     	autda	x16, x17
+18dd4879c:     	ldr	x8, [x16, #0x10]!
+18dd487a0:     	movk	x16, #0xb986, lsl #48
+18dd487a4:     	blraa	x8, x16
+18dd487a8:     	ldr	x8, [x21, #0x258]
+18dd487ac:     	cmn	x8, #0x1
+18dd487b0:     	b.ne	0x18dd487cc <__ZN2CA6Render7collectEdb+0x4d8>
+18dd487b4:     	ldr	x0, [x22, #0x6e0]
+18dd487b8:     	mov	x1, x19
+18dd487bc:     	bl	0x19010cac0 <_objc_msgSend$zoom+0x1f97360>
+18dd487c0:     	mov	x19, x24
+18dd487c4:     	cbnz	x24, 0x18dd48770 <__ZN2CA6Render7collectEdb+0x47c>
+18dd487c8:     	b	0x18dd487ec <__ZN2CA6Render7collectEdb+0x4f8>
+18dd487cc:     	adrp	x16, 0x18dceb000 <__ZN2CA11Transaction6createEv+0x78>
+18dd487d0:     	add	x16, x16, #0x2bc
+18dd487d4:     	paciza	x16
+18dd487d8:     	mov	x2, x16
+18dd487dc:     	mov	x0, x20
+18dd487e0:     	mov	x1, #0x0                ; =0
+18dd487e4:     	bl	0x19010f8b0 <_objc_msgSend$zoom+0x1f9a150>
+18dd487e8:     	b	0x18dd487b4 <__ZN2CA6Render7collectEdb+0x4c0>
+18dd487ec:     	str	d8, [sp]
+18dd487f0:     	adrp	x19, 0x1eb5f9000 <_OBJC_IVAR_$_CADisplayStateControl._server_port>
+18dd487f4:     	ldr	x8, [x19, #0x430]
+18dd487f8:     	and	x8, x8, #0x7fffffffffffffff
+18dd487fc:     	mov	x9, #0x7fefffffffffffff ; =9218868437227405311
+18dd48800:     	cmp	x8, x9
+18dd48804:     	b.gt	0x18dd48858 <__ZN2CA6Render7collectEdb+0x564>
+18dd48808:     	adrp	x0, 0x1eb5fb000 <__ZZL16CAGetStatsStructbE23ogl_renderer_stats_main+0x40>
+18dd4880c:     	add	x0, x0, #0x558
+18dd48810:     	bl	0x19010d0a0 <_objc_msgSend$zoom+0x1f97940>
+18dd48814:     	ldr	d0, [x19, #0x430]
+18dd48818:     	adrp	x8, 0x1eb5fb000 <__ZZL16CAGetStatsStructbE23ogl_renderer_stats_main+0x40>
+18dd4881c:     	ldr	x0, [x8, #0x560]
+18dd48820:     	fcmp	d8, d0
+18dd48824:     	ccmp	x0, #0x0, #0x4, pl
+18dd48828:     	b.eq	0x18dd4884c <__ZN2CA6Render7collectEdb+0x558>
+18dd4882c:     	mov	x8, #0x7ff0000000000000 ; =9218868437227405312
+18dd48830:     	str	x8, [x19, #0x430]
+18dd48834:     	adrp	x16, 0x18de7b000 <__ZN2CA6Render5Image11SubimageKey4hashEPS2_+0x1c>
+18dd48838:     	add	x16, x16, #0x168
+18dd4883c:     	paciza	x16
+18dd48840:     	mov	x1, x16
+18dd48844:     	mov	x2, sp
+18dd48848:     	bl	0x18dd0aaa4 <_x_hash_table_remove_if>
+18dd4884c:     	adrp	x0, 0x1eb5fb000 <__ZZL16CAGetStatsStructbE23ogl_renderer_stats_main+0x40>
+18dd48850:     	add	x0, x0, #0x558
+18dd48854:     	bl	0x19010d0c0 <_objc_msgSend$zoom+0x1f97960>
+18dd48858:     	ldr	x8, [sp, #0x38]
+18dd4885c:     	adrp	x9, 0x1e01c8000 <_objc_msgSend$zoom+0x520528a0>
+18dd48860:     	ldr	x9, [x9, #0x8a8]
+18dd48864:     	ldr	x9, [x9]
+18dd48868:     	cmp	x9, x8
+18dd4886c:     	b.ne	0x18dd48970 <__ZN2CA6Render7collectEdb+0x67c>
+18dd48870:     	ldp	x29, x30, [sp, #0xc0]
+18dd48874:     	ldp	x20, x19, [sp, #0xb0]
+18dd48878:     	ldp	x22, x21, [sp, #0xa0]
+18dd4887c:     	ldp	x24, x23, [sp, #0x90]
+18dd48880:     	ldp	x26, x25, [sp, #0x80]
+18dd48884:     	ldp	x28, x27, [sp, #0x70]
+18dd48888:     	ldp	d9, d8, [sp, #0x60]
+18dd4888c:     	ldp	d11, d10, [sp, #0x50]
+18dd48890:     	ldp	d13, d12, [sp, #0x40]
+18dd48894:     	add	sp, sp, #0xd0
+18dd48898:     	retab
+18dd4889c:     	adrp	x8, 0x1eb5fd000 <__ZZ15CAViewGetTypeIDE4type>
+18dd488a0:     	ldr	d0, [x8, #0x638]
+18dd488a4:     	fmov	d1, #1.00000000
+18dd488a8:     	fadd	d0, d0, d1
+18dd488ac:     	fcmp	d8, d0
+18dd488b0:     	b.lt	0x18dd48578 <__ZN2CA6Render7collectEdb+0x284>
+18dd488b4:     	str	d8, [x8, #0x638]
+18dd488b8:     	adrp	x8, 0x1ed92e000 <__ZZL9vfd_tablevE9vfd_table+0x70>
+18dd488bc:     	ldr	x8, [x8, #0x960]
+18dd488c0:     	cmn	x8, #0x1
+18dd488c4:     	b.ne	0x18dd48974 <__ZN2CA6Render7collectEdb+0x680>
+18dd488c8:     	adrp	x8, 0x1ed92e000 <__ZZL9vfd_tablevE9vfd_table+0x70>
+18dd488cc:     	ldr	x19, [x8, #0x968]
+18dd488d0:     	mov	x0, x19
+18dd488d4:     	mov	w1, #0x0                ; =0
+18dd488d8:     	bl	0x1900fa0c0 <_objc_msgSend$zoom+0x1f84960>
+18dd488dc:     	cbz	w0, 0x18dd48578 <__ZN2CA6Render7collectEdb+0x284>
+18dd488e0:     	ldr	x8, [x21, #0x630]
+18dd488e4:     	cbz	x8, 0x18dd48918 <__ZN2CA6Render7collectEdb+0x624>
+18dd488e8:     	ldr	d0, [x8, #0x50]
+18dd488ec:     	fsub	d0, d8, d0
+18dd488f0:     	b	0x18dd4891c <__ZN2CA6Render7collectEdb+0x628>
+18dd488f4:     	adrp	x0, 0x1ed933000 <__ZL1t+0x25f8>
+18dd488f8:     	add	x0, x0, #0xfb8
+18dd488fc:     	adrp	x16, 0x18dceb000 <__ZN2CA11Transaction6createEv+0x78>
+18dd48900:     	add	x16, x16, #0x138
+18dd48904:     	paciza	x16
+18dd48908:     	mov	x2, x16
+18dd4890c:     	mov	x1, #0x0                ; =0
+18dd48910:     	bl	0x19010f8b0 <_objc_msgSend$zoom+0x1f9a150>
+18dd48914:     	b	0x18dd4835c <__ZN2CA6Render7collectEdb+0x68>
+18dd48918:     	movi.2d	v0, #0000000000000000
+18dd4891c:     	adrp	x8, 0x18e111000 <_stringpool_contents+0x298c>
+18dd48920:     	ldr	d1, [x8, #0xa90]
+18dd48924:     	str	s1, [sp]
+18dd48928:     	stur	d11, [sp, #0x4]
+18dd4892c:     	mov	w8, #0x800              ; =2048
+18dd48930:     	strh	w8, [sp, #0xc]
+18dd48934:     	stur	d10, [sp, #0xe]
+18dd48938:     	strh	w8, [sp, #0x16]
+18dd4893c:     	str	d0, [sp, #0x18]
+18dd48940:     	strh	w8, [sp, #0x20]
+18dd48944:     	stur	d9, [sp, #0x22]
+18dd48948:     	adrp	x0, 0x18dce9000 <_xpc_uint64_get_value+0x18dce9000>
+18dd4894c:     	add	x0, x0, #0x0
+18dd48950:     	adrp	x3, 0x18e150000 <_xpc_uint64_get_value+0x18e150000>
+18dd48954:     	add	x3, x3, #0xfa
+18dd48958:     	mov	x4, sp
+18dd4895c:     	mov	x1, x19
+18dd48960:     	mov	w2, #0x0                ; =0
+18dd48964:     	mov	w5, #0x2a               ; =42
+18dd48968:     	bl	0x1900f9b70 <_objc_msgSend$zoom+0x1f84410>
+18dd4896c:     	b	0x18dd48578 <__ZN2CA6Render7collectEdb+0x284>
+18dd48970:     	bl	0x1900f9ac0 <_objc_msgSend$zoom+0x1f84360>
+18dd48974:     	adrp	x0, 0x1ed92e000 <__ZZL9vfd_tablevE9vfd_table+0x70>
+18dd48978:     	add	x0, x0, #0x960
+18dd4897c:     	adrp	x1, 0x1e2d04000 <_CASCARenderServices_subsystem+0xd68>
+18dd48980:     	add	x1, x1, #0xb58
+18dd48984:     	bl	0x19010c420 <_objc_msgSend$zoom+0x1f96cc0>
+18dd48988:     	b	0x18dd488c8 <__ZN2CA6Render7collectEdb+0x5d4>
+
+== 26B118 disassembly (extracted Binaries/QuartzCore) ==
+000000018dd4d2f4 <__ZN2CA6Render7collectEdb>:
+18dd4d2f4:     	pacibsp
+18dd4d2f8:     	sub	sp, sp, #0xd0
+18dd4d2fc:     	stp	d13, d12, [sp, #0x40]
+18dd4d300:     	stp	d11, d10, [sp, #0x50]
+18dd4d304:     	stp	d9, d8, [sp, #0x60]
+18dd4d308:     	stp	x28, x27, [sp, #0x70]
+18dd4d30c:     	stp	x26, x25, [sp, #0x80]
+18dd4d310:     	stp	x24, x23, [sp, #0x90]
+18dd4d314:     	stp	x22, x21, [sp, #0xa0]
+18dd4d318:     	stp	x20, x19, [sp, #0xb0]
+18dd4d31c:     	stp	x29, x30, [sp, #0xc0]
+18dd4d320:     	add	x29, sp, #0xc0
+18dd4d324:     	mov.16b	v8, v0
+18dd4d328:     	adrp	x8, 0x1e01c4000 <_objc_msgSend$zoom+0x52049820>
+18dd4d32c:     	ldr	x8, [x8, #0x920]
+18dd4d330:     	ldr	x8, [x8]
+18dd4d334:     	str	x8, [sp, #0x38]
+18dd4d338:     	tbz	w0, #0x0, 0x18dd4d344 <__ZN2CA6Render7collectEdb+0x50>
+18dd4d33c:     	mov	w22, #0x1               ; =1
+18dd4d340:     	b	0x18dd4d36c <__ZN2CA6Render7collectEdb+0x78>
+18dd4d344:     	fmov	d0, #-5.00000000
+18dd4d348:     	fadd	d9, d8, d0
+18dd4d34c:     	adrp	x8, 0x1ed93b000 <__ZL1t+0x25f8>
+18dd4d350:     	ldr	x8, [x8, #0xfb8]
+18dd4d354:     	cmn	x8, #0x1
+18dd4d358:     	b.ne	0x18dd4d8f4 <__ZN2CA6Render7collectEdb+0x600>
+18dd4d35c:     	adrp	x8, 0x1ed937000 <__ZN2CA6RenderL19last_memory_warningE>
+18dd4d360:     	ldr	d0, [x8]
+18dd4d364:     	fcmp	d0, d9
+18dd4d368:     	cset	w22, gt
+18dd4d36c:     	adrp	x21, 0x1eb601000 <__ZZ20get_setters_for_typeIN2CA6Render15SpringAnimationEERKDavE15spring_anim_map+0x10>
+18dd4d370:     	ldr	x8, [x21, #0x830]
+18dd4d374:     	cbz	x8, 0x18dd4d584 <__ZN2CA6Render7collectEdb+0x290>
+18dd4d378:     	adrp	x0, 0x1eb601000 <__ZZ20get_setters_for_typeIN2CA6Render15SpringAnimationEERKDavE15spring_anim_map+0x10>
+18dd4d37c:     	add	x0, x0, #0x828
+18dd4d380:     	bl	0x19010d0b0 <_objc_msgSend$zoom+0x1f928d0>
+18dd4d384:     	cmp	w22, #0x0
+18dd4d388:     	mov	w8, #0x1000000          ; =16777216
+18dd4d38c:     	mov	w9, #0x400000           ; =4194304
+18dd4d390:     	csel	x23, x9, x8, ne
+18dd4d394:     	fmov	d0, #10.00000000
+18dd4d398:     	fmov	d1, #1.00000000
+18dd4d39c:     	fcsel	d10, d1, d0, ne
+18dd4d3a0:     	ldr	x25, [x21, #0x830]
+18dd4d3a4:     	cbz	x25, 0x18dd4d55c <__ZN2CA6Render7collectEdb+0x268>
+18dd4d3a8:     	mov	x26, #0x0               ; =0
+18dd4d3ac:     	mov	x24, #0x0               ; =0
+18dd4d3b0:     	mov	x8, #0x404e000000000000 ; =4633641066610819072
+18dd4d3b4:     	fmov	d11, x8
+18dd4d3b8:     	adrp	x8, 0x18e117000 <_hash.asso_values+0x914>
+18dd4d3bc:     	ldr	d12, [x8, #0x130]
+18dd4d3c0:     	mov	w27, #-0x1              ; =-1
+18dd4d3c4:     	adrp	x28, 0x1ed93c000 <__ZL8timebase+0x8>
+18dd4d3c8:     	adrp	x19, 0x1ed93c000 <__ZL8timebase+0x8>
+18dd4d3cc:     	mov	x20, x25
+18dd4d3d0:     	ldr	x25, [x25, #0x8]
+18dd4d3d4:     	ldr	d0, [x20, #0x50]
+18dd4d3d8:     	fsub	d9, d8, d0
+18dd4d3dc:     	ldr	x0, [x20, #0x18]
+18dd4d3e0:     	cbz	x0, 0x18dd4d494 <__ZN2CA6Render7collectEdb+0x1a0>
+18dd4d3e4:     	ldr	w8, [x20, #0x34]
+18dd4d3e8:     	tbnz	w8, #0x0, 0x18dd4d494 <__ZN2CA6Render7collectEdb+0x1a0>
+18dd4d3ec:     	fcmp	d9, d11
+18dd4d3f0:     	b.ge	0x18dd4d414 <__ZN2CA6Render7collectEdb+0x120>
+18dd4d3f4:     	ldr	x9, [x20, #0x20]
+18dd4d3f8:     	add	x9, x9, x26
+18dd4d3fc:     	fcmp	d9, d10
+18dd4d400:     	ccmp	x9, x23, #0x0, ge
+18dd4d404:     	b.hi	0x18dd4d414 <__ZN2CA6Render7collectEdb+0x120>
+18dd4d408:     	mov	x26, x9
+18dd4d40c:     	cbnz	x25, 0x18dd4d3cc <__ZN2CA6Render7collectEdb+0xd8>
+18dd4d410:     	b	0x18dd4d540 <__ZN2CA6Render7collectEdb+0x24c>
+18dd4d414:     	fcmp	d9, d12
+18dd4d418:     	csinc	w10, w22, wzr, mi
+18dd4d41c:     	mov	x9, x25
+18dd4d420:     	tbnz	w10, #0x0, 0x18dd4d4a0 <__ZN2CA6Render7collectEdb+0x1ac>
+18dd4d424:     	ldr	x9, [x20, #0x20]
+18dd4d428:     	add	x10, x9, x24
+18dd4d42c:     	mov	w9, #0x10000000         ; =268435456
+18dd4d430:     	cmp	x10, x9
+18dd4d434:     	mov	x9, x25
+18dd4d438:     	b.hi	0x18dd4d4a0 <__ZN2CA6Render7collectEdb+0x1ac>
+18dd4d43c:     	tbnz	w8, #0x11, 0x18dd4d490 <__ZN2CA6Render7collectEdb+0x19c>
+18dd4d440:     	ldr	w8, [x0, #0x8]
+18dd4d444:     	mov	x9, x25
+18dd4d448:     	cmp	w8, #0x1
+18dd4d44c:     	b.ne	0x18dd4d4a0 <__ZN2CA6Render7collectEdb+0x1ac>
+18dd4d450:     	ldr	x16, [x0]
+18dd4d454:     	mov	x17, x0
+18dd4d458:     	movk	x17, #0x660e, lsl #48
+18dd4d45c:     	autda	x16, x17
+18dd4d460:     	ldr	x8, [x16, #0xe0]!
+18dd4d464:     	mov	w1, #0x1                ; =1
+18dd4d468:     	movk	x16, #0xc867, lsl #48
+18dd4d46c:     	blraa	x8, x16
+18dd4d470:     	tbz	w0, #0x0, 0x18dd4d49c <__ZN2CA6Render7collectEdb+0x1a8>
+18dd4d474:     	ldr	w8, [x20, #0x34]
+18dd4d478:     	orr	w8, w8, #0x20000
+18dd4d47c:     	str	w8, [x20, #0x34]
+18dd4d480:     	ldr	x8, [x20, #0x20]
+18dd4d484:     	add	x24, x8, x24
+18dd4d488:     	cbnz	x25, 0x18dd4d3cc <__ZN2CA6Render7collectEdb+0xd8>
+18dd4d48c:     	b	0x18dd4d540 <__ZN2CA6Render7collectEdb+0x24c>
+18dd4d490:     	mov	x24, x10
+18dd4d494:     	cbnz	x25, 0x18dd4d3cc <__ZN2CA6Render7collectEdb+0xd8>
+18dd4d498:     	b	0x18dd4d540 <__ZN2CA6Render7collectEdb+0x24c>
+18dd4d49c:     	ldr	x9, [x20, #0x8]
+18dd4d4a0:     	ldr	x8, [x20]
+18dd4d4a4:     	cbz	x9, 0x18dd4d4ac <__ZN2CA6Render7collectEdb+0x1b8>
+18dd4d4a8:     	str	x8, [x9]
+18dd4d4ac:     	cbz	x8, 0x18dd4d4b8 <__ZN2CA6Render7collectEdb+0x1c4>
+18dd4d4b0:     	str	x9, [x8, #0x8]
+18dd4d4b4:     	b	0x18dd4d4bc <__ZN2CA6Render7collectEdb+0x1c8>
+18dd4d4b8:     	str	x9, [x21, #0x830]
+18dd4d4bc:     	ldr	x0, [x20, #0x18]
+18dd4d4c0:     	add	x8, x0, #0x8
+18dd4d4c4:     	ldaddal	w27, w8, [x8]
+18dd4d4c8:     	cmp	w8, #0x1
+18dd4d4cc:     	b.ne	0x18dd4d4ec <__ZN2CA6Render7collectEdb+0x1f8>
+18dd4d4d0:     	ldr	x16, [x0]
+18dd4d4d4:     	mov	x17, x0
+18dd4d4d8:     	movk	x17, #0x660e, lsl #48
+18dd4d4dc:     	autda	x16, x17
+18dd4d4e0:     	ldr	x8, [x16, #0x10]!
+18dd4d4e4:     	movk	x16, #0xb986, lsl #48
+18dd4d4e8:     	blraa	x8, x16
+18dd4d4ec:     	ldr	x8, [x20, #0x10]
+18dd4d4f0:     	ldr	x0, [x8, #0xa8]
+18dd4d4f4:     	add	x1, x20, #0x28
+18dd4d4f8:     	bl	0x18dd0e940 <_x_hash_table_remove_ptr>
+18dd4d4fc:     	ldr	x8, [x28, #0x258]
+18dd4d500:     	cmn	x8, #0x1
+18dd4d504:     	b.ne	0x18dd4d51c <__ZN2CA6Render7collectEdb+0x228>
+18dd4d508:     	ldr	x0, [x19, #0x6e0]
+18dd4d50c:     	mov	x1, x20
+18dd4d510:     	bl	0x19010cad0 <_objc_msgSend$zoom+0x1f922f0>
+18dd4d514:     	cbnz	x25, 0x18dd4d3cc <__ZN2CA6Render7collectEdb+0xd8>
+18dd4d518:     	b	0x18dd4d540 <__ZN2CA6Render7collectEdb+0x24c>
+18dd4d51c:     	adrp	x16, 0x18dcf0000 <__ZN2CA11Transaction6createEv+0x78>
+18dd4d520:     	add	x16, x16, #0x2bc
+18dd4d524:     	paciza	x16
+18dd4d528:     	mov	x2, x16
+18dd4d52c:     	adrp	x0, 0x1ed93c000 <__ZL8timebase+0x8>
+18dd4d530:     	add	x0, x0, #0x258
+18dd4d534:     	mov	x1, #0x0                ; =0
+18dd4d538:     	bl	0x19010f8c0 <_objc_msgSend$zoom+0x1f950e0>
+18dd4d53c:     	b	0x18dd4d508 <__ZN2CA6Render7collectEdb+0x214>
+18dd4d540:     	ucvtf	d0, x26
+18dd4d544:     	adrp	x8, 0x18e116000 <_stringpool_contents+0x290c>
+18dd4d548:     	ldr	d1, [x8, #0x978]
+18dd4d54c:     	fmul	d11, d0, d1
+18dd4d550:     	ucvtf	d0, x24
+18dd4d554:     	fmul	d10, d0, d1
+18dd4d558:     	b	0x18dd4d568 <__ZN2CA6Render7collectEdb+0x274>
+18dd4d55c:     	movi.2d	v9, #0000000000000000
+18dd4d560:     	movi.2d	v10, #0000000000000000
+18dd4d564:     	movi.2d	v11, #0000000000000000
+18dd4d568:     	adrp	x8, 0x1ed93c000 <__ZL8timebase+0x8>
+18dd4d56c:     	ldrb	w8, [x8, #0x5bc]
+18dd4d570:     	cmp	w8, #0x1
+18dd4d574:     	b.eq	0x18dd4d89c <__ZN2CA6Render7collectEdb+0x5a8>
+18dd4d578:     	adrp	x0, 0x1eb601000 <__ZZ20get_setters_for_typeIN2CA6Render15SpringAnimationEERKDavE15spring_anim_map+0x10>
+18dd4d57c:     	add	x0, x0, #0x828
+18dd4d580:     	bl	0x19010d0d0 <_objc_msgSend$zoom+0x1f928f0>
+18dd4d584:     	adrp	x20, 0x1eb600000 <__kHDRProcessingApiInterfaceVersionKey+0x10>
+18dd4d588:     	ldr	x8, [x20, #0x168]
+18dd4d58c:     	adrp	x9, 0x1eb600000 <__kHDRProcessingApiInterfaceVersionKey+0x10>
+18dd4d590:     	ldr	x9, [x9, #0x138]
+18dd4d594:     	cmp	x8, #0x0
+18dd4d598:     	adrp	x21, 0x1eb600000 <__kHDRProcessingApiInterfaceVersionKey+0x10>
+18dd4d59c:     	add	x21, x21, #0x130
+18dd4d5a0:     	ccmp	x9, x21, #0x4, ne
+18dd4d5a4:     	b.eq	0x18dd4d6b8 <__ZN2CA6Render7collectEdb+0x3c4>
+18dd4d5a8:     	adrp	x0, 0x1eb5ff000 <__ZZN2CA12WindowServer12IOMFBDisplay19update_chromaticityEPK14__CFDictionaryE2p3+0x20>
+18dd4d5ac:     	add	x0, x0, #0x640
+18dd4d5b0:     	bl	0x19010d0b0 <_objc_msgSend$zoom+0x1f928d0>
+18dd4d5b4:     	ldr	x23, [x21, #0x8]
+18dd4d5b8:     	cmp	x23, x21
+18dd4d5bc:     	b.eq	0x18dd4d604 <__ZN2CA6Render7collectEdb+0x310>
+18dd4d5c0:     	mov	x22, #0x0               ; =0
+18dd4d5c4:     	ldr	d0, [x23, #0x20]
+18dd4d5c8:     	fcmp	d0, d8
+18dd4d5cc:     	b.gt	0x18dd4d614 <__ZN2CA6Render7collectEdb+0x320>
+18dd4d5d0:     	mov	x19, x23
+18dd4d5d4:     	ldr	x0, [x20, #0x168]
+18dd4d5d8:     	ldr	x23, [x23, #0x8]
+18dd4d5dc:     	ldr	x1, [x19, #0x10]
+18dd4d5e0:     	bl	0x18dd17f10 <_x_hash_table_remove>
+18dd4d5e4:     	ldp	x9, x8, [x19]
+18dd4d5e8:     	str	x8, [x9, #0x8]
+18dd4d5ec:     	str	x9, [x8]
+18dd4d5f0:     	stp	x19, x22, [x19]
+18dd4d5f4:     	mov	x22, x19
+18dd4d5f8:     	cmp	x23, x21
+18dd4d5fc:     	b.ne	0x18dd4d5c4 <__ZN2CA6Render7collectEdb+0x2d0>
+18dd4d600:     	b	0x18dd4d618 <__ZN2CA6Render7collectEdb+0x324>
+18dd4d604:     	adrp	x0, 0x1eb5ff000 <__ZZN2CA12WindowServer12IOMFBDisplay19update_chromaticityEPK14__CFDictionaryE2p3+0x20>
+18dd4d608:     	add	x0, x0, #0x640
+18dd4d60c:     	bl	0x19010d0d0 <_objc_msgSend$zoom+0x1f928f0>
+18dd4d610:     	b	0x18dd4d6b8 <__ZN2CA6Render7collectEdb+0x3c4>
+18dd4d614:     	mov	x19, x22
+18dd4d618:     	adrp	x0, 0x1eb5ff000 <__ZZN2CA12WindowServer12IOMFBDisplay19update_chromaticityEPK14__CFDictionaryE2p3+0x20>
+18dd4d61c:     	add	x0, x0, #0x640
+18dd4d620:     	bl	0x19010d0d0 <_objc_msgSend$zoom+0x1f928f0>
+18dd4d624:     	cbz	x19, 0x18dd4d6b8 <__ZN2CA6Render7collectEdb+0x3c4>
+18dd4d628:     	adrp	x21, 0x1ed93c000 <__ZL8timebase+0x8>
+18dd4d62c:     	adrp	x22, 0x1ed93c000 <__ZL8timebase+0x8>
+18dd4d630:     	adrp	x20, 0x1ed93c000 <__ZL8timebase+0x8>
+18dd4d634:     	add	x20, x20, #0x258
+18dd4d638:     	mov	w23, #-0x1              ; =-1
+18dd4d63c:     	ldr	x24, [x19, #0x8]
+18dd4d640:     	ldr	x0, [x19, #0x18]
+18dd4d644:     	cbz	x0, 0x18dd4d674 <__ZN2CA6Render7collectEdb+0x380>
+18dd4d648:     	add	x8, x0, #0x8
+18dd4d64c:     	ldaddal	w23, w8, [x8]
+18dd4d650:     	cmp	w8, #0x1
+18dd4d654:     	b.ne	0x18dd4d674 <__ZN2CA6Render7collectEdb+0x380>
+18dd4d658:     	ldr	x16, [x0]
+18dd4d65c:     	mov	x17, x0
+18dd4d660:     	movk	x17, #0x660e, lsl #48
+18dd4d664:     	autda	x16, x17
+18dd4d668:     	ldr	x8, [x16, #0x10]!
+18dd4d66c:     	movk	x16, #0xb986, lsl #48
+18dd4d670:     	blraa	x8, x16
+18dd4d674:     	ldr	x8, [x21, #0x258]
+18dd4d678:     	cmn	x8, #0x1
+18dd4d67c:     	b.ne	0x18dd4d698 <__ZN2CA6Render7collectEdb+0x3a4>
+18dd4d680:     	ldr	x0, [x22, #0x6e0]
+18dd4d684:     	mov	x1, x19
+18dd4d688:     	bl	0x19010cad0 <_objc_msgSend$zoom+0x1f922f0>
+18dd4d68c:     	mov	x19, x24
+18dd4d690:     	cbnz	x24, 0x18dd4d63c <__ZN2CA6Render7collectEdb+0x348>
+18dd4d694:     	b	0x18dd4d6b8 <__ZN2CA6Render7collectEdb+0x3c4>
+18dd4d698:     	adrp	x16, 0x18dcf0000 <__ZN2CA11Transaction6createEv+0x78>
+18dd4d69c:     	add	x16, x16, #0x2bc
+18dd4d6a0:     	paciza	x16
+18dd4d6a4:     	mov	x2, x16
+18dd4d6a8:     	mov	x0, x20
+18dd4d6ac:     	mov	x1, #0x0                ; =0
+18dd4d6b0:     	bl	0x19010f8c0 <_objc_msgSend$zoom+0x1f950e0>
+18dd4d6b4:     	b	0x18dd4d680 <__ZN2CA6Render7collectEdb+0x38c>
+18dd4d6b8:     	adrp	x20, 0x1ed937000 <__ZN2CA6RenderL19last_memory_warningE>
+18dd4d6bc:     	ldr	x8, [x20, #0x90]
+18dd4d6c0:     	adrp	x9, 0x1ed937000 <__ZN2CA6RenderL19last_memory_warningE>
+18dd4d6c4:     	ldr	x9, [x9, #0x80]
+18dd4d6c8:     	cmp	x8, #0x0
+18dd4d6cc:     	adrp	x21, 0x1ed937000 <__ZN2CA6RenderL19last_memory_warningE>
+18dd4d6d0:     	add	x21, x21, #0x78
+18dd4d6d4:     	ccmp	x9, x21, #0x4, ne
+18dd4d6d8:     	b.eq	0x18dd4d7ec <__ZN2CA6Render7collectEdb+0x4f8>
+18dd4d6dc:     	adrp	x0, 0x1ed936000 <__ZZL9vfd_tablevE9vfd_table+0x70>
+18dd4d6e0:     	add	x0, x0, #0x8a8
+18dd4d6e4:     	bl	0x19010d0b0 <_objc_msgSend$zoom+0x1f928d0>
+18dd4d6e8:     	ldr	x23, [x21, #0x8]
+18dd4d6ec:     	cmp	x23, x21
+18dd4d6f0:     	b.eq	0x18dd4d738 <__ZN2CA6Render7collectEdb+0x444>
+18dd4d6f4:     	mov	x22, #0x0               ; =0
+18dd4d6f8:     	ldr	d0, [x23, #0x20]
+18dd4d6fc:     	fcmp	d0, d8
+18dd4d700:     	b.gt	0x18dd4d748 <__ZN2CA6Render7collectEdb+0x454>
+18dd4d704:     	mov	x19, x23
+18dd4d708:     	ldr	x0, [x20, #0x90]
+18dd4d70c:     	ldr	x23, [x23, #0x8]
+18dd4d710:     	ldr	x1, [x19, #0x10]
+18dd4d714:     	bl	0x18dd17f10 <_x_hash_table_remove>
+18dd4d718:     	ldp	x9, x8, [x19]
+18dd4d71c:     	str	x8, [x9, #0x8]
+18dd4d720:     	str	x9, [x8]
+18dd4d724:     	stp	x19, x22, [x19]
+18dd4d728:     	mov	x22, x19
+18dd4d72c:     	cmp	x23, x21
+18dd4d730:     	b.ne	0x18dd4d6f8 <__ZN2CA6Render7collectEdb+0x404>
+18dd4d734:     	b	0x18dd4d74c <__ZN2CA6Render7collectEdb+0x458>
+18dd4d738:     	adrp	x0, 0x1ed936000 <__ZZL9vfd_tablevE9vfd_table+0x70>
+18dd4d73c:     	add	x0, x0, #0x8a8
+18dd4d740:     	bl	0x19010d0d0 <_objc_msgSend$zoom+0x1f928f0>
+18dd4d744:     	b	0x18dd4d7ec <__ZN2CA6Render7collectEdb+0x4f8>
+18dd4d748:     	mov	x19, x22
+18dd4d74c:     	adrp	x0, 0x1ed936000 <__ZZL9vfd_tablevE9vfd_table+0x70>
+18dd4d750:     	add	x0, x0, #0x8a8
+18dd4d754:     	bl	0x19010d0d0 <_objc_msgSend$zoom+0x1f928f0>
+18dd4d758:     	cbz	x19, 0x18dd4d7ec <__ZN2CA6Render7collectEdb+0x4f8>
+18dd4d75c:     	adrp	x21, 0x1ed93c000 <__ZL8timebase+0x8>
+18dd4d760:     	adrp	x22, 0x1ed93c000 <__ZL8timebase+0x8>
+18dd4d764:     	adrp	x20, 0x1ed93c000 <__ZL8timebase+0x8>
+18dd4d768:     	add	x20, x20, #0x258
+18dd4d76c:     	mov	w23, #-0x1              ; =-1
+18dd4d770:     	ldr	x24, [x19, #0x8]
+18dd4d774:     	ldr	x0, [x19, #0x18]
+18dd4d778:     	cbz	x0, 0x18dd4d7a8 <__ZN2CA6Render7collectEdb+0x4b4>
+18dd4d77c:     	add	x8, x0, #0x8
+18dd4d780:     	ldaddal	w23, w8, [x8]
+18dd4d784:     	cmp	w8, #0x1
+18dd4d788:     	b.ne	0x18dd4d7a8 <__ZN2CA6Render7collectEdb+0x4b4>
+18dd4d78c:     	ldr	x16, [x0]
+18dd4d790:     	mov	x17, x0
+18dd4d794:     	movk	x17, #0x660e, lsl #48
+18dd4d798:     	autda	x16, x17
+18dd4d79c:     	ldr	x8, [x16, #0x10]!
+18dd4d7a0:     	movk	x16, #0xb986, lsl #48
+18dd4d7a4:     	blraa	x8, x16
+18dd4d7a8:     	ldr	x8, [x21, #0x258]
+18dd4d7ac:     	cmn	x8, #0x1
+18dd4d7b0:     	b.ne	0x18dd4d7cc <__ZN2CA6Render7collectEdb+0x4d8>
+18dd4d7b4:     	ldr	x0, [x22, #0x6e0]
+18dd4d7b8:     	mov	x1, x19
+18dd4d7bc:     	bl	0x19010cad0 <_objc_msgSend$zoom+0x1f922f0>
+18dd4d7c0:     	mov	x19, x24
+18dd4d7c4:     	cbnz	x24, 0x18dd4d770 <__ZN2CA6Render7collectEdb+0x47c>
+18dd4d7c8:     	b	0x18dd4d7ec <__ZN2CA6Render7collectEdb+0x4f8>
+18dd4d7cc:     	adrp	x16, 0x18dcf0000 <__ZN2CA11Transaction6createEv+0x78>
+18dd4d7d0:     	add	x16, x16, #0x2bc
+18dd4d7d4:     	paciza	x16
+18dd4d7d8:     	mov	x2, x16
+18dd4d7dc:     	mov	x0, x20
+18dd4d7e0:     	mov	x1, #0x0                ; =0
+18dd4d7e4:     	bl	0x19010f8c0 <_objc_msgSend$zoom+0x1f950e0>
+18dd4d7e8:     	b	0x18dd4d7b4 <__ZN2CA6Render7collectEdb+0x4c0>
+18dd4d7ec:     	str	d8, [sp]
+18dd4d7f0:     	adrp	x19, 0x1eb5fd000 <_OBJC_IVAR_$_CAMeshTransform._replicatesEdges>
+18dd4d7f4:     	ldr	x8, [x19, #0x630]
+18dd4d7f8:     	and	x8, x8, #0x7fffffffffffffff
+18dd4d7fc:     	mov	x9, #0x7fefffffffffffff ; =9218868437227405311
+18dd4d800:     	cmp	x8, x9
+18dd4d804:     	b.gt	0x18dd4d858 <__ZN2CA6Render7collectEdb+0x564>
+18dd4d808:     	adrp	x0, 0x1eb5ff000 <__ZZN2CA12WindowServer12IOMFBDisplay19update_chromaticityEPK14__CFDictionaryE2p3+0x20>
+18dd4d80c:     	add	x0, x0, #0x758
+18dd4d810:     	bl	0x19010d0b0 <_objc_msgSend$zoom+0x1f928d0>
+18dd4d814:     	ldr	d0, [x19, #0x630]
+18dd4d818:     	adrp	x8, 0x1eb5ff000 <__ZZN2CA12WindowServer12IOMFBDisplay19update_chromaticityEPK14__CFDictionaryE2p3+0x20>
+18dd4d81c:     	ldr	x0, [x8, #0x760]
+18dd4d820:     	fcmp	d8, d0
+18dd4d824:     	ccmp	x0, #0x0, #0x4, pl
+18dd4d828:     	b.eq	0x18dd4d84c <__ZN2CA6Render7collectEdb+0x558>
+18dd4d82c:     	mov	x8, #0x7ff0000000000000 ; =9218868437227405312
+18dd4d830:     	str	x8, [x19, #0x630]
+18dd4d834:     	adrp	x16, 0x18de80000 <__ZN2CA6Render5Image11SubimageKey4hashEPS2_+0x1c>
+18dd4d838:     	add	x16, x16, #0x168
+18dd4d83c:     	paciza	x16
+18dd4d840:     	mov	x1, x16
+18dd4d844:     	mov	x2, sp
+18dd4d848:     	bl	0x18dd0faa4 <_x_hash_table_remove_if>
+18dd4d84c:     	adrp	x0, 0x1eb5ff000 <__ZZN2CA12WindowServer12IOMFBDisplay19update_chromaticityEPK14__CFDictionaryE2p3+0x20>
+18dd4d850:     	add	x0, x0, #0x758
+18dd4d854:     	bl	0x19010d0d0 <_objc_msgSend$zoom+0x1f928f0>
+18dd4d858:     	ldr	x8, [sp, #0x38]
+18dd4d85c:     	adrp	x9, 0x1e01c4000 <_objc_msgSend$zoom+0x52049820>
+18dd4d860:     	ldr	x9, [x9, #0x920]
+18dd4d864:     	ldr	x9, [x9]
+18dd4d868:     	cmp	x9, x8
+18dd4d86c:     	b.ne	0x18dd4d970 <__ZN2CA6Render7collectEdb+0x67c>
+18dd4d870:     	ldp	x29, x30, [sp, #0xc0]
+18dd4d874:     	ldp	x20, x19, [sp, #0xb0]
+18dd4d878:     	ldp	x22, x21, [sp, #0xa0]
+18dd4d87c:     	ldp	x24, x23, [sp, #0x90]
+18dd4d880:     	ldp	x26, x25, [sp, #0x80]
+18dd4d884:     	ldp	x28, x27, [sp, #0x70]
+18dd4d888:     	ldp	d9, d8, [sp, #0x60]
+18dd4d88c:     	ldp	d11, d10, [sp, #0x50]
+18dd4d890:     	ldp	d13, d12, [sp, #0x40]
+18dd4d894:     	add	sp, sp, #0xd0
+18dd4d898:     	retab
+18dd4d89c:     	adrp	x8, 0x1eb601000 <__ZZ20get_setters_for_typeIN2CA6Render15SpringAnimationEERKDavE15spring_anim_map+0x10>
+18dd4d8a0:     	ldr	d0, [x8, #0x838]
+18dd4d8a4:     	fmov	d1, #1.00000000
+18dd4d8a8:     	fadd	d0, d0, d1
+18dd4d8ac:     	fcmp	d8, d0
+18dd4d8b0:     	b.lt	0x18dd4d578 <__ZN2CA6Render7collectEdb+0x284>
+18dd4d8b4:     	str	d8, [x8, #0x838]
+18dd4d8b8:     	adrp	x8, 0x1ed936000 <__ZZL9vfd_tablevE9vfd_table+0x70>
+18dd4d8bc:     	ldr	x8, [x8, #0x960]
+18dd4d8c0:     	cmn	x8, #0x1
+18dd4d8c4:     	b.ne	0x18dd4d974 <__ZN2CA6Render7collectEdb+0x680>
+18dd4d8c8:     	adrp	x8, 0x1ed936000 <__ZZL9vfd_tablevE9vfd_table+0x70>
+18dd4d8cc:     	ldr	x19, [x8, #0x968]
+18dd4d8d0:     	mov	x0, x19
+18dd4d8d4:     	mov	w1, #0x0                ; =0
+18dd4d8d8:     	bl	0x1900fa0c0 <_objc_msgSend$zoom+0x1f7f8e0>
+18dd4d8dc:     	cbz	w0, 0x18dd4d578 <__ZN2CA6Render7collectEdb+0x284>
+18dd4d8e0:     	ldr	x8, [x21, #0x830]
+18dd4d8e4:     	cbz	x8, 0x18dd4d918 <__ZN2CA6Render7collectEdb+0x624>
+18dd4d8e8:     	ldr	d0, [x8, #0x50]
+18dd4d8ec:     	fsub	d0, d8, d0
+18dd4d8f0:     	b	0x18dd4d91c <__ZN2CA6Render7collectEdb+0x628>
+18dd4d8f4:     	adrp	x0, 0x1ed93b000 <__ZL1t+0x25f8>
+18dd4d8f8:     	add	x0, x0, #0xfb8
+18dd4d8fc:     	adrp	x16, 0x18dcf0000 <__ZN2CA11Transaction6createEv+0x78>
+18dd4d900:     	add	x16, x16, #0x138
+18dd4d904:     	paciza	x16
+18dd4d908:     	mov	x2, x16
+18dd4d90c:     	mov	x1, #0x0                ; =0
+18dd4d910:     	bl	0x19010f8c0 <_objc_msgSend$zoom+0x1f950e0>
+18dd4d914:     	b	0x18dd4d35c <__ZN2CA6Render7collectEdb+0x68>
+18dd4d918:     	movi.2d	v0, #0000000000000000
+18dd4d91c:     	adrp	x8, 0x18e116000 <_stringpool_contents+0x290c>
+18dd4d920:     	ldr	d1, [x8, #0xb10]
+18dd4d924:     	str	s1, [sp]
+18dd4d928:     	stur	d11, [sp, #0x4]
+18dd4d92c:     	mov	w8, #0x800              ; =2048
+18dd4d930:     	strh	w8, [sp, #0xc]
+18dd4d934:     	stur	d10, [sp, #0xe]
+18dd4d938:     	strh	w8, [sp, #0x16]
+18dd4d93c:     	str	d0, [sp, #0x18]
+18dd4d940:     	strh	w8, [sp, #0x20]
+18dd4d944:     	stur	d9, [sp, #0x22]
+18dd4d948:     	adrp	x0, 0x18dcee000 <_xpc_uint64_get_value+0x18dcee000>
+18dd4d94c:     	add	x0, x0, #0x0
+18dd4d950:     	adrp	x3, 0x18e155000 <_xpc_uint64_get_value+0x18e155000>
+18dd4d954:     	add	x3, x3, #0x17a
+18dd4d958:     	mov	x4, sp
+18dd4d95c:     	mov	x1, x19
+18dd4d960:     	mov	w2, #0x0                ; =0
+18dd4d964:     	mov	w5, #0x2a               ; =42
+18dd4d968:     	bl	0x1900f9b70 <_objc_msgSend$zoom+0x1f7f390>
+18dd4d96c:     	b	0x18dd4d578 <__ZN2CA6Render7collectEdb+0x284>
+18dd4d970:     	bl	0x1900f9ac0 <_objc_msgSend$zoom+0x1f7f2e0>
+18dd4d974:     	adrp	x0, 0x1ed936000 <__ZZL9vfd_tablevE9vfd_table+0x70>
+18dd4d978:     	add	x0, x0, #0x960
+18dd4d97c:     	adrp	x1, 0x1e2cfc000 <_CACCARenderClient_subsystem+0x200>
+18dd4d980:     	add	x1, x1, #0x7c8
+18dd4d984:     	bl	0x19010c430 <_objc_msgSend$zoom+0x1f91c50>
+18dd4d988:     	b	0x18dd4d8c8 <__ZN2CA6Render7collectEdb+0x5d4>

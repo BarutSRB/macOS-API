@@ -1,0 +1,99 @@
+image: AppKit
+old: -[NSDragContextMenuController .cxx_destruct] @ 0x18b162fdc size 160
+new: -[NSDragContextMenuController .cxx_destruct] @ 0x18b070f38 size 148
+kind: code token_delta: 3
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -10,7 +10,4 @@
+ ["BL", ["UNRESOLVED"]]
+ 91020260
+-d2800001
+-["BL", ["UNRESOLVED"]]
+-9101c260
+ d2800001
+ ["BL", ["UNRESOLVED"]]
+
+== 26B5112a disassembly (extracted Binaries/AppKit) ==
+000000018b162fdc <-[NSDragContextMenuController .cxx_destruct]>:
+18b162fdc:     	pacibsp
+18b162fe0:     	stp	x20, x19, [sp, #-0x20]!
+18b162fe4:     	stp	x29, x30, [sp, #0x10]
+18b162fe8:     	add	x29, sp, #0x10
+18b162fec:     	mov	x19, x0
+18b162ff0:     	add	x0, x0, #0x98
+18b162ff4:     	mov	x1, #0x0                ; =0
+18b162ff8:     	bl	0x19010cf70 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f170>
+18b162ffc:     	add	x0, x19, #0x90
+18b163000:     	bl	0x19010cd40 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456ef40>
+18b163004:     	add	x0, x19, #0x80
+18b163008:     	mov	x1, #0x0                ; =0
+18b16300c:     	bl	0x19010cf70 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f170>
+18b163010:     	add	x0, x19, #0x70
+18b163014:     	mov	x1, #0x0                ; =0
+18b163018:     	bl	0x19010cf70 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f170>
+18b16301c:     	add	x0, x19, #0x68
+18b163020:     	mov	x1, #0x0                ; =0
+18b163024:     	bl	0x19010cf70 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f170>
+18b163028:     	add	x0, x19, #0x60
+18b16302c:     	mov	x1, #0x0                ; =0
+18b163030:     	bl	0x19010cf70 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f170>
+18b163034:     	add	x0, x19, #0x58
+18b163038:     	bl	0x19010cd40 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456ef40>
+18b16303c:     	add	x0, x19, #0x50
+18b163040:     	mov	x1, #0x0                ; =0
+18b163044:     	bl	0x19010cf70 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f170>
+18b163048:     	add	x0, x19, #0x20
+18b16304c:     	bl	0x19010cd40 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456ef40>
+18b163050:     	add	x0, x19, #0x18
+18b163054:     	mov	x1, #0x0                ; =0
+18b163058:     	bl	0x19010cf70 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f170>
+18b16305c:     	add	x0, x19, #0x8
+18b163060:     	ldp	x29, x30, [sp, #0x10]
+18b163064:     	ldp	x20, x19, [sp], #0x20
+18b163068:     	autibsp
+18b16306c:     	eor	x16, x30, x30, lsl #1
+18b163070:     	tbz	x16, #0x3e, 0x18b163078 <-[NSDragContextMenuController .cxx_destruct]+0x9c>
+18b163074:     	brk	#0xc471
+18b163078:     	b	0x19010cd40 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456ef40>
+
+== 26B118 disassembly (extracted Binaries/AppKit) ==
+000000018b070f38 <-[NSDragContextMenuController .cxx_destruct]>:
+18b070f38:     	pacibsp
+18b070f3c:     	stp	x20, x19, [sp, #-0x20]!
+18b070f40:     	stp	x29, x30, [sp, #0x10]
+18b070f44:     	add	x29, sp, #0x10
+18b070f48:     	mov	x19, x0
+18b070f4c:     	add	x0, x0, #0x98
+18b070f50:     	mov	x1, #0x0                ; =0
+18b070f54:     	bl	0x19010cf80 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569c80>
+18b070f58:     	add	x0, x19, #0x90
+18b070f5c:     	bl	0x19010cd50 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569a50>
+18b070f60:     	add	x0, x19, #0x80
+18b070f64:     	mov	x1, #0x0                ; =0
+18b070f68:     	bl	0x19010cf80 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569c80>
+18b070f6c:     	add	x0, x19, #0x68
+18b070f70:     	mov	x1, #0x0                ; =0
+18b070f74:     	bl	0x19010cf80 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569c80>
+18b070f78:     	add	x0, x19, #0x60
+18b070f7c:     	mov	x1, #0x0                ; =0
+18b070f80:     	bl	0x19010cf80 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569c80>
+18b070f84:     	add	x0, x19, #0x58
+18b070f88:     	bl	0x19010cd50 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569a50>
+18b070f8c:     	add	x0, x19, #0x50
+18b070f90:     	mov	x1, #0x0                ; =0
+18b070f94:     	bl	0x19010cf80 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569c80>
+18b070f98:     	add	x0, x19, #0x20
+18b070f9c:     	bl	0x19010cd50 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569a50>
+18b070fa0:     	add	x0, x19, #0x18
+18b070fa4:     	mov	x1, #0x0                ; =0
+18b070fa8:     	bl	0x19010cf80 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569c80>
+18b070fac:     	add	x0, x19, #0x8
+18b070fb0:     	ldp	x29, x30, [sp, #0x10]
+18b070fb4:     	ldp	x20, x19, [sp], #0x20
+18b070fb8:     	autibsp
+18b070fbc:     	eor	x16, x30, x30, lsl #1
+18b070fc0:     	tbz	x16, #0x3e, 0x18b070fc8 <-[NSDragContextMenuController .cxx_destruct]+0x90>
+18b070fc4:     	brk	#0xc471
+18b070fc8:     	b	0x19010cd50 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569a50>

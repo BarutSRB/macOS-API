@@ -1,0 +1,31 @@
+image: CoreGraphics
+old: _colorspace_from_ICC_data_data_value_release @ 0x1823b31a0 size 4
+new: _colorspace_from_ICC_data_data_value_release @ 0x1823b32e0 size 28
+kind: code token_delta: 7
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -1 +1,7 @@
+-["B", ["FN", "_CGColorSpaceRelease", 0]]
++91001008
++12800009
++b8290108
++7100051f
++54000041
++["B", ["UNRESOLVED"]]
++d65f03c0
+
+== 26B5112a disassembly (extracted Binaries/CoreGraphics) ==
+00000001823b31a0 <_colorspace_from_ICC_data_data_value_release>:
+1823b31a0:     	b	0x181ee0e18 <_CGColorSpaceRelease>
+
+== 26B118 disassembly (extracted Binaries/CoreGraphics) ==
+00000001823b32e0 <_colorspace_from_ICC_data_data_value_release>:
+1823b32e0:     	add	x8, x0, #0x4
+1823b32e4:     	mov	w9, #-0x1               ; =-1
+1823b32e8:     	ldadd	w9, w8, [x8]
+1823b32ec:     	cmp	w8, #0x1
+1823b32f0:     	b.ne	0x1823b32f8 <_colorspace_from_ICC_data_data_value_release+0x18>
+1823b32f4:     	b	0x18806c3d0 <_cglsTexImagePBuffer+0x15345ce79>
+1823b32f8:     	ret

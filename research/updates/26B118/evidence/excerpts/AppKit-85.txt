@@ -1,0 +1,25 @@
+image: AppKit
+old: -[NSDragContextMenuController setMenuReplaysTouchesAfterAutoDismissal:] @ 0x18b162fd4 size 8
+new: -[NSDragContextMenuController setMenuReplaysTouchesAfterAutoDismissal:] @ 0x18b070d6c size 12
+kind: code token_delta: 3
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -1,2 +1,3 @@
+-39022402
+-d65f03c0
++3901c402
++f9403000
++["B", ["UNRESOLVED"]]
+
+== 26B5112a disassembly (extracted Binaries/AppKit) ==
+000000018b162fd4 <-[NSDragContextMenuController setMenuReplaysTouchesAfterAutoDismissal:]>:
+18b162fd4:     	strb	w2, [x0, #0x89]
+18b162fd8:     	ret
+
+== 26B118 disassembly (extracted Binaries/AppKit) ==
+000000018b070d6c <-[NSDragContextMenuController setMenuReplaysTouchesAfterAutoDismissal:]>:
+18b070d6c:     	strb	w2, [x0, #0x71]
+18b070d70:     	ldr	x0, [x0, #0x60]
+18b070d74:     	b	0x19007cea0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44d9ba0>

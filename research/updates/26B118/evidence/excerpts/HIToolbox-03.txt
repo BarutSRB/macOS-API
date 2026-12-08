@@ -1,0 +1,156 @@
+image: HIToolbox
+old: __ZN10TContainer17AddToSelectionSetERNS_11ListItemRefERK12IClientProxy @ 0x18eee6b68 size 272
+new: __ZN10TContainer17AddToSelectionSetERNS_11ListItemRefERK12IClientProxy @ 0x18eeebb68 size 272
+kind: data-layout token_delta: 1
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -62,4 +62,4 @@
+ 910143ff
+ d65f0fff
+-f900cabf
++f901d2bf
+ ["BL", ["UNRESOLVED"]]
+
+== 26B5112a disassembly (extracted Binaries/HIToolbox) ==
+000000018eee6b68 <__ZN10TContainer17AddToSelectionSetERNS_11ListItemRefERK12IClientProxy>:
+18eee6b68:     	pacibsp
+18eee6b6c:     	sub	sp, sp, #0x50
+18eee6b70:     	stp	x22, x21, [sp, #0x20]
+18eee6b74:     	stp	x20, x19, [sp, #0x30]
+18eee6b78:     	stp	x29, x30, [sp, #0x40]
+18eee6b7c:     	add	x29, sp, #0x40
+18eee6b80:     	mov	x3, x1
+18eee6b84:     	ldr	x8, [x1]
+18eee6b88:     	ldr	w9, [x3, #0x8]!
+18eee6b8c:     	ldp	x10, x11, [x8, #0x18]
+18eee6b90:     	ldr	w8, [x8, #0x28]
+18eee6b94:     	add	w8, w8, w9
+18eee6b98:     	mul	x8, x11, x8
+18eee6b9c:     	add	x9, x10, x8
+18eee6ba0:     	ldrb	w8, [x9, #0xa]
+18eee6ba4:     	tbnz	w8, #0x0, 0x18eee6bd8 <__ZN10TContainer17AddToSelectionSetERNS_11ListItemRefERK12IClientProxy+0x70>
+18eee6ba8:     	mov	x0, x1
+18eee6bac:     	mov	w1, #0x1                ; =1
+18eee6bb0:     	mov	w3, #0x0                ; =0
+18eee6bb4:     	ldp	x29, x30, [sp, #0x40]
+18eee6bb8:     	ldp	x20, x19, [sp, #0x30]
+18eee6bbc:     	ldp	x22, x21, [sp, #0x20]
+18eee6bc0:     	add	sp, sp, #0x50
+18eee6bc4:     	autibsp
+18eee6bc8:     	eor	x16, x30, x30, lsl #1
+18eee6bcc:     	tbz	x16, #0x3e, 0x18eee6bd4 <__ZN10TContainer17AddToSelectionSetERNS_11ListItemRefERK12IClientProxy+0x6c>
+18eee6bd0:     	brk	#0xc471
+18eee6bd4:     	b	0x18eee5f14 <__ZN10TContainer11ListItemRef12ItemSelectedE11BinaryStateRK12IClientProxyb>
+18eee6bd8:     	mov	x19, x0
+18eee6bdc:     	ldr	w20, [x0, #0x54]
+18eee6be0:     	add	x0, x0, #0x40
+18eee6be4:     	mov	w1, #0x1                ; =1
+18eee6be8:     	mov	x2, x20
+18eee6bec:     	bl	0x18eeee720 <__ZN16HIArrayDBAdapter11AddElementsEjjPKv>
+18eee6bf0:     	add	x9, x19, #0x18
+18eee6bf4:     	add	x8, sp, #0x10
+18eee6bf8:     	adrp	x16, 0x1e2e7d000 <__ZTVZN12HeaderButton5TrackE5PointRK23ExtraUncachedLayoutInfoE19HeaderButtonTracker>
+18eee6bfc:     	add	x16, x16, #0xa48
+18eee6c00:     	add	x16, x16, #0x10
+18eee6c04:     	mov	x17, x8
+18eee6c08:     	movk	x17, #0x9443, lsl #48
+18eee6c0c:     	pacda	x16, x17
+18eee6c10:     	stp	x16, x9, [sp, #0x10]
+18eee6c14:     	str	xzr, [sp, #0x8]
+18eee6c18:     	adrp	x21, 0x1eb676000 <__ZZ23HIMenuBarShowPartBoundsvE5sOnce>
+18eee6c1c:     	str	x8, [x21, #0x190]
+18eee6c20:     	ldp	x8, x9, [x19, #0x40]
+18eee6c24:     	ldr	w10, [x19, #0x50]
+18eee6c28:     	mul	x10, x9, x10
+18eee6c2c:     	add	x0, x8, x10
+18eee6c30:     	mov	w4, w9
+18eee6c34:     	adrp	x16, 0x18eee5000 <__ZNK10TTableData11ColumnIndexEm+0x7c>
+18eee6c38:     	add	x16, x16, #0xc44
+18eee6c3c:     	paciza	x16
+18eee6c40:     	mov	x5, x16
+18eee6c44:     	add	x3, sp, #0x8
+18eee6c48:     	mov	x1, x20
+18eee6c4c:     	mov	w2, #0x1                ; =1
+18eee6c50:     	bl	0x18eeeeec4 <_inplace_merge>
+18eee6c54:     	str	xzr, [x21, #0x190]
+18eee6c58:     	mov	w0, #0x1                ; =1
+18eee6c5c:     	ldp	x29, x30, [sp, #0x40]
+18eee6c60:     	ldp	x20, x19, [sp, #0x30]
+18eee6c64:     	ldp	x22, x21, [sp, #0x20]
+18eee6c68:     	add	sp, sp, #0x50
+18eee6c6c:     	retab
+18eee6c70:     	str	xzr, [x21, #0x190]
+18eee6c74:     	bl	0x1900f84e0 <_objc_msgSend$zone+0xfc1d20>
+
+== 26B118 disassembly (extracted Binaries/HIToolbox) ==
+000000018eeebb68 <__ZN10TContainer17AddToSelectionSetERNS_11ListItemRefERK12IClientProxy>:
+18eeebb68:     	pacibsp
+18eeebb6c:     	sub	sp, sp, #0x50
+18eeebb70:     	stp	x22, x21, [sp, #0x20]
+18eeebb74:     	stp	x20, x19, [sp, #0x30]
+18eeebb78:     	stp	x29, x30, [sp, #0x40]
+18eeebb7c:     	add	x29, sp, #0x40
+18eeebb80:     	mov	x3, x1
+18eeebb84:     	ldr	x8, [x1]
+18eeebb88:     	ldr	w9, [x3, #0x8]!
+18eeebb8c:     	ldp	x10, x11, [x8, #0x18]
+18eeebb90:     	ldr	w8, [x8, #0x28]
+18eeebb94:     	add	w8, w8, w9
+18eeebb98:     	mul	x8, x11, x8
+18eeebb9c:     	add	x9, x10, x8
+18eeebba0:     	ldrb	w8, [x9, #0xa]
+18eeebba4:     	tbnz	w8, #0x0, 0x18eeebbd8 <__ZN10TContainer17AddToSelectionSetERNS_11ListItemRefERK12IClientProxy+0x70>
+18eeebba8:     	mov	x0, x1
+18eeebbac:     	mov	w1, #0x1                ; =1
+18eeebbb0:     	mov	w3, #0x0                ; =0
+18eeebbb4:     	ldp	x29, x30, [sp, #0x40]
+18eeebbb8:     	ldp	x20, x19, [sp, #0x30]
+18eeebbbc:     	ldp	x22, x21, [sp, #0x20]
+18eeebbc0:     	add	sp, sp, #0x50
+18eeebbc4:     	autibsp
+18eeebbc8:     	eor	x16, x30, x30, lsl #1
+18eeebbcc:     	tbz	x16, #0x3e, 0x18eeebbd4 <__ZN10TContainer17AddToSelectionSetERNS_11ListItemRefERK12IClientProxy+0x6c>
+18eeebbd0:     	brk	#0xc471
+18eeebbd4:     	b	0x18eeeaf14 <__ZN10TContainer11ListItemRef12ItemSelectedE11BinaryStateRK12IClientProxyb>
+18eeebbd8:     	mov	x19, x0
+18eeebbdc:     	ldr	w20, [x0, #0x54]
+18eeebbe0:     	add	x0, x0, #0x40
+18eeebbe4:     	mov	w1, #0x1                ; =1
+18eeebbe8:     	mov	x2, x20
+18eeebbec:     	bl	0x18eef3720 <__ZN16HIArrayDBAdapter11AddElementsEjjPKv>
+18eeebbf0:     	add	x9, x19, #0x18
+18eeebbf4:     	add	x8, sp, #0x10
+18eeebbf8:     	adrp	x16, 0x1e2e75000 <__ZTV9TListView+0x2e0>
+18eeebbfc:     	add	x16, x16, #0x718
+18eeebc00:     	add	x16, x16, #0x10
+18eeebc04:     	mov	x17, x8
+18eeebc08:     	movk	x17, #0x9443, lsl #48
+18eeebc0c:     	pacda	x16, x17
+18eeebc10:     	stp	x16, x9, [sp, #0x10]
+18eeebc14:     	str	xzr, [sp, #0x8]
+18eeebc18:     	adrp	x21, 0x1eb67a000 <__ZZN18HIStandardMenuView15GetCmdKeyStringEjhiE8sFnCache+0x38>
+18eeebc1c:     	str	x8, [x21, #0x3a0]
+18eeebc20:     	ldp	x8, x9, [x19, #0x40]
+18eeebc24:     	ldr	w10, [x19, #0x50]
+18eeebc28:     	mul	x10, x9, x10
+18eeebc2c:     	add	x0, x8, x10
+18eeebc30:     	mov	w4, w9
+18eeebc34:     	adrp	x16, 0x18eeea000 <__ZNK10TTableData11ColumnIndexEm+0x7c>
+18eeebc38:     	add	x16, x16, #0xc44
+18eeebc3c:     	paciza	x16
+18eeebc40:     	mov	x5, x16
+18eeebc44:     	add	x3, sp, #0x8
+18eeebc48:     	mov	x1, x20
+18eeebc4c:     	mov	w2, #0x1                ; =1
+18eeebc50:     	bl	0x18eef3ec4 <_inplace_merge>
+18eeebc54:     	str	xzr, [x21, #0x3a0]
+18eeebc58:     	mov	w0, #0x1                ; =1
+18eeebc5c:     	ldp	x29, x30, [sp, #0x40]
+18eeebc60:     	ldp	x20, x19, [sp, #0x30]
+18eeebc64:     	ldp	x22, x21, [sp, #0x20]
+18eeebc68:     	add	sp, sp, #0x50
+18eeebc6c:     	retab
+18eeebc70:     	str	xzr, [x21, #0x3a0]
+18eeebc74:     	bl	0x1900f84e0 <_objc_msgSend$zone+0xfbb8c0>

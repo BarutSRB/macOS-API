@@ -1,0 +1,17 @@
+{
+  "inputs": {
+    "BenchCommon.h": "b3cb2eb5ad1711b5abb2a34cf9e37d0156336bee8d071ead0234707eeb6096c8",
+    "BenchFixture.m": "f102b6481346c3baa83048b337de141475d45b6f1d1852daa25d34a4db9e576d",
+    "BenchController.m": "fc93225879e2efb44c1076ab8734c5b581cd451f9b82cd41c815c7bcb2cc7569",
+    "capability.py": "8e98a203a8fb54d3ffced6d46fc0d8fad87600b0b5fea9ca9f9b1840c7c280ac",
+    "build.py": "fe2580c6e4bc0cfe1c99420cff1d8bdc7d1d8ea3cc13c5e43b2a2af3442136e8"
+  },
+  "scope": "Read-only first mouse capability source review; no code edits/builds/events",
+  "verdict": "Capability route itself has no confirmed ABI/event-target/geometry blocker; fix diagnostic cleanup exception path before run",
+  "findings": [
+    "Final interaction diagnostic request can raise before controller.close; catch its exception and alwaysclose controller.",
+    "Interaction baseline occurs after fixture launch/AXcontrols; scope preservation claims to mouse trial or capture true prelaunch baseline.",
+    "NSconstructed initial coordinate argument is not yet calibrated; inspectactualreceivedwindow+localpoint beforeinterpretingfailedresize.",
+    "Source hash enumeration includes parallel unlinkedsourcewriters; freezeexplicitfiveinputs orconstrainhashscope."
+  ]
+}

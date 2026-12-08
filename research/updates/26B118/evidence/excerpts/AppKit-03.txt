@@ -1,0 +1,566 @@
+image: AppKit
+old: -[NSScrollView initWithFrame:] @ 0x18a56fc70 size 1020
+new: -[NSScrollView initWithFrame:] @ 0x18a56fc70 size 1068
+kind: code token_delta: 13
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -13,5 +13,5 @@
+ ["BL", ["UNRESOLVED"]]
+ aa0003f3
+-b4001d00
++b4001e80
+ aa1303e0
+ ["BL", ["UNRESOLVED"]]
+@@ -176,5 +176,5 @@
+ ["BL", ["UNRESOLVED"]]
+ d2800013
+-["B", ["SELF", 992]]
++["B", ["SELF", 1040]]
+ ["LOAD", 4181721088, ["UNRESOLVED"]]
+ ["BL", ["UNRESOLVED"]]
+@@ -217,4 +217,15 @@
+ aa1303e0
+ ["BL", ["FN", "_NSScrollViewInstalliBooksAuthorHackIfNeeded", 0]]
++["BL", ["FN", "_NSApplicationRequiresGestureRecognizersForLegacyWebKit", 0]]
++34000160
++["ADDR", 2432696320, ["DATA?", "__AUTH_CONST", "__cfstring"]]
++["BL", ["UNRESOLVED"]]
++aa0003e1
++aa1303e0
++["BL", ["UNRESOLVED"]]
++36000080
++aa1303e0
++52800002
++["BL", ["UNRESOLVED"]]
+ aa1303e0
+ a9457bfd
+
+== 26B5112a disassembly (extracted Binaries/AppKit) ==
+000000018a56fc70 <-[NSScrollView initWithFrame:]>:
+18a56fc70:     	pacibsp
+18a56fc74:     	sub	sp, sp, #0x60
+18a56fc78:     	stp	x24, x23, [sp, #0x20]
+18a56fc7c:     	stp	x22, x21, [sp, #0x30]
+18a56fc80:     	stp	x20, x19, [sp, #0x40]
+18a56fc84:     	stp	x29, x30, [sp, #0x50]
+18a56fc88:     	add	x29, sp, #0x50
+18a56fc8c:     	mov	x20, x1
+18a56fc90:     	adrp	x23, 0x1e0767000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1aba6ea39>
+18a56fc94:     	ldr	x8, [x23, #0xea8]
+18a56fc98:     	stp	x0, x8, [sp, #0x10]
+18a56fc9c:     	adrp	x8, 0x1f4b46000 <__NSHitTestResultReportingScope+0x5fd22a8>
+18a56fca0:     	add	x1, x8, #0x730
+18a56fca4:     	add	x0, sp, #0x10
+18a56fca8:     	bl	0x19010ce50 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f050>
+18a56fcac:     	mov	x19, x0
+18a56fcb0:     	cbz	x0, 0x18a570050 <-[NSScrollView initWithFrame:]+0x3e0>
+18a56fcb4:     	mov	x0, x19
+18a56fcb8:     	bl	0x19008f450 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44f1650>
+18a56fcbc:     	mov	x21, x0
+18a56fcc0:     	adrp	x24, 0x1ed8c9000 <__MergedGlobals+0x8>
+18a56fcc4:     	add	x24, x24, #0x4d8
+18a56fcc8:     	ldrsw	x8, [x24, #0x18]
+18a56fccc:     	add	x8, x19, x8
+18a56fcd0:     	mov	x9, #0x3ff0000000000000 ; =4607182418800017408
+18a56fcd4:     	str	x9, [x8]
+18a56fcd8:     	ldrsw	x8, [x24, #0x1c]
+18a56fcdc:     	add	x8, x19, x8
+18a56fce0:     	str	x9, [x8]
+18a56fce4:     	ldrsw	x8, [x24, #0x20]
+18a56fce8:     	add	x8, x19, x8
+18a56fcec:     	mov	x9, #0x3fd0000000000000 ; =4598175219545276416
+18a56fcf0:     	str	x9, [x8]
+18a56fcf4:     	ldrsw	x8, [x24, #0x24]
+18a56fcf8:     	add	x8, x19, x8
+18a56fcfc:     	mov	x9, #0x4010000000000000 ; =4616189618054758400
+18a56fd00:     	str	x9, [x8]
+18a56fd04:     	adrp	x8, 0x1e076f000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1aba76a39>
+18a56fd08:     	ldr	x0, [x8, #0x270]
+18a56fd0c:     	bl	0x19010cc90 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456ee90>
+18a56fd10:     	ldrsw	x8, [x24]
+18a56fd14:     	add	x22, x19, x8
+18a56fd18:     	str	x0, [x22]
+18a56fd1c:     	mov	x2, x19
+18a56fd20:     	bl	0x19007d7b0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44df9b0>
+18a56fd24:     	ldr	x0, [x22]
+18a56fd28:     	mov	x2, x19
+18a56fd2c:     	bl	0x190076230 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44d8430>
+18a56fd30:     	ldr	x22, [x22]
+18a56fd34:     	adrp	x8, 0x1e076f000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1aba76a39>
+18a56fd38:     	ldr	x0, [x8, #0x260]
+18a56fd3c:     	bl	0x190069e40 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44cc040>
+18a56fd40:     	mov	x2, x0
+18a56fd44:     	mov	x0, x22
+18a56fd48:     	bl	0x19007d850 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44dfa50>
+18a56fd4c:     	adrp	x8, 0x1ed8d0000 <_OBJC_CLASS_$_NSBox>
+18a56fd50:     	add	x0, x8, #0x258
+18a56fd54:     	bl	0x19010cc70 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456ee70>
+18a56fd58:     	mov	x2, x19
+18a56fd5c:     	bl	0x19005b600 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44bd800>
+18a56fd60:     	ldrsw	x8, [x24, #0x28]
+18a56fd64:     	add	x8, x19, x8
+18a56fd68:     	str	x0, [x8]
+18a56fd6c:     	mov	x0, x19
+18a56fd70:     	mov	w2, #0x1                ; =1
+18a56fd74:     	bl	0x190073cb0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44d5eb0>
+18a56fd78:     	mov	x0, x19
+18a56fd7c:     	bl	0x19010ce60 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f060>
+18a56fd80:     	bl	0x19000b820 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x446da20>
+18a56fd84:     	mov	x22, x0
+18a56fd88:     	adrp	x8, 0x1e076e000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1aba75a39>
+18a56fd8c:     	ldr	x0, [x8, #0x7c8]
+18a56fd90:     	bl	0x19010ce60 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f060>
+18a56fd94:     	mov	x2, x0
+18a56fd98:     	mov	x0, x22
+18a56fd9c:     	bl	0x19005fd90 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c1f90>
+18a56fda0:     	tbz	w0, #0x0, 0x18a56ff90 <-[NSScrollView initWithFrame:]+0x320>
+18a56fda4:     	mov	x0, x22
+18a56fda8:     	mov	x2, x21
+18a56fdac:     	bl	0x1900418f0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a3af0>
+18a56fdb0:     	adrp	x8, 0x1eb422000 <_OBJC_IVAR_$_NSWritingToolsCoordinator._grammarAnimationItems>
+18a56fdb4:     	add	x8, x8, #0xcc4
+18a56fdb8:     	ldrsw	x8, [x8]
+18a56fdbc:     	add	x8, x19, x8
+18a56fdc0:     	ldp	d0, d1, [x8]
+18a56fdc4:     	ldp	d2, d3, [x8, #0x10]
+18a56fdc8:     	bl	0x190059e70 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44bc070>
+18a56fdcc:     	adrp	x8, 0x1eb424000 <_OBJC_IVAR_$_NSSegmentItem.alternateImage>
+18a56fdd0:     	ldrsw	x22, [x8, #0x4ec]
+18a56fdd4:     	add	x8, x19, x22
+18a56fdd8:     	str	x0, [x8]
+18a56fddc:     	cbz	x0, 0x18a56ff80 <-[NSScrollView initWithFrame:]+0x310>
+18a56fde0:     	mov	x2, x0
+18a56fde4:     	mov	x0, x19
+18a56fde8:     	bl	0x190040dd0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a2fd0>
+18a56fdec:     	ldr	x0, [x19, x22]
+18a56fdf0:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18a56fdf4:     	adrp	x8, 0x1e016d000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545cf200>
+18a56fdf8:     	ldr	x0, [x8, #0xd88]
+18a56fdfc:     	bl	0x19004cd80 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44aef80>
+18a56fe00:     	mov	x20, x0
+18a56fe04:     	adrp	x8, 0x1f585c000 <__NSHitTestResultReportingScope+0x6ce82a8>
+18a56fe08:     	add	x3, x8, #0x64c
+18a56fe0c:     	adrp	x8, 0x1eb429000 <_NSSpellCheckerIsAutomaticCapitalizationEnabled.suppressCapitalization+0x35e>
+18a56fe10:     	add	x8, x8, #0xf00
+18a56fe14:     	ldr	x4, [x8]
+18a56fe18:     	mov	x2, x19
+18a56fe1c:     	mov	x5, #0x0                ; =0
+18a56fe20:     	bl	0x190040970 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a2b70>
+18a56fe24:     	adrp	x8, 0x1f58a1000 <__NSHitTestResultReportingScope+0x6d2d2a8>
+18a56fe28:     	add	x21, x8, #0xbed
+18a56fe2c:     	adrp	x8, 0x1eb42e000 <__OBJC_PROTOCOL_$_NSAccessibilityNavigableStaticText+0x50>
+18a56fe30:     	add	x8, x8, #0x218
+18a56fe34:     	ldr	x4, [x8]
+18a56fe38:     	mov	x0, x20
+18a56fe3c:     	mov	x2, x19
+18a56fe40:     	mov	x3, x21
+18a56fe44:     	mov	x5, #0x0                ; =0
+18a56fe48:     	bl	0x190040970 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a2b70>
+18a56fe4c:     	adrp	x8, 0x1eb42a000 <_NSPPDIncludeStackUnderflowException>
+18a56fe50:     	add	x8, x8, #0x80
+18a56fe54:     	ldr	x4, [x8]
+18a56fe58:     	mov	x0, x20
+18a56fe5c:     	mov	x2, x19
+18a56fe60:     	mov	x3, x21
+18a56fe64:     	mov	x5, #0x0                ; =0
+18a56fe68:     	bl	0x190040970 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a2b70>
+18a56fe6c:     	adrp	x8, 0x1e076f000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1aba76a39>
+18a56fe70:     	ldr	x0, [x8, #0xb70]
+18a56fe74:     	bl	0x190082990 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44e4b90>
+18a56fe78:     	bl	0x190065c90 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c7e90>
+18a56fe7c:     	adrp	x8, 0x1f583b000 <__NSHitTestResultReportingScope+0x6cc72a8>
+18a56fe80:     	add	x3, x8, #0x2b
+18a56fe84:     	adrp	x8, 0x1e06fb000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x54b5d200>
+18a56fe88:     	add	x8, x8, #0xb48
+18a56fe8c:     	ldr	x4, [x8]
+18a56fe90:     	mov	x2, x19
+18a56fe94:     	mov	x5, #0x0                ; =0
+18a56fe98:     	bl	0x190040970 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a2b70>
+18a56fe9c:     	ldr	x2, [x19, x22]
+18a56fea0:     	ldr	x8, [x23, #0xea8]
+18a56fea4:     	stp	x19, x8, [sp]
+18a56fea8:     	adrp	x8, 0x1f5832000 <__NSHitTestResultReportingScope+0x6cbe2a8>
+18a56feac:     	add	x1, x8, #0x262
+18a56feb0:     	mov	x0, sp
+18a56feb4:     	bl	0x19010ce50 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f050>
+18a56feb8:     	adrp	x8, 0x1ed8c9000 <__MergedGlobals+0x8>
+18a56febc:     	add	x8, x8, #0x504
+18a56fec0:     	ldrsw	x9, [x8]
+18a56fec4:     	add	x9, x19, x9
+18a56fec8:     	mov	x10, #0x4024000000000000 ; =4621819117588971520
+18a56fecc:     	str	x10, [x9]
+18a56fed0:     	ldrsw	x9, [x8, #0x4]
+18a56fed4:     	add	x9, x19, x9
+18a56fed8:     	str	x10, [x9]
+18a56fedc:     	ldrsw	x9, [x8, #0x8]
+18a56fee0:     	add	x9, x19, x9
+18a56fee4:     	str	x10, [x9]
+18a56fee8:     	ldrsw	x9, [x8, #0xc]
+18a56feec:     	add	x9, x19, x9
+18a56fef0:     	str	x10, [x9]
+18a56fef4:     	ldrsw	x9, [x8, #0x10]
+18a56fef8:     	add	x9, x19, x9
+18a56fefc:     	str	xzr, [x9]
+18a56ff00:     	ldrsw	x9, [x8, #0x14]
+18a56ff04:     	add	x9, x19, x9
+18a56ff08:     	str	xzr, [x9]
+18a56ff0c:     	adrp	x9, 0x1eb424000 <_OBJC_IVAR_$_NSSegmentItem.alternateImage>
+18a56ff10:     	ldrsw	x20, [x9, #0x4f8]
+18a56ff14:     	add	x9, x19, x20
+18a56ff18:     	ldr	w10, [x9]
+18a56ff1c:     	mov	w11, #0x7fff            ; =32767
+18a56ff20:     	movk	w11, #0xff1f, lsl #16
+18a56ff24:     	and	w10, w10, w11
+18a56ff28:     	str	w10, [x9]
+18a56ff2c:     	ldrsw	x9, [x8, #0x18]
+18a56ff30:     	add	x9, x19, x9
+18a56ff34:     	ldrb	w10, [x9]
+18a56ff38:     	orr	w10, w10, #0x80
+18a56ff3c:     	strb	w10, [x9]
+18a56ff40:     	ldrsw	x9, [x8, #0x1c]
+18a56ff44:     	add	x9, x19, x9
+18a56ff48:     	str	xzr, [x9]
+18a56ff4c:     	ldrsw	x8, [x8, #0x20]
+18a56ff50:     	add	x8, x19, x8
+18a56ff54:     	mov	x9, #-0x1               ; =-1
+18a56ff58:     	str	x9, [x8]
+18a56ff5c:     	adrp	x8, 0x1ed8da000 <_sNSImageCellSizesBorderlessToImageComputedValue+0x8>
+18a56ff60:     	add	x8, x8, #0xdf2
+18a56ff64:     	ldarb	w8, [x8]
+18a56ff68:     	cmp	w8, #0x2
+18a56ff6c:     	b.eq	0x18a56ffec <-[NSScrollView initWithFrame:]+0x37c>
+18a56ff70:     	cbz	w8, 0x18a56ffc0 <-[NSScrollView initWithFrame:]+0x350>
+18a56ff74:     	ldr	w8, [x19, x20]
+18a56ff78:     	orr	w8, w8, #0x80
+18a56ff7c:     	b	0x18a56fff4 <-[NSScrollView initWithFrame:]+0x384>
+18a56ff80:     	mov	x0, x19
+18a56ff84:     	bl	0x19010cec0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x456f0c0>
+18a56ff88:     	mov	x19, #0x0               ; =0
+18a56ff8c:     	b	0x18a570050 <-[NSScrollView initWithFrame:]+0x3e0>
+18a56ff90:     	adrp	x8, 0x1e016d000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545cf200>
+18a56ff94:     	ldr	x0, [x8, #0xa58]
+18a56ff98:     	bl	0x19004bb10 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44add10>
+18a56ff9c:     	adrp	x4, 0x1e28e2000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1adbe9a39>
+18a56ffa0:     	add	x4, x4, #0x650
+18a56ffa4:     	adrp	x6, 0x1e28e2000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1adbe9a39>
+18a56ffa8:     	add	x6, x6, #0x670
+18a56ffac:     	mov	x2, x20
+18a56ffb0:     	mov	x3, x19
+18a56ffb4:     	mov	w5, #0x4fb              ; =1275
+18a56ffb8:     	bl	0x190055b70 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44b7d70>
+18a56ffbc:     	b	0x18a56fda4 <-[NSScrollView initWithFrame:]+0x134>
+18a56ffc0:     	adrp	x0, 0x1e28e2000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1adbe9a39>
+18a56ffc4:     	add	x0, x0, #0xdd0
+18a56ffc8:     	adrp	x2, 0x1ed8da000 <_sNSImageCellSizesBorderlessToImageComputedValue+0x8>
+18a56ffcc:     	add	x2, x2, #0xdf2
+18a56ffd0:     	adrp	x16, 0x18af72000 <-[_NSViewAnimator_NSScrollView _setAdditionalRefreshControlInset:]+0xa0>
+18a56ffd4:     	add	x16, x16, #0x680
+18a56ffd8:     	paciza	x16
+18a56ffdc:     	mov	x3, x16
+18a56ffe0:     	mov	w1, #0x1                ; =1
+18a56ffe4:     	bl	0x18a3c7bd8 <__NSGetBoolAppConfig>
+18a56ffe8:     	cbnz	w0, 0x18a56ff74 <-[NSScrollView initWithFrame:]+0x304>
+18a56ffec:     	ldr	w8, [x19, x20]
+18a56fff0:     	and	w8, w8, #0xffffff7f
+18a56fff4:     	str	w8, [x19, x20]
+18a56fff8:     	adrp	x8, 0x1eb424000 <_OBJC_IVAR_$_NSSegmentItem.alternateImage>
+18a56fffc:     	ldrsw	x8, [x8, #0x4fc]
+18a570000:     	add	x8, x19, x8
+18a570004:     	str	xzr, [x8]
+18a570008:     	adrp	x8, 0x1eb424000 <_OBJC_IVAR_$_NSSegmentItem.alternateImage>
+18a57000c:     	ldrsw	x8, [x8, #0x500]
+18a570010:     	add	x8, x19, x8
+18a570014:     	str	xzr, [x8]
+18a570018:     	ldr	w8, [x19, x20]
+18a57001c:     	and	w8, w8, #0xffffff9f
+18a570020:     	orr	w8, w8, #0x20
+18a570024:     	str	w8, [x19, x20]
+18a570028:     	mov	x0, x19
+18a57002c:     	bl	0x19008e150 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44f0350>
+18a570030:     	cbz	w0, 0x18a570040 <-[NSScrollView initWithFrame:]+0x3d0>
+18a570034:     	mov	x0, x19
+18a570038:     	mov	w2, #0x1                ; =1
+18a57003c:     	bl	0x190079e90 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44dc090>
+18a570040:     	mov	x0, x19
+18a570044:     	bl	0x18a463bd8 <__installGestureRecognizers>
+18a570048:     	mov	x0, x19
+18a57004c:     	bl	0x18a4640bc <_NSScrollViewInstalliBooksAuthorHackIfNeeded>
+18a570050:     	mov	x0, x19
+18a570054:     	ldp	x29, x30, [sp, #0x50]
+18a570058:     	ldp	x20, x19, [sp, #0x40]
+18a57005c:     	ldp	x22, x21, [sp, #0x30]
+18a570060:     	ldp	x24, x23, [sp, #0x20]
+18a570064:     	add	sp, sp, #0x60
+18a570068:     	retab
+
+== 26B118 disassembly (extracted Binaries/AppKit) ==
+000000018a56fc70 <-[NSScrollView initWithFrame:]>:
+18a56fc70:     	pacibsp
+18a56fc74:     	sub	sp, sp, #0x60
+18a56fc78:     	stp	x24, x23, [sp, #0x20]
+18a56fc7c:     	stp	x22, x21, [sp, #0x30]
+18a56fc80:     	stp	x20, x19, [sp, #0x40]
+18a56fc84:     	stp	x29, x30, [sp, #0x50]
+18a56fc88:     	add	x29, sp, #0x50
+18a56fc8c:     	mov	x20, x1
+18a56fc90:     	adrp	x23, 0x1e0763000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ab9159d4>
+18a56fc94:     	ldr	x8, [x23, #0xa28]
+18a56fc98:     	stp	x0, x8, [sp, #0x10]
+18a56fc9c:     	adrp	x8, 0x1f5360000 <__NSHitTestResultReportingScope+0x67dc268>
+18a56fca0:     	add	x1, x8, #0x220
+18a56fca4:     	add	x0, sp, #0x10
+18a56fca8:     	bl	0x19010ce60 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569b60>
+18a56fcac:     	mov	x19, x0
+18a56fcb0:     	cbz	x0, 0x18a570080 <-[NSScrollView initWithFrame:]+0x410>
+18a56fcb4:     	mov	x0, x19
+18a56fcb8:     	bl	0x19008f4d0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44ec1d0>
+18a56fcbc:     	mov	x21, x0
+18a56fcc0:     	adrp	x24, 0x1ed8d0000 <__MergedGlobals+0xc>
+18a56fcc4:     	add	x24, x24, #0xe80
+18a56fcc8:     	ldrsw	x8, [x24, #0x18]
+18a56fccc:     	add	x8, x19, x8
+18a56fcd0:     	mov	x9, #0x3ff0000000000000 ; =4607182418800017408
+18a56fcd4:     	str	x9, [x8]
+18a56fcd8:     	ldrsw	x8, [x24, #0x1c]
+18a56fcdc:     	add	x8, x19, x8
+18a56fce0:     	str	x9, [x8]
+18a56fce4:     	ldrsw	x8, [x24, #0x20]
+18a56fce8:     	add	x8, x19, x8
+18a56fcec:     	mov	x9, #0x3fd0000000000000 ; =4598175219545276416
+18a56fcf0:     	str	x9, [x8]
+18a56fcf4:     	ldrsw	x8, [x24, #0x24]
+18a56fcf8:     	add	x8, x19, x8
+18a56fcfc:     	mov	x9, #0x4010000000000000 ; =4616189618054758400
+18a56fd00:     	str	x9, [x8]
+18a56fd04:     	adrp	x8, 0x1e076b000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ab91d9d4>
+18a56fd08:     	ldr	x0, [x8, #0x350]
+18a56fd0c:     	bl	0x19010cca0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x45699a0>
+18a56fd10:     	ldrsw	x8, [x24]
+18a56fd14:     	add	x22, x19, x8
+18a56fd18:     	str	x0, [x22]
+18a56fd1c:     	mov	x2, x19
+18a56fd20:     	bl	0x19007d810 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44da510>
+18a56fd24:     	ldr	x0, [x22]
+18a56fd28:     	mov	x2, x19
+18a56fd2c:     	bl	0x190076270 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44d2f70>
+18a56fd30:     	ldr	x22, [x22]
+18a56fd34:     	adrp	x8, 0x1e076b000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ab91d9d4>
+18a56fd38:     	ldr	x0, [x8, #0x340]
+18a56fd3c:     	bl	0x190069e70 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c6b70>
+18a56fd40:     	mov	x2, x0
+18a56fd44:     	mov	x0, x22
+18a56fd48:     	bl	0x19007d8b0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44da5b0>
+18a56fd4c:     	adrp	x8, 0x1ed8d8000 <_OBJC_CLASS_$_NSConcentricCornerStyle+0x20>
+18a56fd50:     	add	x0, x8, #0x260
+18a56fd54:     	bl	0x19010cc80 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569980>
+18a56fd58:     	mov	x2, x19
+18a56fd5c:     	bl	0x19005b620 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44b8320>
+18a56fd60:     	ldrsw	x8, [x24, #0x28]
+18a56fd64:     	add	x8, x19, x8
+18a56fd68:     	str	x0, [x8]
+18a56fd6c:     	mov	x0, x19
+18a56fd70:     	mov	w2, #0x1                ; =1
+18a56fd74:     	bl	0x190073cf0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44d09f0>
+18a56fd78:     	mov	x0, x19
+18a56fd7c:     	bl	0x19010ce70 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569b70>
+18a56fd80:     	bl	0x19000b830 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4468530>
+18a56fd84:     	mov	x22, x0
+18a56fd88:     	adrp	x8, 0x1e076a000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ab91c9d4>
+18a56fd8c:     	ldr	x0, [x8, #0x8a8]
+18a56fd90:     	bl	0x19010ce70 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569b70>
+18a56fd94:     	mov	x2, x0
+18a56fd98:     	mov	x0, x22
+18a56fd9c:     	bl	0x19005fdc0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44bcac0>
+18a56fda0:     	tbz	w0, #0x0, 0x18a56ff90 <-[NSScrollView initWithFrame:]+0x320>
+18a56fda4:     	mov	x0, x22
+18a56fda8:     	mov	x2, x21
+18a56fdac:     	bl	0x190041900 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x449e600>
+18a56fdb0:     	adrp	x8, 0x1eb426000 <_OBJC_IVAR_$_NSTableOverlappingColumnClipHelper._isClipping>
+18a56fdb4:     	add	x8, x8, #0xba0
+18a56fdb8:     	ldrsw	x8, [x8]
+18a56fdbc:     	add	x8, x19, x8
+18a56fdc0:     	ldp	d0, d1, [x8]
+18a56fdc4:     	ldp	d2, d3, [x8, #0x10]
+18a56fdc8:     	bl	0x190059e90 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44b6b90>
+18a56fdcc:     	adrp	x8, 0x1eb427000 <_OBJC_IVAR_$_NSViewControllerPresentationAnimatorObject._fromViewController>
+18a56fdd0:     	ldrsw	x22, [x8, #0x9ac]
+18a56fdd4:     	add	x8, x19, x22
+18a56fdd8:     	str	x0, [x8]
+18a56fddc:     	cbz	x0, 0x18a56ff80 <-[NSScrollView initWithFrame:]+0x310>
+18a56fde0:     	mov	x2, x0
+18a56fde4:     	mov	x0, x19
+18a56fde8:     	bl	0x190040de0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x449dae0>
+18a56fdec:     	ldr	x0, [x19, x22]
+18a56fdf0:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18a56fdf4:     	adrp	x8, 0x1e0169000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545c5d00>
+18a56fdf8:     	ldr	x0, [x8, #0xd28]
+18a56fdfc:     	bl	0x19004cd90 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a9a90>
+18a56fe00:     	mov	x20, x0
+18a56fe04:     	adrp	x8, 0x1f5876000 <__NSHitTestResultReportingScope+0x6cf2268>
+18a56fe08:     	add	x3, x8, #0x181
+18a56fe0c:     	adrp	x8, 0x1eb42d000 <_NSSpellCheckerIsAutomaticCapitalizationEnabled.suppressCapitalization+0x3de>
+18a56fe10:     	add	x8, x8, #0xf60
+18a56fe14:     	ldr	x4, [x8]
+18a56fe18:     	mov	x2, x19
+18a56fe1c:     	mov	x5, #0x0                ; =0
+18a56fe20:     	bl	0x190040980 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x449d680>
+18a56fe24:     	adrp	x8, 0x1f58bb000 <__NSHitTestResultReportingScope+0x6d37268>
+18a56fe28:     	add	x21, x8, #0x75d
+18a56fe2c:     	adrp	x8, 0x1eb432000 <__OBJC_PROTOCOL_$_NSAccessibilityLayoutArea+0x50>
+18a56fe30:     	add	x8, x8, #0x98
+18a56fe34:     	ldr	x4, [x8]
+18a56fe38:     	mov	x0, x20
+18a56fe3c:     	mov	x2, x19
+18a56fe40:     	mov	x3, x21
+18a56fe44:     	mov	x5, #0x0                ; =0
+18a56fe48:     	bl	0x190040980 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x449d680>
+18a56fe4c:     	adrp	x8, 0x1eb42e000 <_NSTIFFException>
+18a56fe50:     	add	x8, x8, #0xe0
+18a56fe54:     	ldr	x4, [x8]
+18a56fe58:     	mov	x0, x20
+18a56fe5c:     	mov	x2, x19
+18a56fe60:     	mov	x3, x21
+18a56fe64:     	mov	x5, #0x0                ; =0
+18a56fe68:     	bl	0x190040980 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x449d680>
+18a56fe6c:     	adrp	x8, 0x1e076b000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ab91d9d4>
+18a56fe70:     	ldr	x0, [x8, #0xc50]
+18a56fe74:     	bl	0x190082a00 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44df700>
+18a56fe78:     	bl	0x190065cc0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44c29c0>
+18a56fe7c:     	adrp	x8, 0x1f5854000 <__NSHitTestResultReportingScope+0x6cd0268>
+18a56fe80:     	add	x3, x8, #0xb1c
+18a56fe84:     	adrp	x8, 0x1e06f7000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x54b53d00>
+18a56fe88:     	add	x8, x8, #0xb68
+18a56fe8c:     	ldr	x4, [x8]
+18a56fe90:     	mov	x2, x19
+18a56fe94:     	mov	x5, #0x0                ; =0
+18a56fe98:     	bl	0x190040980 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x449d680>
+18a56fe9c:     	ldr	x2, [x19, x22]
+18a56fea0:     	ldr	x8, [x23, #0xa28]
+18a56fea4:     	stp	x19, x8, [sp]
+18a56fea8:     	adrp	x8, 0x1f5852000 <__NSHitTestResultReportingScope+0x6cce268>
+18a56feac:     	add	x1, x8, #0xc83
+18a56feb0:     	mov	x0, sp
+18a56feb4:     	bl	0x19010ce60 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569b60>
+18a56feb8:     	adrp	x8, 0x1ed8d0000 <__MergedGlobals+0xc>
+18a56febc:     	add	x8, x8, #0xeac
+18a56fec0:     	ldrsw	x9, [x8]
+18a56fec4:     	add	x9, x19, x9
+18a56fec8:     	mov	x10, #0x4024000000000000 ; =4621819117588971520
+18a56fecc:     	str	x10, [x9]
+18a56fed0:     	ldrsw	x9, [x8, #0x4]
+18a56fed4:     	add	x9, x19, x9
+18a56fed8:     	str	x10, [x9]
+18a56fedc:     	ldrsw	x9, [x8, #0x8]
+18a56fee0:     	add	x9, x19, x9
+18a56fee4:     	str	x10, [x9]
+18a56fee8:     	ldrsw	x9, [x8, #0xc]
+18a56feec:     	add	x9, x19, x9
+18a56fef0:     	str	x10, [x9]
+18a56fef4:     	ldrsw	x9, [x8, #0x10]
+18a56fef8:     	add	x9, x19, x9
+18a56fefc:     	str	xzr, [x9]
+18a56ff00:     	ldrsw	x9, [x8, #0x14]
+18a56ff04:     	add	x9, x19, x9
+18a56ff08:     	str	xzr, [x9]
+18a56ff0c:     	adrp	x9, 0x1eb427000 <_OBJC_IVAR_$_NSViewControllerPresentationAnimatorObject._fromViewController>
+18a56ff10:     	ldrsw	x20, [x9, #0x9b8]
+18a56ff14:     	add	x9, x19, x20
+18a56ff18:     	ldr	w10, [x9]
+18a56ff1c:     	mov	w11, #0x7fff            ; =32767
+18a56ff20:     	movk	w11, #0xff1f, lsl #16
+18a56ff24:     	and	w10, w10, w11
+18a56ff28:     	str	w10, [x9]
+18a56ff2c:     	ldrsw	x9, [x8, #0x18]
+18a56ff30:     	add	x9, x19, x9
+18a56ff34:     	ldrb	w10, [x9]
+18a56ff38:     	orr	w10, w10, #0x80
+18a56ff3c:     	strb	w10, [x9]
+18a56ff40:     	ldrsw	x9, [x8, #0x1c]
+18a56ff44:     	add	x9, x19, x9
+18a56ff48:     	str	xzr, [x9]
+18a56ff4c:     	ldrsw	x8, [x8, #0x20]
+18a56ff50:     	add	x8, x19, x8
+18a56ff54:     	mov	x9, #-0x1               ; =-1
+18a56ff58:     	str	x9, [x8]
+18a56ff5c:     	adrp	x8, 0x1ed8e2000 <__MergedGlobals.13+0x338>
+18a56ff60:     	add	x8, x8, #0xff2
+18a56ff64:     	ldarb	w8, [x8]
+18a56ff68:     	cmp	w8, #0x2
+18a56ff6c:     	b.eq	0x18a56ffec <-[NSScrollView initWithFrame:]+0x37c>
+18a56ff70:     	cbz	w8, 0x18a56ffc0 <-[NSScrollView initWithFrame:]+0x350>
+18a56ff74:     	ldr	w8, [x19, x20]
+18a56ff78:     	orr	w8, w8, #0x80
+18a56ff7c:     	b	0x18a56fff4 <-[NSScrollView initWithFrame:]+0x384>
+18a56ff80:     	mov	x0, x19
+18a56ff84:     	bl	0x19010ced0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569bd0>
+18a56ff88:     	mov	x19, #0x0               ; =0
+18a56ff8c:     	b	0x18a570080 <-[NSScrollView initWithFrame:]+0x410>
+18a56ff90:     	adrp	x8, 0x1e0169000 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x545c5d00>
+18a56ff94:     	ldr	x0, [x8, #0x9f0]
+18a56ff98:     	bl	0x19004bb20 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44a8820>
+18a56ff9c:     	adrp	x4, 0x1e28d2000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ada849d4>
+18a56ffa0:     	add	x4, x4, #0x6e0
+18a56ffa4:     	adrp	x6, 0x1e28d2000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ada849d4>
+18a56ffa8:     	add	x6, x6, #0x700
+18a56ffac:     	mov	x2, x20
+18a56ffb0:     	mov	x3, x19
+18a56ffb4:     	mov	w5, #0x4fb              ; =1275
+18a56ffb8:     	bl	0x190055b90 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44b2890>
+18a56ffbc:     	b	0x18a56fda4 <-[NSScrollView initWithFrame:]+0x134>
+18a56ffc0:     	adrp	x0, 0x1e28d2000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ada849d4>
+18a56ffc4:     	add	x0, x0, #0xea0
+18a56ffc8:     	adrp	x2, 0x1ed8e2000 <__MergedGlobals.13+0x338>
+18a56ffcc:     	add	x2, x2, #0xff2
+18a56ffd0:     	adrp	x16, 0x18ae75000 <-[NSScrollView(NSAccessibility) accessibilityPositionAttribute]+0x10>
+18a56ffd4:     	add	x16, x16, #0x8b0
+18a56ffd8:     	paciza	x16
+18a56ffdc:     	mov	x3, x16
+18a56ffe0:     	mov	w1, #0x1                ; =1
+18a56ffe4:     	bl	0x18a3c7bd8 <__NSGetBoolAppConfig>
+18a56ffe8:     	cbnz	w0, 0x18a56ff74 <-[NSScrollView initWithFrame:]+0x304>
+18a56ffec:     	ldr	w8, [x19, x20]
+18a56fff0:     	and	w8, w8, #0xffffff7f
+18a56fff4:     	str	w8, [x19, x20]
+18a56fff8:     	adrp	x8, 0x1eb427000 <_OBJC_IVAR_$_NSViewControllerPresentationAnimatorObject._fromViewController>
+18a56fffc:     	ldrsw	x8, [x8, #0x9bc]
+18a570000:     	add	x8, x19, x8
+18a570004:     	str	xzr, [x8]
+18a570008:     	adrp	x8, 0x1eb427000 <_OBJC_IVAR_$_NSViewControllerPresentationAnimatorObject._fromViewController>
+18a57000c:     	ldrsw	x8, [x8, #0x9c0]
+18a570010:     	add	x8, x19, x8
+18a570014:     	str	xzr, [x8]
+18a570018:     	ldr	w8, [x19, x20]
+18a57001c:     	and	w8, w8, #0xffffff9f
+18a570020:     	orr	w8, w8, #0x20
+18a570024:     	str	w8, [x19, x20]
+18a570028:     	mov	x0, x19
+18a57002c:     	bl	0x19008e1d0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44eaed0>
+18a570030:     	cbz	w0, 0x18a570040 <-[NSScrollView initWithFrame:]+0x3d0>
+18a570034:     	mov	x0, x19
+18a570038:     	mov	w2, #0x1                ; =1
+18a57003c:     	bl	0x190079ee0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44d6be0>
+18a570040:     	mov	x0, x19
+18a570044:     	bl	0x18a463bd8 <__installGestureRecognizers>
+18a570048:     	mov	x0, x19
+18a57004c:     	bl	0x18a4640bc <_NSScrollViewInstalliBooksAuthorHackIfNeeded>
+18a570050:     	bl	0x18adf5770 <_NSApplicationRequiresGestureRecognizersForLegacyWebKit>
+18a570054:     	cbz	w0, 0x18a570080 <-[NSScrollView initWithFrame:]+0x410>
+18a570058:     	adrp	x0, 0x1e28d2000 <_OBJC_METACLASS_$_NSTextEncapsulation+0x1ada849d4>
+18a57005c:     	add	x0, x0, #0x720
+18a570060:     	bl	0x190108cb0 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x45659b0>
+18a570064:     	mov	x1, x0
+18a570068:     	mov	x0, x19
+18a57006c:     	bl	0x19010ce80 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x4569b80>
+18a570070:     	tbz	w0, #0x0, 0x18a570080 <-[NSScrollView initWithFrame:]+0x410>
+18a570074:     	mov	x0, x19
+18a570078:     	mov	w2, #0x0                ; =0
+18a57007c:     	bl	0x190080350 <_objc_msgSend$zoomWidgetInView:withButtonID:action:+0x44dd050>
+18a570080:     	mov	x0, x19
+18a570084:     	ldp	x29, x30, [sp, #0x50]
+18a570088:     	ldp	x20, x19, [sp, #0x40]
+18a57008c:     	ldp	x22, x21, [sp, #0x30]
+18a570090:     	ldp	x24, x23, [sp, #0x20]
+18a570094:     	add	sp, sp, #0x60
+18a570098:     	retab

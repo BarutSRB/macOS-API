@@ -1,0 +1,15 @@
+57a58,64
+>         if (argc == 4 && !strcmp(argv[1], "restore")) {
+>             CGPoint r = CGPointMake(atof(argv[2]), atof(argv[3]));
+>             CGError e = CGWarpMouseCursorPosition(r);
+>             CGPoint now = cursorNow();
+>             out(@{@"step": @"restored", @"restore_error": @(e), @"cursor": @[@(now.x), @(now.y)]});
+>             return e == kCGErrorSuccess ? 0 : 8;
+>         }
+63c70,71
+<         if (argc != 6) { fprintf(stderr, "usage: laposter click|move <pid> <window_number> <x> <y>\n"); return 2; }
+---
+>         BOOL hold = (argc == 7 && !strcmp(argv[6], "--hold"));
+>         if (argc != 6 && !hold) { fprintf(stderr, "usage: laposter click|move <pid> <window_number> <x> <y> [--hold] | restore <x> <y>\n"); return 2; }
+90a99
+>             if (hold) { out(@{@"step": @"holding", @"restore": @[@(restore.x), @(restore.y)]}); return 0; }   // orchestrator restores after receipt

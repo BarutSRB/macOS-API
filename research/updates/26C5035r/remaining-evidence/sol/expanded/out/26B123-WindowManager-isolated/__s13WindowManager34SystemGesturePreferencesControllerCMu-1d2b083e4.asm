@@ -1,0 +1,6 @@
+1d2b083e4	adrp x16,0x1d2b3f000
+1d2b083e8	add x16,x16,#0x870
+1d2b083ec	mov x17,#0xae86
+1d2b083f0	pacda x16,x17
+1d2b083f4	mov x2,x16
+1d2b083f8	b 0x1d810a650

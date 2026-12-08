@@ -1,0 +1,132 @@
+{
+  "evidence_id": "ev_419da11d83dacf1c392a43aa91c6e29ac835b9f9d3fddf36ce7126f2acdb9bb5",
+  "subject": {
+    "name": "WindowManager",
+    "digest": {
+      "sha256": "35f57fc7fb20241747fba5271aec0bccc2fd3ea981a418ce3596d63cec40418b"
+    },
+    "format": "mach-o",
+    "architecture": "arm64",
+    "local_path": "/Users/barut/macOS-API-Research/snapshots/27.2-26B123-arm64e/System/Library/CoreServices/WindowManager.app/Contents/MacOS/WindowManager"
+  },
+  "provider": {
+    "id": "native-macos",
+    "name": "macOS native inspection utilities",
+    "version": null
+  },
+  "analysis_profile": null,
+  "predicate_type": "rea.analysis",
+  "operation": "inspect_plist",
+  "parameters": {
+    "path": "/Users/barut/macOS-API-Research/snapshots/27.2-26B123-arm64e/System/Library/CoreServices/WindowManager.app/Contents/Info.plist"
+  },
+  "raw_result": null,
+  "normalized_result": {
+    "format": "xml",
+    "value": {
+      "OSAExportAdditions": false,
+      "CFBundleName": "WindowManager",
+      "DTSDKName": "macosx27.2.internal",
+      "DTXcode": "2700",
+      "NSHumanReadableCopyright": "Copyright 2021-2022, Apple Inc.",
+      "DTSDKBuild": "26B114",
+      "CFBundleDevelopmentRegion": "en",
+      "CFBundleVersion": "462.1.41.404",
+      "BuildMachineOSBuild": "23A344017",
+      "NSApplicationUpdateCycleEnabled": false,
+      "DTPlatformName": "macosx",
+      "CFBundleDocumentTypes": [],
+      "CFBundlePackageType": "APPL",
+      "CFBundleSupportedPlatforms": [
+        "MacOSX"
+      ],
+      "CFBundleShortVersionString": "1.0",
+      "CFBundleInfoDictionaryVersion": "6.0",
+      "CFBundleExecutable": "WindowManager",
+      "DTCompiler": "com.apple.compilers.llvm.clang.1_0",
+      "LSRequiresNativeExecution": true,
+      "CFBundleIdentifier": "com.apple.WindowManager",
+      "LSApplicationCategoryType": "",
+      "DTPlatformVersion": "27.2",
+      "CTIgnoreUserFonts": true,
+      "CFBundleDisplayName": "WindowManager",
+      "BSServiceDomains": {
+        "com.apple.windowmanager": {
+          "MachName": "com.apple.windowmanager.server",
+          "Services": {
+            "com.apple.windowmanager.app-service": {},
+            "com.apple.frontboard.workspace-service": {
+              "DefaultWorkspace": "com.apple.WindowManager"
+            },
+            "com.apple.frontboard.system-service": {}
+          }
+        }
+      },
+      "DTXcodeBuild": "27A225b",
+      "CFBundleGetInfoString": "WindowManager",
+      "LSMinimumSystemVersion": "27.2",
+      "DTPlatformBuild": "26B114",
+      "LSUIElement": true
+    },
+    "bundle": {
+      "identifier": "com.apple.WindowManager",
+      "executable": "WindowManager",
+      "name": "WindowManager",
+      "version": "462.1.41.404",
+      "short_version": "1.0"
+    },
+    "source_path": "/Users/barut/macOS-API-Research/snapshots/27.2-26B123-arm64e/System/Library/CoreServices/WindowManager.app/Contents/Info.plist",
+    "provenance": [
+      {
+        "tool": "file",
+        "command": [
+          "/usr/bin/file",
+          "-b",
+          "$PLIST"
+        ],
+        "tool_version": null,
+        "version_reason": "Tool exposes no uniform stable version flag; executable SHA-256 is a prelaunch file sample and does not prove atomic OS image binding.",
+        "executable_sha256": "d8e4b968f4b77c651d8f250aac8425d6fb0bba4049d3c1a897d2e86b8a70e8df",
+        "exit": {
+          "code": 0,
+          "signal": null
+        },
+        "stdout_bytes": 34,
+        "stderr_bytes": 0
+      },
+      {
+        "tool": "plutil",
+        "command": [
+          "/usr/bin/plutil",
+          "-convert",
+          "json",
+          "-o",
+          "-",
+          "--",
+          "$PLIST"
+        ],
+        "tool_version": null,
+        "version_reason": "Tool exposes no uniform stable version flag; executable SHA-256 is a prelaunch file sample and does not prove atomic OS image binding.",
+        "executable_sha256": "86b18a09c1d78effa3d5b4939d416a4b44316682a7ca8620f245ae49b543556b",
+        "exit": {
+          "code": 0,
+          "signal": null
+        },
+        "stdout_bytes": 1235,
+        "stderr_bytes": 0
+      }
+    ],
+    "limitations": []
+  },
+  "confidence": "observed",
+  "authority": "shipped-artifact",
+  "environment": null,
+  "limitations": [],
+  "locations": [
+    {
+      "kind": "artifact-path",
+      "path": "/Users/barut/macOS-API-Research/snapshots/27.2-26B123-arm64e/System/Library/CoreServices/WindowManager.app/Contents/Info.plist"
+    }
+  ],
+  "evidence_links": []
+}

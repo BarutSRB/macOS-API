@@ -1,0 +1,614 @@
+[
+  {
+    "name": "AXMinSize",
+    "framework": "HIServices",
+    "kind": "attribute",
+    "category": "unknown",
+    "reason": "Raw AX attribute string used by existing research, not a declared public constant or function found in the analyzed SDK. No exact Apple public declaration or explicit private/SPI designation was established. The public NSWindow.minSize/maxSize APIs are different, owning-app properties.",
+    "evidence": [
+      {
+        "path": "research/classification/2026-10-27/hiservices/public-header-scan.json",
+        "line_start": 1,
+        "line_end": 39,
+        "role": "bounded_public_SDK_negative_evidence_not_private_proof"
+      },
+      {
+        "path": "research/updates/26B5112a/live-investigation/resize/README.md",
+        "line_start": 21,
+        "line_end": 25,
+        "role": "prior_target_specific_unsupported_attribute_probe"
+      }
+    ],
+    "source_urls": [
+      "https://developer.apple.com/documentation/appkit/nswindow/minsize"
+    ],
+    "analyzed_contexts": [
+      {
+        "build": "26B118",
+        "version": "27.2",
+        "architecture": "arm64e",
+        "scope": "Static review of the existing captured runtime export inventory; no live API calls."
+      },
+      {
+        "build": "unknown",
+        "version": "27.0",
+        "architecture": "SDK multiple architectures",
+        "scope": "Installed Xcode public SDK header/Swift-interface scan; SDK identity in public-header-scan.json. No runtime test."
+      }
+    ],
+    "limitations": [
+      "No API in this group was proven public, explicitly private/SPI, or SIP-required by the available API-specific primary evidence.",
+      "No live probe, SIP change, entitlement experiment, process interaction, or capture was performed.",
+      "Existing prior tests remain attached to their original build; this classification pass is static analysis."
+    ],
+    "prior_tested_context_references": [
+      {
+        "finding_id": "updates-foreign-ax-size-clamp",
+        "source": "knowledge/curated/updates.json",
+        "tested_contexts": [
+          {
+            "build": "26B5112a",
+            "version": "27.2",
+            "architecture": "arm64 helper / arm64e frameworks",
+            "sip": "enabled",
+            "scope": "recorded disposable owned-helper live probe"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "AXMaxSize",
+    "framework": "HIServices",
+    "kind": "attribute",
+    "category": "unknown",
+    "reason": "Raw AX attribute string used by existing research, not a declared public constant or function found in the analyzed SDK. No exact Apple public declaration or explicit private/SPI designation was established. The public NSWindow.minSize/maxSize APIs are different, owning-app properties.",
+    "evidence": [
+      {
+        "path": "research/classification/2026-10-27/hiservices/public-header-scan.json",
+        "line_start": 1,
+        "line_end": 39,
+        "role": "bounded_public_SDK_negative_evidence_not_private_proof"
+      },
+      {
+        "path": "research/updates/26B5112a/live-investigation/resize/README.md",
+        "line_start": 21,
+        "line_end": 25,
+        "role": "prior_target_specific_unsupported_attribute_probe"
+      }
+    ],
+    "source_urls": [
+      "https://developer.apple.com/documentation/appkit/nswindow/maxsize"
+    ],
+    "analyzed_contexts": [
+      {
+        "build": "26B118",
+        "version": "27.2",
+        "architecture": "arm64e",
+        "scope": "Static review of the existing captured runtime export inventory; no live API calls."
+      },
+      {
+        "build": "unknown",
+        "version": "27.0",
+        "architecture": "SDK multiple architectures",
+        "scope": "Installed Xcode public SDK header/Swift-interface scan; SDK identity in public-header-scan.json. No runtime test."
+      }
+    ],
+    "limitations": [
+      "No API in this group was proven public, explicitly private/SPI, or SIP-required by the available API-specific primary evidence.",
+      "No live probe, SIP change, entitlement experiment, process interaction, or capture was performed.",
+      "Existing prior tests remain attached to their original build; this classification pass is static analysis."
+    ],
+    "prior_tested_context_references": [
+      {
+        "finding_id": "updates-foreign-ax-size-clamp",
+        "source": "knowledge/curated/updates.json",
+        "tested_contexts": [
+          {
+            "build": "26B5112a",
+            "version": "27.2",
+            "architecture": "arm64 helper / arm64e frameworks",
+            "sip": "enabled",
+            "scope": "recorded disposable owned-helper live probe"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "AXObserverAddNotificationAsync",
+    "framework": "HIServices",
+    "kind": "function",
+    "category": "unknown",
+    "reason": "Captured HIServices export exists, but no declaration was found in the analyzed public SDK and no exact API-specific Apple/WebKit SPI designation was obtained. Export presence and omission from this SDK alone do not settle public/private access classification.",
+    "evidence": [
+      {
+        "path": "research/classification/2026-10-27/hiservices/public-header-scan.json",
+        "line_start": 1,
+        "line_end": 39,
+        "role": "bounded_public_SDK_negative_evidence_not_private_proof"
+      },
+      {
+        "path": "snapshots/27.2-26B118-arm64e/Cache/exports.tsv.gz",
+        "line_start": 53802,
+        "line_end": 53802,
+        "role": "captured_export_presence_not_access_classification"
+      }
+    ],
+    "source_urls": [
+      "https://raw.githubusercontent.com/WebKit/WebKit/main/Source/WebCore/PAL/pal/spi/mac/HIServicesSPI.h"
+    ],
+    "analyzed_contexts": [
+      {
+        "build": "26B118",
+        "version": "27.2",
+        "architecture": "arm64e",
+        "scope": "Static review of the existing captured runtime export inventory; no live API calls."
+      },
+      {
+        "build": "unknown",
+        "version": "27.0",
+        "architecture": "SDK multiple architectures",
+        "scope": "Installed Xcode public SDK header/Swift-interface scan; SDK identity in public-header-scan.json. No runtime test."
+      }
+    ],
+    "limitations": [
+      "No API in this group was proven public, explicitly private/SPI, or SIP-required by the available API-specific primary evidence.",
+      "No live probe, SIP change, entitlement experiment, process interaction, or capture was performed.",
+      "Existing prior tests remain attached to their original build; this classification pass is static analysis."
+    ],
+    "prior_tested_context_references": [
+      {
+        "finding_id": "core-probe-baseline-3",
+        "source": "knowledge/curated/core.json",
+        "tested_contexts": [
+          {
+            "build": "26A428",
+            "version": "27.0",
+            "architecture": "arm64e",
+            "sip": "unknown",
+            "scope": "Recorded live-probe host; target windows listed in source lines 8-9, exact per-call target/ownership not stated in this matrix row."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "AXUIElementCopyHierarchy",
+    "framework": "HIServices",
+    "kind": "function",
+    "category": "unknown",
+    "reason": "Captured HIServices export exists, but no declaration was found in the analyzed public SDK and no exact API-specific Apple/WebKit SPI designation was obtained. Export presence and omission from this SDK alone do not settle public/private access classification.",
+    "evidence": [
+      {
+        "path": "research/classification/2026-10-27/hiservices/public-header-scan.json",
+        "line_start": 1,
+        "line_end": 39,
+        "role": "bounded_public_SDK_negative_evidence_not_private_proof"
+      },
+      {
+        "path": "snapshots/27.2-26B118-arm64e/Cache/exports.tsv.gz",
+        "line_start": 53825,
+        "line_end": 53825,
+        "role": "captured_export_presence_not_access_classification"
+      }
+    ],
+    "source_urls": [
+      "https://raw.githubusercontent.com/WebKit/WebKit/main/Source/WebCore/PAL/pal/spi/mac/HIServicesSPI.h"
+    ],
+    "analyzed_contexts": [
+      {
+        "build": "26B118",
+        "version": "27.2",
+        "architecture": "arm64e",
+        "scope": "Static review of the existing captured runtime export inventory; no live API calls."
+      },
+      {
+        "build": "unknown",
+        "version": "27.0",
+        "architecture": "SDK multiple architectures",
+        "scope": "Installed Xcode public SDK header/Swift-interface scan; SDK identity in public-header-scan.json. No runtime test."
+      }
+    ],
+    "limitations": [
+      "No API in this group was proven public, explicitly private/SPI, or SIP-required by the available API-specific primary evidence.",
+      "No live probe, SIP change, entitlement experiment, process interaction, or capture was performed.",
+      "Existing prior tests remain attached to their original build; this classification pass is static analysis."
+    ],
+    "prior_tested_context_references": []
+  },
+  {
+    "name": "CoreDockGetAutoHideEnabled",
+    "framework": "HIServices",
+    "kind": "function",
+    "category": "unknown",
+    "reason": "Captured HIServices export exists, but no declaration was found in the analyzed public SDK and no exact API-specific Apple/WebKit SPI designation was obtained. Export presence and omission from this SDK alone do not settle public/private access classification.",
+    "evidence": [
+      {
+        "path": "research/classification/2026-10-27/hiservices/public-header-scan.json",
+        "line_start": 1,
+        "line_end": 39,
+        "role": "bounded_public_SDK_negative_evidence_not_private_proof"
+      },
+      {
+        "path": "snapshots/27.2-26B118-arm64e/Cache/exports.tsv.gz",
+        "line_start": 53867,
+        "line_end": 53867,
+        "role": "captured_export_presence_not_access_classification"
+      }
+    ],
+    "source_urls": [
+      "https://raw.githubusercontent.com/WebKit/WebKit/main/Source/WebCore/PAL/pal/spi/mac/HIServicesSPI.h"
+    ],
+    "analyzed_contexts": [
+      {
+        "build": "26B118",
+        "version": "27.2",
+        "architecture": "arm64e",
+        "scope": "Static review of the existing captured runtime export inventory; no live API calls."
+      },
+      {
+        "build": "unknown",
+        "version": "27.0",
+        "architecture": "SDK multiple architectures",
+        "scope": "Installed Xcode public SDK header/Swift-interface scan; SDK identity in public-header-scan.json. No runtime test."
+      }
+    ],
+    "limitations": [
+      "No API in this group was proven public, explicitly private/SPI, or SIP-required by the available API-specific primary evidence.",
+      "No live probe, SIP change, entitlement experiment, process interaction, or capture was performed.",
+      "Existing prior tests remain attached to their original build; this classification pass is static analysis."
+    ],
+    "prior_tested_context_references": [
+      {
+        "finding_id": "core-probe-baseline-14b",
+        "source": "knowledge/curated/core.json",
+        "tested_contexts": [
+          {
+            "build": "26A428",
+            "version": "27.0",
+            "architecture": "arm64e",
+            "sip": "unknown",
+            "scope": "Recorded live-probe host; target windows listed in source lines 8-9, exact per-call target/ownership not stated in this matrix row."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "CoreDockGetOrientationAndPinning",
+    "framework": "HIServices",
+    "kind": "function",
+    "category": "unknown",
+    "reason": "Captured HIServices export exists, but no declaration was found in the analyzed public SDK and no exact API-specific Apple/WebKit SPI designation was obtained. Export presence and omission from this SDK alone do not settle public/private access classification.",
+    "evidence": [
+      {
+        "path": "research/classification/2026-10-27/hiservices/public-header-scan.json",
+        "line_start": 1,
+        "line_end": 39,
+        "role": "bounded_public_SDK_negative_evidence_not_private_proof"
+      },
+      {
+        "path": "snapshots/27.2-26B118-arm64e/Cache/exports.tsv.gz",
+        "line_start": 53877,
+        "line_end": 53877,
+        "role": "captured_export_presence_not_access_classification"
+      }
+    ],
+    "source_urls": [
+      "https://raw.githubusercontent.com/WebKit/WebKit/main/Source/WebCore/PAL/pal/spi/mac/HIServicesSPI.h"
+    ],
+    "analyzed_contexts": [
+      {
+        "build": "26B118",
+        "version": "27.2",
+        "architecture": "arm64e",
+        "scope": "Static review of the existing captured runtime export inventory; no live API calls."
+      },
+      {
+        "build": "unknown",
+        "version": "27.0",
+        "architecture": "SDK multiple architectures",
+        "scope": "Installed Xcode public SDK header/Swift-interface scan; SDK identity in public-header-scan.json. No runtime test."
+      }
+    ],
+    "limitations": [
+      "No API in this group was proven public, explicitly private/SPI, or SIP-required by the available API-specific primary evidence.",
+      "No live probe, SIP change, entitlement experiment, process interaction, or capture was performed.",
+      "Existing prior tests remain attached to their original build; this classification pass is static analysis."
+    ],
+    "prior_tested_context_references": [
+      {
+        "finding_id": "core-probe-baseline-14c",
+        "source": "knowledge/curated/core.json",
+        "tested_contexts": [
+          {
+            "build": "26A428",
+            "version": "27.0",
+            "architecture": "arm64e",
+            "sip": "unknown",
+            "scope": "Recorded live-probe host; target windows listed in source lines 8-9, exact per-call target/ownership not stated in this matrix row."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "_AXUIElementGetIsProcessSuspended",
+    "framework": "HIServices",
+    "kind": "function",
+    "category": "unknown",
+    "reason": "Captured HIServices export exists, but no declaration was found in the analyzed public SDK and no exact API-specific Apple/WebKit SPI designation was obtained. Export presence and omission from this SDK alone do not settle public/private access classification.",
+    "evidence": [
+      {
+        "path": "research/classification/2026-10-27/hiservices/public-header-scan.json",
+        "line_start": 1,
+        "line_end": 39,
+        "role": "bounded_public_SDK_negative_evidence_not_private_proof"
+      },
+      {
+        "path": "snapshots/27.2-26B118-arm64e/Cache/exports.tsv.gz",
+        "line_start": 54296,
+        "line_end": 54296,
+        "role": "captured_export_presence_not_access_classification"
+      }
+    ],
+    "source_urls": [
+      "https://raw.githubusercontent.com/WebKit/WebKit/main/Source/WebCore/PAL/pal/spi/mac/HIServicesSPI.h"
+    ],
+    "analyzed_contexts": [
+      {
+        "build": "26B118",
+        "version": "27.2",
+        "architecture": "arm64e",
+        "scope": "Static review of the existing captured runtime export inventory; no live API calls."
+      },
+      {
+        "build": "unknown",
+        "version": "27.0",
+        "architecture": "SDK multiple architectures",
+        "scope": "Installed Xcode public SDK header/Swift-interface scan; SDK identity in public-header-scan.json. No runtime test."
+      }
+    ],
+    "limitations": [
+      "No API in this group was proven public, explicitly private/SPI, or SIP-required by the available API-specific primary evidence.",
+      "No live probe, SIP change, entitlement experiment, process interaction, or capture was performed.",
+      "Existing prior tests remain attached to their original build; this classification pass is static analysis."
+    ],
+    "prior_tested_context_references": [
+      {
+        "finding_id": "core-probe-baseline-2",
+        "source": "knowledge/curated/core.json",
+        "tested_contexts": [
+          {
+            "build": "26A428",
+            "version": "27.0",
+            "architecture": "arm64e",
+            "sip": "unknown",
+            "scope": "Recorded live-probe host; target windows listed in source lines 8-9, exact per-call target/ownership not stated in this matrix row."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "kAXUIElementCopyHierarchyMaxArrayCountKey",
+    "framework": "HIServices",
+    "kind": "constant",
+    "category": "unknown",
+    "reason": "Captured HIServices export exists, but no declaration was found in the analyzed public SDK and no exact API-specific Apple/WebKit SPI designation was obtained. Export presence and omission from this SDK alone do not settle public/private access classification.",
+    "evidence": [
+      {
+        "path": "research/classification/2026-10-27/hiservices/public-header-scan.json",
+        "line_start": 1,
+        "line_end": 39,
+        "role": "bounded_public_SDK_negative_evidence_not_private_proof"
+      },
+      {
+        "path": "snapshots/27.2-26B118-arm64e/Cache/exports.tsv.gz",
+        "line_start": 54407,
+        "line_end": 54407,
+        "role": "captured_export_presence_not_access_classification"
+      }
+    ],
+    "source_urls": [
+      "https://raw.githubusercontent.com/WebKit/WebKit/main/Source/WebCore/PAL/pal/spi/mac/HIServicesSPI.h"
+    ],
+    "analyzed_contexts": [
+      {
+        "build": "26B118",
+        "version": "27.2",
+        "architecture": "arm64e",
+        "scope": "Static review of the existing captured runtime export inventory; no live API calls."
+      },
+      {
+        "build": "unknown",
+        "version": "27.0",
+        "architecture": "SDK multiple architectures",
+        "scope": "Installed Xcode public SDK header/Swift-interface scan; SDK identity in public-header-scan.json. No runtime test."
+      }
+    ],
+    "limitations": [
+      "No API in this group was proven public, explicitly private/SPI, or SIP-required by the available API-specific primary evidence.",
+      "No live probe, SIP change, entitlement experiment, process interaction, or capture was performed.",
+      "Existing prior tests remain attached to their original build; this classification pass is static analysis."
+    ],
+    "prior_tested_context_references": []
+  },
+  {
+    "name": "kAXUIElementCopyHierarchyMaxDepthKey",
+    "framework": "HIServices",
+    "kind": "constant",
+    "category": "unknown",
+    "reason": "Captured HIServices export exists, but no declaration was found in the analyzed public SDK and no exact API-specific Apple/WebKit SPI designation was obtained. Export presence and omission from this SDK alone do not settle public/private access classification.",
+    "evidence": [
+      {
+        "path": "research/classification/2026-10-27/hiservices/public-header-scan.json",
+        "line_start": 1,
+        "line_end": 39,
+        "role": "bounded_public_SDK_negative_evidence_not_private_proof"
+      },
+      {
+        "path": "snapshots/27.2-26B118-arm64e/Cache/exports.tsv.gz",
+        "line_start": 54408,
+        "line_end": 54408,
+        "role": "captured_export_presence_not_access_classification"
+      }
+    ],
+    "source_urls": [
+      "https://raw.githubusercontent.com/WebKit/WebKit/main/Source/WebCore/PAL/pal/spi/mac/HIServicesSPI.h"
+    ],
+    "analyzed_contexts": [
+      {
+        "build": "26B118",
+        "version": "27.2",
+        "architecture": "arm64e",
+        "scope": "Static review of the existing captured runtime export inventory; no live API calls."
+      },
+      {
+        "build": "unknown",
+        "version": "27.0",
+        "architecture": "SDK multiple architectures",
+        "scope": "Installed Xcode public SDK header/Swift-interface scan; SDK identity in public-header-scan.json. No runtime test."
+      }
+    ],
+    "limitations": [
+      "No API in this group was proven public, explicitly private/SPI, or SIP-required by the available API-specific primary evidence.",
+      "No live probe, SIP change, entitlement experiment, process interaction, or capture was performed.",
+      "Existing prior tests remain attached to their original build; this classification pass is static analysis."
+    ],
+    "prior_tested_context_references": []
+  },
+  {
+    "name": "kAXUIElementCopyHierarchyReturnAttributeErrorsKey",
+    "framework": "HIServices",
+    "kind": "constant",
+    "category": "unknown",
+    "reason": "Captured HIServices export exists, but no declaration was found in the analyzed public SDK and no exact API-specific Apple/WebKit SPI designation was obtained. Export presence and omission from this SDK alone do not settle public/private access classification.",
+    "evidence": [
+      {
+        "path": "research/classification/2026-10-27/hiservices/public-header-scan.json",
+        "line_start": 1,
+        "line_end": 39,
+        "role": "bounded_public_SDK_negative_evidence_not_private_proof"
+      },
+      {
+        "path": "snapshots/27.2-26B118-arm64e/Cache/exports.tsv.gz",
+        "line_start": 54412,
+        "line_end": 54412,
+        "role": "captured_export_presence_not_access_classification"
+      }
+    ],
+    "source_urls": [
+      "https://raw.githubusercontent.com/WebKit/WebKit/main/Source/WebCore/PAL/pal/spi/mac/HIServicesSPI.h"
+    ],
+    "analyzed_contexts": [
+      {
+        "build": "26B118",
+        "version": "27.2",
+        "architecture": "arm64e",
+        "scope": "Static review of the existing captured runtime export inventory; no live API calls."
+      },
+      {
+        "build": "unknown",
+        "version": "27.0",
+        "architecture": "SDK multiple architectures",
+        "scope": "Installed Xcode public SDK header/Swift-interface scan; SDK identity in public-header-scan.json. No runtime test."
+      }
+    ],
+    "limitations": [
+      "No API in this group was proven public, explicitly private/SPI, or SIP-required by the available API-specific primary evidence.",
+      "No live probe, SIP change, entitlement experiment, process interaction, or capture was performed.",
+      "Existing prior tests remain attached to their original build; this classification pass is static analysis."
+    ],
+    "prior_tested_context_references": []
+  },
+  {
+    "name": "kAXUIElementCopyHierarchySkipInspectionForAttributesKey",
+    "framework": "HIServices",
+    "kind": "constant",
+    "category": "unknown",
+    "reason": "Captured HIServices export exists, but no declaration was found in the analyzed public SDK and no exact API-specific Apple/WebKit SPI designation was obtained. Export presence and omission from this SDK alone do not settle public/private access classification.",
+    "evidence": [
+      {
+        "path": "research/classification/2026-10-27/hiservices/public-header-scan.json",
+        "line_start": 1,
+        "line_end": 39,
+        "role": "bounded_public_SDK_negative_evidence_not_private_proof"
+      },
+      {
+        "path": "snapshots/27.2-26B118-arm64e/Cache/exports.tsv.gz",
+        "line_start": 54413,
+        "line_end": 54413,
+        "role": "captured_export_presence_not_access_classification"
+      }
+    ],
+    "source_urls": [
+      "https://raw.githubusercontent.com/WebKit/WebKit/main/Source/WebCore/PAL/pal/spi/mac/HIServicesSPI.h"
+    ],
+    "analyzed_contexts": [
+      {
+        "build": "26B118",
+        "version": "27.2",
+        "architecture": "arm64e",
+        "scope": "Static review of the existing captured runtime export inventory; no live API calls."
+      },
+      {
+        "build": "unknown",
+        "version": "27.0",
+        "architecture": "SDK multiple architectures",
+        "scope": "Installed Xcode public SDK header/Swift-interface scan; SDK identity in public-header-scan.json. No runtime test."
+      }
+    ],
+    "limitations": [
+      "No API in this group was proven public, explicitly private/SPI, or SIP-required by the available API-specific primary evidence.",
+      "No live probe, SIP change, entitlement experiment, process interaction, or capture was performed.",
+      "Existing prior tests remain attached to their original build; this classification pass is static analysis."
+    ],
+    "prior_tested_context_references": []
+  },
+  {
+    "name": "kAXUIElementCopyHierarchyTruncateStringsKey",
+    "framework": "HIServices",
+    "kind": "constant",
+    "category": "unknown",
+    "reason": "Captured HIServices export exists, but no declaration was found in the analyzed public SDK and no exact API-specific Apple/WebKit SPI designation was obtained. Export presence and omission from this SDK alone do not settle public/private access classification.",
+    "evidence": [
+      {
+        "path": "research/classification/2026-10-27/hiservices/public-header-scan.json",
+        "line_start": 1,
+        "line_end": 39,
+        "role": "bounded_public_SDK_negative_evidence_not_private_proof"
+      },
+      {
+        "path": "snapshots/27.2-26B118-arm64e/Cache/exports.tsv.gz",
+        "line_start": 54414,
+        "line_end": 54414,
+        "role": "captured_export_presence_not_access_classification"
+      }
+    ],
+    "source_urls": [
+      "https://raw.githubusercontent.com/WebKit/WebKit/main/Source/WebCore/PAL/pal/spi/mac/HIServicesSPI.h"
+    ],
+    "analyzed_contexts": [
+      {
+        "build": "26B118",
+        "version": "27.2",
+        "architecture": "arm64e",
+        "scope": "Static review of the existing captured runtime export inventory; no live API calls."
+      },
+      {
+        "build": "unknown",
+        "version": "27.0",
+        "architecture": "SDK multiple architectures",
+        "scope": "Installed Xcode public SDK header/Swift-interface scan; SDK identity in public-header-scan.json. No runtime test."
+      }
+    ],
+    "limitations": [
+      "No API in this group was proven public, explicitly private/SPI, or SIP-required by the available API-specific primary evidence.",
+      "No live probe, SIP change, entitlement experiment, process interaction, or capture was performed.",
+      "Existing prior tests remain attached to their original build; this classification pass is static analysis."
+    ],
+    "prior_tested_context_references": []
+  }
+]

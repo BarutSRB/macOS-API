@@ -1,0 +1,12 @@
+18b607844	pacibsp
+18b607848	stp x29,x30,[sp, #-0x10]!
+18b60784c	mov x29,sp
+18b607850	mov x0,#0x0
+18b607854	bl 0x18b607874
+18b607858	ldrsw x8,[x0, #0x18]
+18b60785c	add x8,x20,x8
+18b607860	ldr x8,[x8]
+18b607864	cmp x8,#0x3
+18b607868	cset w0,eq
+18b60786c	ldp x29,x30,[sp], #0x10
+18b607870	retab

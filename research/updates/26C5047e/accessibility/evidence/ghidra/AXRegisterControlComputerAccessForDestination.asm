@@ -1,0 +1,32 @@
+192a02788	pacibsp
+192a0278c	stp x22,x21,[sp, #-0x30]!
+192a02790	stp x20,x19,[sp, #0x10]
+192a02794	stp x29,x30,[sp, #0x20]
+192a02798	add x29,sp,#0x20
+192a0279c	mov x19,x2
+192a027a0	mov x20,x1
+192a027a4	mov x21,x0
+192a027a8	bl 0x192a1029c
+192a027ac	mov x22,x0
+192a027b0	bl 0x198104560
+192a027b4	mov x2,x0
+192a027b8	mov x0,x22
+192a027bc	mov x1,x21
+192a027c0	bl 0x192a0fe18
+192a027c4	cbz w0,0x192a027f8
+192a027c8	mov x0,x21
+192a027cc	mov x1,x20
+192a027d0	mov x2,x19
+192a027d4	mov x3,#0x0
+192a027d8	ldp x29,x30,[sp, #0x20]
+192a027dc	ldp x20,x19,[sp, #0x10]
+192a027e0	ldp x22,x21,[sp], #0x30
+192a027e4	autibsp
+192a027e8	eor x16,x30,x30, LSL #0x1
+192a027ec	tbz x16,#0x3e,0x192a027f4
+192a027f0	brk #0xc471
+192a027f4	b 0x192a02808
+192a027f8	ldp x29,x30,[sp, #0x20]
+192a027fc	ldp x20,x19,[sp, #0x10]
+192a02800	ldp x22,x21,[sp], #0x30
+192a02804	retab

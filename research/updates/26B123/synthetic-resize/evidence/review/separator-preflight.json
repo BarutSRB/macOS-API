@@ -1,0 +1,29 @@
+{
+  "verdict": "Accepted bounded owned-target mouse capability trial with application-defined separator; not a performance result",
+  "scope": "Review of PostMouse stream construction, application-defined marker semantics and normal fixture forwarding; other private builders not authorized by this record",
+  "inputs": {
+    "BenchController.m": "53810abd8526a3d90efe9849e9b15c72d50d8ed8858d61c21237b46a2bde88b1",
+    "BenchFixture.m": "b129269257492e0b453b169c0c8673c2119d14237a135f4f44f4d3d9331e1e0c",
+    "capability.py": "a2adb91fa6cf4e1bbeeb3b975b0f88208fcb1e46945eafa701a42daf179ea488",
+    "BenchCommon.h": "b3cb2eb5ad1711b5abb2a34cf9e37d0156336bee8d071ead0234707eeb6096c8"
+  },
+  "checks": [
+    "Constructs all mouse events and marker before any post",
+    "Marker must round-trip to NSEventTypeApplicationDefined15 or entire sequence remainsunposted",
+    "Moves1to8bound means atmost17pendingevents in18slots",
+    "OnlyCGEventPostToPid validatedownedtargetPID, no globalposting",
+    "Markerplacedbetweenadjacentdrags, sourcecallhasnosleep",
+    "NormalNSApplication/NSWindow forwarding no custommarker-to-resizehandler",
+    "ActualdeliveryandChangedgeometryremainrequired"
+  ],
+  "static_marker_dispatch": {
+    "NSApplication_type15": "18ab90a10 forwards to eventwindow ifpresent",
+    "NSWindow_reallySendEvent_type15": "18a521dec normalexit",
+    "limit": "Active gesture environment can observe marker before fallback; runtime phase behavior is authoritative, not a universal no-side-effect guarantee."
+  },
+  "limitations": [
+    "Application-defined separator may or may not prevent coalescing; requiretwo actual drags",
+    "A valid posted stream with no changed geometry remains a capabilityfailure, not a faster result",
+    "Posting time excludes final geometry completion and is not comparable toAX completion"
+  ]
+}

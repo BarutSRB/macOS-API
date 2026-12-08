@@ -1,0 +1,236 @@
+image: HIToolbox
+old: __ZN15ContainerSorter16ApplyToContainerER29NonOwningSharedPtr_TContainerm @ 0x18eee5c74 size 432
+new: __ZN15ContainerSorter16ApplyToContainerER29NonOwningSharedPtr_TContainerm @ 0x18eeeac74 size 432
+kind: data-layout token_delta: 1
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -102,4 +102,4 @@
+ 910183ff
+ d65f0fff
+-f900cb1f
++f901d31f
+ ["BL", ["UNRESOLVED"]]
+
+== 26B5112a disassembly (extracted Binaries/HIToolbox) ==
+000000018eee5c74 <__ZN15ContainerSorter16ApplyToContainerER29NonOwningSharedPtr_TContainerm>:
+18eee5c74:     	pacibsp
+18eee5c78:     	sub	sp, sp, #0x60
+18eee5c7c:     	stp	x24, x23, [sp, #0x20]
+18eee5c80:     	stp	x22, x21, [sp, #0x30]
+18eee5c84:     	stp	x20, x19, [sp, #0x40]
+18eee5c88:     	stp	x29, x30, [sp, #0x50]
+18eee5c8c:     	add	x29, sp, #0x50
+18eee5c90:     	mov	x20, x1
+18eee5c94:     	mov	x19, x0
+18eee5c98:     	ldr	x8, [x1]
+18eee5c9c:     	ldr	w9, [x8, #0x2c]
+18eee5ca0:     	ldr	x10, [x8, #0x10]
+18eee5ca4:     	sub	x22, x9, x10
+18eee5ca8:     	cmp	x22, #0x2
+18eee5cac:     	cset	w9, lo
+18eee5cb0:     	strb	w9, [x8, #0xc]
+18eee5cb4:     	ldr	x8, [x0, #0x10]
+18eee5cb8:     	ldrb	w8, [x8, #0x8]
+18eee5cbc:     	cmp	w8, #0x1
+18eee5cc0:     	ccmp	x22, #0x2, #0x0, eq
+18eee5cc4:     	b.lo	0x18eee5dec <__ZN15ContainerSorter16ApplyToContainerER29NonOwningSharedPtr_TContainerm+0x178>
+18eee5cc8:     	mov	x21, x2
+18eee5ccc:     	ldr	x0, [x19, #0x18]
+18eee5cd0:     	mov	w8, #0x6f6c             ; =28524
+18eee5cd4:     	movk	w8, #0x626f, lsl #16
+18eee5cd8:     	str	w8, [sp]
+18eee5cdc:     	mov	x23, sp
+18eee5ce0:     	mov	w8, #0x1                ; =1
+18eee5ce4:     	strb	w8, [sp, #0x8]
+18eee5ce8:     	ldr	x16, [x0]
+18eee5cec:     	mov	x17, x0
+18eee5cf0:     	movk	x17, #0x7c43, lsl #48
+18eee5cf4:     	autda	x16, x17
+18eee5cf8:     	ldr	x8, [x16, #0x58]!
+18eee5cfc:     	add	x3, x23, #0x8
+18eee5d00:     	mov	x1, x2
+18eee5d04:     	mov	w2, #0x7                ; =7
+18eee5d08:     	mov	w4, #0x0                ; =0
+18eee5d0c:     	movk	x16, #0x25e2, lsl #48
+18eee5d10:     	blraa	x8, x16
+18eee5d14:     	cmp	w0, #0x0
+18eee5d18:     	ldrb	w8, [sp, #0x8]
+18eee5d1c:     	ccmp	w8, #0x0, #0x0, eq
+18eee5d20:     	b.eq	0x18eee5dec <__ZN15ContainerSorter16ApplyToContainerER29NonOwningSharedPtr_TContainerm+0x178>
+18eee5d24:     	str	xzr, [sp, #0x18]
+18eee5d28:     	ldr	x0, [x19, #0x18]
+18eee5d2c:     	ldr	x16, [x0]
+18eee5d30:     	mov	x17, x0
+18eee5d34:     	movk	x17, #0x7c43, lsl #48
+18eee5d38:     	autda	x16, x17
+18eee5d3c:     	ldr	x8, [x16, #0x50]!
+18eee5d40:     	mov	x1, x21
+18eee5d44:     	mov	w2, #0xb                ; =11
+18eee5d48:     	movk	x16, #0x658, lsl #48
+18eee5d4c:     	blraa	x8, x16
+18eee5d50:     	ldr	x8, [x19, #0x10]
+18eee5d54:     	ldr	x9, [x20]
+18eee5d58:     	add	x10, x9, #0x18
+18eee5d5c:     	adrp	x16, 0x1e2e7d000 <__ZTVZN12HeaderButton5TrackE5PointRK23ExtraUncachedLayoutInfoE19HeaderButtonTracker>
+18eee5d60:     	add	x16, x16, #0xa98
+18eee5d64:     	add	x16, x16, #0x10
+18eee5d68:     	mov	x17, x23
+18eee5d6c:     	movk	x17, #0x9443, lsl #48
+18eee5d70:     	pacda	x16, x17
+18eee5d74:     	stp	x16, x10, [sp]
+18eee5d78:     	str	x8, [sp, #0x10]
+18eee5d7c:     	adrp	x24, 0x1eb676000 <__ZZ23HIMenuBarShowPartBoundsvE5sOnce>
+18eee5d80:     	str	x23, [x24, #0x190]
+18eee5d84:     	ldp	x8, x10, [x9, #0xb8]
+18eee5d88:     	ldr	w9, [x9, #0xc8]
+18eee5d8c:     	mul	x9, x10, x9
+18eee5d90:     	add	x0, x8, x9
+18eee5d94:     	mov	w3, w10
+18eee5d98:     	adrp	x16, 0x18eee5000 <__ZNK10TTableData11ColumnIndexEm+0x7c>
+18eee5d9c:     	add	x16, x16, #0xc44
+18eee5da0:     	paciza	x16
+18eee5da4:     	mov	x4, x16
+18eee5da8:     	add	x2, sp, #0x18
+18eee5dac:     	mov	x1, x22
+18eee5db0:     	bl	0x18eeeebb0 <_stable_sort>
+18eee5db4:     	ldr	x8, [x20]
+18eee5db8:     	mov	w9, #0x1                ; =1
+18eee5dbc:     	strb	w9, [x8, #0xc]
+18eee5dc0:     	ldr	x0, [x19, #0x18]
+18eee5dc4:     	ldr	x16, [x0]
+18eee5dc8:     	mov	x17, x0
+18eee5dcc:     	movk	x17, #0x7c43, lsl #48
+18eee5dd0:     	autda	x16, x17
+18eee5dd4:     	ldr	x8, [x16, #0x50]!
+18eee5dd8:     	mov	x1, x21
+18eee5ddc:     	mov	w2, #0xc                ; =12
+18eee5de0:     	movk	x16, #0x658, lsl #48
+18eee5de4:     	blraa	x8, x16
+18eee5de8:     	str	xzr, [x24, #0x190]
+18eee5dec:     	ldr	x8, [x20]
+18eee5df0:     	ldrb	w8, [x8, #0xc]
+18eee5df4:     	ldrb	w9, [x19, #0x8]
+18eee5df8:     	orr	w8, w9, w8
+18eee5dfc:     	strb	w8, [x19, #0x8]
+18eee5e00:     	mov	w0, #0x1                ; =1
+18eee5e04:     	ldp	x29, x30, [sp, #0x50]
+18eee5e08:     	ldp	x20, x19, [sp, #0x40]
+18eee5e0c:     	ldp	x22, x21, [sp, #0x30]
+18eee5e10:     	ldp	x24, x23, [sp, #0x20]
+18eee5e14:     	add	sp, sp, #0x60
+18eee5e18:     	retab
+18eee5e1c:     	str	xzr, [x24, #0x190]
+18eee5e20:     	bl	0x1900f84e0 <_objc_msgSend$zone+0xfc1d20>
+
+== 26B118 disassembly (extracted Binaries/HIToolbox) ==
+000000018eeeac74 <__ZN15ContainerSorter16ApplyToContainerER29NonOwningSharedPtr_TContainerm>:
+18eeeac74:     	pacibsp
+18eeeac78:     	sub	sp, sp, #0x60
+18eeeac7c:     	stp	x24, x23, [sp, #0x20]
+18eeeac80:     	stp	x22, x21, [sp, #0x30]
+18eeeac84:     	stp	x20, x19, [sp, #0x40]
+18eeeac88:     	stp	x29, x30, [sp, #0x50]
+18eeeac8c:     	add	x29, sp, #0x50
+18eeeac90:     	mov	x20, x1
+18eeeac94:     	mov	x19, x0
+18eeeac98:     	ldr	x8, [x1]
+18eeeac9c:     	ldr	w9, [x8, #0x2c]
+18eeeaca0:     	ldr	x10, [x8, #0x10]
+18eeeaca4:     	sub	x22, x9, x10
+18eeeaca8:     	cmp	x22, #0x2
+18eeeacac:     	cset	w9, lo
+18eeeacb0:     	strb	w9, [x8, #0xc]
+18eeeacb4:     	ldr	x8, [x0, #0x10]
+18eeeacb8:     	ldrb	w8, [x8, #0x8]
+18eeeacbc:     	cmp	w8, #0x1
+18eeeacc0:     	ccmp	x22, #0x2, #0x0, eq
+18eeeacc4:     	b.lo	0x18eeeadec <__ZN15ContainerSorter16ApplyToContainerER29NonOwningSharedPtr_TContainerm+0x178>
+18eeeacc8:     	mov	x21, x2
+18eeeaccc:     	ldr	x0, [x19, #0x18]
+18eeeacd0:     	mov	w8, #0x6f6c             ; =28524
+18eeeacd4:     	movk	w8, #0x626f, lsl #16
+18eeeacd8:     	str	w8, [sp]
+18eeeacdc:     	mov	x23, sp
+18eeeace0:     	mov	w8, #0x1                ; =1
+18eeeace4:     	strb	w8, [sp, #0x8]
+18eeeace8:     	ldr	x16, [x0]
+18eeeacec:     	mov	x17, x0
+18eeeacf0:     	movk	x17, #0x7c43, lsl #48
+18eeeacf4:     	autda	x16, x17
+18eeeacf8:     	ldr	x8, [x16, #0x58]!
+18eeeacfc:     	add	x3, x23, #0x8
+18eeead00:     	mov	x1, x2
+18eeead04:     	mov	w2, #0x7                ; =7
+18eeead08:     	mov	w4, #0x0                ; =0
+18eeead0c:     	movk	x16, #0x25e2, lsl #48
+18eeead10:     	blraa	x8, x16
+18eeead14:     	cmp	w0, #0x0
+18eeead18:     	ldrb	w8, [sp, #0x8]
+18eeead1c:     	ccmp	w8, #0x0, #0x0, eq
+18eeead20:     	b.eq	0x18eeeadec <__ZN15ContainerSorter16ApplyToContainerER29NonOwningSharedPtr_TContainerm+0x178>
+18eeead24:     	str	xzr, [sp, #0x18]
+18eeead28:     	ldr	x0, [x19, #0x18]
+18eeead2c:     	ldr	x16, [x0]
+18eeead30:     	mov	x17, x0
+18eeead34:     	movk	x17, #0x7c43, lsl #48
+18eeead38:     	autda	x16, x17
+18eeead3c:     	ldr	x8, [x16, #0x50]!
+18eeead40:     	mov	x1, x21
+18eeead44:     	mov	w2, #0xb                ; =11
+18eeead48:     	movk	x16, #0x658, lsl #48
+18eeead4c:     	blraa	x8, x16
+18eeead50:     	ldr	x8, [x19, #0x10]
+18eeead54:     	ldr	x9, [x20]
+18eeead58:     	add	x10, x9, #0x18
+18eeead5c:     	adrp	x16, 0x1e2e75000 <__ZTV9TListView+0x2e0>
+18eeead60:     	add	x16, x16, #0x768
+18eeead64:     	add	x16, x16, #0x10
+18eeead68:     	mov	x17, x23
+18eeead6c:     	movk	x17, #0x9443, lsl #48
+18eeead70:     	pacda	x16, x17
+18eeead74:     	stp	x16, x10, [sp]
+18eeead78:     	str	x8, [sp, #0x10]
+18eeead7c:     	adrp	x24, 0x1eb67a000 <__ZZN18HIStandardMenuView15GetCmdKeyStringEjhiE8sFnCache+0x38>
+18eeead80:     	str	x23, [x24, #0x3a0]
+18eeead84:     	ldp	x8, x10, [x9, #0xb8]
+18eeead88:     	ldr	w9, [x9, #0xc8]
+18eeead8c:     	mul	x9, x10, x9
+18eeead90:     	add	x0, x8, x9
+18eeead94:     	mov	w3, w10
+18eeead98:     	adrp	x16, 0x18eeea000 <__ZNK10TTableData11ColumnIndexEm+0x7c>
+18eeead9c:     	add	x16, x16, #0xc44
+18eeeada0:     	paciza	x16
+18eeeada4:     	mov	x4, x16
+18eeeada8:     	add	x2, sp, #0x18
+18eeeadac:     	mov	x1, x22
+18eeeadb0:     	bl	0x18eef3bb0 <_stable_sort>
+18eeeadb4:     	ldr	x8, [x20]
+18eeeadb8:     	mov	w9, #0x1                ; =1
+18eeeadbc:     	strb	w9, [x8, #0xc]
+18eeeadc0:     	ldr	x0, [x19, #0x18]
+18eeeadc4:     	ldr	x16, [x0]
+18eeeadc8:     	mov	x17, x0
+18eeeadcc:     	movk	x17, #0x7c43, lsl #48
+18eeeadd0:     	autda	x16, x17
+18eeeadd4:     	ldr	x8, [x16, #0x50]!
+18eeeadd8:     	mov	x1, x21
+18eeeaddc:     	mov	w2, #0xc                ; =12
+18eeeade0:     	movk	x16, #0x658, lsl #48
+18eeeade4:     	blraa	x8, x16
+18eeeade8:     	str	xzr, [x24, #0x3a0]
+18eeeadec:     	ldr	x8, [x20]
+18eeeadf0:     	ldrb	w8, [x8, #0xc]
+18eeeadf4:     	ldrb	w9, [x19, #0x8]
+18eeeadf8:     	orr	w8, w9, w8
+18eeeadfc:     	strb	w8, [x19, #0x8]
+18eeeae00:     	mov	w0, #0x1                ; =1
+18eeeae04:     	ldp	x29, x30, [sp, #0x50]
+18eeeae08:     	ldp	x20, x19, [sp, #0x40]
+18eeeae0c:     	ldp	x22, x21, [sp, #0x30]
+18eeeae10:     	ldp	x24, x23, [sp, #0x20]
+18eeeae14:     	add	sp, sp, #0x60
+18eeeae18:     	retab
+18eeeae1c:     	str	xzr, [x24, #0x3a0]
+18eeeae20:     	bl	0x1900f84e0 <_objc_msgSend$zone+0xfbb8c0>

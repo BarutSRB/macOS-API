@@ -1,0 +1,9 @@
+182bfa770	adrp x0,0x1eb1ad000
+182bfa774	add x0,x0,#0xe80
+182bfa778	adrp x1,0x1eb1ad000
+182bfa77c	add x1,x1,#0xe88
+182bfa780	adrp x16,0x182bfa000
+182bfa784	add x16,x16,#0x6ac
+182bfa788	paciza x16
+182bfa78c	mov x2,x16
+182bfa790	b 0x182bfa794

@@ -1,0 +1,20 @@
+
+/Users/barut/macOS-API-Research/snapshots/27.2-26B123-arm64e/Binaries/SkyLight:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+0000000182761530 <_SLEventGetIntegerValueField>:
+18276186c: d2800000    	mov	x0, #0x0                ; =0
+182761870: 5101b830    	sub	w16, w1, #0x6e
+182761874: 71008a1f    	cmp	w16, #0x22
+182761878: 54001d68    	b.hi	0x182761c24 <_SLEventGetIntegerValueField+0x6f4>
+18276187c: f1008a1f    	cmp	x16, #0x22
+182761880: 9a9f9210    	csel	x16, x16, xzr, ls
+182761884: d0fffa31    	adrp	x17, 0x1826a7000 <_displayConfigFinalizedProc+0x1e24>
+182761888: 913f1231    	add	x17, x17, #0xfc4
+18276188c: b8b07a30    	ldrsw	x16, [x17, x16, lsl #2]
+182761890: 10000011    	adr	x17, 0x182761890 <_SLEventGetIntegerValueField+0x360>
+182761894: 8b100230    	add	x16, x17, x16
+182761898: d61f0200    	br	x16
+18276189c: b9408900    	ldr	w0, [x8, #0x88]
+1827618a0: 140000dd    	b	0x182761c14 <_SLEventGetIntegerValueField+0x6e4>

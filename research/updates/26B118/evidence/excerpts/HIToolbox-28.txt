@@ -1,0 +1,233 @@
+image: HIToolbox
+old: -[CoreDragDraggingLayer updateShadow] @ 0x18f03b498 size 424
+new: -[CoreDragDraggingLayer updateShadow] @ 0x18f0412ac size 424
+kind: data-layout token_delta: 1
+
+== normalized token diff (identities, not encodings) ==
+--- 26B5112a
++++ 26B118
+@@ -69,5 +69,5 @@
+ f100101f
+ 54000422
+-["ADDR", 2432696328, ["DATA", "__TEXT", "__const", "__ZZL20CopyWindowDragShapesP10WindowDataPPK9__HIShapeS4_E14kWindowTitleID", 464]]
++["ADDR", 2432696328, ["DATA", "__TEXT", "__const", "__ZZL20CopyWindowDragShapesP10WindowDataPPK9__HIShapeS4_E14kWindowTitleID", 512]]
+ bc607900
+ aa1303e0
+
+== 26B5112a disassembly (extracted Binaries/HIToolbox) ==
+000000018f03b498 <-[CoreDragDraggingLayer updateShadow]>:
+18f03b498:     	pacibsp
+18f03b49c:     	sub	sp, sp, #0x140
+18f03b4a0:     	stp	x28, x27, [sp, #0xe0]
+18f03b4a4:     	stp	x26, x25, [sp, #0xf0]
+18f03b4a8:     	stp	x24, x23, [sp, #0x100]
+18f03b4ac:     	stp	x22, x21, [sp, #0x110]
+18f03b4b0:     	stp	x20, x19, [sp, #0x120]
+18f03b4b4:     	stp	x29, x30, [sp, #0x130]
+18f03b4b8:     	add	x29, sp, #0x130
+18f03b4bc:     	adrp	x8, 0x1e01c8000 <_objc_msgSend$zone+0x51091840>
+18f03b4c0:     	ldr	x8, [x8, #0x8a8]
+18f03b4c4:     	ldr	x8, [x8]
+18f03b4c8:     	stur	x8, [x29, #-0x60]
+18f03b4cc:     	movi.2d	v0, #0000000000000000
+18f03b4d0:     	stp	q0, q0, [sp, #0x10]
+18f03b4d4:     	stp	q0, q0, [sp, #0x30]
+18f03b4d8:     	str	x0, [sp, #0x8]
+18f03b4dc:     	bl	0x1900d0690 <_objc_msgSend$zone+0xf99ed0>
+18f03b4e0:     	mov	x21, x0
+18f03b4e4:     	add	x2, sp, #0x10
+18f03b4e8:     	add	x3, sp, #0x50
+18f03b4ec:     	mov	w4, #0x10               ; =16
+18f03b4f0:     	bl	0x19004b470 <_objc_msgSend$zone+0xf14cb0>
+18f03b4f4:     	cbz	x0, 0x18f03b600 <-[CoreDragDraggingLayer updateShadow]+0x168>
+18f03b4f8:     	mov	x22, x0
+18f03b4fc:     	mov	x19, #0x0               ; =0
+18f03b500:     	mov	w27, #0x1               ; =1
+18f03b504:     	ldr	x8, [sp, #0x20]
+18f03b508:     	ldr	x28, [x8]
+18f03b50c:     	adrp	x23, 0x1e2ea2000 <_ShowHideProcess+0x1ae050f16>
+18f03b510:     	add	x23, x23, #0x220
+18f03b514:     	adrp	x24, 0x1e2e8d000 <_ShowHideProcess+0x1ae03bf16>
+18f03b518:     	add	x24, x24, #0x880
+18f03b51c:     	mov	x20, #0x0               ; =0
+18f03b520:     	ldr	x8, [sp, #0x20]
+18f03b524:     	ldr	x8, [x8]
+18f03b528:     	cmp	x8, x28
+18f03b52c:     	b.eq	0x18f03b538 <-[CoreDragDraggingLayer updateShadow]+0xa0>
+18f03b530:     	mov	x0, x21
+18f03b534:     	bl	0x19010cd70 <_objc_msgSend$zone+0xfd65b0>
+18f03b538:     	ldr	x8, [sp, #0x18]
+18f03b53c:     	ldr	x25, [x8, x20, lsl #3]
+18f03b540:     	mov	x0, x25
+18f03b544:     	bl	0x1900d0fc0 <_objc_msgSend$zone+0xf9a800>
+18f03b548:     	tbnz	w0, #0x0, 0x18f03b57c <-[CoreDragDraggingLayer updateShadow]+0xe4>
+18f03b54c:     	mov	x0, x25
+18f03b550:     	bl	0x190065040 <_objc_msgSend$zone+0xf2e880>
+18f03b554:     	mov	x26, x0
+18f03b558:     	mov	x2, x23
+18f03b55c:     	bl	0x19005e9d0 <_objc_msgSend$zone+0xf28210>
+18f03b560:     	tbz	w0, #0x0, 0x18f03b56c <-[CoreDragDraggingLayer updateShadow]+0xd4>
+18f03b564:     	mov	x19, x25
+18f03b568:     	b	0x18f03b57c <-[CoreDragDraggingLayer updateShadow]+0xe4>
+18f03b56c:     	mov	x0, x26
+18f03b570:     	mov	x2, x24
+18f03b574:     	bl	0x19005e9d0 <_objc_msgSend$zone+0xf28210>
+18f03b578:     	and	w27, w0, w27
+18f03b57c:     	add	x20, x20, #0x1
+18f03b580:     	subs	x22, x22, #0x1
+18f03b584:     	b.ne	0x18f03b520 <-[CoreDragDraggingLayer updateShadow]+0x88>
+18f03b588:     	add	x2, sp, #0x10
+18f03b58c:     	add	x3, sp, #0x50
+18f03b590:     	mov	x0, x21
+18f03b594:     	mov	w4, #0x10               ; =16
+18f03b598:     	bl	0x19004b470 <_objc_msgSend$zone+0xf14cb0>
+18f03b59c:     	mov	x22, x0
+18f03b5a0:     	cbnz	x0, 0x18f03b51c <-[CoreDragDraggingLayer updateShadow]+0x84>
+18f03b5a4:     	cbz	x19, 0x18f03b600 <-[CoreDragDraggingLayer updateShadow]+0x168>
+18f03b5a8:     	tbz	w27, #0x0, 0x18f03b5e8 <-[CoreDragDraggingLayer updateShadow]+0x150>
+18f03b5ac:     	ldr	x0, [sp, #0x8]
+18f03b5b0:     	bl	0x1900824b0 <_objc_msgSend$zone+0xf4bcf0>
+18f03b5b4:     	cmp	x0, #0x4
+18f03b5b8:     	b.hs	0x18f03b63c <-[CoreDragDraggingLayer updateShadow]+0x1a4>
+18f03b5bc:     	adrp	x8, 0x18f0f6000 <__ZZL30CopyMenuWindowShadowParametersP10WindowDatahhE15sMenuShadowSpec+0x10>
+18f03b5c0:     	add	x8, x8, #0x300
+18f03b5c4:     	ldr	s0, [x8, x0, lsl #2]
+18f03b5c8:     	mov	x0, x19
+18f03b5cc:     	bl	0x19007e200 <_objc_msgSend$zone+0xf47a40>
+18f03b5d0:     	movi.2d	v0, #0000000000000000
+18f03b5d4:     	fmov	d1, #-3.00000000
+18f03b5d8:     	mov	x0, x19
+18f03b5dc:     	bl	0x19007e1f0 <_objc_msgSend$zone+0xf47a30>
+18f03b5e0:     	fmov	d0, #9.00000000
+18f03b5e4:     	b	0x18f03b5f8 <-[CoreDragDraggingLayer updateShadow]+0x160>
+18f03b5e8:     	movi.2d	v0, #0000000000000000
+18f03b5ec:     	mov	x0, x19
+18f03b5f0:     	bl	0x19007e200 <_objc_msgSend$zone+0xf47a40>
+18f03b5f4:     	movi.2d	v0, #0000000000000000
+18f03b5f8:     	mov	x0, x19
+18f03b5fc:     	bl	0x19007e240 <_objc_msgSend$zone+0xf47a80>
+18f03b600:     	ldur	x8, [x29, #-0x60]
+18f03b604:     	adrp	x9, 0x1e01c8000 <_objc_msgSend$zone+0x51091840>
+18f03b608:     	ldr	x9, [x9, #0x8a8]
+18f03b60c:     	ldr	x9, [x9]
+18f03b610:     	cmp	x9, x8
+18f03b614:     	b.ne	0x18f03b638 <-[CoreDragDraggingLayer updateShadow]+0x1a0>
+18f03b618:     	ldp	x29, x30, [sp, #0x130]
+18f03b61c:     	ldp	x20, x19, [sp, #0x120]
+18f03b620:     	ldp	x22, x21, [sp, #0x110]
+18f03b624:     	ldp	x24, x23, [sp, #0x100]
+18f03b628:     	ldp	x26, x25, [sp, #0xf0]
+18f03b62c:     	ldp	x28, x27, [sp, #0xe0]
+18f03b630:     	add	sp, sp, #0x140
+18f03b634:     	retab
+18f03b638:     	bl	0x1900f9ac0 <_objc_msgSend$zone+0xfc3300>
+18f03b63c:     	bl	0x18f0e1eec <-[CoreDragDraggingLayer updateShadow].cold.1>
+
+== 26B118 disassembly (extracted Binaries/HIToolbox) ==
+000000018f0412ac <-[CoreDragDraggingLayer updateShadow]>:
+18f0412ac:     	pacibsp
+18f0412b0:     	sub	sp, sp, #0x140
+18f0412b4:     	stp	x28, x27, [sp, #0xe0]
+18f0412b8:     	stp	x26, x25, [sp, #0xf0]
+18f0412bc:     	stp	x24, x23, [sp, #0x100]
+18f0412c0:     	stp	x22, x21, [sp, #0x110]
+18f0412c4:     	stp	x20, x19, [sp, #0x120]
+18f0412c8:     	stp	x29, x30, [sp, #0x130]
+18f0412cc:     	add	x29, sp, #0x130
+18f0412d0:     	adrp	x8, 0x1e01c4000 <_objc_msgSend$zone+0x510873e0>
+18f0412d4:     	ldr	x8, [x8, #0x920]
+18f0412d8:     	ldr	x8, [x8]
+18f0412dc:     	stur	x8, [x29, #-0x60]
+18f0412e0:     	movi.2d	v0, #0000000000000000
+18f0412e4:     	stp	q0, q0, [sp, #0x10]
+18f0412e8:     	stp	q0, q0, [sp, #0x30]
+18f0412ec:     	str	x0, [sp, #0x8]
+18f0412f0:     	bl	0x1900d0710 <_objc_msgSend$zone+0xf93af0>
+18f0412f4:     	mov	x21, x0
+18f0412f8:     	add	x2, sp, #0x10
+18f0412fc:     	add	x3, sp, #0x50
+18f041300:     	mov	w4, #0x10               ; =16
+18f041304:     	bl	0x19004b480 <_objc_msgSend$zone+0xf0e860>
+18f041308:     	cbz	x0, 0x18f041414 <-[CoreDragDraggingLayer updateShadow]+0x168>
+18f04130c:     	mov	x22, x0
+18f041310:     	mov	x19, #0x0               ; =0
+18f041314:     	mov	w27, #0x1               ; =1
+18f041318:     	ldr	x8, [sp, #0x20]
+18f04131c:     	ldr	x28, [x8]
+18f041320:     	adrp	x23, 0x1e2e99000 <_ShowHideProcess+0x1adef2e65>
+18f041324:     	add	x23, x23, #0xf70
+18f041328:     	adrp	x24, 0x1e2e85000 <_ShowHideProcess+0x1adedee65>
+18f04132c:     	add	x24, x24, #0x550
+18f041330:     	mov	x20, #0x0               ; =0
+18f041334:     	ldr	x8, [sp, #0x20]
+18f041338:     	ldr	x8, [x8]
+18f04133c:     	cmp	x8, x28
+18f041340:     	b.eq	0x18f04134c <-[CoreDragDraggingLayer updateShadow]+0xa0>
+18f041344:     	mov	x0, x21
+18f041348:     	bl	0x19010cd80 <_objc_msgSend$zone+0xfd0160>
+18f04134c:     	ldr	x8, [sp, #0x18]
+18f041350:     	ldr	x25, [x8, x20, lsl #3]
+18f041354:     	mov	x0, x25
+18f041358:     	bl	0x1900d1040 <_objc_msgSend$zone+0xf94420>
+18f04135c:     	tbnz	w0, #0x0, 0x18f041390 <-[CoreDragDraggingLayer updateShadow]+0xe4>
+18f041360:     	mov	x0, x25
+18f041364:     	bl	0x190065070 <_objc_msgSend$zone+0xf28450>
+18f041368:     	mov	x26, x0
+18f04136c:     	mov	x2, x23
+18f041370:     	bl	0x19005ea00 <_objc_msgSend$zone+0xf21de0>
+18f041374:     	tbz	w0, #0x0, 0x18f041380 <-[CoreDragDraggingLayer updateShadow]+0xd4>
+18f041378:     	mov	x19, x25
+18f04137c:     	b	0x18f041390 <-[CoreDragDraggingLayer updateShadow]+0xe4>
+18f041380:     	mov	x0, x26
+18f041384:     	mov	x2, x24
+18f041388:     	bl	0x19005ea00 <_objc_msgSend$zone+0xf21de0>
+18f04138c:     	and	w27, w0, w27
+18f041390:     	add	x20, x20, #0x1
+18f041394:     	subs	x22, x22, #0x1
+18f041398:     	b.ne	0x18f041334 <-[CoreDragDraggingLayer updateShadow]+0x88>
+18f04139c:     	add	x2, sp, #0x10
+18f0413a0:     	add	x3, sp, #0x50
+18f0413a4:     	mov	x0, x21
+18f0413a8:     	mov	w4, #0x10               ; =16
+18f0413ac:     	bl	0x19004b480 <_objc_msgSend$zone+0xf0e860>
+18f0413b0:     	mov	x22, x0
+18f0413b4:     	cbnz	x0, 0x18f041330 <-[CoreDragDraggingLayer updateShadow]+0x84>
+18f0413b8:     	cbz	x19, 0x18f041414 <-[CoreDragDraggingLayer updateShadow]+0x168>
+18f0413bc:     	tbz	w27, #0x0, 0x18f0413fc <-[CoreDragDraggingLayer updateShadow]+0x150>
+18f0413c0:     	ldr	x0, [sp, #0x8]
+18f0413c4:     	bl	0x190082520 <_objc_msgSend$zone+0xf45900>
+18f0413c8:     	cmp	x0, #0x4
+18f0413cc:     	b.hs	0x18f041450 <-[CoreDragDraggingLayer updateShadow]+0x1a4>
+18f0413d0:     	adrp	x8, 0x18f0fc000 <__ZZL20CopyWindowDragShapesP10WindowDataPPK9__HIShapeS4_E14kWindowTitleID+0x10>
+18f0413d4:     	add	x8, x8, #0x1f0
+18f0413d8:     	ldr	s0, [x8, x0, lsl #2]
+18f0413dc:     	mov	x0, x19
+18f0413e0:     	bl	0x19007e260 <_objc_msgSend$zone+0xf41640>
+18f0413e4:     	movi.2d	v0, #0000000000000000
+18f0413e8:     	fmov	d1, #-3.00000000
+18f0413ec:     	mov	x0, x19
+18f0413f0:     	bl	0x19007e250 <_objc_msgSend$zone+0xf41630>
+18f0413f4:     	fmov	d0, #9.00000000
+18f0413f8:     	b	0x18f04140c <-[CoreDragDraggingLayer updateShadow]+0x160>
+18f0413fc:     	movi.2d	v0, #0000000000000000
+18f041400:     	mov	x0, x19
+18f041404:     	bl	0x19007e260 <_objc_msgSend$zone+0xf41640>
+18f041408:     	movi.2d	v0, #0000000000000000
+18f04140c:     	mov	x0, x19
+18f041410:     	bl	0x19007e2a0 <_objc_msgSend$zone+0xf41680>
+18f041414:     	ldur	x8, [x29, #-0x60]
+18f041418:     	adrp	x9, 0x1e01c4000 <_objc_msgSend$zone+0x510873e0>
+18f04141c:     	ldr	x9, [x9, #0x920]
+18f041420:     	ldr	x9, [x9]
+18f041424:     	cmp	x9, x8
+18f041428:     	b.ne	0x18f04144c <-[CoreDragDraggingLayer updateShadow]+0x1a0>
+18f04142c:     	ldp	x29, x30, [sp, #0x130]
+18f041430:     	ldp	x20, x19, [sp, #0x120]
+18f041434:     	ldp	x22, x21, [sp, #0x110]
+18f041438:     	ldp	x24, x23, [sp, #0x100]
+18f04143c:     	ldp	x26, x25, [sp, #0xf0]
+18f041440:     	ldp	x28, x27, [sp, #0xe0]
+18f041444:     	add	sp, sp, #0x140
+18f041448:     	retab
+18f04144c:     	bl	0x1900f9ac0 <_objc_msgSend$zone+0xfbcea0>
+18f041450:     	bl	0x18f0e7e00 <-[CoreDragDraggingLayer updateShadow].cold.1>
